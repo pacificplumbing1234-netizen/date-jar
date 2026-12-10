@@ -2,6 +2,8 @@
 
 A date night picker for two people in the East Bay. Tap **Surprise us** and get one real, local idea that fits the weather, the drive and the budget.
 
+Live at https://date-jar-chi.vercel.app
+
 - The catalog (places, recurring and seasonal events, this week's listings) lives in `data/` and is public.
 - The picker runs on the phone with plain code. Weather comes live from Open-Meteo.
 - Anything personal (home point, plans, ratings) stays on the phone, never in this repo.

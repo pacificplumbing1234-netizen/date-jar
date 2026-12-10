@@ -2,6 +2,8 @@
 
 A date night picker for two. Phone-first web app: set when, how long, how far, inside or outside, vibe and budget (or nothing), tap **Surprise us**, get one real local idea that fits the weather. Full spec and milestones: [PLAN.md](PLAN.md). Read it before changing behavior. Built on the skeleton of Good News Daily (`pacificplumbing1234-netizen/good-news-daily`).
 
+Live: https://date-jar-chi.vercel.app (Vercel, Git integration on `main`). Repo: https://github.com/pacificplumbing1234-netizen/date-jar
+
 @AGENTS.md
 
 ## Commands
