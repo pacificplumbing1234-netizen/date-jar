@@ -1,0 +1,47 @@
+{
+  "checkedAt": "2026-12-10T19:11:24.769Z",
+  "feeds": [
+    {
+      "id": "funcheap",
+      "name": "Funcheap",
+      "url": "https://feeds.feedburner.com/funcheapsf_recent_added_events",
+      "ok": true,
+      "status": 200,
+      "itemCount": 10,
+      "newestItem": "2026-12-10T13:43:18.000Z",
+      "spanHours": 5.4,
+      "tooFast": false,
+      "itemsPerDay7d": 1.4,
+      "consecutiveFailures": 0,
+      "disabled": false
+    },
+    {
+      "id": "berkeleyside",
+      "name": "Berkeleyside",
+      "url": "https://www.berkeleyside.org/feed",
+      "ok": true,
+      "status": 200,
+      "itemCount": 12,
+      "newestItem": "2026-12-10T14:55:00.000Z",
+      "spanHours": 43.3,
+      "tooFast": false,
+      "itemsPerDay7d": 1.7,
+      "consecutiveFailures": 0,
+      "disabled": false
+    },
+    {
+      "id": "oaklandside",
+      "name": "The Oaklandside",
+      "url": "https://oaklandside.org/feed/",
+      "ok": true,
+      "status": 200,
+      "itemCount": 20,
+      "newestItem": "2026-12-10T18:44:11.000Z",
+      "spanHours": 74,
+      "tooFast": false,
+      "itemsPerDay7d": 2.9,
+      "consecutiveFailures": 0,
+      "disabled": false
+    }
+  ]
+}
