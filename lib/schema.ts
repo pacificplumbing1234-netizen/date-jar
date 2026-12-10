@@ -1,0 +1,255 @@
+// The catalog's shape (PLAN.md section 3). Every data file is validated against
+// these schemas in CI (`npm run validate`), and the types below are inferred
+// from them so the two can never drift apart.
+import { z } from "zod";
+
+export const VIBES = ["cozy", "active", "adventurous", "romantic", "social", "chill"] as const;
+export const GROUPS = [
+  "outdoors",
+  "food",
+  "culture",
+  "active",
+  "events",
+  "home",
+  "micro-adventure",
+] as const;
+export const SETTINGS = ["inside", "outside", "either"] as const;
+export const TIMES_OF_DAY = ["morning", "midday", "afternoon", "evening", "night"] as const;
+export const SEASONS = ["winter", "spring", "summer", "fall"] as const;
+
+/** House rule: no em or en dashes in anything a person reads. */
+const text = z
+  .string()
+  .min(1)
+  .refine((s) => !/[\u2012-\u2015]/.test(s), "no em or en dashes");
+const ymd = z.string().regex(/^\d{4}-\d{2}-\d{2}$/, "YYYY-MM-DD");
+const hhmm = z.string().regex(/^([01]\d|2[0-3]):[0-5]\d$/, "HH:MM, 24 hour");
+const monthDay = z.string().regex(/^\d{2}-\d{2}$/, "MM-DD");
+const id = z.string().regex(/^[a-z0-9]+(-[a-z0-9]+)*$/, "kebab-case id");
+const url = z.url({ protocol: /^https?$/ });
+const usdRange = z
+  .tuple([z.number().min(0), z.number().min(0)])
+  .refine(([lo, hi]) => hi >= lo, "range must be [low, high]");
+const weekday = z.number().int().min(0).max(6);
+const month = z.number().int().min(1).max(12);
+// Rough box around the greater Bay Area: a coordinate outside it is a geocoding mistake.
+const lat = z.number().min(36.9).max(38.6);
+const lng = z.number().min(-123.2).max(-121.4);
+
+export const VibeSchema = z.enum(VIBES);
+export const SettingSchema = z.enum(SETTINGS);
+
+export const KindSchema = z.object({
+  id,
+  name: text,
+  group: z.enum(GROUPS),
+  vibes: z.array(VibeSchema).min(1),
+  setting: SettingSchema,
+  timesOfDay: z.array(z.enum(TIMES_OF_DAY)).min(1),
+  typicalMinutes: z.number().int().positive(),
+  typicalCostForTwo: usdRange,
+  /** template = no instance needed (home dates) */
+  source: z.enum(["spots", "events", "template"]),
+  blurb: text,
+  /** Food or snacks the kind implies on top of the activity itself (a picnic needs a picnic). */
+  extraFoodForTwo: usdRange.optional(),
+  /** Template kinds only: one is drawn so the idea is concrete ("Cook a new cuisine: Ethiopian"). */
+  ideas: z.array(text).optional(),
+});
+
+const CostForTwoSchema = z.union([usdRange, z.literal("free"), z.null()]);
+
+export const SpotSchema = z.object({
+  id,
+  kinds: z.array(id).min(1),
+  name: text,
+  city: text,
+  neighborhood: text.nullish(),
+  address: text.nullish(),
+  /** Search string used once to find the place on OpenStreetMap (scripts/geocode.ts). */
+  geocodeQuery: z.string().nullish(),
+  /** Public place coordinates, from OSM or the official site. */
+  lat,
+  lng,
+  /** null means we could not confirm it: the card says "check the listing". */
+  costForTwo: CostForTwoSchema,
+  setting: SettingSchema,
+  vibes: z.array(VibeSchema).min(1),
+  minutes: z.number().int().positive(),
+  bestTime: z.enum(["sunrise", "morning", "sunset", "night"]).nullish(),
+  seasons: z.array(z.enum(SEASONS)).nullish(),
+  /** Weekdays it is closed (0 = Sunday), only when the official page says so. */
+  closedDays: z.array(weekday).nullish(),
+  bookingNeeded: z.boolean().nullish(),
+  bartFriendly: z.boolean().nullish(),
+  cuisine: text.nullish(),
+  /** New restaurants: when it opened (YYYY-MM-DD or YYYY-MM), for the freshness boost. */
+  opened: z
+    .string()
+    .regex(/^\d{4}-\d{2}(-\d{2})?$/)
+    .nullish(),
+  /** Our words, 15 words at most. */
+  tips: text.nullish(),
+  /** Official page that was actually opened. */
+  url,
+  /** Where we learned about it. */
+  sourceUrl: url,
+  lastVerified: ymd,
+  status: z.enum(["active", "closed", "seasonal-closed"]),
+});
+
+export const CostSchema = z.object({
+  free: z.boolean(),
+  minPerPerson: z.number().min(0).nullish(),
+  maxPerPerson: z.number().min(0).nullish(),
+  note: text.nullish(),
+});
+
+/** Hand-made rules may not know the price: null is shown as "check the listing". */
+export const RuleCostSchema = CostSchema.extend({ free: z.boolean().nullable() });
+
+export const EventSchema = z.object({
+  id: z.string().min(1),
+  kind: id,
+  title: text,
+  /** ISO with offset, America/Los_Angeles */
+  occurrences: z.array(z.object({ start: z.string().min(10), end: z.string().nullish() })).min(1),
+  venue: text.nullish(),
+  city: text.nullish(),
+  neighborhood: text.nullish(),
+  /** id in data/places.json, or "unknown" (location shown as approximate) */
+  zone: z.string().min(1),
+  cost: CostSchema,
+  rsvpRequired: z.boolean(),
+  setting: SettingSchema,
+  vibes: z.array(VibeSchema),
+  minutes: z.number().int().positive().nullish(),
+  /** 6 to 10, from triage */
+  dateScore: z.number().min(6).max(10),
+  summary: text,
+  url,
+  source: z.string().min(1),
+  /** YYYY-MM-DD, for "just added" */
+  firstSeen: ymd,
+});
+
+export const EventsFileSchema = z.object({
+  generatedAt: z.string().nullable(),
+  events: z.array(EventSchema),
+});
+
+const PatternSchema = z.discriminatedUnion("type", [
+  // "first Friday": nth is 1..4, or -1 for the last one of the month
+  z.object({
+    type: z.literal("nth-weekday"),
+    nth: z.union([z.literal(1), z.literal(2), z.literal(3), z.literal(4), z.literal(-1)]),
+    weekday,
+  }),
+  z.object({ type: z.literal("weekly"), weekday }),
+]);
+
+const ruleBase = {
+  id,
+  kind: id,
+  name: text,
+  venue: text.nullish(),
+  address: text.nullish(),
+  city: text,
+  neighborhood: text.nullish(),
+  geocodeQuery: z.string().nullish(),
+  lat,
+  lng,
+  cost: RuleCostSchema,
+  rsvpRequired: z.boolean(),
+  setting: SettingSchema,
+  vibes: z.array(VibeSchema).min(1),
+  minutes: z.number().int().positive(),
+  /** Canceled or closed dates. */
+  exceptions: z.array(ymd),
+  lastConfirmed: ymd,
+  /** Lowercase words that match this event's title in a listings feed. */
+  confirmPattern: z.string().min(3),
+  summary: text,
+  note: text.nullish(),
+  url,
+  sourceUrl: url,
+  status: z.enum(["active", "paused"]),
+};
+
+export const RecurringSchema = z.object({
+  ...ruleBase,
+  pattern: PatternSchema,
+  startTime: hhmm.nullable(),
+  endTime: hhmm.nullable(),
+  /** Months (1..12) it does not run. */
+  monthsOff: z.array(month),
+  /** "MM-DD" bounds when it only runs part of the year. */
+  seasonStart: monthDay.nullish(),
+  seasonEnd: monthDay.nullish(),
+  /** Dates a matching listing confirmed (written by the daily pipeline). */
+  confirmedDates: z.array(ymd).optional(),
+});
+
+export const AnnualSchema = z.object({
+  ...ruleBase,
+  usualMonths: z.array(month).min(1),
+  usualTiming: text,
+  /** The confirmed current or next edition. null = not announced, so it is never offered. */
+  nextDates: z.object({ start: ymd, end: ymd.nullish() }).nullable(),
+  dailyStart: hhmm.nullish(),
+  dailyEnd: hhmm.nullish(),
+  /** Weekdays it runs when it is not daily. */
+  daysOfWeek: z.array(weekday).nullish(),
+  confirmedDates: z.array(ymd).optional(),
+});
+
+export const REGIONS = ["eastbay", "sf", "marin", "peninsula"] as const;
+
+/** Zone centroid: neighborhood-level precision is enough for distance bands. */
+export const PlaceSchema = z.object({
+  id,
+  name: text,
+  /** Lowercase strings that mean this place in a listing ("downtown berkeley", "(berkeley)"). */
+  aliases: z.array(z.string().min(2)),
+  lat,
+  lng,
+});
+
+export const VenueSchema = z.object({
+  id,
+  name: text,
+  aliases: z.array(z.string().min(2)),
+  zone: id,
+  lat: lat.nullish(),
+  lng: lng.nullish(),
+});
+
+export const HiddenSchema = z.object({ ids: z.array(z.string()), urls: z.array(z.string()) });
+
+export type Vibe = z.infer<typeof VibeSchema>;
+export type Setting = z.infer<typeof SettingSchema>;
+export type Group = (typeof GROUPS)[number];
+export type TimeOfDay = (typeof TIMES_OF_DAY)[number];
+export type Season = (typeof SEASONS)[number];
+export type Region = (typeof REGIONS)[number];
+export type Kind = z.infer<typeof KindSchema>;
+export type Spot = z.infer<typeof SpotSchema>;
+export type EventCost = z.infer<typeof CostSchema>;
+export type RuleCost = z.infer<typeof RuleCostSchema>;
+export type DatedEvent = z.infer<typeof EventSchema>;
+export type Recurring = z.infer<typeof RecurringSchema>;
+export type Annual = z.infer<typeof AnnualSchema>;
+export type Place = z.infer<typeof PlaceSchema>;
+export type Venue = z.infer<typeof VenueSchema>;
+
+/** Everything the picker needs, shipped to the phone as one object. */
+export interface Catalog {
+  kinds: Kind[];
+  spots: Spot[];
+  events: DatedEvent[];
+  recurring: Recurring[];
+  annual: Annual[];
+  places: Place[];
+  /** YYYY-MM-DD the site was built (Pacific), shown on the About page */
+  builtOn: string;
+}

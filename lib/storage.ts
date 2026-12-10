@@ -1,0 +1,106 @@
+// Day-1 memory lives only in this phone's localStorage: settings, the home
+// point, planned and past dates, and the never list. Nothing is sent anywhere.
+// Every access is wrapped because private browsing can throw. Milestone 6 moves
+// all of this behind login in Supabase so both phones share it.
+import { DISTANCE_BANDS, type DistanceBand } from "./picker/geo";
+import { isYmd } from "./picker/time";
+import type { DateEntry, Rating, Settings } from "./picker/types";
+
+const KEYS = {
+  settings: "datejar:settings",
+  dates: "datejar:dates",
+  nevers: "datejar:nevers",
+} as const;
+
+function read(key: string): unknown {
+  try {
+    const raw = window.localStorage.getItem(key);
+    return raw ? JSON.parse(raw) : null;
+  } catch {
+    return null;
+  }
+}
+
+function write(key: string, value: unknown): void {
+  try {
+    window.localStorage.setItem(key, JSON.stringify(value));
+  } catch {
+    // storage full or blocked: it simply does not persist
+  }
+}
+
+/** Bay Bridge toll: $8.50 through 2026, $9 with FasTrak from Jan 1, 2027. */
+export function defaultToll(today: string): number {
+  return today >= "2027-01-01" ? 9 : 8.5;
+}
+
+export function defaultSettings(today: string): Settings {
+  return {
+    home: null,
+    names: ["", ""],
+    budget: 60,
+    distance: "easy",
+    toll: defaultToll(today),
+    parking: 20,
+    includeSf: true,
+  };
+}
+
+function num(v: unknown, fallback: number, min: number, max: number): number {
+  return typeof v === "number" && Number.isFinite(v) && v >= min && v <= max ? v : fallback;
+}
+
+export function loadSettings(today: string): Settings {
+  const d = defaultSettings(today);
+  const s = read(KEYS.settings) as Partial<Settings> | null;
+  if (!s || typeof s !== "object") return d;
+  const home =
+    s.home && typeof s.home.lat === "number" && typeof s.home.lng === "number"
+      ? { lat: s.home.lat, lng: s.home.lng }
+      : null;
+  const names: [string, string] =
+    Array.isArray(s.names) && s.names.length === 2
+      ? [String(s.names[0] ?? "").slice(0, 20), String(s.names[1] ?? "").slice(0, 20)]
+      : d.names;
+  return {
+    home,
+    names,
+    budget: num(s.budget, d.budget, 0, 2000),
+    distance: DISTANCE_BANDS.includes(s.distance as DistanceBand) ? (s.distance as DistanceBand) : d.distance,
+    toll: num(s.toll, d.toll, 0, 100),
+    parking: num(s.parking, d.parking, 0, 200),
+    includeSf: typeof s.includeSf === "boolean" ? s.includeSf : d.includeSf,
+  };
+}
+
+export function saveSettings(settings: Settings): void {
+  write(KEYS.settings, settings);
+}
+
+export function loadDates(): DateEntry[] {
+  const raw = read(KEYS.dates);
+  if (!Array.isArray(raw)) return [];
+  return raw.filter(
+    (e): e is DateEntry =>
+      Boolean(e) && typeof e.id === "string" && isYmd(e.date) && typeof e.refId === "string" && typeof e.kindId === "string",
+  );
+}
+
+export function saveDates(dates: DateEntry[]): void {
+  write(KEYS.dates, dates);
+}
+
+export function loadNevers(): string[] {
+  const raw = read(KEYS.nevers);
+  return Array.isArray(raw) ? raw.filter((x): x is string => typeof x === "string") : [];
+}
+
+export function saveNevers(nevers: string[]): void {
+  write(KEYS.nevers, nevers);
+}
+
+export const RATING_LABELS: Record<Rating, string> = {
+  again: "Again!",
+  good: "Good",
+  nope: "Not for us",
+};

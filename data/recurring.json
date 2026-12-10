@@ -1,0 +1,851 @@
+[
+  {
+    "id": "oakland-first-fridays",
+    "kind": "street-fair",
+    "name": "Oakland First Fridays",
+    "pattern": {
+      "type": "nth-weekday",
+      "nth": 1,
+      "weekday": 5
+    },
+    "startTime": "17:00",
+    "endTime": "21:30",
+    "venue": "Telegraph Avenue",
+    "address": "Telegraph Ave from W Grand Ave to 27th St",
+    "city": "Oakland",
+    "neighborhood": "KONO",
+    "geocodeQuery": "Telegraph Avenue and 25th Street, Oakland, California",
+    "cost": {
+      "free": true,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Page calls it a free monthly street festival"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "social",
+      "adventurous"
+    ],
+    "minutes": 120,
+    "monthsOff": [
+      1,
+      2
+    ],
+    "seasonStart": null,
+    "seasonEnd": null,
+    "exceptions": [
+      "2026-11-06",
+      "2026-12-04"
+    ],
+    "lastConfirmed": "2026-12-10",
+    "confirmPattern": "oakland first fridays",
+    "summary": "Monthly free street festival on Telegraph with food, art vendors and live music.",
+    "note": "Official page says November was canceled for funding reasons and lists the next event as TBD with no 2027 schedule. Oakland Art Murmur says the December 2026 street fair was canceled. Jan and Feb off is from the 2026 pattern given to us, not stated on the page. Check the schedule before going.",
+    "url": "https://oaklandfirstfridays.org",
+    "sourceUrl": "https://oaklandfirstfridays.org",
+    "status": "paused",
+    "lat": 37.83265,
+    "lng": -122.26359
+  },
+  {
+    "id": "oakland-art-murmur-first-friday",
+    "kind": "art-walk",
+    "name": "Oakland Art Murmur First Friday Gallery Walk",
+    "pattern": {
+      "type": "nth-weekday",
+      "nth": 1,
+      "weekday": 5
+    },
+    "startTime": null,
+    "endTime": null,
+    "venue": "Participating galleries (KONO and downtown)",
+    "address": null,
+    "city": "Oakland",
+    "neighborhood": "KONO",
+    "geocodeQuery": "25th Street, Oakland, California",
+    "cost": {
+      "free": null,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "No fee listed for the gallery walk on the page"
+    },
+    "rsvpRequired": false,
+    "setting": "inside",
+    "vibes": [
+      "romantic",
+      "chill"
+    ],
+    "minutes": 120,
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-10",
+    "confirmPattern": "oakland art murmur",
+    "summary": "Monthly first-Friday gallery openings across Oakland, running even when the street fair is canceled.",
+    "note": "Each gallery sets its own hours (for example 5 to 8 PM or 6 to 9 PM in Dec 2026). The page says the gallery walk continued when the Nov and Dec 2026 street fairs were canceled. Check which galleries are open that night.",
+    "url": "https://oaklandartmurmur.org",
+    "sourceUrl": "https://oaklandartmurmur.org",
+    "status": "active",
+    "lat": 37.81407,
+    "lng": -122.26488
+  },
+  {
+    "id": "omca-friday-nights",
+    "kind": "festival",
+    "name": "Friday Nights at OMCA with Off the Grid",
+    "pattern": {
+      "type": "weekly",
+      "weekday": 5
+    },
+    "startTime": "17:00",
+    "endTime": "21:00",
+    "venue": "Oakland Museum of California",
+    "address": "1000 Oak St",
+    "city": "Oakland",
+    "neighborhood": "Lake Merritt",
+    "geocodeQuery": "Oakland Museum of California, 1000 Oak Street, Oakland, California",
+    "cost": {
+      "free": true,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Food truck access and outdoor activities free; galleries need regular admission; garage parking $10 flat"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 120,
+    "monthsOff": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "seasonStart": "04-01",
+    "seasonEnd": "09-25",
+    "exceptions": [],
+    "lastConfirmed": "2026-12-10",
+    "confirmPattern": "friday nights at omca",
+    "summary": "Weekly spring-to-fall block party at the museum with food trucks, DJs and outdoor activities.",
+    "note": "On seasonal break now, resumes April 2027 (per OMCA's page as shown in search results; the OMCA site blocked direct fetching). The 2026 Funcheap listing gives conflicting end dates (Sept 25 in the header, October in the text), so seasonEnd uses the earlier one.",
+    "url": "https://museumca.org/friday-nights/",
+    "sourceUrl": "https://sf.funcheap.com/friday-nights-at-omca-w-off-the-grid-2026-season-kick-off-oakland/",
+    "status": "active",
+    "lat": 37.79861,
+    "lng": -122.2636
+  },
+  {
+    "id": "omca-free-first-sundays",
+    "kind": "free-museum-day",
+    "name": "OMCA Free First Sundays",
+    "pattern": {
+      "type": "nth-weekday",
+      "nth": 1,
+      "weekday": 0
+    },
+    "startTime": "11:00",
+    "endTime": "17:00",
+    "venue": "Oakland Museum of California",
+    "address": "1000 Oak St",
+    "city": "Oakland",
+    "neighborhood": "Lake Merritt",
+    "geocodeQuery": "Oakland Museum of California, 1000 Oak Street, Oakland, California",
+    "cost": {
+      "free": true,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Free general admission to the permanent galleries, suggested $5 donation; Great Hall special exhibitions $6"
+    },
+    "rsvpRequired": false,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "minutes": 120,
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-10",
+    "confirmPattern": "free first sundays omca",
+    "summary": "Free entry to the California art, history and nature galleries on the first Sunday of each month.",
+    "note": "Booking a timed entry online is encouraged. The date can move if the first Sunday falls on a holiday when the museum is closed. The Funcheap listing used here had stale dates and conflicting hours, so confirm on museumca.org (site blocked direct fetching).",
+    "url": "https://museumca.org",
+    "sourceUrl": "https://sf.funcheap.com/oakland-museum-of-californias-free-first-sundays-omca-54/",
+    "status": "active",
+    "lat": 37.79861,
+    "lng": -122.2636
+  },
+  {
+    "id": "bampfa-free-first-thursdays",
+    "kind": "free-museum-day",
+    "name": "BAMPFA Free First Thursdays",
+    "pattern": {
+      "type": "nth-weekday",
+      "nth": 1,
+      "weekday": 4
+    },
+    "startTime": "11:00",
+    "endTime": "19:00",
+    "venue": "Berkeley Art Museum and Pacific Film Archive",
+    "address": "2155 Center St",
+    "city": "Berkeley",
+    "neighborhood": "Downtown Berkeley",
+    "geocodeQuery": "BAMPFA, 2155 Center Street, Berkeley, California",
+    "cost": {
+      "free": true,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Galleries free on first Thursdays; film tickets are separate"
+    },
+    "rsvpRequired": false,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "romantic",
+      "chill"
+    ],
+    "minutes": 90,
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null,
+    "exceptions": [
+      "2026-12-31"
+    ],
+    "lastConfirmed": "2026-12-10",
+    "confirmPattern": "free first thursday bampfa",
+    "summary": "Berkeley's art museum opens its galleries free to everyone on the first Thursday of the month.",
+    "note": "Regular hours Wed to Sun 11 AM to 7 PM. Page says closed Dec 23, 2026 to Jan 3, 2027, and closes at 5 PM on Jan 6 to 17, 2027, so the Jan 7, 2027 free Thursday ends at 5 PM. No Dec 2026 first Thursday remains (Dec 3 passed).",
+    "url": "https://bampfa.org/visit",
+    "sourceUrl": "https://bampfa.org/visit",
+    "status": "active",
+    "lat": 37.87095,
+    "lng": -122.2664
+  },
+  {
+    "id": "legion-of-honor-free-saturdays",
+    "kind": "free-museum-day",
+    "name": "Legion of Honor Free Saturdays (Bay Area residents)",
+    "pattern": {
+      "type": "weekly",
+      "weekday": 6
+    },
+    "startTime": "09:30",
+    "endTime": "17:15",
+    "venue": "Legion of Honor",
+    "address": "100 34th Ave",
+    "city": "San Francisco",
+    "neighborhood": "Lincoln Park",
+    "geocodeQuery": "Legion of Honor, 100 34th Avenue, San Francisco, California",
+    "cost": {
+      "free": true,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Free permanent collection for residents of 9 Bay Area counties with photo ID or postmarked envelope showing home address; special exhibitions are full price"
+    },
+    "rsvpRequired": true,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "romantic",
+      "chill"
+    ],
+    "minutes": 120,
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-10",
+    "confirmPattern": "free saturday legion of honor",
+    "summary": "Free Saturday entry to the permanent galleries for residents of the nine Bay Area counties.",
+    "note": "Timed advance tickets recommended. Listing says the offer could change or end at any time. FAMSF site blocked direct fetching and the Funcheap page covered the Legion of Honor only, so the de Young was not confirmed separately.",
+    "url": "https://www.famsf.org/visit/free-reduced-admission",
+    "sourceUrl": "https://sf.funcheap.com/?p=1623317",
+    "status": "active",
+    "lat": 37.78456,
+    "lng": -122.50096
+  },
+  {
+    "id": "asian-art-museum-free-first-sundays",
+    "kind": "free-museum-day",
+    "name": "Asian Art Museum Free First Sundays",
+    "pattern": {
+      "type": "nth-weekday",
+      "nth": 1,
+      "weekday": 0
+    },
+    "startTime": "10:00",
+    "endTime": "17:00",
+    "venue": "Asian Art Museum",
+    "address": "200 Larkin St",
+    "city": "San Francisco",
+    "neighborhood": "Civic Center",
+    "geocodeQuery": "Asian Art Museum, 200 Larkin Street, San Francisco, California",
+    "cost": {
+      "free": true,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Free general admission; special exhibitions may cost extra"
+    },
+    "rsvpRequired": false,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "romantic",
+      "chill"
+    ],
+    "minutes": 120,
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-10",
+    "confirmPattern": "asian art museum free first sunday",
+    "summary": "Free admission to the Asian Art Museum on the first Sunday of every month.",
+    "note": "Funcheap listing says RSVP and tickets are required but also first come first served; dates can move around holidays. Official asianart.org pages were not reachable, so confirm before going.",
+    "url": "https://asianart.org",
+    "sourceUrl": "https://sf.funcheap.com/?p=219870",
+    "status": "active",
+    "lat": 37.78032,
+    "lng": -122.41599
+  },
+  {
+    "id": "calacademy-nightlife",
+    "kind": "festival",
+    "name": "Cal Academy NightLife",
+    "pattern": {
+      "type": "weekly",
+      "weekday": 4
+    },
+    "startTime": "18:00",
+    "endTime": "22:00",
+    "venue": "California Academy of Sciences",
+    "address": "55 Music Concourse Dr, Golden Gate Park",
+    "city": "San Francisco",
+    "neighborhood": "Golden Gate Park",
+    "geocodeQuery": "California Academy of Sciences, 55 Music Concourse Drive, San Francisco, California",
+    "cost": {
+      "free": false,
+      "minPerPerson": 26,
+      "maxPerPerson": 33,
+      "note": "21+ with physical photo ID; $26 general admission; planetarium $7 extra (NightLife Plus bundles it); EBT $5; max price is $26 plus one $7 planetarium pass"
+    },
+    "rsvpRequired": false,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "adventurous",
+      "romantic"
+    ],
+    "minutes": 150,
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null,
+    "exceptions": [
+      "2026-12-10",
+      "2026-12-17",
+      "2026-12-24",
+      "2026-12-31",
+      "2027-01-07"
+    ],
+    "lastConfirmed": "2026-12-10",
+    "confirmPattern": "nightlife california academy of sciences",
+    "summary": "Adults-only Thursday evenings at the science museum with a bar, music, themed activities and animals.",
+    "note": "On a break Dec 4 to Jan 13; next NightLife is Jan 14, 2027. One Thursday a month usually has no event. Last entry 9 PM; rainforest closes 7:45 PM.",
+    "url": "https://www.calacademy.org/nightlife",
+    "sourceUrl": "https://www.calacademy.org/nightlife",
+    "status": "active",
+    "lat": 37.76982,
+    "lng": -122.4661
+  },
+  {
+    "id": "exploratorium-after-dark",
+    "kind": "talk-lecture",
+    "name": "Exploratorium After Dark",
+    "pattern": {
+      "type": "weekly",
+      "weekday": 4
+    },
+    "startTime": "18:00",
+    "endTime": "22:00",
+    "venue": "Exploratorium",
+    "address": "Pier 15, Embarcadero at Green St",
+    "city": "San Francisco",
+    "neighborhood": "Embarcadero",
+    "geocodeQuery": "Exploratorium, Pier 15, San Francisco, California",
+    "cost": {
+      "free": false,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "18+; ticket price is on the ticket page, not on the schedule page; members free with ID"
+    },
+    "rsvpRequired": false,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "adventurous",
+      "romantic"
+    ],
+    "minutes": 150,
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null,
+    "exceptions": [
+      "2026-12-24"
+    ],
+    "lastConfirmed": "2026-12-10",
+    "confirmPattern": "exploratorium after dark",
+    "summary": "Adults-only Thursday nights at the science museum with a different theme each week.",
+    "note": "Page lists themed nights: Dec 10 Unplug and Play, Dec 17 Solstice, Jan 7 Glow Out, Jan 14 Wondrous Fungus, Jan 21 Making Waves, Jan 28 Unplug and Play, Feb 4 Sexplorations. Museum closes 3 PM Dec 24 with no After Dark, closed Dec 25. Dec 31 not listed, so unconfirmed.",
+    "url": "https://www.exploratorium.edu/visit/calendar/after-dark",
+    "sourceUrl": "https://www.exploratorium.edu/visit/calendar/after-dark",
+    "status": "active",
+    "lat": 37.8009,
+    "lng": -122.39853
+  },
+  {
+    "id": "conservatory-of-flowers-free-first-tuesdays",
+    "kind": "free-museum-day",
+    "name": "Conservatory of Flowers Free First Tuesdays",
+    "pattern": {
+      "type": "nth-weekday",
+      "nth": 1,
+      "weekday": 2
+    },
+    "startTime": "10:00",
+    "endTime": "16:30",
+    "venue": "Conservatory of Flowers",
+    "address": "100 John F Kennedy Dr, Golden Gate Park",
+    "city": "San Francisco",
+    "neighborhood": "Golden Gate Park",
+    "geocodeQuery": "Conservatory of Flowers, 100 John F Kennedy Drive, San Francisco, California",
+    "cost": {
+      "free": true,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Funcheap says free for everyone on first Tuesdays; non-residents normally pay $12"
+    },
+    "rsvpRequired": false,
+    "setting": "inside",
+    "vibes": [
+      "romantic",
+      "cozy",
+      "chill"
+    ],
+    "minutes": 75,
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-10",
+    "confirmPattern": "conservatory of flowers free",
+    "summary": "Free day at the Victorian glasshouse in Golden Gate Park on the first Tuesday of the month.",
+    "note": "Daytime only (last entry 4 PM), closed Wednesdays. Listing mentions an annual maintenance closure Jan 21 to Feb 4 in 2026, so the Feb 2027 first Tuesday may be closed. Listing dates were stale; confirm on the official site.",
+    "url": "https://conservatoryofflowers.org",
+    "sourceUrl": "https://sf.funcheap.com/conservatory-flowers-free-admission-day/",
+    "status": "active",
+    "lat": 37.77261,
+    "lng": -122.46023
+  },
+  {
+    "id": "east-bay-bike-party",
+    "kind": "bike-party",
+    "name": "East Bay Bike Party",
+    "pattern": {
+      "type": "nth-weekday",
+      "nth": 2,
+      "weekday": 5
+    },
+    "startTime": "19:30",
+    "endTime": null,
+    "venue": null,
+    "address": null,
+    "city": "Oakland",
+    "geocodeQuery": "Lake Merritt, Oakland, California",
+    "cost": {
+      "free": true,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Volunteer-run and self-supported; bring lights, a lock and layers"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "active",
+      "social",
+      "adventurous"
+    ],
+    "minutes": 180,
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-10",
+    "confirmPattern": "east bay bike party",
+    "summary": "Monthly themed group night ride through the East Bay, different route every month.",
+    "note": "Latest post on the site is the Sept 11, 2026 ride (meet 7:30 PM, roll out 8:00 PM, Ashby BART to Lake Merritt, about 15 miles). Start and end points change monthly. Organizers say the site lags, check Instagram @eastbaybikeparty for the current ride.",
+    "url": "http://eastbaybikeparty.wordpress.com/",
+    "sourceUrl": "http://eastbaybikeparty.wordpress.com/",
+    "status": "active",
+    "lat": 37.80462,
+    "lng": -122.25625
+  },
+  {
+    "id": "chabot-free-telescope-fridays",
+    "kind": "stargazing",
+    "name": "Chabot Free Telescope Viewing (Friday)",
+    "pattern": {
+      "type": "weekly",
+      "weekday": 5
+    },
+    "startTime": "19:30",
+    "endTime": "22:30",
+    "venue": "Chabot Space and Science Center",
+    "address": "10000 Skyline Blvd",
+    "city": "Oakland",
+    "neighborhood": "Oakland Hills",
+    "geocodeQuery": "Chabot Space and Science Center, 10000 Skyline Boulevard, Oakland, California",
+    "cost": {
+      "free": true,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Free viewing, weather permitting"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "romantic",
+      "chill",
+      "adventurous"
+    ],
+    "minutes": 90,
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-10",
+    "confirmPattern": "free telescope viewing chabot",
+    "summary": "Free Friday night looks through Chabot's historic telescopes, if the sky cooperates.",
+    "note": "Chabot's home page says Fridays and Saturdays 7:30 to 10:30 PM, weather permitting. A telescope status page (eastbayastro.org) says year round and that it closes when it rains or the ground is wet or humidity is high. Check the status page the same evening.",
+    "url": "https://www.chabotspace.org",
+    "sourceUrl": "https://eastbayastro.org/chabot-telescope-status",
+    "status": "active",
+    "lat": 37.81846,
+    "lng": -122.18069
+  },
+  {
+    "id": "chabot-free-telescope-saturdays",
+    "kind": "stargazing",
+    "name": "Chabot Free Telescope Viewing (Saturday)",
+    "pattern": {
+      "type": "weekly",
+      "weekday": 6
+    },
+    "startTime": "19:30",
+    "endTime": "22:30",
+    "venue": "Chabot Space and Science Center",
+    "address": "10000 Skyline Blvd",
+    "city": "Oakland",
+    "neighborhood": "Oakland Hills",
+    "geocodeQuery": "Chabot Space and Science Center, 10000 Skyline Boulevard, Oakland, California",
+    "cost": {
+      "free": true,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Free viewing, weather permitting"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "romantic",
+      "chill",
+      "adventurous"
+    ],
+    "minutes": 90,
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-10",
+    "confirmPattern": "free telescope viewing chabot",
+    "summary": "Free Saturday night looks through Chabot's historic telescopes, if the sky cooperates.",
+    "note": "Same program as the Friday rule. Dress warm, it is on a hilltop. Check the live status page the same evening.",
+    "url": "https://www.chabotspace.org",
+    "sourceUrl": "https://eastbayastro.org/chabot-telescope-status",
+    "status": "active",
+    "lat": 37.81846,
+    "lng": -122.18069
+  },
+  {
+    "id": "grand-lake-farmers-market",
+    "kind": "farmers-market",
+    "name": "Grand Lake Farmers Market",
+    "pattern": {
+      "type": "weekly",
+      "weekday": 6
+    },
+    "startTime": "09:00",
+    "endTime": "14:00",
+    "venue": "Splash Pad Park",
+    "address": null,
+    "city": "Oakland",
+    "neighborhood": "Grand Lake",
+    "geocodeQuery": "Splash Pad Park, Grand Avenue, Oakland, California",
+    "cost": {
+      "free": true,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Free to browse; accepts CalFresh EBT, Market Match, WIC"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 90,
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null,
+    "exceptions": [
+      "2026-12-26"
+    ],
+    "lastConfirmed": "2026-12-10",
+    "confirmPattern": "grand lake farmers market",
+    "summary": "Big Saturday morning farmers market by Lake Merritt, rain or shine.",
+    "note": "Page says closed December 26 (year not stated, treated as 2026). No pets. Page does not explicitly say year-round.",
+    "url": "https://www.agriculturalinstitute.org/grand-lake",
+    "sourceUrl": "https://www.agriculturalinstitute.org/grand-lake",
+    "status": "active",
+    "lat": 37.81057,
+    "lng": -122.24787
+  },
+  {
+    "id": "downtown-berkeley-saturday-farmers-market",
+    "kind": "farmers-market",
+    "name": "Downtown Berkeley Saturday Farmers' Market",
+    "pattern": {
+      "type": "weekly",
+      "weekday": 6
+    },
+    "startTime": "10:00",
+    "endTime": "14:30",
+    "venue": "Center St at Martin Luther King Jr. Way",
+    "address": "Center St & Martin Luther King Jr. Way",
+    "city": "Berkeley",
+    "neighborhood": "Downtown Berkeley",
+    "geocodeQuery": "Civic Center Park, Berkeley, California",
+    "cost": {
+      "free": true,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Free to browse"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 75,
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null,
+    "exceptions": [
+      "2026-12-26",
+      "2027-01-02"
+    ],
+    "lastConfirmed": "2026-12-10",
+    "confirmPattern": "downtown berkeley farmers market",
+    "summary": "Saturday farmers market in the heart of downtown Berkeley, with food stalls and produce.",
+    "note": "Ecology Center page lists closed Saturday Dec 26, 2026.",
+    "url": "https://ecologycenter.org/food-farming/berkeley-farmers-markets/",
+    "sourceUrl": "https://ecologycenter.org/food-farming/berkeley-farmers-markets/",
+    "status": "active",
+    "lat": 37.86943,
+    "lng": -122.27191
+  },
+  {
+    "id": "north-berkeley-thursday-farmers-market",
+    "kind": "farmers-market",
+    "name": "North Berkeley Thursday Farmers' Market",
+    "pattern": {
+      "type": "weekly",
+      "weekday": 4
+    },
+    "startTime": "15:00",
+    "endTime": "19:00",
+    "venue": "Shattuck Ave at Vine St",
+    "address": "Shattuck Ave & Vine St",
+    "city": "Berkeley",
+    "neighborhood": "North Berkeley",
+    "geocodeQuery": "Shattuck Avenue and Vine Street, Berkeley, California",
+    "cost": {
+      "free": true,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Free to browse"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 60,
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null,
+    "exceptions": [
+      "2026-12-24",
+      "2026-12-31"
+    ],
+    "lastConfirmed": "2026-12-10",
+    "confirmPattern": "north berkeley farmers market",
+    "summary": "Thursday afternoon market in Gourmet Ghetto, handy for grabbing dinner ingredients or snacks.",
+    "note": "Ecology Center page lists closed Dec 24 and Dec 31, 2026.",
+    "url": "https://ecologycenter.org/food-farming/berkeley-farmers-markets/",
+    "sourceUrl": "https://ecologycenter.org/food-farming/berkeley-farmers-markets/",
+    "status": "active",
+    "lat": 37.88014,
+    "lng": -122.26917
+  },
+  {
+    "id": "south-berkeley-tuesday-farmers-market",
+    "kind": "farmers-market",
+    "name": "South Berkeley Tuesday Farmers' Market",
+    "pattern": {
+      "type": "weekly",
+      "weekday": 2
+    },
+    "startTime": "14:00",
+    "endTime": "18:30",
+    "venue": "Adeline St at 63rd St",
+    "address": "Adeline St & 63rd St",
+    "city": "Berkeley",
+    "neighborhood": "South Berkeley",
+    "geocodeQuery": "63rd Street, Berkeley, California",
+    "cost": {
+      "free": true,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Free to browse"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 60,
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null,
+    "exceptions": [
+      "2026-12-29"
+    ],
+    "lastConfirmed": "2026-12-10",
+    "confirmPattern": "south berkeley farmers market",
+    "summary": "Tuesday afternoon neighborhood farmers market on Adeline.",
+    "note": "Ecology Center page lists closed Dec 29, 2026.",
+    "url": "https://ecologycenter.org/food-farming/berkeley-farmers-markets/",
+    "sourceUrl": "https://ecologycenter.org/food-farming/berkeley-farmers-markets/",
+    "status": "active",
+    "lat": 37.84752,
+    "lng": -122.27374
+  },
+  {
+    "id": "jack-london-square-farmers-market",
+    "kind": "farmers-market",
+    "name": "Jack London Square Farmers Market",
+    "pattern": {
+      "type": "weekly",
+      "weekday": 0
+    },
+    "startTime": "11:00",
+    "endTime": "16:00",
+    "venue": "Jack London Square",
+    "address": "472 Water St",
+    "city": "Oakland",
+    "neighborhood": "Jack London Square",
+    "geocodeQuery": "472 Water Street, Oakland, California",
+    "cost": {
+      "free": true,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Free to browse"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "social",
+      "chill",
+      "romantic"
+    ],
+    "minutes": 90,
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null,
+    "exceptions": [
+      "2026-12-27"
+    ],
+    "lastConfirmed": "2026-12-10",
+    "confirmPattern": "jack london square farmers market",
+    "summary": "Sunday waterfront farmers market with produce and prepared food.",
+    "note": "Page lists Dec 27 as an excluded date. Page does not say whether it runs year round.",
+    "url": "https://jacklondonoakland.org/do/jack-london-square-farmers-market",
+    "sourceUrl": "https://jacklondonoakland.org/do/jack-london-square-farmers-market",
+    "status": "active",
+    "lat": 37.795,
+    "lng": -122.27768
+  },
+  {
+    "id": "alameda-point-antiques-faire",
+    "kind": "street-fair",
+    "name": "Alameda Point Antiques Faire",
+    "pattern": {
+      "type": "nth-weekday",
+      "nth": 1,
+      "weekday": 0
+    },
+    "startTime": "06:00",
+    "endTime": "15:00",
+    "venue": "Alameda Point",
+    "address": "3900 Main St",
+    "city": "Alameda",
+    "neighborhood": "Alameda Point",
+    "geocodeQuery": "Monarch Street, Alameda, California",
+    "cost": {
+      "free": false,
+      "minPerPerson": 5,
+      "maxPerPerson": 20,
+      "note": "Tiered by arrival time: VIP 6 to 7:30 AM $20, early buy 7:30 to 9 AM $15, 9 AM to 1 PM $10, 1 to 3 PM $5"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "adventurous",
+      "social"
+    ],
+    "minutes": 150,
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-10",
+    "confirmPattern": "alameda point antiques faire",
+    "summary": "Huge monthly antiques and collectibles market on the former naval air station.",
+    "note": "Marked paused: the official page still shows Jan 3, 2026 as the next date, so it could not be confirmed as running in late 2026 or 2027. The page states a first-Sunday-of-every-month pattern; weather can reschedule. Phone 510-522-7500.",
+    "url": "https://www.alamedapointantiquesfaire.com",
+    "sourceUrl": "https://www.alamedapointantiquesfaire.com",
+    "status": "paused",
+    "lat": 37.78484,
+    "lng": -122.30847
+  }
+]

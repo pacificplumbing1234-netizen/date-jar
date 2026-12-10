@@ -1,0 +1,754 @@
+[
+  {
+    "id": "shotgun-players-berkeley",
+    "kinds": [
+      "theater"
+    ],
+    "name": "Shotgun Players (Ashby Stage)",
+    "city": "Berkeley",
+    "neighborhood": "Ashby",
+    "address": "1901 Ashby Avenue",
+    "geocodeQuery": "1901 Ashby Avenue, Berkeley, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "social"
+    ],
+    "minutes": 150,
+    "bestTime": "night",
+    "bookingNeeded": true,
+    "tips": "Ages 25 and under can get $15 tickets; check the page for the current show.",
+    "url": "https://www.shotgunplayers.org",
+    "sourceUrl": "https://www.shotgunplayers.org",
+    "lastVerified": "2026-12-10",
+    "status": "active",
+    "lat": 37.85458,
+    "lng": -122.27092
+  },
+  {
+    "id": "grand-lake-theater-oakland",
+    "kinds": [
+      "theater"
+    ],
+    "name": "Grand Lake Theater",
+    "city": "Oakland",
+    "neighborhood": "Grand Lake",
+    "address": "3200 Grand Avenue",
+    "geocodeQuery": "3200 Grand Avenue, Oakland, California",
+    "costForTwo": [
+      15,
+      28
+    ],
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "romantic"
+    ],
+    "minutes": 150,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "bartFriendly": false,
+    "tips": "Tuesdays are $6 a ticket and matinees before 6pm are $7.50.",
+    "url": "https://www.grandlake.com",
+    "sourceUrl": "https://www.renaissancerialto.com",
+    "lastVerified": "2026-12-10",
+    "status": "active",
+    "lat": 37.81159,
+    "lng": -122.24785
+  },
+  {
+    "id": "paramount-theatre-oakland",
+    "kinds": [
+      "theater",
+      "tourists-at-home"
+    ],
+    "name": "Paramount Theatre",
+    "city": "Oakland",
+    "neighborhood": "Uptown",
+    "address": "2025 Broadway",
+    "geocodeQuery": "2025 Broadway, Oakland, California",
+    "costForTwo": [
+      20,
+      20
+    ],
+    "setting": "inside",
+    "vibes": [
+      "romantic",
+      "adventurous"
+    ],
+    "minutes": 90,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "bartFriendly": true,
+    "tips": "Public tours run select Saturdays at 10am, $10 adults, pay by card at the door.",
+    "url": "https://www.paramountoakland.org",
+    "sourceUrl": "https://www.paramountoakland.org/about/tours",
+    "lastVerified": "2026-12-10",
+    "status": "active",
+    "lat": 37.80987,
+    "lng": -122.26867
+  },
+  {
+    "id": "comedy-oakland-quinns-lighthouse",
+    "kinds": [
+      "comedy-show"
+    ],
+    "name": "Comedy Oakland at Quinn's Lighthouse",
+    "city": "Oakland",
+    "neighborhood": "Jack London Square",
+    "address": "1951 Embarcadero",
+    "geocodeQuery": "1951 Embarcadero, Oakland, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 120,
+    "bestTime": "night",
+    "bookingNeeded": true,
+    "tips": "Shows run Thursday to Saturday, no drink minimum, free street parking.",
+    "url": "https://www.comedyoakland.com",
+    "sourceUrl": "https://www.comedyoakland.com/quinns-lighthouse.html",
+    "lastVerified": "2026-12-10",
+    "status": "active",
+    "lat": 37.78137,
+    "lng": -122.24376
+  },
+  {
+    "id": "pacific-pinball-museum-alameda",
+    "kinds": [
+      "bowling-arcade"
+    ],
+    "name": "Pacific Pinball Museum",
+    "city": "Alameda",
+    "neighborhood": "Webster Street",
+    "address": "1510 Webster St",
+    "geocodeQuery": "1510 Webster Street, Alameda, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "active",
+      "social"
+    ],
+    "minutes": 120,
+    "bestTime": null,
+    "closedDays": [
+      1
+    ],
+    "bookingNeeded": false,
+    "bartFriendly": false,
+    "tips": "Closed Mondays for game repairs; open until 10pm Friday and Saturday.",
+    "url": "https://www.pacificpinball.org",
+    "sourceUrl": "https://www.pacificpinball.org",
+    "lastVerified": "2026-12-10",
+    "status": "active",
+    "lat": 37.77375,
+    "lng": -122.27658
+  },
+  {
+    "id": "uss-hornet-museum-alameda",
+    "kinds": [
+      "tourists-at-home"
+    ],
+    "name": "USS Hornet Sea, Air and Space Museum",
+    "city": "Alameda",
+    "neighborhood": "Alameda Point",
+    "address": "707 W Hornet Ave",
+    "geocodeQuery": "707 W Hornet Ave, Alameda, California",
+    "costForTwo": [
+      50,
+      50
+    ],
+    "setting": "either",
+    "vibes": [
+      "adventurous",
+      "active"
+    ],
+    "minutes": 150,
+    "bestTime": "morning",
+    "closedDays": [
+      2,
+      3,
+      4
+    ],
+    "bookingNeeded": false,
+    "bartFriendly": false,
+    "tips": "Open Friday to Monday 10 to 5, last entry 4pm; closed Dec 24 and 25.",
+    "url": "https://uss-hornet.org",
+    "sourceUrl": "https://uss-hornet.org",
+    "lastVerified": "2026-12-10",
+    "status": "active",
+    "lat": 37.77274,
+    "lng": -122.30288
+  },
+  {
+    "id": "rosie-the-riveter-visitor-center-richmond",
+    "kinds": [
+      "tourists-at-home"
+    ],
+    "name": "Rosie the Riveter WWII Home Front National Historical Park Visitor Center",
+    "city": "Richmond",
+    "neighborhood": "Marina Bay",
+    "address": "1414 Harbour Way South, Suite 3000",
+    "geocodeQuery": "1414 Harbour Way South, Richmond, California",
+    "costForTwo": "free",
+    "setting": "either",
+    "vibes": [
+      "chill",
+      "adventurous"
+    ],
+    "minutes": 90,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "bartFriendly": false,
+    "tips": "Free, open daily 10 to 5; pair it with the nearby Rosie Memorial.",
+    "url": "https://www.nps.gov/rori/index.htm",
+    "sourceUrl": "https://www.nps.gov/rori/planyourvisit/hours.htm",
+    "lastVerified": "2026-12-10",
+    "status": "active",
+    "lat": 37.91083,
+    "lng": -122.35842
+  },
+  {
+    "id": "sather-tower-campanile-berkeley",
+    "kinds": [
+      "tourists-at-home"
+    ],
+    "name": "Sather Tower (the Campanile)",
+    "city": "Berkeley",
+    "neighborhood": "UC Berkeley campus",
+    "address": null,
+    "geocodeQuery": "Sather Tower, Berkeley, California",
+    "costForTwo": [
+      12,
+      12
+    ],
+    "setting": "outside",
+    "vibes": [
+      "romantic",
+      "adventurous"
+    ],
+    "minutes": 45,
+    "bestTime": "sunset",
+    "bookingNeeded": false,
+    "bartFriendly": true,
+    "tips": "Closed Dec 19 to Jan 3; may close with little notice, card payment only.",
+    "url": "https://visit.berkeley.edu/campanile",
+    "sourceUrl": "https://visit.berkeley.edu/campanile",
+    "lastVerified": "2026-12-10",
+    "status": "active",
+    "lat": 37.87206,
+    "lng": -122.25783
+  },
+  {
+    "id": "bampfa-berkeley",
+    "kinds": [
+      "tourists-at-home",
+      "theater"
+    ],
+    "name": "BAMPFA (Berkeley Art Museum and Pacific Film Archive)",
+    "city": "Berkeley",
+    "neighborhood": "Downtown Berkeley",
+    "address": "2155 Center Street",
+    "geocodeQuery": "2155 Center Street, Berkeley, California",
+    "costForTwo": [
+      36,
+      36
+    ],
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "romantic"
+    ],
+    "minutes": 120,
+    "bestTime": null,
+    "closedDays": [
+      1,
+      2
+    ],
+    "bookingNeeded": false,
+    "bartFriendly": true,
+    "tips": "Galleries free first Thursday of the month; Kopi Bar cafe is on site.",
+    "url": "https://bampfa.org/visit",
+    "sourceUrl": "https://bampfa.org/visit",
+    "lastVerified": "2026-12-10",
+    "status": "active",
+    "lat": 37.87095,
+    "lng": -122.2664
+  },
+  {
+    "id": "lawrence-hall-of-science-berkeley",
+    "kinds": [
+      "tourists-at-home"
+    ],
+    "name": "Lawrence Hall of Science",
+    "city": "Berkeley",
+    "neighborhood": "Berkeley Hills",
+    "address": "1 Centennial Drive",
+    "geocodeQuery": "1 Centennial Drive, Berkeley, California",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "adventurous",
+      "chill"
+    ],
+    "minutes": 90,
+    "bestTime": "sunset",
+    "closedDays": [
+      1,
+      2
+    ],
+    "bookingNeeded": false,
+    "bartFriendly": false,
+    "tips": "Open Wednesday to Sunday 10 to 5; the hilltop view is the draw.",
+    "url": "https://www.lawrencehallofscience.org/visit/",
+    "sourceUrl": "https://www.lawrencehallofscience.org/visit/",
+    "lastVerified": "2026-12-10",
+    "status": "active",
+    "lat": 37.87949,
+    "lng": -122.24697
+  },
+  {
+    "id": "oakland-ice-center",
+    "kinds": [
+      "roller-skating"
+    ],
+    "name": "Oakland Ice Center",
+    "city": "Oakland",
+    "neighborhood": "Downtown",
+    "address": "519 18th Street",
+    "geocodeQuery": "519 18th Street, Oakland, California",
+    "costForTwo": [
+      44,
+      44
+    ],
+    "setting": "inside",
+    "vibes": [
+      "active",
+      "romantic"
+    ],
+    "minutes": 120,
+    "bestTime": null,
+    "bookingNeeded": true,
+    "bartFriendly": true,
+    "tips": "Open daily; reserve a public skate spot online, skate rental included in the $22 price.",
+    "url": "https://oaklandice.com/public-skate/ticketing-pricing",
+    "sourceUrl": "https://oaklandice.com/public-skate/ticketing-pricing",
+    "lastVerified": "2026-12-10",
+    "status": "active",
+    "lat": 37.80747,
+    "lng": -122.27142
+  },
+  {
+    "id": "camron-stanford-house-oakland",
+    "kinds": [
+      "tourists-at-home"
+    ],
+    "name": "Camron-Stanford House",
+    "city": "Oakland",
+    "neighborhood": "Lake Merritt",
+    "address": "1418 Lakeside Drive",
+    "geocodeQuery": "1418 Lakeside Drive, Oakland, California",
+    "costForTwo": [
+      10,
+      10
+    ],
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "romantic"
+    ],
+    "minutes": 60,
+    "bestTime": "morning",
+    "bookingNeeded": true,
+    "bartFriendly": false,
+    "tips": "Open by appointment for now; email first to book a self-guided visit.",
+    "url": "https://www.cshouse.org/visit-1",
+    "sourceUrl": "https://www.cshouse.org/visit-1",
+    "lastVerified": "2026-12-10",
+    "status": "active",
+    "lat": 37.80145,
+    "lng": -122.2622
+  },
+  {
+    "id": "redwood-valley-railway-tilden",
+    "kinds": [
+      "steam-train-carousel"
+    ],
+    "name": "Redwood Valley Railway (Tilden Steam Train)",
+    "city": "Berkeley",
+    "neighborhood": "Tilden Regional Park",
+    "address": null,
+    "geocodeQuery": "Redwood Valley Railway, California",
+    "costForTwo": null,
+    "setting": "outside",
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "minutes": 60,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "bartFriendly": false,
+    "tips": "Weekend hours listed as 11 to 6; weather and holidays can change it, call first.",
+    "url": "https://www.redwoodvalleyrailway.com",
+    "sourceUrl": "https://www.redwoodvalleyrailway.com",
+    "lastVerified": "2026-12-10",
+    "status": "active",
+    "lat": 37.88023,
+    "lng": -122.22715
+  },
+  {
+    "id": "tilden-park-merry-go-round",
+    "kinds": [
+      "steam-train-carousel"
+    ],
+    "name": "Tilden Park Merry-Go-Round",
+    "city": "Berkeley",
+    "neighborhood": "Tilden Regional Park",
+    "address": "Central Park Drive and Lake Anza Road",
+    "geocodeQuery": "Tilden Park Merry-Go-Round, Berkeley, California",
+    "costForTwo": [
+      8,
+      16
+    ],
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "minutes": 45,
+    "bestTime": null,
+    "bookingNeeded": false,
+    "bartFriendly": false,
+    "tips": "$4 a ride or $24 for seven; winter hours are in a PDF, call ahead.",
+    "url": "https://www.ebparks.org/parks/venues/merry-go-round",
+    "sourceUrl": "https://www.ebparks.org/parks/venues/merry-go-round",
+    "lastVerified": "2026-12-10",
+    "status": "active",
+    "lat": 37.90063,
+    "lng": -122.25602
+  },
+  {
+    "id": "golden-gate-live-steamers-tilden",
+    "kinds": [
+      "steam-train-carousel"
+    ],
+    "name": "Golden Gate Live Steamers",
+    "city": "Berkeley",
+    "neighborhood": "Tilden Regional Park",
+    "address": null,
+    "geocodeQuery": "Golden Gate Live Steamers, California",
+    "costForTwo": "free",
+    "setting": "outside",
+    "vibes": [
+      "chill",
+      "cozy"
+    ],
+    "minutes": 60,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "bartFriendly": false,
+    "tips": "Free rides Sundays noon to 3, weather permitting; reach it via the Redwood Valley Railway.",
+    "url": "https://www.ggls.org",
+    "sourceUrl": "https://www.ggls.org",
+    "lastVerified": "2026-12-10",
+    "status": "active",
+    "lat": 37.88078,
+    "lng": -122.22289
+  },
+  {
+    "id": "childrens-fairyland-adult-nights-oakland",
+    "kinds": [
+      "steam-train-carousel"
+    ],
+    "name": "Children's Fairyland (adult nights)",
+    "city": "Oakland",
+    "neighborhood": "Lake Merritt",
+    "address": "699 Bellevue Avenue",
+    "geocodeQuery": "699 Bellevue Avenue, Oakland, California",
+    "costForTwo": null,
+    "setting": "outside",
+    "vibes": [
+      "social",
+      "romantic"
+    ],
+    "minutes": 180,
+    "bestTime": "night",
+    "bookingNeeded": true,
+    "bartFriendly": false,
+    "tips": "Adults-only 21+ nights exist; the Dec 11 one is the last of the year.",
+    "url": "https://fairyland.org",
+    "sourceUrl": "https://fairyland.org",
+    "lastVerified": "2026-12-10",
+    "status": "active",
+    "lat": 37.80882,
+    "lng": -122.26025
+  },
+  {
+    "id": "lake-merritt-dance-center-oakland",
+    "kinds": [
+      "dance"
+    ],
+    "name": "Lake Merritt Dance Center",
+    "city": "Oakland",
+    "neighborhood": "Lake Merritt",
+    "address": "200 Grand Ave",
+    "geocodeQuery": "200 Grand Ave, Oakland, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "active"
+    ],
+    "minutes": 150,
+    "bestTime": "night",
+    "closedDays": [
+      2,
+      5
+    ],
+    "bookingNeeded": false,
+    "bartFriendly": false,
+    "tips": "Weekly Lindy Hop Thursdays, West Coast Swing Mondays, salsa and contra on first Saturdays.",
+    "url": "https://www.lakemerrittdance.org/",
+    "sourceUrl": "https://www.lakemerrittdance.org/",
+    "lastVerified": "2026-12-10",
+    "status": "active",
+    "lat": 37.81141,
+    "lng": -122.2613
+  },
+  {
+    "id": "ashkenaz-music-dance-cafe-berkeley",
+    "kinds": [
+      "dance"
+    ],
+    "name": "Ashkenaz Music and Dance Cafe",
+    "city": "Berkeley",
+    "neighborhood": "San Pablo Ave",
+    "address": "1317 San Pablo Ave",
+    "geocodeQuery": "1317 San Pablo Ave, Berkeley, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "active"
+    ],
+    "minutes": 150,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "bartFriendly": false,
+    "tips": "Dance classes and world music; check the class schedule and event calendar first.",
+    "url": "https://www.ashkenaz.com",
+    "sourceUrl": "https://www.ashkenaz.com",
+    "lastVerified": "2026-12-10",
+    "status": "active",
+    "lat": 37.88014,
+    "lng": -122.29535
+  },
+  {
+    "id": "berkeley-ironworks",
+    "kinds": [
+      "climbing-gym"
+    ],
+    "name": "Berkeley Ironworks (Touchstone)",
+    "city": "Berkeley",
+    "address": null,
+    "geocodeQuery": "Berkeley Ironworks, Berkeley, California",
+    "costForTwo": [
+      60,
+      70
+    ],
+    "setting": "inside",
+    "vibes": [
+      "active",
+      "adventurous"
+    ],
+    "minutes": 120,
+    "bestTime": null,
+    "bookingNeeded": false,
+    "tips": "Day pass $30 before 3pm weekdays, $35 after; check gear rental separately.",
+    "url": "https://touchstoneclimbing.com/locations/",
+    "sourceUrl": "https://touchstoneclimbing.com/locations/",
+    "lastVerified": "2026-12-10",
+    "status": "active",
+    "lat": 37.85077,
+    "lng": -122.2925
+  },
+  {
+    "id": "mission-cliffs-sf",
+    "kinds": [
+      "climbing-gym"
+    ],
+    "name": "Mission Cliffs (Touchstone)",
+    "city": "San Francisco",
+    "neighborhood": "Mission",
+    "address": null,
+    "geocodeQuery": "Mission Cliffs, San Francisco, California",
+    "costForTwo": [
+      60,
+      70
+    ],
+    "setting": "inside",
+    "vibes": [
+      "active",
+      "adventurous"
+    ],
+    "minutes": 120,
+    "bestTime": null,
+    "bookingNeeded": false,
+    "tips": "Day pass $30 early bird weekdays before 3pm, $35 later.",
+    "url": "https://touchstoneclimbing.com/mission-cliffs",
+    "sourceUrl": "https://touchstoneclimbing.com/mission-cliffs",
+    "lastVerified": "2026-12-10",
+    "status": "active",
+    "lat": 37.76067,
+    "lng": -122.41241
+  },
+  {
+    "id": "high-scores-arcade-alameda",
+    "kinds": [
+      "bowling-arcade"
+    ],
+    "name": "High Scores Arcade",
+    "city": "Alameda",
+    "neighborhood": "Park Street",
+    "address": "1414 Park St",
+    "geocodeQuery": "1414 Park St, Alameda, California",
+    "costForTwo": [
+      20,
+      44
+    ],
+    "setting": "inside",
+    "vibes": [
+      "active",
+      "social"
+    ],
+    "minutes": 120,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "bartFriendly": false,
+    "tips": "Wristband $10 an hour or $22 all day; every guest on the floor needs one.",
+    "url": "https://www.highscoresarcade.com/visit.html",
+    "sourceUrl": "https://www.highscoresarcade.com/visit.html",
+    "lastVerified": "2026-12-10",
+    "status": "active",
+    "lat": 37.76452,
+    "lng": -122.24225
+  },
+  {
+    "id": "lucky-strike-alameda",
+    "kinds": [
+      "bowling-arcade"
+    ],
+    "name": "Lucky Strike Alameda",
+    "city": "Alameda",
+    "neighborhood": "Park Street",
+    "address": "300 Park St",
+    "geocodeQuery": "300 Park St, Alameda, California",
+    "costForTwo": [
+      46,
+      58
+    ],
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "active"
+    ],
+    "minutes": 120,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "bartFriendly": false,
+    "tips": "Night Strike unlimited bowling with shoes is $24.99 each; half-price arcade Wednesdays.",
+    "url": "https://www.luckystrikeent.com/en/location/lucky-strike-alameda",
+    "sourceUrl": "https://www.luckystrikeent.com/en/location/lucky-strike-alameda",
+    "lastVerified": "2026-12-10",
+    "status": "active",
+    "lat": 37.75451,
+    "lng": -122.24957
+  },
+  {
+    "id": "cafe-van-kleef-oakland",
+    "kinds": [
+      "live-music-free"
+    ],
+    "name": "Cafe Van Kleef",
+    "city": "Oakland",
+    "neighborhood": "Uptown",
+    "address": "1621 Telegraph Ave",
+    "geocodeQuery": "1621 Telegraph Ave, Oakland, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 120,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "bartFriendly": true,
+    "tips": "Site states no cover charge for any shows; check socials for the lineup.",
+    "url": "https://www.cafevankleef.com",
+    "sourceUrl": "https://www.cafevankleef.com",
+    "lastVerified": "2026-12-10",
+    "status": "active",
+    "lat": 37.80656,
+    "lng": -122.27066
+  },
+  {
+    "id": "tommy-ts-comedy-pleasanton",
+    "kinds": [
+      "comedy-show"
+    ],
+    "name": "Tommy T's Comedy Club",
+    "city": "Pleasanton",
+    "address": "5104 Hopyard Rd",
+    "geocodeQuery": "5104 Hopyard Rd, Pleasanton, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 120,
+    "bestTime": "night",
+    "bookingNeeded": true,
+    "bartFriendly": false,
+    "tips": "Buy only on its own site; bring photo ID and the purchase card.",
+    "url": "https://www.tommyts.com",
+    "sourceUrl": "https://www.tommyts.com",
+    "lastVerified": "2026-12-10",
+    "status": "active",
+    "lat": 37.69615,
+    "lng": -121.90336
+  },
+  {
+    "id": "jack-london-square-oakland",
+    "kinds": [
+      "tourists-at-home"
+    ],
+    "name": "Jack London Square",
+    "city": "Oakland",
+    "neighborhood": "Waterfront",
+    "address": null,
+    "geocodeQuery": "Jack London Square, Oakland, California",
+    "costForTwo": "free",
+    "setting": "outside",
+    "vibes": [
+      "chill",
+      "romantic"
+    ],
+    "minutes": 120,
+    "bestTime": "sunset",
+    "bookingNeeded": false,
+    "bartFriendly": false,
+    "tips": "Waterfront stroll; Lightship Relief museum and kayak rentals are on the directory.",
+    "url": "https://www.jacklondonsquare.com",
+    "sourceUrl": "https://www.jacklondonsquare.com",
+    "lastVerified": "2026-12-10",
+    "status": "active",
+    "lat": 37.79579,
+    "lng": -122.27469
+  }
+]

@@ -1,0 +1,108 @@
+/**
+ * npm run feeds:check
+ * Fetches every source, records health in data/feeds-health.json, prints a table.
+ * A feed is marked disabled when it fails twice in a row or has nothing newer
+ * than 14 days. The pipeline skips disabled feeds; a later passing check
+ * re-enables them automatically.
+ */
+import pLimit from "p-limit";
+import { fetchText } from "./fetch";
+import { parseFeed } from "./normalize";
+import { SOURCES, type Source } from "./sources";
+import {
+  FEEDS_HEALTH_FILE,
+  loadFeedsHealth,
+  writeJson,
+  type FeedHealth,
+  type FeedsHealthFile,
+} from "./store";
+
+const STALE_DAYS = 14;
+
+async function checkOne(source: Source, previous?: FeedHealth): Promise<FeedHealth> {
+  const base: FeedHealth = {
+    id: source.id,
+    name: source.name,
+    url: source.url,
+    ok: false,
+    status: 0,
+    itemCount: 0,
+    newestItem: null,
+    itemsPerDay7d: 0,
+    consecutiveFailures: previous?.consecutiveFailures ?? 0,
+    disabled: false,
+  };
+
+  const res = await fetchText(source.url);
+  base.status = res.status;
+  if (!res.ok) {
+    base.error = res.error;
+  } else {
+    try {
+      const items = await parseFeed(res.text, source);
+      base.itemCount = items.length;
+      const dated = items.filter((i) => i.publishedAt).map((i) => new Date(i.publishedAt!).getTime());
+      if (dated.length) {
+        base.newestItem = new Date(Math.max(...dated)).toISOString();
+        const weekAgo = Date.now() - 7 * 86_400_000;
+        base.itemsPerDay7d = Math.round((dated.filter((t) => t >= weekAgo).length / 7) * 10) / 10;
+      }
+      base.ok = items.length > 0;
+      if (!base.ok) base.error = "parsed, but no items";
+    } catch (err) {
+      base.error = `parse error: ${(err as Error).message.slice(0, 80)}`;
+    }
+  }
+
+  base.consecutiveFailures = base.ok ? 0 : base.consecutiveFailures + 1;
+  const stale =
+    base.ok &&
+    base.newestItem !== null &&
+    Date.now() - new Date(base.newestItem).getTime() > STALE_DAYS * 86_400_000;
+
+  if (base.consecutiveFailures >= 2) {
+    base.disabled = true;
+    base.disabledReason = "failed twice in a row";
+  } else if (stale) {
+    base.disabled = true;
+    base.disabledReason = `nothing newer than ${STALE_DAYS} days`;
+  }
+  return base;
+}
+
+async function main() {
+  const previous = loadFeedsHealth();
+  const prevById = new Map((previous?.feeds ?? []).map((f) => [f.id, f]));
+  const limit = pLimit(8);
+  const feeds = await Promise.all(
+    // Sources switched off in sources.ts are not contacted at all.
+    SOURCES.filter((s) => s.enabled).map((s) => limit(() => checkOne(s, prevById.get(s.id)))),
+  );
+
+  const file: FeedsHealthFile = { checkedAt: new Date().toISOString(), feeds };
+  writeJson(FEEDS_HEALTH_FILE, file);
+
+  console.table(
+    feeds.map((f) => ({
+      source: f.id,
+      http: f.status || "-",
+      ok: f.ok ? "yes" : "NO",
+      items: f.itemCount,
+      newest: f.newestItem ? f.newestItem.slice(0, 10) : "-",
+      "per day (7d)": f.itemsPerDay7d,
+      state: f.disabled
+          ? `disabled: ${f.disabledReason}`
+          : f.ok
+            ? "live"
+            : `failing (${f.consecutiveFailures}x): ${f.error ?? ""}`,
+    })),
+  );
+  const live = feeds.filter((f) => f.ok && !f.disabled).length;
+  const off = SOURCES.length - feeds.length;
+  console.log(`${live} of ${feeds.length} feeds live (${off} switched off in sources.ts). Wrote data/feeds-health.json`);
+}
+
+main().catch((err) => {
+  console.error(err);
+  process.exit(1);
+});

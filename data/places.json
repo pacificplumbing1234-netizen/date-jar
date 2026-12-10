@@ -1,0 +1,771 @@
+[
+  {
+    "id": "oakland",
+    "name": "Oakland",
+    "aliases": [
+      "oakland"
+    ],
+    "lat": 37.80446,
+    "lng": -122.27136
+  },
+  {
+    "id": "downtown-oakland",
+    "name": "Downtown Oakland",
+    "aliases": [
+      "downtown oakland"
+    ],
+    "lat": 37.80363,
+    "lng": -122.27152
+  },
+  {
+    "id": "uptown-oakland",
+    "name": "Uptown, Oakland",
+    "aliases": [
+      "uptown oakland",
+      "uptown"
+    ],
+    "lat": 37.80928,
+    "lng": -122.26995
+  },
+  {
+    "id": "old-oakland",
+    "name": "Old Oakland",
+    "aliases": [
+      "old oakland"
+    ],
+    "lat": 37.80132,
+    "lng": -122.27469
+  },
+  {
+    "id": "oakland-chinatown",
+    "name": "Chinatown, Oakland",
+    "aliases": [
+      "oakland chinatown",
+      "oakland's chinatown"
+    ],
+    "lat": 37.79993,
+    "lng": -122.27024
+  },
+  {
+    "id": "jack-london-square",
+    "name": "Jack London Square",
+    "aliases": [
+      "jack london"
+    ],
+    "lat": 37.79579,
+    "lng": -122.27469
+  },
+  {
+    "id": "lake-merritt",
+    "name": "Lake Merritt",
+    "aliases": [
+      "lake merritt",
+      "lakeside park"
+    ],
+    "lat": 37.80462,
+    "lng": -122.25625
+  },
+  {
+    "id": "grand-lake",
+    "name": "Grand Lake, Oakland",
+    "aliases": [
+      "grand lake",
+      "lakeshore"
+    ],
+    "lat": 37.8116,
+    "lng": -122.24734
+  },
+  {
+    "id": "temescal",
+    "name": "Temescal, Oakland",
+    "aliases": [
+      "temescal"
+    ],
+    "lat": 37.83599,
+    "lng": -122.2626
+  },
+  {
+    "id": "rockridge",
+    "name": "Rockridge, Oakland",
+    "aliases": [
+      "rockridge"
+    ],
+    "lat": 37.84476,
+    "lng": -122.25126
+  },
+  {
+    "id": "piedmont-avenue",
+    "name": "Piedmont Avenue, Oakland",
+    "aliases": [
+      "piedmont ave"
+    ],
+    "lat": 37.8277,
+    "lng": -122.251
+  },
+  {
+    "id": "fruitvale",
+    "name": "Fruitvale, Oakland",
+    "aliases": [
+      "fruitvale"
+    ],
+    "lat": 37.77485,
+    "lng": -122.2241
+  },
+  {
+    "id": "dimond",
+    "name": "Dimond, Oakland",
+    "aliases": [
+      "dimond"
+    ],
+    "lat": 37.79978,
+    "lng": -122.21458
+  },
+  {
+    "id": "laurel",
+    "name": "Laurel, Oakland",
+    "aliases": [
+      "laurel district"
+    ],
+    "lat": 37.79122,
+    "lng": -122.19718
+  },
+  {
+    "id": "montclair",
+    "name": "Montclair, Oakland",
+    "aliases": [
+      "montclair"
+    ],
+    "lat": 37.82677,
+    "lng": -122.20967
+  },
+  {
+    "id": "west-oakland",
+    "name": "West Oakland",
+    "aliases": [
+      "west oakland"
+    ],
+    "lat": 37.80489,
+    "lng": -122.29518
+  },
+  {
+    "id": "east-oakland",
+    "name": "East Oakland",
+    "aliases": [
+      "east oakland"
+    ],
+    "lat": 37.77467,
+    "lng": -122.21181
+  },
+  {
+    "id": "berkeley",
+    "name": "Berkeley",
+    "aliases": [
+      "berkeley"
+    ],
+    "lat": 37.87084,
+    "lng": -122.27286
+  },
+  {
+    "id": "downtown-berkeley",
+    "name": "Downtown Berkeley",
+    "aliases": [
+      "downtown berkeley"
+    ],
+    "lat": 37.8701,
+    "lng": -122.26814
+  },
+  {
+    "id": "north-berkeley",
+    "name": "North Berkeley",
+    "aliases": [
+      "north berkeley",
+      "gourmet ghetto"
+    ],
+    "lat": 37.87397,
+    "lng": -122.28344
+  },
+  {
+    "id": "south-berkeley",
+    "name": "South Berkeley",
+    "aliases": [
+      "south berkeley"
+    ],
+    "lat": 37.85773,
+    "lng": -122.27282
+  },
+  {
+    "id": "west-berkeley",
+    "name": "West Berkeley",
+    "aliases": [
+      "west berkeley"
+    ],
+    "lat": 37.86895,
+    "lng": -122.29683
+  },
+  {
+    "id": "fourth-street-berkeley",
+    "name": "Fourth Street, Berkeley",
+    "aliases": [
+      "fourth street",
+      "4th street berkeley"
+    ],
+    "lat": 37.86467,
+    "lng": -122.29895
+  },
+  {
+    "id": "elmwood",
+    "name": "Elmwood, Berkeley",
+    "aliases": [
+      "elmwood"
+    ],
+    "lat": 37.85778,
+    "lng": -122.25387
+  },
+  {
+    "id": "telegraph-berkeley",
+    "name": "Telegraph Avenue, Berkeley",
+    "aliases": [
+      "telegraph ave"
+    ],
+    "lat": 37.8614,
+    "lng": -122.25897
+  },
+  {
+    "id": "uc-berkeley",
+    "name": "UC Berkeley",
+    "aliases": [
+      "uc berkeley",
+      "cal campus"
+    ],
+    "lat": 37.87206,
+    "lng": -122.25783
+  },
+  {
+    "id": "berkeley-marina",
+    "name": "Berkeley Marina",
+    "aliases": [
+      "berkeley marina"
+    ],
+    "lat": 37.86787,
+    "lng": -122.31305
+  },
+  {
+    "id": "solano-avenue",
+    "name": "Solano Avenue",
+    "aliases": [
+      "solano ave"
+    ],
+    "lat": 37.89025,
+    "lng": -122.29915
+  },
+  {
+    "id": "emeryville",
+    "name": "Emeryville",
+    "aliases": [
+      "emeryville"
+    ],
+    "lat": 37.83141,
+    "lng": -122.28653
+  },
+  {
+    "id": "alameda",
+    "name": "Alameda",
+    "aliases": [
+      "alameda"
+    ],
+    "lat": 37.76646,
+    "lng": -122.2435
+  },
+  {
+    "id": "albany",
+    "name": "Albany",
+    "aliases": [
+      "albany"
+    ],
+    "lat": 37.88716,
+    "lng": -122.29835
+  },
+  {
+    "id": "el-cerrito",
+    "name": "El Cerrito",
+    "aliases": [
+      "el cerrito"
+    ],
+    "lat": 37.91541,
+    "lng": -122.30141
+  },
+  {
+    "id": "richmond",
+    "name": "Richmond",
+    "aliases": [
+      "richmond, ca",
+      "(richmond)"
+    ],
+    "lat": 37.93576,
+    "lng": -122.34775
+  },
+  {
+    "id": "point-richmond",
+    "name": "Point Richmond",
+    "aliases": [
+      "point richmond"
+    ],
+    "lat": 37.92629,
+    "lng": -122.38572
+  },
+  {
+    "id": "piedmont",
+    "name": "Piedmont",
+    "aliases": [
+      "(piedmont)"
+    ],
+    "lat": 37.82437,
+    "lng": -122.23163
+  },
+  {
+    "id": "san-leandro",
+    "name": "San Leandro",
+    "aliases": [
+      "san leandro"
+    ],
+    "lat": 37.72493,
+    "lng": -122.15608
+  },
+  {
+    "id": "hayward",
+    "name": "Hayward",
+    "aliases": [
+      "hayward"
+    ],
+    "lat": 37.66882,
+    "lng": -122.0808
+  },
+  {
+    "id": "castro-valley",
+    "name": "Castro Valley",
+    "aliases": [
+      "castro valley"
+    ],
+    "lat": 37.71361,
+    "lng": -122.07157
+  },
+  {
+    "id": "orinda",
+    "name": "Orinda",
+    "aliases": [
+      "orinda"
+    ],
+    "lat": 37.87715,
+    "lng": -122.17969
+  },
+  {
+    "id": "lafayette",
+    "name": "Lafayette",
+    "aliases": [
+      "lafayette"
+    ],
+    "lat": 37.88576,
+    "lng": -122.11802
+  },
+  {
+    "id": "walnut-creek",
+    "name": "Walnut Creek",
+    "aliases": [
+      "walnut creek"
+    ],
+    "lat": 37.90207,
+    "lng": -122.06187
+  },
+  {
+    "id": "concord",
+    "name": "Concord",
+    "aliases": [
+      "concord"
+    ],
+    "lat": 37.97685,
+    "lng": -122.03356
+  },
+  {
+    "id": "pleasanton",
+    "name": "Pleasanton",
+    "aliases": [
+      "pleasanton"
+    ],
+    "lat": 37.66243,
+    "lng": -121.87468
+  },
+  {
+    "id": "livermore",
+    "name": "Livermore",
+    "aliases": [
+      "livermore"
+    ],
+    "lat": 37.68206,
+    "lng": -121.76805
+  },
+  {
+    "id": "fremont",
+    "name": "Fremont",
+    "aliases": [
+      "fremont"
+    ],
+    "lat": 37.54827,
+    "lng": -121.98857
+  },
+  {
+    "id": "martinez",
+    "name": "Martinez",
+    "aliases": [
+      "martinez"
+    ],
+    "lat": 38.01389,
+    "lng": -122.13387
+  },
+  {
+    "id": "vallejo",
+    "name": "Vallejo",
+    "aliases": [
+      "vallejo"
+    ],
+    "lat": 38.10409,
+    "lng": -122.25664
+  },
+  {
+    "id": "san-francisco",
+    "name": "San Francisco",
+    "aliases": [
+      "san francisco",
+      "(sf)"
+    ],
+    "lat": 37.78794,
+    "lng": -122.40752
+  },
+  {
+    "id": "sf-union-square",
+    "name": "Union Square, SF",
+    "aliases": [
+      "union square",
+      "downtown san francisco",
+      "downtown sf"
+    ],
+    "lat": 37.78794,
+    "lng": -122.40752
+  },
+  {
+    "id": "sf-soma",
+    "name": "SoMa, SF",
+    "aliases": [
+      "soma",
+      "south of market",
+      "yerba buena"
+    ],
+    "lat": 37.78089,
+    "lng": -122.40095
+  },
+  {
+    "id": "sf-mission",
+    "name": "Mission District, SF",
+    "aliases": [
+      "mission district",
+      "the mission"
+    ],
+    "lat": 37.76786,
+    "lng": -122.4006
+  },
+  {
+    "id": "sf-castro",
+    "name": "Castro, SF",
+    "aliases": [
+      "castro"
+    ],
+    "lat": 37.76086,
+    "lng": -122.43496
+  },
+  {
+    "id": "sf-haight",
+    "name": "Haight-Ashbury, SF",
+    "aliases": [
+      "haight"
+    ],
+    "lat": 37.77003,
+    "lng": -122.44698
+  },
+  {
+    "id": "sf-golden-gate-park",
+    "name": "Golden Gate Park",
+    "aliases": [
+      "golden gate park"
+    ],
+    "lat": 37.76937,
+    "lng": -122.48218
+  },
+  {
+    "id": "sf-richmond-district",
+    "name": "Richmond District, SF",
+    "aliases": [
+      "richmond district",
+      "inner richmond",
+      "outer richmond"
+    ],
+    "lat": 37.78064,
+    "lng": -122.4726
+  },
+  {
+    "id": "sf-sunset",
+    "name": "Sunset District, SF",
+    "aliases": [
+      "sunset district",
+      "inner sunset",
+      "outer sunset"
+    ],
+    "lat": 37.75354,
+    "lng": -122.49525
+  },
+  {
+    "id": "sf-north-beach",
+    "name": "North Beach, SF",
+    "aliases": [
+      "north beach"
+    ],
+    "lat": 37.80117,
+    "lng": -122.409
+  },
+  {
+    "id": "sf-chinatown",
+    "name": "Chinatown, SF",
+    "aliases": [
+      "sf chinatown",
+      "san francisco chinatown"
+    ],
+    "lat": 37.7943,
+    "lng": -122.40638
+  },
+  {
+    "id": "sf-fishermans-wharf",
+    "name": "Fisherman's Wharf, SF",
+    "aliases": [
+      "fisherman's wharf",
+      "pier 39"
+    ],
+    "lat": 37.80813,
+    "lng": -122.41659
+  },
+  {
+    "id": "sf-embarcadero",
+    "name": "Embarcadero, SF",
+    "aliases": [
+      "embarcadero",
+      "ferry building"
+    ],
+    "lat": 37.79555,
+    "lng": -122.39347
+  },
+  {
+    "id": "sf-marina",
+    "name": "Marina District, SF",
+    "aliases": [
+      "marina district",
+      "fort mason"
+    ],
+    "lat": 37.80298,
+    "lng": -122.43747
+  },
+  {
+    "id": "sf-presidio",
+    "name": "Presidio, SF",
+    "aliases": [
+      "presidio"
+    ],
+    "lat": 37.79879,
+    "lng": -122.46458
+  },
+  {
+    "id": "sf-hayes-valley",
+    "name": "Hayes Valley, SF",
+    "aliases": [
+      "hayes valley"
+    ],
+    "lat": 37.77669,
+    "lng": -122.42294
+  },
+  {
+    "id": "sf-civic-center",
+    "name": "Civic Center, SF",
+    "aliases": [
+      "civic center"
+    ],
+    "lat": 37.77959,
+    "lng": -122.41679
+  },
+  {
+    "id": "sf-dogpatch",
+    "name": "Dogpatch, SF",
+    "aliases": [
+      "dogpatch"
+    ],
+    "lat": 37.7607,
+    "lng": -122.3892
+  },
+  {
+    "id": "sf-potrero-hill",
+    "name": "Potrero Hill, SF",
+    "aliases": [
+      "potrero hill"
+    ],
+    "lat": 37.75658,
+    "lng": -122.39914
+  },
+  {
+    "id": "sf-japantown",
+    "name": "Japantown, SF",
+    "aliases": [
+      "japantown"
+    ],
+    "lat": 37.78558,
+    "lng": -122.42981
+  },
+  {
+    "id": "sf-nob-hill",
+    "name": "Nob Hill, SF",
+    "aliases": [
+      "nob hill"
+    ],
+    "lat": 37.79448,
+    "lng": -122.41559
+  },
+  {
+    "id": "sf-bayview",
+    "name": "Bayview, SF",
+    "aliases": [
+      "bayview"
+    ],
+    "lat": 37.71529,
+    "lng": -122.39348
+  },
+  {
+    "id": "treasure-island",
+    "name": "Treasure Island",
+    "aliases": [
+      "treasure island"
+    ],
+    "lat": 37.82381,
+    "lng": -122.37041
+  },
+  {
+    "id": "sausalito",
+    "name": "Sausalito",
+    "aliases": [
+      "sausalito"
+    ],
+    "lat": 37.85903,
+    "lng": -122.48547
+  },
+  {
+    "id": "mill-valley",
+    "name": "Mill Valley",
+    "aliases": [
+      "mill valley"
+    ],
+    "lat": 37.90604,
+    "lng": -122.54498
+  },
+  {
+    "id": "san-rafael",
+    "name": "San Rafael",
+    "aliases": [
+      "san rafael"
+    ],
+    "lat": 37.97478,
+    "lng": -122.53167
+  },
+  {
+    "id": "tiburon",
+    "name": "Tiburon",
+    "aliases": [
+      "tiburon"
+    ],
+    "lat": 37.87753,
+    "lng": -122.46081
+  },
+  {
+    "id": "daly-city",
+    "name": "Daly City",
+    "aliases": [
+      "daly city"
+    ],
+    "lat": 37.69048,
+    "lng": -122.47267
+  },
+  {
+    "id": "south-san-francisco",
+    "name": "South San Francisco",
+    "aliases": [
+      "south san francisco"
+    ],
+    "lat": 37.65354,
+    "lng": -122.41687
+  },
+  {
+    "id": "pacifica",
+    "name": "Pacifica",
+    "aliases": [
+      "pacifica"
+    ],
+    "lat": 37.59804,
+    "lng": -122.49952
+  },
+  {
+    "id": "san-mateo",
+    "name": "San Mateo",
+    "aliases": [
+      "san mateo"
+    ],
+    "lat": 37.4969,
+    "lng": -122.33306
+  },
+  {
+    "id": "redwood-city",
+    "name": "Redwood City",
+    "aliases": [
+      "redwood city"
+    ],
+    "lat": 37.48632,
+    "lng": -122.23252
+  },
+  {
+    "id": "palo-alto",
+    "name": "Palo Alto",
+    "aliases": [
+      "palo alto"
+    ],
+    "lat": 37.44433,
+    "lng": -122.15985
+  },
+  {
+    "id": "mountain-view",
+    "name": "Mountain View",
+    "aliases": [
+      "mountain view"
+    ],
+    "lat": 37.38939,
+    "lng": -122.08321
+  },
+  {
+    "id": "half-moon-bay",
+    "name": "Half Moon Bay",
+    "aliases": [
+      "half moon bay"
+    ],
+    "lat": 37.46355,
+    "lng": -122.42859
+  },
+  {
+    "id": "san-jose",
+    "name": "San Jose",
+    "aliases": [
+      "san jose"
+    ],
+    "lat": 37.33617,
+    "lng": -121.89059
+  }
+]

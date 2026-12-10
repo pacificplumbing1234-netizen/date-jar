@@ -1,0 +1,76 @@
+// Distance and drive-time estimates (PLAN.md section 8). Straight-line distance
+// and a rule of thumb: every number shown from here is labeled "about".
+import type { Region } from "../schema";
+
+export interface Point {
+  lat: number;
+  lng: number;
+}
+
+/**
+ * Stand-in start point until a home point is set on the phone: Frank H. Ogawa
+ * Plaza in downtown Oakland, a public square. Never the real home (section 10).
+ */
+export const PLACEHOLDER_START: Point = { lat: 37.8053, lng: -122.2725 };
+
+export function kmBetween(a: Point, b: Point): number {
+  const rad = Math.PI / 180;
+  const dLat = (b.lat - a.lat) * rad;
+  const dLng = (b.lng - a.lng) * rad;
+  const h =
+    Math.sin(dLat / 2) ** 2 +
+    Math.cos(a.lat * rad) * Math.cos(b.lat * rad) * Math.sin(dLng / 2) ** 2;
+  return 6371 * 2 * Math.asin(Math.min(1, Math.sqrt(h)));
+}
+
+/** Which side of the water a point is on. Rough boxes, good enough for tolls. */
+export function regionOf(p: Point): Region {
+  // San Francisco proper (Treasure Island included).
+  if (p.lat >= 37.7 && p.lat < 37.84 && p.lng <= -122.355) return "sf";
+  // Marin: north of the Golden Gate and west of the Richmond shoreline.
+  if (p.lat >= 37.82 && p.lng <= -122.44) return "marin";
+  // Peninsula: south of the city, west of a line down the middle of the bay.
+  if (p.lat < 37.7 && p.lng < -122.3 + (37.7 - p.lat) * 0.75) return "peninsula";
+  return "eastbay";
+}
+
+export interface Drive {
+  km: number;
+  /** about this many minutes by car */
+  minutes: number;
+  crossesBay: boolean;
+  from: Region;
+  to: Region;
+}
+
+const BRIDGE_MINUTES = 15;
+
+export function estimateDrive(from: Point, to: Point): Drive {
+  const km = kmBetween(from, to);
+  const a = regionOf(from);
+  const b = regionOf(to);
+  const crossesBay = (a === "eastbay") !== (b === "eastbay");
+  const minutes = Math.round(km * 1.6 + 5 + (crossesBay ? BRIDGE_MINUTES : 0));
+  return { km, minutes, crossesBay, from: a, to: b };
+}
+
+export const DISTANCE_BANDS = ["close", "easy", "adventure"] as const;
+export type DistanceBand = (typeof DISTANCE_BANDS)[number];
+
+/** Upper limit in drive minutes for each band. */
+export const BAND_MINUTES: Record<DistanceBand, number> = { close: 15, easy: 30, adventure: 60 };
+
+/** Estimates are rough, so a place two minutes over the line still counts. */
+export function withinBand(minutes: number, band: DistanceBand): boolean {
+  return minutes <= BAND_MINUTES[band] + 2;
+}
+
+export function widerBand(band: DistanceBand): DistanceBand | null {
+  const i = DISTANCE_BANDS.indexOf(band);
+  return i < DISTANCE_BANDS.length - 1 ? DISTANCE_BANDS[i + 1] : null;
+}
+
+/** Open-Meteo gets the start point rounded to 2 decimals, about 1 km (section 10). */
+export function roundForWeather(p: Point): Point {
+  return { lat: Math.round(p.lat * 100) / 100, lng: Math.round(p.lng * 100) / 100 };
+}

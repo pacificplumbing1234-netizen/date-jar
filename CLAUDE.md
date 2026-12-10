@@ -1,0 +1,54 @@
+# Date Jar
+
+A date night picker for two. Phone-first web app: set when, how long, how far, inside or outside, vibe and budget (or nothing), tap **Surprise us**, get one real local idea that fits the weather. Full spec and milestones: [PLAN.md](PLAN.md). Read it before changing behavior. Built on the skeleton of Good News Daily (`pacificplumbing1234-netizen/good-news-daily`).
+
+@AGENTS.md
+
+## Commands
+
+- `npm run dev` : run the site locally
+- `npm test` : picker tests against the real catalog (fixed dates, placeholder start point)
+- `npm run validate` : every data file against its schema, plus house rules. CI runs it on every push.
+- `npm run geocode` : fill missing coordinates from OpenStreetMap (one request a second, cached in `data/geocache.json`). Run after adding spots or rules.
+- `npm run collect` : fetch the event feeds into `data/inbox/` (no model calls)
+- `npm run pipeline` : turn the inbox into `data/events.json` (needs `ANTHROPIC_API_KEY`; without it, listings wait in the inbox). `-- --dry` writes nothing.
+- `npm run feeds:check` : test every source, write `data/feeds-health.json`
+- `npm run typecheck`, `npm run lint`, `npm run build`
+
+Local keys go in `.env.local` (git-ignored). In GitHub they are Actions secrets.
+
+## How it fits together
+
+- `data/` is the catalog and is public: `kinds.json` (45 kinds of date), `spots/*.json` (evergreen places), `recurring.json` and `annual.json` (hand-made rules), `events.json` (dated events from feeds), `places.json` (zone centroids), `venues.json`, `hidden.json`.
+- `lib/schema.ts` is the single source of truth for the data shapes. Types are inferred from the zod schemas.
+- `lib/picker/` is the engine and runs on the phone: `candidates.ts` (hard filters: day, time, closed, never, done recently), `pick.ts` (chosen filters, loosening order, Surprise us, Show me 3), `score.ts` (the score and the reason line), `weather.ts` (Open-Meteo), `geo.ts` (distance, drive time, bridge), `links.ts` (Maps link, calendar file).
+- `components/` is the UI. `App.tsx` shows a plain first frame, then `Picker.tsx` takes over in the browser because it reads the phone's saved state.
+- `lib/storage.ts` keeps settings, home point, planned and past dates and the never list in localStorage until Supabase (milestone 6).
+- `pipeline/` runs in GitHub Actions: `collect.yml` every 2 hours, `daily.yml` about 4am Pacific. Vercel redeploys on push; commits that only touch `data/inbox/` skip the build (`vercel.json` + `scripts/skip-build.mjs`).
+- To hide something: add its id or URL to `data/hidden.json` and commit.
+
+## House rules
+
+- **Never write the home address, home coordinates, names, history, ratings or photos into any file in this repo**: not data, tests, fixtures, logs, commit messages or docs. Tests and local runs use `PLACEHOLDER_START` in `lib/picker/geo.ts` (a public square in downtown Oakland). The repo is public.
+- Never use em dashes or en dashes in UI copy, prompts, generated text, data or docs. Use commas, periods, or parentheses. `npm run validate` checks the data files.
+- Facts from the source only. Never invent hours, prices, addresses or dates. Missing means null, and the card says to check the listing. Every spot needs a URL that was actually opened.
+- A past event is a ruined night: anything without a parseable date is dropped, past items are pruned, every card links to its listing.
+- Official RSS or Atom feeds only. Respect robots.txt. Never scrape, never work around a block. One User-Agent, set in `lib/site.ts`.
+- Never geocode events on a schedule (Nominatim policy). Events get a zone from `places.json`.
+- UI work follows the Emil Kowalski skills (`emil-design-eng`, `apple-design`, `mobile-native`, `review-animations`, `pick-ui-library`). Install with `npx skills@latest add emilkowalski/skills`. Drawer is Base UI Drawer and toasts are Sonner, per `pick-ui-library`.
+- Blake works from his phone. Keep messages to him short.
+
+## Decisions made on day 1 (2026-12-10)
+
+- Defaults taken from PLAN.md section 15: name "Date Jar", public repo, one reroll each, $60 usual budget, Easy distance, San Francisco included with toll ($8.50, $9 from Jan 1, 2027) and parking ($20) in the estimate.
+- **Kind draw weight.** PLAN.md section 8 says a kind's odds are the sum of its candidates' scores, which works out the same as drawing a single idea by score and lets a kind with many spots crowd out the rest (the opposite of section 3's intent). `drawSurprise` sums only a kind's three best scores.
+- **Rules are expanded on the phone**, not in the pipeline: `recurringOccursOn` and `annualRunsOn` in `candidates.ts`. The pipeline only records `confirmedDates` when a listing matches a rule's `confirmPattern`. Unconfirmed recurring dates say "check before you go". Annual rules are offered only while `nextDates` (from the official page) is on.
+- **No start time on the listing** (most Funcheap feed items, some rules): the idea is offered in the part of the day that kind usually happens and flagged "check the listing for times". Only an end time the listing gave is ever shown.
+- **Unknown price**: the card says "Usually about $X to $Y, check the listing" using the kind's typical cost. Budget filtering uses the same figure.
+- **Budget test**: the middle of the estimate must fit the budget. "Free" means the low end is zero (a picnic can be free).
+- Farmers markets and Chabot's telescope nights are recurring rules, not spots, because they have exact days and hours.
+- Oakland First Fridays is `paused`: its official page says the next event is TBD after two cancellations.
+- Daylight: outdoor kinds with no evening tag need their visit time plus 30 minutes of daylight left. Sunset spots need arrival 30 minutes before sunset. "Tonight" starts an hour before sunset in winter.
+- History, ratings and the never list work now, on one phone (localStorage). Both phones share them at milestone 6. The match boost (+0.8) waits for Swipe together (milestone 7).
+- Seed research used web fetches that many venue sites refused (403, 429), so some kinds are thin. `npm run validate` prints which kinds have no spot yet.
+- `mobile-native` was not installed on this machine when the UI was built (the other Emil skills were). Install the full set before the next UI pass.

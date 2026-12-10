@@ -1,0 +1,159 @@
+import type { Group, Kind, Region, Setting, TimeOfDay, Vibe } from "../schema";
+import type { DistanceBand, Point } from "./geo";
+import type { Forecast } from "./weather";
+
+// ---- what the two of us choose ---------------------------------------------
+
+export type When = "tonight" | "tomorrow" | "weekend" | "date";
+export type TimeOfDayChoice = "auto" | "morning" | "afternoon" | "evening";
+export type TimeAvailable = "any" | "2h" | "half" | "full";
+export type SettingChoice = "either" | "inside" | "outside";
+export type BudgetChoice = "usual" | "free" | "40" | "100" | "splurge";
+export type StartFrom = "home" | "here";
+
+export interface Filters {
+  when: When;
+  /** only when `when` is "date" */
+  date?: string;
+  timeOfDay: TimeOfDayChoice;
+  timeAvailable: TimeAvailable;
+  distance: DistanceBand;
+  setting: SettingChoice;
+  vibe: Vibe | "any";
+  budget: BudgetChoice;
+  startFrom: StartFrom;
+}
+
+// ---- what the phone remembers (localStorage on day 1, Supabase later) -------
+
+export interface Settings {
+  /** Home point, kept on this phone only. null until it is set. */
+  home: Point | null;
+  names: [string, string];
+  /** usual budget for two, USD */
+  budget: number;
+  distance: DistanceBand;
+  /** Bay Bridge toll, USD */
+  toll: number;
+  /** typical San Francisco parking, USD */
+  parking: number;
+  includeSf: boolean;
+}
+
+export type Rating = "again" | "good" | "nope";
+
+export interface DateEntry {
+  id: string;
+  /** day the date is for, YYYY-MM-DD */
+  date: string;
+  createdAt: string;
+  refType: Candidate["type"];
+  refId: string;
+  kindId: string;
+  group: Group;
+  title: string;
+  where: string | null;
+  /** minutes after midnight, when known */
+  startMin: number | null;
+  url: string | null;
+  mapsUrl: string | null;
+  status: "planned" | "done";
+  rating?: Rating;
+}
+
+// ---- the picker's working set ----------------------------------------------
+
+export interface DayWindow {
+  ymd: string;
+  startMin: number;
+  endMin: number;
+  /** true when the window is a whole day rather than one part of it */
+  allDay: boolean;
+}
+
+export interface CostBreakdown {
+  /** null when the listing did not say: shown as "check the listing" */
+  activity: [number, number] | null;
+  /** what the estimate falls back to when activity is unknown */
+  assumed: [number, number];
+  food: [number, number] | null;
+  toll: number;
+  parking: number;
+  total: [number, number];
+}
+
+export interface Candidate {
+  /** unique per idea and day */
+  id: string;
+  type: "spot" | "event" | "recurring" | "annual" | "template";
+  /** id of the spot, event, rule or (for templates) kind: history and "never" use it */
+  refId: string;
+  kind: Kind;
+  title: string;
+  /** null for home dates */
+  place: {
+    label: string;
+    city: string | null;
+    point: Point | null;
+    approximate: boolean;
+    region: Region | null;
+  } | null;
+  /** search text for the Maps link */
+  mapsQuery: string | null;
+  date: string;
+  /** when it starts and ends, minutes after midnight; null when open-ended */
+  startMin: number | null;
+  endMin: number | null;
+  /** a start worth putting in the calendar */
+  suggestedStart: number;
+  /** part of the day it is suggested for, when it has no clock time of its own */
+  part: TimeOfDay | null;
+  timeNote: string | null;
+  minutes: number;
+  setting: Setting;
+  vibes: Vibe[];
+  driveMin: number | null;
+  crossesBay: boolean;
+  cost: CostBreakdown;
+  costNote: string | null;
+  url: string | null;
+  summary: string | null;
+  tips: string | null;
+  note: string | null;
+  flags: {
+    /** recurring or annual rule that no listing has confirmed for this date */
+    unconfirmed: boolean;
+    booking: boolean;
+    bart: boolean;
+    timeUnknown: boolean;
+  };
+  /** inputs to the score */
+  fresh: { justAdded: boolean; openedDaysAgo: number | null };
+  timely: { lastChance: boolean; lastChanceLabel: string | null; inSeason: boolean };
+}
+
+export interface Scored extends Candidate {
+  score: number;
+  reason: string;
+}
+
+export interface Env {
+  now: Date;
+  start: Point;
+  forecast: Forecast | null;
+  history: DateEntry[];
+  /** spot, event, rule ids or "kind:<id>" that either of us marked never */
+  nevers: string[];
+  settings: Settings;
+  rng: () => number;
+}
+
+export interface PickResult {
+  candidates: Scored[];
+  /** what had to loosen to find enough ("Nothing within about 15 min, showing up to 30.") */
+  notes: string[];
+  warnings: string[];
+  /** the filters after any loosening */
+  filters: Filters;
+  windows: DayWindow[];
+}

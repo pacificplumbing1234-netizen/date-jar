@@ -1,0 +1,1184 @@
+[
+  {
+    "id": "tilden-nimitz-way-inspiration-point",
+    "kinds": [
+      "hike-short",
+      "sunset-spot",
+      "sunrise-spot"
+    ],
+    "name": "Nimitz Way and Inspiration Point (Tilden)",
+    "city": "Berkeley",
+    "address": "Inspiration Point staging area, Wildcat Canyon Road",
+    "geocodeQuery": "Nimitz Way, Contra Costa County, California",
+    "costForTwo": "free",
+    "setting": "outside",
+    "vibes": [
+      "romantic",
+      "chill",
+      "active"
+    ],
+    "minutes": 90,
+    "bestTime": "sunset",
+    "bookingNeeded": false,
+    "bartFriendly": false,
+    "tips": "Paved and flat, so easy for two. Bring a jacket, the ridge gets windy.",
+    "url": "https://www.ebparks.org/parks/tilden",
+    "sourceUrl": "https://www.ebparks.org/parks/tilden",
+    "lastVerified": "2026-12-10",
+    "status": "active",
+    "lat": 37.92706,
+    "lng": -122.26325
+  },
+  {
+    "id": "tilden-regional-park",
+    "kinds": [
+      "picnic",
+      "hike-short"
+    ],
+    "name": "Tilden Regional Park",
+    "city": "Berkeley",
+    "address": "Wildcat Canyon Road and Grizzly Peak Boulevard entrances",
+    "geocodeQuery": "Tilden Regional Park, Berkeley, California",
+    "costForTwo": "free",
+    "setting": "outside",
+    "vibes": [
+      "chill",
+      "active",
+      "cozy"
+    ],
+    "minutes": 150,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "bartFriendly": false,
+    "tips": "Lake Anza swimming is closed for the season, but picnic areas and trails stay open.",
+    "url": "https://www.ebparks.org/parks/tilden",
+    "sourceUrl": "https://www.ebparks.org/parks/tilden",
+    "lastVerified": "2026-12-10",
+    "status": "active",
+    "lat": 37.89585,
+    "lng": -122.24454
+  },
+  {
+    "id": "regional-parks-botanic-garden",
+    "kinds": [
+      "botanical-garden"
+    ],
+    "name": "Regional Parks Botanic Garden (Tilden)",
+    "city": "Berkeley",
+    "address": "1550 Wildcat Canyon Rd",
+    "geocodeQuery": "Regional Parks Botanic Garden, California",
+    "costForTwo": "free",
+    "setting": "outside",
+    "vibes": [
+      "chill",
+      "romantic"
+    ],
+    "minutes": 75,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "bartFriendly": false,
+    "tips": "South Park Drive is closed until April, so use the Wildcat Canyon Road entrance.",
+    "url": "https://ebparks.org/parks/tilden-botanic-garden",
+    "sourceUrl": "https://ebparks.org/parks/tilden-botanic-garden",
+    "lastVerified": "2026-12-10",
+    "status": "active",
+    "lat": 37.89364,
+    "lng": -122.24332
+  },
+  {
+    "id": "uc-botanical-garden",
+    "kinds": [
+      "botanical-garden"
+    ],
+    "name": "UC Botanical Garden at Berkeley",
+    "city": "Berkeley",
+    "neighborhood": "Strawberry Canyon",
+    "address": "200 Centennial Dr",
+    "geocodeQuery": "UC Botanical Garden, Centennial Drive, Berkeley, California",
+    "costForTwo": null,
+    "setting": "outside",
+    "vibes": [
+      "romantic",
+      "chill"
+    ],
+    "minutes": 90,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "bartFriendly": false,
+    "tips": "Open daily 10am to 5pm today. Check the site for ticket prices before you go.",
+    "url": "https://botanicalgarden.berkeley.edu/",
+    "sourceUrl": "https://botanicalgarden.berkeley.edu/",
+    "lastVerified": "2026-12-10",
+    "status": "active",
+    "lat": 37.87567,
+    "lng": -122.23924
+  },
+  {
+    "id": "huckleberry-botanic-regional-preserve",
+    "kinds": [
+      "hike-short"
+    ],
+    "name": "Huckleberry Botanic Regional Preserve",
+    "city": "Oakland",
+    "address": "7087 Skyline Blvd",
+    "geocodeQuery": "Huckleberry Botanic Regional Preserve, Oakland, California",
+    "costForTwo": "free",
+    "setting": "outside",
+    "vibes": [
+      "chill",
+      "romantic"
+    ],
+    "minutes": 60,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "bartFriendly": false,
+    "tips": "A 1.7 mile nature loop. No bikes, and the upper trail is the easier one.",
+    "url": "https://www.ebparks.org/parks/huckleberry",
+    "sourceUrl": "https://www.ebparks.org/parks/huckleberry",
+    "lastVerified": "2026-12-10",
+    "status": "active",
+    "lat": 37.84237,
+    "lng": -122.18996
+  },
+  {
+    "id": "sibley-volcanic-regional-preserve",
+    "kinds": [
+      "hike-short"
+    ],
+    "name": "Sibley Volcanic Regional Preserve",
+    "city": "Oakland",
+    "address": "6800 Skyline Blvd",
+    "geocodeQuery": "Sibley Volcanic Regional Preserve, Oakland, California",
+    "costForTwo": "free",
+    "setting": "outside",
+    "vibes": [
+      "active",
+      "adventurous"
+    ],
+    "minutes": 90,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "bartFriendly": false,
+    "tips": "Winter hours are 7am to 6pm, so start early. Round Top is the high point.",
+    "url": "https://www.ebparks.org/parks/sibley",
+    "sourceUrl": "https://www.ebparks.org/parks/sibley",
+    "lastVerified": "2026-12-10",
+    "status": "active",
+    "lat": 37.85328,
+    "lng": -122.19967
+  },
+  {
+    "id": "redwood-regional-park",
+    "kinds": [
+      "hike-big",
+      "picnic"
+    ],
+    "name": "Redwood Regional Park",
+    "city": "Oakland",
+    "address": "7867 Redwood Rd",
+    "geocodeQuery": "Redwood Regional Park, Oakland, California",
+    "costForTwo": [
+      0,
+      5
+    ],
+    "setting": "outside",
+    "vibes": [
+      "active",
+      "chill",
+      "adventurous"
+    ],
+    "minutes": 180,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "bartFriendly": false,
+    "tips": "Parking fee is cash only and just on weekends from April to October.",
+    "url": "https://www.ebparks.org/parks/redwood",
+    "sourceUrl": "https://www.ebparks.org/parks/redwood",
+    "lastVerified": "2026-12-10",
+    "status": "active",
+    "lat": 37.80334,
+    "lng": -122.17649
+  },
+  {
+    "id": "joaquin-miller-park",
+    "kinds": [
+      "hike-short",
+      "picnic"
+    ],
+    "name": "Joaquin Miller Park",
+    "city": "Oakland",
+    "address": "3300 Joaquin Miller Rd",
+    "geocodeQuery": "Joaquin Miller Park, Oakland, California",
+    "costForTwo": null,
+    "setting": "outside",
+    "vibes": [
+      "chill",
+      "active",
+      "romantic"
+    ],
+    "minutes": 90,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "bartFriendly": false,
+    "tips": "Rustic redwood and oak trails. Grab the trail map PDF from the city page first.",
+    "url": "https://www.oaklandca.gov/Community/Parks-Facilities/Parks/Joaquin-Miller-Park",
+    "sourceUrl": "https://www.oaklandca.gov/Community/Parks-Facilities/Parks/Joaquin-Miller-Park",
+    "lastVerified": "2026-12-10",
+    "status": "active",
+    "lat": 37.81327,
+    "lng": -122.18612
+  },
+  {
+    "id": "lake-temescal",
+    "kinds": [
+      "hike-short",
+      "picnic"
+    ],
+    "name": "Lake Temescal Regional Recreation Area",
+    "city": "Oakland",
+    "neighborhood": "Temescal",
+    "address": "6500 Broadway",
+    "geocodeQuery": "Temescal Regional Recreation Area, Oakland, California",
+    "costForTwo": [
+      0,
+      5
+    ],
+    "setting": "outside",
+    "vibes": [
+      "chill",
+      "cozy"
+    ],
+    "minutes": 75,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "bartFriendly": false,
+    "tips": "Swim beach is closed until April. Stay on the trail, poison oak is common.",
+    "url": "https://www.ebparks.org/parks/temescal",
+    "sourceUrl": "https://www.ebparks.org/parks/temescal",
+    "lastVerified": "2026-12-10",
+    "status": "active",
+    "lat": 37.84528,
+    "lng": -122.22956
+  },
+  {
+    "id": "crown-memorial-state-beach",
+    "kinds": [
+      "shoreline-walk",
+      "picnic",
+      "bike-ride"
+    ],
+    "name": "Robert W. Crown Memorial State Beach",
+    "city": "Alameda",
+    "address": "Eighth Street and Otis Drive",
+    "geocodeQuery": "Crown Memorial State Beach, Alameda, California",
+    "costForTwo": [
+      5,
+      5
+    ],
+    "setting": "outside",
+    "vibes": [
+      "chill",
+      "romantic",
+      "social"
+    ],
+    "minutes": 90,
+    "bestTime": "sunset",
+    "bookingNeeded": false,
+    "bartFriendly": false,
+    "tips": "Parking kiosk takes cards only. No dogs on the beach.",
+    "url": "https://www.ebparks.org/parks/crown-beach",
+    "sourceUrl": "https://www.ebparks.org/parks/crown-beach",
+    "lastVerified": "2026-12-10",
+    "status": "active",
+    "lat": 37.76104,
+    "lng": -122.26932
+  },
+  {
+    "id": "point-isabel-regional-shoreline",
+    "kinds": [
+      "shoreline-walk",
+      "sunset-spot",
+      "sunrise-spot"
+    ],
+    "name": "Point Isabel Regional Shoreline",
+    "city": "Richmond",
+    "address": "2701 Isabel St",
+    "geocodeQuery": "Point Isabel Regional Shoreline, Richmond, California",
+    "costForTwo": "free",
+    "setting": "outside",
+    "vibes": [
+      "chill",
+      "romantic"
+    ],
+    "minutes": 75,
+    "bestTime": "sunset",
+    "bookingNeeded": false,
+    "bartFriendly": false,
+    "tips": "Lots of off-leash dogs here. Fall and winter are best for birds.",
+    "url": "https://www.ebparks.org/parks/point-isabel",
+    "sourceUrl": "https://www.ebparks.org/parks/point-isabel",
+    "lastVerified": "2026-12-10",
+    "status": "active",
+    "lat": 37.90073,
+    "lng": -122.32469
+  },
+  {
+    "id": "point-pinole-regional-shoreline",
+    "kinds": [
+      "shoreline-walk",
+      "picnic",
+      "hike-short"
+    ],
+    "name": "Point Pinole Regional Shoreline",
+    "city": "Richmond",
+    "address": "5551 Giant Hwy",
+    "geocodeQuery": "Point Pinole Regional Shoreline, Richmond, California",
+    "costForTwo": [
+      0,
+      5
+    ],
+    "setting": "outside",
+    "vibes": [
+      "chill",
+      "active",
+      "romantic"
+    ],
+    "minutes": 120,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "bartFriendly": false,
+    "tips": "Winter gate closes at 4pm. Bay Trail east of Atlas Bridge is closed.",
+    "url": "https://www.ebparks.org/parks/point-pinole",
+    "sourceUrl": "https://www.ebparks.org/parks/point-pinole",
+    "lastVerified": "2026-12-10",
+    "status": "active",
+    "lat": 37.99575,
+    "lng": -122.35904
+  },
+  {
+    "id": "briones-regional-park",
+    "kinds": [
+      "hike-big"
+    ],
+    "name": "Briones Regional Park",
+    "city": "Lafayette",
+    "address": "Bear Creek Staging Area, 1611 Bear Creek Rd",
+    "geocodeQuery": "Briones Regional Park, Lafayette, California",
+    "costForTwo": [
+      0,
+      5
+    ],
+    "setting": "outside",
+    "vibes": [
+      "active",
+      "adventurous"
+    ],
+    "minutes": 210,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "bartFriendly": false,
+    "tips": "Cash only for parking. Watch for grazing cattle on the trails.",
+    "url": "https://www.ebparks.org/parks/briones",
+    "sourceUrl": "https://www.ebparks.org/parks/briones",
+    "lastVerified": "2026-12-10",
+    "status": "active",
+    "lat": 37.93367,
+    "lng": -122.14345
+  },
+  {
+    "id": "anthony-chabot-regional-park",
+    "kinds": [
+      "hike-big"
+    ],
+    "name": "Anthony Chabot Regional Park",
+    "city": "Castro Valley",
+    "address": "9999 Redwood Rd",
+    "geocodeQuery": "Anthony Chabot Regional Park, Castro Valley, California",
+    "costForTwo": null,
+    "setting": "outside",
+    "vibes": [
+      "active",
+      "adventurous"
+    ],
+    "minutes": 180,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "bartFriendly": false,
+    "tips": "About 70 miles of trails. Willowview and part of Redtail Trail are closed right now.",
+    "url": "https://www.ebparks.org/parks/anthony-chabot",
+    "sourceUrl": "https://www.ebparks.org/parks/anthony-chabot",
+    "lastVerified": "2026-12-10",
+    "status": "active",
+    "lat": 37.73452,
+    "lng": -122.10181
+  },
+  {
+    "id": "mount-diablo-summit",
+    "kinds": [
+      "hike-big",
+      "sunset-spot"
+    ],
+    "name": "Mount Diablo State Park (Summit)",
+    "city": "Clayton",
+    "address": "South Gate Road entrance, 2675 Mt. Diablo Scenic Blvd",
+    "geocodeQuery": "Mount Diablo State Park, Clayton, California",
+    "costForTwo": [
+      6,
+      10
+    ],
+    "setting": "outside",
+    "vibes": [
+      "adventurous",
+      "romantic",
+      "active"
+    ],
+    "minutes": 180,
+    "bestTime": "sunset",
+    "bookingNeeded": false,
+    "bartFriendly": false,
+    "tips": "Gates close at sunset, so enter early and check the closing time.",
+    "url": "https://www.parks.ca.gov/?page_id=517",
+    "sourceUrl": "https://nightsky.jpl.nasa.gov/events/mdas/120705/",
+    "lastVerified": "2026-12-10",
+    "status": "active",
+    "lat": 37.87213,
+    "lng": -121.94142
+  },
+  {
+    "id": "mount-tamalpais-state-park",
+    "kinds": [
+      "hike-big",
+      "sunset-spot"
+    ],
+    "name": "Mount Tamalpais State Park",
+    "city": "Mill Valley",
+    "address": "3801 Panoramic Hwy",
+    "geocodeQuery": "Mount Tamalpais State Park, Mill Valley, California",
+    "costForTwo": null,
+    "setting": "outside",
+    "vibes": [
+      "adventurous",
+      "active",
+      "romantic"
+    ],
+    "minutes": 210,
+    "bestTime": "sunset",
+    "bookingNeeded": false,
+    "bartFriendly": false,
+    "tips": "Parking charges apply at East Peak, Pantoll and Bootjack. Open 7am to sunset.",
+    "url": "https://www.parks.ca.gov/?page_id=471",
+    "sourceUrl": "https://www.parks.ca.gov/?page_id=471",
+    "lastVerified": "2026-12-10",
+    "status": "active",
+    "lat": 37.90374,
+    "lng": -122.60374
+  },
+  {
+    "id": "lands-end-san-francisco",
+    "kinds": [
+      "hike-short",
+      "sunset-spot",
+      "shoreline-walk"
+    ],
+    "name": "Lands End",
+    "city": "San Francisco",
+    "neighborhood": "Outer Richmond",
+    "address": null,
+    "geocodeQuery": "Lands End Lookout, San Francisco, California",
+    "costForTwo": null,
+    "setting": "outside",
+    "vibes": [
+      "romantic",
+      "active",
+      "chill"
+    ],
+    "minutes": 90,
+    "bestTime": "sunset",
+    "bookingNeeded": false,
+    "bartFriendly": false,
+    "tips": "Ruins of Sutro Baths are nearby. It is windy and foggy, so layer up.",
+    "url": "https://www.nps.gov/goga/planyourvisit/landsend.htm",
+    "sourceUrl": "https://www.nps.gov/goga/planyourvisit/landsend.htm",
+    "lastVerified": "2026-12-10",
+    "status": "active",
+    "lat": 37.77976,
+    "lng": -122.5116
+  },
+  {
+    "id": "twin-peaks-san-francisco",
+    "kinds": [
+      "sunset-spot",
+      "sunrise-spot",
+      "hike-short"
+    ],
+    "name": "Twin Peaks",
+    "city": "San Francisco",
+    "address": "501 Twin Peaks Blvd",
+    "geocodeQuery": "Twin Peaks, San Francisco, California",
+    "costForTwo": null,
+    "setting": "outside",
+    "vibes": [
+      "romantic",
+      "chill"
+    ],
+    "minutes": 45,
+    "bestTime": "sunset",
+    "bookingNeeded": false,
+    "bartFriendly": false,
+    "tips": "Park is open 5am to midnight. Strong winds, bring a warm layer.",
+    "url": "http://recpark.sf.gov/456/Twin-Peaks-Trail",
+    "sourceUrl": "http://recpark.sf.gov/456/Twin-Peaks-Trail",
+    "lastVerified": "2026-12-10",
+    "status": "active",
+    "lat": 37.75241,
+    "lng": -122.44759
+  },
+  {
+    "id": "bernal-heights-park",
+    "kinds": [
+      "sunset-spot",
+      "sunrise-spot",
+      "hike-short"
+    ],
+    "name": "Bernal Heights Park",
+    "city": "San Francisco",
+    "neighborhood": "Bernal Heights",
+    "address": "Bernal Heights Blvd",
+    "geocodeQuery": "Bernal Heights Park, San Francisco, California",
+    "costForTwo": "free",
+    "setting": "outside",
+    "vibes": [
+      "chill",
+      "romantic"
+    ],
+    "minutes": 45,
+    "bestTime": "sunset",
+    "bookingNeeded": false,
+    "bartFriendly": false,
+    "tips": "Open 5am to midnight. Wide views of downtown and the bridges from the top.",
+    "url": "http://recpark.sf.gov/Facilities/Facility/Details/Bernal-Heights-Park-151",
+    "sourceUrl": "http://recpark.sf.gov/Facilities/Facility/Details/Bernal-Heights-Park-151",
+    "lastVerified": "2026-12-10",
+    "status": "active",
+    "lat": 37.74344,
+    "lng": -122.41347
+  },
+  {
+    "id": "muir-beach-overlook",
+    "kinds": [
+      "sunset-spot",
+      "picnic"
+    ],
+    "name": "Muir Beach Overlook",
+    "city": "Muir Beach",
+    "address": null,
+    "geocodeQuery": "Muir Beach Overlook, Muir Beach, California",
+    "costForTwo": null,
+    "setting": "outside",
+    "vibes": [
+      "romantic",
+      "chill"
+    ],
+    "minutes": 60,
+    "bestTime": "sunset",
+    "bookingNeeded": false,
+    "bartFriendly": false,
+    "tips": "Picnic spot is scenic but windy. Cliffs are steep and phone signal is weak.",
+    "url": "https://www.nps.gov/goga/planyourvisit/muirbeach.htm",
+    "sourceUrl": "https://www.nps.gov/goga/planyourvisit/muirbeach.htm",
+    "lastVerified": "2026-12-10",
+    "status": "active",
+    "lat": 37.86281,
+    "lng": -122.58572
+  },
+  {
+    "id": "marin-headlands",
+    "kinds": [
+      "sunset-spot",
+      "hike-short"
+    ],
+    "name": "Marin Headlands (Hawk Hill and Battery Spencer)",
+    "city": "Sausalito",
+    "address": null,
+    "geocodeQuery": "Battery Spencer, California",
+    "costForTwo": null,
+    "setting": "outside",
+    "vibes": [
+      "romantic",
+      "adventurous"
+    ],
+    "minutes": 90,
+    "bestTime": "sunset",
+    "bookingNeeded": false,
+    "bartFriendly": false,
+    "tips": "Great Golden Gate views from Battery Spencer. Check the park fee page first.",
+    "url": "https://www.nps.gov/goga/marin-headlands.htm",
+    "sourceUrl": "https://www.nps.gov/goga/marin-headlands.htm",
+    "lastVerified": "2026-12-10",
+    "status": "active",
+    "lat": 37.82802,
+    "lng": -122.48208
+  },
+  {
+    "id": "golden-gate-bridge-bike",
+    "kinds": [
+      "bike-ride"
+    ],
+    "name": "Golden Gate Bridge Bike Crossing",
+    "city": "San Francisco",
+    "address": null,
+    "geocodeQuery": "Golden Gate Bridge, San Francisco, California",
+    "costForTwo": "free",
+    "setting": "outside",
+    "vibes": [
+      "active",
+      "adventurous"
+    ],
+    "minutes": 120,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "bartFriendly": false,
+    "tips": "Cyclists use one sidewalk or the other depending on the time. Follow the indicator lights.",
+    "url": "https://www.goldengate.org/bridge/visiting-the-bridge/bikes-pedestrians/",
+    "sourceUrl": "https://www.goldengate.org/bridge/visiting-the-bridge/bikes-pedestrians/",
+    "lastVerified": "2026-12-10",
+    "status": "active",
+    "lat": 37.81669,
+    "lng": -122.47815
+  },
+  {
+    "id": "bay-bridge-trail",
+    "kinds": [
+      "bike-ride"
+    ],
+    "name": "Bay Bridge Trail (East Span)",
+    "city": "Oakland",
+    "address": null,
+    "geocodeQuery": "Bay Bridge Trail, Oakland, California",
+    "costForTwo": null,
+    "setting": "outside",
+    "vibes": [
+      "active",
+      "romantic",
+      "adventurous"
+    ],
+    "minutes": 120,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "bartFriendly": false,
+    "tips": "Path runs to Yerba Buena Island. Check the access map before riding.",
+    "url": "https://mtc.ca.gov/operations/programs-projects/bridges/san-francisco-oakland-bay-bridge/",
+    "sourceUrl": "https://mtc.ca.gov/operations/programs-projects/bridges/san-francisco-oakland-bay-bridge/",
+    "lastVerified": "2026-12-10",
+    "status": "active",
+    "lat": 37.81926,
+    "lng": -122.34671
+  },
+  {
+    "id": "eastshore-bay-trail",
+    "kinds": [
+      "bike-ride",
+      "shoreline-walk"
+    ],
+    "name": "Eastshore State Park Bay Trail",
+    "city": "Berkeley",
+    "address": null,
+    "geocodeQuery": "McLaughlin Eastshore State Park, Berkeley, California",
+    "costForTwo": null,
+    "setting": "outside",
+    "vibes": [
+      "chill",
+      "active",
+      "romantic"
+    ],
+    "minutes": 90,
+    "bestTime": "sunset",
+    "bookingNeeded": false,
+    "bartFriendly": false,
+    "tips": "Paths run most of the park length. Parking is limited at several entrances.",
+    "url": "https://www.ebparks.org/parks/eastshore",
+    "sourceUrl": "https://www.ebparks.org/parks/eastshore",
+    "lastVerified": "2026-12-10",
+    "status": "active",
+    "lat": 37.83163,
+    "lng": -122.30531
+  },
+  {
+    "id": "albany-bulb",
+    "kinds": [
+      "shoreline-walk",
+      "sunset-spot"
+    ],
+    "name": "Albany Bulb",
+    "city": "Albany",
+    "address": "Foot of Buchanan St",
+    "geocodeQuery": "Albany Bulb, Albany, California",
+    "costForTwo": "free",
+    "setting": "outside",
+    "vibes": [
+      "adventurous",
+      "chill",
+      "romantic"
+    ],
+    "minutes": 90,
+    "bestTime": "sunset",
+    "bookingNeeded": false,
+    "bartFriendly": false,
+    "tips": "Closed 10pm to 5:30am. Expect uneven ground and found art along the paths.",
+    "url": "https://www.albanyca.gov/Residents/Parks-Open-Space/Waterfront/Albany-Bulb",
+    "sourceUrl": "https://www.albanyca.gov/Residents/Parks-Open-Space/Waterfront/Albany-Bulb",
+    "lastVerified": "2026-12-10",
+    "status": "active",
+    "lat": 37.89025,
+    "lng": -122.32567
+  },
+  {
+    "id": "cesar-chavez-park",
+    "kinds": [
+      "sunset-spot",
+      "shoreline-walk",
+      "picnic"
+    ],
+    "name": "Cesar Chavez Park",
+    "city": "Berkeley",
+    "neighborhood": "Berkeley Marina",
+    "address": "11 Spinnaker Way",
+    "geocodeQuery": "Cesar Chavez Park, Berkeley, California",
+    "costForTwo": null,
+    "setting": "outside",
+    "vibes": [
+      "chill",
+      "romantic"
+    ],
+    "minutes": 60,
+    "bestTime": "sunset",
+    "bookingNeeded": false,
+    "bartFriendly": false,
+    "tips": "A 1.25 mile loop with Bay views. Windy, so bring a layer or a kite.",
+    "url": "https://berkeleyca.gov/community-recreation/parks-recreation/parks/cesar-chavez-park",
+    "sourceUrl": "https://berkeleyca.gov/community-recreation/parks-recreation/parks/cesar-chavez-park",
+    "lastVerified": "2026-12-10",
+    "status": "active",
+    "lat": 37.8718,
+    "lng": -122.31893
+  },
+  {
+    "id": "indian-rock-park",
+    "kinds": [
+      "sunset-spot",
+      "picnic"
+    ],
+    "name": "Indian Rock Park",
+    "city": "Berkeley",
+    "neighborhood": "Northbrae",
+    "address": "950 Indian Rock Ave",
+    "geocodeQuery": "Indian Rock Park, Berkeley, California",
+    "costForTwo": null,
+    "setting": "outside",
+    "vibes": [
+      "romantic",
+      "chill"
+    ],
+    "minutes": 45,
+    "bestTime": "sunset",
+    "bookingNeeded": false,
+    "bartFriendly": false,
+    "tips": "Carved steps lead to the top. Bring a blanket, it gets windy at dusk.",
+    "url": "https://berkeleyca.gov/community-recreation/parks-recreation/parks/indian-rock-park",
+    "sourceUrl": "https://berkeleyca.gov/community-recreation/parks-recreation/parks/indian-rock-park",
+    "lastVerified": "2026-12-10",
+    "status": "active",
+    "lat": 37.89213,
+    "lng": -122.27298
+  },
+  {
+    "id": "middle-harbor-shoreline-park",
+    "kinds": [
+      "shoreline-walk",
+      "picnic"
+    ],
+    "name": "Middle Harbor Shoreline Park",
+    "city": "Oakland",
+    "neighborhood": "West Oakland",
+    "address": "Parking lot off 7th St at Middle Harbor Rd",
+    "geocodeQuery": "Middle Harbor Shoreline Park, Oakland, California",
+    "costForTwo": null,
+    "setting": "outside",
+    "vibes": [
+      "chill",
+      "romantic"
+    ],
+    "minutes": 75,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "bartFriendly": false,
+    "tips": "Climb the observation tower and use the free binoculars to watch ships.",
+    "url": "https://www.portofoakland.com/waterfront-recreation/middle-harbor-shoreline-park/",
+    "sourceUrl": "https://www.portofoakland.com/waterfront-recreation/middle-harbor-shoreline-park/",
+    "lastVerified": "2026-12-10",
+    "status": "active",
+    "lat": 37.8032,
+    "lng": -122.32418
+  },
+  {
+    "id": "berkeley-rose-garden",
+    "kinds": [
+      "botanical-garden",
+      "picnic"
+    ],
+    "name": "Berkeley Rose Garden",
+    "city": "Berkeley",
+    "neighborhood": "Northside",
+    "address": "1201 Euclid Ave",
+    "geocodeQuery": "Berkeley Rose Garden, Euclid Avenue, Berkeley, California",
+    "costForTwo": "free",
+    "setting": "outside",
+    "vibes": [
+      "romantic",
+      "chill"
+    ],
+    "minutes": 60,
+    "bestTime": "sunset",
+    "bookingNeeded": false,
+    "bartFriendly": false,
+    "tips": "Roses are best in late spring and summer. The terraces face the Bay.",
+    "url": "https://berkeleyca.gov/community-recreation/parks-recreation/parks/berkeley-rose-garden",
+    "sourceUrl": "https://berkeleyca.gov/community-recreation/parks-recreation/parks/berkeley-rose-garden",
+    "lastVerified": "2026-12-10",
+    "status": "active",
+    "lat": 37.88594,
+    "lng": -122.26287
+  },
+  {
+    "id": "morcom-rose-garden",
+    "kinds": [
+      "botanical-garden"
+    ],
+    "name": "Morcom Rose Garden",
+    "city": "Oakland",
+    "address": "700 Jean St",
+    "geocodeQuery": "Morcom Rose Garden, Oakland, California",
+    "costForTwo": null,
+    "setting": "outside",
+    "vibes": [
+      "romantic",
+      "chill"
+    ],
+    "minutes": 45,
+    "bestTime": "morning",
+    "seasons": [
+      "spring",
+      "summer",
+      "fall"
+    ],
+    "bookingNeeded": false,
+    "bartFriendly": false,
+    "tips": "Roses bloom from Mother's Day to October 31, so winter visits are quiet.",
+    "url": "https://www.oaklandca.gov/Community/Parks-Facilities/Rent-a-Facility-or-Park/Morcom-Rose-Garden",
+    "sourceUrl": "https://www.oaklandca.gov/Community/Parks-Facilities/Rent-a-Facility-or-Park/Morcom-Rose-Garden",
+    "lastVerified": "2026-12-10",
+    "status": "active",
+    "lat": 37.82037,
+    "lng": -122.24702
+  },
+  {
+    "id": "gardens-at-lake-merritt",
+    "kinds": [
+      "botanical-garden"
+    ],
+    "name": "The Gardens at Lake Merritt",
+    "city": "Oakland",
+    "neighborhood": "Lakeside",
+    "address": "666 Bellevue Ave",
+    "geocodeQuery": "Gardens at Lake Merritt, Bellevue Avenue, Oakland, California",
+    "costForTwo": "free",
+    "setting": "outside",
+    "vibes": [
+      "chill",
+      "romantic"
+    ],
+    "minutes": 60,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "bartFriendly": false,
+    "tips": "Entry is free. Weekday hours end at 3pm, weekends at 4pm.",
+    "url": "https://gardensatlakemerritt.org/",
+    "sourceUrl": "https://gardensatlakemerritt.org/",
+    "lastVerified": "2026-12-10",
+    "status": "active",
+    "lat": 37.80711,
+    "lng": -122.2587
+  },
+  {
+    "id": "lake-merritt-boating-center",
+    "kinds": [
+      "paddle"
+    ],
+    "name": "Lake Merritt Boating Center",
+    "city": "Oakland",
+    "neighborhood": "Lakeside",
+    "address": null,
+    "geocodeQuery": "Lake Merritt Boating Center, Bellevue Avenue, Oakland, California",
+    "costForTwo": [
+      15,
+      24
+    ],
+    "setting": "outside",
+    "vibes": [
+      "romantic",
+      "active",
+      "social"
+    ],
+    "minutes": 60,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "bartFriendly": false,
+    "tips": "Winter rentals are weekends only, 11am to 4pm. Bring cash for the deposit.",
+    "url": "https://www.oaklandca.gov/Community/Parks-Facilities/Rent-a-Facility-or-Park/Boat-Rentals-at-Lake-Merritt",
+    "sourceUrl": "https://www.oaklandca.gov/Community/Parks-Facilities/Rent-a-Facility-or-Park/Boat-Rentals-at-Lake-Merritt",
+    "lastVerified": "2026-12-10",
+    "status": "active",
+    "lat": 37.80512,
+    "lng": -122.25788
+  },
+  {
+    "id": "california-canoe-and-kayak",
+    "kinds": [
+      "paddle"
+    ],
+    "name": "California Canoe and Kayak",
+    "city": "Oakland",
+    "neighborhood": "Jack London Square",
+    "address": "409 Water St",
+    "geocodeQuery": "California Canoe and Kayak, Water Street, Oakland, California",
+    "costForTwo": null,
+    "setting": "outside",
+    "vibes": [
+      "active",
+      "adventurous"
+    ],
+    "minutes": 90,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "bartFriendly": false,
+    "tips": "Winter hours apply. Call or check the rentals page before you head over.",
+    "url": "https://calkayak.com/",
+    "sourceUrl": "https://calkayak.com/",
+    "lastVerified": "2026-12-10",
+    "status": "active",
+    "lat": 37.79418,
+    "lng": -122.27637
+  },
+  {
+    "id": "lake-chabot-marina",
+    "kinds": [
+      "paddle"
+    ],
+    "name": "Lake Chabot Marina",
+    "city": "Castro Valley",
+    "address": "17936 Lake Chabot Rd",
+    "geocodeQuery": "Lake Chabot Marina, Castro Valley, California",
+    "costForTwo": null,
+    "setting": "outside",
+    "vibes": [
+      "chill",
+      "romantic",
+      "active"
+    ],
+    "minutes": 90,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "bartFriendly": false,
+    "tips": "Rentals include kayaks, paddle boats and canoes. Call for winter hours and prices.",
+    "url": "https://lakechabotrecreation.com/",
+    "sourceUrl": "https://lakechabotrecreation.com/",
+    "lastVerified": "2026-12-10",
+    "status": "active",
+    "lat": 37.71357,
+    "lng": -122.09998
+  },
+  {
+    "id": "sea-trek-sausalito",
+    "kinds": [
+      "paddle"
+    ],
+    "name": "Sea Trek Ocean Kayaking Center (Sausalito)",
+    "city": "Sausalito",
+    "address": "2100 Bridgeway",
+    "geocodeQuery": "Sea Trek, Bridgeway, Sausalito, California",
+    "costForTwo": [
+      84,
+      84
+    ],
+    "setting": "outside",
+    "vibes": [
+      "adventurous",
+      "romantic",
+      "active"
+    ],
+    "minutes": 90,
+    "bestTime": "morning",
+    "closedDays": [
+      1
+    ],
+    "bookingNeeded": false,
+    "bartFriendly": false,
+    "tips": "Open Tuesday to Sunday, 9am to 4pm. Rental starts at $42 per hour per kayak.",
+    "url": "https://www.seatrek.com/",
+    "sourceUrl": "https://www.seatrek.com/",
+    "lastVerified": "2026-12-10",
+    "status": "active",
+    "lat": 37.86356,
+    "lng": -122.49486
+  },
+  {
+    "id": "coyote-hills-regional-park",
+    "kinds": [
+      "hike-short",
+      "bike-ride",
+      "shoreline-walk"
+    ],
+    "name": "Coyote Hills Regional Park",
+    "city": "Fremont",
+    "address": "8000 Patterson Ranch Rd",
+    "geocodeQuery": "Coyote Hills Regional Park, Fremont, California",
+    "costForTwo": [
+      5,
+      5
+    ],
+    "setting": "outside",
+    "vibes": [
+      "chill",
+      "active",
+      "adventurous"
+    ],
+    "minutes": 120,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "bartFriendly": false,
+    "tips": "Paved 3.5 mile loop, plus Red Hill for Bay views.",
+    "url": "https://ebparks.org/Parks/Coyote_Hills",
+    "sourceUrl": "https://ebparks.org/Parks/Coyote_Hills",
+    "lastVerified": "2026-12-10",
+    "status": "active",
+    "lat": 37.54981,
+    "lng": -122.08584
+  },
+  {
+    "id": "alvarado-park-wildcat-canyon",
+    "kinds": [
+      "picnic",
+      "hike-short"
+    ],
+    "name": "Alvarado Park (Wildcat Canyon Regional Park)",
+    "city": "Richmond",
+    "address": "5755 McBryde Ave",
+    "geocodeQuery": "Alvarado Park, Richmond, California",
+    "costForTwo": "free",
+    "setting": "outside",
+    "vibes": [
+      "chill",
+      "romantic",
+      "cozy"
+    ],
+    "minutes": 90,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "bartFriendly": false,
+    "tips": "Stone arch bridge and creekside picnic tables. Lot gate closes at 5pm in winter.",
+    "url": "https://www.ebparks.org/parks/wildcat-canyon",
+    "sourceUrl": "https://www.ebparks.org/parks/wildcat-canyon",
+    "lastVerified": "2026-12-10",
+    "status": "active",
+    "lat": 37.95323,
+    "lng": -122.32042
+  },
+  {
+    "id": "angel-island-state-park",
+    "kinds": [
+      "hike-big",
+      "bike-ride",
+      "picnic"
+    ],
+    "name": "Angel Island State Park",
+    "city": "Tiburon",
+    "address": null,
+    "geocodeQuery": "Angel Island State Park, California",
+    "costForTwo": null,
+    "setting": "outside",
+    "vibes": [
+      "adventurous",
+      "active",
+      "romantic"
+    ],
+    "minutes": 300,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "bartFriendly": false,
+    "tips": "Ferry only, and winter weekday service is limited. Check the ferry schedule first.",
+    "url": "https://www.parks.ca.gov/?page_id=468",
+    "sourceUrl": "https://www.parks.ca.gov/?page_id=468",
+    "lastVerified": "2026-12-10",
+    "status": "active",
+    "lat": 37.86293,
+    "lng": -122.43034
+  },
+  {
+    "id": "crissy-field",
+    "kinds": [
+      "shoreline-walk",
+      "picnic",
+      "sunset-spot"
+    ],
+    "name": "Crissy Field",
+    "city": "San Francisco",
+    "neighborhood": "Presidio",
+    "address": null,
+    "geocodeQuery": "Crissy Field, San Francisco, California",
+    "costForTwo": "free",
+    "setting": "outside",
+    "vibes": [
+      "chill",
+      "romantic",
+      "social"
+    ],
+    "minutes": 90,
+    "bestTime": "sunset",
+    "bookingNeeded": false,
+    "bartFriendly": false,
+    "tips": "Free parking lot by East Beach. Picnic tables with Golden Gate views.",
+    "url": "https://www.presidio.gov/places/crissy-field",
+    "sourceUrl": "https://www.presidio.gov/places/crissy-field",
+    "lastVerified": "2026-12-10",
+    "status": "active",
+    "lat": 37.8046,
+    "lng": -122.46661
+  },
+  {
+    "id": "muir-woods-national-monument",
+    "kinds": [
+      "hike-short"
+    ],
+    "name": "Muir Woods National Monument",
+    "city": "Mill Valley",
+    "address": "1 Muir Woods Rd",
+    "geocodeQuery": "Muir Woods National Monument, California",
+    "costForTwo": null,
+    "setting": "outside",
+    "vibes": [
+      "romantic",
+      "chill"
+    ],
+    "minutes": 90,
+    "bestTime": "morning",
+    "bookingNeeded": true,
+    "bartFriendly": false,
+    "tips": "Parking reservations are required and there is no cell signal. Book ahead.",
+    "url": "https://www.nps.gov/muwo/planyourvisit/index.htm",
+    "sourceUrl": "https://www.nps.gov/muwo/planyourvisit/index.htm",
+    "lastVerified": "2026-12-10",
+    "status": "active",
+    "lat": 37.89639,
+    "lng": -122.58022
+  }
+]

@@ -1,0 +1,186 @@
+"use client";
+
+import { Shuffle, Sparkles } from "lucide-react";
+import { VIBES } from "@/lib/schema";
+import { capitalize } from "@/lib/format";
+import { addDays } from "@/lib/picker/time";
+import type { Filters, Settings } from "@/lib/picker/types";
+import { ChipGroup } from "./ChipGroup";
+import { Sheet } from "./Sheet";
+
+/** Every filter is optional. Leaving the sheet as it is still gives a good answer. */
+export function FilterSheet({
+  open,
+  onOpenChange,
+  filters,
+  onChange,
+  onReset,
+  settings,
+  today,
+  onSurprise,
+  onThree,
+}: {
+  open: boolean;
+  onOpenChange: (open: boolean) => void;
+  filters: Filters;
+  onChange: (next: Filters) => void;
+  onReset: () => void;
+  settings: Settings;
+  today: string;
+  onSurprise: () => void;
+  onThree: () => void;
+}) {
+  const set = <K extends keyof Filters>(key: K, value: Filters[K]) => onChange({ ...filters, [key]: value });
+
+  return (
+    <Sheet open={open} onOpenChange={onOpenChange} title="Plan a date" description="Set what matters, skip the rest.">
+      <div className="field">
+        <div className="field-label">When</div>
+        <ChipGroup
+          label="When"
+          value={filters.when}
+          onChange={(v) => v && onChange({ ...filters, when: v, date: v === "date" ? (filters.date ?? addDays(today, 2)) : filters.date })}
+          options={[
+            { value: "tonight", label: "Tonight" },
+            { value: "tomorrow", label: "Tomorrow" },
+            { value: "weekend", label: "This weekend" },
+            { value: "date", label: "Pick a date" },
+          ]}
+        />
+        {filters.when === "date" && (
+          <input
+            className="input mt-2.5"
+            type="date"
+            aria-label="Date"
+            min={today}
+            value={filters.date ?? ""}
+            onChange={(e) => set("date", e.target.value || undefined)}
+          />
+        )}
+      </div>
+
+      <div className="field">
+        <div className="field-label">
+          Time of day <em>{filters.timeOfDay === "auto" ? (filters.when === "tonight" ? "this evening" : "any time") : ""}</em>
+        </div>
+        <ChipGroup
+          label="Time of day"
+          clearable
+          value={filters.timeOfDay === "auto" ? null : filters.timeOfDay}
+          onChange={(v) => set("timeOfDay", v ?? "auto")}
+          options={[
+            { value: "morning", label: "Morning" },
+            { value: "afternoon", label: "Afternoon" },
+            { value: "evening", label: "Evening" },
+          ]}
+        />
+      </div>
+
+      <div className="field">
+        <div className="field-label">Time we have</div>
+        <ChipGroup
+          label="Time we have"
+          value={filters.timeAvailable}
+          onChange={(v) => v && set("timeAvailable", v)}
+          options={[
+            { value: "any", label: "Any" },
+            { value: "2h", label: "Up to 2 hours" },
+            { value: "half", label: "Half day" },
+            { value: "full", label: "Full day" },
+          ]}
+        />
+      </div>
+
+      <div className="field">
+        <div className="field-label">How far</div>
+        <ChipGroup
+          label="How far"
+          value={filters.distance}
+          onChange={(v) => v && set("distance", v)}
+          options={[
+            { value: "close", label: "Close", hint: "about 15 min" },
+            { value: "easy", label: "Easy", hint: "about 30 min" },
+            { value: "adventure", label: "Adventure", hint: "about 60 min" },
+          ]}
+        />
+      </div>
+
+      <div className="field">
+        <div className="field-label">
+          Inside or outside <em>{filters.setting === "either" ? "weather decides" : ""}</em>
+        </div>
+        <ChipGroup
+          label="Inside or outside"
+          value={filters.setting}
+          onChange={(v) => v && set("setting", v)}
+          options={[
+            { value: "either", label: "Either" },
+            { value: "inside", label: "Inside" },
+            { value: "outside", label: "Outside" },
+          ]}
+        />
+      </div>
+
+      <div className="field">
+        <div className="field-label">Vibe</div>
+        <ChipGroup
+          label="Vibe"
+          value={filters.vibe}
+          onChange={(v) => v && set("vibe", v)}
+          options={[{ value: "any" as const, label: "Any" }, ...VIBES.map((v) => ({ value: v, label: capitalize(v) }))]}
+        />
+      </div>
+
+      <div className="field">
+        <div className="field-label">Budget for two</div>
+        <ChipGroup
+          label="Budget for two"
+          value={filters.budget}
+          onChange={(v) => v && set("budget", v)}
+          options={[
+            { value: "usual", label: "Our usual", hint: `about $${settings.budget}` },
+            { value: "free", label: "Free" },
+            { value: "40", label: "Under $40" },
+            { value: "100", label: "Under $100" },
+            { value: "splurge", label: "Splurge" },
+          ]}
+        />
+      </div>
+
+      <div className="field">
+        <div className="field-label">Start from</div>
+        <ChipGroup
+          label="Start from"
+          value={filters.startFrom}
+          onChange={(v) => v && set("startFrom", v)}
+          options={[
+            { value: "home", label: "Home" },
+            { value: "here", label: "Where we are now" },
+          ]}
+        />
+        {filters.startFrom === "home" && !settings.home && (
+          <p className="field-help">Home is not set yet, so distances start from downtown Oakland. Set it in Settings.</p>
+        )}
+      </div>
+
+      <div className="mt-3 text-center">
+        <button type="button" className="text-btn" onClick={onReset}>
+          Reset filters
+        </button>
+      </div>
+
+      <div className="drawer-foot">
+        <div className="btn-row">
+          <button type="button" className="btn btn-quiet" onClick={onThree}>
+            <Shuffle aria-hidden="true" />
+            Show me 3
+          </button>
+          <button type="button" className="btn btn-primary" onClick={onSurprise}>
+            <Sparkles aria-hidden="true" />
+            Surprise us
+          </button>
+        </div>
+      </div>
+    </Sheet>
+  );
+}

@@ -1,0 +1,798 @@
+[
+  {
+    "id": "chix-oakland",
+    "kinds": [
+      "new-restaurant",
+      "brunch"
+    ],
+    "name": "CHIX",
+    "city": "Oakland",
+    "neighborhood": "Old Oakland",
+    "address": "464 8th St",
+    "geocodeQuery": "464 8th St, Oakland, California",
+    "cuisine": "Southern comfort brunch",
+    "opened": "2026-11-01",
+    "costForTwo": [
+      35,
+      55
+    ],
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "social"
+    ],
+    "minutes": 90,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "bartFriendly": true,
+    "tips": "Brunch mains run $16 to $24; the site lists hours Friday to Sunday.",
+    "url": "https://oaklandchix.com",
+    "sourceUrl": "https://www.berkeleyside.org/2026/11/19/chix-new-brunch-restaurant-old-oakland",
+    "lastVerified": "2026-12-10",
+    "status": "active",
+    "lat": 37.80053,
+    "lng": -122.27421
+  },
+  {
+    "id": "wagyu-factory-oakland",
+    "kinds": [
+      "new-restaurant"
+    ],
+    "name": "Wagyu Factory",
+    "city": "Oakland",
+    "neighborhood": "Temescal",
+    "address": "528 34th St",
+    "geocodeQuery": "528 34th St, Oakland, California",
+    "cuisine": "Japanese all-you-can-eat barbecue",
+    "opened": "2026-11-16",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "adventurous"
+    ],
+    "minutes": 105,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "bartFriendly": false,
+    "tips": "Dinner only from 5 pm; last seating is an hour before closing.",
+    "url": "https://wagyufactory.com/locations/oakland/",
+    "sourceUrl": "https://www.berkeleyside.org/2026/12/04/nonos-doughnuts-eggys-burger-fix-chix-wagyu-open",
+    "lastVerified": "2026-12-10",
+    "status": "active",
+    "lat": 37.82269,
+    "lng": -122.2668
+  },
+  {
+    "id": "yak-and-spice-oakland",
+    "kinds": [
+      "new-restaurant"
+    ],
+    "name": "Yak & Spice",
+    "city": "Oakland",
+    "neighborhood": "Piedmont Ave",
+    "address": "4086 Piedmont Ave",
+    "geocodeQuery": "4086 Piedmont Ave, Oakland, California",
+    "cuisine": "Himalayan",
+    "opened": "2026-11",
+    "costForTwo": [
+      40,
+      60
+    ],
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "adventurous"
+    ],
+    "minutes": 75,
+    "bestTime": null,
+    "bookingNeeded": false,
+    "bartFriendly": false,
+    "tips": "Open daily; a weekday lunch special runs 11:30 am to 2 pm.",
+    "url": "https://yakspice.com",
+    "sourceUrl": "https://www.berkeleyside.org/2026/12/04/nonos-doughnuts-eggys-burger-fix-chix-wagyu-open",
+    "lastVerified": "2026-12-10",
+    "status": "active",
+    "lat": 37.82635,
+    "lng": -122.25219
+  },
+  {
+    "id": "braid-bakery-berkeley",
+    "kinds": [
+      "new-restaurant",
+      "dessert-crawl"
+    ],
+    "name": "Braid Bakery",
+    "city": "Berkeley",
+    "neighborhood": "West Berkeley",
+    "address": "1812A University Ave",
+    "geocodeQuery": "1812 University Ave, Berkeley, California",
+    "cuisine": "Bakery (babka, challah)",
+    "opened": "2026-11-13",
+    "costForTwo": [
+      14,
+      20
+    ],
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "minutes": 30,
+    "bestTime": "morning",
+    "closedDays": [
+      1,
+      2
+    ],
+    "bookingNeeded": false,
+    "bartFriendly": false,
+    "tips": "Open Wednesday to Sunday, 9 to 3. Babka slices and rolls run about $7.",
+    "url": "https://braidbakery.com",
+    "sourceUrl": "https://www.berkeleyside.org/2026/12/04/nonos-doughnuts-eggys-burger-fix-chix-wagyu-open",
+    "lastVerified": "2026-12-10",
+    "status": "active",
+    "lat": 37.87103,
+    "lng": -122.27462
+  },
+  {
+    "id": "divan-berkeley",
+    "kinds": [
+      "new-restaurant"
+    ],
+    "name": "Divan",
+    "city": "Berkeley",
+    "neighborhood": "Fourth Street",
+    "address": "1788 Fourth St",
+    "geocodeQuery": "1788 Fourth St, Berkeley, California",
+    "cuisine": "Modern Turkish",
+    "opened": "2026-06-23",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "romantic",
+      "cozy"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "bartFriendly": false,
+    "tips": "Open every day for lunch and dinner; call or use the site to reserve.",
+    "url": "https://www.divanberkeley.com/",
+    "sourceUrl": "https://richmondside.org/2026/07/10/mix-bar-reems-athletic-club-millenium-hopkins-cafe-open/",
+    "lastVerified": "2026-12-10",
+    "status": "active",
+    "lat": 37.87032,
+    "lng": -122.30127
+  },
+  {
+    "id": "broken-dreams-oakland",
+    "kinds": [
+      "new-restaurant"
+    ],
+    "name": "Broken Dreams",
+    "city": "Oakland",
+    "neighborhood": "Downtown",
+    "address": "1312 Broadway",
+    "geocodeQuery": "1312 Broadway, Oakland, California",
+    "cuisine": "Vietnamese (com tam, broken rice)",
+    "opened": "2026-08-10",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "chill",
+      "social"
+    ],
+    "minutes": 60,
+    "bestTime": null,
+    "bookingNeeded": false,
+    "bartFriendly": true,
+    "tips": "Right at the top of the 12th Street BART escalators.",
+    "url": "https://www.brokendreamsoakland.com/",
+    "sourceUrl": "https://richmondside.org/2026/09/04/east-bay-open-laderach-angelas-broken-dreams-balompie/",
+    "lastVerified": "2026-12-10",
+    "status": "active",
+    "lat": 37.80387,
+    "lng": -122.27121
+  },
+  {
+    "id": "twin-flame-oakland",
+    "kinds": [
+      "new-restaurant"
+    ],
+    "name": "Twin Flame",
+    "city": "Oakland",
+    "neighborhood": "Uptown",
+    "address": "230 W. MacArthur Blvd",
+    "geocodeQuery": "230 W MacArthur Blvd, Oakland, California",
+    "cuisine": "Japanese robata grill",
+    "opened": "2026-07",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "romantic",
+      "adventurous"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "bartFriendly": false,
+    "tips": "Reservations are taken through OpenTable on their site.",
+    "url": "https://www.twinflamerobata.com/",
+    "sourceUrl": "https://richmondside.org/2026/07/07/bahn-mi-bar-skula-bolos-bites-malaya-tea-twin-flame/",
+    "lastVerified": "2026-12-10",
+    "status": "active",
+    "lat": 37.82374,
+    "lng": -122.25676
+  },
+  {
+    "id": "jjamppong-zizon-oakland",
+    "kinds": [
+      "new-restaurant"
+    ],
+    "name": "Jjamppong Zizon",
+    "city": "Oakland",
+    "neighborhood": "Piedmont Ave area",
+    "address": "3905 Broadway",
+    "geocodeQuery": "3905 Broadway, Oakland, California",
+    "cuisine": "Korean seafood noodle soup",
+    "opened": "2026-06-30",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "adventurous"
+    ],
+    "minutes": 60,
+    "bestTime": null,
+    "bookingNeeded": false,
+    "bartFriendly": false,
+    "tips": "Weekdays it closes between 3 and 4:30 pm.",
+    "url": "https://www.jjamppongzizonca.com/",
+    "sourceUrl": "https://richmondside.org/2026/07/10/mix-bar-reems-athletic-club-millenium-hopkins-cafe-open/",
+    "lastVerified": "2026-12-10",
+    "status": "active",
+    "lat": 37.82702,
+    "lng": -122.25734
+  },
+  {
+    "id": "mile-limit-berkeley",
+    "kinds": [
+      "new-restaurant",
+      "wine-cider-tasting"
+    ],
+    "name": "Mile Limit",
+    "city": "Berkeley",
+    "neighborhood": "West Berkeley",
+    "address": "2040 San Pablo Ave",
+    "geocodeQuery": "2040 San Pablo Ave, Berkeley, California",
+    "cuisine": "Wine bar and vinyl lounge",
+    "opened": "2026-06-30",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "romantic"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "bartFriendly": false,
+    "tips": "Fridays are walk-in only, with $1.50 oysters from 4 pm until gone.",
+    "url": "https://www.milelimitberkeley.com/",
+    "sourceUrl": "https://richmondside.org/2026/07/10/mix-bar-reems-athletic-club-millenium-hopkins-cafe-open/",
+    "lastVerified": "2026-12-10",
+    "status": "active",
+    "lat": 37.86829,
+    "lng": -122.29232
+  },
+  {
+    "id": "malaya-tea-room-alameda",
+    "kinds": [
+      "new-restaurant"
+    ],
+    "name": "Malaya Tea Room",
+    "city": "Alameda",
+    "neighborhood": "Central Ave",
+    "address": "920 Central Ave",
+    "geocodeQuery": "920 Central Ave, Alameda, California",
+    "cuisine": "Afternoon tea",
+    "opened": "2026-07-08",
+    "costForTwo": [
+      90,
+      100
+    ],
+    "setting": "inside",
+    "vibes": [
+      "romantic",
+      "cozy"
+    ],
+    "minutes": 120,
+    "bestTime": null,
+    "closedDays": [
+      1,
+      2,
+      3
+    ],
+    "bookingNeeded": true,
+    "bartFriendly": false,
+    "tips": "Book online with a card; $45 per person minimum for dine-in.",
+    "url": "https://malayatearoom.com/",
+    "sourceUrl": "https://richmondside.org/2026/07/07/bahn-mi-bar-skula-bolos-bites-malaya-tea-twin-flame/",
+    "lastVerified": "2026-12-10",
+    "status": "active",
+    "lat": 37.77102,
+    "lng": -122.2696
+  },
+  {
+    "id": "serotonin-scoops-berkeley",
+    "kinds": [
+      "new-restaurant",
+      "dessert-crawl"
+    ],
+    "name": "Serotonin Scoops",
+    "city": "Berkeley",
+    "neighborhood": "Gourmet Ghetto",
+    "address": "1511 Shattuck Ave C",
+    "geocodeQuery": "1511 Shattuck Ave, Berkeley, California",
+    "cuisine": "Ice cream",
+    "opened": "2026-06-19",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "chill",
+      "adventurous"
+    ],
+    "minutes": 30,
+    "bestTime": null,
+    "bookingNeeded": false,
+    "bartFriendly": false,
+    "tips": "Flavors like saffron pistachio and cardamom; it is a lighter, sugar-free style scoop.",
+    "url": "https://serotoninscoops.com/",
+    "sourceUrl": "https://richmondside.org/2026/07/10/mix-bar-reems-athletic-club-millenium-hopkins-cafe-open/",
+    "lastVerified": "2026-12-10",
+    "status": "active",
+    "lat": 37.87977,
+    "lng": -122.26899
+  },
+  {
+    "id": "grand-lake-kitchen-oakland",
+    "kinds": [
+      "brunch"
+    ],
+    "name": "Grand Lake Kitchen",
+    "city": "Oakland",
+    "neighborhood": "Grand Lake",
+    "address": "576 Grand Ave",
+    "geocodeQuery": "576 Grand Ave, Oakland, California",
+    "cuisine": "American brunch",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 75,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "bartFriendly": false,
+    "tips": "Open daily 9 to 9; brunch is served until 3 pm.",
+    "url": "https://www.grandlakekitchen.com/location/lake-merritt/",
+    "sourceUrl": "https://www.7x7.com/best-brunch-spots-in-oakland-1786756291.html",
+    "lastVerified": "2026-12-10",
+    "status": "active",
+    "lat": 37.80942,
+    "lng": -122.25007
+  },
+  {
+    "id": "la-note-berkeley",
+    "kinds": [
+      "brunch"
+    ],
+    "name": "La Note",
+    "city": "Berkeley",
+    "neighborhood": "Shattuck Ave",
+    "address": "2377 Shattuck Ave",
+    "geocodeQuery": "2377 Shattuck Ave, Berkeley, California",
+    "cuisine": "Provencal French",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "cozy",
+      "romantic"
+    ],
+    "minutes": 75,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "bartFriendly": true,
+    "tips": "Open 8 to 2 weekdays and 8 to 3 on weekends.",
+    "url": "https://www.lanoterestaurant.com",
+    "sourceUrl": "https://dothebay.com/p/brunch",
+    "lastVerified": "2026-12-10",
+    "status": "active",
+    "lat": 37.86623,
+    "lng": -122.26726
+  },
+  {
+    "id": "oceanview-diner-berkeley",
+    "kinds": [
+      "brunch"
+    ],
+    "name": "Oceanview Diner",
+    "city": "Berkeley",
+    "neighborhood": "Fourth Street",
+    "address": "1807 Fourth St",
+    "geocodeQuery": "1807 Fourth St, Berkeley, California",
+    "cuisine": "American diner",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "minutes": 75,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "bartFriendly": false,
+    "tips": "Worker-run diner that recently added dinner service.",
+    "url": "https://www.oceanviewonfourth.com/",
+    "sourceUrl": "https://www.berkeleyside.org/2026/12/01/oceanview-diner-hao-dim-sum-mitk-sur-la-table-opening",
+    "lastVerified": "2026-12-10",
+    "status": "active",
+    "lat": 37.87,
+    "lng": -122.30044
+  },
+  {
+    "id": "shan-dong-oakland-chinatown",
+    "kinds": [
+      "cheap-eats-crawl"
+    ],
+    "name": "Shan Dong Mandarin Restaurant (Chinatown crawl start)",
+    "city": "Oakland",
+    "neighborhood": "Chinatown",
+    "address": "328 10th St, #101",
+    "geocodeQuery": "328 10th St, Oakland, California",
+    "cuisine": "Mandarin noodles and dumplings",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "adventurous",
+      "social"
+    ],
+    "minutes": 120,
+    "bestTime": null,
+    "bookingNeeded": false,
+    "bartFriendly": true,
+    "tips": "Start with dumplings, then graze nearby bakeries and tea shops on Webster and 8th.",
+    "url": "https://www.visitoakland.com/listing/shan-dong-mandarin-restaurant/74/",
+    "sourceUrl": "https://www.visitoakland.com/blog/post/must-eats-in-oakland-chinatown",
+    "lastVerified": "2026-12-10",
+    "status": "active",
+    "lat": 37.80059,
+    "lng": -122.26974
+  },
+  {
+    "id": "pizzaiolo-oakland-temescal",
+    "kinds": [
+      "cheap-eats-crawl"
+    ],
+    "name": "Pizzaiolo (Temescal crawl start)",
+    "city": "Oakland",
+    "neighborhood": "Temescal",
+    "address": "5008 Telegraph Ave",
+    "geocodeQuery": "5008 Telegraph Ave, Oakland, California",
+    "cuisine": "Pizza and California Italian",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 120,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "bartFriendly": false,
+    "tips": "Walk-ins only, dinner from 5 pm; then wander Telegraph for more bites.",
+    "url": "https://www.pizzaiolooakland.com",
+    "sourceUrl": "https://www.visitoakland.com/blog/post/top-things-to-do-in-temescal/",
+    "lastVerified": "2026-12-10",
+    "status": "active",
+    "lat": 37.83663,
+    "lng": -122.26214
+  },
+  {
+    "id": "cheese-board-berkeley",
+    "kinds": [
+      "cheap-eats-crawl",
+      "takeout-park-picnic",
+      "dessert-crawl"
+    ],
+    "name": "Cheese Board Collective",
+    "city": "Berkeley",
+    "neighborhood": "Gourmet Ghetto",
+    "address": "1512 Shattuck Ave",
+    "geocodeQuery": "1512 Shattuck Ave, Berkeley, California",
+    "cuisine": "Bakery and pizza",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "chill",
+      "social"
+    ],
+    "minutes": 60,
+    "bestTime": null,
+    "bookingNeeded": false,
+    "bartFriendly": false,
+    "tips": "Grab pizza and pastries, then walk north on Shattuck to Live Oak Park.",
+    "url": "https://www.cheeseboardcollective.coop",
+    "sourceUrl": "https://richmondside.org/?p=455133",
+    "lastVerified": "2026-12-10",
+    "status": "active",
+    "lat": 37.87986,
+    "lng": -122.26947
+  },
+  {
+    "id": "little-star-solano-albany",
+    "kinds": [
+      "cheap-eats-crawl"
+    ],
+    "name": "Little Star Solano (Solano Ave crawl start)",
+    "city": "Albany",
+    "neighborhood": "Solano Ave",
+    "address": "1181 Solano Ave",
+    "geocodeQuery": "1181 Solano Ave, Albany, California",
+    "cuisine": "Pizza",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 120,
+    "bestTime": null,
+    "bookingNeeded": false,
+    "bartFriendly": false,
+    "tips": "Split a pie, then stroll Solano for tacos, banh mi and dessert.",
+    "url": "https://thestarpizza.com/",
+    "sourceUrl": "https://eastbayexpress.com/?p=115402",
+    "lastVerified": "2026-12-10",
+    "status": "active",
+    "lat": 37.89068,
+    "lng": -122.29686
+  },
+  {
+    "id": "fentons-creamery-oakland",
+    "kinds": [
+      "dessert-crawl",
+      "takeout-park-picnic"
+    ],
+    "name": "Fentons Creamery",
+    "city": "Oakland",
+    "neighborhood": "Piedmont Ave",
+    "address": "4226 Piedmont Ave",
+    "geocodeQuery": "4226 Piedmont Ave, Oakland, California",
+    "cuisine": "Ice cream and sandwiches",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "chill",
+      "social"
+    ],
+    "minutes": 45,
+    "bestTime": null,
+    "bookingNeeded": false,
+    "bartFriendly": false,
+    "tips": "Open late, till 10 or 11 pm. Take a club sandwich to a nearby lawn.",
+    "url": "https://www.fentonscreamery.com",
+    "sourceUrl": "https://www.berkeleyside.org/2025/09/16/east-bay-picnics-guide-parks-take-out",
+    "lastVerified": "2026-12-10",
+    "status": "active",
+    "lat": 37.82791,
+    "lng": -122.24994
+  },
+  {
+    "id": "the-saap-avenue-oakland",
+    "kinds": [
+      "takeout-park-picnic"
+    ],
+    "name": "The Saap Avenue",
+    "city": "Oakland",
+    "neighborhood": "Piedmont Ave",
+    "address": "4395 Piedmont Ave",
+    "geocodeQuery": "4395 Piedmont Ave, Oakland, California",
+    "cuisine": "Laotian",
+    "costForTwo": null,
+    "setting": "outside",
+    "vibes": [
+      "romantic",
+      "chill"
+    ],
+    "minutes": 90,
+    "bestTime": "sunset",
+    "bookingNeeded": false,
+    "bartFriendly": false,
+    "tips": "Open from 4 pm; take it to Mountain View Cemetery for sunset views.",
+    "url": "https://www.thesaapavenue.com",
+    "sourceUrl": "https://www.berkeleyside.org/2025/09/16/east-bay-picnics-guide-parks-take-out",
+    "lastVerified": "2026-12-10",
+    "status": "active",
+    "lat": 37.83026,
+    "lng": -122.24793
+  },
+  {
+    "id": "donkey-and-goat-berkeley",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "Donkey & Goat",
+    "city": "Berkeley",
+    "neighborhood": "Gilman District",
+    "address": "1340 5th St",
+    "geocodeQuery": "1340 5th St, Berkeley, California",
+    "cuisine": "Natural wine",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "adventurous"
+    ],
+    "minutes": 75,
+    "bestTime": null,
+    "bookingNeeded": false,
+    "bartFriendly": false,
+    "tips": "Bar is open Thursday to Sunday; guided tastings need an appointment.",
+    "url": "https://www.donkeyandgoat.com",
+    "sourceUrl": "https://www.winetraveler.com/california/san-francisco-east-bay-urban-wineries-berkeley-alameda/",
+    "lastVerified": "2026-12-10",
+    "status": "active",
+    "lat": 37.87797,
+    "lng": -122.30232
+  },
+  {
+    "id": "broc-cellars-berkeley",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "Broc Cellars",
+    "city": "Berkeley",
+    "neighborhood": "Gilman District",
+    "address": null,
+    "geocodeQuery": "Broc Cellars, Berkeley, California",
+    "cuisine": "Natural wine",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "adventurous"
+    ],
+    "minutes": 75,
+    "bestTime": null,
+    "bookingNeeded": true,
+    "bartFriendly": false,
+    "tips": "Reserve a Berkeley tasting room visit through Tock on their site.",
+    "url": "https://www.broccellars.com",
+    "sourceUrl": "https://www.winetraveler.com/california/san-francisco-east-bay-urban-wineries-berkeley-alameda/",
+    "lastVerified": "2026-12-10",
+    "status": "active",
+    "lat": 37.87898,
+    "lng": -122.30259
+  },
+  {
+    "id": "dashe-cellars-alameda",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "Dashe Cellars",
+    "city": "Alameda",
+    "neighborhood": "Alameda Point (Spirits Alley)",
+    "address": "1951 Monarch St, Hangar 25",
+    "geocodeQuery": "1951 Monarch St, Alameda, California",
+    "cuisine": "Winery tasting room",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "romantic",
+      "chill"
+    ],
+    "minutes": 75,
+    "bestTime": "sunset",
+    "bookingNeeded": true,
+    "bartFriendly": false,
+    "tips": "Indoor room and city-view patio are both by reservation.",
+    "url": "https://www.dashecellars.com",
+    "sourceUrl": "https://www.alamedaca.gov/RESIDENTS/Visiting-Alameda/Attractions-in-Alameda/Spirits-Alley",
+    "lastVerified": "2026-12-10",
+    "status": "active",
+    "lat": 37.78025,
+    "lng": -122.31004
+  },
+  {
+    "id": "spirits-alley-alameda",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "Spirits Alley (Alameda Point)",
+    "city": "Alameda",
+    "neighborhood": "Alameda Point",
+    "address": null,
+    "geocodeQuery": "Monarch Street, Alameda, California",
+    "cuisine": "Distilleries, wineries and breweries",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "social",
+      "adventurous"
+    ],
+    "minutes": 150,
+    "bestTime": "sunset",
+    "bookingNeeded": false,
+    "bartFriendly": false,
+    "tips": "Check each tasting room's hours; some are reservation only.",
+    "url": "https://www.alamedaca.gov/RESIDENTS/Visiting-Alameda/Attractions-in-Alameda/Spirits-Alley",
+    "sourceUrl": "https://www.alamedaca.gov/RESIDENTS/Visiting-Alameda/Attractions-in-Alameda/Spirits-Alley",
+    "lastVerified": "2026-12-10",
+    "status": "active",
+    "lat": 37.78484,
+    "lng": -122.30847
+  },
+  {
+    "id": "kitchen-on-fire-berkeley",
+    "kinds": [
+      "cooking-class"
+    ],
+    "name": "Kitchen on Fire",
+    "city": "Berkeley",
+    "neighborhood": "Gourmet Ghetto",
+    "address": "1509 Shattuck Ave",
+    "geocodeQuery": "1509 Shattuck Ave, Berkeley, California",
+    "cuisine": "Cooking school",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "active",
+      "cozy"
+    ],
+    "minutes": 150,
+    "bestTime": null,
+    "bookingNeeded": true,
+    "bartFriendly": false,
+    "tips": "Book public classes by date through the class schedule calendar.",
+    "url": "https://www.kitchenonfire.com",
+    "sourceUrl": "https://www.kitchenonfire.com/classes",
+    "lastVerified": "2026-12-10",
+    "status": "active",
+    "lat": 37.87977,
+    "lng": -122.26899
+  },
+  {
+    "id": "sur-la-table-walnut-creek",
+    "kinds": [
+      "cooking-class"
+    ],
+    "name": "Sur La Table Walnut Creek",
+    "city": "Walnut Creek",
+    "neighborhood": "Broadway Plaza",
+    "address": "1205 Broadway Plaza",
+    "geocodeQuery": "1205 Broadway Plaza, Walnut Creek, California",
+    "cuisine": "Cooking classes",
+    "costForTwo": [
+      178,
+      198
+    ],
+    "setting": "inside",
+    "vibes": [
+      "active",
+      "romantic"
+    ],
+    "minutes": 120,
+    "bestTime": null,
+    "bookingNeeded": true,
+    "bartFriendly": false,
+    "tips": "Store reopened Dec 5; date night classes start at $99 per person.",
+    "url": "https://www.surlatable.com/cooking-classes/",
+    "sourceUrl": "https://www.berkeleyside.org/2026/12/01/oceanview-diner-hao-dim-sum-mitk-sur-la-table-opening",
+    "lastVerified": "2026-12-10",
+    "status": "active",
+    "lat": 37.89727,
+    "lng": -122.05908
+  }
+]

@@ -1,0 +1,1048 @@
+[
+  {
+    "id": "sunset-spot",
+    "name": "Sunset spot",
+    "group": "outdoors",
+    "vibes": [
+      "romantic",
+      "chill"
+    ],
+    "setting": "outside",
+    "timesOfDay": [
+      "afternoon",
+      "evening"
+    ],
+    "typicalMinutes": 60,
+    "typicalCostForTwo": [
+      0,
+      0
+    ],
+    "source": "spots",
+    "blurb": "Watch the sun go down from somewhere with a view."
+  },
+  {
+    "id": "sunrise-spot",
+    "name": "Sunrise spot",
+    "group": "outdoors",
+    "vibes": [
+      "romantic",
+      "adventurous"
+    ],
+    "setting": "outside",
+    "timesOfDay": [
+      "morning"
+    ],
+    "typicalMinutes": 60,
+    "typicalCostForTwo": [
+      0,
+      0
+    ],
+    "source": "spots",
+    "blurb": "Get up early and watch the day start from a quiet lookout.",
+    "extraFoodForTwo": [
+      0,
+      20
+    ]
+  },
+  {
+    "id": "hike-short",
+    "name": "Short hike",
+    "group": "outdoors",
+    "vibes": [
+      "active",
+      "chill"
+    ],
+    "setting": "outside",
+    "timesOfDay": [
+      "morning",
+      "midday",
+      "afternoon"
+    ],
+    "typicalMinutes": 90,
+    "typicalCostForTwo": [
+      0,
+      10
+    ],
+    "source": "spots",
+    "blurb": "An easy trail you can finish in under two hours."
+  },
+  {
+    "id": "hike-big",
+    "name": "Big hike",
+    "group": "outdoors",
+    "vibes": [
+      "active",
+      "adventurous"
+    ],
+    "setting": "outside",
+    "timesOfDay": [
+      "morning",
+      "midday"
+    ],
+    "typicalMinutes": 240,
+    "typicalCostForTwo": [
+      0,
+      15
+    ],
+    "source": "spots",
+    "blurb": "A half-day trail with real views and tired legs.",
+    "extraFoodForTwo": [
+      0,
+      25
+    ]
+  },
+  {
+    "id": "picnic",
+    "name": "Picnic",
+    "group": "outdoors",
+    "vibes": [
+      "romantic",
+      "chill"
+    ],
+    "setting": "outside",
+    "timesOfDay": [
+      "midday",
+      "afternoon"
+    ],
+    "typicalMinutes": 120,
+    "typicalCostForTwo": [
+      0,
+      0
+    ],
+    "source": "spots",
+    "blurb": "A blanket, snacks, and nowhere to be.",
+    "extraFoodForTwo": [
+      0,
+      30
+    ]
+  },
+  {
+    "id": "shoreline-walk",
+    "name": "Shoreline walk",
+    "group": "outdoors",
+    "vibes": [
+      "chill",
+      "romantic"
+    ],
+    "setting": "outside",
+    "timesOfDay": [
+      "morning",
+      "midday",
+      "afternoon"
+    ],
+    "typicalMinutes": 75,
+    "typicalCostForTwo": [
+      0,
+      10
+    ],
+    "source": "spots",
+    "blurb": "A flat walk along the water."
+  },
+  {
+    "id": "botanical-garden",
+    "name": "Botanical garden",
+    "group": "outdoors",
+    "vibes": [
+      "romantic",
+      "chill"
+    ],
+    "setting": "outside",
+    "timesOfDay": [
+      "morning",
+      "midday",
+      "afternoon"
+    ],
+    "typicalMinutes": 90,
+    "typicalCostForTwo": [
+      0,
+      40
+    ],
+    "source": "spots",
+    "blurb": "Wander a garden and see what is in bloom."
+  },
+  {
+    "id": "farmers-market",
+    "name": "Farmers market",
+    "group": "outdoors",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "setting": "outside",
+    "timesOfDay": [
+      "morning",
+      "midday",
+      "afternoon"
+    ],
+    "typicalMinutes": 75,
+    "typicalCostForTwo": [
+      0,
+      0
+    ],
+    "source": "events",
+    "blurb": "Graze the stalls and build tonight's dinner.",
+    "extraFoodForTwo": [
+      10,
+      35
+    ]
+  },
+  {
+    "id": "stargazing",
+    "name": "Stargazing",
+    "group": "outdoors",
+    "vibes": [
+      "romantic",
+      "adventurous"
+    ],
+    "setting": "outside",
+    "timesOfDay": [
+      "evening",
+      "night"
+    ],
+    "typicalMinutes": 90,
+    "typicalCostForTwo": [
+      0,
+      0
+    ],
+    "source": "events",
+    "blurb": "Find a dark spot or a public telescope and look up."
+  },
+  {
+    "id": "bike-ride",
+    "name": "Bike ride",
+    "group": "outdoors",
+    "vibes": [
+      "active",
+      "adventurous"
+    ],
+    "setting": "outside",
+    "timesOfDay": [
+      "morning",
+      "midday",
+      "afternoon"
+    ],
+    "typicalMinutes": 120,
+    "typicalCostForTwo": [
+      0,
+      40
+    ],
+    "source": "spots",
+    "blurb": "A ride with a view and a snack stop."
+  },
+  {
+    "id": "paddle",
+    "name": "Paddle",
+    "group": "outdoors",
+    "vibes": [
+      "active",
+      "adventurous"
+    ],
+    "setting": "outside",
+    "timesOfDay": [
+      "morning",
+      "midday",
+      "afternoon"
+    ],
+    "typicalMinutes": 90,
+    "typicalCostForTwo": [
+      30,
+      80
+    ],
+    "source": "spots",
+    "blurb": "Rent a kayak, canoe or pedal boat and get on the water."
+  },
+  {
+    "id": "new-restaurant",
+    "name": "New restaurant",
+    "group": "food",
+    "vibes": [
+      "adventurous",
+      "romantic"
+    ],
+    "setting": "inside",
+    "timesOfDay": [
+      "midday",
+      "evening"
+    ],
+    "typicalMinutes": 90,
+    "typicalCostForTwo": [
+      50,
+      110
+    ],
+    "source": "spots",
+    "blurb": "Try a place that just opened."
+  },
+  {
+    "id": "brunch",
+    "name": "Brunch",
+    "group": "food",
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "setting": "either",
+    "timesOfDay": [
+      "morning",
+      "midday"
+    ],
+    "typicalMinutes": 90,
+    "typicalCostForTwo": [
+      35,
+      70
+    ],
+    "source": "spots",
+    "blurb": "A slow, late breakfast."
+  },
+  {
+    "id": "cheap-eats-crawl",
+    "name": "Cheap eats crawl",
+    "group": "food",
+    "vibes": [
+      "adventurous",
+      "social"
+    ],
+    "setting": "either",
+    "timesOfDay": [
+      "midday",
+      "afternoon",
+      "evening"
+    ],
+    "typicalMinutes": 120,
+    "typicalCostForTwo": [
+      20,
+      45
+    ],
+    "source": "spots",
+    "blurb": "Share small, cheap bites at three or four stops."
+  },
+  {
+    "id": "dessert-crawl",
+    "name": "Dessert crawl",
+    "group": "food",
+    "vibes": [
+      "cozy",
+      "romantic"
+    ],
+    "setting": "either",
+    "timesOfDay": [
+      "afternoon",
+      "evening"
+    ],
+    "typicalMinutes": 75,
+    "typicalCostForTwo": [
+      12,
+      30
+    ],
+    "source": "spots",
+    "blurb": "Skip dinner out and go straight to the sweets."
+  },
+  {
+    "id": "food-truck-night",
+    "name": "Food truck night",
+    "group": "food",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "setting": "outside",
+    "timesOfDay": [
+      "evening"
+    ],
+    "typicalMinutes": 90,
+    "typicalCostForTwo": [
+      25,
+      50
+    ],
+    "source": "spots",
+    "blurb": "Eat your way around a ring of food trucks."
+  },
+  {
+    "id": "takeout-park-picnic",
+    "name": "Takeout and a park",
+    "group": "food",
+    "vibes": [
+      "chill",
+      "romantic"
+    ],
+    "setting": "outside",
+    "timesOfDay": [
+      "midday",
+      "afternoon"
+    ],
+    "typicalMinutes": 90,
+    "typicalCostForTwo": [
+      20,
+      45
+    ],
+    "source": "spots",
+    "blurb": "Pick up takeout and eat it in a park nearby."
+  },
+  {
+    "id": "cooking-class",
+    "name": "Cooking class",
+    "group": "food",
+    "vibes": [
+      "social",
+      "adventurous"
+    ],
+    "setting": "inside",
+    "timesOfDay": [
+      "afternoon",
+      "evening"
+    ],
+    "typicalMinutes": 150,
+    "typicalCostForTwo": [
+      120,
+      250
+    ],
+    "source": "spots",
+    "blurb": "Learn to make something new together."
+  },
+  {
+    "id": "wine-cider-tasting",
+    "name": "Wine or cider tasting",
+    "group": "food",
+    "vibes": [
+      "romantic",
+      "social"
+    ],
+    "setting": "either",
+    "timesOfDay": [
+      "afternoon",
+      "evening"
+    ],
+    "typicalMinutes": 90,
+    "typicalCostForTwo": [
+      30,
+      70
+    ],
+    "source": "spots",
+    "blurb": "Share a tasting flight at an urban winery or cider house."
+  },
+  {
+    "id": "free-museum-day",
+    "name": "Free museum day",
+    "group": "culture",
+    "vibes": [
+      "chill",
+      "cozy"
+    ],
+    "setting": "inside",
+    "timesOfDay": [
+      "morning",
+      "midday",
+      "afternoon"
+    ],
+    "typicalMinutes": 120,
+    "typicalCostForTwo": [
+      0,
+      0
+    ],
+    "source": "events",
+    "blurb": "A museum on the day it costs nothing."
+  },
+  {
+    "id": "art-walk",
+    "name": "Art walk",
+    "group": "culture",
+    "vibes": [
+      "social",
+      "adventurous"
+    ],
+    "setting": "either",
+    "timesOfDay": [
+      "afternoon",
+      "evening"
+    ],
+    "typicalMinutes": 120,
+    "typicalCostForTwo": [
+      0,
+      0
+    ],
+    "source": "events",
+    "blurb": "Gallery hop on a night when every door is open."
+  },
+  {
+    "id": "gallery-opening",
+    "name": "Gallery opening",
+    "group": "culture",
+    "vibes": [
+      "social",
+      "cozy"
+    ],
+    "setting": "inside",
+    "timesOfDay": [
+      "evening"
+    ],
+    "typicalMinutes": 75,
+    "typicalCostForTwo": [
+      0,
+      0
+    ],
+    "source": "events",
+    "blurb": "A new show, a glass of something, and people watching."
+  },
+  {
+    "id": "live-music-free",
+    "name": "Free live music",
+    "group": "culture",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "setting": "either",
+    "timesOfDay": [
+      "afternoon",
+      "evening",
+      "night"
+    ],
+    "typicalMinutes": 120,
+    "typicalCostForTwo": [
+      0,
+      30
+    ],
+    "source": "spots",
+    "blurb": "Live music with no cover charge."
+  },
+  {
+    "id": "comedy-show",
+    "name": "Comedy show",
+    "group": "culture",
+    "vibes": [
+      "social",
+      "cozy"
+    ],
+    "setting": "inside",
+    "timesOfDay": [
+      "evening",
+      "night"
+    ],
+    "typicalMinutes": 120,
+    "typicalCostForTwo": [
+      20,
+      70
+    ],
+    "source": "spots",
+    "blurb": "An evening of strangers telling jokes."
+  },
+  {
+    "id": "theater",
+    "name": "Theater",
+    "group": "culture",
+    "vibes": [
+      "romantic",
+      "cozy"
+    ],
+    "setting": "inside",
+    "timesOfDay": [
+      "afternoon",
+      "evening"
+    ],
+    "typicalMinutes": 150,
+    "typicalCostForTwo": [
+      20,
+      120
+    ],
+    "source": "spots",
+    "blurb": "A play, or a movie in a grand old theater."
+  },
+  {
+    "id": "talk-lecture",
+    "name": "Talk or lecture",
+    "group": "culture",
+    "vibes": [
+      "cozy",
+      "adventurous"
+    ],
+    "setting": "inside",
+    "timesOfDay": [
+      "afternoon",
+      "evening"
+    ],
+    "typicalMinutes": 90,
+    "typicalCostForTwo": [
+      0,
+      30
+    ],
+    "source": "events",
+    "blurb": "Learn something odd together, then argue about it."
+  },
+  {
+    "id": "outdoor-movie",
+    "name": "Outdoor movie",
+    "group": "culture",
+    "vibes": [
+      "romantic",
+      "chill"
+    ],
+    "setting": "outside",
+    "timesOfDay": [
+      "evening",
+      "night"
+    ],
+    "typicalMinutes": 150,
+    "typicalCostForTwo": [
+      0,
+      20
+    ],
+    "source": "events",
+    "blurb": "A film under the sky. Bring a blanket."
+  },
+  {
+    "id": "bookstore-cafe",
+    "name": "Bookstore and a cafe",
+    "group": "culture",
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "setting": "inside",
+    "timesOfDay": [
+      "morning",
+      "midday",
+      "afternoon",
+      "evening"
+    ],
+    "typicalMinutes": 90,
+    "typicalCostForTwo": [
+      10,
+      40
+    ],
+    "source": "spots",
+    "blurb": "Browse the shelves, pick a book for each other, then coffee."
+  },
+  {
+    "id": "dance",
+    "name": "Dancing",
+    "group": "active",
+    "vibes": [
+      "active",
+      "social",
+      "romantic"
+    ],
+    "setting": "inside",
+    "timesOfDay": [
+      "evening",
+      "night"
+    ],
+    "typicalMinutes": 120,
+    "typicalCostForTwo": [
+      0,
+      40
+    ],
+    "source": "spots",
+    "blurb": "A drop-in class or a social dance night."
+  },
+  {
+    "id": "climbing-gym",
+    "name": "Climbing gym",
+    "group": "active",
+    "vibes": [
+      "active",
+      "adventurous"
+    ],
+    "setting": "inside",
+    "timesOfDay": [
+      "midday",
+      "afternoon",
+      "evening"
+    ],
+    "typicalMinutes": 120,
+    "typicalCostForTwo": [
+      50,
+      90
+    ],
+    "source": "spots",
+    "blurb": "Day passes and rental shoes at a climbing gym."
+  },
+  {
+    "id": "roller-skating",
+    "name": "Skating",
+    "group": "active",
+    "vibes": [
+      "active",
+      "social"
+    ],
+    "setting": "either",
+    "timesOfDay": [
+      "afternoon",
+      "evening"
+    ],
+    "typicalMinutes": 120,
+    "typicalCostForTwo": [
+      20,
+      50
+    ],
+    "source": "spots",
+    "blurb": "Lace up for a public skate session."
+  },
+  {
+    "id": "bowling-arcade",
+    "name": "Bowling or arcade",
+    "group": "active",
+    "vibes": [
+      "social",
+      "active"
+    ],
+    "setting": "inside",
+    "timesOfDay": [
+      "afternoon",
+      "evening",
+      "night"
+    ],
+    "typicalMinutes": 120,
+    "typicalCostForTwo": [
+      20,
+      60
+    ],
+    "source": "spots",
+    "blurb": "Bowling, pinball or arcade games. Loser buys snacks."
+  },
+  {
+    "id": "bike-party",
+    "name": "Bike party",
+    "group": "active",
+    "vibes": [
+      "active",
+      "social"
+    ],
+    "setting": "outside",
+    "timesOfDay": [
+      "evening",
+      "night"
+    ],
+    "typicalMinutes": 180,
+    "typicalCostForTwo": [
+      0,
+      0
+    ],
+    "source": "events",
+    "blurb": "A big, slow, friendly group ride with music."
+  },
+  {
+    "id": "street-fair",
+    "name": "Street fair",
+    "group": "events",
+    "vibes": [
+      "social",
+      "adventurous"
+    ],
+    "setting": "outside",
+    "timesOfDay": [
+      "midday",
+      "afternoon",
+      "evening"
+    ],
+    "typicalMinutes": 120,
+    "typicalCostForTwo": [
+      0,
+      0
+    ],
+    "source": "events",
+    "blurb": "Closed streets, food stalls, music and makers.",
+    "extraFoodForTwo": [
+      10,
+      40
+    ]
+  },
+  {
+    "id": "festival",
+    "name": "Festival",
+    "group": "events",
+    "vibes": [
+      "social",
+      "adventurous"
+    ],
+    "setting": "either",
+    "timesOfDay": [
+      "midday",
+      "afternoon",
+      "evening"
+    ],
+    "typicalMinutes": 180,
+    "typicalCostForTwo": [
+      0,
+      60
+    ],
+    "source": "events",
+    "blurb": "A festival worth planning the day around.",
+    "extraFoodForTwo": [
+      10,
+      40
+    ]
+  },
+  {
+    "id": "holiday-market-lights",
+    "name": "Holiday market or lights",
+    "group": "events",
+    "vibes": [
+      "romantic",
+      "cozy"
+    ],
+    "setting": "either",
+    "timesOfDay": [
+      "afternoon",
+      "evening"
+    ],
+    "typicalMinutes": 90,
+    "typicalCostForTwo": [
+      0,
+      40
+    ],
+    "source": "events",
+    "blurb": "Seasonal lights, markets and something warm to drink."
+  },
+  {
+    "id": "seasonal",
+    "name": "Seasonal special",
+    "group": "events",
+    "vibes": [
+      "adventurous",
+      "romantic"
+    ],
+    "setting": "either",
+    "timesOfDay": [
+      "morning",
+      "midday",
+      "afternoon",
+      "evening"
+    ],
+    "typicalMinutes": 120,
+    "typicalCostForTwo": [
+      0,
+      50
+    ],
+    "source": "events",
+    "blurb": "Something that only happens this time of year."
+  },
+  {
+    "id": "ferry-ride",
+    "name": "Ferry ride",
+    "group": "micro-adventure",
+    "vibes": [
+      "romantic",
+      "adventurous"
+    ],
+    "setting": "either",
+    "timesOfDay": [
+      "morning",
+      "midday",
+      "afternoon",
+      "evening"
+    ],
+    "typicalMinutes": 120,
+    "typicalCostForTwo": [
+      20,
+      40
+    ],
+    "source": "spots",
+    "blurb": "Take the ferry across the bay just for the ride."
+  },
+  {
+    "id": "bart-explore",
+    "name": "BART to somewhere new",
+    "group": "micro-adventure",
+    "vibes": [
+      "adventurous",
+      "chill"
+    ],
+    "setting": "either",
+    "timesOfDay": [
+      "midday",
+      "afternoon",
+      "evening"
+    ],
+    "typicalMinutes": 180,
+    "typicalCostForTwo": [
+      10,
+      50
+    ],
+    "source": "template",
+    "blurb": "Ride BART to a stop neither of you has explored, get off, and wander.",
+    "ideas": [
+      "Rockridge",
+      "North Berkeley",
+      "Fruitvale",
+      "Lake Merritt",
+      "El Cerrito Plaza",
+      "16th St Mission",
+      "24th St Mission",
+      "Glen Park",
+      "Ashby",
+      "MacArthur",
+      "19th St Oakland",
+      "Embarcadero",
+      "Orinda",
+      "Lafayette",
+      "Walnut Creek",
+      "Castro Valley"
+    ]
+  },
+  {
+    "id": "tourists-at-home",
+    "name": "Tourists in our own city",
+    "group": "micro-adventure",
+    "vibes": [
+      "adventurous",
+      "chill"
+    ],
+    "setting": "either",
+    "timesOfDay": [
+      "morning",
+      "midday",
+      "afternoon"
+    ],
+    "typicalMinutes": 120,
+    "typicalCostForTwo": [
+      0,
+      50
+    ],
+    "source": "spots",
+    "blurb": "Do the thing visitors do that you never have."
+  },
+  {
+    "id": "steam-train-carousel",
+    "name": "Steam train or carousel",
+    "group": "micro-adventure",
+    "vibes": [
+      "romantic",
+      "chill"
+    ],
+    "setting": "outside",
+    "timesOfDay": [
+      "midday",
+      "afternoon"
+    ],
+    "typicalMinutes": 60,
+    "typicalCostForTwo": [
+      8,
+      20
+    ],
+    "source": "spots",
+    "blurb": "Ride something small and old fashioned, just because."
+  },
+  {
+    "id": "cook-new-cuisine",
+    "name": "Cook a new cuisine",
+    "group": "home",
+    "vibes": [
+      "cozy",
+      "adventurous"
+    ],
+    "setting": "inside",
+    "timesOfDay": [
+      "afternoon",
+      "evening"
+    ],
+    "typicalMinutes": 150,
+    "typicalCostForTwo": [
+      20,
+      50
+    ],
+    "source": "template",
+    "blurb": "Pick a cuisine neither of you has cooked and make dinner together.",
+    "ideas": [
+      "Ethiopian",
+      "Thai",
+      "Peruvian",
+      "Korean",
+      "Georgian",
+      "Lebanese",
+      "Sichuan",
+      "Oaxacan",
+      "Filipino",
+      "Persian",
+      "Vietnamese",
+      "Moroccan"
+    ]
+  },
+  {
+    "id": "themed-movie-night",
+    "name": "Themed movie night",
+    "group": "home",
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "setting": "inside",
+    "timesOfDay": [
+      "evening",
+      "night"
+    ],
+    "typicalMinutes": 150,
+    "typicalCostForTwo": [
+      0,
+      20
+    ],
+    "source": "template",
+    "blurb": "Pick a theme, make the snacks match, and leave the phones in another room.",
+    "ideas": [
+      "a film from the year you met",
+      "a country neither of you has visited",
+      "each other's childhood favorite",
+      "a bad movie on purpose",
+      "a classic you both pretend to have seen",
+      "an animated double feature",
+      "a director's first film"
+    ]
+  },
+  {
+    "id": "game-night",
+    "name": "Game night",
+    "group": "home",
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "setting": "inside",
+    "timesOfDay": [
+      "evening",
+      "night"
+    ],
+    "typicalMinutes": 120,
+    "typicalCostForTwo": [
+      0,
+      15
+    ],
+    "source": "template",
+    "blurb": "Two-player games, a scoreboard, and a silly prize.",
+    "ideas": [
+      "cards and a running tally",
+      "a cooperative board game",
+      "a jigsaw puzzle and a playlist",
+      "a video game neither of you has played",
+      "trivia you write for each other"
+    ]
+  },
+  {
+    "id": "at-home-tasting",
+    "name": "At-home tasting",
+    "group": "home",
+    "vibes": [
+      "cozy",
+      "romantic"
+    ],
+    "setting": "inside",
+    "timesOfDay": [
+      "afternoon",
+      "evening"
+    ],
+    "typicalMinutes": 90,
+    "typicalCostForTwo": [
+      15,
+      50
+    ],
+    "source": "template",
+    "blurb": "A blind tasting at the kitchen table, scored seriously.",
+    "ideas": [
+      "three chocolates",
+      "local cheeses",
+      "hot sauces",
+      "olive oils",
+      "three bottles of wine under $15",
+      "ice creams",
+      "teas",
+      "sparkling waters"
+    ]
+  }
+]
