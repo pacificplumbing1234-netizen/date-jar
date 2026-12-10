@@ -37,6 +37,7 @@ Local keys go in `.env.local` (git-ignored). In GitHub they are Actions secrets.
 - A past event is a ruined night: anything without a parseable date is dropped, past items are pruned, every card links to its listing.
 - Official RSS or Atom feeds only. Respect robots.txt. Never scrape, never work around a block. One User-Agent, set in `lib/site.ts`.
 - Never geocode events on a schedule (Nominatim policy). Events get a zone from `places.json`.
+- The bar is a very premium, polished feel (Blake, 2026-12-10). Judge every UI change against it: fewer things, each done with care.
 - UI work follows the Emil Kowalski skills (`emil-design-eng`, `apple-design`, `mobile-native`, `review-animations`, `pick-ui-library`). Install with `npx skills@latest add emilkowalski/skills`. Drawer is Base UI Drawer and toasts are Sonner, per `pick-ui-library`.
 - Blake works from his phone. Keep messages to him short.
 
