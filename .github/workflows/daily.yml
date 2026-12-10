@@ -1,0 +1,59 @@
+name: Daily events
+
+on:
+  schedule:
+    - cron: "17 12 * * *" # 4:17am PST / 5:17am PDT (cron is UTC; an odd minute avoids peak delays)
+  workflow_dispatch:
+    inputs:
+      publish:
+        description: "Publish the result. Untick for a test run that changes nothing on the site."
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: data-writes
+  cancel-in-progress: false
+
+jobs:
+  events:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+
+      # Catch anything added since the last two-hourly collect.
+      - run: npm run collect
+
+      # Weekly source health check (Mondays, and on every manual run).
+      - name: Check feeds
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] || [ "$(date -u +%u)" = "1" ]; then
+            npm run feeds:check
+          fi
+
+      - name: Build events
+        run: npm run pipeline -- $DRY
+        env:
+          # A manual run with "publish" unticked builds everything and commits nothing.
+          DRY: ${{ github.event_name == 'workflow_dispatch' && !inputs.publish && '--dry' || '' }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+
+      # Never publish data that would fail the build.
+      - run: npm run validate
+
+      - name: Commit
+        if: github.event_name != 'workflow_dispatch' || inputs.publish
+        run: |
+          git config user.name "date-jar-bot"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet || (git commit -m "events: $(TZ=America/Los_Angeles date +%F)" && git pull --rebase && git push)
+      # Milestone 6: one tiny authenticated read here keeps the free Supabase project awake.

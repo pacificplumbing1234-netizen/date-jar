@@ -80,7 +80,7 @@ export function dedupe(
 
   // 2. Same story we already published under another URL in the last 30 days.
   const publishedTitles = Object.values(seen.items)
-    .filter((e) => e.r === "published" && e.t)
+    .filter((e) => e.r === "kept" && e.t)
     .map((e) => titleTokens(e.t!));
 
   // 3. Near-duplicate titles within this run.

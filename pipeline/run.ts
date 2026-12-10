@@ -1,0 +1,328 @@
+/**
+ * npm run pipeline              the daily run: inbox to data/events.json
+ * npm run pipeline -- --dry     same, but write nothing (safe to repeat)
+ *
+ * load new inbox items
+ *   -> parse the title in code: date prefix, price suffix, brackets
+ *   -> drop anything undated or already past
+ *   -> listings that match a recurring or annual rule confirm that rule's date
+ *   -> group repeats of one event (same cleaned title) into one event with occurrences
+ *   -> Haiku triage and tag (needs ANTHROPIC_API_KEY; without it listings wait in the inbox)
+ *   -> locate (zone)
+ *   -> prune past occurrences and anything in hidden.json
+ *   -> write data/events.json, data/seen.json, data/report/YYYY-MM-DD.json
+ */
+import { createHash } from "node:crypto";
+import fs from "node:fs";
+import os from "node:os";
+import path from "node:path";
+import { z } from "zod";
+import {
+  AnnualSchema,
+  EventsFileSchema,
+  KindSchema,
+  PlaceSchema,
+  RecurringSchema,
+  VenueSchema,
+  type DatedEvent,
+} from "../lib/schema";
+import { addDays, pacificToDate, parseClock } from "../lib/picker/time";
+import { jaccard, titleTokens } from "./dedupe";
+import { describeError, getUsage, MODEL } from "./llm";
+import { locate } from "./locate";
+import { parseListingTitle, plainPunctuation, titleKey, type ParsedPrice } from "./parse-title";
+import { sourceById } from "./sources";
+import {
+  DATA_DIR,
+  loadHidden,
+  loadInbox,
+  loadSeen,
+  pacificDate,
+  pruneInbox,
+  pruneSeen,
+  readJson,
+  REPORT_DIR,
+  SEEN_FILE,
+  writeJson,
+  type InboxItem,
+  type SeenEntry,
+} from "./store";
+import { tagListings, type TagInput } from "./tag";
+
+try {
+  process.loadEnvFile(".env.local");
+} catch {
+  // No local env file: keys come from the environment (GitHub Actions secrets).
+}
+
+const DRY = process.argv.includes("--dry");
+/** How far ahead an event may be and still be kept. */
+const HORIZON_DAYS = 120;
+/** Two titles this alike are the same event listed twice. */
+const SAME_EVENT = 0.85;
+
+const warnings: string[] = [];
+const log = (msg: string) => console.log(`[pipeline] ${msg}`);
+const warn = (msg: string) => {
+  warnings.push(msg);
+  console.warn(`[pipeline] WARNING: ${msg}`);
+};
+
+function load<T extends z.ZodType>(file: string, schema: T): z.infer<T> {
+  return schema.parse(JSON.parse(fs.readFileSync(path.join(DATA_DIR, file), "utf8")));
+}
+
+interface Listing {
+  item: InboxItem;
+  date: string;
+  title: string;
+  price: ParsedPrice | null;
+  hints: string[];
+}
+
+interface Group {
+  key: string;
+  id: string;
+  title: string;
+  listings: Listing[];
+}
+
+function hasCredentials(): boolean {
+  return (
+    Boolean(process.env.ANTHROPIC_API_KEY || process.env.ANTHROPIC_AUTH_TOKEN || process.env.ANTHROPIC_PROFILE) ||
+    fs.existsSync(path.join(os.homedir(), ".config", "anthropic"))
+  );
+}
+
+async function main() {
+  const now = new Date();
+  const today = pacificDate(now);
+  const horizon = addDays(today, HORIZON_DAYS);
+  const report: Record<string, unknown> = { date: today, startedAt: now.toISOString(), dry: DRY, model: MODEL };
+
+  const kinds = load("kinds.json", z.array(KindSchema));
+  const places = load("places.json", z.array(PlaceSchema));
+  const venues = load("venues.json", z.array(VenueSchema));
+  const recurring = load("recurring.json", z.array(RecurringSchema));
+  const annual = load("annual.json", z.array(AnnualSchema));
+  const hidden = loadHidden();
+  const seen = loadSeen();
+  const existing = readJson<{ events: DatedEvent[] }>(path.join(DATA_DIR, "events.json"), { events: [] }).events ?? [];
+  const mark = (id: string, r: SeenEntry["r"], t: string) => {
+    seen.items[id] = { date: today, r, t: t.slice(0, 90) };
+  };
+
+  // 1. New inbox items from event sources.
+  const inbox = loadInbox().filter((i) => sourceById(i.sourceId)?.use === "events" && !seen.items[i.id]);
+  const counts = { inbox: inbox.length, undated: 0, past: 0, tooFar: 0, hidden: 0, confirmedRules: 0, listings: 0 };
+
+  // 2. Parse in code, drop what has no usable date.
+  const listings: Listing[] = [];
+  for (const item of inbox) {
+    const parsed = parseListingTitle(item.title);
+    if (hidden.ids.includes(item.id) || hidden.urls.includes(item.url)) {
+      counts.hidden++;
+      mark(item.id, "rejected", item.title);
+    } else if (!parsed.date || !parsed.title) {
+      counts.undated++;
+      mark(item.id, "undated", item.title);
+    } else if (parsed.date < today) {
+      counts.past++;
+      mark(item.id, "past", item.title);
+    } else if (parsed.date > horizon) {
+      counts.tooFar++; // left unseen: it will be picked up once it is closer, if still in the inbox
+    } else {
+      listings.push({ item, date: parsed.date, title: parsed.title, price: parsed.price, hints: parsed.hints });
+    }
+  }
+
+  // 3. A listing that matches a hand-made rule confirms that rule's date instead
+  //    of becoming a second copy of the same thing.
+  const rules = [...recurring, ...annual];
+  const confirmed: string[] = [];
+  const free: Listing[] = [];
+  for (const l of listings) {
+    const hay = ` ${titleKey(l.title)} `;
+    const rule = rules.find((r) => hay.includes(` ${titleKey(r.confirmPattern)} `));
+    if (!rule) {
+      free.push(l);
+      continue;
+    }
+    const dates = new Set(rule.confirmedDates ?? []);
+    if (!dates.has(l.date)) {
+      dates.add(l.date);
+      confirmed.push(`${rule.id} ${l.date}`);
+    }
+    rule.confirmedDates = [...dates].filter((d) => d >= today).sort();
+    // The listing states a price the rule did not have: take the fact from the source.
+    if (rule.cost.free === null && l.price) {
+      rule.cost = { ...rule.cost, free: l.price.free, minPerPerson: l.price.minPerPerson, maxPerPerson: l.price.maxPerPerson, note: l.price.note ?? null };
+    }
+    rule.lastConfirmed = today;
+    counts.confirmedRules++;
+    mark(l.item.id, "rule", l.item.title);
+  }
+  for (const r of rules) if (r.confirmedDates) r.confirmedDates = r.confirmedDates.filter((d) => d >= today);
+  counts.listings = free.length;
+
+  // 4. Group per-date listings of one event.
+  const groups: Group[] = [];
+  for (const l of free) {
+    const key = titleKey(l.title);
+    const tokens = titleTokens(l.title);
+    const hit = groups.find((g) => g.key === key || jaccard(tokens, titleTokens(g.title)) >= SAME_EVENT);
+    if (hit) hit.listings.push(l);
+    else groups.push({ key, id: `ev-${createHash("sha1").update(key).digest("hex").slice(0, 10)}`, title: l.title, listings: [l] });
+  }
+
+  // 5. Groups that are already events just gain occurrences; the rest need tagging.
+  const byId = new Map(existing.map((e) => [e.id, e]));
+  const fresh = groups.filter((g) => !byId.has(g.id));
+  const occurrencesFor = (g: Group, startTime: string | null, endTime: string | null) => {
+    const start = parseClock(startTime);
+    const end = parseClock(endTime);
+    return [...new Set(g.listings.map((l) => l.date))].sort().map((date) => ({
+      // Midnight with no end means "the listing gave no time".
+      start: pacificToDate(date, start ?? 0).toISOString(),
+      ...(start !== null && end !== null ? { end: pacificToDate(end > start ? date : addDays(date, 1), end).toISOString() } : {}),
+    }));
+  };
+  for (const g of groups) {
+    const ev = byId.get(g.id);
+    if (!ev) continue;
+    const first = ev.occurrences[0];
+    const known = new Set(ev.occurrences.map((o) => pacificDate(new Date(o.start))));
+    const startClock = first ? new Date(first.start) : null;
+    for (const l of g.listings) {
+      if (!known.has(l.date)) {
+        // Reuse the clock time the event already has.
+        const template = occurrencesFor({ ...g, listings: [l] }, null, null)[0];
+        if (startClock && first) {
+          const minutes = Math.round((startClock.getTime() - pacificToDate(pacificDate(startClock), 0).getTime()) / 60_000);
+          template.start = pacificToDate(l.date, minutes).toISOString();
+        }
+        ev.occurrences.push(template);
+        known.add(l.date);
+      }
+      mark(l.item.id, "kept", l.item.title);
+    }
+    ev.occurrences.sort((a, b) => a.start.localeCompare(b.start));
+  }
+
+  // 6. Triage and tag.
+  const kept: DatedEvent[] = [];
+  const rejected: { title: string; why: string; score: number }[] = [];
+  if (fresh.length === 0) {
+    log("nothing new to tag");
+  } else if (!hasCredentials()) {
+    warn(`ANTHROPIC_API_KEY is not set, so ${fresh.length} new event(s) are waiting in the inbox untagged. Add it as a GitHub Actions secret.`);
+    report.waitingForKey = fresh.length;
+  } else {
+    const inputs: TagInput[] = fresh.map((g) => {
+      const l = g.listings[0];
+      return {
+        id: g.id,
+        title: [g.title, ...l.hints.map((h) => `(${h})`)].join(" "),
+        dates: [...new Set(g.listings.map((x) => x.date))].sort(),
+        price: l.price ? (l.price.free ? "FREE" : `$${l.price.minPerPerson}${l.price.maxPerPerson && l.price.maxPerPerson !== l.price.minPerPerson ? ` to $${l.price.maxPerPerson}` : ""}`) : "not stated",
+        categories: l.item.rssCategories.filter((c) => !/select one|sponsored|top pick|annual event|in person/i.test(c)),
+        description: plainPunctuation(g.listings.map((x) => x.item.description).sort((a, b) => b.length - a.length)[0] ?? ""),
+      };
+    });
+    try {
+      const { results, counts: tagCounts } = await tagListings(inputs, kinds, log);
+      report.tag = tagCounts;
+      if (tagCounts.failedBatches > 0) warn(`${tagCounts.failedBatches} tag batch(es) were skipped and will be retried tomorrow`);
+      for (const g of fresh) {
+        const t = results.get(g.id);
+        if (!t) continue; // batch failed: stays unseen, tried again next run
+        if (!t.keep) {
+          rejected.push({ title: g.title, why: t.reject || "below the bar", score: t.dateScore });
+          for (const l of g.listings) mark(l.item.id, "rejected", l.item.title);
+          continue;
+        }
+        const l = [...g.listings].sort((a, b) => a.date.localeCompare(b.date))[0];
+        const price = l.price;
+        const where = locate(
+          [l.item.rssCategories.join(" | "), l.hints.join(" | "), g.title, [t.venue, t.neighborhood, t.city].filter(Boolean).join(" | "), l.item.description],
+          venues,
+          places,
+        );
+        kept.push({
+          id: g.id,
+          kind: t.kind,
+          title: g.title,
+          occurrences: occurrencesFor(g, t.startTime, t.endTime),
+          venue: where.venue ?? t.venue,
+          city: t.city,
+          neighborhood: t.neighborhood,
+          zone: where.zone,
+          cost: price
+            ? { free: price.free, minPerPerson: price.minPerPerson, maxPerPerson: price.maxPerPerson, note: price.note }
+            : { free: t.priceStated === "free", minPerPerson: null, maxPerPerson: null, note: t.priceStated === "unknown" ? "Price not stated, check the listing" : null },
+          rsvpRequired: t.rsvpRequired,
+          setting: t.setting,
+          vibes: t.vibes,
+          minutes: t.minutes,
+          dateScore: Math.max(6, t.dateScore),
+          summary: t.summary || g.title,
+          url: l.item.url,
+          source: l.item.sourceId,
+          firstSeen: today,
+        });
+        for (const x of g.listings) mark(x.item.id, "kept", x.item.title);
+      }
+    } catch (err) {
+      warn(`tagging failed, new events wait for the next run: ${describeError(err)}`);
+    }
+  }
+
+  // 7. Merge, prune the past and anything hidden.
+  const nowIso = now.toISOString();
+  const todayStart = pacificToDate(today, 0).toISOString();
+  const events = [...existing, ...kept]
+    .filter((e) => !hidden.ids.includes(e.id) && !hidden.urls.includes(e.url))
+    .map((e) => ({ ...e, occurrences: e.occurrences.filter((o) => (o.end ?? o.start) >= (o.end ? nowIso : todayStart)) }))
+    .filter((e) => e.occurrences.length > 0)
+    .sort((a, b) => a.occurrences[0].start.localeCompare(b.occurrences[0].start));
+  const checked = EventsFileSchema.parse({ generatedAt: nowIso, events });
+
+  const in14 = pacificToDate(addDays(today, 14), 0).toISOString();
+  const next14 = checked.events.filter((e) => e.occurrences.some((o) => o.start < in14)).length;
+  if (next14 < 25) warn(`only ${next14} date-worthy events in the next 14 days (target 25). If this lasts three days, add sources before loosening the bar.`);
+
+  const usage = getUsage();
+  Object.assign(report, {
+    counts,
+    newEvents: kept.map((e) => `${e.dateScore} [${e.kind}] ${e.title} (${e.zone})`),
+    rejected: rejected.sort((a, b) => b.score - a.score).map((r) => `${r.score} ${r.title}: ${r.why}`),
+    confirmedRules: confirmed,
+    unknownZones: kept.filter((e) => e.zone === "unknown").map((e) => e.title),
+    totals: { events: checked.events.length, next14Days: next14 },
+    usage,
+    warnings,
+    finishedAt: new Date().toISOString(),
+  });
+  log(`inbox ${counts.inbox}: ${counts.undated} undated, ${counts.past} past, ${counts.confirmedRules} confirmed a rule, ${fresh.length} new event(s), ${kept.length} kept, ${rejected.length} rejected`);
+  log(`events.json: ${checked.events.length} events, ${next14} in the next 14 days. Model cost about $${usage.estimatedCostUsd}`);
+  for (const e of kept) log(`kept ${e.dateScore} [${e.kind}] ${e.title} (${e.zone})`);
+  for (const r of rejected.slice(0, 30)) log(`rejected ${r.score} ${r.title}: ${r.why}`);
+
+  if (DRY) {
+    log("dry run: nothing written");
+    return;
+  }
+  writeJson(path.join(DATA_DIR, "events.json"), checked);
+  writeJson(path.join(DATA_DIR, "recurring.json"), recurring);
+  writeJson(path.join(DATA_DIR, "annual.json"), annual);
+  writeJson(SEEN_FILE, pruneSeen(seen, today));
+  writeJson(path.join(REPORT_DIR, `${today}.json`), report);
+  const removed = pruneInbox(today);
+  if (removed > 0) log(`removed ${removed} old inbox file(s)`);
+  // Supabase keep-alive ping goes here at milestone 6 (PLAN.md section 5).
+}
+
+main().catch((err) => {
+  console.error(`[pipeline] FAILED: ${describeError(err)}`);
+  process.exit(1);
+});

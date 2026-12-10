@@ -1,0 +1,642 @@
+[
+  {
+    "id": "moes-books-berkeley",
+    "kinds": [
+      "bookstore-cafe"
+    ],
+    "name": "Moe's Books",
+    "city": "Berkeley",
+    "neighborhood": "Southside",
+    "address": "2476 Telegraph Ave",
+    "geocodeQuery": "2476 Telegraph Avenue, Berkeley, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "minutes": 75,
+    "bestTime": null,
+    "bookingNeeded": false,
+    "bartFriendly": false,
+    "tips": "Open daily 11am to 7pm. Used and rare books, easy to lose an hour.",
+    "url": "https://www.moesbooks.com/",
+    "sourceUrl": "https://www.moesbooks.com/",
+    "lastVerified": "2026-12-10",
+    "status": "active",
+    "lat": 37.86548,
+    "lng": -122.25881
+  },
+  {
+    "id": "pegasus-books-downtown-berkeley",
+    "kinds": [
+      "bookstore-cafe"
+    ],
+    "name": "Pegasus Books Downtown",
+    "city": "Berkeley",
+    "neighborhood": "Downtown",
+    "address": "2349 Shattuck Ave",
+    "geocodeQuery": "2349 Shattuck Avenue, Berkeley, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "minutes": 60,
+    "bestTime": null,
+    "bookingNeeded": false,
+    "bartFriendly": true,
+    "tips": "New, used and sale books plus LPs and DVDs, a short walk from BART.",
+    "url": "https://pegasusbooks.com/",
+    "sourceUrl": "http://www.visitberkeley.com/directory/pegasus-books-downtown",
+    "lastVerified": "2026-12-10",
+    "status": "active",
+    "lat": 37.86654,
+    "lng": -122.2672
+  },
+  {
+    "id": "bookmark-bookstore-oakland",
+    "kinds": [
+      "bookstore-cafe"
+    ],
+    "name": "The Bookmark Bookstore",
+    "city": "Oakland",
+    "neighborhood": "Old Oakland",
+    "address": "933 Broadway",
+    "geocodeQuery": "933 Broadway, Oakland, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "minutes": 45,
+    "bestTime": null,
+    "bookingNeeded": false,
+    "bartFriendly": true,
+    "tips": "Volunteer-run library bookstore, open daily 11am to 5pm (6pm Saturday). Closed Dec 25.",
+    "url": "https://www.fopl.org/the-bookmark",
+    "sourceUrl": "https://www.fopl.org/the-bookmark",
+    "lastVerified": "2026-12-10",
+    "status": "active",
+    "lat": 37.80154,
+    "lng": -122.27324
+  },
+  {
+    "id": "walden-pond-books-oakland",
+    "kinds": [
+      "bookstore-cafe"
+    ],
+    "name": "Walden Pond Books",
+    "city": "Oakland",
+    "neighborhood": "Grand Avenue",
+    "address": "3316 Grand Ave",
+    "geocodeQuery": "3316 Grand Avenue, Oakland, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "minutes": 60,
+    "bestTime": null,
+    "bookingNeeded": false,
+    "bartFriendly": false,
+    "tips": "Used and rare books since 1973, on a Grand Avenue block with cafes.",
+    "url": "https://www.waldenpondbooks.com/",
+    "sourceUrl": "https://VisitOakland.com/blog/post/discover-hidden-gems-the-top-10-bookstores-in-oakland-ca/",
+    "lastVerified": "2026-12-10",
+    "status": "active",
+    "lat": 37.81292,
+    "lng": -122.24669
+  },
+  {
+    "id": "books-inc-alameda",
+    "kinds": [
+      "bookstore-cafe"
+    ],
+    "name": "Books Inc. Alameda",
+    "city": "Alameda",
+    "neighborhood": "Park Street",
+    "address": "1344 Park St",
+    "geocodeQuery": "1344 Park Street, Alameda, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "minutes": 45,
+    "bestTime": null,
+    "bookingNeeded": false,
+    "bartFriendly": false,
+    "tips": "Open until 8pm Sunday to Thursday, 9pm Fri and Sat, on busy Park Street.",
+    "url": "https://www.booksinc.com/",
+    "sourceUrl": "https://www.booksinc.com/",
+    "lastVerified": "2026-12-10",
+    "status": "active",
+    "lat": 37.76345,
+    "lng": -122.24311
+  },
+  {
+    "id": "sf-bay-ferry-jack-london-square",
+    "kinds": [
+      "ferry-ride"
+    ],
+    "name": "SF Bay Ferry from Jack London Square",
+    "city": "Oakland",
+    "neighborhood": "Jack London Square",
+    "address": null,
+    "geocodeQuery": "Oakland Ferry Terminal, Jack London Square, Oakland, California",
+    "costForTwo": null,
+    "setting": "outside",
+    "vibes": [
+      "romantic",
+      "adventurous"
+    ],
+    "minutes": 120,
+    "bestTime": "sunset",
+    "bookingNeeded": false,
+    "bartFriendly": false,
+    "tips": "Year-round weekday and weekend sailings to the SF Ferry Building or Pier 41.",
+    "url": "https://sanfranciscobayferry.com/",
+    "sourceUrl": "https://jacklondonsquare.com/stores/sf-bay-ferry-jack-london-square/",
+    "lastVerified": "2026-12-10",
+    "status": "active",
+    "lat": 37.79451,
+    "lng": -122.28019
+  },
+  {
+    "id": "sf-bay-ferry-alameda-main-street",
+    "kinds": [
+      "ferry-ride"
+    ],
+    "name": "SF Bay Ferry from Alameda Main Street",
+    "city": "Alameda",
+    "neighborhood": "Alameda Landing",
+    "address": "2990 Main Street",
+    "geocodeQuery": "2990 Main Street, Alameda, California",
+    "costForTwo": null,
+    "setting": "outside",
+    "vibes": [
+      "romantic",
+      "adventurous"
+    ],
+    "minutes": 120,
+    "bestTime": "sunset",
+    "bookingNeeded": false,
+    "bartFriendly": false,
+    "tips": "Free parking lot at the terminal. Route also stops at Jack London Square.",
+    "url": "https://sanfranciscobayferry.com/",
+    "sourceUrl": "https://www.alamedaca.gov/ferryparking",
+    "lastVerified": "2026-12-10",
+    "status": "active",
+    "lat": 37.79026,
+    "lng": -122.29335
+  },
+  {
+    "id": "sequoia-diner-oakland",
+    "kinds": [
+      "brunch"
+    ],
+    "name": "Sequoia Diner",
+    "city": "Oakland",
+    "neighborhood": "Dimond",
+    "address": "3719 MacArthur Blvd",
+    "geocodeQuery": "3719 MacArthur Boulevard, Oakland, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "social"
+    ],
+    "minutes": 75,
+    "bestTime": "morning",
+    "closedDays": [
+      2
+    ],
+    "bookingNeeded": false,
+    "bartFriendly": false,
+    "tips": "Breakfast and lunch only, closes at 2pm, shut Tuesdays and Dec 25.",
+    "url": "https://www.sequoiadiner.com/",
+    "sourceUrl": "https://www.sequoiadiner.com/",
+    "lastVerified": "2026-12-10",
+    "status": "active",
+    "lat": 37.79178,
+    "lng": -122.19916
+  },
+  {
+    "id": "sauls-deli-berkeley",
+    "kinds": [
+      "brunch"
+    ],
+    "name": "Saul's Restaurant and Delicatessen",
+    "city": "Berkeley",
+    "neighborhood": "Gourmet Ghetto",
+    "address": "1475 Shattuck Avenue",
+    "geocodeQuery": "1475 Shattuck Avenue, Berkeley, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "social"
+    ],
+    "minutes": 75,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "bartFriendly": true,
+    "tips": "Open daily 8am to 9pm, so breakfast any day of the week.",
+    "url": "https://www.saulsdeli.com/",
+    "sourceUrl": "https://www.saulsdeli.com/",
+    "lastVerified": "2026-12-10",
+    "status": "active",
+    "lat": 37.88072,
+    "lng": -122.26892
+  },
+  {
+    "id": "lois-the-pie-queen-oakland",
+    "kinds": [
+      "brunch"
+    ],
+    "name": "Lois the Pie Queen",
+    "city": "Oakland",
+    "neighborhood": "Temescal",
+    "address": "851 60th St",
+    "geocodeQuery": "851 60th Street, Oakland, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "social"
+    ],
+    "minutes": 75,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "bartFriendly": false,
+    "tips": "No reservations and no credit cards, so bring cash. Opens 8am daily.",
+    "url": "https://www.loisthepiequeen.com/",
+    "sourceUrl": "https://www.loisthepiequeen.com/",
+    "lastVerified": "2026-12-10",
+    "status": "active",
+    "lat": 37.84477,
+    "lng": -122.27294
+  },
+  {
+    "id": "sams-log-cabin-albany",
+    "kinds": [
+      "brunch"
+    ],
+    "name": "Sam's Log Cabin",
+    "city": "Albany",
+    "neighborhood": "San Pablo Ave",
+    "address": "945 San Pablo Ave",
+    "geocodeQuery": "945 San Pablo Avenue, Albany, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "minutes": 75,
+    "bestTime": "morning",
+    "closedDays": [
+      1
+    ],
+    "bookingNeeded": false,
+    "bartFriendly": false,
+    "tips": "Open Tuesday to Sunday 8am to 2pm, closed Mondays. Street parking only.",
+    "url": "https://www.samslogcabin.net/",
+    "sourceUrl": "https://www.samslogcabin.net/",
+    "lastVerified": "2026-12-10",
+    "status": "active",
+    "lat": 37.88861,
+    "lng": -122.29819
+  },
+  {
+    "id": "the-marsh-berkeley",
+    "kinds": [
+      "theater",
+      "comedy-show"
+    ],
+    "name": "The Marsh Berkeley",
+    "city": "Berkeley",
+    "neighborhood": "Downtown",
+    "address": "2120 Allston Way",
+    "geocodeQuery": "2120 Allston Way, Berkeley, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "social"
+    ],
+    "minutes": 100,
+    "bestTime": "night",
+    "bookingNeeded": true,
+    "bartFriendly": true,
+    "tips": "Solo shows and cabaret in a small room. Check the calendar for Berkeley dates.",
+    "url": "https://www.themarsh.org/",
+    "sourceUrl": "https://www.themarsh.org/",
+    "lastVerified": "2026-12-10",
+    "status": "active",
+    "lat": 37.86925,
+    "lng": -122.26717
+  },
+  {
+    "id": "berkeley-rep-berkeley",
+    "kinds": [
+      "theater"
+    ],
+    "name": "Berkeley Repertory Theatre",
+    "city": "Berkeley",
+    "neighborhood": "Downtown",
+    "address": "2025 Addison Street",
+    "geocodeQuery": "2025 Addison Street, Berkeley, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "romantic",
+      "cozy"
+    ],
+    "minutes": 150,
+    "bestTime": "night",
+    "bookingNeeded": true,
+    "bartFriendly": true,
+    "tips": "Check the calendar before you go, there can be weeks between shows.",
+    "url": "https://www.berkeleyrep.org/",
+    "sourceUrl": "https://www.broadwayworld.com/san-francisco/article/LIBERATION-LEOPOLDSTADT-and-More-Set-for-Berkeley-Repertory-Theatre-2627-Season-20260415",
+    "lastVerified": "2026-12-10",
+    "status": "active",
+    "lat": 37.87128,
+    "lng": -122.26971
+  },
+  {
+    "id": "new-parkway-theater-oakland",
+    "kinds": [
+      "theater"
+    ],
+    "name": "The New Parkway Theater",
+    "city": "Oakland",
+    "neighborhood": "Uptown",
+    "address": "474 24th St",
+    "geocodeQuery": "474 24th Street, Oakland, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "chill",
+      "social"
+    ],
+    "minutes": 150,
+    "bestTime": "night",
+    "bookingNeeded": true,
+    "bartFriendly": true,
+    "tips": "Second-run films and theme nights; a $1 movie day is listed for Dec 22.",
+    "url": "https://www.thenewparkway.com/",
+    "sourceUrl": "https://www.510families.com/locations/the-new-parkway-theater/",
+    "lastVerified": "2026-12-10",
+    "status": "active",
+    "lat": 37.81393,
+    "lng": -122.26748
+  },
+  {
+    "id": "starry-plough-berkeley",
+    "kinds": [
+      "live-music-free",
+      "dance"
+    ],
+    "name": "The Starry Plough",
+    "city": "Berkeley",
+    "neighborhood": "Ashby",
+    "address": "3101 Shattuck Ave",
+    "geocodeQuery": "3101 Shattuck Avenue, Berkeley, California",
+    "costForTwo": "free",
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "active"
+    ],
+    "minutes": 120,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "bartFriendly": true,
+    "tips": "Free weekly Sunday Irish session and Monday ceili dance; ticketed shows other nights.",
+    "url": "https://www.thestarryplough.com/",
+    "sourceUrl": "https://www.thestarryplough.com/",
+    "lastVerified": "2026-12-10",
+    "status": "active",
+    "lat": 37.853,
+    "lng": -122.26594,
+    "closedDays": [
+      2,
+      3,
+      4,
+      5,
+      6
+    ]
+  },
+  {
+    "id": "church-of-8-wheels-sf",
+    "kinds": [
+      "roller-skating"
+    ],
+    "name": "The Church of 8 Wheels",
+    "city": "San Francisco",
+    "neighborhood": "Western Addition",
+    "address": "554 Fillmore St",
+    "geocodeQuery": "554 Fillmore Street, San Francisco, California",
+    "costForTwo": [
+      30,
+      30
+    ],
+    "setting": "inside",
+    "vibes": [
+      "active",
+      "social"
+    ],
+    "minutes": 120,
+    "bestTime": "night",
+    "bookingNeeded": true,
+    "bartFriendly": false,
+    "tips": "Roller disco in a former church. Rentals are $5 extra, tickets are on Eventbrite.",
+    "url": "https://churchof8wheels.com/",
+    "sourceUrl": "https://timeout.com/san-francisco/nightlife/church-of-8-wheels",
+    "lastVerified": "2026-12-10",
+    "status": "active",
+    "lat": 37.77478,
+    "lng": -122.43057
+  },
+  {
+    "id": "spark-social-sf",
+    "kinds": [
+      "food-truck-night"
+    ],
+    "name": "SPARK Social SF",
+    "city": "San Francisco",
+    "neighborhood": "Mission Bay",
+    "address": "601 Mission Bay Blvd North",
+    "geocodeQuery": "601 Mission Bay Boulevard North, San Francisco, California",
+    "costForTwo": null,
+    "setting": "outside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 90,
+    "bestTime": null,
+    "bookingNeeded": false,
+    "bartFriendly": false,
+    "tips": "Open daily 11am to 9pm, with food trucks rotating and two bars.",
+    "url": "https://visitsparksocial.com/",
+    "sourceUrl": "https://visitsparksocial.com/",
+    "lastVerified": "2026-12-10",
+    "status": "active",
+    "lat": 37.77072,
+    "lng": -122.39159
+  },
+  {
+    "id": "bridges-rock-gym-el-cerrito",
+    "kinds": [
+      "climbing-gym"
+    ],
+    "name": "Bridges Rock Gym",
+    "city": "El Cerrito",
+    "neighborhood": null,
+    "address": "5635 San Diego St",
+    "geocodeQuery": "5635 San Diego Street, El Cerrito, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "active",
+      "adventurous"
+    ],
+    "minutes": 90,
+    "bestTime": null,
+    "bookingNeeded": false,
+    "bartFriendly": false,
+    "tips": "Non-members climb from noon on weekdays; weekends open 8:45am to 7:30pm.",
+    "url": "https://www.bridgesrockgym.com/",
+    "sourceUrl": "https://www.bridgesrockgym.com/",
+    "lastVerified": "2026-12-10",
+    "status": "active",
+    "lat": 37.90011,
+    "lng": -122.30742
+  },
+  {
+    "id": "emporium-arcade-bar-sf",
+    "kinds": [
+      "bowling-arcade"
+    ],
+    "name": "Emporium Arcade Bar",
+    "city": "San Francisco",
+    "neighborhood": "NoPa",
+    "address": "616 Divisadero St",
+    "geocodeQuery": "616 Divisadero Street, San Francisco, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "active",
+      "social"
+    ],
+    "minutes": 120,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "bartFriendly": false,
+    "tips": "Arcade and bar in one room; the site lists events through late December.",
+    "url": "https://www.emporiumarcadebar.com/",
+    "sourceUrl": "https://www.emporiumarcadebar.com/",
+    "lastVerified": "2026-12-10",
+    "status": "active",
+    "lat": 37.77536,
+    "lng": -122.4375
+  },
+  {
+    "id": "musee-mecanique-sf",
+    "kinds": [
+      "bowling-arcade"
+    ],
+    "name": "Musee Mecanique",
+    "city": "San Francisco",
+    "neighborhood": "Fisherman's Wharf",
+    "address": "Pier 45",
+    "geocodeQuery": "Musee Mecanique, Pier 45, San Francisco, California",
+    "costForTwo": "free",
+    "setting": "inside",
+    "vibes": [
+      "active",
+      "chill",
+      "cozy"
+    ],
+    "minutes": 60,
+    "bestTime": null,
+    "bookingNeeded": false,
+    "bartFriendly": false,
+    "tips": "Free to enter; most antique machines cost 25 or 50 cents, so bring coins.",
+    "url": "https://museemecanique.com/",
+    "sourceUrl": "https://timeout.com/san-francisco/museums/musee-mecanique",
+    "lastVerified": "2026-12-10",
+    "status": "active",
+    "lat": 37.80925,
+    "lng": -122.41579
+  },
+  {
+    "id": "sfsu-observatory-sf",
+    "kinds": [
+      "stargazing"
+    ],
+    "name": "SF State Observatory public nights",
+    "city": "San Francisco",
+    "neighborhood": "Lakeside",
+    "address": "1600 Holloway Avenue",
+    "geocodeQuery": "1600 Holloway Avenue, San Francisco, California",
+    "costForTwo": "free",
+    "setting": "outside",
+    "vibes": [
+      "romantic",
+      "adventurous",
+      "chill"
+    ],
+    "minutes": 75,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "bartFriendly": false,
+    "tips": "Free rooftop telescope nights in clear weather; fall nights ended Dec 4, check for spring.",
+    "url": "https://www.sfsu.edu/departments/physics-and-astronomy",
+    "sourceUrl": "https://sf.funcheap.com/sf-states-free-public-rooftop-stargazing-nights-w-huge-telescope-final-week-of-2026-2/",
+    "lastVerified": "2026-12-10",
+    "status": "seasonal-closed",
+    "lat": 37.72061,
+    "lng": -122.48077
+  },
+  {
+    "id": "punch-line-comedy-club-sf",
+    "kinds": [
+      "comedy-show"
+    ],
+    "name": "Punch Line Comedy Club",
+    "city": "San Francisco",
+    "neighborhood": "Financial District",
+    "address": "444 Battery Street",
+    "geocodeQuery": "444 Battery Street, San Francisco, California",
+    "costForTwo": [
+      55,
+      64
+    ],
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 120,
+    "bestTime": "night",
+    "bookingNeeded": true,
+    "bartFriendly": true,
+    "tips": "18+ with a 2-drink minimum; Sunday night SF Comedy Showcase is a lower-key pick.",
+    "url": "https://www.punchlinecomedyclub.com/",
+    "sourceUrl": "https://www.ticketmaster.com/punch-line-comedy-club-san-francisco-tickets-san-francisco/venue/229425",
+    "lastVerified": "2026-12-10",
+    "status": "active",
+    "lat": 37.79553,
+    "lng": -122.40012
+  }
+]

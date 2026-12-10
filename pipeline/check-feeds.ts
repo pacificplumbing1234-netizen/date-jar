@@ -18,6 +18,7 @@ import {
 } from "./store";
 
 const STALE_DAYS = 14;
+const COLLECT_INTERVAL_HOURS = 2;
 
 async function checkOne(source: Source, previous?: FeedHealth): Promise<FeedHealth> {
   const base: FeedHealth = {
@@ -28,6 +29,8 @@ async function checkOne(source: Source, previous?: FeedHealth): Promise<FeedHeal
     status: 0,
     itemCount: 0,
     newestItem: null,
+    spanHours: null,
+    tooFast: false,
     itemsPerDay7d: 0,
     consecutiveFailures: previous?.consecutiveFailures ?? 0,
     disabled: false,
@@ -44,6 +47,10 @@ async function checkOne(source: Source, previous?: FeedHealth): Promise<FeedHeal
       const dated = items.filter((i) => i.publishedAt).map((i) => new Date(i.publishedAt!).getTime());
       if (dated.length) {
         base.newestItem = new Date(Math.max(...dated)).toISOString();
+        // How much time one fetch covers. A feed whose newest items span less than
+        // the collector interval can lose items between polls (PLAN.md milestone 5).
+        base.spanHours = Math.round(((Math.max(...dated) - Math.min(...dated)) / 3_600_000) * 10) / 10;
+        base.tooFast = dated.length >= 10 && base.spanHours < COLLECT_INTERVAL_HOURS;
         const weekAgo = Date.now() - 7 * 86_400_000;
         base.itemsPerDay7d = Math.round((dated.filter((t) => t >= weekAgo).length / 7) * 10) / 10;
       }
@@ -89,6 +96,8 @@ async function main() {
       ok: f.ok ? "yes" : "NO",
       items: f.itemCount,
       newest: f.newestItem ? f.newestItem.slice(0, 10) : "-",
+      "span (h)": f.spanHours ?? "-",
+      "too fast": f.tooFast ? "YES" : "",
       "per day (7d)": f.itemsPerDay7d,
       state: f.disabled
           ? `disabled: ${f.disabledReason}`

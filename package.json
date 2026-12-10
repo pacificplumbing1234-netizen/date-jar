@@ -8,7 +8,7 @@
     "start": "next start",
     "lint": "eslint",
     "typecheck": "tsc --noEmit",
-    "test": "tsx --test lib/picker/picker.test.ts",
+    "test": "tsx --test lib/picker/picker.test.ts pipeline/pipeline.test.ts",
     "validate": "tsx scripts/validate-data.ts",
     "geocode": "tsx scripts/geocode.ts",
     "collect": "tsx pipeline/collect.ts",

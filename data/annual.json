@@ -3,24 +3,13 @@
     "id": "oakland-zoo-glowfari",
     "kind": "holiday-market-lights",
     "name": "Glowfari at the Oakland Zoo",
-    "usualMonths": [
-      11,
-      12,
-      1
-    ],
-    "usualTiming": "early November to end of January",
-    "nextDates": {
-      "start": "2026-11-06",
-      "end": "2027-01-31"
-    },
-    "dailyStart": "16:30",
-    "dailyEnd": "21:00",
-    "daysOfWeek": null,
     "venue": "Oakland Zoo",
     "address": "9777 Golf Links Rd",
     "city": "Oakland",
     "neighborhood": "Knowland Park",
     "geocodeQuery": "Oakland Zoo, 9777 Golf Links Road, Oakland, California",
+    "lat": 37.75079,
+    "lng": -122.14515,
     "cost": {
       "free": false,
       "minPerPerson": null,
@@ -59,31 +48,31 @@
     "url": "https://www.oaklandzoo.org/events/glowfari",
     "sourceUrl": "https://www.oaklandzoo.org/events/glowfari",
     "status": "active",
-    "lat": 37.75079,
-    "lng": -122.14515
-  },
-  {
-    "id": "walnut-creek-on-ice",
-    "kind": "seasonal",
-    "name": "Walnut Creek on Ice",
     "usualMonths": [
       11,
       12,
       1
     ],
-    "usualTiming": "late November to mid January",
+    "usualTiming": "early November to end of January",
     "nextDates": {
-      "start": "2026-11-24",
-      "end": "2027-01-18"
+      "start": "2026-11-06",
+      "end": "2027-01-31"
     },
-    "dailyStart": null,
-    "dailyEnd": null,
-    "daysOfWeek": null,
+    "dailyStart": "16:30",
+    "dailyEnd": "21:00",
+    "daysOfWeek": null
+  },
+  {
+    "id": "walnut-creek-on-ice",
+    "kind": "seasonal",
+    "name": "Walnut Creek on Ice",
     "venue": "Civic Park",
     "address": "1365 Civic Dr",
     "city": "Walnut Creek",
     "neighborhood": null,
     "geocodeQuery": "Civic Park, 1365 Civic Drive, Walnut Creek, California",
+    "lat": 37.90298,
+    "lng": -122.06033,
     "cost": {
       "free": false,
       "minPerPerson": 20,
@@ -105,31 +94,34 @@
     "url": "https://walnutcreekdowntown.com/walnut-creek-on-ice/",
     "sourceUrl": "https://walnutcreekdowntown.com/walnut-creek-on-ice/",
     "status": "active",
-    "lat": 37.90298,
-    "lng": -122.06033
-  },
-  {
-    "id": "union-square-ice-rink",
-    "kind": "seasonal",
-    "name": "Union Square Ice Rink",
     "usualMonths": [
       11,
       12,
       1
     ],
-    "usualTiming": "early November to mid January",
+    "usualTiming": "late November to mid January",
     "nextDates": {
-      "start": "2026-11-04",
+      "start": "2026-11-24",
       "end": "2027-01-18"
     },
-    "dailyStart": "10:00",
-    "dailyEnd": "23:00",
+    "dailyStart": null,
+    "dailyEnd": null,
     "daysOfWeek": null,
+    "confirmedDates": [
+      "2026-12-11"
+    ]
+  },
+  {
+    "id": "union-square-ice-rink",
+    "kind": "seasonal",
+    "name": "Union Square Ice Rink",
     "venue": "Union Square Ice Rink",
     "address": "333 Post St",
     "city": "San Francisco",
     "neighborhood": "Union Square",
     "geocodeQuery": "333 Post Street, San Francisco, California",
+    "lat": 37.78812,
+    "lng": -122.40749,
     "cost": {
       "free": false,
       "minPerPerson": 17,
@@ -152,34 +144,36 @@
     "url": "https://unionsquareicerink.com",
     "sourceUrl": "https://unionsquareicerink.com/plan-your-visit/",
     "status": "active",
-    "lat": 37.78812,
-    "lng": -122.40749
+    "usualMonths": [
+      11,
+      12,
+      1
+    ],
+    "usualTiming": "early November to mid January",
+    "nextDates": {
+      "start": "2026-11-04",
+      "end": "2027-01-18"
+    },
+    "dailyStart": "10:00",
+    "dailyEnd": "23:00",
+    "daysOfWeek": null
   },
   {
     "id": "union-square-winter-walk",
     "kind": "holiday-market-lights",
     "name": "Winter Walk at Union Square",
-    "usualMonths": [
-      12
-    ],
-    "usualTiming": "much of December on Maiden Lane",
-    "nextDates": {
-      "start": "2026-12-09",
-      "end": "2026-12-27"
-    },
-    "dailyStart": "11:00",
-    "dailyEnd": "19:00",
-    "daysOfWeek": null,
     "venue": "Maiden Lane",
     "address": "Maiden Lane between Stockton and Kearny",
     "city": "San Francisco",
     "neighborhood": "Union Square",
     "geocodeQuery": "Maiden Lane, San Francisco, California",
+    "lat": 37.78834,
+    "lng": -122.40437,
     "cost": {
-      "free": null,
-      "minPerPerson": null,
-      "maxPerPerson": null,
-      "note": "Admission not stated on the pages"
+      "free": true,
+      "minPerPerson": 0,
+      "maxPerPerson": 0,
+      "note": null
     },
     "rsvpRequired": false,
     "setting": "outside",
@@ -200,31 +194,38 @@
     "url": "https://www.goldengate.org/events/winter-walk---union-square/",
     "sourceUrl": "https://www.visitunionsquaresf.com/winter-walk",
     "status": "active",
-    "lat": 37.78834,
-    "lng": -122.40437
+    "usualMonths": [
+      12
+    ],
+    "usualTiming": "much of December on Maiden Lane",
+    "nextDates": {
+      "start": "2026-12-09",
+      "end": "2026-12-27"
+    },
+    "dailyStart": "11:00",
+    "dailyEnd": "19:00",
+    "daysOfWeek": null,
+    "confirmedDates": [
+      "2026-12-12",
+      "2026-12-13",
+      "2026-12-18",
+      "2026-12-19",
+      "2026-12-20",
+      "2026-12-21",
+      "2026-12-26"
+    ]
   },
   {
     "id": "christmas-in-the-park-san-jose",
     "kind": "holiday-market-lights",
     "name": "Christmas in the Park (San Jose)",
-    "usualMonths": [
-      11,
-      12,
-      1
-    ],
-    "usualTiming": "day after Thanksgiving to early January",
-    "nextDates": {
-      "start": "2026-11-27",
-      "end": "2027-01-03"
-    },
-    "dailyStart": null,
-    "dailyEnd": null,
-    "daysOfWeek": null,
     "venue": "Downtown San Jose (Plaza de Cesar Chavez)",
     "address": null,
     "city": "San Jose",
     "neighborhood": "Downtown",
     "geocodeQuery": "Plaza de Cesar Chavez, San Jose, California",
+    "lat": 37.33216,
+    "lng": -121.8896,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -247,33 +248,31 @@
     "url": "https://christmasinthepark.com",
     "sourceUrl": "https://christmasinthepark.com",
     "status": "active",
-    "lat": 37.33216,
-    "lng": -121.8896
+    "usualMonths": [
+      11,
+      12,
+      1
+    ],
+    "usualTiming": "day after Thanksgiving to early January",
+    "nextDates": {
+      "start": "2026-11-27",
+      "end": "2027-01-03"
+    },
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": null
   },
   {
     "id": "great-dickens-christmas-fair",
     "kind": "festival",
     "name": "The Great Dickens Christmas Fair",
-    "usualMonths": [
-      11,
-      12
-    ],
-    "usualTiming": "five weekends from late November to just before Christmas",
-    "nextDates": {
-      "start": "2026-11-21",
-      "end": "2026-12-20"
-    },
-    "dailyStart": "10:00",
-    "dailyEnd": "18:00",
-    "daysOfWeek": [
-      0,
-      6
-    ],
     "venue": "Cow Palace",
     "address": "2600 Geneva Ave",
     "city": "Daly City",
     "neighborhood": null,
     "geocodeQuery": "Cow Palace, 2600 Geneva Avenue, Daly City, California",
+    "lat": 37.70676,
+    "lng": -122.41869,
     "cost": {
       "free": false,
       "minPerPerson": null,
@@ -296,29 +295,33 @@
     "url": "https://www.dickensfair.com/",
     "sourceUrl": "https://www.dickensfair.com/",
     "status": "active",
-    "lat": 37.70676,
-    "lng": -122.41869
+    "usualMonths": [
+      11,
+      12
+    ],
+    "usualTiming": "five weekends from late November to just before Christmas",
+    "nextDates": {
+      "start": "2026-11-21",
+      "end": "2026-12-20"
+    },
+    "dailyStart": "10:00",
+    "dailyEnd": "18:00",
+    "daysOfWeek": [
+      0,
+      6
+    ]
   },
   {
     "id": "telegraph-holiday-street-fair",
     "kind": "street-fair",
     "name": "Telegraph Avenue Holiday Street Fair",
-    "usualMonths": [
-      12
-    ],
-    "usualTiming": "two weekends and the days before Christmas Eve",
-    "nextDates": {
-      "start": "2026-12-12",
-      "end": "2026-12-24"
-    },
-    "dailyStart": "11:00",
-    "dailyEnd": "18:00",
-    "daysOfWeek": null,
     "venue": "Telegraph Avenue",
     "address": "Telegraph Ave from Bancroft to Dwight",
     "city": "Berkeley",
     "neighborhood": "Telegraph",
     "geocodeQuery": "Telegraph Avenue and Haste Street, Berkeley, California",
+    "lat": 37.8614,
+    "lng": -122.25897,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -348,32 +351,29 @@
     "url": "https://www.visitberkeley.com/blog/telegraph-holiday-street-fair/",
     "sourceUrl": "https://www.visitberkeley.com/blog/telegraph-holiday-street-fair/",
     "status": "active",
-    "lat": 37.8614,
-    "lng": -122.25897
+    "usualMonths": [
+      12
+    ],
+    "usualTiming": "two weekends and the days before Christmas Eve",
+    "nextDates": {
+      "start": "2026-12-12",
+      "end": "2026-12-24"
+    },
+    "dailyStart": "11:00",
+    "dailyEnd": "18:00",
+    "daysOfWeek": null
   },
   {
     "id": "fourth-street-holiday-lights",
     "kind": "holiday-market-lights",
     "name": "Holidays on Fourth Street lights (Berkeley)",
-    "usualMonths": [
-      11,
-      12,
-      1,
-      2
-    ],
-    "usualTiming": "lights on from mid November into February",
-    "nextDates": {
-      "start": "2026-11-14",
-      "end": "2027-01-31"
-    },
-    "dailyStart": null,
-    "dailyEnd": null,
-    "daysOfWeek": null,
     "venue": "Fourth Street shopping district",
     "address": "Fourth St near Delaware St",
     "city": "Berkeley",
     "neighborhood": "Fourth Street",
     "geocodeQuery": "Fourth Street, Berkeley, California",
+    "lat": 37.86467,
+    "lng": -122.29895,
     "cost": {
       "free": null,
       "minPerPerson": null,
@@ -396,31 +396,32 @@
     "url": "https://www.visitberkeley.com/blog/fourth-street-berkeley-christmas-lights/",
     "sourceUrl": "https://www.visitberkeley.com/blog/fourth-street-berkeley-christmas-lights/",
     "status": "active",
-    "lat": 37.86467,
-    "lng": -122.29895
+    "usualMonths": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "usualTiming": "lights on from mid November into February",
+    "nextDates": {
+      "start": "2026-11-14",
+      "end": "2027-01-31"
+    },
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": null
   },
   {
     "id": "filoli-holiday-lights",
     "kind": "holiday-market-lights",
     "name": "Holiday Lights at Filoli",
-    "usualMonths": [
-      11,
-      12,
-      1
-    ],
-    "usualTiming": "mid November to about January 10",
-    "nextDates": {
-      "start": "2026-11-14",
-      "end": "2027-01-10"
-    },
-    "dailyStart": "16:00",
-    "dailyEnd": "22:00",
-    "daysOfWeek": null,
     "venue": "Filoli Historic House and Garden",
     "address": "86 Canada Rd",
     "city": "Woodside",
     "neighborhood": null,
     "geocodeQuery": "Filoli, 86 Canada Road, Woodside, California",
+    "lat": 37.46992,
+    "lng": -122.31135,
     "cost": {
       "free": false,
       "minPerPerson": null,
@@ -444,29 +445,31 @@
     "url": "https://filoli.org/?p=19757",
     "sourceUrl": "https://filoli.org/?p=19757",
     "status": "active",
-    "lat": 37.46992,
-    "lng": -122.31135
+    "usualMonths": [
+      11,
+      12,
+      1
+    ],
+    "usualTiming": "mid November to about January 10",
+    "nextDates": {
+      "start": "2026-11-14",
+      "end": "2027-01-10"
+    },
+    "dailyStart": "16:00",
+    "dailyEnd": "22:00",
+    "daysOfWeek": null
   },
   {
     "id": "lets-glow-sf",
     "kind": "holiday-market-lights",
     "name": "Let's Glow SF",
-    "usualMonths": [
-      12
-    ],
-    "usualTiming": "ten nights in early December",
-    "nextDates": {
-      "start": "2026-12-04",
-      "end": "2026-12-13"
-    },
-    "dailyStart": null,
-    "dailyEnd": null,
-    "daysOfWeek": null,
     "venue": "Downtown San Francisco (Ferry Building, 101 California, Pacific Exchange, Hobart Building, Yerba Buena Lane, Salesforce Tower)",
     "address": null,
     "city": "San Francisco",
     "neighborhood": "Financial District",
     "geocodeQuery": "Ferry Building, San Francisco, California",
+    "lat": 37.79555,
+    "lng": -122.39347,
     "cost": {
       "free": null,
       "minPerPerson": null,
@@ -489,28 +492,29 @@
     "url": "https://downtownsf.org",
     "sourceUrl": "https://www.sftravel.com/article/your-guide-to-lets-glow-sf",
     "status": "active",
-    "lat": 37.79555,
-    "lng": -122.39347
+    "usualMonths": [
+      12
+    ],
+    "usualTiming": "ten nights in early December",
+    "nextDates": {
+      "start": "2026-12-04",
+      "end": "2026-12-13"
+    },
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": null
   },
   {
     "id": "sf-chinese-new-year-parade",
     "kind": "festival",
     "name": "San Francisco Chinese New Year Parade",
-    "usualMonths": [
-      2
-    ],
-    "usualTiming": "a Saturday evening in February after Lunar New Year",
-    "nextDates": {
-      "start": "2027-02-20"
-    },
-    "dailyStart": "17:15",
-    "dailyEnd": null,
-    "daysOfWeek": null,
     "venue": "Second and Market Streets (parade start)",
     "address": "2nd St at Market St",
     "city": "San Francisco",
     "neighborhood": "Downtown",
     "geocodeQuery": "Second Street and Market Street, San Francisco, California",
+    "lat": 37.78524,
+    "lng": -122.3953,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -532,29 +536,28 @@
     "url": "https://chineseparade.com",
     "sourceUrl": "https://chineseparade.com/tickets/",
     "status": "active",
-    "lat": 37.78524,
-    "lng": -122.3953
+    "usualMonths": [
+      2
+    ],
+    "usualTiming": "a Saturday evening in February after Lunar New Year",
+    "nextDates": {
+      "start": "2027-02-20"
+    },
+    "dailyStart": "17:15",
+    "dailyEnd": null,
+    "daysOfWeek": null
   },
   {
     "id": "bay-area-book-festival",
     "kind": "festival",
     "name": "Bay Area Book Festival",
-    "usualMonths": [
-      6
-    ],
-    "usualTiming": "a weekend in early June",
-    "nextDates": {
-      "start": "2027-06-04",
-      "end": "2027-06-06"
-    },
-    "dailyStart": null,
-    "dailyEnd": null,
-    "daysOfWeek": null,
     "venue": "Downtown Berkeley",
     "address": null,
     "city": "Berkeley",
     "neighborhood": "Downtown Berkeley",
     "geocodeQuery": "Downtown Berkeley, Berkeley, California",
+    "lat": 37.8701,
+    "lng": -122.26814,
     "cost": {
       "free": null,
       "minPerPerson": null,
@@ -577,29 +580,29 @@
     "url": "https://baybookfest.org",
     "sourceUrl": "https://baybookfest.org",
     "status": "active",
-    "lat": 37.8701,
-    "lng": -122.26814
+    "usualMonths": [
+      6
+    ],
+    "usualTiming": "a weekend in early June",
+    "nextDates": {
+      "start": "2027-06-04",
+      "end": "2027-06-06"
+    },
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": null
   },
   {
     "id": "himalayan-fair",
     "kind": "festival",
     "name": "Himalayan Fair",
-    "usualMonths": [
-      5
-    ],
-    "usualTiming": "a weekend in mid May",
-    "nextDates": null,
-    "dailyStart": "10:00",
-    "dailyEnd": null,
-    "daysOfWeek": [
-      0,
-      6
-    ],
     "venue": "Live Oak Park",
     "address": null,
     "city": "Berkeley",
     "neighborhood": "North Berkeley",
     "geocodeQuery": "Live Oak Park, Berkeley, California",
+    "lat": 37.88438,
+    "lng": -122.26926,
     "cost": {
       "free": null,
       "minPerPerson": null,
@@ -621,29 +624,29 @@
     "url": "https://www.himalayanfair.net",
     "sourceUrl": "https://www.himalayanfair.net",
     "status": "active",
-    "lat": 37.88438,
-    "lng": -122.26926
+    "usualMonths": [
+      5
+    ],
+    "usualTiming": "a weekend in mid May",
+    "nextDates": null,
+    "dailyStart": "10:00",
+    "dailyEnd": null,
+    "daysOfWeek": [
+      0,
+      6
+    ]
   },
   {
     "id": "hardly-strictly-bluegrass",
     "kind": "festival",
     "name": "Hardly Strictly Bluegrass",
-    "usualMonths": [
-      10
-    ],
-    "usualTiming": "a Friday to Sunday in early October",
-    "nextDates": {
-      "start": "2027-10-08",
-      "end": "2027-10-10"
-    },
-    "dailyStart": null,
-    "dailyEnd": null,
-    "daysOfWeek": null,
     "venue": "Golden Gate Park",
     "address": null,
     "city": "San Francisco",
     "neighborhood": "Golden Gate Park",
     "geocodeQuery": "Speedway Meadow, Golden Gate Park, San Francisco, California",
+    "lat": 37.76937,
+    "lng": -122.48218,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -666,26 +669,29 @@
     "url": "https://www.hardlystrictlybluegrass.com",
     "sourceUrl": "https://www.hardlystrictlybluegrass.com",
     "status": "active",
-    "lat": 37.76937,
-    "lng": -122.48218
+    "usualMonths": [
+      10
+    ],
+    "usualTiming": "a Friday to Sunday in early October",
+    "nextDates": {
+      "start": "2027-10-08",
+      "end": "2027-10-10"
+    },
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": null
   },
   {
     "id": "solano-avenue-stroll",
     "kind": "street-fair",
     "name": "Solano Avenue Stroll",
-    "usualMonths": [
-      9
-    ],
-    "usualTiming": "second Sunday in September",
-    "nextDates": null,
-    "dailyStart": null,
-    "dailyEnd": null,
-    "daysOfWeek": null,
     "venue": "Solano Avenue",
     "address": null,
     "city": "Berkeley",
     "neighborhood": "Solano Avenue",
     "geocodeQuery": "Solano Avenue, Berkeley, California",
+    "lat": 37.8914,
+    "lng": -122.2769,
     "cost": {
       "free": null,
       "minPerPerson": null,
@@ -707,26 +713,26 @@
     "url": "https://www.solanostroll.org",
     "sourceUrl": "https://www.solanostroll.org",
     "status": "active",
-    "lat": 37.8914,
-    "lng": -122.2769
+    "usualMonths": [
+      9
+    ],
+    "usualTiming": "second Sunday in September",
+    "nextDates": null,
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": null
   },
   {
     "id": "oakland-pride",
     "kind": "festival",
     "name": "Oakland Pride Parade and Festival",
-    "usualMonths": [
-      8
-    ],
-    "usualTiming": "a Sunday in mid August",
-    "nextDates": null,
-    "dailyStart": "10:30",
-    "dailyEnd": "18:00",
-    "daysOfWeek": null,
     "venue": "Frank Ogawa Plaza",
     "address": null,
     "city": "Oakland",
     "neighborhood": "Downtown",
     "geocodeQuery": "Frank H. Ogawa Plaza, Oakland, California",
+    "lat": 37.80517,
+    "lng": -122.27188,
     "cost": {
       "free": null,
       "minPerPerson": null,
@@ -748,26 +754,26 @@
     "url": "https://oaklandpride.org",
     "sourceUrl": "https://oaklandpride.org",
     "status": "active",
-    "lat": 37.80517,
-    "lng": -122.27188
+    "usualMonths": [
+      8
+    ],
+    "usualTiming": "a Sunday in mid August",
+    "nextDates": null,
+    "dailyStart": "10:30",
+    "dailyEnd": "18:00",
+    "daysOfWeek": null
   },
   {
     "id": "temescal-street-fair",
     "kind": "street-fair",
     "name": "Temescal Street Fair",
-    "usualMonths": [
-      7
-    ],
-    "usualTiming": "a Saturday in July",
-    "nextDates": null,
-    "dailyStart": "11:00",
-    "dailyEnd": "19:00",
-    "daysOfWeek": null,
     "venue": "Telegraph Avenue in Temescal",
     "address": "Telegraph Ave between 45th and 51st St",
     "city": "Oakland",
     "neighborhood": "Temescal",
     "geocodeQuery": "Temescal, Oakland, California",
+    "lat": 37.83599,
+    "lng": -122.2626,
     "cost": {
       "free": null,
       "minPerPerson": null,
@@ -789,26 +795,26 @@
     "url": "https://www.visitoakland.com/events/annual-events/temescal-street-fair/",
     "sourceUrl": "https://www.visitoakland.com/events/annual-events/temescal-street-fair/",
     "status": "active",
-    "lat": 37.83599,
-    "lng": -122.2626
+    "usualMonths": [
+      7
+    ],
+    "usualTiming": "a Saturday in July",
+    "nextDates": null,
+    "dailyStart": "11:00",
+    "dailyEnd": "19:00",
+    "daysOfWeek": null
   },
   {
     "id": "laurel-streetfair",
     "kind": "street-fair",
     "name": "Laurel StreetFair World Music Festival",
-    "usualMonths": [
-      8
-    ],
-    "usualTiming": "a Saturday in August",
-    "nextDates": null,
-    "dailyStart": "11:00",
-    "dailyEnd": "19:00",
-    "daysOfWeek": null,
     "venue": "MacArthur Blvd in the Laurel District",
     "address": "MacArthur Blvd between 35th Ave and Maybelle Ave",
     "city": "Oakland",
     "neighborhood": "Laurel",
     "geocodeQuery": "Laurel, Oakland, California",
+    "lat": 37.79122,
+    "lng": -122.19718,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -830,29 +836,26 @@
     "url": "https://www.visitoakland.com/events/annual-events/laurel-streetfair/",
     "sourceUrl": "https://www.visitoakland.com/events/annual-events/laurel-streetfair/",
     "status": "active",
-    "lat": 37.79122,
-    "lng": -122.19718
+    "usualMonths": [
+      8
+    ],
+    "usualTiming": "a Saturday in August",
+    "nextDates": null,
+    "dailyStart": "11:00",
+    "dailyEnd": "19:00",
+    "daysOfWeek": null
   },
   {
     "id": "oaktoberfest-dimond",
     "kind": "festival",
     "name": "Oaktoberfest in the Dimond",
-    "usualMonths": [
-      10
-    ],
-    "usualTiming": "a Saturday and Sunday in early October",
-    "nextDates": null,
-    "dailyStart": "11:00",
-    "dailyEnd": "19:00",
-    "daysOfWeek": [
-      0,
-      6
-    ],
     "venue": "Dimond District",
     "address": "Fruitvale Ave and MacArthur Blvd",
     "city": "Oakland",
     "neighborhood": "Dimond",
     "geocodeQuery": "Fruitvale Avenue and MacArthur Boulevard, Oakland, California",
+    "lat": 37.79978,
+    "lng": -122.21458,
     "cost": {
       "free": null,
       "minPerPerson": null,
@@ -874,27 +877,29 @@
     "url": "https://www.oaktoberfest.org",
     "sourceUrl": "https://www.oaktoberfest.org/about",
     "status": "active",
-    "lat": 37.79978,
-    "lng": -122.21458
+    "usualMonths": [
+      10
+    ],
+    "usualTiming": "a Saturday and Sunday in early October",
+    "nextDates": null,
+    "dailyStart": "11:00",
+    "dailyEnd": "19:00",
+    "daysOfWeek": [
+      0,
+      6
+    ]
   },
   {
     "id": "fruitvale-dia-de-los-muertos",
     "kind": "festival",
     "name": "Oakland Dia de los Muertos Festival (Fruitvale)",
-    "usualMonths": [
-      10,
-      11
-    ],
-    "usualTiming": "a Sunday around late October or early November",
-    "nextDates": null,
-    "dailyStart": "10:00",
-    "dailyEnd": "17:00",
-    "daysOfWeek": null,
     "venue": "Fruitvale Village",
     "address": null,
     "city": "Oakland",
     "neighborhood": "Fruitvale",
     "geocodeQuery": "Fruitvale Village, Oakland, California",
+    "lat": 37.77543,
+    "lng": -122.22418,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -917,29 +922,27 @@
     "url": "https://unitycouncil.org/dia-de-los-muertos",
     "sourceUrl": "https://unitycouncil.org/dia-de-los-muertos",
     "status": "active",
-    "lat": 37.77543,
-    "lng": -122.22418
+    "usualMonths": [
+      10,
+      11
+    ],
+    "usualTiming": "a Sunday around late October or early November",
+    "nextDates": null,
+    "dailyStart": "10:00",
+    "dailyEnd": "17:00",
+    "daysOfWeek": null
   },
   {
     "id": "sf-cherry-blossom-festival",
     "kind": "festival",
     "name": "Northern California Cherry Blossom Festival",
-    "usualMonths": [
-      4
-    ],
-    "usualTiming": "two April weekends in Japantown",
-    "nextDates": null,
-    "dailyStart": null,
-    "dailyEnd": null,
-    "daysOfWeek": [
-      0,
-      6
-    ],
     "venue": "Japantown",
     "address": null,
     "city": "San Francisco",
     "neighborhood": "Japantown",
     "geocodeQuery": "Japantown, San Francisco, California",
+    "lat": 37.78558,
+    "lng": -122.42981,
     "cost": {
       "free": null,
       "minPerPerson": null,
@@ -962,28 +965,29 @@
     "url": "https://sfcherryblossom.org",
     "sourceUrl": "https://www.goldengate.org/events/northern-california-cherry-blossom-festival/",
     "status": "active",
-    "lat": 37.78558,
-    "lng": -122.42981
+    "usualMonths": [
+      4
+    ],
+    "usualTiming": "two April weekends in Japantown",
+    "nextDates": null,
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": [
+      0,
+      6
+    ]
   },
   {
     "id": "stern-grove-festival",
     "kind": "live-music-free",
     "name": "Stern Grove Festival",
-    "usualMonths": [
-      6,
-      7,
-      8
-    ],
-    "usualTiming": "summer concert season",
-    "nextDates": null,
-    "dailyStart": null,
-    "dailyEnd": null,
-    "daysOfWeek": null,
     "venue": "Sigmund Stern Grove",
     "address": "19th Ave at Sloat Blvd",
     "city": "San Francisco",
     "neighborhood": "Sunset",
     "geocodeQuery": "Sigmund Stern Grove, 19th Avenue and Sloat Boulevard, San Francisco, California",
+    "lat": 37.73609,
+    "lng": -122.4786,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -1006,28 +1010,28 @@
     "url": "https://www.sterngrove.org",
     "sourceUrl": "https://www.sterngrove.org",
     "status": "active",
-    "lat": 37.73609,
-    "lng": -122.4786
+    "usualMonths": [
+      6,
+      7,
+      8
+    ],
+    "usualTiming": "summer concert season",
+    "nextDates": null,
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": null
   },
   {
     "id": "east-bay-wildflower-season",
     "kind": "seasonal",
     "name": "East Bay wildflower season (Sunol, Briones, Black Diamond Mines)",
-    "usualMonths": [
-      3,
-      4,
-      5
-    ],
-    "usualTiming": "end of March through beginning of May",
-    "nextDates": null,
-    "dailyStart": null,
-    "dailyEnd": null,
-    "daysOfWeek": null,
     "venue": "East Bay Regional Parks (Sunol Wilderness, Briones, Black Diamond Mines and others)",
     "address": null,
     "city": "Oakland",
     "neighborhood": null,
     "geocodeQuery": "Sunol Regional Wilderness, California",
+    "lat": 37.52638,
+    "lng": -121.82645,
     "cost": {
       "free": null,
       "minPerPerson": null,
@@ -1050,7 +1054,15 @@
     "url": "https://ebparks.org/parks/nature/wildflowers",
     "sourceUrl": "https://ebparks.org/parks/nature/wildflowers",
     "status": "active",
-    "lat": 37.52638,
-    "lng": -121.82645
+    "usualMonths": [
+      3,
+      4,
+      5
+    ],
+    "usualTiming": "end of March through beginning of May",
+    "nextDates": null,
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": null
   }
 ]

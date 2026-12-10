@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-10",
+  "startedAt": "2026-12-10T19:08:06.028Z",
+  "dry": false,
+  "model": "claude-haiku-5-5",
+  "waitingForKey": 2,
+  "counts": {
+    "inbox": 10,
+    "undated": 0,
+    "past": 0,
+    "tooFar": 0,
+    "hidden": 0,
+    "confirmedRules": 8,
+    "listings": 2
+  },
+  "newEvents": [],
+  "rejected": [],
+  "confirmedRules": [
+    "walnut-creek-on-ice 2026-12-11",
+    "union-square-winter-walk 2026-12-21",
+    "union-square-winter-walk 2026-12-26",
+    "union-square-winter-walk 2026-12-20",
+    "union-square-winter-walk 2026-12-19",
+    "union-square-winter-walk 2026-12-18",
+    "union-square-winter-walk 2026-12-13",
+    "union-square-winter-walk 2026-12-12"
+  ],
+  "unknownZones": [],
+  "totals": {
+    "events": 0,
+    "next14Days": 0
+  },
+  "usage": {
+    "calls": 0,
+    "inputTokens": 0,
+    "outputTokens": 0,
+    "cacheReadTokens": 0,
+    "cacheWriteTokens": 0,
+    "estimatedCostUsd": 0
+  },
+  "warnings": [
+    "ANTHROPIC_API_KEY is not set, so 2 new event(s) are waiting in the inbox untagged. Add it as a GitHub Actions secret.",
+    "only 0 date-worthy events in the next 14 days (target 25). If this lasts three days, add sources before loosening the bar."
+  ],
+  "finishedAt": "2026-12-10T19:08:06.047Z"
+}

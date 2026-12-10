@@ -45,7 +45,7 @@ function getClient(): Anthropic {
   return client;
 }
 
-export function loadPrompt(name: "triage" | "enrich" | "affirm"): string {
+export function loadPrompt(name: "tag"): string {
   return fs
     .readFileSync(path.join(process.cwd(), "pipeline", "prompts", `${name}.md`), "utf8")
     .trim();

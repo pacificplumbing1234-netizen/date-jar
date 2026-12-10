@@ -1,9 +1,10 @@
 import fs from "node:fs";
 import path from "node:path";
+import type { RawItem } from "./normalize";
 
 export const DATA_DIR = path.join(process.cwd(), "data");
-export const EDITIONS_DIR = path.join(DATA_DIR, "editions");
-export const REPORTS_DIR = path.join(DATA_DIR, "reports");
+export const INBOX_DIR = path.join(DATA_DIR, "inbox");
+export const REPORT_DIR = path.join(DATA_DIR, "report");
 
 export function readJson<T>(file: string, fallback: T): T {
   try {
@@ -28,54 +29,61 @@ export function pacificDate(now: Date = new Date()): string {
   }).format(now);
 }
 
-// ---- recent editions --------------------------------------------------------
+// ---- inbox -----------------------------------------------------------------
+// Raw feed items, one file per Pacific day, written by the collector every two
+// hours. The daily run reads them; nothing here is shown on the site.
 
-export interface PastEdition {
-  date: string;
-  affirmation: string;
-  headlines: string[];
+export interface InboxItem extends RawItem {
+  fetchedAt: string;
 }
 
-/** The last few published editions before `today`, newest first. */
-export function loadRecentEditions(today: string, days: number): PastEdition[] {
-  let files: string[] = [];
+export const INBOX_KEEP_DAYS = 45;
+
+function inboxFiles(): string[] {
   try {
-    files = fs
-      .readdirSync(EDITIONS_DIR)
+    return fs
+      .readdirSync(INBOX_DIR)
       .filter((f) => /^\d{4}-\d{2}-\d{2}\.json$/.test(f))
-      .map((f) => f.replace(/\.json$/, ""))
-      .filter((d) => d < today)
-      .sort()
-      .reverse()
-      .slice(0, days);
+      .sort();
   } catch {
     return [];
   }
-  const out: PastEdition[] = [];
-  for (const date of files) {
-    const e = readJson<{ affirmation?: string; stories?: { headline?: string }[] } | null>(
-      path.join(EDITIONS_DIR, `${date}.json`),
-      null,
-    );
-    if (!e) continue;
-    out.push({
-      date,
-      affirmation: e.affirmation ?? "",
-      headlines: (e.stories ?? []).map((s) => s.headline ?? "").filter(Boolean),
-    });
+}
+
+export function loadInbox(): InboxItem[] {
+  return inboxFiles().flatMap((f) => readJson<InboxItem[]>(path.join(INBOX_DIR, f), []));
+}
+
+export function appendInbox(date: string, items: InboxItem[]): void {
+  const file = path.join(INBOX_DIR, `${date}.json`);
+  writeJson(file, [...readJson<InboxItem[]>(file, []), ...items]);
+}
+
+/** Deletes inbox files older than the keep window. Returns how many went. */
+export function pruneInbox(today: string): number {
+  const cutoff = new Date(`${today}T00:00:00Z`).getTime() - INBOX_KEEP_DAYS * 86_400_000;
+  let removed = 0;
+  for (const f of inboxFiles()) {
+    if (new Date(`${f.slice(0, 10)}T00:00:00Z`).getTime() < cutoff) {
+      fs.rmSync(path.join(INBOX_DIR, f));
+      removed++;
+    }
   }
-  return out;
+  return removed;
 }
 
 // ---- seen.json -------------------------------------------------------------
 
 export interface SeenEntry {
-  url: string;
-  /** edition date (YYYY-MM-DD) when it was recorded */
+  /** day (YYYY-MM-DD) it was recorded */
   date: string;
-  /** published in an edition, or rejected by triage (no need to pay to re-read it) */
-  r: "published" | "rejected";
-  /** original feed title, kept for published stories so repeats can be caught */
+  /**
+   * kept: became an event. rejected: triage said no (so we never pay to tag it
+   * twice). rule: it confirmed a recurring or annual rule. undated or past:
+   * dropped before any model call.
+   */
+  r: "kept" | "rejected" | "rule" | "undated" | "past";
+  /** listing title, for reading the file by eye */
   t?: string;
 }
 
@@ -84,7 +92,8 @@ export interface SeenFile {
 }
 
 export const SEEN_FILE = path.join(DATA_DIR, "seen.json");
-export const SEEN_DAYS = 30;
+// Listings stay in the inbox for 45 days, so remember them a little longer.
+export const SEEN_DAYS = 60;
 
 export function loadSeen(): SeenFile {
   const f = readJson<SeenFile>(SEEN_FILE, { items: {} });
@@ -125,6 +134,10 @@ export interface FeedHealth {
   error?: string;
   itemCount: number;
   newestItem: string | null;
+  /** hours between the newest and oldest item in one fetch */
+  spanHours: number | null;
+  /** true when the feed turns over faster than the collector polls it */
+  tooFast: boolean;
   itemsPerDay7d: number;
   consecutiveFailures: number;
   disabled: boolean;

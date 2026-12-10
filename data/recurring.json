@@ -3,18 +3,13 @@
     "id": "oakland-first-fridays",
     "kind": "street-fair",
     "name": "Oakland First Fridays",
-    "pattern": {
-      "type": "nth-weekday",
-      "nth": 1,
-      "weekday": 5
-    },
-    "startTime": "17:00",
-    "endTime": "21:30",
     "venue": "Telegraph Avenue",
     "address": "Telegraph Ave from W Grand Ave to 27th St",
     "city": "Oakland",
     "neighborhood": "KONO",
     "geocodeQuery": "Telegraph Avenue and 25th Street, Oakland, California",
+    "lat": 37.83265,
+    "lng": -122.26359,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -28,12 +23,6 @@
       "adventurous"
     ],
     "minutes": 120,
-    "monthsOff": [
-      1,
-      2
-    ],
-    "seasonStart": null,
-    "seasonEnd": null,
     "exceptions": [
       "2026-11-06",
       "2026-12-04"
@@ -45,25 +34,31 @@
     "url": "https://oaklandfirstfridays.org",
     "sourceUrl": "https://oaklandfirstfridays.org",
     "status": "paused",
-    "lat": 37.83265,
-    "lng": -122.26359
-  },
-  {
-    "id": "oakland-art-murmur-first-friday",
-    "kind": "art-walk",
-    "name": "Oakland Art Murmur First Friday Gallery Walk",
     "pattern": {
       "type": "nth-weekday",
       "nth": 1,
       "weekday": 5
     },
-    "startTime": null,
-    "endTime": null,
+    "startTime": "17:00",
+    "endTime": "21:30",
+    "monthsOff": [
+      1,
+      2
+    ],
+    "seasonStart": null,
+    "seasonEnd": null
+  },
+  {
+    "id": "oakland-art-murmur-first-friday",
+    "kind": "art-walk",
+    "name": "Oakland Art Murmur First Friday Gallery Walk",
     "venue": "Participating galleries (KONO and downtown)",
     "address": null,
     "city": "Oakland",
     "neighborhood": "KONO",
     "geocodeQuery": "25th Street, Oakland, California",
+    "lat": 37.81407,
+    "lng": -122.26488,
     "cost": {
       "free": null,
       "minPerPerson": null,
@@ -77,9 +72,6 @@
       "chill"
     ],
     "minutes": 120,
-    "monthsOff": [],
-    "seasonStart": null,
-    "seasonEnd": null,
     "exceptions": [],
     "lastConfirmed": "2026-12-10",
     "confirmPattern": "oakland art murmur",
@@ -88,24 +80,28 @@
     "url": "https://oaklandartmurmur.org",
     "sourceUrl": "https://oaklandartmurmur.org",
     "status": "active",
-    "lat": 37.81407,
-    "lng": -122.26488
+    "pattern": {
+      "type": "nth-weekday",
+      "nth": 1,
+      "weekday": 5
+    },
+    "startTime": null,
+    "endTime": null,
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null
   },
   {
     "id": "omca-friday-nights",
     "kind": "festival",
     "name": "Friday Nights at OMCA with Off the Grid",
-    "pattern": {
-      "type": "weekly",
-      "weekday": 5
-    },
-    "startTime": "17:00",
-    "endTime": "21:00",
     "venue": "Oakland Museum of California",
     "address": "1000 Oak St",
     "city": "Oakland",
     "neighborhood": "Lake Merritt",
     "geocodeQuery": "Oakland Museum of California, 1000 Oak Street, Oakland, California",
+    "lat": 37.79861,
+    "lng": -122.2636,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -119,15 +115,6 @@
       "chill"
     ],
     "minutes": 120,
-    "monthsOff": [
-      11,
-      12,
-      1,
-      2,
-      3
-    ],
-    "seasonStart": "04-01",
-    "seasonEnd": "09-25",
     "exceptions": [],
     "lastConfirmed": "2026-12-10",
     "confirmPattern": "friday nights at omca",
@@ -136,25 +123,33 @@
     "url": "https://museumca.org/friday-nights/",
     "sourceUrl": "https://sf.funcheap.com/friday-nights-at-omca-w-off-the-grid-2026-season-kick-off-oakland/",
     "status": "active",
-    "lat": 37.79861,
-    "lng": -122.2636
+    "pattern": {
+      "type": "weekly",
+      "weekday": 5
+    },
+    "startTime": "17:00",
+    "endTime": "21:00",
+    "monthsOff": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "seasonStart": "04-01",
+    "seasonEnd": "09-25"
   },
   {
     "id": "omca-free-first-sundays",
     "kind": "free-museum-day",
     "name": "OMCA Free First Sundays",
-    "pattern": {
-      "type": "nth-weekday",
-      "nth": 1,
-      "weekday": 0
-    },
-    "startTime": "11:00",
-    "endTime": "17:00",
     "venue": "Oakland Museum of California",
     "address": "1000 Oak St",
     "city": "Oakland",
     "neighborhood": "Lake Merritt",
     "geocodeQuery": "Oakland Museum of California, 1000 Oak Street, Oakland, California",
+    "lat": 37.79861,
+    "lng": -122.2636,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -168,9 +163,6 @@
       "chill"
     ],
     "minutes": 120,
-    "monthsOff": [],
-    "seasonStart": null,
-    "seasonEnd": null,
     "exceptions": [],
     "lastConfirmed": "2026-12-10",
     "confirmPattern": "free first sundays omca",
@@ -179,25 +171,28 @@
     "url": "https://museumca.org",
     "sourceUrl": "https://sf.funcheap.com/oakland-museum-of-californias-free-first-sundays-omca-54/",
     "status": "active",
-    "lat": 37.79861,
-    "lng": -122.2636
+    "pattern": {
+      "type": "nth-weekday",
+      "nth": 1,
+      "weekday": 0
+    },
+    "startTime": "11:00",
+    "endTime": "17:00",
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null
   },
   {
     "id": "bampfa-free-first-thursdays",
     "kind": "free-museum-day",
     "name": "BAMPFA Free First Thursdays",
-    "pattern": {
-      "type": "nth-weekday",
-      "nth": 1,
-      "weekday": 4
-    },
-    "startTime": "11:00",
-    "endTime": "19:00",
     "venue": "Berkeley Art Museum and Pacific Film Archive",
     "address": "2155 Center St",
     "city": "Berkeley",
     "neighborhood": "Downtown Berkeley",
     "geocodeQuery": "BAMPFA, 2155 Center Street, Berkeley, California",
+    "lat": 37.87095,
+    "lng": -122.2664,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -212,9 +207,6 @@
       "chill"
     ],
     "minutes": 90,
-    "monthsOff": [],
-    "seasonStart": null,
-    "seasonEnd": null,
     "exceptions": [
       "2026-12-31"
     ],
@@ -225,24 +217,28 @@
     "url": "https://bampfa.org/visit",
     "sourceUrl": "https://bampfa.org/visit",
     "status": "active",
-    "lat": 37.87095,
-    "lng": -122.2664
+    "pattern": {
+      "type": "nth-weekday",
+      "nth": 1,
+      "weekday": 4
+    },
+    "startTime": "11:00",
+    "endTime": "19:00",
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null
   },
   {
     "id": "legion-of-honor-free-saturdays",
     "kind": "free-museum-day",
     "name": "Legion of Honor Free Saturdays (Bay Area residents)",
-    "pattern": {
-      "type": "weekly",
-      "weekday": 6
-    },
-    "startTime": "09:30",
-    "endTime": "17:15",
     "venue": "Legion of Honor",
     "address": "100 34th Ave",
     "city": "San Francisco",
     "neighborhood": "Lincoln Park",
     "geocodeQuery": "Legion of Honor, 100 34th Avenue, San Francisco, California",
+    "lat": 37.78456,
+    "lng": -122.50096,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -257,9 +253,6 @@
       "chill"
     ],
     "minutes": 120,
-    "monthsOff": [],
-    "seasonStart": null,
-    "seasonEnd": null,
     "exceptions": [],
     "lastConfirmed": "2026-12-10",
     "confirmPattern": "free saturday legion of honor",
@@ -268,25 +261,27 @@
     "url": "https://www.famsf.org/visit/free-reduced-admission",
     "sourceUrl": "https://sf.funcheap.com/?p=1623317",
     "status": "active",
-    "lat": 37.78456,
-    "lng": -122.50096
+    "pattern": {
+      "type": "weekly",
+      "weekday": 6
+    },
+    "startTime": "09:30",
+    "endTime": "17:15",
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null
   },
   {
     "id": "asian-art-museum-free-first-sundays",
     "kind": "free-museum-day",
     "name": "Asian Art Museum Free First Sundays",
-    "pattern": {
-      "type": "nth-weekday",
-      "nth": 1,
-      "weekday": 0
-    },
-    "startTime": "10:00",
-    "endTime": "17:00",
     "venue": "Asian Art Museum",
     "address": "200 Larkin St",
     "city": "San Francisco",
     "neighborhood": "Civic Center",
     "geocodeQuery": "Asian Art Museum, 200 Larkin Street, San Francisco, California",
+    "lat": 37.78032,
+    "lng": -122.41599,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -301,9 +296,6 @@
       "chill"
     ],
     "minutes": 120,
-    "monthsOff": [],
-    "seasonStart": null,
-    "seasonEnd": null,
     "exceptions": [],
     "lastConfirmed": "2026-12-10",
     "confirmPattern": "asian art museum free first sunday",
@@ -312,24 +304,28 @@
     "url": "https://asianart.org",
     "sourceUrl": "https://sf.funcheap.com/?p=219870",
     "status": "active",
-    "lat": 37.78032,
-    "lng": -122.41599
+    "pattern": {
+      "type": "nth-weekday",
+      "nth": 1,
+      "weekday": 0
+    },
+    "startTime": "10:00",
+    "endTime": "17:00",
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null
   },
   {
     "id": "calacademy-nightlife",
     "kind": "festival",
     "name": "Cal Academy NightLife",
-    "pattern": {
-      "type": "weekly",
-      "weekday": 4
-    },
-    "startTime": "18:00",
-    "endTime": "22:00",
     "venue": "California Academy of Sciences",
     "address": "55 Music Concourse Dr, Golden Gate Park",
     "city": "San Francisco",
     "neighborhood": "Golden Gate Park",
     "geocodeQuery": "California Academy of Sciences, 55 Music Concourse Drive, San Francisco, California",
+    "lat": 37.76982,
+    "lng": -122.4661,
     "cost": {
       "free": false,
       "minPerPerson": 26,
@@ -344,9 +340,6 @@
       "romantic"
     ],
     "minutes": 150,
-    "monthsOff": [],
-    "seasonStart": null,
-    "seasonEnd": null,
     "exceptions": [
       "2026-12-10",
       "2026-12-17",
@@ -361,24 +354,27 @@
     "url": "https://www.calacademy.org/nightlife",
     "sourceUrl": "https://www.calacademy.org/nightlife",
     "status": "active",
-    "lat": 37.76982,
-    "lng": -122.4661
-  },
-  {
-    "id": "exploratorium-after-dark",
-    "kind": "talk-lecture",
-    "name": "Exploratorium After Dark",
     "pattern": {
       "type": "weekly",
       "weekday": 4
     },
     "startTime": "18:00",
     "endTime": "22:00",
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null
+  },
+  {
+    "id": "exploratorium-after-dark",
+    "kind": "talk-lecture",
+    "name": "Exploratorium After Dark",
     "venue": "Exploratorium",
     "address": "Pier 15, Embarcadero at Green St",
     "city": "San Francisco",
     "neighborhood": "Embarcadero",
     "geocodeQuery": "Exploratorium, Pier 15, San Francisco, California",
+    "lat": 37.8009,
+    "lng": -122.39853,
     "cost": {
       "free": false,
       "minPerPerson": null,
@@ -393,9 +389,6 @@
       "romantic"
     ],
     "minutes": 150,
-    "monthsOff": [],
-    "seasonStart": null,
-    "seasonEnd": null,
     "exceptions": [
       "2026-12-24"
     ],
@@ -406,25 +399,27 @@
     "url": "https://www.exploratorium.edu/visit/calendar/after-dark",
     "sourceUrl": "https://www.exploratorium.edu/visit/calendar/after-dark",
     "status": "active",
-    "lat": 37.8009,
-    "lng": -122.39853
+    "pattern": {
+      "type": "weekly",
+      "weekday": 4
+    },
+    "startTime": "18:00",
+    "endTime": "22:00",
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null
   },
   {
     "id": "conservatory-of-flowers-free-first-tuesdays",
     "kind": "free-museum-day",
     "name": "Conservatory of Flowers Free First Tuesdays",
-    "pattern": {
-      "type": "nth-weekday",
-      "nth": 1,
-      "weekday": 2
-    },
-    "startTime": "10:00",
-    "endTime": "16:30",
     "venue": "Conservatory of Flowers",
     "address": "100 John F Kennedy Dr, Golden Gate Park",
     "city": "San Francisco",
     "neighborhood": "Golden Gate Park",
     "geocodeQuery": "Conservatory of Flowers, 100 John F Kennedy Drive, San Francisco, California",
+    "lat": 37.77261,
+    "lng": -122.46023,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -439,9 +434,6 @@
       "chill"
     ],
     "minutes": 75,
-    "monthsOff": [],
-    "seasonStart": null,
-    "seasonEnd": null,
     "exceptions": [],
     "lastConfirmed": "2026-12-10",
     "confirmPattern": "conservatory of flowers free",
@@ -450,24 +442,27 @@
     "url": "https://conservatoryofflowers.org",
     "sourceUrl": "https://sf.funcheap.com/conservatory-flowers-free-admission-day/",
     "status": "active",
-    "lat": 37.77261,
-    "lng": -122.46023
+    "pattern": {
+      "type": "nth-weekday",
+      "nth": 1,
+      "weekday": 2
+    },
+    "startTime": "10:00",
+    "endTime": "16:30",
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null
   },
   {
     "id": "east-bay-bike-party",
     "kind": "bike-party",
     "name": "East Bay Bike Party",
-    "pattern": {
-      "type": "nth-weekday",
-      "nth": 2,
-      "weekday": 5
-    },
-    "startTime": "19:30",
-    "endTime": null,
     "venue": null,
     "address": null,
     "city": "Oakland",
     "geocodeQuery": "Lake Merritt, Oakland, California",
+    "lat": 37.80462,
+    "lng": -122.25625,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -482,9 +477,6 @@
       "adventurous"
     ],
     "minutes": 180,
-    "monthsOff": [],
-    "seasonStart": null,
-    "seasonEnd": null,
     "exceptions": [],
     "lastConfirmed": "2026-12-10",
     "confirmPattern": "east bay bike party",
@@ -493,24 +485,28 @@
     "url": "http://eastbaybikeparty.wordpress.com/",
     "sourceUrl": "http://eastbaybikeparty.wordpress.com/",
     "status": "active",
-    "lat": 37.80462,
-    "lng": -122.25625
+    "pattern": {
+      "type": "nth-weekday",
+      "nth": 2,
+      "weekday": 5
+    },
+    "startTime": "19:30",
+    "endTime": null,
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null
   },
   {
     "id": "chabot-free-telescope-fridays",
     "kind": "stargazing",
     "name": "Chabot Free Telescope Viewing (Friday)",
-    "pattern": {
-      "type": "weekly",
-      "weekday": 5
-    },
-    "startTime": "19:30",
-    "endTime": "22:30",
     "venue": "Chabot Space and Science Center",
     "address": "10000 Skyline Blvd",
     "city": "Oakland",
     "neighborhood": "Oakland Hills",
     "geocodeQuery": "Chabot Space and Science Center, 10000 Skyline Boulevard, Oakland, California",
+    "lat": 37.81846,
+    "lng": -122.18069,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -525,9 +521,6 @@
       "adventurous"
     ],
     "minutes": 90,
-    "monthsOff": [],
-    "seasonStart": null,
-    "seasonEnd": null,
     "exceptions": [],
     "lastConfirmed": "2026-12-10",
     "confirmPattern": "free telescope viewing chabot",
@@ -536,24 +529,27 @@
     "url": "https://www.chabotspace.org",
     "sourceUrl": "https://eastbayastro.org/chabot-telescope-status",
     "status": "active",
-    "lat": 37.81846,
-    "lng": -122.18069
+    "pattern": {
+      "type": "weekly",
+      "weekday": 5
+    },
+    "startTime": "19:30",
+    "endTime": "22:30",
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null
   },
   {
     "id": "chabot-free-telescope-saturdays",
     "kind": "stargazing",
     "name": "Chabot Free Telescope Viewing (Saturday)",
-    "pattern": {
-      "type": "weekly",
-      "weekday": 6
-    },
-    "startTime": "19:30",
-    "endTime": "22:30",
     "venue": "Chabot Space and Science Center",
     "address": "10000 Skyline Blvd",
     "city": "Oakland",
     "neighborhood": "Oakland Hills",
     "geocodeQuery": "Chabot Space and Science Center, 10000 Skyline Boulevard, Oakland, California",
+    "lat": 37.81846,
+    "lng": -122.18069,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -568,9 +564,6 @@
       "adventurous"
     ],
     "minutes": 90,
-    "monthsOff": [],
-    "seasonStart": null,
-    "seasonEnd": null,
     "exceptions": [],
     "lastConfirmed": "2026-12-10",
     "confirmPattern": "free telescope viewing chabot",
@@ -579,24 +572,27 @@
     "url": "https://www.chabotspace.org",
     "sourceUrl": "https://eastbayastro.org/chabot-telescope-status",
     "status": "active",
-    "lat": 37.81846,
-    "lng": -122.18069
+    "pattern": {
+      "type": "weekly",
+      "weekday": 6
+    },
+    "startTime": "19:30",
+    "endTime": "22:30",
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null
   },
   {
     "id": "grand-lake-farmers-market",
     "kind": "farmers-market",
     "name": "Grand Lake Farmers Market",
-    "pattern": {
-      "type": "weekly",
-      "weekday": 6
-    },
-    "startTime": "09:00",
-    "endTime": "14:00",
     "venue": "Splash Pad Park",
     "address": null,
     "city": "Oakland",
     "neighborhood": "Grand Lake",
     "geocodeQuery": "Splash Pad Park, Grand Avenue, Oakland, California",
+    "lat": 37.81057,
+    "lng": -122.24787,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -610,9 +606,6 @@
       "chill"
     ],
     "minutes": 90,
-    "monthsOff": [],
-    "seasonStart": null,
-    "seasonEnd": null,
     "exceptions": [
       "2026-12-26"
     ],
@@ -623,24 +616,27 @@
     "url": "https://www.agriculturalinstitute.org/grand-lake",
     "sourceUrl": "https://www.agriculturalinstitute.org/grand-lake",
     "status": "active",
-    "lat": 37.81057,
-    "lng": -122.24787
+    "pattern": {
+      "type": "weekly",
+      "weekday": 6
+    },
+    "startTime": "09:00",
+    "endTime": "14:00",
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null
   },
   {
     "id": "downtown-berkeley-saturday-farmers-market",
     "kind": "farmers-market",
     "name": "Downtown Berkeley Saturday Farmers' Market",
-    "pattern": {
-      "type": "weekly",
-      "weekday": 6
-    },
-    "startTime": "10:00",
-    "endTime": "14:30",
     "venue": "Center St at Martin Luther King Jr. Way",
     "address": "Center St & Martin Luther King Jr. Way",
     "city": "Berkeley",
     "neighborhood": "Downtown Berkeley",
     "geocodeQuery": "Civic Center Park, Berkeley, California",
+    "lat": 37.86943,
+    "lng": -122.27191,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -654,9 +650,6 @@
       "chill"
     ],
     "minutes": 75,
-    "monthsOff": [],
-    "seasonStart": null,
-    "seasonEnd": null,
     "exceptions": [
       "2026-12-26",
       "2027-01-02"
@@ -668,24 +661,27 @@
     "url": "https://ecologycenter.org/food-farming/berkeley-farmers-markets/",
     "sourceUrl": "https://ecologycenter.org/food-farming/berkeley-farmers-markets/",
     "status": "active",
-    "lat": 37.86943,
-    "lng": -122.27191
+    "pattern": {
+      "type": "weekly",
+      "weekday": 6
+    },
+    "startTime": "10:00",
+    "endTime": "14:30",
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null
   },
   {
     "id": "north-berkeley-thursday-farmers-market",
     "kind": "farmers-market",
     "name": "North Berkeley Thursday Farmers' Market",
-    "pattern": {
-      "type": "weekly",
-      "weekday": 4
-    },
-    "startTime": "15:00",
-    "endTime": "19:00",
     "venue": "Shattuck Ave at Vine St",
     "address": "Shattuck Ave & Vine St",
     "city": "Berkeley",
     "neighborhood": "North Berkeley",
     "geocodeQuery": "Shattuck Avenue and Vine Street, Berkeley, California",
+    "lat": 37.88014,
+    "lng": -122.26917,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -699,9 +695,6 @@
       "chill"
     ],
     "minutes": 60,
-    "monthsOff": [],
-    "seasonStart": null,
-    "seasonEnd": null,
     "exceptions": [
       "2026-12-24",
       "2026-12-31"
@@ -713,24 +706,27 @@
     "url": "https://ecologycenter.org/food-farming/berkeley-farmers-markets/",
     "sourceUrl": "https://ecologycenter.org/food-farming/berkeley-farmers-markets/",
     "status": "active",
-    "lat": 37.88014,
-    "lng": -122.26917
+    "pattern": {
+      "type": "weekly",
+      "weekday": 4
+    },
+    "startTime": "15:00",
+    "endTime": "19:00",
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null
   },
   {
     "id": "south-berkeley-tuesday-farmers-market",
     "kind": "farmers-market",
     "name": "South Berkeley Tuesday Farmers' Market",
-    "pattern": {
-      "type": "weekly",
-      "weekday": 2
-    },
-    "startTime": "14:00",
-    "endTime": "18:30",
     "venue": "Adeline St at 63rd St",
     "address": "Adeline St & 63rd St",
     "city": "Berkeley",
     "neighborhood": "South Berkeley",
     "geocodeQuery": "63rd Street, Berkeley, California",
+    "lat": 37.84752,
+    "lng": -122.27374,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -744,9 +740,6 @@
       "chill"
     ],
     "minutes": 60,
-    "monthsOff": [],
-    "seasonStart": null,
-    "seasonEnd": null,
     "exceptions": [
       "2026-12-29"
     ],
@@ -757,24 +750,27 @@
     "url": "https://ecologycenter.org/food-farming/berkeley-farmers-markets/",
     "sourceUrl": "https://ecologycenter.org/food-farming/berkeley-farmers-markets/",
     "status": "active",
-    "lat": 37.84752,
-    "lng": -122.27374
+    "pattern": {
+      "type": "weekly",
+      "weekday": 2
+    },
+    "startTime": "14:00",
+    "endTime": "18:30",
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null
   },
   {
     "id": "jack-london-square-farmers-market",
     "kind": "farmers-market",
     "name": "Jack London Square Farmers Market",
-    "pattern": {
-      "type": "weekly",
-      "weekday": 0
-    },
-    "startTime": "11:00",
-    "endTime": "16:00",
     "venue": "Jack London Square",
     "address": "472 Water St",
     "city": "Oakland",
     "neighborhood": "Jack London Square",
     "geocodeQuery": "472 Water Street, Oakland, California",
+    "lat": 37.795,
+    "lng": -122.27768,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -789,9 +785,6 @@
       "romantic"
     ],
     "minutes": 90,
-    "monthsOff": [],
-    "seasonStart": null,
-    "seasonEnd": null,
     "exceptions": [
       "2026-12-27"
     ],
@@ -802,25 +795,27 @@
     "url": "https://jacklondonoakland.org/do/jack-london-square-farmers-market",
     "sourceUrl": "https://jacklondonoakland.org/do/jack-london-square-farmers-market",
     "status": "active",
-    "lat": 37.795,
-    "lng": -122.27768
+    "pattern": {
+      "type": "weekly",
+      "weekday": 0
+    },
+    "startTime": "11:00",
+    "endTime": "16:00",
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null
   },
   {
     "id": "alameda-point-antiques-faire",
     "kind": "street-fair",
     "name": "Alameda Point Antiques Faire",
-    "pattern": {
-      "type": "nth-weekday",
-      "nth": 1,
-      "weekday": 0
-    },
-    "startTime": "06:00",
-    "endTime": "15:00",
     "venue": "Alameda Point",
     "address": "3900 Main St",
     "city": "Alameda",
     "neighborhood": "Alameda Point",
     "geocodeQuery": "Monarch Street, Alameda, California",
+    "lat": 37.78484,
+    "lng": -122.30847,
     "cost": {
       "free": false,
       "minPerPerson": 5,
@@ -834,9 +829,6 @@
       "social"
     ],
     "minutes": 150,
-    "monthsOff": [],
-    "seasonStart": null,
-    "seasonEnd": null,
     "exceptions": [],
     "lastConfirmed": "2026-12-10",
     "confirmPattern": "alameda point antiques faire",
@@ -845,7 +837,184 @@
     "url": "https://www.alamedapointantiquesfaire.com",
     "sourceUrl": "https://www.alamedapointantiquesfaire.com",
     "status": "paused",
-    "lat": 37.78484,
-    "lng": -122.30847
+    "pattern": {
+      "type": "nth-weekday",
+      "nth": 1,
+      "weekday": 0
+    },
+    "startTime": "06:00",
+    "endTime": "15:00",
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null
+  },
+  {
+    "id": "lindy-in-the-park",
+    "kind": "dance",
+    "name": "Lindy in the Park",
+    "pattern": {
+      "type": "weekly",
+      "weekday": 0
+    },
+    "startTime": "11:00",
+    "endTime": "14:00",
+    "venue": "Golden Gate Park",
+    "address": null,
+    "city": "San Francisco",
+    "neighborhood": "Golden Gate Park",
+    "geocodeQuery": "de Young Museum, Golden Gate Park, San Francisco, California",
+    "cost": {
+      "free": true,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Free beginner lesson at noon"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "active",
+      "social",
+      "chill"
+    ],
+    "minutes": 90,
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-10",
+    "confirmPattern": "lindy in the park",
+    "summary": "Free outdoor swing dancing in Golden Gate Park, with a beginner lesson at noon.",
+    "note": "Rain cancels. The listing shows Sundays through Jan 31, 2027.",
+    "url": "https://sf.funcheap.com/?p=1633231",
+    "sourceUrl": "https://sf.funcheap.com/?p=1633231",
+    "status": "active",
+    "lat": 37.76937,
+    "lng": -122.48218
+  },
+  {
+    "id": "jupiter-wednesday-jazz-jam",
+    "kind": "live-music-free",
+    "name": "Wednesday Jazz Jam at Jupiter",
+    "pattern": {
+      "type": "weekly",
+      "weekday": 3
+    },
+    "startTime": "19:00",
+    "endTime": "22:00",
+    "venue": "Jupiter",
+    "address": "2181 Shattuck Avenue",
+    "city": "Berkeley",
+    "neighborhood": "Downtown",
+    "geocodeQuery": "2181 Shattuck Avenue, Berkeley, California",
+    "cost": {
+      "free": true,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "No cover. Food and beer are separate."
+    },
+    "rsvpRequired": false,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 90,
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-10",
+    "confirmPattern": "jupiter jazz jam",
+    "summary": "Free Wednesday night jazz jam at Jupiter in downtown Berkeley.",
+    "note": null,
+    "url": "https://www.jupiterbeer.com/",
+    "sourceUrl": "https://concerts.jazzschool.org/jazz-jams-at-jupiter/",
+    "status": "active",
+    "lat": 37.86984,
+    "lng": -122.2676
+  },
+  {
+    "id": "pan-theater-friday-improv",
+    "kind": "comedy-show",
+    "name": "Friday Improv at Pan Theater",
+    "pattern": {
+      "type": "weekly",
+      "weekday": 5
+    },
+    "startTime": "20:00",
+    "endTime": null,
+    "venue": "Pan Theater",
+    "address": "120 Frank Ogawa Plaza",
+    "city": "Oakland",
+    "neighborhood": "Downtown",
+    "geocodeQuery": "120 Frank Ogawa Plaza, Oakland, California",
+    "cost": {
+      "free": null,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Dec 11 and 18 shows are listed as free. Other nights are not stated."
+    },
+    "rsvpRequired": true,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 90,
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-10",
+    "confirmPattern": "pan theater",
+    "summary": "Friday night improv comedy in a small Oakland theater.",
+    "note": "Seats are limited, so reserve ahead.",
+    "url": "https://www.pantheater.com/",
+    "sourceUrl": "https://www.pantheater.com/improv-shows-in-oakland.html",
+    "status": "active",
+    "lat": 37.80521,
+    "lng": -122.27151
+  },
+  {
+    "id": "just-dance-monday-salsa",
+    "kind": "dance",
+    "name": "Monday Salsa at Just Dance Ballroom",
+    "pattern": {
+      "type": "weekly",
+      "weekday": 1
+    },
+    "startTime": "19:00",
+    "endTime": null,
+    "venue": "Just Dance Ballroom",
+    "address": "2500 Embarcadero",
+    "city": "Oakland",
+    "neighborhood": "Embarcadero",
+    "geocodeQuery": "2500 Embarcadero, Oakland, California",
+    "cost": {
+      "free": false,
+      "minPerPerson": 17,
+      "maxPerPerson": 30,
+      "note": null
+    },
+    "rsvpRequired": false,
+    "setting": "inside",
+    "vibes": [
+      "active",
+      "social"
+    ],
+    "minutes": 120,
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-10",
+    "confirmPattern": "just dance ballroom",
+    "summary": "Monday beginner salsa class followed by a social dance. No partner needed.",
+    "note": "Class at 7pm, social dancing from 9:15pm.",
+    "url": "https://www.justdanceballroom.com/",
+    "sourceUrl": "https://www.salsavida.com/de/event/sf-bay-area/oakland/just-dance-ballroom-salsa-mondays/",
+    "status": "active",
+    "lat": 37.77566,
+    "lng": -122.24043
   }
 ]

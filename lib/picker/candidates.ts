@@ -331,6 +331,9 @@ function openedDaysAgo(opened: string | null | undefined, ymd: string): number |
   return Math.max(0, daysBetween(date, ymd));
 }
 
+/** Kinds where the place is a venue and the date depends on its calendar. */
+const SCHEDULE_KINDS = new Set(["theater", "comedy-show", "dance", "live-music-free"]);
+
 // ---- the build ----------------------------------------------------------------
 
 export function buildCandidates(catalog: Catalog, windows: DayWindow[], env: Env): Candidate[] {
@@ -397,7 +400,8 @@ export function buildCandidates(catalog: Catalog, windows: DayWindow[], env: Env
           url: spot.url,
           summary: spot.cuisine ? `${spot.cuisine}.` : null,
           tips: spot.tips ?? null,
-          note: null,
+          // A venue is only as good as what is on that night.
+          note: SCHEDULE_KINDS.has(kindId) ? "What is on changes from night to night. Check the calendar before you go." : null,
           flags: {
             unconfirmed: false,
             booking: Boolean(spot.bookingNeeded),
