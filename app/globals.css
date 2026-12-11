@@ -2615,3 +2615,91 @@ button:disabled {
   text-decoration-color: rgb(248 237 230 / 0.25);
   text-underline-offset: 0.2em;
 }
+
+/* ---- Add to this date? --------------------------------------------------------------
+   Once an idea is on screen, the next question: food, or a second thing to do. A few
+   chips for what fits, one option at a time under them, and no limit on looking. */
+.addon {
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--color-line);
+}
+
+.addon-head {
+  font-size: 0.75rem;
+  font-weight: 650;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-paper-faint);
+}
+
+.addon-slots {
+  display: flex;
+  gap: 0.375rem;
+  margin: 0.625rem -1.25rem 0;
+  padding-inline: 1.25rem;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scrollbar-width: none;
+}
+
+.addon-slots::-webkit-scrollbar {
+  display: none;
+}
+
+/* A quieter chip for a choice inside a card: same 44px tap height, less weight. */
+.chip-small {
+  flex: none;
+  min-height: 2.75rem;
+  padding: 0 0.8rem;
+  font-size: 0.875rem;
+  white-space: nowrap;
+}
+
+.addon .pair-offer {
+  margin-top: 0.625rem;
+}
+
+.pair-text em {
+  display: block;
+  font-style: normal;
+  color: var(--color-paper-faint);
+}
+
+.addon-next {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-height: 2.75rem;
+  margin-left: auto;
+  padding: 0 0.25rem 0 0.75rem;
+  font-size: 0.875rem;
+  font-weight: 550;
+  color: var(--color-paper-dim);
+  transition: transform 140ms var(--ease-out);
+}
+
+.addon-next span {
+  font-weight: 400;
+  font-variant-numeric: tabular-nums;
+  color: var(--color-paper-faint);
+}
+
+.addon-next:active {
+  transform: scale(0.97);
+}
+
+.drawer-popup .addon {
+  margin-top: 1.25rem;
+}
+
+.drawer-popup .addon-slots {
+  margin-inline: -1.25rem;
+  padding-inline: 1.25rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .addon-next:active {
+    transform: none;
+  }
+}

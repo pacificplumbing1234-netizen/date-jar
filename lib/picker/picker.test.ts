@@ -29,15 +29,15 @@ import {
 } from "../format";
 import { defaultSettings } from "../storage";
 import { AGENDA_DAYS, AGENDA_TYPES, agendaCounts, agendaFor, agendaPool, agendaTypeOf, narrowAgenda } from "./agenda";
-import { annualRunsOn, buildCandidates, placeLabel, recurringOccursOn, windowsFor } from "./candidates";
+import { annualRunsOn, buildCandidates, placeLabel, recurringOccursOn, WIDE_ZONES, windowsFor } from "./candidates";
 import { estimateDrive, PLACEHOLDER_START, regionOf } from "./geo";
 import { clockMin, openSpans } from "./hours";
 import { buildIcs, calendarStart } from "./links";
-import { pairingsFor } from "./pair";
+import { addSlots, pairingsFor, sameVenue } from "./pair";
 import { budgetLimit, defaultFilters, drawSurprise, runPicker, topThree } from "./pick";
 import { addDays, formatClock, pacific, pacificToDate, weekdayOf } from "./time";
 import type { DateEntry, Env, Filters } from "./types";
-import { forecastUrl, parseForecast, windowWeather, type Forecast } from "./weather";
+import { forecastUrl, parseForecast, sunFor, windowWeather, type Forecast } from "./weather";
 
 const catalog = loadCatalog();
 const THURSDAY_10AM = new Date("2026-12-10T18:00:00Z"); // 10:00 Pacific
@@ -409,7 +409,8 @@ test("a stacked date only adds a place that is near, open and inside the budget"
     let offered = 0;
     for (const c of pick.candidates) {
       const ps = pairingsFor(c, catalog, e, f);
-      if (!c.place || c.place.approximate) assert.equal(ps.length, 0, `${c.id} has no place to be near`);
+      if (!c.place || (c.place.approximate && !c.place.near)) assert.equal(ps.length, 0, `${c.id} has no place to be near`);
+      if (c.place?.approximate) assert.ok(ps.every((p) => p.gap.mode === "drive" && p.gap.about === true), `${c.id}: known only by neighborhood, so never a walk and always "about"`);
       assert.equal(new Set(ps.map((p) => p.spotId)).size, ps.length, `${c.id} offers a place twice`);
       for (const p of ps) {
         offered++;
@@ -730,4 +731,60 @@ test("the weather trusts the Weather Service's blend first and says a day by its
   assert.equal(windowWeather(flatForecast(5, 61), "2026-12-12", 600, 900)!.highF, 61);
   assert.match(forecastUrl(PLACEHOLDER_START), /models=ncep_nbm_conus%2Cgfs_seamless/);
   assert.match(forecastUrl(PLACEHOLDER_START), /cloud_cover/);
+});
+
+test("a date can be stacked with food or with a second thing to do, and only honestly", () => {
+  const e = env({ settings: { ...settings, budget: 150, distance: "adventure" } });
+  const f = filters({ when: "weekend", distance: "adventure" });
+  const pick = runPicker(catalog, f, e);
+  const sunset = sunFor("2026-12-12", null).sunsetMin;
+  let withFood = 0;
+  let withSecond = 0;
+  for (const c of pick.candidates) {
+    const slots = addSlots(c, catalog, e, f, pick.candidates);
+    assert.equal(new Set(slots.map((s) => s.key)).size, slots.length, "one slot per kind of add-on");
+    if (slots.some((s) => s.food)) withFood++;
+    if (slots.some((s) => !s.food)) withSecond++;
+    for (const slot of slots) {
+      assert.ok(slot.options.length > 0, "an empty slot is never offered");
+      assert.match(slot.label, slot.food ? /^(Food to take along|[A-Z][a-z ]+ (before|after))$/ : /^Something (before|after)$/);
+      for (const p of slot.options) {
+        assert.equal(p.role === "activity", !slot.food);
+        assert.ok(p.url && p.mapsQuery, "every add-on can be looked up and mapped");
+        // Never a promise the app cannot keep: a main stop known only by neighborhood is never "a walk away".
+        if (c.place?.approximate) assert.ok(p.gap.mode === "drive" && p.gap.about === true, `${c.title} + ${p.name}`);
+        assert.ok(p.gap.mode === "walk" || p.gap.minutes <= 15);
+        if (p.role !== "activity") continue;
+        const second = pick.candidates.find((x) => x.refId === p.spotId && x.date === c.date && x.kind.name === p.label)!;
+        assert.ok(second, "a second stop is one of the ideas that fit");
+        assert.notEqual(second.kind.id, c.kind.id, "a change of scene, not two of the same");
+        assert.ok(!sameVenue(c, second), `${c.title} and ${second.title} are the same place`);
+        assert.ok(!second.flags.timeUnknown && !second.flags.hoursUnknown && !second.flags.showsVary, "both stops have a time to plan around");
+        assert.ok(!c.flags.timeUnknown);
+        assert.ok(second.kind.group !== "food" && second.kind.id !== "sunrise-spot");
+        // Its time really follows the first stop, or really comes before it.
+        const start = c.startMin !== null && !c.flags.timeUnknown ? c.startMin : c.suggestedStart;
+        if (p.order === "after") assert.ok(p.at >= start, `${p.name} after ${c.title}`);
+        else assert.ok(p.at < start, `${p.name} before ${c.title}`);
+        if (second.kind.id === "sunset-spot" && second.date === "2026-12-12") assert.ok(p.at <= sunset - 15, "a sunset spot takes in the sunset");
+      }
+    }
+  }
+  assert.ok(withFood > 20, `plenty of ideas have food to add (${withFood})`);
+  assert.ok(withSecond > 20, `and plenty have a second thing to do (${withSecond})`);
+
+  // Feed events placed in a neighborhood now get an offer. Ones placed only in a whole city do not.
+  const events = pick.candidates.filter((c) => c.type === "event");
+  assert.ok(events.some((c) => c.place?.near && addSlots(c, catalog, e, f, pick.candidates).length > 0), "an event in a known neighborhood can be stacked");
+  for (const c of events.filter((x) => x.place?.approximate && !x.place.near)) {
+    assert.deepEqual(addSlots(c, catalog, e, f, pick.candidates), [], `${c.title} is only known to its city`);
+  }
+  assert.ok(WIDE_ZONES.has("oakland") && !WIDE_ZONES.has("downtown-berkeley"));
+
+  // The words: a second stop is named by its kind and says its own time.
+  const main = pick.candidates.find((c) => addSlots(c, catalog, e, f, pick.candidates).some((s) => !s.food))!;
+  const second = addSlots(main, catalog, e, f, pick.candidates).find((s) => !s.food)!.options[0];
+  assert.match(pairOfferTitle(second), /^(After|Before): /);
+  assert.ok(pairLine(second).startsWith(second.name));
+  assert.equal(defaultFilters(settings).stack, "one", "stacking is asked for, never assumed");
 });

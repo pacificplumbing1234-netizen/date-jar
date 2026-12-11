@@ -4,7 +4,7 @@ import { Shuffle, Sparkles } from "lucide-react";
 import { VIBES } from "@/lib/schema";
 import { capitalize } from "@/lib/format";
 import { addDays } from "@/lib/picker/time";
-import type { Filters, Settings } from "@/lib/picker/types";
+import type { Filters, Settings, StackChoice } from "@/lib/picker/types";
 import { ChipGroup } from "./ChipGroup";
 import { Sheet } from "./Sheet";
 
@@ -34,6 +34,27 @@ export function FilterSheet({
 
   return (
     <Sheet open={open} onOpenChange={onOpenChange} title="Plan a date" description="Set what matters, skip the rest.">
+      <div className="field">
+        <div className="field-label">What kind of date</div>
+        <ChipGroup<StackChoice>
+          label="What kind of date"
+          value={filters.stack}
+          onChange={(v) => v && set("stack", v)}
+          options={[
+            { value: "one", label: "One thing" },
+            { value: "food", label: "With food" },
+            { value: "two", label: "Two things to do" },
+          ]}
+        />
+        {filters.stack !== "one" && (
+          <p className="field-help">
+            {filters.stack === "food"
+              ? "The idea comes with somewhere to eat or drink nearby, open at the right time. On the card you can swap it as often as you like, or drop it."
+              : "The idea comes with a second thing to do nearby, timed to follow it or come before. On the card you can swap it as often as you like, or drop it."}
+          </p>
+        )}
+      </div>
+
       <div className="field">
         <div className="field-label">When</div>
         <ChipGroup

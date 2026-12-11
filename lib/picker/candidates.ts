@@ -352,6 +352,17 @@ function openedDaysAgo(opened: string | null | undefined, ymd: string): number |
 }
 
 /** Kinds where the place is a venue and the date depends on its calendar. */
+/**
+ * Zones too big to say what is "nearby": whole cities and the widest districts. An event placed
+ * only this roughly gets no add-on offered, because a dinner "nearby" could be miles from the venue.
+ */
+export const WIDE_ZONES = new Set([
+  "oakland", "east-oakland", "west-oakland", "berkeley", "san-francisco", "alameda", "richmond", "san-leandro", "hayward",
+  "castro-valley", "walnut-creek", "concord", "pleasanton", "livermore", "fremont", "martinez", "vallejo", "san-rafael",
+  "daly-city", "south-san-francisco", "pacifica", "san-mateo", "redwood-city", "palo-alto", "mountain-view", "san-jose",
+  "sf-golden-gate-park", "sf-sunset", "sf-richmond-district", "sf-presidio", "sf-bayview", "half-moon-bay",
+]);
+
 const SCHEDULE_KINDS = new Set(["theater", "comedy-show", "dance", "live-music-free", "live-music"]);
 /** Kinds that run on a schedule of shows, sailings or classes, so opening hours are not the question. */
 const NO_HOURS_KINDS = new Set([...SCHEDULE_KINDS, "ferry-ride", "cooking-class"]);
@@ -694,6 +705,7 @@ export function buildCandidates(catalog: Catalog, windows: DayWindow[], env: Env
             city: ev.city ?? null,
             point: zone ? { lat: zone.lat, lng: zone.lng } : null,
             approximate: true,
+            near: Boolean(zone) && !WIDE_ZONES.has(ev.zone),
             region: drive?.to ?? null,
           },
           mapsQuery: ev.venue ? [ev.venue, ev.city, "CA"].filter(Boolean).join(", ") : null,

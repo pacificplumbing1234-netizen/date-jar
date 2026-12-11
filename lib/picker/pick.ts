@@ -20,6 +20,7 @@ export function defaultFilters(settings: Settings): Filters {
     vibe: "any",
     budget: "usual",
     startFrom: "home",
+    stack: "one",
   };
 }
 

@@ -10,6 +10,7 @@ export type TimeAvailable = "any" | "2h" | "half" | "full";
 export type SettingChoice = "either" | "inside" | "outside";
 export type BudgetChoice = "usual" | "free" | "40" | "100" | "splurge";
 export type StartFrom = "home" | "here";
+export type StackChoice = "one" | "food" | "two";
 
 export interface Filters {
   when: When;
@@ -22,6 +23,8 @@ export interface Filters {
   vibe: Vibe | "any";
   budget: BudgetChoice;
   startFrom: StartFrom;
+  /** What kind of date: one thing, one thing with food added, or two things to do. Only Plan a date sets it. */
+  stack: StackChoice;
 }
 
 // ---- what the phone remembers (localStorage on day 1, Supabase later) -------
@@ -124,6 +127,11 @@ export interface Candidate {
     city: string | null;
     point: Point | null;
     approximate: boolean;
+    /**
+     * Approximate, but only to within a neighborhood (a feed event placed in "Downtown Berkeley",
+     * not just "Oakland"): close enough to offer something nearby, as long as the distance is said with "about".
+     */
+    near?: boolean;
     region: Region | null;
   } | null;
   /** search text for the Maps link */

@@ -174,31 +174,36 @@ export function capitalize(s: string): string {
 /** "Add dinner after", "Add dinner before", "Pick up food on the way". */
 export function pairOfferTitle(p: Pairing): string {
   if (p.role === "pickup") return "Pick up food on the way";
+  // A second thing to do is named by its kind: "After: Comedy show".
+  if (p.role === "activity") return `${p.order === "after" ? "After" : "Before"}: ${p.label}`;
   return `Add ${p.label} ${p.order}`;
 }
 
 /** "5 min walk away", "9 min drive away": between the two stops, not from home. */
 export function pairGapText(p: Pairing): string {
-  return `${p.gap.minutes} min ${p.gap.mode} away`;
+  return `${p.gap.about ? "about " : ""}${p.gap.minutes} min ${p.gap.mode} away`;
 }
 
 /** "Divan · Modern Turkish · 9 min drive away" */
 export function pairLine(p: Pairing): string {
-  return [p.name, p.cuisine, pairGapText(p)].filter(Boolean).join(" · ");
+  return [p.name, p.cuisine, p.role === "activity" ? p.timeText : null, pairGapText(p)].filter(Boolean).join(" · ");
 }
 
 /** "open until 8:45pm": the add-on is only offered when it is open at the time the two of you would arrive. */
 export function pairOpenText(p: Pairing): string {
+  if (p.role === "activity") return p.timeText ?? "";
   return `open until ${closeClock(p.open.to)}`;
 }
 
 /** The quiet hint on a small card that something goes with it: "+ dinner nearby". */
 export function pairHint(p: Pairing): string {
+  if (p.role === "activity") return "+ a second stop nearby";
   return p.role === "pickup" ? "+ food to pick up nearby" : `+ ${p.label.replace(/^an? /, "")} nearby`;
 }
 
 /** The chip for the second stop: "Dinner", "Dessert", "A drink", "Pickup". */
 export function pairChip(p: Pairing): string {
+  if (p.role === "activity") return p.label;
   return p.role === "pickup" ? "Pickup" : capitalize(p.label.replace(/^an? /, ""));
 }
 

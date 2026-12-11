@@ -13,13 +13,14 @@ import { agendaPool, type AgendaPick } from "@/lib/picker/agenda";
 import { windowsFor } from "@/lib/picker/candidates";
 import { PLACEHOLDER_START, roundForWeather, type Point } from "@/lib/picker/geo";
 import { mapsRouteUrl, mapsUrl } from "@/lib/picker/links";
-import { pairingsFor, type Pairing } from "@/lib/picker/pair";
+import { addSlots, type AddSlot, type Pairing } from "@/lib/picker/pair";
 import { defaultFilters, drawSurprise, runPicker, topThree } from "@/lib/picker/pick";
 import { dayLabel, formatClock, monthDay, pacific, weekdayName } from "@/lib/picker/time";
-import type { DateEntry, Env, Filters, PickResult, Rating, Scored, Settings } from "@/lib/picker/types";
+import type { DateEntry, Env, Filters, PickResult, Rating, Scored, Settings, StackChoice } from "@/lib/picker/types";
 import { fetchForecast, sunFor, windowWeather, type Forecast } from "@/lib/picker/weather";
 import { loadDates, loadNevers, loadSettings, RATING_LABELS, saveDates, saveNevers, saveSettings } from "@/lib/storage";
 import { ActionBar } from "./ActionBar";
+import type { Adding } from "./AddOn";
 import { AgendaView, type AgendaSpan } from "./AgendaView";
 import { DatesView } from "./DatesView";
 import { JarDraw } from "./JarDraw";
@@ -48,6 +49,10 @@ interface Result {
   three: Scored[];
   /** how the idea on screen arrives: the full reveal for a first draw, a light swap for a reroll */
   enter: "draw" | "swap";
+  /** what Plan a date asked for: with "food" or "two", an idea arrives with its add-on already on */
+  stack: StackChoice;
+  /** every idea that fit, before the list was narrowed to ones that can be stacked: where a second thing to do comes from */
+  all: Scored[];
 }
 
 const SWAP_MS = 150;
@@ -115,7 +120,7 @@ export function Picker({ catalog, linking }: { catalog: Catalog; linking: boolea
   const [detailOpen, setDetailOpen] = useState(false);
   const timer = useRef<ReturnType<typeof setTimeout> | null>(null);
   // Stacking, per idea on screen: which add-on is on offer, and whether it has been added.
-  const [pairs, setPairs] = useState<Record<string, { i: number; on: boolean }>>({});
+  const [pairs, setPairs] = useState<Record<string, { slot: string; i: number; on: boolean }>>({});
   // When the reveal on screen ends (performance.now() time). 0 when none is playing.
   const revealUntil = useRef(0);
   // "Lock it in": the card settles, then the home hero arrives as the plan.
@@ -236,11 +241,23 @@ export function Picker({ catalog, linking }: { catalog: Catalog; linking: boolea
       const at = new Date();
       const from = await resolveStart();
       const env = { ...makeEnv(at, from), ...(overrides?.nevers ? { nevers: overrides.nevers } : {}), ...(overrides?.dates ? { history: overrides.dates } : {}) };
-      const pick = runPicker(catalog, filters, env);
+      const found = runPicker(catalog, filters, env);
+      // Plan a date asked for food or for two things: draw only from ideas that have one to add.
+      // (If nothing near anything fits, the ideas stand alone and a line says so.)
+      let pick = found;
+      if (filters.stack !== "one") {
+        const stackable = found.candidates.filter((c) =>
+          addSlots(c, catalog, env, filters, found.candidates).some((slot) => slot.food === (filters.stack === "food")),
+        );
+        if (stackable.length > 0) pick = { ...found, candidates: stackable };
+        else toast(filters.stack === "food" ? "Nothing close enough to eat near these" : "No second stop fits these", { description: "So here they are on their own." });
+      }
       const first = mode === "surprise" ? drawSurprise(pick.candidates, Math.random) : null;
       const three = mode === "three" ? topThree(pick.candidates, Math.random) : [];
       const next: Result = {
         mode,
+        stack: filters.stack,
+        all: found.candidates,
         pick,
         today: pacific(at).ymd,
         current: first,
@@ -442,27 +459,44 @@ export function Picker({ catalog, linking }: { catalog: Catalog; linking: boolea
     setDetailOpen(true);
   };
 
-  // Stacking: what goes well with the idea on screen. Only Surprise us offers it, one add-on at a time.
-  // What goes well with each idea on screen (the one drawn, or the three), and with the one open in the sheet.
+  // What's on: built only while its tab is open.
+  const pool = useMemo(() => (tab === "on" ? agendaPool(catalog, makeEnv(now, start)) : []), [catalog, makeEnv, now, start, tab]);
+
+  // Stacking: what can be added to each idea on screen (the one drawn, or the three) and to the one open in
+  // the sheet. Food comes from the catalog's places; a second thing to do comes from the other ideas that fit.
+  const wantStack = result?.stack ?? "one";
   const stack = useMemo(() => {
     const ideas = [...(result?.current ? [result.current] : []), ...(result?.three ?? []), ...(detail ? [detail] : [])];
     const env = makeEnv(now, start);
-    const byId: Record<string, Pairing[]> = {};
-    if (settings.pairings) for (const c of ideas) byId[c.id] ??= pairingsFor(c, catalog, env, filters);
+    const others = result?.all ?? pool;
+    const byId: Record<string, AddSlot[]> = {};
+    // Asking for a stacked date in Plan a date counts even when the everyday offer is switched off in Settings.
+    if (settings.pairings || wantStack !== "one") for (const c of ideas) byId[c.id] ??= addSlots(c, catalog, env, filters, others);
     return byId;
-  }, [catalog, detail, filters, makeEnv, now, result, settings.pairings, start]);
-  /** The add-on on offer for an idea, whether it has been added, and the ways to change that. */
-  const stackOf = (c: Scored | null) => {
-    const list = c ? (stack[c.id] ?? []) : [];
-    const at = (c && pairs[c.id]) || { i: 0, on: false };
-    const offer = list.length > 0 ? list[at.i % list.length] : null;
-    const put = (next: { i: number; on: boolean }) => c && setPairs((all) => ({ ...all, [c.id]: next }));
+  }, [catalog, detail, filters, makeEnv, now, pool, result, settings.pairings, start, wantStack]);
+  /** What can be added to an idea, which option is on show, whether it has been added, and the ways to change that. */
+  const stackOf = (c: Scored | null): Adding => {
+    const slots = c ? (stack[c.id] ?? []) : [];
+    // A date planned "with food" or as "two things" arrives with that add-on on. Otherwise it is only offered.
+    const asked = wantStack === "one" ? null : (slots.find((x) => x.food === (wantStack === "food")) ?? null);
+    const at = (c && pairs[c.id]) || { slot: (asked ?? slots[0])?.key ?? "", i: 0, on: asked !== null };
+    const slot = slots.find((x) => x.key === at.slot) ?? slots[0] ?? null;
+    const list = slot?.options ?? [];
+    const index = list.length > 0 ? at.i % list.length : 0;
+    const offer = list[index] ?? null;
+    const put = (next: { slot: string; i: number; on: boolean }) => c && setPairs((all) => ({ ...all, [c.id]: next }));
+    const key = slot?.key ?? "";
     return {
+      slots,
+      slotKey: slot?.key ?? null,
       offer,
+      index: index + 1,
+      total: list.length,
       added: at.on ? offer : null,
-      onPair: () => put({ i: at.i, on: true }),
-      onAnother: list.length > 1 ? () => put({ i: at.i + 1, on: false }) : undefined,
-      onUnpair: () => put({ i: at.i, on: false }),
+      onSlot: (next) => put({ slot: next, i: 0, on: false }),
+      onPair: () => put({ slot: key, i: at.i, on: true }),
+      onAnother: list.length > 1 ? () => put({ slot: key, i: at.i + 1, on: false }) : undefined,
+      onUnpair: () => put({ slot: key, i: at.i, on: false }),
     };
   };
   const drawn = stackOf(result?.mode === "surprise" ? result.current : null);
@@ -472,9 +506,6 @@ export function Picker({ catalog, linking }: { catalog: Catalog; linking: boolea
     () => CUISINE_FAMILIES.filter((f) => catalog.spots.some((sp) => sp.status === "active" && sp.cuisineFamily === f)) as CuisineFamily[],
     [catalog],
   );
-
-  // What's on: built only while its tab is open.
-  const pool = useMemo(() => (tab === "on" ? agendaPool(catalog, makeEnv(now, start)) : []), [catalog, makeEnv, now, start, tab]);
 
   // Show me 3: a reason all three share is said once, above the list.
   const threeReasons = listReasons(result?.three ?? []);
@@ -801,11 +832,7 @@ export function Picker({ catalog, linking }: { catalog: Catalog; linking: boolea
                   enter={result.enter}
                   leaving={cardLeaving}
                   onMore={() => openDetail(result.current!)}
-                  offer={drawn.offer}
-                  paired={drawn.added !== null}
-                  onPair={drawn.onPair}
-                  onAnother={drawn.onAnother}
-                  onUnpair={drawn.onUnpair}
+                  add={drawn}
                 />
               </div>
               <ActionBar
@@ -903,11 +930,7 @@ export function Picker({ catalog, linking }: { catalog: Catalog; linking: boolea
         today={result?.today ?? today}
         open={detailOpen}
         onOpenChange={setDetailOpen}
-        offer={opened.offer}
-        pair={opened.added}
-        onPair={opened.onPair}
-        onAnother={opened.onAnother}
-        onUnpair={opened.onUnpair}
+        add={opened}
         onLock={(c) => lockIn(c, opened.added)}
         onNever={never}
         full={!result}

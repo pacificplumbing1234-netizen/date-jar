@@ -1,6 +1,7 @@
 "use client";
 
-import { ChevronRight, Clock, Hourglass, Map as MapIcon, MapPin, Plus, Ticket, Wallet } from "lucide-react";
+import { ChevronRight, Clock, Hourglass, Map as MapIcon, MapPin, Ticket, Wallet } from "lucide-react";
+import { AddOn, type Adding } from "./AddOn";
 import type { CSSProperties } from "react";
 import {
   cardCautionText,
@@ -10,8 +11,6 @@ import {
   pairChip,
   pairGapText,
   pairHint,
-  pairLine,
-  pairOfferTitle,
   pairOpenText,
   stackedCostText,
   stackedTitle,
@@ -59,11 +58,7 @@ export function BigCard({
   enter,
   leaving,
   onMore,
-  offer,
-  paired,
-  onPair,
-  onAnother,
-  onUnpair,
+  add,
 }: {
   c: Scored;
   today: string;
@@ -72,24 +67,18 @@ export function BigCard({
   enter: "draw" | "swap";
   leaving: boolean;
   onMore: () => void;
-  /** the add-on on offer for this idea, if anything fits */
-  offer: Pairing | null;
-  /** true once the offer has been added */
-  paired: boolean;
-  onPair: () => void;
-  /** only when there is more than one add-on to choose from */
-  onAnother?: () => void;
-  onUnpair: () => void;
+  /** what can be added to this idea, and what has been */
+  add: Adding;
 }) {
   const when = whenLine(c, today, dayLabel);
   const caution = cardCautionText(c);
   // A place's summary is its cuisine, which the line under the title already says.
   const tip = c.tips ?? (c.type === "spot" || c.summary === c.reason ? null : c.summary);
-  const p = paired ? offer : null;
+  const p = add.added;
 
   const mainStop = { key: "main", name: c.title, line: when ?? c.place?.label ?? null, group: c.kind.group };
   const addStop = p
-    ? { key: "add", name: p.name, line: [p.cuisine, pairGapText(p), pairOpenText(p)].filter(Boolean).join(" · "), group: "food" as const }
+    ? { key: "add", name: p.name, line: [p.cuisine, pairGapText(p), pairOpenText(p)].filter(Boolean).join(" · "), group: p.group }
     : null;
   const stops = addStop ? (p?.order === "after" ? [mainStop, addStop] : [addStop, mainStop]) : [];
   const mapHref = p
@@ -102,7 +91,7 @@ export function BigCard({
       ? mapsUrl(c.mapsQuery)
       : null;
   const addChip = p && (
-    <span className="kind-chip" style={groupVars("food")}>
+    <span className="kind-chip" style={groupVars(p.group)}>
       <i aria-hidden="true" />
       {pairChip(p)}
     </span>
@@ -195,32 +184,15 @@ export function BigCard({
           {tip}
         </p>
       )}
-      {!p && offer && (
-        <div className="pair-offer" style={{ ...groupVars("food"), ...step(5) }}>
-          <button type="button" className="pair-add" onClick={onPair}>
-            <span className="pair-plus" aria-hidden="true">
-              <Plus />
-            </span>
-            <span className="pair-text">
-              <strong>{pairOfferTitle(offer)}</strong>
-              {pairLine(offer)}
-            </span>
-          </button>
-          {onAnother && (
-            <button type="button" className="pair-swap" onClick={onAnother} aria-label="Show another place to add">
-              Another
-            </button>
-          )}
-        </div>
-      )}
+      <AddOn add={add} style={step(5)} />
       <div className="card-foot" style={step(6)}>
         <button type="button" className="more-btn" onClick={onMore}>
           Details
           <ChevronRight aria-hidden="true" />
         </button>
         {p && (
-          <button type="button" className="pair-remove" onClick={onUnpair}>
-            Remove {p.role === "pickup" ? "the pickup" : p.label.replace(/^an? /, "")}
+          <button type="button" className="pair-remove" onClick={add.onUnpair}>
+            Remove {p.role === "pickup" ? "the pickup" : p.role === "activity" ? "the second stop" : p.label.replace(/^an? /, "")}
           </button>
         )}
       </div>

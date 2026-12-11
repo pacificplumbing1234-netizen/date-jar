@@ -1,6 +1,6 @@
 "use client";
 
-import { CalendarPlus, Clock, ExternalLink, Hourglass, Info, Lock, Map as MapIcon, MapPin, Minus, Plus, Send, Tag, TrainFront, Utensils, Wallet } from "lucide-react";
+import { CalendarPlus, Clock, ExternalLink, Hourglass, Info, Lock, Map as MapIcon, MapPin, Minus, Send, Tag, TrainFront, Utensils, Wallet } from "lucide-react";
 import {
   capitalize,
   checkedText,
@@ -8,8 +8,6 @@ import {
   durationText,
   openText,
   pairGapText,
-  pairLine,
-  pairOfferTitle,
   pairOpenText,
   rangeText,
   SETTING_LABEL,
@@ -18,8 +16,8 @@ import {
   whereText,
 } from "@/lib/format";
 import { downloadIcs, mapsUrl } from "@/lib/picker/links";
-import type { Pairing } from "@/lib/picker/pair";
 import type { Scored } from "@/lib/picker/types";
+import { AddOn, type Adding } from "./AddOn";
 import { groupVars, KindChip } from "./KindChip";
 import { Sheet } from "./Sheet";
 
@@ -43,11 +41,7 @@ function activityLabel(c: Scored): string {
  */
 export function DetailSheet({
   c,
-  offer,
-  pair,
-  onPair,
-  onAnother,
-  onUnpair,
+  add,
   today,
   open,
   onOpenChange,
@@ -57,13 +51,8 @@ export function DetailSheet({
   askName,
 }: {
   c: Scored | null;
-  /** an add-on that goes with this idea, offered until it is added */
-  offer: Pairing | null;
-  /** the second stop, once the offer has been added */
-  pair: Pairing | null;
-  onPair: () => void;
-  onAnother?: () => void;
-  onUnpair: () => void;
+  /** what can be added to this idea, and what has been */
+  add: Adding;
   /** for the "checked on" line, which names the year only when it is not this one */
   today: string;
   open: boolean;
@@ -76,6 +65,7 @@ export function DetailSheet({
   askName?: string | null;
 }) {
   if (!c) return null;
+  const pair = add.added;
   // The same quiet line as the card, plus practical notes. No alarm colors: these are facts, not warnings.
   const cautions = [
     unconfirmedText(c),
@@ -157,24 +147,7 @@ export function DetailSheet({
         </button>
       </div>
 
-      {!pair && offer && (
-        <div className="pair-offer" style={groupVars("food")}>
-          <button type="button" className="pair-add" onClick={onPair}>
-            <span className="pair-plus" aria-hidden="true">
-              <Plus />
-            </span>
-            <span className="pair-text">
-              <strong>{pairOfferTitle(offer)}</strong>
-              {pairLine(offer)}
-            </span>
-          </button>
-          {onAnother && (
-            <button type="button" className="pair-swap" onClick={onAnother} aria-label="Show another place to add">
-              Another
-            </button>
-          )}
-        </div>
-      )}
+      <AddOn add={add} />
 
       {pair && (
         <>
@@ -189,8 +162,7 @@ export function DetailSheet({
             <p className="fact">
               <Clock aria-hidden="true" />
               <span>
-                {capitalize(pairOpenText(pair))}
-                {pair.hoursNote ? `. ${pair.hoursNote}` : ""}
+                {[capitalize(pairOpenText(pair)), pair.hoursNote].filter(Boolean).join(". ")}
               </span>
             </p>
           </div>
@@ -203,7 +175,7 @@ export function DetailSheet({
               <ExternalLink aria-hidden="true" />
               Listing
             </a>
-            <button type="button" className="link-btn" onClick={onUnpair}>
+            <button type="button" className="link-btn" onClick={add.onUnpair}>
               <Minus aria-hidden="true" />
               Remove
             </button>
