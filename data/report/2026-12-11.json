@@ -1,12 +1,16 @@
 {
   "date": "2026-12-11",
-  "startedAt": "2026-12-11T22:04:24.494Z",
+  "startedAt": "2026-12-11T23:09:20.912Z",
   "dry": false,
   "model": "claude-haiku-5-5",
   "pages": {
     "asked": 0,
     "times": 0,
     "prices": 0,
+    "places": 0,
+    "matched": 0,
+    "again": 0,
+    "off": 0,
     "notAllowed": 0,
     "failed": 0,
     "waiting": 0
@@ -37,5 +41,5 @@
     "estimatedCostUsd": 0
   },
   "warnings": [],
-  "finishedAt": "2026-12-11T22:04:24.514Z"
+  "finishedAt": "2026-12-11T23:09:20.951Z"
 }

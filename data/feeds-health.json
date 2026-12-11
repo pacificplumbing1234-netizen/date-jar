@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-11T22:04:23.973Z",
+  "checkedAt": "2026-12-11T23:09:20.366Z",
   "feeds": [
     {
       "id": "funcheap",
@@ -19,16 +19,15 @@
       "id": "oakland-art-murmur",
       "name": "Oakland Art Murmur",
       "url": "https://oaklandartmurmur.org/events/?ical=1",
-      "ok": false,
+      "ok": true,
       "status": 200,
-      "itemCount": 0,
-      "newestItem": null,
+      "itemCount": 7,
+      "newestItem": "2026-12-11T23:09:17.866Z",
       "spanHours": null,
       "tooFast": false,
       "itemsPerDay7d": 0,
-      "consecutiveFailures": 1,
-      "disabled": false,
-      "error": "parsed, but nothing coming up"
+      "consecutiveFailures": 0,
+      "disabled": false
     },
     {
       "id": "bampfa",
@@ -37,7 +36,7 @@
       "ok": true,
       "status": 200,
       "itemCount": 25,
-      "newestItem": "2026-12-11T22:04:19.667Z",
+      "newestItem": "2026-12-11T23:09:16.735Z",
       "spanHours": null,
       "tooFast": false,
       "itemsPerDay7d": 0,
@@ -51,7 +50,7 @@
       "ok": true,
       "status": 200,
       "itemCount": 15,
-      "newestItem": "2026-12-11T22:04:20.059Z",
+      "newestItem": "2026-12-11T23:09:17.231Z",
       "spanHours": null,
       "tooFast": false,
       "itemsPerDay7d": 0,
@@ -65,7 +64,7 @@
       "ok": true,
       "status": 200,
       "itemCount": 3,
-      "newestItem": "2026-12-11T22:04:20.277Z",
+      "newestItem": "2026-12-11T23:09:17.370Z",
       "spanHours": null,
       "tooFast": false,
       "itemsPerDay7d": 0,
@@ -79,7 +78,7 @@
       "ok": true,
       "status": 200,
       "itemCount": 10,
-      "newestItem": "2026-12-11T22:04:19.560Z",
+      "newestItem": "2026-12-11T23:09:16.724Z",
       "spanHours": null,
       "tooFast": false,
       "itemsPerDay7d": 0,
@@ -93,7 +92,7 @@
       "ok": true,
       "status": 200,
       "itemCount": 4,
-      "newestItem": "2026-12-11T22:04:23.973Z",
+      "newestItem": "2026-12-11T23:09:20.366Z",
       "spanHours": null,
       "tooFast": false,
       "itemsPerDay7d": 0,
@@ -111,9 +110,10 @@
       "spanHours": null,
       "tooFast": false,
       "itemsPerDay7d": 0,
-      "consecutiveFailures": 1,
-      "disabled": false,
-      "error": "parsed, but nothing coming up"
+      "consecutiveFailures": 2,
+      "disabled": true,
+      "error": "parsed, but nothing coming up",
+      "disabledReason": "failed twice in a row"
     },
     {
       "id": "bike-east-bay",
@@ -122,7 +122,7 @@
       "ok": true,
       "status": 200,
       "itemCount": 11,
-      "newestItem": "2026-12-11T22:04:19.858Z",
+      "newestItem": "2026-12-11T23:09:16.834Z",
       "spanHours": null,
       "tooFast": false,
       "itemsPerDay7d": 0,
@@ -140,9 +140,10 @@
       "spanHours": null,
       "tooFast": false,
       "itemsPerDay7d": 0,
-      "consecutiveFailures": 1,
-      "disabled": false,
-      "error": "parsed, but nothing coming up"
+      "consecutiveFailures": 2,
+      "disabled": true,
+      "error": "parsed, but nothing coming up",
+      "disabledReason": "failed twice in a row"
     },
     {
       "id": "visit-oakland",
@@ -155,9 +156,10 @@
       "spanHours": null,
       "tooFast": false,
       "itemsPerDay7d": 0,
-      "consecutiveFailures": 1,
-      "disabled": false,
-      "error": "HTTP 403"
+      "consecutiveFailures": 2,
+      "disabled": true,
+      "error": "HTTP 403",
+      "disabledReason": "failed twice in a row"
     },
     {
       "id": "berkeleyside",
@@ -180,8 +182,8 @@
       "ok": true,
       "status": 200,
       "itemCount": 20,
-      "newestItem": "2026-12-11T21:34:10.000Z",
-      "spanHours": 72.7,
+      "newestItem": "2026-12-11T22:06:58.000Z",
+      "spanHours": 72.9,
       "tooFast": false,
       "itemsPerDay7d": 2.9,
       "consecutiveFailures": 0,
