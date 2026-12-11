@@ -898,6 +898,18 @@ button:disabled {
   color: var(--accent);
 }
 
+/* What it is, said plainly (a restaurant's food), beside the reason in the kind's color. */
+.card-what {
+  color: var(--color-paper-dim);
+}
+
+.card-what + .card-why::before,
+.mini-what + .mini-why::before {
+  content: "\00b7";
+  margin-inline: 0.4rem;
+  color: var(--color-paper-faint);
+}
+
 .facts {
   margin-top: 1rem;
   display: grid;
@@ -1327,6 +1339,10 @@ button:disabled {
   margin-top: 0.25rem;
   font-size: 0.875rem;
   color: var(--accent);
+}
+
+.mini-what {
+  color: var(--color-paper-dim);
 }
 
 .mini-chevron {

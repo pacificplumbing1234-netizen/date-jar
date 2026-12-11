@@ -125,6 +125,8 @@ export interface Candidate {
   url: string | null;
   /** places only: the day its details were last checked against its official page (YYYY-MM-DD) */
   checked: string | null;
+  /** food places only: what kind of food, in the source's words ("Laotian") */
+  cuisine: string | null;
   summary: string | null;
   tips: string | null;
   note: string | null;

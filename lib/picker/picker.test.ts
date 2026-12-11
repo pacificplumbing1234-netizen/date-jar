@@ -4,7 +4,7 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 import { loadCatalog } from "../catalog";
-import { checkedText, costText, isEvening, listReasons, unconfirmedText, whenText, whereText } from "../format";
+import { cardCautionText, checkedText, costText, isEvening, listReasons, unconfirmedText, whenText, whereText } from "../format";
 import { defaultSettings } from "../storage";
 import { annualRunsOn, buildCandidates, placeLabel, recurringOccursOn, windowsFor } from "./candidates";
 import { estimateDrive, PLACEHOLDER_START, regionOf } from "./geo";
@@ -282,6 +282,24 @@ test("what was not confirmed is said once, quietly", () => {
   assert.ok(listed);
   assert.match(checkedText(listed, "2026-12-10") ?? "", /^Checked against its official page on [A-Z][a-z]{2} \d{1,2}\.$/);
   assert.ok(pick.candidates.filter((c) => c.type !== "spot").every((c) => checkedText(c, "2026-12-10") === null), "only places get a checked date");
+});
+
+test("the card keeps only what could spoil the night, and says what the food is", () => {
+  const pick = runPicker(catalog, filters({ distance: "adventure", budget: "splurge" }), env());
+  assert.ok(pick.candidates.length > 20);
+  for (const c of pick.candidates) {
+    const onCard = cardCautionText(c);
+    // A price nobody confirmed is said by the cost line ("Usually ..."), not twice.
+    assert.ok(!onCard || !/price/.test(onCard), `${c.id}: ${onCard}`);
+    if (c.cost.activity === null) assert.match(costText(c), /^Usually/, `${c.id}: ${costText(c)}`);
+    if (!c.flags.unconfirmed && !c.flags.timeUnknown && !(c.place?.approximate && !c.mapsQuery)) assert.equal(onCard, null);
+    // The details sheet still lists everything.
+    if (c.cost.activity === null) assert.match(unconfirmedText(c) ?? "", /price/);
+  }
+  const eats = pick.candidates.filter((c) => c.kind.id === "new-restaurant");
+  assert.ok(eats.length > 0, "no restaurants offered");
+  assert.ok(eats.some((c) => c.cuisine), "no restaurant says what its food is");
+  assert.ok(pick.candidates.filter((c) => c.type !== "spot").every((c) => c.cuisine === null));
 });
 
 test("show me 3 never repeats one reason on every card", () => {

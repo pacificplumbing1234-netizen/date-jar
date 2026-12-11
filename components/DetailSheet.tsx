@@ -1,7 +1,7 @@
 "use client";
 
-import { CalendarPlus, ExternalLink, Hourglass, Info, Lock, Map as MapIcon, TrainFront } from "lucide-react";
-import { checkedText, durationText, rangeText, unconfirmedText } from "@/lib/format";
+import { CalendarPlus, ExternalLink, Hourglass, Info, Lock, Map as MapIcon, Tag, TrainFront } from "lucide-react";
+import { checkedText, durationText, rangeText, SETTING_LABEL, unconfirmedText } from "@/lib/format";
 import { downloadIcs, mapsUrl } from "@/lib/picker/links";
 import type { Scored } from "@/lib/picker/types";
 import { groupVars } from "./KindChip";
@@ -18,8 +18,9 @@ function activityLabel(c: Scored): string {
 }
 
 /**
- * What the card leaves out: how long to plan on, the ways out to maps, the
- * listing and the calendar, and the cost breakdown. The card itself already
+ * What the card leaves out: how long to plan on, the setting and the feel, the
+ * ways out to maps, the listing and the calendar, everything that was not
+ * confirmed (price included), and the cost breakdown. The card itself already
  * says what, where, when and roughly how much, so the sheet does not repeat it.
  */
 export function DetailSheet({
@@ -66,6 +67,11 @@ export function DetailSheet({
             <span>Easy by BART</span>
           </p>
         )}
+        {/* Off the card, kept here: the setting and the feel. */}
+        <p className="fact">
+          <Tag aria-hidden="true" />
+          <span>{[SETTING_LABEL[c.setting], ...c.vibes.slice(0, 3)].join(", ")}</span>
+        </p>
       </div>
 
       <div className="link-row mt-4">

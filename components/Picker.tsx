@@ -582,6 +582,7 @@ export function Picker({ catalog }: { catalog: Catalog }) {
                   key={result.current.id}
                   c={result.current}
                   today={result.today}
+                  dayLabel={strip.label}
                   enter={result.enter}
                   leaving={cardLeaving}
                   onMore={() => openDetail(result.current!)}
@@ -608,7 +609,7 @@ export function Picker({ catalog }: { catalog: Catalog }) {
               {threeReasons.shared && <p className="result-sub">{threeReasons.shared}</p>}
               <div className="three-list" data-leaving={cardLeaving}>
                 {result.three.map((c, i) => (
-                  <MiniCard key={c.id} c={c} today={result.today} index={i} reason={threeReasons.each[i]} onOpen={() => openDetail(c)} />
+                  <MiniCard key={c.id} c={c} today={result.today} dayLabel={strip.label} index={i} reason={threeReasons.each[i]} onOpen={() => openDetail(c)} />
                 ))}
               </div>
               <ActionBar

@@ -90,15 +90,24 @@ function listJoin(items: string[]): string {
  * "Not confirmed: price and start time. Check the listing."
  * null when everything on the card came from the source.
  */
-export function unconfirmedText(c: Candidate): string | null {
+export function unconfirmedText(c: Candidate, withPrice = true): string | null {
   const items: string[] = [];
   if (c.flags.unconfirmed) items.push("this date");
   if (c.flags.timeUnknown) items.push("start time");
-  if (c.cost.activity === null) items.push("price");
+  if (withPrice && c.cost.activity === null) items.push("price");
   if (c.place?.approximate && !c.mapsQuery) items.push("address");
   if (items.length === 0) return null;
   const line = `Not confirmed: ${listJoin(items)}.`;
   return c.url ? `${line} Check the listing.` : line;
+}
+
+/**
+ * The card's own version: only what could spoil the night (the date, the
+ * start time, the address). A price nobody confirmed is already said by the
+ * cost line ("Usually about ..."), and the details sheet still lists it.
+ */
+export function cardCautionText(c: Candidate): string | null {
+  return unconfirmedText(c, false);
 }
 
 /** "Checked against its official page on Dec 3." Places only; the year shows once it is not this year. */
