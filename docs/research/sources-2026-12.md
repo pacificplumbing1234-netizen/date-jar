@@ -32,9 +32,9 @@ A source was added only if all of these held:
 - **Something a couple would do**, after filtering. A feed that is 90% story times costs more to sort than it gives.
 - **Not already covered** by a better source.
 
-## 3. Added today (11)
+## 3. Added today (10)
 
-All are live in `pipeline/sources.ts`. On the first collection they produced 135 listings, which grouped into 99 distinct events waiting to be judged.
+All are live in `pipeline/sources.ts`. The first collection brought 135 listings (18 of them from Chabot, see section 4), which grouped into 99 distinct events waiting to be judged.
 
 | Source | What it gives | Why it earns a place |
 | --- | --- | --- |
@@ -42,7 +42,6 @@ All are live in `pipeline/sources.ts`. On the first collection they produced 135
 | BAMPFA | Film screenings and gallery events | The archive's own calendar, exact times. Capped to two weeks so films do not crowd out everything else. |
 | UC Berkeley, performing arts | Concerts, dance, theater on campus | Includes the free noon concerts and student showcases that no listing site carries. |
 | UC Berkeley, lectures | Public talks | Department seminars are dropped. Thin over winter break, fuller from January. |
-| Chabot Space and Science Center | Telescope nights, adult evenings | Kept only when marked for adults or at night. First fetch included a Geminids meteor watch party. |
 | UC Botanical Garden | Walks, workshops, seasonal events | The garden's own calendar. |
 | Ruth Bancroft Garden | Evening lights, tours, classes | A dry garden in Walnut Creek, small and unusual. |
 | Oakland Asian Cultural Center | Performances, demonstrations, festivals | A small calendar. First fetch: a live demonstration of Korean brewing. |
@@ -55,6 +54,8 @@ Funcheap stays as the wide net. Where it and an organizer list the same event, t
 ## 4. Tested and not added
 
 **No feed at all (the site works, but publishes no feed or calendar export):** Ashkenaz, The UC Theatre, The New Parkway, Ivy Room, The Back Room, California Jazz Conservatory, Piedmont Piano Company, Comedy Oakland, Yoshi's, Aurora Theatre, Shotgun Players, Oakland Theater Project, Oakland Symphony, Berkeley Symphony, Off the Grid, East Bay Booksellers, Jack London Square, Downtown Berkeley, Fourth Street, Rockridge, Montclair Village, the Exploratorium, California Academy of Sciences, Oakland Zoo, East Bay Regional Park District's calendar, Save Mount Diablo, Oakland Heritage Alliance, Berkeley Path Wanderers, The Crucible, Berkeley Art Center, Kala, KPFA, Berkeley Public Library, the cities of Berkeley, Oakland and Albany, Sierra Club, Shawl-Anderson, Rialto Cinemas, Orinda Theatre, and others. Many of these are exactly the gems Blake means. The way in is a hand-made rule, not a feed (section 5).
+
+**Chabot Space and Science Center: passed here, refused there.** Its calendar export is good (telescope nights, a Geminids meteor watch party) and it answered this computer. But the collector runs on GitHub's servers, and Chabot answers those with HTTP 403. A refusal is not worked around, so the source is written down in `sources.ts` and switched off. Its free telescope viewings are already recurring rules.
 
 **Refused us (left alone):** Oakland Museum of California, Freight and Salvage, La Pena, Lesher Center, Mrs. Dalloway's, USS Hornet's calendar (HTTP 403), Moe's Books (429).
 

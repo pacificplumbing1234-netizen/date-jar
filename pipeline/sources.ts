@@ -125,12 +125,15 @@ export const SOURCES: Source[] = [
     homepage: "https://chabotspace.org/calendar/",
     use: "events",
     originality: 3,
-    enabled: true,
+    // Switched off on 2026-12-11: the site answers this computer but refuses GitHub's servers
+    // (HTTP 403), which is where the collector runs. A refusal is not worked around.
+    enabled: false,
     format: "ics",
     dates: "event",
     place: { venue: "Chabot Space and Science Center", city: "Oakland", zone: "montclair" },
     keep: ["Adults 18+", "Night"],
-    notes: "Telescope nights, adult evenings and festivals. Kept only when marked for adults or at night.",
+    notes:
+      "Telescope nights, adult evenings and festivals. Kept only when marked for adults or at night. Off: refuses requests from GitHub's servers. The free telescope viewings are recurring rules already.",
   },
   {
     id: "uc-botanical-garden",

@@ -26,7 +26,7 @@ Local keys go in `.env.local` (git-ignored). In GitHub they are Actions secrets.
 - `lib/picker/` is the engine and runs on the phone: `candidates.ts` (hard filters: day, time, closed, never, done recently), `pick.ts` (chosen filters, loosening order, Surprise us, Show me 3), `score.ts` (the score and the reason line), `weather.ts` (Open-Meteo), `geo.ts` (distance, drive time, bridge), `links.ts` (Maps link, calendar file), `hours.ts` (opening hours), `pair.ts` (stacked dates: the one add-on a card can offer, such as dinner after a sunset).
 - `components/` is the UI. `App.tsx` shows a plain first frame, then `Picker.tsx` takes over in the browser because it reads the phone's saved state.
 - `lib/storage.ts` keeps settings, home point, planned and past dates and the never list in localStorage until Supabase (milestone 6).
-- `pipeline/` reads 12 event sources: Funcheap, a visitor bureau feed, and ten organizers' own calendars (`ics.ts` reads iCalendar). It runs in GitHub Actions: `collect.yml` every 2 hours, `daily.yml` about 4am Pacific. Vercel redeploys on push; commits that only touch `data/inbox/` skip the build (`vercel.json` + `scripts/skip-build.mjs`).
+- `pipeline/` reads 11 event sources: Funcheap, a visitor bureau feed, and nine organizers' own calendars (`ics.ts` reads iCalendar). It runs in GitHub Actions: `collect.yml` every 2 hours, `daily.yml` about 4am Pacific. Vercel redeploys on push; commits that only touch `data/inbox/` skip the build (`vercel.json` + `scripts/skip-build.mjs`).
 - To hide something: add its id or URL to `data/hidden.json` and commit.
 
 ## House rules
