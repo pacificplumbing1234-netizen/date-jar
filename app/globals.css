@@ -357,6 +357,203 @@ button:disabled {
   justify-content: center;
 }
 
+/* ---- "Lock it in" lands: the home hero becomes the plan ----------------- */
+
+/* A small settled label in the kind's color, so the plan reads as the card it came from. */
+.hero .plan-label {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  max-width: none;
+  margin: 0 0 0.875rem;
+  font-size: 0.75rem;
+  font-weight: 650;
+  line-height: 1;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.hero .plan-label svg {
+  width: 0.8125rem;
+  height: 0.8125rem;
+  flex: none;
+}
+
+/* Long titles step down a size so the plan never runs to five lines. */
+.plan[data-long="true"] h1 {
+  font-size: clamp(1.875rem, 8.5vw, 2.25rem);
+  line-height: 1.08;
+}
+
+.hero .plan-facts {
+  display: flex;
+  flex-direction: column;
+  gap: 0.125rem;
+}
+
+.plan-time {
+  color: var(--color-paper);
+  font-variant-numeric: tabular-nums;
+}
+
+.plan-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 1.375rem;
+}
+
+.plan-actions .btn svg {
+  width: 1.05rem;
+  height: 1.05rem;
+}
+
+/* Quiet, and away from Map. */
+.plan-cancel {
+  margin-left: auto;
+  min-height: 2.75rem;
+  padding: 0 0.25rem 0 0.75rem;
+  font-size: 0.9375rem;
+  color: var(--color-paper-faint);
+  transition:
+    transform 140ms var(--ease-out),
+    color 160ms ease;
+}
+
+.plan-cancel:active {
+  transform: scale(0.96);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .plan-cancel:hover {
+    color: var(--color-paper-dim);
+  }
+}
+
+/* Surprise us steps back to quiet while a plan leads, and eases back when it goes. */
+.actions .btn {
+  transition:
+    transform 140ms var(--ease-out),
+    background-color 200ms ease,
+    color 200ms ease,
+    border-color 200ms ease,
+    opacity 160ms ease;
+}
+
+/* The settle. Out: the card sinks a touch as the view fades (150ms). In: the
+   plan's lines come down into place in a quick stagger, done by about 400ms
+   after the tap. Transitions, not keyframes, so nothing restarts mid-way. */
+.shell[data-settling="true"] .card {
+  opacity: 0;
+  transform: scale(0.965);
+  filter: none;
+  /* The sink lands early and the fade trails it, so the settle is seen. */
+  transition:
+    opacity 150ms ease-in-out,
+    transform 150ms var(--ease-out),
+    filter 150ms ease;
+}
+
+.plan[data-enter="settle"] > * {
+  transform-origin: 0 100%;
+  transition:
+    opacity 200ms var(--ease-out),
+    transform 200ms var(--ease-out);
+  transition-delay: calc(var(--i, 0) * 30ms);
+
+  @starting-style {
+    opacity: 0;
+    transform: translateY(-0.375rem) scale(1.015);
+  }
+}
+
+/* The server's first frame cannot know whether a plan is saved, so its hero
+   waits a beat for the real one instead of flashing the question. It still
+   shows if the page is slow to come alive. */
+.hero[data-static] {
+  animation: hero-static-wait 0s linear 700ms both;
+}
+
+@keyframes hero-static-wait {
+  from {
+    visibility: hidden;
+  }
+  to {
+    visibility: visible;
+  }
+}
+
+/* On launch, and after Cancel (or its Undo), the hero simply fades in. */
+.hero[data-enter="fade"] {
+  transition: opacity 200ms ease;
+
+  @starting-style {
+    opacity: 0;
+  }
+}
+
+/* "Not for us" fits on one line at 375px. */
+.rate-row .chip {
+  padding-inline: 0.5rem;
+  white-space: nowrap;
+}
+
+/* Rated from the home card: a short line in place of the choices, then the
+   card fades and keeps its space, so nothing above it moves. */
+.rate-card[data-state] {
+  position: relative;
+  transition: opacity 320ms ease;
+}
+
+.rate-card[data-state] > :not(.rate-ack) {
+  opacity: 0;
+  transition: opacity 140ms ease;
+}
+
+.rate-card .rate-ack {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 1rem;
+  font-size: 0.9375rem;
+  color: var(--color-paper);
+  transition: opacity 220ms ease 100ms;
+
+  @starting-style {
+    opacity: 0;
+  }
+}
+
+.rate-card[data-state="gone"] {
+  opacity: 0;
+  visibility: hidden;
+  transition:
+    opacity 320ms ease,
+    visibility 0s linear 320ms;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  /* A plain cross-fade: no sink, no drop. */
+  .shell[data-settling="true"] .card {
+    transform: none;
+  }
+  .plan[data-enter="settle"] > * {
+    transition: opacity 200ms ease;
+    transition-delay: 0ms;
+
+    @starting-style {
+      opacity: 0;
+      transform: none;
+    }
+  }
+  .plan-cancel:active {
+    transform: none;
+  }
+}
+
 /* ----------------------------------------------------------------- buttons */
 
 .btn {

@@ -1,22 +1,23 @@
 "use client";
 
-import { CalendarHeart, ChevronLeft, Info, Lock, RefreshCw, Settings as SettingsIcon, SlidersHorizontal, Sparkles, TriangleAlert } from "lucide-react";
-import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { CalendarHeart, ChevronLeft, Info, Lock, Map as MapIcon, RefreshCw, Settings as SettingsIcon, SlidersHorizontal, Sparkles, TriangleAlert } from "lucide-react";
+import { type CSSProperties, useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { toast } from "sonner";
 import { APP_NAME } from "@/lib/site";
 import type { Catalog } from "@/lib/schema";
 import { currentPosition } from "@/lib/geocode-home";
 import { windowsFor } from "@/lib/picker/candidates";
 import { BAND_MINUTES, PLACEHOLDER_START, roundForWeather, type Point } from "@/lib/picker/geo";
-import { downloadIcs, mapsUrl } from "@/lib/picker/links";
+import { mapsUrl } from "@/lib/picker/links";
 import { budgetLimit, defaultFilters, drawSurprise, runPicker, topThree } from "@/lib/picker/pick";
-import { dayLabel, monthDay, pacific, weekdayName } from "@/lib/picker/time";
+import { dayLabel, formatClock, monthDay, pacific, weekdayName } from "@/lib/picker/time";
 import type { DateEntry, Env, Filters, PickResult, Rating, Scored, Settings } from "@/lib/picker/types";
 import { fetchForecast, sunFor, windowWeather, type Forecast } from "@/lib/picker/weather";
 import { loadDates, loadNevers, loadSettings, RATING_LABELS, saveDates, saveNevers, saveSettings } from "@/lib/storage";
 import { DatesSheet } from "./DatesSheet";
 import { JarMark } from "./JarMark";
 import { DetailSheet } from "./DetailSheet";
+import { groupVars } from "./KindChip";
 import { FilterSheet } from "./FilterSheet";
 import { BigCard, MiniCard } from "./ResultCard";
 import { SettingsSheet } from "./SettingsSheet";
@@ -43,6 +44,32 @@ function prefersReducedMotion(): boolean {
   return typeof window !== "undefined" && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 }
 
+// ---- the plan on the home screen ---------------------------------------------
+
+/** How long "Noted." stays on the rating card before it fades. */
+const RATED_HOLD_MS = 1600;
+/** Again lifts the kind and Not for us sinks it (lib/picker/score.ts); Good changes nothing. */
+const RATED_WORDS: Record<Rating, string> = {
+  again: "Noted. More like that.",
+  good: "Noted. Glad it was good.",
+  nope: "Noted. Less like that.",
+};
+
+/** The plan's day in the app's own words: "Tonight", "Today", "Tomorrow", "Saturday", "Sat, Dec 19". */
+function planDay(d: DateEntry, today: string, nowMin: number): string {
+  if (d.date !== today) return dayLabel(d.date, today);
+  // With a listed start, go by it. Without one, it is tonight once the evening has come.
+  return (d.startMin ?? nowMin) >= 16 * 60 ? "Tonight" : "Today";
+}
+
+/** Only a time that is true: the listing's start, or the note the app worked out (sunset arrive-by). Never a leave-by. */
+function planTime(d: DateEntry): string | null {
+  if (typeof d.startMin === "number") return `Starts at ${formatClock(d.startMin)}`;
+  return d.timeNote ?? null;
+}
+
+const step = (i: number) => ({ "--i": i }) as CSSProperties;
+
 
 export function Picker({ catalog }: { catalog: Catalog }) {
   // This component only ever mounts in the browser (see App.tsx), so reading
@@ -63,6 +90,15 @@ export function Picker({ catalog }: { catalog: Catalog }) {
   const [detail, setDetail] = useState<Scored | null>(null);
   const [detailOpen, setDetailOpen] = useState(false);
   const timer = useRef<ReturnType<typeof setTimeout> | null>(null);
+  // "Lock it in": the card settles, then the home hero arrives as the plan.
+  const [settling, setSettling] = useState(false);
+  // Starts as "fade": the first frame holds its hero back (App.tsx), so this one eases in.
+  const [heroEnter, setHeroEnter] = useState<"settle" | "fade" | null>("fade");
+  const [announce, setAnnounce] = useState("");
+  // The home rating card, after a tap: a short "Noted." in place, then it fades
+  // and keeps its space until the home screen is next shown, so nothing jumps.
+  const [rated, setRated] = useState<{ id: string; title: string; rating: Rating; gone: boolean } | null>(null);
+  const rateTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
 
   const setSettings = useCallback((next: Settings) => {
     setSettingsState(next);
@@ -203,6 +239,9 @@ export function Picker({ catalog }: { catalog: Catalog }) {
 
   const goHome = useCallback(() => {
     setDetailOpen(false);
+    // Coming back is not a new plan: the home screen just fades in, no settle.
+    setHeroEnter(null);
+    setRated(null);
     swapView(() => setResult(null));
   }, [swapView]);
 
@@ -218,21 +257,33 @@ export function Picker({ catalog }: { catalog: Catalog }) {
         group: c.kind.group,
         title: c.title,
         where: c.place?.label ?? null,
-        startMin: c.flags.timeUnknown ? null : c.suggestedStart,
+        startMin: c.flags.timeUnknown ? null : c.startMin,
+        timeNote: c.timeNote,
         url: c.url,
         mapsUrl: c.mapsQuery ? mapsUrl(c.mapsQuery) : null,
         status: "planned",
       };
       // One plan per idea per day: locking the same thing twice replaces it.
       setDates([...dates.filter((d) => !(d.refId === c.refId && d.date === c.date)), entry]);
-      const day = dayLabel(c.date, pacific(new Date()).ymd);
-      toast(`Locked in for ${day === "Today" || day === "Tomorrow" ? day.toLowerCase() : day}`, {
-        action: { label: "Add to calendar", onClick: () => downloadIcs(c) },
-        duration: 6000,
-      });
-      goHome();
+      // No toast: the card settles and the home screen becomes the plan. Unlike
+      // other view swaps this one fades even under reduced motion (opacity only
+      // there), so the ending never just cuts.
+      setDetailOpen(false);
+      setRated(null);
+      setHeroEnter("settle");
+      setSettling(true);
+      setViewLeaving(true);
+      const at = pacific(new Date());
+      setAnnounce(`Locked in. ${planDay(entry, at.ymd, at.minutes)}: ${entry.title}.`);
+      if (timer.current) clearTimeout(timer.current);
+      timer.current = setTimeout(() => {
+        setResult(null);
+        setViewLeaving(false);
+        setSettling(false);
+        setCardLeaving(false); // in case a reroll was mid-swap
+      }, SWAP_MS);
     },
-    [dates, goHome, setDates],
+    [dates, setDates],
   );
 
   const never = useCallback(
@@ -259,6 +310,28 @@ export function Picker({ catalog }: { catalog: Catalog }) {
     setDetail(c);
     setDetailOpen(true);
   };
+
+  /** Rating from the home card: saved at once, acknowledged in place, then the card fades. */
+  const rateHere = (d: DateEntry, rating: Rating) => {
+    if (rated) return;
+    rate(d.id, rating);
+    setRated({ id: d.id, title: d.title, rating, gone: false });
+    if (rateTimer.current) clearTimeout(rateTimer.current);
+    rateTimer.current = setTimeout(() => setRated((r) => (r ? { ...r, gone: true } : r)), RATED_HOLD_MS);
+  };
+
+  /** The plan's own Cancel. removeDate gains its Undo toast on the layout branch (item 3); this picks it up. */
+  const cancelPlan = (id: string) => {
+    setHeroEnter("fade");
+    removeDate(id);
+  };
+
+  useEffect(
+    () => () => {
+      if (rateTimer.current) clearTimeout(rateTimer.current);
+    },
+    [],
+  );
 
   // ---- derived bits for the home screen -------------------------------------
 
@@ -287,10 +360,21 @@ export function Picker({ catalog }: { catalog: Catalog }) {
     .filter(Boolean)
     .join(" · ");
 
+  // With a plan, the home hero is the plan. The rating card shows the date just
+  // rated until it has faded, so the card never swaps under a finger.
+  const plan = nextUp
+    ? {
+        headline: `${planDay(nextUp, today, pacific(now).minutes)}: ${nextUp.title}`,
+        where: nextUp.where ?? (nextUp.group === "home" ? "At home" : null),
+        time: planTime(nextUp),
+      }
+    : null;
+  const rateShown = rated ?? toRate;
+
   // ---- render -----------------------------------------------------------------
 
   return (
-    <main className="shell">
+    <main className="shell" data-settling={settling || undefined}>
       <header className="topbar">
         {result ? (
           <button type="button" className="back-btn" onClick={goHome}>
@@ -318,7 +402,45 @@ export function Picker({ catalog }: { catalog: Catalog }) {
 
       {!result ? (
         <div className="view" data-leaving={viewLeaving}>
-          <section className="hero">
+          {nextUp && plan ? (
+            <section
+              className="hero plan"
+              key={nextUp.id}
+              data-enter={heroEnter ?? undefined}
+              data-long={plan.headline.length > 34}
+              style={groupVars(nextUp.group)}
+              aria-labelledby="plan-headline"
+            >
+              <p className="plan-label" style={step(0)}>
+                <Lock aria-hidden="true" />
+                Locked in
+              </p>
+              <h1 id="plan-headline" style={step(1)}>
+                {plan.headline}
+              </h1>
+              {(plan.where || plan.time) && (
+                <p className="plan-facts" style={step(2)}>
+                  {plan.where && <span>{plan.where}</span>}
+                  {plan.time && <span className="plan-time">{plan.time}</span>}
+                </p>
+              )}
+              <div className="plan-actions" style={step(3)}>
+                {nextUp.mapsUrl && (
+                  <a className="btn btn-primary btn-small" href={nextUp.mapsUrl} target="_blank" rel="noopener noreferrer">
+                    <MapIcon aria-hidden="true" />
+                    Map
+                  </a>
+                )}
+                <button type="button" className="btn btn-quiet btn-small" onClick={() => setSheet("dates")}>
+                  Our dates
+                </button>
+                <button type="button" className="plan-cancel" onClick={() => cancelPlan(nextUp.id)}>
+                  Cancel
+                </button>
+              </div>
+            </section>
+          ) : (
+          <section className="hero" key="ask" data-enter={heroEnter ?? undefined}>
             <h1>What are we doing {whenWords}?</h1>
             <p>One real, local idea that fits the weather, the drive and the budget.</p>
             <button type="button" className="summary-btn" onClick={() => setSheet("filters")} aria-label={`Filters: ${summary}. Change them.`}>
@@ -326,24 +448,37 @@ export function Picker({ catalog }: { catalog: Catalog }) {
               <span>{summary}</span>
             </button>
           </section>
+          )}
 
-          {toRate && (
-            <section className="rate-card" aria-label="Rate your last date">
+          {rateShown && (
+            <section
+              className="rate-card"
+              key={rateShown.id}
+              data-state={rated ? (rated.gone ? "gone" : "noted") : undefined}
+              aria-hidden={rated?.gone || undefined}
+              aria-label="Rate your last date"
+            >
               <p>
-                How was <strong>{toRate.title}</strong>?
+                How was <strong>{rateShown.title}</strong>?
               </p>
               <div className="rate-row">
                 {RATINGS.map((r) => (
-                  <button key={r} type="button" className="chip" onClick={() => rate(toRate.id, r)}>
+                  <button key={r} type="button" className="chip" disabled={Boolean(rated)} onClick={() => toRate && rateHere(toRate, r)}>
                     {RATING_LABELS[r]}
                   </button>
                 ))}
               </div>
+              {rated && (
+                <p className="rate-ack" role="status">
+                  {RATED_WORDS[rated.rating]}
+                </p>
+              )}
             </section>
           )}
 
           <div className="actions">
-            <button type="button" className="btn btn-primary" onClick={() => void run("surprise")}>
+            {/* With a plan, the plan leads and picking again steps back to quiet. */}
+            <button type="button" className={`btn ${nextUp ? "btn-quiet" : "btn-primary"}`} onClick={() => void run("surprise")}>
               <Sparkles aria-hidden="true" />
               Surprise us
             </button>
@@ -351,14 +486,7 @@ export function Picker({ catalog }: { catalog: Catalog }) {
               <SlidersHorizontal aria-hidden="true" />
               Plan a date
             </button>
-            {nextUp ? (
-              <button type="button" className="quiet-line" onClick={() => setSheet("dates")}>
-                <Lock aria-hidden="true" />
-                <span>
-                  Next up: <strong>{nextUp.title}</strong>, {dayLabel(nextUp.date, today).toLowerCase()}
-                </span>
-              </button>
-            ) : !settings.home ? (
+            {!nextUp && !settings.home ? (
               <button type="button" className="quiet-line" onClick={() => setSheet("settings")}>
                 Set your home for better distances
               </button>
@@ -484,6 +612,10 @@ export function Picker({ catalog }: { catalog: Catalog }) {
         onLock={lockIn}
         onNever={never}
       />
+      {/* Says "Locked in" for screen readers, now that there is no toast. */}
+      <p className="sr-only" role="status">
+        {announce}
+      </p>
     </main>
   );
 }

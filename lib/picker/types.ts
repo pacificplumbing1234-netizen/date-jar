@@ -53,8 +53,10 @@ export interface DateEntry {
   group: Group;
   title: string;
   where: string | null;
-  /** minutes after midnight, when known */
+  /** minutes after midnight, only when the listing gave a start time */
   startMin: number | null;
+  /** a true timing note the app worked out, such as the sunset arrive-by; null when there is none */
+  timeNote?: string | null;
   url: string | null;
   mapsUrl: string | null;
   status: "planned" | "done";
