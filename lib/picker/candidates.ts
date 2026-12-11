@@ -14,6 +14,7 @@ import type {
   TimeOfDay,
 } from "../schema";
 import { estimateDrive, regionOf, type Drive, type Point } from "./geo";
+import { openSpans, type OpenSpan } from "./hours";
 import {
   addDays,
   daysBetween,
@@ -150,6 +151,8 @@ const USUAL_START: Record<TimeOfDay, number> = {
 };
 
 interface Fit {
+  /** the open stretch the visit falls in, when the place's hours are known */
+  open?: OpenSpan;
   suggestedStart: number;
   /** the part of the day it is suggested for, when it has no clock time of its own */
   part: TimeOfDay | null;
@@ -338,6 +341,45 @@ function openedDaysAgo(opened: string | null | undefined, ymd: string): number |
 
 /** Kinds where the place is a venue and the date depends on its calendar. */
 const SCHEDULE_KINDS = new Set(["theater", "comedy-show", "dance", "live-music-free"]);
+/** Kinds that run on a schedule of shows, sailings or classes, so opening hours are not the question. */
+const NO_HOURS_KINDS = new Set([...SCHEDULE_KINDS, "ferry-ride", "cooking-class"]);
+
+/**
+ * A place with known hours: the visit has to sit inside one open stretch.
+ * A meal needs an hour before closing, anything else up to an hour and a half.
+ * A sunset or sunrise spot has to be open through the moment itself.
+ * When more than one stretch works (lunch and dinner), the evening wins: it is a date.
+ */
+function fitWhileOpen(
+  kind: Kind,
+  spot: Spot,
+  w: DayWindow,
+  sun: { sunriseMin: number; sunsetMin: number },
+  earliest: number,
+  spans: OpenSpan[],
+): Fit | null {
+  let best: Fit | null = null;
+  for (const span of spans) {
+    const [open, close] = span;
+    let fit: Fit | null;
+    if (kind.id === "sunset-spot") {
+      fit = open <= sun.sunsetMin - 30 && close >= sun.sunsetMin + 15 ? fitOpenEnded(kind, spot, w, sun, earliest) : null;
+    } else if (kind.id === "sunrise-spot") {
+      fit = open <= sun.sunriseMin - 20 && close >= sun.sunriseMin + 20 ? fitOpenEnded(kind, spot, w, sun, earliest) : null;
+    } else {
+      const stay = Math.min(spot.minutes, kind.group === "food" ? 60 : 90);
+      // fitOpenEnded starts no later than 45 minutes before its window ends, so
+      // this end puts the latest start exactly "stay" before closing.
+      const startMin = Math.max(w.startMin, open);
+      const endMin = Math.min(w.endMin, close - Math.max(0, stay - 45));
+      fit = endMin - startMin >= 30 ? fitOpenEnded(kind, spot, { ...w, startMin, endMin }, sun, earliest) : null;
+    }
+    if (!fit) continue;
+    fit = { ...fit, open: span };
+    if (!best || ((fit.part === "evening" || fit.part === "night") && best.part !== "evening" && best.part !== "night")) best = fit;
+  }
+  return best;
+}
 
 // ---- the build ----------------------------------------------------------------
 
@@ -368,12 +410,15 @@ export function buildCandidates(catalog: Catalog, windows: DayWindow[], env: Env
       if (spot.status !== "active") continue;
       if (spot.seasons?.length && !spot.seasons.includes(season)) continue;
       if (spot.closedDays?.includes(weekday)) continue;
+      // Known hours: [] is a closed day. null means the official page was not clear.
+      const spans = openSpans(spot.hours, w.ymd, weekday, sun);
+      if (spans && spans.length === 0) continue;
       if (!allowed(spot)) continue;
       const drive = estimateDrive(start, spot);
       for (const kindId of spot.kinds) {
         const kind = usable(spot.id, kindId);
         if (!kind) continue;
-        const fit = fitOpenEnded(kind, spot, w, sun, earliestAt(drive));
+        const fit = spans ? fitWhileOpen(kind, spot, w, sun, earliestAt(drive), spans) : fitOpenEnded(kind, spot, w, sun, earliestAt(drive));
         if (!fit) continue;
         out.push({
           id: `${spot.id}:${kindId}:${w.ymd}`,
@@ -404,6 +449,8 @@ export function buildCandidates(catalog: Catalog, windows: DayWindow[], env: Env
           costNote: null,
           url: spot.url,
           checked: spot.lastVerified,
+          open: fit.open ? { from: fit.open[0], to: fit.open[1] } : null,
+          hoursNote: fit.open ? (spot.hours?.note ?? null) : null,
           cuisine: spot.cuisine ?? null,
           summary: spot.cuisine ? `${spot.cuisine}.` : null,
           tips: spot.tips ?? null,
@@ -414,6 +461,7 @@ export function buildCandidates(catalog: Catalog, windows: DayWindow[], env: Env
             booking: Boolean(spot.bookingNeeded),
             bart: Boolean(spot.bartFriendly),
             timeUnknown: false,
+            hoursUnknown: !spans && !spot.noFixedHours && !NO_HOURS_KINDS.has(kindId),
             sponsored: false,
           },
           fresh: { justAdded: false, openedDaysAgo: openedDaysAgo(spot.opened, w.ymd) },
@@ -458,11 +506,13 @@ export function buildCandidates(catalog: Catalog, windows: DayWindow[], env: Env
         costNote: null,
         url: null,
         checked: null,
+        open: null,
+        hoursNote: null,
         cuisine: null,
         summary: kind.blurb,
         tips: null,
         note: null,
-        flags: { unconfirmed: false, booking: false, bart: !atHome, timeUnknown: false, sponsored: false },
+        flags: { unconfirmed: false, booking: false, bart: !atHome, timeUnknown: false, hoursUnknown: false, sponsored: false },
         fresh: { justAdded: false, openedDaysAgo: null },
         timely: { lastChance: false, lastChanceLabel: null, inSeason: false },
       });
@@ -507,6 +557,8 @@ export function buildCandidates(catalog: Catalog, windows: DayWindow[], env: Env
         costNote: rule.cost.note ?? null,
         url: rule.url,
         checked: null,
+        open: null,
+        hoursNote: null,
         cuisine: null,
         summary: rule.summary,
         tips: null,
@@ -516,6 +568,7 @@ export function buildCandidates(catalog: Catalog, windows: DayWindow[], env: Env
           booking: rule.rsvpRequired,
           bart: false,
           timeUnknown: fit.timeUnknown,
+          hoursUnknown: false,
           sponsored: false,
         },
         fresh: { justAdded: false, openedDaysAgo: null },
@@ -564,11 +617,13 @@ export function buildCandidates(catalog: Catalog, windows: DayWindow[], env: Env
         costNote: rule.cost.note ?? null,
         url: rule.url,
         checked: null,
+        open: null,
+        hoursNote: null,
         cuisine: null,
         summary: rule.summary,
         tips: null,
         note: rule.note ?? null,
-        flags: { unconfirmed: false, booking: rule.rsvpRequired, bart: false, timeUnknown: fit.timeUnknown, sponsored: false },
+        flags: { unconfirmed: false, booking: rule.rsvpRequired, bart: false, timeUnknown: fit.timeUnknown, hoursUnknown: false, sponsored: false },
         fresh: { justAdded: false, openedDaysAgo: null },
         timely: {
           lastChance,
@@ -634,11 +689,13 @@ export function buildCandidates(catalog: Catalog, windows: DayWindow[], env: Env
           costNote: ev.cost.note ?? null,
           url: ev.url,
           checked: null,
+          open: null,
+          hoursNote: null,
           cuisine: null,
           summary: ev.summary,
           tips: null,
           note: null,
-          flags: { unconfirmed: false, booking: ev.rsvpRequired, bart: false, timeUnknown: fit.timeUnknown, sponsored: Boolean(ev.sponsored) },
+          flags: { unconfirmed: false, booking: ev.rsvpRequired, bart: false, timeUnknown: fit.timeUnknown, hoursUnknown: false, sponsored: Boolean(ev.sponsored) },
           fresh: { justAdded: daysBetween(ev.firstSeen, now.ymd) <= 7, openedDaysAgo: null },
           timely: {
             lastChance: thisWeekOnly,

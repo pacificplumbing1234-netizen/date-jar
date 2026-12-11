@@ -19,13 +19,59 @@
     "bestTime": null,
     "bookingNeeded": false,
     "bartFriendly": false,
-    "tips": "Open daily 11am to 7pm. Used and rare books, easy to lose an hour.",
+    "tips": "Used and rare books, easy to lose an hour.",
     "url": "https://www.moesbooks.com/",
     "sourceUrl": "https://www.moesbooks.com/",
-    "lastVerified": "2026-12-10",
+    "lastVerified": "2026-12-11",
     "status": "active",
     "lat": 37.86548,
-    "lng": -122.25881
+    "lng": -122.25881,
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "19:00"
+          ]
+        ]
+      ]
+    }
   },
   {
     "id": "pegasus-books-downtown-berkeley",
@@ -75,13 +121,70 @@
     "bestTime": null,
     "bookingNeeded": false,
     "bartFriendly": true,
-    "tips": "Volunteer-run library bookstore, open daily 11am to 5pm (6pm Saturday). Closed Dec 25.",
+    "tips": "Volunteer-run library bookstore.",
     "url": "https://www.fopl.org/the-bookmark",
     "sourceUrl": "https://www.fopl.org/the-bookmark",
-    "lastVerified": "2026-12-10",
+    "lastVerified": "2026-12-11",
     "status": "active",
     "lat": 37.80154,
-    "lng": -122.27324
+    "lng": -122.27324,
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "18:00"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-25",
+          "to": "2026-12-25"
+        },
+        {
+          "from": "2026-12-31",
+          "to": "2027-01-01"
+        }
+      ],
+      "note": "Closes at 3pm on Dec 24."
+    }
   },
   {
     "id": "walden-pond-books-oakland",
@@ -131,13 +234,59 @@
     "bestTime": null,
     "bookingNeeded": false,
     "bartFriendly": false,
-    "tips": "Open until 8pm Sunday to Thursday, 9pm Fri and Sat, on busy Park Street.",
+    "tips": "On busy Park Street.",
     "url": "https://www.booksinc.com/",
     "sourceUrl": "https://www.booksinc.com/",
-    "lastVerified": "2026-12-10",
+    "lastVerified": "2026-12-11",
     "status": "active",
     "lat": 37.76345,
-    "lng": -122.24311
+    "lng": -122.24311,
+    "hours": {
+      "week": [
+        [
+          [
+            "09:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "21:00"
+          ]
+        ]
+      ]
+    }
   },
   {
     "id": "sf-bay-ferry-jack-london-square",
@@ -218,13 +367,60 @@
     ],
     "bookingNeeded": false,
     "bartFriendly": false,
-    "tips": "Breakfast and lunch only, closes at 2pm, shut Tuesdays and Dec 25.",
+    "tips": "Breakfast and lunch only.",
     "url": "https://www.sequoiadiner.com/",
     "sourceUrl": "https://www.sequoiadiner.com/",
-    "lastVerified": "2026-12-10",
+    "lastVerified": "2026-12-11",
     "status": "active",
     "lat": 37.79178,
-    "lng": -122.19916
+    "lng": -122.19916,
+    "hours": {
+      "week": [
+        [
+          [
+            "08:00",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "14:00"
+          ]
+        ],
+        [],
+        [
+          [
+            "08:00",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "14:00"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-25",
+          "to": "2026-12-25"
+        }
+      ]
+    }
   },
   {
     "id": "sauls-deli-berkeley",
@@ -246,13 +442,59 @@
     "bestTime": "morning",
     "bookingNeeded": false,
     "bartFriendly": true,
-    "tips": "Open daily 8am to 9pm, so breakfast any day of the week.",
+    "tips": "Breakfast any day of the week.",
     "url": "https://www.saulsdeli.com/",
     "sourceUrl": "https://www.saulsdeli.com/",
-    "lastVerified": "2026-12-10",
+    "lastVerified": "2026-12-11",
     "status": "active",
     "lat": 37.88072,
-    "lng": -122.26892
+    "lng": -122.26892,
+    "hours": {
+      "week": [
+        [
+          [
+            "08:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "21:00"
+          ]
+        ]
+      ]
+    }
   },
   {
     "id": "lois-the-pie-queen-oakland",
@@ -274,13 +516,72 @@
     "bestTime": "morning",
     "bookingNeeded": false,
     "bartFriendly": false,
-    "tips": "No reservations and no credit cards, so bring cash. Opens 8am daily.",
+    "tips": "No reservations and no credit cards, so bring cash.",
     "url": "https://www.loisthepiequeen.com/",
     "sourceUrl": "https://www.loisthepiequeen.com/",
-    "lastVerified": "2026-12-10",
+    "lastVerified": "2026-12-11",
     "status": "active",
     "lat": 37.84477,
-    "lng": -122.27294
+    "lng": -122.27294,
+    "hours": {
+      "week": [
+        [
+          [
+            "08:00",
+            "15:00"
+          ],
+          [
+            "16:30",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "14:00"
+          ],
+          [
+            "16:30",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "15:00"
+          ],
+          [
+            "16:30",
+            "20:30"
+          ]
+        ]
+      ],
+      "note": "No cards and no reservations."
+    }
   },
   {
     "id": "sams-log-cabin-albany",
@@ -305,13 +606,54 @@
     ],
     "bookingNeeded": false,
     "bartFriendly": false,
-    "tips": "Open Tuesday to Sunday 8am to 2pm, closed Mondays. Street parking only.",
+    "tips": "Street parking only.",
     "url": "https://www.samslogcabin.net/",
     "sourceUrl": "https://www.samslogcabin.net/",
-    "lastVerified": "2026-12-10",
+    "lastVerified": "2026-12-11",
     "status": "active",
     "lat": 37.88861,
-    "lng": -122.29819
+    "lng": -122.29819,
+    "hours": {
+      "week": [
+        [
+          [
+            "08:00",
+            "14:00"
+          ]
+        ],
+        [],
+        [
+          [
+            "08:00",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "14:00"
+          ]
+        ]
+      ]
+    }
   },
   {
     "id": "the-marsh-berkeley",
@@ -486,13 +828,59 @@
     "bestTime": null,
     "bookingNeeded": false,
     "bartFriendly": false,
-    "tips": "Open daily 11am to 9pm, with food trucks rotating and two bars.",
+    "tips": "Food trucks rotate, and there are two bars.",
     "url": "https://visitsparksocial.com/",
     "sourceUrl": "https://visitsparksocial.com/",
-    "lastVerified": "2026-12-10",
+    "lastVerified": "2026-12-11",
     "status": "active",
     "lat": 37.77072,
-    "lng": -122.39159
+    "lng": -122.39159,
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ]
+      ]
+    }
   },
   {
     "id": "bridges-rock-gym-el-cerrito",
@@ -514,13 +902,60 @@
     "bestTime": null,
     "bookingNeeded": false,
     "bartFriendly": false,
-    "tips": "Non-members climb from noon on weekdays; weekends open 8:45am to 7:30pm.",
+    "tips": "Non-members climb from noon on weekdays.",
     "url": "https://www.bridgesrockgym.com/",
     "sourceUrl": "https://www.bridgesrockgym.com/",
-    "lastVerified": "2026-12-10",
+    "lastVerified": "2026-12-11",
     "status": "active",
     "lat": 37.90011,
-    "lng": -122.30742
+    "lng": -122.30742,
+    "hours": {
+      "week": [
+        [
+          [
+            "08:45",
+            "19:30"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "08:45",
+            "19:30"
+          ]
+        ]
+      ],
+      "note": "Weekday hours are for non-members."
+    }
   },
   {
     "id": "emporium-arcade-bar-sf",
@@ -545,10 +980,58 @@
     "tips": "Arcade and bar in one room; the site lists events through late December.",
     "url": "https://www.emporiumarcadebar.com/",
     "sourceUrl": "https://www.emporiumarcadebar.com/",
-    "lastVerified": "2026-12-10",
+    "lastVerified": "2026-12-11",
     "status": "active",
     "lat": 37.77536,
-    "lng": -122.4375
+    "lng": -122.4375,
+    "hours": {
+      "week": [
+        [
+          [
+            "13:00",
+            "02:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "02:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "02:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "02:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "02:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "02:00"
+          ]
+        ],
+        [
+          [
+            "14:00",
+            "02:00"
+          ]
+        ]
+      ],
+      "note": "21 and over, with ID.",
+      "source": "https://www.emporiumarcadebar.com/locations/san-francisco/"
+    }
   },
   {
     "id": "musee-mecanique-sf",

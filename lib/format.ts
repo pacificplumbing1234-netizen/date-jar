@@ -80,6 +80,31 @@ export function whenText(c: Candidate, today: string): string {
   return `${day}. ${c.timeNote}`;
 }
 
+const closeClock = (min: number) => (min % 1440 === 0 ? "midnight" : formatClock(min));
+
+/**
+ * The hours a place keeps on the day of the idea, from its official page:
+ * "Open until 9pm" when it is today and already open by then, else
+ * "Open 5pm to 9pm". Null when the hours are not known.
+ */
+export function openText(c: Candidate, today: string): string | null {
+  if (!c.open) return null;
+  if (c.open.to - c.open.from >= 1440) return "Open all day";
+  if (c.date === today && c.suggestedStart >= c.open.from) return `Open until ${closeClock(c.open.to)}`;
+  return `Open ${formatClock(c.open.from)} to ${closeClock(c.open.to)}`;
+}
+
+/**
+ * The card says the hours only when they shape the plan: somewhere to eat or
+ * drink, or anywhere that closes within four hours of the suggested start. A
+ * park open until 10pm is a fact for the details sheet. An idea with its own
+ * timing line (a sunset arrive-by, a listed start) keeps that line instead.
+ */
+export function cardOpenText(c: Candidate, today: string): string | null {
+  if (!c.open || hasTrueTime(c)) return null;
+  return c.kind.group === "food" || c.open.to - c.suggestedStart <= 240 ? openText(c, today) : null;
+}
+
 function listJoin(items: string[]): string {
   if (items.length <= 1) return items.join("");
   return `${items.slice(0, -1).join(", ")} and ${items[items.length - 1]}`;
@@ -94,6 +119,7 @@ export function unconfirmedText(c: Candidate, withPrice = true): string | null {
   const items: string[] = [];
   if (c.flags.unconfirmed) items.push("this date");
   if (c.flags.timeUnknown) items.push("start time");
+  if (c.flags.hoursUnknown) items.push("opening hours");
   if (withPrice && c.cost.activity === null) items.push("price");
   if (c.place?.approximate && !c.mapsQuery) items.push("address");
   if (items.length === 0) return null;
@@ -103,7 +129,7 @@ export function unconfirmedText(c: Candidate, withPrice = true): string | null {
 
 /**
  * The card's own version: only what could spoil the night (the date, the
- * start time, the address). A price nobody confirmed is already said by the
+ * start time, the opening hours, the address). A price nobody confirmed is already said by the
  * cost line ("Usually about ..."), and the details sheet still lists it.
  */
 export function cardCautionText(c: Candidate): string | null {

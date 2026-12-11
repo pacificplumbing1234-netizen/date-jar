@@ -34,6 +34,7 @@ Local keys go in `.env.local` (git-ignored). In GitHub they are Actions secrets.
 - **Never write the home address, home coordinates, names, history, ratings or photos into any file in this repo**: not data, tests, fixtures, logs, commit messages or docs. Tests and local runs use `PLACEHOLDER_START` in `lib/picker/geo.ts` (a public square in downtown Oakland). The repo is public.
 - Never use em dashes or en dashes in UI copy, prompts, generated text, data or docs. Use commas, periods, or parentheses. `npm run validate` checks the data files.
 - Facts from the source only. Never invent hours, prices, addresses or dates. Missing means null, and the card says to check the listing. Every spot needs a URL that was actually opened.
+- Opening hours (`hours` on a spot) come from the official page only, and "not known" is a real answer: the card then says "Not confirmed: opening hours". Seasonal hours carry an `until` date. The picker only offers a place while it is open (`lib/picker/hours.ts`). The record of the first pass is `docs/research/opening-hours-2026-12.md`.
 - A past event is a ruined night: anything without a parseable date is dropped, past items are pruned, every card links to its listing.
 - Official RSS or Atom feeds only. Respect robots.txt. Never scrape, never work around a block. One User-Agent, set in `lib/site.ts`.
 - Never geocode events on a schedule (Nominatim policy). Events get a zone from `places.json`.

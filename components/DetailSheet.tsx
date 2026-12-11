@@ -1,7 +1,7 @@
 "use client";
 
-import { CalendarPlus, ExternalLink, Hourglass, Info, Lock, Map as MapIcon, Tag, TrainFront } from "lucide-react";
-import { checkedText, durationText, rangeText, SETTING_LABEL, unconfirmedText } from "@/lib/format";
+import { CalendarPlus, Clock, ExternalLink, Hourglass, Info, Lock, Map as MapIcon, Tag, TrainFront } from "lucide-react";
+import { checkedText, durationText, openText, rangeText, SETTING_LABEL, unconfirmedText } from "@/lib/format";
 import { downloadIcs, mapsUrl } from "@/lib/picker/links";
 import type { Scored } from "@/lib/picker/types";
 import { groupVars } from "./KindChip";
@@ -47,6 +47,7 @@ export function DetailSheet({
     c.flags.sponsored && "The source marks this listing as sponsored.",
   ].filter((x): x is string => Boolean(x));
   const checked = checkedText(c, today);
+  const hoursLine = openText(c, today);
 
   return (
     <Sheet
@@ -61,6 +62,12 @@ export function DetailSheet({
           <Hourglass aria-hidden="true" />
           <span>Plan on {durationText(c.minutes)}</span>
         </p>
+        {hoursLine && (
+          <p className="fact">
+            <Clock aria-hidden="true" />
+            <span>{hoursLine}</span>
+          </p>
+        )}
         {c.flags.bart && c.place && (
           <p className="fact">
             <TrainFront aria-hidden="true" />
@@ -138,12 +145,13 @@ export function DetailSheet({
       </dl>
       {c.costNote && <p className="field-help">{c.costNote}</p>}
 
-      {(c.summary || c.tips || c.note) && (
+      {(c.summary || c.tips || c.hoursNote || c.note) && (
         <>
           <h3 className="section-title">Good to know</h3>
           <div className="prose">
             {c.summary && <p>{c.summary}</p>}
             {c.tips && <p>{c.tips}</p>}
+            {c.hoursNote && <p>{c.hoursNote}</p>}
             {c.note && <p>{c.note}</p>}
           </div>
         </>

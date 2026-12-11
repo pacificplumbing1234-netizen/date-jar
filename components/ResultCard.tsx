@@ -2,7 +2,7 @@
 
 import { ChevronRight, Clock, Map as MapIcon, MapPin, Ticket, Wallet } from "lucide-react";
 import type { CSSProperties } from "react";
-import { cardCautionText, costText, whenText, whereText } from "@/lib/format";
+import { cardCautionText, cardOpenText, costText, whenText, whereText } from "@/lib/format";
 import { mapsUrl } from "@/lib/picker/links";
 import type { Scored } from "@/lib/picker/types";
 import { groupVars, KindChip } from "./KindChip";
@@ -10,13 +10,17 @@ import { groupVars, KindChip } from "./KindChip";
 const step = (i: number) => ({ "--i": i }) as CSSProperties;
 
 /**
- * The When line, or null when it would only repeat the day in the header strip
- * ("Tonight" under a strip that says "Tonight"). A real clock time, a sunset
- * arrive-by, a part of the day or another day always shows.
+ * The time line. The day is left out when it would only repeat the header
+ * strip ("Tonight" under a strip that says "Tonight"); a real clock time, a
+ * sunset arrive-by, a part of the day or another day always shows. Opening
+ * hours join it when they shape the plan ("Open until 9pm").
  */
 function whenLine(c: Scored, today: string, dayLabel: string): string | null {
-  const when = whenText(c, today);
-  return when === dayLabel ? null : when;
+  const said = whenText(c, today);
+  const when = said === dayLabel ? null : said;
+  const open = cardOpenText(c, today);
+  if (when && open) return `${when} · ${open.charAt(0).toLowerCase()}${open.slice(1)}`;
+  return when ?? open;
 }
 
 /**

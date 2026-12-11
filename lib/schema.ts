@@ -59,6 +59,28 @@ export const KindSchema = z.object({
 
 const CostForTwoSchema = z.union([usdRange, z.literal("free"), z.null()]);
 
+/** A clock time, or the sun: "17:30", "24:00" (a midnight close), "sunset", "sunset+60". */
+const hoursClock = z
+  .string()
+  .regex(/^(([01]\d|2[0-3]):[0-5]\d|24:00|(sunrise|sunset)([+-]\d{1,3})?)$/, 'HH:MM, "24:00", or "sunrise" / "sunset" with an optional +minutes');
+
+/**
+ * Opening hours, from the official page only. A missing entry means "not
+ * known", which the card says. Never fill one in from memory or a third party.
+ */
+export const HoursSchema = z.object({
+  /** Sunday first. Each day lists [open, close] spans; an empty list is a closed day. A close at or before the open runs past midnight. */
+  week: z.array(z.array(z.tuple([hoursClock, hoursClock]))).length(7),
+  /** Dates it is closed anyway (holidays, a winter break), both ends included. */
+  closed: z.array(z.object({ from: ymd, to: ymd }).refine((r) => r.to >= r.from, "a closure must run forward")).optional(),
+  /** The last day these hours are known to hold (a seasonal row, an announced change). After it they count as not known. */
+  until: ymd.nullish(),
+  /** A caveat from the page, in our words. */
+  note: text.nullish(),
+  /** The page the hours were read from, when it is not `url`. */
+  source: url.nullish(),
+});
+
 export const SpotSchema = z.object({
   id,
   kinds: z.array(id).min(1),
@@ -80,6 +102,9 @@ export const SpotSchema = z.object({
   seasons: z.array(z.enum(SEASONS)).nullish(),
   /** Weekdays it is closed (0 = Sunday), only when the official page says so. */
   closedDays: z.array(weekday).nullish(),
+  hours: HoursSchema.nullish(),
+  /** True when there are no walk-in hours at all (by reservation, by class, by event), so no hours caution is shown. */
+  noFixedHours: z.boolean().nullish(),
   bookingNeeded: z.boolean().nullish(),
   bartFriendly: z.boolean().nullish(),
   cuisine: text.nullish(),

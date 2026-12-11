@@ -4,10 +4,11 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 import { loadCatalog } from "../catalog";
-import { cardCautionText, checkedText, costText, isEvening, listReasons, unconfirmedText, whenText, whereText } from "../format";
+import { cardCautionText, cardOpenText, checkedText, costText, isEvening, listReasons, openText, unconfirmedText, whenText, whereText } from "../format";
 import { defaultSettings } from "../storage";
 import { annualRunsOn, buildCandidates, placeLabel, recurringOccursOn, windowsFor } from "./candidates";
 import { estimateDrive, PLACEHOLDER_START, regionOf } from "./geo";
+import { clockMin, openSpans } from "./hours";
 import { buildIcs, calendarStart } from "./links";
 import { defaultFilters, drawSurprise, runPicker, topThree } from "./pick";
 import { addDays, formatClock, pacific, pacificToDate, weekdayOf } from "./time";
@@ -292,7 +293,7 @@ test("the card keeps only what could spoil the night, and says what the food is"
     // A price nobody confirmed is said by the cost line ("Usually ..."), not twice.
     assert.ok(!onCard || !/price/.test(onCard), `${c.id}: ${onCard}`);
     if (c.cost.activity === null) assert.match(costText(c), /^Usually/, `${c.id}: ${costText(c)}`);
-    if (!c.flags.unconfirmed && !c.flags.timeUnknown && !(c.place?.approximate && !c.mapsQuery)) assert.equal(onCard, null);
+    if (!c.flags.unconfirmed && !c.flags.timeUnknown && !c.flags.hoursUnknown && !(c.place?.approximate && !c.mapsQuery)) assert.equal(onCard, null);
     // The details sheet still lists everything.
     if (c.cost.activity === null) assert.match(unconfirmedText(c) ?? "", /price/);
   }
@@ -300,6 +301,72 @@ test("the card keeps only what could spoil the night, and says what the food is"
   assert.ok(eats.length > 0, "no restaurants offered");
   assert.ok(eats.some((c) => c.cuisine), "no restaurant says what its food is");
   assert.ok(pick.candidates.filter((c) => c.type !== "spot").every((c) => c.cuisine === null));
+});
+
+test("a place with known hours is only offered while it is open", () => {
+  const sun = { sunriseMin: 7 * 60 + 15, sunsetMin: 16 * 60 + 52 };
+  assert.equal(clockMin("17:30", sun), 17 * 60 + 30);
+  assert.equal(clockMin("24:00", sun), 1440);
+  assert.equal(clockMin("sunset+60", sun), sun.sunsetMin + 60);
+  const spot = (id: string) => catalog.spots.find((s) => s.id === id)!;
+  // Thursday 2026-12-10. The bakery shuts at 3pm, the diner is closed for dinner.
+  assert.deepEqual(openSpans(spot("braid-bakery-berkeley").hours, "2026-12-10", 4, sun), [[9 * 60, 15 * 60]]);
+  assert.deepEqual(openSpans(spot("braid-bakery-berkeley").hours, "2026-12-14", 1, sun), [], "closed on Mondays");
+  assert.deepEqual(openSpans(spot("emporium-arcade-bar-sf").hours, "2026-12-10", 4, sun), [[16 * 60, 26 * 60]], "a 2am close runs past midnight");
+  assert.deepEqual(openSpans(spot("sather-tower-campanile-berkeley").hours, "2026-12-22", 2, sun), [], "closed for the winter break");
+  assert.equal(openSpans(spot("sather-tower-campanile-berkeley").hours, "2027-01-05", 2, sun), null, "after the hours run out they are not known");
+  assert.equal(openSpans(null, "2026-12-10", 4, sun), null);
+
+  const runs: Partial<Filters>[] = [
+    {},
+    { when: "tomorrow", timeOfDay: "morning" },
+    { when: "tomorrow", timeOfDay: "afternoon" },
+    { when: "tomorrow", timeOfDay: "evening" },
+    { when: "weekend", timeOfDay: "morning" },
+    { when: "weekend", timeOfDay: "afternoon" },
+    { when: "weekend", timeOfDay: "evening" },
+    { when: "date", date: "2026-12-22" },
+  ];
+  let timed = 0;
+  for (const r of runs) {
+    const pick = runPicker(catalog, filters({ distance: "adventure", budget: "splurge", ...r }), env({ forecast: flatForecast(5) }));
+    for (const c of pick.candidates) {
+      if (c.type !== "spot") {
+        assert.equal(c.open, null);
+        assert.equal(c.flags.hoursUnknown, false);
+        continue;
+      }
+      const s = spot(c.refId);
+      assert.equal(c.open === null, c.flags.hoursUnknown || Boolean(s.noFixedHours) || !s.hours || c.date > (s.hours.until ?? "9999"), `${c.id}: hours and flag disagree`);
+      if (!c.open) continue;
+      timed++;
+      assert.ok(c.suggestedStart >= c.open.from, `${c.id} starts at ${c.suggestedStart}, before it opens at ${c.open.from}`);
+      // A meal needs an hour before closing. A sunset needs the gate open past the sunset itself.
+      const stay = c.kind.id === "sunset-spot" ? 45 : Math.min(c.minutes, c.kind.group === "food" ? 60 : 90);
+      assert.ok(c.suggestedStart + stay <= c.open.to, `${c.id} starts at ${c.suggestedStart} but closes at ${c.open.to}`);
+      if (c.date >= "2026-12-19") assert.notEqual(c.refId, "sather-tower-campanile-berkeley", "the Campanile is closed Dec 19 to Jan 3");
+    }
+    // The gates at Mount Diablo and Mount Tam close at sunset, so they are not sunset spots.
+    assert.ok(!pick.candidates.some((c) => c.kind.id === "sunset-spot" && /^mount-(diablo|tamalpais)/.test(c.refId)));
+  }
+  assert.ok(timed > 60, `only ${timed} ideas had hours`);
+
+  // Tonight (a Thursday evening): no bakery that shut at 3pm, no brunch place that opens Friday.
+  const tonight = buildCandidates(catalog, windowsFor(filters(), env()), env());
+  assert.ok(!tonight.some((c) => c.refId === "braid-bakery-berkeley" || c.refId === "chix-oakland" || c.refId === "bookmark-bookstore-oakland"));
+  const dinner = tonight.find((c) => c.refId === "divan-berkeley");
+  assert.ok(dinner, "Divan serves dinner tonight");
+  assert.deepEqual(dinner.open, { from: 17 * 60, to: 20 * 60 + 45 });
+  assert.equal(openText(dinner, "2026-12-10"), "Open until 8:45pm");
+  assert.equal(cardOpenText(dinner, "2026-12-10"), "Open until 8:45pm");
+  assert.equal(openText(dinner, "2026-12-09"), "Open 5pm to 8:45pm");
+  // A park open until 10pm is a fact for the sheet, not the card.
+  const park = tonight.find((c) => c.refId === "indian-rock-park");
+  if (park) assert.equal(cardOpenText(park, "2026-12-10"), null);
+  // Unknown hours are said, once, where they could spoil the night.
+  const unknown = tonight.find((c) => c.flags.hoursUnknown);
+  assert.ok(unknown, "every place has hours?");
+  assert.match(cardCautionText(unknown) ?? "", /opening hours/);
 });
 
 test("show me 3 never repeats one reason on every card", () => {

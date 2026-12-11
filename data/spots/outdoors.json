@@ -24,10 +24,57 @@
     "tips": "Paved and flat, so easy for two. Bring a jacket, the ridge gets windy.",
     "url": "https://www.ebparks.org/parks/tilden",
     "sourceUrl": "https://www.ebparks.org/parks/tilden",
-    "lastVerified": "2026-12-10",
+    "lastVerified": "2026-12-11",
     "status": "active",
     "lat": 37.92706,
-    "lng": -122.26325
+    "lng": -122.26325,
+    "hours": {
+      "week": [
+        [
+          [
+            "05:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "05:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "05:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "05:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "05:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "05:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "05:00",
+            "22:00"
+          ]
+        ]
+      ],
+      "note": "Tilden's park hours."
+    }
   },
   {
     "id": "tilden-regional-park",
@@ -53,10 +100,56 @@
     "tips": "Lake Anza swimming is closed for the season, but picnic areas and trails stay open.",
     "url": "https://www.ebparks.org/parks/tilden",
     "sourceUrl": "https://www.ebparks.org/parks/tilden",
-    "lastVerified": "2026-12-10",
+    "lastVerified": "2026-12-11",
     "status": "active",
     "lat": 37.89585,
-    "lng": -122.24454
+    "lng": -122.24454,
+    "hours": {
+      "week": [
+        [
+          [
+            "05:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "05:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "05:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "05:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "05:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "05:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "05:00",
+            "22:00"
+          ]
+        ]
+      ]
+    }
   },
   {
     "id": "regional-parks-botanic-garden",
@@ -80,10 +173,67 @@
     "tips": "South Park Drive is closed until April, so use the Wildcat Canyon Road entrance.",
     "url": "https://ebparks.org/parks/tilden-botanic-garden",
     "sourceUrl": "https://ebparks.org/parks/tilden-botanic-garden",
-    "lastVerified": "2026-12-10",
+    "lastVerified": "2026-12-11",
     "status": "active",
     "lat": 37.89364,
-    "lng": -122.24332
+    "lng": -122.24332,
+    "hours": {
+      "week": [
+        [
+          [
+            "08:30",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "08:30",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "08:30",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "08:30",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "08:30",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "08:30",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "08:30",
+            "17:00"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-25",
+          "to": "2026-12-25"
+        },
+        {
+          "from": "2027-01-01",
+          "to": "2027-01-01"
+        }
+      ],
+      "until": "2027-05-31"
+    }
   },
   {
     "id": "uc-botanical-garden",
@@ -105,13 +255,56 @@
     "bestTime": "morning",
     "bookingNeeded": false,
     "bartFriendly": false,
-    "tips": "Open daily 10am to 5pm today. Check the site for ticket prices before you go.",
+    "tips": "Check the site for ticket prices before you go.",
     "url": "https://botanicalgarden.berkeley.edu/",
     "sourceUrl": "https://botanicalgarden.berkeley.edu/",
-    "lastVerified": "2026-12-10",
+    "lastVerified": "2026-12-11",
     "status": "active",
     "lat": 37.87567,
-    "lng": -122.23924
+    "lng": -122.23924,
+    "hours": {
+      "week": [
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ]
+      ],
+      "note": "Last entry is 4:30pm.",
+      "source": "https://botanicalgarden.berkeley.edu/visit/plan-your-visit/"
+    }
   },
   {
     "id": "huckleberry-botanic-regional-preserve",
@@ -135,10 +328,56 @@
     "tips": "A 1.7 mile nature loop. No bikes, and the upper trail is the easier one.",
     "url": "https://www.ebparks.org/parks/huckleberry",
     "sourceUrl": "https://www.ebparks.org/parks/huckleberry",
-    "lastVerified": "2026-12-10",
+    "lastVerified": "2026-12-11",
     "status": "active",
     "lat": 37.84237,
-    "lng": -122.18996
+    "lng": -122.18996,
+    "hours": {
+      "week": [
+        [
+          [
+            "05:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "05:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "05:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "05:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "05:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "05:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "05:00",
+            "22:00"
+          ]
+        ]
+      ]
+    }
   },
   {
     "id": "sibley-volcanic-regional-preserve",
@@ -159,13 +398,61 @@
     "bestTime": "morning",
     "bookingNeeded": false,
     "bartFriendly": false,
-    "tips": "Winter hours are 7am to 6pm, so start early. Round Top is the high point.",
+    "tips": "Round Top is the high point.",
     "url": "https://www.ebparks.org/parks/sibley",
     "sourceUrl": "https://www.ebparks.org/parks/sibley",
-    "lastVerified": "2026-12-10",
+    "lastVerified": "2026-12-11",
     "status": "active",
     "lat": 37.85328,
-    "lng": -122.19967
+    "lng": -122.19967,
+    "hours": {
+      "week": [
+        [
+          [
+            "07:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "18:00"
+          ]
+        ]
+      ],
+      "until": "2027-02-28",
+      "note": "Winter hours."
+    }
   },
   {
     "id": "redwood-regional-park",
@@ -194,10 +481,58 @@
     "tips": "Parking fee is cash only and just on weekends from April to October.",
     "url": "https://www.ebparks.org/parks/redwood",
     "sourceUrl": "https://www.ebparks.org/parks/redwood",
-    "lastVerified": "2026-12-10",
+    "lastVerified": "2026-12-11",
     "status": "active",
     "lat": 37.80334,
-    "lng": -122.17649
+    "lng": -122.17649,
+    "hours": {
+      "week": [
+        [
+          [
+            "08:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "18:00"
+          ]
+        ]
+      ],
+      "until": "2026-12-31",
+      "note": "Main gate hours for November and December."
+    }
   },
   {
     "id": "joaquin-miller-park",
@@ -255,10 +590,57 @@
     "tips": "Swim beach is closed until April. Stay on the trail, poison oak is common.",
     "url": "https://www.ebparks.org/parks/temescal",
     "sourceUrl": "https://www.ebparks.org/parks/temescal",
-    "lastVerified": "2026-12-10",
+    "lastVerified": "2026-12-11",
     "status": "active",
     "lat": 37.84528,
-    "lng": -122.22956
+    "lng": -122.22956,
+    "hours": {
+      "week": [
+        [
+          [
+            "08:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "22:00"
+          ]
+        ]
+      ],
+      "note": "Gate hours."
+    }
   },
   {
     "id": "crown-memorial-state-beach",
@@ -288,10 +670,57 @@
     "tips": "Parking kiosk takes cards only. No dogs on the beach.",
     "url": "https://www.ebparks.org/parks/crown-beach",
     "sourceUrl": "https://www.ebparks.org/parks/crown-beach",
-    "lastVerified": "2026-12-10",
+    "lastVerified": "2026-12-11",
     "status": "active",
     "lat": 37.76104,
-    "lng": -122.26932
+    "lng": -122.26932,
+    "hours": {
+      "week": [
+        [
+          [
+            "05:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "05:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "05:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "05:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "05:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "05:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "05:00",
+            "19:00"
+          ]
+        ]
+      ],
+      "note": "The park is open until 10pm, but the gate closes at 7pm."
+    }
   },
   {
     "id": "point-isabel-regional-shoreline",
@@ -317,10 +746,56 @@
     "tips": "Lots of off-leash dogs here. Fall and winter are best for birds.",
     "url": "https://www.ebparks.org/parks/point-isabel",
     "sourceUrl": "https://www.ebparks.org/parks/point-isabel",
-    "lastVerified": "2026-12-10",
+    "lastVerified": "2026-12-11",
     "status": "active",
     "lat": 37.90073,
-    "lng": -122.32469
+    "lng": -122.32469,
+    "hours": {
+      "week": [
+        [
+          [
+            "05:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "05:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "05:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "05:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "05:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "05:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "05:00",
+            "22:00"
+          ]
+        ]
+      ]
+    }
   },
   {
     "id": "point-pinole-regional-shoreline",
@@ -347,13 +822,61 @@
     "bestTime": "morning",
     "bookingNeeded": false,
     "bartFriendly": false,
-    "tips": "Winter gate closes at 4pm. Bay Trail east of Atlas Bridge is closed.",
+    "tips": "Bay Trail east of Atlas Bridge is closed.",
     "url": "https://www.ebparks.org/parks/point-pinole",
     "sourceUrl": "https://www.ebparks.org/parks/point-pinole",
-    "lastVerified": "2026-12-10",
+    "lastVerified": "2026-12-11",
     "status": "active",
     "lat": 37.99575,
-    "lng": -122.35904
+    "lng": -122.35904,
+    "hours": {
+      "week": [
+        [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ]
+      ],
+      "until": "2026-12-31",
+      "note": "Hours for November and December."
+    }
   },
   {
     "id": "briones-regional-park",
@@ -380,10 +903,58 @@
     "tips": "Cash only for parking. Watch for grazing cattle on the trails.",
     "url": "https://www.ebparks.org/parks/briones",
     "sourceUrl": "https://www.ebparks.org/parks/briones",
-    "lastVerified": "2026-12-10",
+    "lastVerified": "2026-12-11",
     "status": "active",
     "lat": 37.93367,
-    "lng": -122.14345
+    "lng": -122.14345,
+    "hours": {
+      "week": [
+        [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ]
+      ],
+      "until": "2026-12-31",
+      "note": "Hours through December."
+    }
   },
   {
     "id": "anthony-chabot-regional-park",
@@ -407,10 +978,56 @@
     "tips": "About 70 miles of trails. Willowview and part of Redtail Trail are closed right now.",
     "url": "https://www.ebparks.org/parks/anthony-chabot",
     "sourceUrl": "https://www.ebparks.org/parks/anthony-chabot",
-    "lastVerified": "2026-12-10",
+    "lastVerified": "2026-12-11",
     "status": "active",
     "lat": 37.73452,
-    "lng": -122.10181
+    "lng": -122.10181,
+    "hours": {
+      "week": [
+        [
+          [
+            "05:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "05:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "05:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "05:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "05:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "05:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "05:00",
+            "22:00"
+          ]
+        ]
+      ]
+    }
   },
   {
     "id": "mount-diablo-summit",
@@ -439,10 +1056,57 @@
     "tips": "Gates close at sunset, so enter early and check the closing time.",
     "url": "https://www.parks.ca.gov/?page_id=517",
     "sourceUrl": "https://nightsky.jpl.nasa.gov/events/mdas/120705/",
-    "lastVerified": "2026-12-10",
+    "lastVerified": "2026-12-11",
     "status": "active",
     "lat": 37.87213,
-    "lng": -121.94142
+    "lng": -121.94142,
+    "hours": {
+      "week": [
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ]
+      ],
+      "note": "Gates close at sunset. Be back at the car by then."
+    }
   },
   {
     "id": "mount-tamalpais-state-park",
@@ -465,13 +1129,60 @@
     "bestTime": "sunset",
     "bookingNeeded": false,
     "bartFriendly": false,
-    "tips": "Parking charges apply at East Peak, Pantoll and Bootjack. Open 7am to sunset.",
+    "tips": "Parking charges apply at East Peak, Pantoll and Bootjack.",
     "url": "https://www.parks.ca.gov/?page_id=471",
     "sourceUrl": "https://www.parks.ca.gov/?page_id=471",
-    "lastVerified": "2026-12-10",
+    "lastVerified": "2026-12-11",
     "status": "active",
     "lat": 37.90374,
-    "lng": -122.60374
+    "lng": -122.60374,
+    "hours": {
+      "week": [
+        [
+          [
+            "07:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "sunset"
+          ]
+        ]
+      ],
+      "note": "The park closes at sunset."
+    }
   },
   {
     "id": "lands-end-san-francisco",
@@ -499,10 +1210,58 @@
     "tips": "Ruins of Sutro Baths are nearby. It is windy and foggy, so layer up.",
     "url": "https://www.nps.gov/goga/planyourvisit/landsend.htm",
     "sourceUrl": "https://www.nps.gov/goga/planyourvisit/landsend.htm",
-    "lastVerified": "2026-12-10",
+    "lastVerified": "2026-12-11",
     "status": "active",
     "lat": 37.77976,
-    "lng": -122.5116
+    "lng": -122.5116,
+    "hours": {
+      "week": [
+        [
+          [
+            "06:00",
+            "sunset+60"
+          ]
+        ],
+        [
+          [
+            "06:00",
+            "sunset+60"
+          ]
+        ],
+        [
+          [
+            "06:00",
+            "sunset+60"
+          ]
+        ],
+        [
+          [
+            "06:00",
+            "sunset+60"
+          ]
+        ],
+        [
+          [
+            "06:00",
+            "sunset+60"
+          ]
+        ],
+        [
+          [
+            "06:00",
+            "sunset+60"
+          ]
+        ],
+        [
+          [
+            "06:00",
+            "sunset+60"
+          ]
+        ]
+      ],
+      "note": "Open until an hour after sunset.",
+      "source": "https://www.nps.gov/goga/planyourvisit/hours.htm"
+    }
   },
   {
     "id": "twin-peaks-san-francisco",
@@ -525,13 +1284,59 @@
     "bestTime": "sunset",
     "bookingNeeded": false,
     "bartFriendly": false,
-    "tips": "Park is open 5am to midnight. Strong winds, bring a warm layer.",
+    "tips": "Strong winds, bring a warm layer.",
     "url": "http://recpark.sf.gov/456/Twin-Peaks-Trail",
     "sourceUrl": "http://recpark.sf.gov/456/Twin-Peaks-Trail",
-    "lastVerified": "2026-12-10",
+    "lastVerified": "2026-12-11",
     "status": "active",
     "lat": 37.75241,
-    "lng": -122.44759
+    "lng": -122.44759,
+    "hours": {
+      "week": [
+        [
+          [
+            "05:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "05:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "05:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "05:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "05:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "05:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "05:00",
+            "24:00"
+          ]
+        ]
+      ]
+    }
   },
   {
     "id": "bernal-heights-park",
@@ -555,13 +1360,59 @@
     "bestTime": "sunset",
     "bookingNeeded": false,
     "bartFriendly": false,
-    "tips": "Open 5am to midnight. Wide views of downtown and the bridges from the top.",
+    "tips": "Wide views of downtown and the bridges from the top.",
     "url": "http://recpark.sf.gov/Facilities/Facility/Details/Bernal-Heights-Park-151",
     "sourceUrl": "http://recpark.sf.gov/Facilities/Facility/Details/Bernal-Heights-Park-151",
-    "lastVerified": "2026-12-10",
+    "lastVerified": "2026-12-11",
     "status": "active",
     "lat": 37.74344,
-    "lng": -122.41347
+    "lng": -122.41347,
+    "hours": {
+      "week": [
+        [
+          [
+            "05:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "05:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "05:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "05:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "05:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "05:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "05:00",
+            "24:00"
+          ]
+        ]
+      ]
+    }
   },
   {
     "id": "muir-beach-overlook",
@@ -586,10 +1437,58 @@
     "tips": "Picnic spot is scenic but windy. Cliffs are steep and phone signal is weak.",
     "url": "https://www.nps.gov/goga/planyourvisit/muirbeach.htm",
     "sourceUrl": "https://www.nps.gov/goga/planyourvisit/muirbeach.htm",
-    "lastVerified": "2026-12-10",
+    "lastVerified": "2026-12-11",
     "status": "active",
     "lat": 37.86281,
-    "lng": -122.58572
+    "lng": -122.58572,
+    "hours": {
+      "week": [
+        [
+          [
+            "06:00",
+            "sunset+60"
+          ]
+        ],
+        [
+          [
+            "06:00",
+            "sunset+60"
+          ]
+        ],
+        [
+          [
+            "06:00",
+            "sunset+60"
+          ]
+        ],
+        [
+          [
+            "06:00",
+            "sunset+60"
+          ]
+        ],
+        [
+          [
+            "06:00",
+            "sunset+60"
+          ]
+        ],
+        [
+          [
+            "06:00",
+            "sunset+60"
+          ]
+        ],
+        [
+          [
+            "06:00",
+            "sunset+60"
+          ]
+        ]
+      ],
+      "note": "Open until an hour after sunset.",
+      "source": "https://www.nps.gov/goga/planyourvisit/hours.htm"
+    }
   },
   {
     "id": "marin-headlands",
@@ -641,10 +1540,57 @@
     "tips": "Cyclists use one sidewalk or the other depending on the time. Follow the indicator lights.",
     "url": "https://www.goldengate.org/bridge/visiting-the-bridge/bikes-pedestrians/",
     "sourceUrl": "https://www.goldengate.org/bridge/visiting-the-bridge/bikes-pedestrians/",
-    "lastVerified": "2026-12-10",
+    "lastVerified": "2026-12-11",
     "status": "active",
     "lat": 37.81669,
-    "lng": -122.47815
+    "lng": -122.47815,
+    "hours": {
+      "week": [
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ]
+      ],
+      "note": "A sidewalk can close for wind or events."
+    }
   },
   {
     "id": "bay-bridge-trail",
@@ -698,10 +1644,56 @@
     "tips": "Paths run most of the park length. Parking is limited at several entrances.",
     "url": "https://www.ebparks.org/parks/eastshore",
     "sourceUrl": "https://www.ebparks.org/parks/eastshore",
-    "lastVerified": "2026-12-10",
+    "lastVerified": "2026-12-11",
     "status": "active",
     "lat": 37.83163,
-    "lng": -122.30531
+    "lng": -122.30531,
+    "hours": {
+      "week": [
+        [
+          [
+            "05:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "05:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "05:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "05:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "05:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "05:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "05:00",
+            "22:00"
+          ]
+        ]
+      ]
+    }
   },
   {
     "id": "albany-bulb",
@@ -724,13 +1716,59 @@
     "bestTime": "sunset",
     "bookingNeeded": false,
     "bartFriendly": false,
-    "tips": "Closed 10pm to 5:30am. Expect uneven ground and found art along the paths.",
+    "tips": "Expect uneven ground and found art along the paths.",
     "url": "https://www.albanyca.gov/Residents/Parks-Open-Space/Waterfront/Albany-Bulb",
     "sourceUrl": "https://www.albanyca.gov/Residents/Parks-Open-Space/Waterfront/Albany-Bulb",
-    "lastVerified": "2026-12-10",
+    "lastVerified": "2026-12-11",
     "status": "active",
     "lat": 37.89025,
-    "lng": -122.32567
+    "lng": -122.32567,
+    "hours": {
+      "week": [
+        [
+          [
+            "05:30",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "05:30",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "05:30",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "05:30",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "05:30",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "05:30",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "05:30",
+            "22:00"
+          ]
+        ]
+      ]
+    }
   },
   {
     "id": "cesar-chavez-park",
@@ -757,10 +1795,56 @@
     "tips": "A 1.25 mile loop with Bay views. Windy, so bring a layer or a kite.",
     "url": "https://berkeleyca.gov/community-recreation/parks-recreation/parks/cesar-chavez-park",
     "sourceUrl": "https://berkeleyca.gov/community-recreation/parks-recreation/parks/cesar-chavez-park",
-    "lastVerified": "2026-12-10",
+    "lastVerified": "2026-12-11",
     "status": "active",
     "lat": 37.8718,
-    "lng": -122.31893
+    "lng": -122.31893,
+    "hours": {
+      "week": [
+        [
+          [
+            "06:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "06:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "06:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "06:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "06:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "06:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "06:00",
+            "22:00"
+          ]
+        ]
+      ]
+    }
   },
   {
     "id": "indian-rock-park",
@@ -786,10 +1870,56 @@
     "tips": "Carved steps lead to the top. Bring a blanket, it gets windy at dusk.",
     "url": "https://berkeleyca.gov/community-recreation/parks-recreation/parks/indian-rock-park",
     "sourceUrl": "https://berkeleyca.gov/community-recreation/parks-recreation/parks/indian-rock-park",
-    "lastVerified": "2026-12-10",
+    "lastVerified": "2026-12-11",
     "status": "active",
     "lat": 37.89213,
-    "lng": -122.27298
+    "lng": -122.27298,
+    "hours": {
+      "week": [
+        [
+          [
+            "06:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "06:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "06:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "06:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "06:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "06:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "06:00",
+            "22:00"
+          ]
+        ]
+      ]
+    }
   },
   {
     "id": "middle-harbor-shoreline-park",
@@ -844,10 +1974,56 @@
     "tips": "Roses are best in late spring and summer. The terraces face the Bay.",
     "url": "https://berkeleyca.gov/community-recreation/parks-recreation/parks/berkeley-rose-garden",
     "sourceUrl": "https://berkeleyca.gov/community-recreation/parks-recreation/parks/berkeley-rose-garden",
-    "lastVerified": "2026-12-10",
+    "lastVerified": "2026-12-11",
     "status": "active",
     "lat": 37.88594,
-    "lng": -122.26287
+    "lng": -122.26287,
+    "hours": {
+      "week": [
+        [
+          [
+            "06:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "06:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "06:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "06:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "06:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "06:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "06:00",
+            "22:00"
+          ]
+        ]
+      ]
+    }
   },
   {
     "id": "morcom-rose-garden",
@@ -901,13 +2077,69 @@
     "bestTime": "morning",
     "bookingNeeded": false,
     "bartFriendly": false,
-    "tips": "Entry is free. Weekday hours end at 3pm, weekends at 4pm.",
+    "tips": "Entry is free.",
     "url": "https://gardensatlakemerritt.org/",
     "sourceUrl": "https://gardensatlakemerritt.org/",
-    "lastVerified": "2026-12-10",
+    "lastVerified": "2026-12-11",
     "status": "active",
     "lat": 37.80711,
-    "lng": -122.2587
+    "lng": -122.2587,
+    "hours": {
+      "week": [
+        [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "07:30",
+            "15:00"
+          ]
+        ],
+        [
+          [
+            "07:30",
+            "15:00"
+          ]
+        ],
+        [
+          [
+            "07:30",
+            "15:00"
+          ]
+        ],
+        [
+          [
+            "07:30",
+            "15:00"
+          ]
+        ],
+        [
+          [
+            "07:30",
+            "15:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-25",
+          "to": "2026-12-25"
+        },
+        {
+          "from": "2027-01-01",
+          "to": "2027-01-01"
+        }
+      ]
+    }
   },
   {
     "id": "lake-merritt-boating-center",
@@ -933,13 +2165,42 @@
     "bestTime": "morning",
     "bookingNeeded": false,
     "bartFriendly": false,
-    "tips": "Winter rentals are weekends only, 11am to 4pm. Bring cash for the deposit.",
+    "tips": "Winter rentals are weekends only. Bring cash for the deposit.",
     "url": "https://www.oaklandca.gov/Community/Parks-Facilities/Rent-a-Facility-or-Park/Boat-Rentals-at-Lake-Merritt",
     "sourceUrl": "https://www.oaklandca.gov/Community/Parks-Facilities/Rent-a-Facility-or-Park/Boat-Rentals-at-Lake-Merritt",
-    "lastVerified": "2026-12-10",
+    "lastVerified": "2026-12-11",
     "status": "active",
     "lat": 37.80512,
-    "lng": -122.25788
+    "lng": -122.25788,
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "16:00"
+          ]
+        ],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [
+          [
+            "11:00",
+            "16:00"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-26",
+          "to": "2026-12-27"
+        }
+      ],
+      "until": "2027-02-28",
+      "note": "Winter hours. Last boat out at 4pm, weather permitting."
+    }
   },
   {
     "id": "california-canoe-and-kayak",
@@ -1023,13 +2284,54 @@
     ],
     "bookingNeeded": false,
     "bartFriendly": false,
-    "tips": "Open Tuesday to Sunday, 9am to 4pm. Rental starts at $42 per hour per kayak.",
+    "tips": "Rental starts at $42 per hour per kayak.",
     "url": "https://www.seatrek.com/",
     "sourceUrl": "https://www.seatrek.com/",
-    "lastVerified": "2026-12-10",
+    "lastVerified": "2026-12-11",
     "status": "active",
     "lat": 37.86356,
-    "lng": -122.49486
+    "lng": -122.49486,
+    "hours": {
+      "week": [
+        [
+          [
+            "09:00",
+            "16:00"
+          ]
+        ],
+        [],
+        [
+          [
+            "09:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "16:00"
+          ]
+        ]
+      ]
+    }
   },
   {
     "id": "coyote-hills-regional-park",
@@ -1059,10 +2361,58 @@
     "tips": "Paved 3.5 mile loop, plus Red Hill for Bay views.",
     "url": "https://ebparks.org/Parks/Coyote_Hills",
     "sourceUrl": "https://ebparks.org/Parks/Coyote_Hills",
-    "lastVerified": "2026-12-10",
+    "lastVerified": "2026-12-11",
     "status": "active",
     "lat": 37.54981,
-    "lng": -122.08584
+    "lng": -122.08584,
+    "hours": {
+      "week": [
+        [
+          [
+            "07:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "18:00"
+          ]
+        ]
+      ],
+      "until": "2026-12-31",
+      "note": "Gate hours for December."
+    }
   },
   {
     "id": "alvarado-park-wildcat-canyon",
@@ -1176,9 +2526,57 @@
     "tips": "Parking reservations are required and there is no cell signal. Book ahead.",
     "url": "https://www.nps.gov/muwo/planyourvisit/index.htm",
     "sourceUrl": "https://www.nps.gov/muwo/planyourvisit/index.htm",
-    "lastVerified": "2026-12-10",
+    "lastVerified": "2026-12-11",
     "status": "active",
     "lat": 37.89639,
-    "lng": -122.58022
+    "lng": -122.58022,
+    "hours": {
+      "week": [
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ]
+      ],
+      "note": "Closes at about sunset. Parking must be reserved ahead.",
+      "source": "https://www.nps.gov/muwo/planyourvisit/hours.htm"
+    }
   }
 ]

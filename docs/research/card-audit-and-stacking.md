@@ -43,7 +43,7 @@ The catalog has no opening hours, only `closedDays` on 11 places. So tonight the
 
 This is a truth problem on its own, and it blocks stacking: a pairing that sends a couple to a closed restaurant after sunset is a ruined night.
 
-Fix, before anything else in this plan:
+Done on 2026-12-11 for 71 of 112 places: see `opening-hours-2026-12.md`. The plan as written:
 
 - Schema: `hours` on a spot, one entry per weekday with open and close times (and a second span for a split lunch and dinner service). `null` means the official page was not clear, never a guess.
 - Source: the official page only, opened again, with `lastVerified` bumped. The 57 tips are a head start, not the source.

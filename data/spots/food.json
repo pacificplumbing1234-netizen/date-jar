@@ -25,13 +25,40 @@
     "bestTime": "morning",
     "bookingNeeded": false,
     "bartFriendly": true,
-    "tips": "Brunch mains run $16 to $24; the site lists hours Friday to Sunday.",
+    "tips": "Brunch mains run $16 to $24.",
     "url": "https://oaklandchix.com",
     "sourceUrl": "https://www.berkeleyside.org/2026/11/19/chix-new-brunch-restaurant-old-oakland",
-    "lastVerified": "2026-12-10",
+    "lastVerified": "2026-12-11",
     "status": "active",
     "lat": 37.80053,
-    "lng": -122.27421
+    "lng": -122.27421,
+    "hours": {
+      "week": [
+        [
+          [
+            "10:00",
+            "15:00"
+          ]
+        ],
+        [],
+        [],
+        [],
+        [],
+        [
+          [
+            "10:00",
+            "15:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "15:00"
+          ]
+        ]
+      ],
+      "note": "Brunch only, Friday to Sunday, since the site's November 21 update."
+    }
   },
   {
     "id": "wagyu-factory-oakland",
@@ -55,13 +82,60 @@
     "bestTime": "night",
     "bookingNeeded": false,
     "bartFriendly": false,
-    "tips": "Dinner only from 5 pm; last seating is an hour before closing.",
+    "tips": "Dinner only. Last seating is an hour before closing.",
     "url": "https://wagyufactory.com/locations/oakland/",
     "sourceUrl": "https://www.berkeleyside.org/2026/12/04/nonos-doughnuts-eggys-burger-fix-chix-wagyu-open",
-    "lastVerified": "2026-12-10",
+    "lastVerified": "2026-12-11",
     "status": "active",
     "lat": 37.82269,
-    "lng": -122.2668
+    "lng": -122.2668,
+    "hours": {
+      "week": [
+        [
+          [
+            "17:00",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "23:00"
+          ]
+        ]
+      ],
+      "note": "Last seating is an hour before closing. Holiday hours may differ."
+    }
   },
   {
     "id": "yak-and-spice-oakland",
@@ -88,13 +162,59 @@
     "bestTime": null,
     "bookingNeeded": false,
     "bartFriendly": false,
-    "tips": "Open daily; a weekday lunch special runs 11:30 am to 2 pm.",
+    "tips": "A weekday lunch special runs 11:30 am to 2 pm.",
     "url": "https://yakspice.com",
     "sourceUrl": "https://www.berkeleyside.org/2026/12/04/nonos-doughnuts-eggys-burger-fix-chix-wagyu-open",
-    "lastVerified": "2026-12-10",
+    "lastVerified": "2026-12-11",
     "status": "active",
     "lat": 37.82635,
-    "lng": -122.25219
+    "lng": -122.25219,
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:30"
+          ]
+        ]
+      ]
+    }
   },
   {
     "id": "braid-bakery-berkeley",
@@ -126,13 +246,49 @@
     ],
     "bookingNeeded": false,
     "bartFriendly": false,
-    "tips": "Open Wednesday to Sunday, 9 to 3. Babka slices and rolls run about $7.",
+    "tips": "Babka slices and rolls run about $7.",
     "url": "https://braidbakery.com",
     "sourceUrl": "https://www.berkeleyside.org/2026/12/04/nonos-doughnuts-eggys-burger-fix-chix-wagyu-open",
-    "lastVerified": "2026-12-10",
+    "lastVerified": "2026-12-11",
     "status": "active",
     "lat": 37.87103,
-    "lng": -122.27462
+    "lng": -122.27462,
+    "hours": {
+      "week": [
+        [
+          [
+            "09:00",
+            "15:00"
+          ]
+        ],
+        [],
+        [],
+        [
+          [
+            "09:00",
+            "15:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "15:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "15:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "15:00"
+          ]
+        ]
+      ]
+    }
   },
   {
     "id": "divan-berkeley",
@@ -156,13 +312,87 @@
     "bestTime": "night",
     "bookingNeeded": false,
     "bartFriendly": false,
-    "tips": "Open every day for lunch and dinner; call or use the site to reserve.",
+    "tips": "Call or use the site to reserve.",
     "url": "https://www.divanberkeley.com/",
     "sourceUrl": "https://richmondside.org/2026/07/10/mix-bar-reems-athletic-club-millenium-hopkins-cafe-open/",
-    "lastVerified": "2026-12-10",
+    "lastVerified": "2026-12-11",
     "status": "active",
     "lat": 37.87032,
-    "lng": -122.30127
+    "lng": -122.30127,
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "14:30"
+          ],
+          [
+            "17:00",
+            "20:45"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "14:30"
+          ],
+          [
+            "17:00",
+            "20:45"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "14:30"
+          ],
+          [
+            "17:00",
+            "20:45"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "14:30"
+          ],
+          [
+            "17:00",
+            "20:45"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "14:30"
+          ],
+          [
+            "17:00",
+            "20:45"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "14:30"
+          ],
+          [
+            "17:00",
+            "20:45"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "14:30"
+          ],
+          [
+            "17:00",
+            "20:45"
+          ]
+        ]
+      ]
+    }
   },
   {
     "id": "broken-dreams-oakland",
@@ -189,10 +419,47 @@
     "tips": "Right at the top of the 12th Street BART escalators.",
     "url": "https://www.brokendreamsoakland.com/",
     "sourceUrl": "https://richmondside.org/2026/09/04/east-bay-open-laderach-angelas-broken-dreams-balompie/",
-    "lastVerified": "2026-12-10",
+    "lastVerified": "2026-12-11",
     "status": "active",
     "lat": 37.80387,
-    "lng": -122.27121
+    "lng": -122.27121,
+    "hours": {
+      "week": [
+        [],
+        [],
+        [
+          [
+            "11:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "21:00"
+          ]
+        ]
+      ],
+      "source": "https://www.brokendreamsoakland.com/contact"
+    }
   },
   {
     "id": "twin-flame-oakland",
@@ -219,10 +486,54 @@
     "tips": "Reservations are taken through OpenTable on their site.",
     "url": "https://www.twinflamerobata.com/",
     "sourceUrl": "https://richmondside.org/2026/07/07/bahn-mi-bar-skula-bolos-bites-malaya-tea-twin-flame/",
-    "lastVerified": "2026-12-10",
+    "lastVerified": "2026-12-11",
     "status": "active",
     "lat": 37.82374,
-    "lng": -122.25676
+    "lng": -122.25676,
+    "hours": {
+      "week": [
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [],
+        [],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "22:00"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-25",
+          "to": "2027-01-03"
+        }
+      ],
+      "note": "Last seating is 45 minutes before closing.",
+      "source": "https://www.twinflamerobata.com/location/twinflame/"
+    }
   },
   {
     "id": "jjamppong-zizon-oakland",
@@ -246,13 +557,79 @@
     "bestTime": null,
     "bookingNeeded": false,
     "bartFriendly": false,
-    "tips": "Weekdays it closes between 3 and 4:30 pm.",
+    "tips": null,
     "url": "https://www.jjamppongzizonca.com/",
     "sourceUrl": "https://richmondside.org/2026/07/10/mix-bar-reems-athletic-club-millenium-hopkins-cafe-open/",
-    "lastVerified": "2026-12-10",
+    "lastVerified": "2026-12-11",
     "status": "active",
     "lat": 37.82702,
-    "lng": -122.25734
+    "lng": -122.25734,
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "15:00"
+          ],
+          [
+            "16:30",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "15:00"
+          ],
+          [
+            "16:30",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "15:00"
+          ],
+          [
+            "16:30",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "15:00"
+          ],
+          [
+            "16:30",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "15:00"
+          ],
+          [
+            "16:30",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ]
+      ]
+    }
   },
   {
     "id": "mile-limit-berkeley",
@@ -280,10 +657,57 @@
     "tips": "Fridays are walk-in only, with $1.50 oysters from 4 pm until gone.",
     "url": "https://www.milelimitberkeley.com/",
     "sourceUrl": "https://richmondside.org/2026/07/10/mix-bar-reems-athletic-club-millenium-hopkins-cafe-open/",
-    "lastVerified": "2026-12-10",
+    "lastVerified": "2026-12-11",
     "status": "active",
     "lat": 37.86829,
-    "lng": -122.29232
+    "lng": -122.29232,
+    "hours": {
+      "week": [
+        [
+          [
+            "16:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "22:00"
+          ]
+        ]
+      ],
+      "note": "Fridays are walk-in only."
+    }
   },
   {
     "id": "malaya-tea-room-alameda",
@@ -318,10 +742,48 @@
     "tips": "Book online with a card; $45 per person minimum for dine-in.",
     "url": "https://malayatearoom.com/",
     "sourceUrl": "https://richmondside.org/2026/07/07/bahn-mi-bar-skula-bolos-bites-malaya-tea-twin-flame/",
-    "lastVerified": "2026-12-10",
+    "lastVerified": "2026-12-11",
     "status": "active",
     "lat": 37.77102,
-    "lng": -122.2696
+    "lng": -122.2696,
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "17:30"
+          ]
+        ],
+        [],
+        [],
+        [],
+        [
+          [
+            "11:00",
+            "17:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "17:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "17:30"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-24",
+          "to": "2026-12-25"
+        }
+      ],
+      "note": "Afternoon tea is by reservation, in three seatings. Walk-ins are Thursday and Friday until 3:30pm."
+    }
   },
   {
     "id": "serotonin-scoops-berkeley",
@@ -375,13 +837,60 @@
     "bestTime": "morning",
     "bookingNeeded": false,
     "bartFriendly": false,
-    "tips": "Open daily 9 to 9; brunch is served until 3 pm.",
+    "tips": "Brunch is served until 3 pm.",
     "url": "https://www.grandlakekitchen.com/location/lake-merritt/",
     "sourceUrl": "https://www.7x7.com/best-brunch-spots-in-oakland-1786756291.html",
-    "lastVerified": "2026-12-10",
+    "lastVerified": "2026-12-11",
     "status": "active",
     "lat": 37.80942,
-    "lng": -122.25007
+    "lng": -122.25007,
+    "hours": {
+      "week": [
+        [
+          [
+            "09:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "21:00"
+          ]
+        ]
+      ],
+      "note": "Brunch runs until 3pm."
+    }
   },
   {
     "id": "la-note-berkeley",
@@ -404,13 +913,59 @@
     "bestTime": "morning",
     "bookingNeeded": false,
     "bartFriendly": true,
-    "tips": "Open 8 to 2 weekdays and 8 to 3 on weekends.",
+    "tips": null,
     "url": "https://www.lanoterestaurant.com",
     "sourceUrl": "https://dothebay.com/p/brunch",
-    "lastVerified": "2026-12-10",
+    "lastVerified": "2026-12-11",
     "status": "active",
     "lat": 37.86623,
-    "lng": -122.26726
+    "lng": -122.26726,
+    "hours": {
+      "week": [
+        [
+          [
+            "08:00",
+            "15:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "15:00"
+          ]
+        ]
+      ]
+    }
   },
   {
     "id": "oceanview-diner-berkeley",
@@ -436,10 +991,57 @@
     "tips": "Worker-run diner that recently added dinner service.",
     "url": "https://www.oceanviewonfourth.com/",
     "sourceUrl": "https://www.berkeleyside.org/2026/12/01/oceanview-diner-hao-dim-sum-mitk-sur-la-table-opening",
-    "lastVerified": "2026-12-10",
+    "lastVerified": "2026-12-11",
     "status": "active",
     "lat": 37.87,
-    "lng": -122.30044
+    "lng": -122.30044,
+    "hours": {
+      "week": [
+        [
+          [
+            "07:00",
+            "15:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "15:00"
+          ]
+        ]
+      ],
+      "source": "https://www.oceanviewonfourth.com/location/oceanview-diner/"
+    }
   },
   {
     "id": "shan-dong-oakland-chinatown",
@@ -465,10 +1067,75 @@
     "tips": "Start with dumplings, then graze nearby bakeries and tea shops on Webster and 8th.",
     "url": "https://www.visitoakland.com/listing/shan-dong-mandarin-restaurant/74/",
     "sourceUrl": "https://www.visitoakland.com/blog/post/must-eats-in-oakland-chinatown",
-    "lastVerified": "2026-12-10",
+    "lastVerified": "2026-12-11",
     "status": "active",
     "lat": 37.80059,
-    "lng": -122.26974
+    "lng": -122.26974,
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "15:00"
+          ],
+          [
+            "16:00",
+            "21:00"
+          ]
+        ],
+        [],
+        [
+          [
+            "11:00",
+            "15:00"
+          ],
+          [
+            "16:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "15:00"
+          ],
+          [
+            "16:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "15:00"
+          ],
+          [
+            "16:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "15:00"
+          ],
+          [
+            "16:00",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "15:00"
+          ],
+          [
+            "16:00",
+            "21:30"
+          ]
+        ]
+      ]
+    }
   },
   {
     "id": "pizzaiolo-oakland-temescal",
@@ -525,10 +1192,64 @@
     "tips": "Grab pizza and pastries, then walk north on Shattuck to Live Oak Park.",
     "url": "https://www.cheeseboardcollective.coop",
     "sourceUrl": "https://richmondside.org/?p=455133",
-    "lastVerified": "2026-12-10",
+    "lastVerified": "2026-12-11",
     "status": "active",
     "lat": 37.87986,
-    "lng": -122.26947
+    "lng": -122.26947,
+    "hours": {
+      "week": [
+        [],
+        [],
+        [
+          [
+            "11:30",
+            "14:30"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "14:30"
+          ],
+          [
+            "16:30",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "14:30"
+          ],
+          [
+            "16:30",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "14:30"
+          ],
+          [
+            "16:30",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "14:30"
+          ],
+          [
+            "16:30",
+            "20:00"
+          ]
+        ]
+      ],
+      "note": "Pizzeria hours. The bakery next door opens earlier, Tuesday to Saturday.",
+      "source": "https://cheeseboardcollective.coop/directions-hours/contact-us/"
+    }
   },
   {
     "id": "little-star-solano-albany",
@@ -581,13 +1302,59 @@
     "bestTime": null,
     "bookingNeeded": false,
     "bartFriendly": false,
-    "tips": "Open late, till 10 or 11 pm. Take a club sandwich to a nearby lawn.",
+    "tips": "Take a club sandwich to a nearby lawn.",
     "url": "https://www.fentonscreamery.com",
     "sourceUrl": "https://www.berkeleyside.org/2025/09/16/east-bay-picnics-guide-parks-take-out",
-    "lastVerified": "2026-12-10",
+    "lastVerified": "2026-12-11",
     "status": "active",
     "lat": 37.82791,
-    "lng": -122.24994
+    "lng": -122.24994,
+    "hours": {
+      "week": [
+        [
+          [
+            "10:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "23:00"
+          ]
+        ]
+      ]
+    }
   },
   {
     "id": "the-saap-avenue-oakland",
@@ -610,13 +1377,59 @@
     "bestTime": "sunset",
     "bookingNeeded": false,
     "bartFriendly": false,
-    "tips": "Open from 4 pm; take it to Mountain View Cemetery for sunset views.",
+    "tips": "Take it to Mountain View Cemetery for sunset views.",
     "url": "https://www.thesaapavenue.com",
     "sourceUrl": "https://www.berkeleyside.org/2025/09/16/east-bay-picnics-guide-parks-take-out",
-    "lastVerified": "2026-12-10",
+    "lastVerified": "2026-12-11",
     "status": "active",
     "lat": 37.83026,
-    "lng": -122.24793
+    "lng": -122.24793,
+    "hours": {
+      "week": [
+        [
+          [
+            "16:00",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "22:00"
+          ]
+        ]
+      ]
+    }
   },
   {
     "id": "donkey-and-goat-berkeley",
@@ -671,10 +1484,43 @@
     "tips": "Reserve a Berkeley tasting room visit through Tock on their site.",
     "url": "https://www.broccellars.com",
     "sourceUrl": "https://www.winetraveler.com/california/san-francisco-east-bay-urban-wineries-berkeley-alameda/",
-    "lastVerified": "2026-12-10",
+    "lastVerified": "2026-12-11",
     "status": "active",
     "lat": 37.87898,
-    "lng": -122.30259
+    "lng": -122.30259,
+    "hours": {
+      "week": [
+        [
+          [
+            "13:00",
+            "18:00"
+          ]
+        ],
+        [],
+        [],
+        [],
+        [
+          [
+            "16:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "13:00",
+            "19:00"
+          ]
+        ]
+      ],
+      "note": "Tasting room. Walk in or reserve.",
+      "source": "https://broccellars.com/pages/visit"
+    }
   },
   {
     "id": "dashe-cellars-alameda",
@@ -700,10 +1546,11 @@
     "tips": "Indoor room and city-view patio are both by reservation.",
     "url": "https://www.dashecellars.com",
     "sourceUrl": "https://www.alamedaca.gov/RESIDENTS/Visiting-Alameda/Attractions-in-Alameda/Spirits-Alley",
-    "lastVerified": "2026-12-10",
+    "lastVerified": "2026-12-11",
     "status": "active",
     "lat": 37.78025,
-    "lng": -122.31004
+    "lng": -122.31004,
+    "noFixedHours": true
   },
   {
     "id": "spirits-alley-alameda",
@@ -758,10 +1605,11 @@
     "tips": "Book public classes by date through the class schedule calendar.",
     "url": "https://www.kitchenonfire.com",
     "sourceUrl": "https://www.kitchenonfire.com/classes",
-    "lastVerified": "2026-12-10",
+    "lastVerified": "2026-12-11",
     "status": "active",
     "lat": 37.87977,
-    "lng": -122.26899
+    "lng": -122.26899,
+    "noFixedHours": true
   },
   {
     "id": "sur-la-table-walnut-creek",
@@ -790,9 +1638,10 @@
     "tips": "Store reopened Dec 5; date night classes start at $99 per person.",
     "url": "https://www.surlatable.com/cooking-classes/",
     "sourceUrl": "https://www.berkeleyside.org/2026/12/01/oceanview-diner-hao-dim-sum-mitk-sur-la-table-opening",
-    "lastVerified": "2026-12-10",
+    "lastVerified": "2026-12-11",
     "status": "active",
     "lat": 37.89727,
-    "lng": -122.05908
+    "lng": -122.05908,
+    "noFixedHours": true
   }
 ]

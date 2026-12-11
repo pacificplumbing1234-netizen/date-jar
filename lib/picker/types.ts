@@ -125,6 +125,10 @@ export interface Candidate {
   url: string | null;
   /** places only: the day its details were last checked against its official page (YYYY-MM-DD) */
   checked: string | null;
+  /** places with known hours: the stretch it is open that the visit falls in, minutes after midnight */
+  open: { from: number; to: number } | null;
+  /** a caveat about the hours, from the official page ("Last seating an hour before closing.") */
+  hoursNote: string | null;
   /** food places only: what kind of food, in the source's words ("Laotian") */
   cuisine: string | null;
   summary: string | null;
@@ -136,6 +140,8 @@ export interface Candidate {
     booking: boolean;
     bart: boolean;
     timeUnknown: boolean;
+    /** a place you walk into, whose opening hours its official page did not make clear */
+    hoursUnknown: boolean;
     /** the source marked the listing as sponsored (a paid placement) */
     sponsored: boolean;
   };

@@ -84,10 +84,11 @@
     "tips": "Public tours run select Saturdays at 10am, $10 adults, pay by card at the door.",
     "url": "https://www.paramountoakland.org",
     "sourceUrl": "https://www.paramountoakland.org/about/tours",
-    "lastVerified": "2026-12-10",
+    "lastVerified": "2026-12-11",
     "status": "active",
     "lat": 37.80987,
-    "lng": -122.26867
+    "lng": -122.26867,
+    "noFixedHours": true
   },
   {
     "id": "comedy-oakland-quinns-lighthouse",
@@ -139,13 +140,55 @@
     ],
     "bookingNeeded": false,
     "bartFriendly": false,
-    "tips": "Closed Mondays for game repairs; open until 10pm Friday and Saturday.",
+    "tips": null,
     "url": "https://www.pacificpinball.org",
     "sourceUrl": "https://www.pacificpinball.org",
-    "lastVerified": "2026-12-10",
+    "lastVerified": "2026-12-11",
     "status": "active",
     "lat": 37.77375,
-    "lng": -122.27658
+    "lng": -122.27658,
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ]
+      ],
+      "note": "Holiday hours may differ."
+    }
   },
   {
     "id": "uss-hornet-museum-alameda",
@@ -175,13 +218,55 @@
     ],
     "bookingNeeded": false,
     "bartFriendly": false,
-    "tips": "Open Friday to Monday 10 to 5, last entry 4pm; closed Dec 24 and 25.",
+    "tips": "Last entry is 4pm.",
     "url": "https://uss-hornet.org",
     "sourceUrl": "https://uss-hornet.org",
-    "lastVerified": "2026-12-10",
+    "lastVerified": "2026-12-11",
     "status": "active",
     "lat": 37.77274,
-    "lng": -122.30288
+    "lng": -122.30288,
+    "hours": {
+      "week": [
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [],
+        [],
+        [],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-24",
+          "to": "2026-12-25"
+        },
+        {
+          "from": "2027-01-01",
+          "to": "2027-01-01"
+        }
+      ],
+      "note": "Last entry is 4pm."
+    }
   },
   {
     "id": "rosie-the-riveter-visitor-center-richmond",
@@ -203,13 +288,70 @@
     "bestTime": "morning",
     "bookingNeeded": false,
     "bartFriendly": false,
-    "tips": "Free, open daily 10 to 5; pair it with the nearby Rosie Memorial.",
+    "tips": "Free. Pair it with the nearby Rosie Memorial.",
     "url": "https://www.nps.gov/rori/index.htm",
     "sourceUrl": "https://www.nps.gov/rori/planyourvisit/hours.htm",
-    "lastVerified": "2026-12-10",
+    "lastVerified": "2026-12-11",
     "status": "active",
     "lat": 37.91083,
-    "lng": -122.35842
+    "lng": -122.35842,
+    "hours": {
+      "week": [
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-25",
+          "to": "2026-12-25"
+        },
+        {
+          "from": "2027-01-01",
+          "to": "2027-01-01"
+        }
+      ],
+      "source": "https://www.nps.gov/rori/planyourvisit/hours.htm"
+    }
   },
   {
     "id": "sather-tower-campanile-berkeley",
@@ -234,13 +376,75 @@
     "bestTime": "sunset",
     "bookingNeeded": false,
     "bartFriendly": true,
-    "tips": "Closed Dec 19 to Jan 3; may close with little notice, card payment only.",
+    "tips": "May close with little notice. Card payment only.",
     "url": "https://visit.berkeley.edu/campanile",
     "sourceUrl": "https://visit.berkeley.edu/campanile",
-    "lastVerified": "2026-12-10",
+    "lastVerified": "2026-12-11",
     "status": "active",
     "lat": 37.87206,
-    "lng": -122.25783
+    "lng": -122.25783,
+    "hours": {
+      "week": [
+        [
+          [
+            "10:00",
+            "13:00"
+          ],
+          [
+            "15:00",
+            "17:30"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:30"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-14",
+          "to": "2026-12-14"
+        },
+        {
+          "from": "2026-12-19",
+          "to": "2027-01-03"
+        }
+      ],
+      "until": "2027-01-03",
+      "note": "Can close at short notice."
+    }
   },
   {
     "id": "bampfa-berkeley",
@@ -273,10 +477,53 @@
     "tips": "Galleries free first Thursday of the month; Kopi Bar cafe is on site.",
     "url": "https://bampfa.org/visit",
     "sourceUrl": "https://bampfa.org/visit",
-    "lastVerified": "2026-12-10",
+    "lastVerified": "2026-12-11",
     "status": "active",
     "lat": 37.87095,
-    "lng": -122.2664
+    "lng": -122.2664,
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "19:00"
+          ]
+        ],
+        [],
+        [],
+        [
+          [
+            "11:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "19:00"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-23",
+          "to": "2027-01-03"
+        }
+      ],
+      "note": "Gallery hours. Film times vary. Closes at 5pm from Dec 16 to 20."
+    }
   },
   {
     "id": "lawrence-hall-of-science-berkeley",
@@ -302,13 +549,49 @@
     ],
     "bookingNeeded": false,
     "bartFriendly": false,
-    "tips": "Open Wednesday to Sunday 10 to 5; the hilltop view is the draw.",
+    "tips": "The hilltop view is the draw.",
     "url": "https://www.lawrencehallofscience.org/visit/",
     "sourceUrl": "https://www.lawrencehallofscience.org/visit/",
-    "lastVerified": "2026-12-10",
+    "lastVerified": "2026-12-11",
     "status": "active",
     "lat": 37.87949,
-    "lng": -122.24697
+    "lng": -122.24697,
+    "hours": {
+      "week": [
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [],
+        [],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ]
+      ]
+    }
   },
   {
     "id": "oakland-ice-center",
@@ -367,10 +650,11 @@
     "tips": "Open by appointment for now; email first to book a self-guided visit.",
     "url": "https://www.cshouse.org/visit-1",
     "sourceUrl": "https://www.cshouse.org/visit-1",
-    "lastVerified": "2026-12-10",
+    "lastVerified": "2026-12-11",
     "status": "active",
     "lat": 37.80145,
-    "lng": -122.2622
+    "lng": -122.2622,
+    "noFixedHours": true
   },
   {
     "id": "redwood-valley-railway-tilden",
@@ -392,13 +676,37 @@
     "bestTime": "morning",
     "bookingNeeded": false,
     "bartFriendly": false,
-    "tips": "Weekend hours listed as 11 to 6; weather and holidays can change it, call first.",
+    "tips": "$5 a ride or $20 for five. Weather can cancel runs, so call first.",
     "url": "https://www.redwoodvalleyrailway.com",
     "sourceUrl": "https://www.redwoodvalleyrailway.com",
-    "lastVerified": "2026-12-10",
+    "lastVerified": "2026-12-11",
     "status": "active",
     "lat": 37.88023,
-    "lng": -122.22715
+    "lng": -122.22715,
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "19:00"
+          ]
+        ],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [
+          [
+            "11:00",
+            "19:00"
+          ]
+        ]
+      ],
+      "until": "2026-12-20",
+      "note": "Weekends through Dec 20, weather permitting, from the park district's Tilden Attractions sheet.",
+      "source": "https://www.ebparks.org/parks/venues/merry-go-round"
+    }
   },
   {
     "id": "tilden-park-merry-go-round",
@@ -423,13 +731,46 @@
     "bestTime": null,
     "bookingNeeded": false,
     "bartFriendly": false,
-    "tips": "$4 a ride or $24 for seven; winter hours are in a PDF, call ahead.",
+    "tips": "$4 a ride or $24 for seven.",
     "url": "https://www.ebparks.org/parks/venues/merry-go-round",
     "sourceUrl": "https://www.ebparks.org/parks/venues/merry-go-round",
-    "lastVerified": "2026-12-10",
+    "lastVerified": "2026-12-11",
     "status": "active",
     "lat": 37.90063,
-    "lng": -122.25602
+    "lng": -122.25602,
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "19:00"
+          ]
+        ],
+        [],
+        [],
+        [],
+        [
+          [
+            "15:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "15:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "19:00"
+          ]
+        ]
+      ],
+      "until": "2026-12-20",
+      "note": "Holiday schedule through Dec 20, weather and air quality permitting. Later dates differ."
+    }
   },
   {
     "id": "golden-gate-live-steamers-tilden",
@@ -451,13 +792,30 @@
     "bestTime": "morning",
     "bookingNeeded": false,
     "bartFriendly": false,
-    "tips": "Free rides Sundays noon to 3, weather permitting; reach it via the Redwood Valley Railway.",
+    "tips": "Free rides, weather permitting. Reach it via the Redwood Valley Railway.",
     "url": "https://www.ggls.org",
     "sourceUrl": "https://www.ggls.org",
-    "lastVerified": "2026-12-10",
+    "lastVerified": "2026-12-11",
     "status": "active",
     "lat": 37.88078,
-    "lng": -122.22289
+    "lng": -122.22289,
+    "hours": {
+      "week": [
+        [
+          [
+            "12:00",
+            "15:00"
+          ]
+        ],
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "note": "Public rides are Sundays only, weather and staff permitting."
+    }
   },
   {
     "id": "childrens-fairyland-adult-nights-oakland",
@@ -482,10 +840,11 @@
     "tips": "Adults-only 21+ nights exist; the Dec 11 one is the last of the year.",
     "url": "https://fairyland.org",
     "sourceUrl": "https://fairyland.org",
-    "lastVerified": "2026-12-10",
+    "lastVerified": "2026-12-11",
     "status": "active",
     "lat": 37.80882,
-    "lng": -122.26025
+    "lng": -122.26025,
+    "noFixedHours": true
   },
   {
     "id": "lake-merritt-dance-center-oakland",
@@ -571,10 +930,57 @@
     "tips": "Day pass $30 before 3pm weekdays, $35 after; check gear rental separately.",
     "url": "https://touchstoneclimbing.com/locations/",
     "sourceUrl": "https://touchstoneclimbing.com/locations/",
-    "lastVerified": "2026-12-10",
+    "lastVerified": "2026-12-11",
     "status": "active",
     "lat": 37.85077,
-    "lng": -122.2925
+    "lng": -122.2925,
+    "hours": {
+      "week": [
+        [
+          [
+            "10:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "06:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "06:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "06:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "06:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "06:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "19:00"
+          ]
+        ]
+      ],
+      "source": "https://touchstoneclimbing.com/ironworks/"
+    }
   },
   {
     "id": "mission-cliffs-sf",
@@ -601,10 +1007,56 @@
     "tips": "Day pass $30 early bird weekdays before 3pm, $35 later.",
     "url": "https://touchstoneclimbing.com/mission-cliffs",
     "sourceUrl": "https://touchstoneclimbing.com/mission-cliffs",
-    "lastVerified": "2026-12-10",
+    "lastVerified": "2026-12-11",
     "status": "active",
     "lat": 37.76067,
-    "lng": -122.41241
+    "lng": -122.41241,
+    "hours": {
+      "week": [
+        [
+          [
+            "09:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "06:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "06:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "06:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "06:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "06:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "19:00"
+          ]
+        ]
+      ]
+    }
   },
   {
     "id": "high-scores-arcade-alameda",
@@ -632,10 +1084,47 @@
     "tips": "Wristband $10 an hour or $22 all day; every guest on the floor needs one.",
     "url": "https://www.highscoresarcade.com/visit.html",
     "sourceUrl": "https://www.highscoresarcade.com/visit.html",
-    "lastVerified": "2026-12-10",
+    "lastVerified": "2026-12-11",
     "status": "active",
     "lat": 37.76452,
-    "lng": -122.24225
+    "lng": -122.24225,
+    "hours": {
+      "week": [
+        [
+          [
+            "12:30",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "15:00",
+            "22:00"
+          ]
+        ],
+        [],
+        [],
+        [
+          [
+            "15:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "12:30",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "12:30",
+            "24:00"
+          ]
+        ]
+      ],
+      "note": "Holiday hours may differ."
+    }
   },
   {
     "id": "lucky-strike-alameda",
@@ -663,10 +1152,57 @@
     "tips": "Night Strike unlimited bowling with shoes is $24.99 each; half-price arcade Wednesdays.",
     "url": "https://www.luckystrikeent.com/en/location/lucky-strike-alameda",
     "sourceUrl": "https://www.luckystrikeent.com/en/location/lucky-strike-alameda",
-    "lastVerified": "2026-12-10",
+    "lastVerified": "2026-12-11",
     "status": "active",
     "lat": 37.75451,
-    "lng": -122.24957
+    "lng": -122.24957,
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "13:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "01:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "01:00"
+          ]
+        ]
+      ],
+      "note": "The site posts hours week by week, and holiday weeks differ."
+    }
   },
   {
     "id": "cafe-van-kleef-oakland",
