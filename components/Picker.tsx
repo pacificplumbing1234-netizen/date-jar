@@ -198,6 +198,8 @@ export function Picker({ catalog, linking }: { catalog: Catalog; linking: boolea
     const sun = sunFor(w.ymd, forecast);
     const evening = w.ymd === today && w.startMin >= 15 * 60;
     return {
+      // An evening on any day (tonight, or a Saturday evening picked in Plan a date): the strip then speaks of the evening.
+      evening: evening || Boolean(w.evening),
       label: w.ymd === today ? (evening ? "Tonight" : "Today") : dayLabel(w.ymd, today),
       wx: windowWeather(forecast, w.ymd, w.startMin, w.endMin),
       sun,
@@ -600,7 +602,7 @@ export function Picker({ catalog, linking }: { catalog: Catalog; linking: boolea
       </header>
 
       {(result || tab === "jar") && (
-        <WeatherStrip label={strip.label} wx={strip.wx} sunsetMin={strip.sun.sunsetMin} sunIsLive={strip.sun.live} state={wxState} />
+        <WeatherStrip label={strip.label} wx={strip.wx} sunsetMin={strip.sun.sunsetMin} sunIsLive={strip.sun.live} state={wxState} evening={strip.evening} />
       )}
 
       {!result && tab === "on" && (

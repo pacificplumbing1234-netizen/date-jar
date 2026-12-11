@@ -37,7 +37,7 @@ import { pairingsFor } from "./pair";
 import { budgetLimit, defaultFilters, drawSurprise, runPicker, topThree } from "./pick";
 import { addDays, formatClock, pacific, pacificToDate, weekdayOf } from "./time";
 import type { DateEntry, Env, Filters } from "./types";
-import { parseForecast, type Forecast } from "./weather";
+import { forecastUrl, parseForecast, windowWeather, type Forecast } from "./weather";
 
 const catalog = loadCatalog();
 const THURSDAY_10AM = new Date("2026-12-10T18:00:00Z"); // 10:00 Pacific
@@ -691,4 +691,43 @@ test("what's on can be narrowed to one type, and every kind has a type", () => {
   assert.equal(agendaTypeOf(kind("farmers-market")), "markets");
   assert.equal(agendaTypeOf(kind("guided-walk")), "outdoors");
   assert.equal(agendaTypeOf({ id: "some-new-kind", group: "culture" }), "shows");
+});
+
+test("the weather trusts the Weather Service's blend first and says a day by its high", () => {
+  const time = ["2026-12-12T09:00", "2026-12-12T15:00", "2026-12-12T18:00", "2026-12-12T21:00", "2026-12-24T15:00"];
+  const f = parseForecast(
+    {
+      hourly: {
+        time,
+        // The blend stops before Dec 24, so that hour comes from the longer run.
+        temperature_2m_ncep_nbm_conus: [47, 57, 52, 48, null],
+        temperature_2m_gfs_seamless: [48, 54, 48, 46, 52],
+        precipitation_probability_ncep_nbm_conus: [0, 0, 10, 60, null],
+        precipitation_probability_gfs_seamless: [0, 0, 0, 0, 3],
+        wind_speed_10m_ncep_nbm_conus: [5, 6, 6, 4, null],
+        wind_speed_10m_gfs_seamless: [9, 10, 9, 8, 4],
+        cloud_cover_ncep_nbm_conus: [5, 2, 20, 80, null],
+        cloud_cover_gfs_seamless: [0, 0, 100, 100, 100],
+      },
+      daily: { time: ["2026-12-12", "2026-12-24"], sunset_ncep_nbm_conus: ["2026-12-12T16:50", null], sunset_gfs_seamless: ["2026-12-12T16:51", "2026-12-24T16:55"] },
+    },
+    "test",
+    0,
+  );
+  const day = windowWeather(f, "2026-12-12", 5 * 60, 23 * 60)!;
+  assert.equal(day.highF, 57, "a day is known by its high, from the blend");
+  assert.equal(day.lowF, 47);
+  assert.equal(day.rainPct, 60, "the highest chance in the stretch");
+  const evening = windowWeather(f, "2026-12-12", 17 * 60, 23 * 60)!;
+  assert.equal(evening.tempF, 52, "an evening is what it is like out that evening");
+  assert.equal(evening.cloudPct, 80);
+  assert.equal(f.days["2026-12-12"].sunsetMin, 16 * 60 + 50);
+  // Past the blend's reach the longer run fills in, rather than leaving the day blank.
+  const far = windowWeather(f, "2026-12-24", 5 * 60, 23 * 60)!;
+  assert.deepEqual([far.highF, far.rainPct, far.cloudPct], [52, 3, 100]);
+  assert.equal(f.days["2026-12-24"].sunsetMin, 16 * 60 + 55);
+  // One model, plain names (what the tests' made-up forecast uses) still reads.
+  assert.equal(windowWeather(flatForecast(5, 61), "2026-12-12", 600, 900)!.highF, 61);
+  assert.match(forecastUrl(PLACEHOLDER_START), /models=ncep_nbm_conus%2Cgfs_seamless/);
+  assert.match(forecastUrl(PLACEHOLDER_START), /cloud_cover/);
 });
