@@ -37,10 +37,30 @@ export function whereText(c: Candidate): string {
   return `${c.place.label}, about ${c.driveMin} min drive${c.crossesBay ? " over the bridge" : ""}`;
 }
 
+/** The part of the day an idea without a clock time is suggested for. */
+function partOf(c: Candidate) {
+  return c.part ?? (c.suggestedStart >= 17 * 60 ? "evening" : c.suggestedStart >= 14 * 60 ? "afternoon" : c.suggestedStart >= 11 * 60 ? "midday" : "morning");
+}
+
+/** A clock time the card can state: the listing's start, or the note the app worked out (sunset arrive-by). */
+function hasTrueTime(c: Candidate): boolean {
+  return !c.flags.timeUnknown && (c.startMin !== null || (Boolean(c.timeNote) && c.part === null));
+}
+
+/**
+ * Whether the card calls this an evening idea ("Tonight" when it is today).
+ * Saved with a locked-in plan so the home screen says the same word.
+ */
+export function isEvening(c: Candidate): boolean {
+  if (hasTrueTime(c)) return c.suggestedStart >= 16 * 60;
+  const part = partOf(c);
+  return part === "evening" || part === "night";
+}
+
 /** "Tonight", "This afternoon", "Saturday morning", "Sat, Dec 19, around midday". */
 function dayPart(c: Candidate, today: string): string {
   const day = dayLabel(c.date, today);
-  const part = c.part ?? (c.suggestedStart >= 17 * 60 ? "evening" : c.suggestedStart >= 14 * 60 ? "afternoon" : c.suggestedStart >= 11 * 60 ? "midday" : "morning");
+  const part = partOf(c);
   if (c.date === today) {
     if (part === "evening" || part === "night") return "Tonight";
     return part === "midday" ? "Today, around midday" : `This ${part}`;
@@ -51,14 +71,13 @@ function dayPart(c: Candidate, today: string): string {
 }
 
 export function whenText(c: Candidate, today: string): string {
-  const day = c.date === today ? (c.suggestedStart >= 16 * 60 ? "Tonight" : "Today") : dayLabel(c.date, today);
-  if (c.flags.timeUnknown) return dayPart(c, today);
+  if (!hasTrueTime(c)) return dayPart(c, today);
+  const day = c.date === today ? (isEvening(c) ? "Tonight" : "Today") : dayLabel(c.date, today);
   if (c.startMin !== null) {
     const end = c.endMin !== null ? ` to ${formatClock(c.endMin)}` : "";
     return `${day}, ${formatClock(c.startMin)}${end}`;
   }
-  if (c.timeNote && c.part === null) return `${day}. ${c.timeNote}`;
-  return dayPart(c, today);
+  return `${day}. ${c.timeNote}`;
 }
 
 function listJoin(items: string[]): string {

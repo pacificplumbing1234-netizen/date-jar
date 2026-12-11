@@ -4,7 +4,7 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 import { loadCatalog } from "../catalog";
-import { checkedText, costText, listReasons, unconfirmedText, whenText, whereText } from "../format";
+import { checkedText, costText, isEvening, listReasons, unconfirmedText, whenText, whereText } from "../format";
 import { defaultSettings } from "../storage";
 import { annualRunsOn, buildCandidates, placeLabel, recurringOccursOn, windowsFor } from "./candidates";
 import { estimateDrive, PLACEHOLDER_START, regionOf } from "./geo";
@@ -293,6 +293,21 @@ test("show me 3 never repeats one reason on every card", () => {
   const mixed = listReasons([three[0], { ...three[1], reason: "Just added" }, three[2]]);
   assert.equal(mixed.shared, null);
   assert.deepEqual(mixed.each, ["New to you", "Just added", "New to you"]);
+});
+
+test("a locked-in plan says Tonight exactly when its card did", () => {
+  const dry = env({ forecast: flatForecast(5) });
+  // Tonight and this afternoon, so both words come up.
+  const tonight = buildCandidates(catalog, windowsFor(filters(), dry), dry);
+  const allDay = runPicker(catalog, filters({ when: "date", date: "2026-12-10", timeOfDay: "afternoon" }), dry).candidates;
+  const all = [...tonight, ...allDay].filter((c) => c.date === "2026-12-10");
+  assert.ok(all.length > 20, `only ${all.length} ideas today`);
+  for (const c of all) {
+    assert.equal(isEvening(c), whenText(c, "2026-12-10").startsWith("Tonight"), `${c.id}: ${whenText(c, "2026-12-10")}`);
+  }
+  // A sunset spot is an evening plan whatever the clock says when it is locked in.
+  const sunset = all.find((c) => c.kind.id === "sunset-spot");
+  if (sunset) assert.equal(isEvening(sunset), true);
 });
 
 test("every weekday in the next two weeks has something to do in each part of the day", () => {

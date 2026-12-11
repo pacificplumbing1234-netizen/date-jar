@@ -33,7 +33,7 @@ export function App({ catalog }: { catalog: Catalog }) {
         <span>&nbsp;</span>
       </div>
       <div className="view">
-        <section className="hero">
+        <section className="hero" data-static>
           <h1>What are we doing tonight?</h1>
           <p>One real, local idea that fits the weather, the drive and the budget.</p>
         </section>
