@@ -116,7 +116,7 @@
     ],
     "minutes": 120,
     "exceptions": [],
-    "lastConfirmed": "2026-12-10",
+    "lastConfirmed": "2026-12-11",
     "confirmPattern": "friday nights at omca",
     "summary": "Weekly spring-to-fall block party at the museum with food trucks, DJs and outdoor activities.",
     "note": "On seasonal break now, resumes April 2027 (per OMCA's page as shown in search results; the OMCA site blocked direct fetching). The 2026 Funcheap listing gives conflicting end dates (Sept 25 in the header, October in the text), so seasonEnd uses the earlier one.",
@@ -137,7 +137,10 @@
       3
     ],
     "seasonStart": "04-01",
-    "seasonEnd": "09-25"
+    "seasonEnd": "09-25",
+    "confirmedDates": [
+      "2026-12-11"
+    ]
   },
   {
     "id": "omca-free-first-sundays",
@@ -609,7 +612,7 @@
     "exceptions": [
       "2026-12-26"
     ],
-    "lastConfirmed": "2026-12-10",
+    "lastConfirmed": "2026-12-11",
     "confirmPattern": "grand lake farmers market",
     "summary": "Big Saturday morning farmers market by Lake Merritt, rain or shine.",
     "note": "Page says closed December 26 (year not stated, treated as 2026). No pets. Page does not explicitly say year-round.",
@@ -624,7 +627,10 @@
     "endTime": "14:00",
     "monthsOff": [],
     "seasonStart": null,
-    "seasonEnd": null
+    "seasonEnd": null,
+    "confirmedDates": [
+      "2026-12-12"
+    ]
   },
   {
     "id": "downtown-berkeley-saturday-farmers-market",
@@ -852,17 +858,13 @@
     "id": "lindy-in-the-park",
     "kind": "dance",
     "name": "Lindy in the Park",
-    "pattern": {
-      "type": "weekly",
-      "weekday": 0
-    },
-    "startTime": "11:00",
-    "endTime": "14:00",
     "venue": "Golden Gate Park",
     "address": null,
     "city": "San Francisco",
     "neighborhood": "Golden Gate Park",
     "geocodeQuery": "de Young Museum, Golden Gate Park, San Francisco, California",
+    "lat": 37.76937,
+    "lng": -122.48218,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -877,9 +879,6 @@
       "chill"
     ],
     "minutes": 90,
-    "monthsOff": [],
-    "seasonStart": null,
-    "seasonEnd": null,
     "exceptions": [],
     "lastConfirmed": "2026-12-10",
     "confirmPattern": "lindy in the park",
@@ -888,24 +887,27 @@
     "url": "https://sf.funcheap.com/?p=1633231",
     "sourceUrl": "https://sf.funcheap.com/?p=1633231",
     "status": "active",
-    "lat": 37.76937,
-    "lng": -122.48218
+    "pattern": {
+      "type": "weekly",
+      "weekday": 0
+    },
+    "startTime": "11:00",
+    "endTime": "14:00",
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null
   },
   {
     "id": "jupiter-wednesday-jazz-jam",
     "kind": "live-music-free",
     "name": "Wednesday Jazz Jam at Jupiter",
-    "pattern": {
-      "type": "weekly",
-      "weekday": 3
-    },
-    "startTime": "19:00",
-    "endTime": "22:00",
     "venue": "Jupiter",
     "address": "2181 Shattuck Avenue",
     "city": "Berkeley",
     "neighborhood": "Downtown",
     "geocodeQuery": "2181 Shattuck Avenue, Berkeley, California",
+    "lat": 37.86984,
+    "lng": -122.2676,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -919,9 +921,6 @@
       "chill"
     ],
     "minutes": 90,
-    "monthsOff": [],
-    "seasonStart": null,
-    "seasonEnd": null,
     "exceptions": [],
     "lastConfirmed": "2026-12-10",
     "confirmPattern": "jupiter jazz jam",
@@ -930,24 +929,27 @@
     "url": "https://www.jupiterbeer.com/",
     "sourceUrl": "https://concerts.jazzschool.org/jazz-jams-at-jupiter/",
     "status": "active",
-    "lat": 37.86984,
-    "lng": -122.2676
+    "pattern": {
+      "type": "weekly",
+      "weekday": 3
+    },
+    "startTime": "19:00",
+    "endTime": "22:00",
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null
   },
   {
     "id": "pan-theater-friday-improv",
     "kind": "comedy-show",
     "name": "Friday Improv at Pan Theater",
-    "pattern": {
-      "type": "weekly",
-      "weekday": 5
-    },
-    "startTime": "20:00",
-    "endTime": null,
     "venue": "Pan Theater",
     "address": "120 Frank Ogawa Plaza",
     "city": "Oakland",
     "neighborhood": "Downtown",
     "geocodeQuery": "120 Frank Ogawa Plaza, Oakland, California",
+    "lat": 37.80521,
+    "lng": -122.27151,
     "cost": {
       "free": null,
       "minPerPerson": null,
@@ -961,9 +963,6 @@
       "chill"
     ],
     "minutes": 90,
-    "monthsOff": [],
-    "seasonStart": null,
-    "seasonEnd": null,
     "exceptions": [],
     "lastConfirmed": "2026-12-10",
     "confirmPattern": "pan theater",
@@ -972,24 +971,27 @@
     "url": "https://www.pantheater.com/",
     "sourceUrl": "https://www.pantheater.com/improv-shows-in-oakland.html",
     "status": "active",
-    "lat": 37.80521,
-    "lng": -122.27151
+    "pattern": {
+      "type": "weekly",
+      "weekday": 5
+    },
+    "startTime": "20:00",
+    "endTime": null,
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null
   },
   {
     "id": "just-dance-monday-salsa",
     "kind": "dance",
     "name": "Monday Salsa at Just Dance Ballroom",
-    "pattern": {
-      "type": "weekly",
-      "weekday": 1
-    },
-    "startTime": "19:00",
-    "endTime": null,
     "venue": "Just Dance Ballroom",
     "address": "2500 Embarcadero",
     "city": "Oakland",
     "neighborhood": "Embarcadero",
     "geocodeQuery": "2500 Embarcadero, Oakland, California",
+    "lat": 37.77566,
+    "lng": -122.24043,
     "cost": {
       "free": false,
       "minPerPerson": 17,
@@ -1003,9 +1005,6 @@
       "social"
     ],
     "minutes": 120,
-    "monthsOff": [],
-    "seasonStart": null,
-    "seasonEnd": null,
     "exceptions": [],
     "lastConfirmed": "2026-12-10",
     "confirmPattern": "just dance ballroom",
@@ -1014,24 +1013,27 @@
     "url": "https://www.justdanceballroom.com/",
     "sourceUrl": "https://www.salsavida.com/de/event/sf-bay-area/oakland/just-dance-ballroom-salsa-mondays/",
     "status": "active",
-    "lat": 37.77566,
-    "lng": -122.24043
+    "pattern": {
+      "type": "weekly",
+      "weekday": 1
+    },
+    "startTime": "19:00",
+    "endTime": null,
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null
   },
   {
     "id": "berkeley-lawn-bowling-free-lessons",
     "kind": "bowling-arcade",
     "name": "Free lawn bowling lessons at Berkeley Lawn Bowling Club",
-    "pattern": {
-      "type": "weekly",
-      "weekday": 0
-    },
-    "startTime": "10:00",
-    "endTime": "12:00",
     "venue": "Berkeley Lawn Bowling Club",
     "address": "2270 Acton Street",
     "city": "Berkeley",
     "neighborhood": null,
     "geocodeQuery": "2270 Acton Street, Berkeley, California",
+    "lat": 37.86577,
+    "lng": -122.28419,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -1046,9 +1048,6 @@
       "chill"
     ],
     "minutes": 120,
-    "monthsOff": [],
-    "seasonStart": null,
-    "seasonEnd": null,
     "exceptions": [],
     "lastConfirmed": "2026-12-11",
     "confirmPattern": "berkeley lawn bowling",
@@ -1057,24 +1056,27 @@
     "url": "https://berkeleylawnbowling.org/free-lessons/",
     "sourceUrl": "https://berkeleylawnbowling.org/free-lessons/",
     "status": "active",
-    "lat": 37.86577,
-    "lng": -122.28419
+    "pattern": {
+      "type": "weekly",
+      "weekday": 0
+    },
+    "startTime": "10:00",
+    "endTime": "12:00",
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null
   },
   {
     "id": "botanic-garden-saturday-tour",
     "kind": "botanical-garden",
     "name": "Docent tour of the Regional Parks Botanic Garden (Saturday)",
-    "pattern": {
-      "type": "weekly",
-      "weekday": 6
-    },
-    "startTime": "14:00",
-    "endTime": null,
     "venue": "Regional Parks Botanic Garden",
     "address": "1550 Wildcat Canyon Rd",
     "city": "Berkeley",
     "neighborhood": "Tilden Park",
     "geocodeQuery": null,
+    "lat": 37.89364,
+    "lng": -122.24332,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -1088,9 +1090,6 @@
       "romantic"
     ],
     "minutes": 60,
-    "monthsOff": [],
-    "seasonStart": null,
-    "seasonEnd": null,
     "exceptions": [],
     "lastConfirmed": "2026-12-11",
     "confirmPattern": "botanic garden docent tour",
@@ -1099,24 +1098,27 @@
     "url": "https://ebparks.org/parks/tilden-botanic-garden",
     "sourceUrl": "https://www.ebparks.org/parks/venues/merry-go-round",
     "status": "active",
-    "lat": 37.89364,
-    "lng": -122.24332
+    "pattern": {
+      "type": "weekly",
+      "weekday": 6
+    },
+    "startTime": "14:00",
+    "endTime": null,
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null
   },
   {
     "id": "botanic-garden-sunday-tour",
     "kind": "botanical-garden",
     "name": "Docent tour of the Regional Parks Botanic Garden (Sunday)",
-    "pattern": {
-      "type": "weekly",
-      "weekday": 0
-    },
-    "startTime": "11:00",
-    "endTime": null,
     "venue": "Regional Parks Botanic Garden",
     "address": "1550 Wildcat Canyon Rd",
     "city": "Berkeley",
     "neighborhood": "Tilden Park",
     "geocodeQuery": null,
+    "lat": 37.89364,
+    "lng": -122.24332,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -1130,9 +1132,6 @@
       "romantic"
     ],
     "minutes": 60,
-    "monthsOff": [],
-    "seasonStart": null,
-    "seasonEnd": null,
     "exceptions": [],
     "lastConfirmed": "2026-12-11",
     "confirmPattern": "botanic garden sunday tour",
@@ -1141,24 +1140,27 @@
     "url": "https://ebparks.org/parks/tilden-botanic-garden",
     "sourceUrl": "https://www.ebparks.org/parks/venues/merry-go-round",
     "status": "active",
-    "lat": 37.89364,
-    "lng": -122.24332
+    "pattern": {
+      "type": "weekly",
+      "weekday": 0
+    },
+    "startTime": "11:00",
+    "endTime": null,
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null
   },
   {
     "id": "wayne-roderick-lectures",
     "kind": "talk-lecture",
     "name": "Wayne Roderick Lectures at the Botanic Garden",
-    "pattern": {
-      "type": "weekly",
-      "weekday": 6
-    },
-    "startTime": "10:00",
-    "endTime": "12:00",
     "venue": "Regional Parks Botanic Garden",
     "address": "1550 Wildcat Canyon Rd",
     "city": "Berkeley",
     "neighborhood": "Tilden Park",
     "geocodeQuery": null,
+    "lat": 37.89364,
+    "lng": -122.24332,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -1172,6 +1174,22 @@
       "adventurous"
     ],
     "minutes": 120,
+    "exceptions": [
+      "2026-12-26"
+    ],
+    "lastConfirmed": "2026-12-11",
+    "confirmPattern": "wayne roderick",
+    "summary": "Free Saturday morning talks on California native plants and wild places, at the botanic garden in Tilden.",
+    "note": "Runs November through February. From the park district's Tilden Attractions sheet for November and December 2026.",
+    "url": "https://ebparks.org/parks/tilden-botanic-garden",
+    "sourceUrl": "https://www.ebparks.org/parks/venues/merry-go-round",
+    "status": "active",
+    "pattern": {
+      "type": "weekly",
+      "weekday": 6
+    },
+    "startTime": "10:00",
+    "endTime": "12:00",
     "monthsOff": [
       3,
       4,
@@ -1183,18 +1201,6 @@
       10
     ],
     "seasonStart": null,
-    "seasonEnd": null,
-    "exceptions": [
-      "2026-12-26"
-    ],
-    "lastConfirmed": "2026-12-11",
-    "confirmPattern": "wayne roderick",
-    "summary": "Free Saturday morning talks on California native plants and wild places, at the botanic garden in Tilden.",
-    "note": "Runs November through February. From the park district's Tilden Attractions sheet for November and December 2026.",
-    "url": "https://ebparks.org/parks/tilden-botanic-garden",
-    "sourceUrl": "https://www.ebparks.org/parks/venues/merry-go-round",
-    "status": "active",
-    "lat": 37.89364,
-    "lng": -122.24332
+    "seasonEnd": null
   }
 ]

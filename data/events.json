@@ -1,6 +1,1053 @@
 {
-  "generatedAt": "2026-12-10T19:08:06.028Z",
+  "generatedAt": "2026-12-11T19:29:52.508Z",
   "events": [
+    {
+      "id": "ev-d8e654c113",
+      "kind": "farmers-market",
+      "title": "Richmond Certified Farmers' Market",
+      "occurrences": [
+        {
+          "start": "2026-12-11T15:00:00.000Z",
+          "end": "2026-12-11T21:00:00.000Z"
+        },
+        {
+          "start": "2026-12-18T15:00:00.000Z",
+          "end": "2026-12-18T21:00:00.000Z"
+        }
+      ],
+      "venue": "Civic Center Plaza",
+      "city": "Richmond",
+      "neighborhood": null,
+      "zone": "sf-civic-center",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "outside",
+      "vibes": [
+        "chill",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "A weekly Friday farmers market at Civic Center Plaza with affordable fruit and vegetables.",
+      "url": "https://www.pointrichmond.com/event/richmond-certified-farmers-market-28/",
+      "source": "point-richmond",
+      "sponsored": false,
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "id": "ev-5355083549",
+      "kind": "seasonal",
+      "title": "At-Home Wreathmaking Kit (pick-up)",
+      "occurrences": [
+        {
+          "start": "2026-12-11T17:00:00.000Z",
+          "end": "2026-12-12T01:00:00.000Z"
+        }
+      ],
+      "venue": "UC Botanical Garden",
+      "city": "Berkeley",
+      "neighborhood": null,
+      "zone": "berkeley",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": true,
+      "setting": "either",
+      "vibes": [
+        "cozy",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "Pick up a wreath-making kit at the UC Botanical Garden and build it together at home.",
+      "url": "https://botanicalgarden.berkeley.edu/event/at-home-wreathmaking-kit-pick-up-2/",
+      "source": "uc-botanical-garden",
+      "sponsored": false,
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "id": "ev-e7ab14287e",
+      "kind": "live-music-free",
+      "title": "Chi Lin Piano Capstone",
+      "occurrences": [
+        {
+          "start": "2026-12-11T20:00:00.000Z",
+          "end": "2026-12-11T21:00:00.000Z"
+        }
+      ],
+      "venue": "Wu Performance Hall",
+      "city": "Berkeley",
+      "neighborhood": null,
+      "zone": "berkeley",
+      "cost": {
+        "free": true,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "chill",
+        "romantic"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "A free senior piano capstone recital by Chi Lin at Wu Performance Hall.",
+      "url": "https://events.berkeley.edu/music/event/338590-chi-lin-piano-capstone",
+      "source": "ucb-arts",
+      "sponsored": false,
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "id": "ev-75a37d816f",
+      "kind": "bike-party",
+      "title": "Third Annual Holiday Light Bike Ride!",
+      "occurrences": [
+        {
+          "start": "2026-12-12T02:30:00.000Z",
+          "end": "2026-12-12T04:30:00.000Z"
+        }
+      ],
+      "venue": "Norm's Barber Shop, 164 Main Street",
+      "city": "Pleasanton",
+      "neighborhood": null,
+      "zone": "pleasanton",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "outside",
+      "vibes": [
+        "active",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "A holiday light bike ride from a Pleasanton barber shop to Candy Cane Lane, with cookies and cocoa first.",
+      "url": "https://bikeeastbay.org/event/third-annual-holiday-light-bike-ride/",
+      "source": "bike-east-bay",
+      "sponsored": false,
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "id": "ev-3d4acd35e1",
+      "kind": "dance",
+      "title": "TDPS' Fall Choreography Showcase - Friday @7pm",
+      "occurrences": [
+        {
+          "start": "2026-12-12T03:00:00.000Z",
+          "end": "2026-12-12T04:00:00.000Z"
+        }
+      ],
+      "venue": "Zellerbach Hall, Room 7",
+      "city": "Berkeley",
+      "neighborhood": null,
+      "zone": "berkeley",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": true,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "romantic"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "A student dance showcase of solos and duets by many choreographers, staged at Zellerbach Hall.",
+      "url": "https://events.berkeley.edu/TDPS/event/338188-tdps-fall-choreography-showcase-friday-7pm",
+      "source": "ucb-arts",
+      "sponsored": false,
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "id": "ev-8b09f520de",
+      "kind": "theater",
+      "title": "To Be or Not to Be",
+      "occurrences": [
+        {
+          "start": "2026-12-12T03:30:00.000Z",
+          "end": "2026-12-12T05:15:00.000Z"
+        }
+      ],
+      "venue": "BAMPFA",
+      "city": "Berkeley",
+      "neighborhood": null,
+      "zone": "berkeley",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "cozy",
+        "romantic"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "Ernst Lubitsch's 1942 satire of occupied Warsaw, screening at BAMPFA.",
+      "url": "https://bampfa.org/event/be-or-not-be",
+      "source": "bampfa",
+      "sponsored": false,
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "id": "ev-d9df17c45b",
+      "kind": "live-music",
+      "title": "UC Berkeley Symphony Orchestra",
+      "occurrences": [
+        {
+          "start": "2026-12-12T03:30:00.000Z",
+          "end": "2026-12-12T04:30:00.000Z"
+        },
+        {
+          "start": "2026-12-13T03:30:00.000Z",
+          "end": "2026-12-13T04:30:00.000Z"
+        }
+      ],
+      "venue": "Hertz Concert Hall",
+      "city": "Berkeley",
+      "neighborhood": null,
+      "zone": "berkeley",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "romantic",
+        "cozy"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "UC Berkeley Symphony Orchestra performs Mahler's First Symphony, with works by Nicolai and Negron.",
+      "url": "https://events.berkeley.edu/live/events/326567-uc-berkeley-symphony-orchestra",
+      "source": "ucb-arts",
+      "sponsored": false,
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "id": "ev-f9e9cde615",
+      "kind": "dance",
+      "title": "TDPS' Fall Choreography Showcase - Friday @8:30pm",
+      "occurrences": [
+        {
+          "start": "2026-12-12T04:30:00.000Z",
+          "end": "2026-12-12T05:30:00.000Z"
+        }
+      ],
+      "venue": "Zellerbach Hall, Room 7",
+      "city": "Berkeley",
+      "neighborhood": null,
+      "zone": "berkeley",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": true,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "romantic"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "A student dance showcase of solos and duets by many choreographers, staged at Zellerbach Hall.",
+      "url": "https://events.berkeley.edu/TDPS/event/338309-tdps-fall-choreography-showcase-friday-830pm",
+      "source": "ucb-arts",
+      "sponsored": false,
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "id": "ev-3360168895",
+      "kind": "festival",
+      "title": "Jensen Huang Look Alike Contest",
+      "occurrences": [
+        {
+          "start": "2026-12-12T08:00:00.000Z"
+        }
+      ],
+      "venue": null,
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "san-francisco",
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "outside",
+      "vibes": [
+        "social",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "A look alike contest for tech executive Jensen Huang, emceed by Broke-Ass Stuart.",
+      "url": "https://sf.funcheap.com/jensen-huang-alike-contest-sf/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "id": "ev-2c7161566b",
+      "kind": "live-music",
+      "title": "AfterGlow Chorus: Ring Dem Bells | Holiday Concert in Oakland",
+      "occurrences": [
+        {
+          "start": "2026-12-12T08:00:00.000Z"
+        }
+      ],
+      "venue": null,
+      "city": "Oakland",
+      "neighborhood": null,
+      "zone": "oakland",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "cozy",
+        "romantic"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "A holiday concert by AfterGlow Chorus mixing classical, carols, spirituals, jazz and soul.",
+      "url": "https://www.visitoakland.com/event/afterglow-chorus%3a-ring-dem-bells-%7c-holiday-concert-in-oakland/36272/",
+      "source": "visit-oakland",
+      "sponsored": false,
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "id": "ev-113945cb96",
+      "kind": "comedy-show",
+      "title": "All Out Comedy Soft Opening Shows",
+      "occurrences": [
+        {
+          "start": "2026-12-12T08:00:00.000Z"
+        }
+      ],
+      "venue": null,
+      "city": "Oakland",
+      "neighborhood": null,
+      "zone": "oakland",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "Fast improv shows from the main stage cast, built on audience suggestions.",
+      "url": "https://www.visitoakland.com/event/all-out-comedy-soft-opening-shows/29734/",
+      "source": "visit-oakland",
+      "sponsored": false,
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "id": "ev-e1e4ee494f",
+      "kind": "comedy-show",
+      "title": "Comedy Machine",
+      "occurrences": [
+        {
+          "start": "2026-12-12T08:00:00.000Z"
+        }
+      ],
+      "venue": null,
+      "city": "Oakland",
+      "neighborhood": null,
+      "zone": "oakland",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "A standup comedy night with real comedians, an award-winning local comedy night.",
+      "url": "https://www.visitoakland.com/event/comedy-machine/36246/",
+      "source": "visit-oakland",
+      "sponsored": false,
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "id": "ev-10931b933b",
+      "kind": "comedy-show",
+      "title": "Critical Hit Comedy",
+      "occurrences": [
+        {
+          "start": "2026-12-12T08:00:00.000Z"
+        }
+      ],
+      "venue": null,
+      "city": "Oakland",
+      "neighborhood": null,
+      "zone": "oakland",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "A Saturday night standup show with new comics each week and touring headliners.",
+      "url": "https://www.visitoakland.com/event/critical-hit-comedy/32331/",
+      "source": "visit-oakland",
+      "sponsored": false,
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "id": "ev-12706af665",
+      "kind": "shoreline-walk",
+      "title": "East Bay Front Runners & Walkers",
+      "occurrences": [
+        {
+          "start": "2026-12-12T08:00:00.000Z"
+        }
+      ],
+      "venue": "Lake Merritt",
+      "city": "Oakland",
+      "neighborhood": null,
+      "zone": "oakland",
+      "cost": {
+        "free": true,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "outside",
+      "vibes": [
+        "active",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "A free walk or run around Lake Merritt, with lake and skyline views.",
+      "url": "https://www.visitoakland.com/event/east-bay-front-runners-%26-walkers/32533/",
+      "source": "visit-oakland",
+      "sponsored": false,
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "id": "ev-5acc1b7284",
+      "kind": "art-walk",
+      "title": "East Bay Open Studios",
+      "occurrences": [
+        {
+          "start": "2026-12-12T08:00:00.000Z"
+        }
+      ],
+      "venue": null,
+      "city": "Oakland",
+      "neighborhood": null,
+      "zone": "oakland",
+      "cost": {
+        "free": true,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "either",
+      "vibes": [
+        "adventurous",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 9,
+      "summary": "Two free weekends of self-guided studio visits with over 180 local artists.",
+      "url": "https://www.visitoakland.com/event/east-bay-open-studios/36133/",
+      "source": "visit-oakland",
+      "sponsored": false,
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "id": "ev-828d675888",
+      "kind": "holiday-market-lights",
+      "title": "Edna Brewer Holiday Craft Fair",
+      "occurrences": [
+        {
+          "start": "2026-12-12T08:00:00.000Z"
+        }
+      ],
+      "venue": null,
+      "city": "Oakland",
+      "neighborhood": null,
+      "zone": "oakland",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "either",
+      "vibes": [
+        "social",
+        "cozy"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "A holiday craft fair with more than 40 local makers selling handmade gifts.",
+      "url": "https://www.visitoakland.com/event/edna-brewer-holiday-craft-fair/36152/",
+      "source": "visit-oakland",
+      "sponsored": false,
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "id": "ev-261d782251",
+      "kind": "talk-lecture",
+      "title": "Gallery Chats at OMCA",
+      "occurrences": [
+        {
+          "start": "2026-12-12T08:00:00.000Z"
+        }
+      ],
+      "venue": "Oakland Museum of California",
+      "city": "Oakland",
+      "neighborhood": null,
+      "zone": "oakland-chinatown",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "cozy",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "A gallery chat with museum facilitators who take questions about the art.",
+      "url": "https://www.visitoakland.com/event/gallery-chats-at-omca/33286/",
+      "source": "visit-oakland",
+      "sponsored": false,
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "id": "ev-f84f852a40",
+      "kind": "botanical-garden",
+      "title": "Gardens at Lake Merritt",
+      "occurrences": [
+        {
+          "start": "2026-12-12T08:00:00.000Z"
+        }
+      ],
+      "venue": "Gardens at Lake Merritt",
+      "city": "Oakland",
+      "neighborhood": null,
+      "zone": "oakland",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "outside",
+      "vibes": [
+        "chill",
+        "romantic"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "A monthly rotation of Lake Merritt garden walks, featuring different gardens each Saturday.",
+      "url": "https://www.visitoakland.com/event/gardens-at-lake-merritt/32578/",
+      "source": "visit-oakland",
+      "sponsored": false,
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "id": "ev-553ef3f26b",
+      "kind": "holiday-market-lights",
+      "title": "Hella Plants Holiday Market Oakland - Bay Area",
+      "occurrences": [
+        {
+          "start": "2026-12-12T08:00:00.000Z"
+        }
+      ],
+      "venue": "Valdez St Event Center",
+      "city": "Oakland",
+      "neighborhood": null,
+      "zone": "oakland",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "either",
+      "vibes": [
+        "social",
+        "cozy"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "A holiday plant market with local growers at an Oakland event center.",
+      "url": "https://www.visitoakland.com/event/hella-plants-holiday-market-oakland-bay-area/36129/",
+      "source": "visit-oakland",
+      "sponsored": false,
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "id": "ev-b3406c8f6b",
+      "kind": "gallery-opening",
+      "title": "Holiday Show & Sale",
+      "occurrences": [
+        {
+          "start": "2026-12-12T08:00:00.000Z"
+        }
+      ],
+      "venue": null,
+      "city": "Oakland",
+      "neighborhood": null,
+      "zone": "oakland",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "cozy",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "A studio holiday show and sale with over 160 works by every artist there.",
+      "url": "https://www.visitoakland.com/event/holiday-show-%26-sale/36226/",
+      "source": "visit-oakland",
+      "sponsored": false,
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "id": "ev-398db6604e",
+      "kind": "live-music",
+      "title": "Nicolas Bearde",
+      "occurrences": [
+        {
+          "start": "2026-12-12T08:00:00.000Z"
+        }
+      ],
+      "venue": null,
+      "city": "Oakland",
+      "neighborhood": null,
+      "zone": "oakland",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "romantic",
+        "cozy"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "An 18th annual holiday show of contemporary jazz, blues and soul with guests.",
+      "url": "https://www.visitoakland.com/event/nicolas-bearde/36142/",
+      "source": "visit-oakland",
+      "sponsored": false,
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "id": "ev-d91420d280",
+      "kind": "comedy-show",
+      "title": "Oakland Improv - All Out Comedy Presents: Challenge Tonight!",
+      "occurrences": [
+        {
+          "start": "2026-12-12T08:00:00.000Z"
+        }
+      ],
+      "venue": null,
+      "city": "Oakland",
+      "neighborhood": null,
+      "zone": "oakland",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "A fast improv show from the main stage players using audience suggestions.",
+      "url": "https://www.visitoakland.com/event/oakland-improv-all-out-comedy-presents%3a-challenge-tonight!/32382/",
+      "source": "visit-oakland",
+      "sponsored": false,
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "id": "ev-0b04af1509",
+      "kind": "gallery-opening",
+      "title": "Gallery+Studio / Lines of Migration",
+      "occurrences": [
+        {
+          "start": "2026-12-12T19:30:00.000Z",
+          "end": "2026-12-12T21:00:00.000Z"
+        }
+      ],
+      "venue": "BAMPFA",
+      "city": "Berkeley",
+      "neighborhood": null,
+      "zone": "berkeley",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "cozy",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "A hands-on session building a shared map of migration and belonging with ribbons of words.",
+      "url": "https://bampfa.org/event/gallerystudio-lines-migration",
+      "source": "bampfa",
+      "sponsored": false,
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "id": "ev-ef150a5ade",
+      "kind": "live-music-free",
+      "title": "Rebecca Kyo Violin Capstone",
+      "occurrences": [
+        {
+          "start": "2026-12-12T20:00:00.000Z",
+          "end": "2026-12-12T21:00:00.000Z"
+        }
+      ],
+      "venue": "Wu Performance Hall",
+      "city": "Berkeley",
+      "neighborhood": null,
+      "zone": "berkeley",
+      "cost": {
+        "free": true,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "cozy",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "Senior violin recital at Wu Performance Hall with free admission and an easy, quiet evening of music.",
+      "url": "https://events.berkeley.edu/music/event/338591-rebecca-kyo-violin-capstone",
+      "source": "ucb-arts",
+      "sponsored": false,
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "id": "ev-0cb42cb80e",
+      "kind": "bike-ride",
+      "title": "Red Bike and Green, Oakland Second Saturdays rides 2026",
+      "occurrences": [
+        {
+          "start": "2026-12-12T20:00:00.000Z",
+          "end": "2026-12-12T22:00:00.000Z"
+        }
+      ],
+      "venue": "Lake Merritt Pergola",
+      "city": "Oakland",
+      "neighborhood": null,
+      "zone": "lake-merritt",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "outside",
+      "vibes": [
+        "active",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "A chill second-Saturday group ride leaving Lake Merritt Pergola at 12:15, all bikes welcome.",
+      "url": "https://bikeeastbay.org/event/red-bike-and-green-oakland-second-saturdays-rides-2026/2026-12-12/",
+      "source": "bike-east-bay",
+      "sponsored": false,
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "id": "ev-2877456ffa",
+      "kind": "street-fair",
+      "title": "Laurel District Santa Stroll",
+      "occurrences": [
+        {
+          "start": "2026-12-12T20:00:00.000Z",
+          "end": "2026-12-13T00:00:00.000Z"
+        }
+      ],
+      "venue": null,
+      "city": "Oakland",
+      "neighborhood": "Laurel District",
+      "zone": "oakland",
+      "cost": {
+        "free": true,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "outside",
+      "vibes": [
+        "social",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "A free holiday stroll through the Laurel District with Santa and local shops.",
+      "url": "https://www.visitoakland.com/event/laurel-district-santa-stroll/36174/",
+      "source": "visit-oakland",
+      "sponsored": false,
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "id": "ev-5ceffe2b3d",
+      "kind": "live-music-free",
+      "title": "Erin Jung Flute Capstone",
+      "occurrences": [
+        {
+          "start": "2026-12-12T22:00:00.000Z",
+          "end": "2026-12-12T23:00:00.000Z"
+        }
+      ],
+      "venue": "Wu Performance Hall",
+      "city": "Berkeley",
+      "neighborhood": null,
+      "zone": "berkeley",
+      "cost": {
+        "free": true,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "cozy",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "Senior flute recital at Wu Performance Hall with free admission and a relaxed evening of music.",
+      "url": "https://events.berkeley.edu/music/event/338592-erin-jung-flute-capstone",
+      "source": "ucb-arts",
+      "sponsored": false,
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "id": "ev-c6f957272f",
+      "kind": "talk-lecture",
+      "title": "Roundtable Reading / The Golden Swift by Lev Grossman",
+      "occurrences": [
+        {
+          "start": "2026-12-12T22:30:00.000Z",
+          "end": "2026-12-12T23:30:00.000Z"
+        }
+      ],
+      "venue": "BAMPFA",
+      "city": "Berkeley",
+      "neighborhood": null,
+      "zone": "berkeley",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "chill",
+        "cozy"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "A roundtable reading and discussion of Lev Grossman's The Golden Swift, a story about a magical train.",
+      "url": "https://bampfa.org/event/roundtable-reading-golden-swift-lev-grossman",
+      "source": "bampfa",
+      "sponsored": false,
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "id": "ev-4b41ccb89b",
+      "kind": "theater",
+      "title": "Everlasting Moments",
+      "occurrences": [
+        {
+          "start": "2026-12-13T02:00:00.000Z",
+          "end": "2026-12-13T04:15:00.000Z"
+        }
+      ],
+      "venue": "BAMPFA",
+      "city": "Berkeley",
+      "neighborhood": null,
+      "zone": "berkeley",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "cozy",
+        "romantic"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "A Swedish period film about Maria Larsson, a wife, mother and pioneering early photographer.",
+      "url": "https://bampfa.org/event/everlasting-moments",
+      "source": "bampfa",
+      "sponsored": false,
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "id": "ev-363052a523",
+      "kind": "live-music",
+      "title": "2026 Christmas at the Cathedral",
+      "occurrences": [
+        {
+          "start": "2026-12-13T02:00:00.000Z"
+        }
+      ],
+      "venue": "Beebe Memorial Cathedral",
+      "city": "Oakland",
+      "neighborhood": null,
+      "zone": "oakland",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "romantic",
+        "cozy"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "A holiday concert at the historic Beebe Memorial Cathedral in Oakland.",
+      "url": "https://www.visitoakland.com/event/2026-christmas-at-the-cathedral/36227/",
+      "source": "visit-oakland",
+      "sponsored": false,
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "id": "ev-1f16a41398",
+      "kind": "live-music",
+      "title": "Concert Series: Melford, Davis, Goldberg",
+      "occurrences": [
+        {
+          "start": "2026-12-13T03:30:00.000Z",
+          "end": "2026-12-13T04:30:00.000Z"
+        }
+      ],
+      "venue": "CNMAT (1750 Arch St)",
+      "city": "Berkeley",
+      "neighborhood": null,
+      "zone": "berkeley",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "adventurous",
+        "romantic"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "A trio of Myra Melford, Ben Davis and Ben Goldberg plays improvised music at CNMAT.",
+      "url": "https://events.berkeley.edu/live/events/329014-concert-series-melford-davis-goldberg",
+      "source": "ucb-arts",
+      "sponsored": false,
+      "firstSeen": "2026-12-11"
+    },
     {
       "id": "hand-bpw-2026-12-13",
       "kind": "guided-walk",
@@ -35,6 +1082,677 @@
       "firstSeen": "2026-12-11"
     },
     {
+      "id": "ev-b6e7e16996",
+      "kind": "gallery-opening",
+      "title": "Hanji Collage Workshop",
+      "occurrences": [
+        {
+          "start": "2026-12-13T21:00:00.000Z"
+        }
+      ],
+      "venue": "BAMPFA",
+      "city": "Berkeley",
+      "neighborhood": null,
+      "zone": "berkeley",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "cozy",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "A hands-on hanji collage workshop with artist Tara Baghdassarian, using Korean mulberry paper.",
+      "url": "https://bampfa.org/event/hanji-collage-workshop",
+      "source": "bampfa",
+      "sponsored": false,
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "id": "ev-61530ccfba",
+      "kind": "theater",
+      "title": "The Age of Innocence",
+      "occurrences": [
+        {
+          "start": "2026-12-13T22:00:00.000Z",
+          "end": "2026-12-14T00:30:00.000Z"
+        }
+      ],
+      "venue": "BAMPFA",
+      "city": "Berkeley",
+      "neighborhood": null,
+      "zone": "berkeley",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "romantic",
+        "cozy"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "Martin Scorsese's adaptation of Edith Wharton's novel about a Gilded Age New York romance.",
+      "url": "https://bampfa.org/event/age-innocence",
+      "source": "bampfa",
+      "sponsored": false,
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "id": "ev-8b022a5d8d",
+      "kind": "theater",
+      "title": "Trouble in Paradise",
+      "occurrences": [
+        {
+          "start": "2026-12-14T01:30:00.000Z",
+          "end": "2026-12-14T03:00:00.000Z"
+        }
+      ],
+      "venue": "BAMPFA",
+      "city": "Berkeley",
+      "neighborhood": null,
+      "zone": "berkeley",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "romantic",
+        "cozy"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "A jewel thief romance where two thieves and a millionaire's money tangle with romantic complications.",
+      "url": "https://bampfa.org/event/trouble-paradise",
+      "source": "bampfa",
+      "sponsored": false,
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "id": "ev-bb96e53e0d",
+      "kind": "live-music-free",
+      "title": "Alyssa Rinaldi Cello Capstone",
+      "occurrences": [
+        {
+          "start": "2026-12-14T02:00:00.000Z",
+          "end": "2026-12-14T03:00:00.000Z"
+        }
+      ],
+      "venue": "Wu Performance Hall",
+      "city": "Berkeley",
+      "neighborhood": null,
+      "zone": "berkeley",
+      "cost": {
+        "free": true,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "cozy",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "Senior cello recital at Wu Performance Hall with free admission and a calm evening of music.",
+      "url": "https://events.berkeley.edu/music/event/338593-alyssa-rinaldi-cello-capstone",
+      "source": "ucb-arts",
+      "sponsored": false,
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "id": "ev-4b4ee30242",
+      "kind": "stargazing",
+      "title": "Geminids Meteor Shower Watch Party",
+      "occurrences": [
+        {
+          "start": "2026-12-14T07:00:00.000Z"
+        }
+      ],
+      "venue": "Chabot Space and Science Center",
+      "city": "Oakland",
+      "neighborhood": null,
+      "zone": "montclair",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "outside",
+      "vibes": [
+        "romantic",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "Watch Geminids meteors at Chabot Space and Science Center with expert astronomers, blankets and no telescopes.",
+      "url": "https://chabotspace.org/calendar/geminids-meteor-shower-watch-party/",
+      "source": "chabot",
+      "sponsored": false,
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "id": "ev-e17e2ce0e1",
+      "kind": "bowling-arcade",
+      "title": "Point Richmond Table Tennis",
+      "occurrences": [
+        {
+          "start": "2026-12-15T01:00:00.000Z",
+          "end": "2026-12-15T04:00:00.000Z"
+        },
+        {
+          "start": "2026-12-22T01:00:00.000Z",
+          "end": "2026-12-22T04:00:00.000Z"
+        },
+        {
+          "start": "2026-12-29T01:00:00.000Z",
+          "end": "2026-12-29T04:00:00.000Z"
+        }
+      ],
+      "venue": "Point San Pablo Yacht Club",
+      "city": "Richmond",
+      "neighborhood": null,
+      "zone": "richmond",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "either",
+      "vibes": [
+        "social",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "Weekly Monday ping pong at a yacht club with two tables, a bar and snacks.",
+      "url": "https://www.pointrichmond.com/event/point-richmond-table-tennis/2026-12-14/",
+      "source": "point-richmond",
+      "sponsored": false,
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "id": "ev-d2c256751f",
+      "kind": "bike-ride",
+      "title": "Bikes Burgers Brews",
+      "occurrences": [
+        {
+          "start": "2026-12-16T01:45:00.000Z",
+          "end": "2026-12-16T05:45:00.000Z"
+        },
+        {
+          "start": "2026-12-23T01:45:00.000Z",
+          "end": "2026-12-23T05:45:00.000Z"
+        },
+        {
+          "start": "2026-12-30T01:45:00.000Z",
+          "end": "2026-12-30T05:45:00.000Z"
+        }
+      ],
+      "venue": "El Cerrito Del Norte BART",
+      "city": "El Cerrito",
+      "neighborhood": null,
+      "zone": "el-cerrito",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "outside",
+      "vibes": [
+        "active",
+        "social"
+      ],
+      "minutes": 225,
+      "dateScore": 8,
+      "summary": "A relaxed weekly Tuesday night group ride ending with burgers and beers, all rider levels welcome.",
+      "url": "https://bikeeastbay.org/event/bike-burgers-brews/2026-12-15/",
+      "source": "bike-east-bay",
+      "sponsored": false,
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "id": "ev-4084ee9d1c",
+      "kind": "guided-walk",
+      "title": "Exhibition Tour / Some Particular Heaven: Ideas of Utopia in the BAMPFA Collection",
+      "occurrences": [
+        {
+          "start": "2026-12-16T20:15:00.000Z"
+        }
+      ],
+      "venue": "BAMPFA",
+      "city": "Berkeley",
+      "neighborhood": null,
+      "zone": "berkeley",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "chill",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "Grad students lead a tour of BAMPFA's utopia exhibition, linking artworks to spiritual and philosophical traditions.",
+      "url": "https://bampfa.org/event/exhibition-tour-some-particular-heaven",
+      "source": "bampfa",
+      "sponsored": false,
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "id": "ev-ed5b3eae81",
+      "kind": "bike-ride",
+      "title": "Wayward in Hayward - Monthly Social Ride",
+      "occurrences": [
+        {
+          "start": "2026-12-17T02:30:00.000Z",
+          "end": "2026-12-17T05:00:00.000Z"
+        }
+      ],
+      "venue": "Hayward City Hall Plaza",
+      "city": "Hayward",
+      "neighborhood": null,
+      "zone": "hayward",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "outside",
+      "vibes": [
+        "active",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "A monthly social bike ride leaving from Hayward City Hall on a Wednesday evening.",
+      "url": "https://bikeeastbay.org/event/wayward-in-hayward-monthly-social-ride-3/",
+      "source": "bike-east-bay",
+      "sponsored": false,
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "id": "ev-7824f68c6d",
+      "kind": "theater",
+      "title": "Here Is Your Life",
+      "occurrences": [
+        {
+          "start": "2026-12-17T03:00:00.000Z",
+          "end": "2026-12-17T06:00:00.000Z"
+        }
+      ],
+      "venue": "BAMPFA",
+      "city": "Berkeley",
+      "neighborhood": null,
+      "zone": "berkeley",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "cozy",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "Jan Troell's debut film about a working-class boy's awakenings in early twentieth-century Sweden.",
+      "url": "https://bampfa.org/event/here-your-life",
+      "source": "bampfa",
+      "sponsored": false,
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "id": "ev-75d359f951",
+      "kind": "bike-ride",
+      "title": "Concord Thursday Night Rides",
+      "occurrences": [
+        {
+          "start": "2026-12-18T01:45:00.000Z",
+          "end": "2026-12-18T05:00:00.000Z"
+        },
+        {
+          "start": "2026-12-25T01:45:00.000Z",
+          "end": "2026-12-25T05:00:00.000Z"
+        },
+        {
+          "start": "2027-01-01T01:45:00.000Z",
+          "end": "2027-01-01T05:00:00.000Z"
+        }
+      ],
+      "venue": "Pleasant Hill BART Station",
+      "city": null,
+      "neighborhood": null,
+      "zone": "concord",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "outside",
+      "vibes": [
+        "active",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "A weekly Thursday evening bike cruise through Concord neighborhoods, with routes that change.",
+      "url": "https://bikeeastbay.org/event/concord-thursday-night-rides-17/2026-12-17/",
+      "source": "bike-east-bay",
+      "sponsored": false,
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "id": "ev-cac3958ca8",
+      "kind": "outdoor-movie",
+      "title": "Fall Movies on Red Oak Victory",
+      "occurrences": [
+        {
+          "start": "2026-12-18T02:00:00.000Z",
+          "end": "2026-12-18T06:00:00.000Z"
+        }
+      ],
+      "venue": "SS Red Oak Victory",
+      "city": "Richmond",
+      "neighborhood": "Point Richmond",
+      "zone": "point-richmond",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "either",
+      "vibes": [
+        "adventurous",
+        "romantic"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "A fall movie series aboard the Red Oak Victory ship in Point Richmond.",
+      "url": "https://www.pointrichmond.com/event/fall-movies-on-red-oak-victory/",
+      "source": "point-richmond",
+      "sponsored": false,
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "id": "ev-c6e7010e43",
+      "kind": "seasonal",
+      "title": "Paint & Sip: Winter Solstice Solar Skies",
+      "occurrences": [
+        {
+          "start": "2026-12-18T02:30:00.000Z",
+          "end": "2026-12-18T04:30:00.000Z"
+        }
+      ],
+      "venue": "Chabot Space and Science Center",
+      "city": "Oakland",
+      "neighborhood": null,
+      "zone": "montclair",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": true,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "cozy"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "An adults-only solstice paint and sip night at Chabot, making an acrylic solar halo painting.",
+      "url": "https://chabotspace.org/calendar/paint-sip-winter-solstice-solar-skies/",
+      "source": "chabot",
+      "sponsored": false,
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "id": "ev-14c47d4904",
+      "kind": "theater",
+      "title": "2001: A Space Odyssey",
+      "occurrences": [
+        {
+          "start": "2026-12-18T03:00:00.000Z",
+          "end": "2026-12-18T05:30:00.000Z"
+        }
+      ],
+      "venue": "BAMPFA",
+      "city": "Berkeley",
+      "neighborhood": null,
+      "zone": "berkeley",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "adventurous",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 9,
+      "summary": "A widescreen epic about space and time, designed as an experience rather than a science fiction story.",
+      "url": "https://bampfa.org/event/2001-space-odyssey",
+      "source": "bampfa",
+      "sponsored": false,
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "id": "ev-de865775ab",
+      "kind": "live-music",
+      "title": "The Hot Sardines: Holiday Stomp",
+      "occurrences": [
+        {
+          "start": "2026-12-18T03:30:00.000Z",
+          "end": "2026-12-18T04:30:00.000Z"
+        }
+      ],
+      "venue": "Zellerbach Hall",
+      "city": "Berkeley",
+      "neighborhood": null,
+      "zone": "berkeley",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "romantic"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "The Hot Sardines bring a swinging retro jazz holiday show to Zellerbach Hall.",
+      "url": "https://events.berkeley.edu/calperfs/event/323616-the-hot-sardines-holiday-stomp",
+      "source": "ucb-arts",
+      "sponsored": false,
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "id": "ev-b4721f25a9",
+      "kind": "guided-walk",
+      "title": "Explore Conifers of the Garden",
+      "occurrences": [
+        {
+          "start": "2026-12-18T20:15:00.000Z",
+          "end": "2026-12-18T21:30:00.000Z"
+        }
+      ],
+      "venue": "UC Botanical Garden",
+      "city": "Berkeley",
+      "neighborhood": null,
+      "zone": "berkeley",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": true,
+      "setting": "either",
+      "vibes": [
+        "chill",
+        "adventurous"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "A slideshow on unusual conifers, then a guided or self-guided walk through the UC Botanical Garden.",
+      "url": "https://botanicalgarden.berkeley.edu/event/explore-conifers-of-the-garden/",
+      "source": "uc-botanical-garden",
+      "sponsored": false,
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "id": "ev-b6d0c6ba37",
+      "kind": "theater",
+      "title": "Ninotchka",
+      "occurrences": [
+        {
+          "start": "2026-12-19T03:00:00.000Z",
+          "end": "2026-12-19T05:00:00.000Z"
+        }
+      ],
+      "venue": "BAMPFA",
+      "city": "Berkeley",
+      "neighborhood": null,
+      "zone": "berkeley",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "romantic",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "A Cold War comedy where a stern Soviet commissar falls for a dashing capitalist.",
+      "url": "https://bampfa.org/event/ninotchka",
+      "source": "bampfa",
+      "sponsored": false,
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "id": "ev-beb9f2cb5a",
+      "kind": "guided-walk",
+      "title": "Wellness Walk - Point Pinole Regional Shoreline",
+      "occurrences": [
+        {
+          "start": "2026-12-19T18:00:00.000Z",
+          "end": "2026-12-19T20:00:00.000Z"
+        }
+      ],
+      "venue": "Point Pinole Regional Shoreline",
+      "city": "Richmond",
+      "neighborhood": null,
+      "zone": "richmond",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "outside",
+      "vibes": [
+        "active",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "A ranger-led walk at Point Pinole covering trail prep, Leave No Trace, and a guided hike.",
+      "url": "https://www.pointrichmond.com/event/wellness-walk-point-pinole-regional-shoreline/",
+      "source": "point-richmond",
+      "sponsored": false,
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "id": "ev-8cbbe91a7d",
+      "kind": "seasonal",
+      "title": "San Francisco Gay Men's Chorus: Holiday Spectacular 2026!",
+      "occurrences": [
+        {
+          "start": "2026-12-19T21:00:00.000Z",
+          "end": "2026-12-19T22:00:00.000Z"
+        },
+        {
+          "start": "2026-12-20T01:00:00.000Z",
+          "end": "2026-12-20T02:00:00.000Z"
+        }
+      ],
+      "venue": "Zellerbach Hall",
+      "city": "Berkeley",
+      "neighborhood": null,
+      "zone": "berkeley",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "cozy"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "San Francisco Gay Men's Chorus holiday show at Zellerbach Hall with campy sketches and seasonal songs.",
+      "url": "https://events.berkeley.edu/calperfs/event/323617-san-francisco-gay-mens-chorus-holiday-spectacular",
+      "source": "ucb-arts",
+      "sponsored": false,
+      "firstSeen": "2026-12-11"
+    },
+    {
       "id": "hand-bpw-2026-12-19",
       "kind": "guided-walk",
       "title": "Murals, History and Poetry Walk",
@@ -65,6 +1783,210 @@
       "summary": "A free guided walk from Ohlone Park through downtown Berkeley, past murals, sidewalk poetry and landmark buildings.",
       "url": "https://www.berkeleypaths.org/upcoming-events/2027/1/1/murals-history-poetry-walk",
       "source": "berkeley-path-wanderers",
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "id": "ev-c3e0525697",
+      "kind": "theater",
+      "title": "The Flight of the Eagle",
+      "occurrences": [
+        {
+          "start": "2026-12-19T23:00:00.000Z",
+          "end": "2026-12-20T01:30:00.000Z"
+        }
+      ],
+      "venue": "BAMPFA",
+      "city": "Berkeley",
+      "neighborhood": null,
+      "zone": "berkeley",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "adventurous",
+        "cozy"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "A film about an ill-fated 1897 balloon expedition to the North Pole, starring Max von Sydow.",
+      "url": "https://bampfa.org/event/flight-eagle",
+      "source": "bampfa",
+      "sponsored": false,
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "id": "ev-2386044163",
+      "kind": "live-music",
+      "title": "Fireside Jazz for the Season Concert",
+      "occurrences": [
+        {
+          "start": "2026-12-20T01:30:00.000Z",
+          "end": "2026-12-20T02:30:00.000Z"
+        }
+      ],
+      "venue": "Julia Morgan Hall",
+      "city": "Berkeley",
+      "neighborhood": null,
+      "zone": "berkeley",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": true,
+      "setting": "inside",
+      "vibes": [
+        "cozy",
+        "romantic"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "Warm jazz by John Brothers Piano Company in Julia Morgan Hall, with festive drinks and nibbles first.",
+      "url": "https://botanicalgarden.berkeley.edu/event/fireside-jazz-for-the-season-concert/",
+      "source": "uc-botanical-garden",
+      "sponsored": false,
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "id": "ev-d00a3398b9",
+      "kind": "theater",
+      "title": "Blade Runner: The Final Cut",
+      "occurrences": [
+        {
+          "start": "2026-12-20T02:30:00.000Z",
+          "end": "2026-12-20T04:30:00.000Z"
+        }
+      ],
+      "venue": "BAMPFA",
+      "city": "Berkeley",
+      "neighborhood": null,
+      "zone": "berkeley",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "adventurous",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "Ridley Scott's definitive Final Cut, drawing on Philip K. Dick's uncanny insights about the future.",
+      "url": "https://bampfa.org/event/blade-runner-final-cut",
+      "source": "bampfa",
+      "sponsored": false,
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "id": "ev-69444b7d31",
+      "kind": "theater",
+      "title": "The Shop Around the Corner",
+      "occurrences": [
+        {
+          "start": "2026-12-20T22:00:00.000Z",
+          "end": "2026-12-20T23:45:00.000Z"
+        }
+      ],
+      "venue": "BAMPFA",
+      "city": "Berkeley",
+      "neighborhood": null,
+      "zone": "berkeley",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "romantic",
+        "cozy"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "Shop employees become anonymous love-letter writers in this Lubitsch romance with James Stewart.",
+      "url": "https://bampfa.org/event/shop-around-corner",
+      "source": "bampfa",
+      "sponsored": false,
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "id": "ev-90d014520e",
+      "kind": "theater",
+      "title": "Brazil",
+      "occurrences": [
+        {
+          "start": "2026-12-21T00:30:00.000Z",
+          "end": "2026-12-21T03:00:00.000Z"
+        }
+      ],
+      "venue": "BAMPFA",
+      "city": "Berkeley",
+      "neighborhood": null,
+      "zone": "berkeley",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "adventurous"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "Terry Gilliam's wry, bleak vision of an extremely dark future, played as sharp comedy.",
+      "url": "https://bampfa.org/event/brazil",
+      "source": "bampfa",
+      "sponsored": false,
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "id": "ev-82421f2307",
+      "kind": "seasonal",
+      "title": "Solstice Bells",
+      "occurrences": [
+        {
+          "start": "2026-12-21T20:30:00.000Z",
+          "end": "2026-12-21T21:00:00.000Z"
+        }
+      ],
+      "venue": "Sather Tower Esplanade",
+      "city": "Berkeley",
+      "neighborhood": null,
+      "zone": "berkeley",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "outside",
+      "vibes": [
+        "romantic",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 9,
+      "summary": "Carillon bells ring at the exact solstice moment from Sather Tower, each dedicated to something personal.",
+      "url": "https://events.berkeley.edu/live/events/339536-solstice-bells",
+      "source": "ucb-arts",
+      "sponsored": false,
       "firstSeen": "2026-12-11"
     },
     {
@@ -164,6 +2086,75 @@
       "summary": "A free guided walk to the sites of the Free Speech Movement, starting at Sproul Hall. Signup needed.",
       "url": "https://www.berkeleypaths.org/upcoming-events/2027/1/23/berkeley-in-the-60s",
       "source": "berkeley-path-wanderers",
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "id": "ev-1ab93a8160",
+      "kind": "art-walk",
+      "title": "\"Cartoonist Conspiracy of San Francisco\" Collaborative Drawing Jam",
+      "occurrences": [
+        {
+          "start": "2027-02-09T08:00:00.000Z"
+        },
+        {
+          "start": "2027-03-09T08:00:00.000Z"
+        }
+      ],
+      "venue": null,
+      "city": null,
+      "neighborhood": null,
+      "zone": "san-francisco",
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "cozy"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "A free collaborative drawing jam run by the Cartoonist Conspiracy, held on two dates in 2027.",
+      "url": "https://sf.funcheap.com/cartoonist-conspiracy-of-san-francisco-collaborative-drawing-jam-15/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "id": "ev-05badee4b9",
+      "kind": "festival",
+      "title": "San Francisco Spring Chocolate Salon and Festival",
+      "occurrences": [
+        {
+          "start": "2027-04-04T07:00:00.000Z"
+        }
+      ],
+      "venue": null,
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "san-francisco",
+      "cost": {
+        "free": false,
+        "minPerPerson": 19.89,
+        "maxPerPerson": 19.89,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "either",
+      "vibes": [
+        "social",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "A spring festival of artisan, gourmet and premium chocolates and confections, with a chance to taste and savor.",
+      "url": "https://sf.funcheap.com/san-francisco-chocolate-salon-golden-gate-park-fall-2027/",
+      "source": "funcheap",
+      "sponsored": true,
       "firstSeen": "2026-12-11"
     }
   ]
