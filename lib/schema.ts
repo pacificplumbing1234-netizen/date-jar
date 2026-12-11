@@ -177,10 +177,15 @@ export const EventSchema = z.object({
   /** ISO with offset, America/Los_Angeles */
   occurrences: z.array(z.object({ start: z.string().min(10), end: z.string().nullish() })).min(1),
   venue: text.nullish(),
+  /** street address and town, as the event's own page gives it ("4444 Telegraph Ave, Oakland") */
+  address: text.nullish(),
   city: text.nullish(),
   neighborhood: text.nullish(),
   /** id in data/places.json, or "unknown" (location shown as approximate) */
   zone: z.string().min(1),
+  /** the venue's map point: published by the event's own page, or the catalog's own point for a venue it already has. Never geocoded on a schedule. */
+  lat: lat.nullish(),
+  lng: lng.nullish(),
   cost: CostSchema,
   rsvpRequired: z.boolean(),
   setting: SettingSchema,

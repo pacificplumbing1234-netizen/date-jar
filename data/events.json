@@ -12,9 +12,12 @@
         }
       ],
       "venue": "Root'd in the 510",
+      "address": "4444 Telegraph Ave, Oakland",
       "city": "Oakland",
       "neighborhood": null,
-      "zone": "oakland",
+      "zone": "temescal",
+      "lat": 37.8329508,
+      "lng": -122.2629628,
       "cost": {
         "free": false,
         "minPerPerson": null,
@@ -45,9 +48,12 @@
         }
       ],
       "venue": "Children's Fairyland",
+      "address": "699 Bellevue, Oakland",
       "city": "Oakland",
       "neighborhood": null,
       "zone": "lake-merritt",
+      "lat": 37.808135,
+      "lng": -122.2604933,
       "cost": {
         "free": false,
         "minPerPerson": 25,
@@ -79,6 +85,7 @@
         }
       ],
       "venue": "Norm's Barber Shop, 164 Main Street",
+      "address": "164 Main St, Pleasanton",
       "city": "Pleasanton",
       "neighborhood": null,
       "zone": "pleasanton",
@@ -112,9 +119,12 @@
         }
       ],
       "venue": "Oakland Arena",
+      "address": "7000 Coliseum Way, Oakland",
       "city": "Oakland",
       "neighborhood": null,
-      "zone": "oakland",
+      "zone": "east-oakland",
+      "lat": 37.7499858,
+      "lng": -122.2034574,
       "cost": {
         "free": false,
         "minPerPerson": null,
@@ -179,16 +189,19 @@
         }
       ],
       "venue": "BAMPFA",
+      "address": "2155 Center Street, Berkeley",
       "city": "Berkeley",
       "neighborhood": null,
       "zone": "downtown-berkeley",
+      "lat": 37.87095,
+      "lng": -122.2664,
       "cost": {
         "free": false,
         "minPerPerson": null,
         "maxPerPerson": null,
         "note": null
       },
-      "rsvpRequired": false,
+      "rsvpRequired": true,
       "setting": "inside",
       "vibes": [
         "cozy",
@@ -249,10 +262,13 @@
           "start": "2026-12-12T04:00:00.000Z"
         }
       ],
-      "venue": null,
+      "venue": "The Vine",
+      "address": "408 12th St, Oakland",
       "city": "Oakland",
       "neighborhood": null,
-      "zone": "oakland",
+      "zone": "downtown-oakland",
+      "lat": 37.8027204,
+      "lng": -122.2710124,
       "cost": {
         "free": false,
         "minPerPerson": 25,
@@ -317,9 +333,12 @@
         }
       ],
       "venue": "Lake Merritt",
+      "address": "1418 Lakeside Dr., Oakland",
       "city": "Oakland",
       "neighborhood": null,
-      "zone": "oakland",
+      "zone": "lake-merritt",
+      "lat": 37.8014134,
+      "lng": -122.2621763,
       "cost": {
         "free": true,
         "minPerPerson": null,
@@ -350,10 +369,13 @@
           "end": "2026-12-13T01:00:00.000Z"
         }
       ],
-      "venue": null,
+      "venue": "Oakland Art Murmur",
+      "address": "490 Lake Park PO Box 10112, Oakland",
       "city": "Oakland",
       "neighborhood": null,
-      "zone": "oakland",
+      "zone": "grand-lake",
+      "lat": 37.8109338,
+      "lng": -122.2471761,
       "cost": {
         "free": true,
         "minPerPerson": null,
@@ -384,10 +406,13 @@
           "end": "2026-12-12T23:00:00.000Z"
         }
       ],
-      "venue": null,
+      "venue": "Edna Brewer MS",
+      "address": "3748 13th Avenue Enter through Excelsior gate, Oakland, CA",
       "city": "Oakland",
       "neighborhood": null,
-      "zone": "oakland",
+      "zone": "dimond",
+      "lat": 37.8033737,
+      "lng": -122.2288717,
       "cost": {
         "free": true,
         "minPerPerson": 0,
@@ -419,9 +444,12 @@
         }
       ],
       "venue": "Valdez St Event Center",
+      "address": "2342 Valdez St., Oakland",
       "city": "Oakland",
       "neighborhood": null,
-      "zone": "oakland",
+      "zone": "uptown-oakland",
+      "lat": 37.8127978,
+      "lng": -122.2638109,
       "cost": {
         "free": false,
         "minPerPerson": null,
@@ -453,16 +481,19 @@
         }
       ],
       "venue": "BAMPFA",
+      "address": "2155 Center Street, Berkeley",
       "city": "Berkeley",
       "neighborhood": null,
       "zone": "downtown-berkeley",
+      "lat": 37.87095,
+      "lng": -122.2664,
       "cost": {
         "free": false,
         "minPerPerson": null,
         "maxPerPerson": null,
         "note": null
       },
-      "rsvpRequired": false,
+      "rsvpRequired": true,
       "setting": "inside",
       "vibes": [
         "cozy",
@@ -521,6 +552,7 @@
         }
       ],
       "venue": "Lake Merritt Pergola",
+      "address": "El Embarcadero & Lakeshore Ave, Oakland",
       "city": "Oakland",
       "neighborhood": null,
       "zone": "lake-merritt",
@@ -554,10 +586,13 @@
           "end": "2026-12-13T00:00:00.000Z"
         }
       ],
-      "venue": null,
+      "venue": "Laurel District",
+      "address": "4251 MacArthur Blvd, Oakland",
       "city": "Oakland",
       "neighborhood": "Laurel District",
-      "zone": "oakland",
+      "zone": "laurel",
+      "lat": 37.7876034,
+      "lng": -122.1953851,
       "cost": {
         "free": true,
         "minPerPerson": null,
@@ -589,9 +624,12 @@
         }
       ],
       "venue": "Oakland Museum of California",
+      "address": "1000 Oak St., Oakland",
       "city": "Oakland",
       "neighborhood": null,
       "zone": "oakland-chinatown",
+      "lat": 37.7981254,
+      "lng": -122.2645611,
       "cost": {
         "free": false,
         "minPerPerson": null,
@@ -623,6 +661,7 @@
         }
       ],
       "venue": "FM Gallery",
+      "address": "483 25th Street, Oakland",
       "city": "Oakland",
       "neighborhood": null,
       "zone": "oakland",
@@ -632,7 +671,7 @@
         "maxPerPerson": 0,
         "note": null
       },
-      "rsvpRequired": false,
+      "rsvpRequired": true,
       "setting": "inside",
       "vibes": [
         "social",
@@ -656,7 +695,8 @@
           "end": "2026-12-12T23:00:00.000Z"
         }
       ],
-      "venue": null,
+      "venue": "Mission Dolores Park",
+      "address": "Dolores St., and 19th St., San Francisco",
       "city": "San Francisco",
       "neighborhood": null,
       "zone": "san-francisco",
@@ -664,9 +704,9 @@
         "free": true,
         "minPerPerson": 0,
         "maxPerPerson": 0,
-        "note": null
+        "note": "Free with registration"
       },
-      "rsvpRequired": false,
+      "rsvpRequired": true,
       "setting": "outside",
       "vibes": [
         "social",
@@ -725,9 +765,12 @@
         }
       ],
       "venue": "GearBox Gallery",
+      "address": "770 West Grand Avenue, Oakland",
       "city": "Oakland",
       "neighborhood": null,
       "zone": "oakland",
+      "lat": 37.804829,
+      "lng": -122.272476,
       "cost": {
         "free": false,
         "minPerPerson": null,
@@ -759,9 +802,12 @@
         }
       ],
       "venue": "GearBox Gallery",
+      "address": "770 West Grand Avenue, Oakland",
       "city": "Oakland",
       "neighborhood": null,
       "zone": "oakland",
+      "lat": 37.804829,
+      "lng": -122.272476,
       "cost": {
         "free": false,
         "minPerPerson": null,
@@ -792,16 +838,19 @@
         }
       ],
       "venue": "BAMPFA",
+      "address": "2155 Center Street, Berkeley",
       "city": "Berkeley",
       "neighborhood": null,
       "zone": "downtown-berkeley",
+      "lat": 37.87095,
+      "lng": -122.2664,
       "cost": {
         "free": false,
         "minPerPerson": null,
         "maxPerPerson": null,
         "note": null
       },
-      "rsvpRequired": false,
+      "rsvpRequired": true,
       "setting": "inside",
       "vibes": [
         "chill",
@@ -826,16 +875,19 @@
         }
       ],
       "venue": "Mercury Twenty Gallery",
+      "address": "475 25th Street, Oakland",
       "city": "Oakland",
       "neighborhood": null,
       "zone": "oakland",
+      "lat": 37.804829,
+      "lng": -122.272476,
       "cost": {
         "free": true,
         "minPerPerson": 0,
         "maxPerPerson": 0,
         "note": null
       },
-      "rsvpRequired": false,
+      "rsvpRequired": true,
       "setting": "inside",
       "vibes": [
         "social"
@@ -859,16 +911,19 @@
         }
       ],
       "venue": "Manna Gallery",
+      "address": "473 25th St., Oakland",
       "city": "Oakland",
       "neighborhood": "Uptown",
-      "zone": "oakland",
+      "zone": "uptown-oakland",
+      "lat": 37.8144,
+      "lng": -122.2672,
       "cost": {
         "free": true,
         "minPerPerson": null,
         "maxPerPerson": null,
         "note": null
       },
-      "rsvpRequired": false,
+      "rsvpRequired": true,
       "setting": "outside",
       "vibes": [
         "social",
@@ -892,10 +947,13 @@
           "end": "2026-12-13T04:00:00.000Z"
         }
       ],
-      "venue": null,
+      "venue": "Creative Growth Art Center",
+      "address": "355 24th St, Oakland",
       "city": "Oakland",
       "neighborhood": null,
-      "zone": "oakland",
+      "zone": "uptown-oakland",
+      "lat": 37.8129586,
+      "lng": -122.2641924,
       "cost": {
         "free": true,
         "minPerPerson": 0,
@@ -926,10 +984,13 @@
           "end": "2026-12-13T03:00:00.000Z"
         }
       ],
-      "venue": null,
+      "venue": "Piedmont Piano Company",
+      "address": "1728 San Pablo Ave, Oakland",
       "city": "Oakland",
       "neighborhood": null,
-      "zone": "oakland",
+      "zone": "uptown-oakland",
+      "lat": 37.8076924,
+      "lng": -122.2720349,
       "cost": {
         "free": false,
         "minPerPerson": 30,
@@ -961,16 +1022,19 @@
         }
       ],
       "venue": "BAMPFA",
+      "address": "2155 Center Street, Berkeley",
       "city": "Berkeley",
       "neighborhood": null,
       "zone": "downtown-berkeley",
+      "lat": 37.87095,
+      "lng": -122.2664,
       "cost": {
         "free": false,
         "minPerPerson": null,
         "maxPerPerson": null,
         "note": null
       },
-      "rsvpRequired": false,
+      "rsvpRequired": true,
       "setting": "inside",
       "vibes": [
         "cozy",
@@ -994,9 +1058,12 @@
         }
       ],
       "venue": "Beebe Memorial Cathedral",
+      "address": "3900 Telegraph Avenue, Oakland",
       "city": "Oakland",
       "neighborhood": null,
-      "zone": "oakland",
+      "zone": "temescal",
+      "lat": 37.8280953,
+      "lng": -122.2645025,
       "cost": {
         "free": false,
         "minPerPerson": null,
@@ -1028,6 +1095,7 @@
         }
       ],
       "venue": "Oakland Asian Cultural Center",
+      "address": "388 9th St. #290, Oakland",
       "city": "Oakland",
       "neighborhood": null,
       "zone": "oakland-chinatown",
@@ -1037,7 +1105,7 @@
         "maxPerPerson": null,
         "note": null
       },
-      "rsvpRequired": false,
+      "rsvpRequired": true,
       "setting": "inside",
       "vibes": [
         "cozy",
@@ -1060,10 +1128,13 @@
           "start": "2026-12-13T03:00:00.000Z"
         }
       ],
-      "venue": null,
+      "venue": "Quinn's Lighthouse",
+      "address": "1951 Embarcadero, Oakland",
       "city": "Oakland",
       "neighborhood": null,
-      "zone": "oakland",
+      "zone": "alameda",
+      "lat": 37.7813531,
+      "lng": -122.2437818,
       "cost": {
         "free": false,
         "minPerPerson": 25,
@@ -1094,10 +1165,13 @@
           "end": "2026-12-13T05:00:00.000Z"
         }
       ],
-      "venue": null,
+      "venue": "All Out Comedy Theater",
+      "address": "2550 Telegraph Ave., Oakland",
       "city": "Oakland",
       "neighborhood": null,
-      "zone": "oakland",
+      "zone": "uptown-oakland",
+      "lat": 37.8152215,
+      "lng": -122.2679707,
       "cost": {
         "free": false,
         "minPerPerson": 12,
@@ -1162,10 +1236,13 @@
           "end": "2026-12-13T05:30:00.000Z"
         }
       ],
-      "venue": null,
+      "venue": "St. Paul's Episcopal Chuirch",
+      "address": "114 Montecito Avenue, Oakland",
       "city": "Oakland",
       "neighborhood": null,
-      "zone": "oakland",
+      "zone": "lake-merritt",
+      "lat": 37.8110746,
+      "lng": -122.2601823,
       "cost": {
         "free": false,
         "minPerPerson": 25,
@@ -1196,10 +1273,13 @@
           "end": "2026-12-13T05:30:00.000Z"
         }
       ],
-      "venue": null,
+      "venue": "All Out Comedy Theater",
+      "address": "2550 Telegraph Avenue, Oakland",
       "city": "Oakland",
       "neighborhood": null,
-      "zone": "oakland",
+      "zone": "uptown-oakland",
+      "lat": 37.8152215,
+      "lng": -122.2679707,
       "cost": {
         "free": false,
         "minPerPerson": null,
@@ -1231,9 +1311,12 @@
         }
       ],
       "venue": null,
+      "address": "4920 Telegraph Avenue Suite B, Oakland",
       "city": "Oakland",
       "neighborhood": null,
-      "zone": "oakland",
+      "zone": "temescal",
+      "lat": 37.8361963,
+      "lng": -122.2622427,
       "cost": {
         "free": false,
         "minPerPerson": 12,
@@ -1265,9 +1348,12 @@
         }
       ],
       "venue": "Berkeley Rose Garden",
+      "address": "1201 Euclid Ave, Berkeley",
       "city": "Berkeley",
       "neighborhood": null,
-      "zone": "north-berkeley",
+      "zone": "uc-berkeley",
+      "lat": 37.88594,
+      "lng": -122.26287,
       "cost": {
         "free": true,
         "minPerPerson": null,
@@ -1297,16 +1383,19 @@
         }
       ],
       "venue": "BAMPFA",
+      "address": "2155 Center Street, Berkeley",
       "city": "Berkeley",
       "neighborhood": null,
       "zone": "downtown-berkeley",
+      "lat": 37.87095,
+      "lng": -122.2664,
       "cost": {
         "free": false,
         "minPerPerson": null,
         "maxPerPerson": null,
         "note": null
       },
-      "rsvpRequired": false,
+      "rsvpRequired": true,
       "setting": "inside",
       "vibes": [
         "cozy",
@@ -1331,16 +1420,19 @@
         }
       ],
       "venue": "BAMPFA",
+      "address": "2155 Center Street, Berkeley",
       "city": "Berkeley",
       "neighborhood": null,
       "zone": "downtown-berkeley",
+      "lat": 37.87095,
+      "lng": -122.2664,
       "cost": {
         "free": false,
         "minPerPerson": null,
         "maxPerPerson": null,
         "note": null
       },
-      "rsvpRequired": false,
+      "rsvpRequired": true,
       "setting": "inside",
       "vibes": [
         "romantic",
@@ -1365,6 +1457,7 @@
         }
       ],
       "venue": "Oakland Asian Cultural Center",
+      "address": "388 9th St. #290, Oakland",
       "city": "Oakland",
       "neighborhood": null,
       "zone": "oakland-chinatown",
@@ -1374,7 +1467,7 @@
         "maxPerPerson": null,
         "note": null
       },
-      "rsvpRequired": false,
+      "rsvpRequired": true,
       "setting": "inside",
       "vibes": [
         "cozy",
@@ -1399,16 +1492,19 @@
         }
       ],
       "venue": "BAMPFA",
+      "address": "2155 Center Street, Berkeley",
       "city": "Berkeley",
       "neighborhood": null,
       "zone": "downtown-berkeley",
+      "lat": 37.87095,
+      "lng": -122.2664,
       "cost": {
         "free": false,
         "minPerPerson": null,
         "maxPerPerson": null,
         "note": null
       },
-      "rsvpRequired": false,
+      "rsvpRequired": true,
       "setting": "inside",
       "vibes": [
         "romantic",
@@ -1469,6 +1565,8 @@
       "city": "Oakland",
       "neighborhood": null,
       "zone": "montclair",
+      "lat": 37.81846,
+      "lng": -122.18069,
       "cost": {
         "free": false,
         "minPerPerson": null,
@@ -1508,6 +1606,7 @@
         }
       ],
       "venue": "Point San Pablo Yacht Club",
+      "address": "700 W. Cutting Blvd, Richmond",
       "city": "Richmond",
       "neighborhood": null,
       "zone": "richmond",
@@ -1542,16 +1641,19 @@
         }
       ],
       "venue": "Ruth Bancroft Garden",
+      "address": "1552 Bancroft Road, Walnut Creek",
       "city": "Walnut Creek",
       "neighborhood": null,
       "zone": "walnut-creek",
+      "lat": 37.923495,
+      "lng": -122.036327,
       "cost": {
         "free": false,
         "minPerPerson": 45,
         "maxPerPerson": 55,
         "note": null
       },
-      "rsvpRequired": false,
+      "rsvpRequired": true,
       "setting": "outside",
       "vibes": [
         "romantic",
@@ -1584,6 +1686,7 @@
         }
       ],
       "venue": "El Cerrito Del Norte BART",
+      "address": "6400 Cutting Boulevard, El Cerrito",
       "city": "El Cerrito",
       "neighborhood": null,
       "zone": "el-cerrito",
@@ -1618,16 +1721,19 @@
         }
       ],
       "venue": "The Ruth Bancroft Garden",
+      "address": "1552 Bancroft Road, Walnut Creek",
       "city": "Walnut Creek",
       "neighborhood": null,
       "zone": "walnut-creek",
+      "lat": 37.923495,
+      "lng": -122.036327,
       "cost": {
         "free": false,
         "minPerPerson": 70,
         "maxPerPerson": 85,
-        "note": null
+        "note": "Few tickets were left when last checked."
       },
-      "rsvpRequired": false,
+      "rsvpRequired": true,
       "setting": "outside",
       "vibes": [
         "chill",
@@ -1651,16 +1757,19 @@
         }
       ],
       "venue": "BAMPFA",
+      "address": "2155 Center Street, Berkeley",
       "city": "Berkeley",
       "neighborhood": null,
       "zone": "downtown-berkeley",
+      "lat": 37.87095,
+      "lng": -122.2664,
       "cost": {
         "free": false,
         "minPerPerson": null,
         "maxPerPerson": null,
         "note": null
       },
-      "rsvpRequired": false,
+      "rsvpRequired": true,
       "setting": "inside",
       "vibes": [
         "chill",
@@ -1685,6 +1794,7 @@
         }
       ],
       "venue": "Hayward City Hall Plaza",
+      "address": "777 B St., Hayward",
       "city": "Hayward",
       "neighborhood": null,
       "zone": "hayward",
@@ -1719,16 +1829,19 @@
         }
       ],
       "venue": "BAMPFA",
+      "address": "2155 Center Street, Berkeley",
       "city": "Berkeley",
       "neighborhood": null,
       "zone": "downtown-berkeley",
+      "lat": 37.87095,
+      "lng": -122.2664,
       "cost": {
         "free": false,
         "minPerPerson": null,
         "maxPerPerson": null,
         "note": null
       },
-      "rsvpRequired": false,
+      "rsvpRequired": true,
       "setting": "inside",
       "vibes": [
         "cozy",
@@ -1795,6 +1908,7 @@
         }
       ],
       "venue": "SS Red Oak Victory",
+      "address": "1337 Canal Boulevard, Point Richmond",
       "city": "Richmond",
       "neighborhood": "Point Richmond",
       "zone": "point-richmond",
@@ -1832,6 +1946,8 @@
       "city": "Oakland",
       "neighborhood": null,
       "zone": "montclair",
+      "lat": 37.81846,
+      "lng": -122.18069,
       "cost": {
         "free": false,
         "minPerPerson": null,
@@ -1863,16 +1979,19 @@
         }
       ],
       "venue": "BAMPFA",
+      "address": "2155 Center Street, Berkeley",
       "city": "Berkeley",
       "neighborhood": null,
       "zone": "downtown-berkeley",
+      "lat": 37.87095,
+      "lng": -122.2664,
       "cost": {
         "free": false,
         "minPerPerson": null,
         "maxPerPerson": null,
         "note": null
       },
-      "rsvpRequired": false,
+      "rsvpRequired": true,
       "setting": "inside",
       "vibes": [
         "adventurous",
@@ -1931,6 +2050,7 @@
         }
       ],
       "venue": "Civic Center Plaza",
+      "address": "Civic Center Plaza, Richmond",
       "city": "Richmond",
       "neighborhood": null,
       "zone": "richmond",
@@ -1965,9 +2085,12 @@
         }
       ],
       "venue": "UC Botanical Garden",
+      "address": "200 Centennial Dr, Berkeley",
       "city": "Berkeley",
       "neighborhood": null,
-      "zone": "berkeley",
+      "zone": "uc-berkeley",
+      "lat": 37.87567,
+      "lng": -122.23924,
       "cost": {
         "free": false,
         "minPerPerson": 5,
@@ -1999,9 +2122,12 @@
         }
       ],
       "venue": "Ruth Bancroft Garden",
+      "address": "1552 Bancroft Road, Walnut Creek",
       "city": "Walnut Creek",
       "neighborhood": null,
       "zone": "walnut-creek",
+      "lat": 37.923495,
+      "lng": -122.036327,
       "cost": {
         "free": false,
         "minPerPerson": null,
@@ -2033,16 +2159,19 @@
         }
       ],
       "venue": "BAMPFA",
+      "address": "2155 Center Street, Berkeley",
       "city": "Berkeley",
       "neighborhood": null,
       "zone": "downtown-berkeley",
+      "lat": 37.87095,
+      "lng": -122.2664,
       "cost": {
         "free": false,
         "minPerPerson": null,
         "maxPerPerson": null,
         "note": null
       },
-      "rsvpRequired": false,
+      "rsvpRequired": true,
       "setting": "inside",
       "vibes": [
         "romantic",
@@ -2067,9 +2196,12 @@
         }
       ],
       "venue": "Point Pinole Regional Shoreline",
+      "address": "5551 Giant Hwy, Richmond",
       "city": "Richmond",
       "neighborhood": null,
       "zone": "richmond",
+      "lat": 37.99575,
+      "lng": -122.35904,
       "cost": {
         "free": false,
         "minPerPerson": null,
@@ -2172,16 +2304,19 @@
         }
       ],
       "venue": "BAMPFA",
+      "address": "2155 Center Street, Berkeley",
       "city": "Berkeley",
       "neighborhood": null,
       "zone": "downtown-berkeley",
+      "lat": 37.87095,
+      "lng": -122.2664,
       "cost": {
         "free": false,
         "minPerPerson": null,
         "maxPerPerson": null,
         "note": null
       },
-      "rsvpRequired": false,
+      "rsvpRequired": true,
       "setting": "inside",
       "vibes": [
         "adventurous",
@@ -2240,16 +2375,19 @@
         }
       ],
       "venue": "BAMPFA",
+      "address": "2155 Center Street, Berkeley",
       "city": "Berkeley",
       "neighborhood": null,
       "zone": "downtown-berkeley",
+      "lat": 37.87095,
+      "lng": -122.2664,
       "cost": {
         "free": false,
         "minPerPerson": null,
         "maxPerPerson": null,
         "note": null
       },
-      "rsvpRequired": false,
+      "rsvpRequired": true,
       "setting": "inside",
       "vibes": [
         "adventurous",
@@ -2274,16 +2412,19 @@
         }
       ],
       "venue": "BAMPFA",
+      "address": "2155 Center Street, Berkeley",
       "city": "Berkeley",
       "neighborhood": null,
       "zone": "downtown-berkeley",
+      "lat": 37.87095,
+      "lng": -122.2664,
       "cost": {
         "free": false,
         "minPerPerson": null,
         "maxPerPerson": null,
         "note": null
       },
-      "rsvpRequired": false,
+      "rsvpRequired": true,
       "setting": "inside",
       "vibes": [
         "romantic",
@@ -2308,16 +2449,19 @@
         }
       ],
       "venue": "BAMPFA",
+      "address": "2155 Center Street, Berkeley",
       "city": "Berkeley",
       "neighborhood": null,
       "zone": "downtown-berkeley",
+      "lat": 37.87095,
+      "lng": -122.2664,
       "cost": {
         "free": false,
         "minPerPerson": null,
         "maxPerPerson": null,
         "note": null
       },
-      "rsvpRequired": false,
+      "rsvpRequired": true,
       "setting": "inside",
       "vibes": [
         "social",
@@ -2409,9 +2553,12 @@
         }
       ],
       "venue": "Ruth Bancroft Garden",
+      "address": "1552 Bancroft Road, Walnut Creek",
       "city": "Walnut Creek",
       "neighborhood": null,
       "zone": "walnut-creek",
+      "lat": 37.923495,
+      "lng": -122.036327,
       "cost": {
         "free": false,
         "minPerPerson": null,
@@ -2511,7 +2658,8 @@
           "start": "2027-03-09T08:00:00.000Z"
         }
       ],
-      "venue": null,
+      "venue": "Finjan Qahwa",
+      "address": "3188 Mission St, San Francisco",
       "city": null,
       "neighborhood": null,
       "zone": "san-francisco",
@@ -2519,7 +2667,7 @@
         "free": true,
         "minPerPerson": 0,
         "maxPerPerson": 0,
-        "note": null
+        "note": "Buy coffee or food from the shop"
       },
       "rsvpRequired": false,
       "setting": "inside",
@@ -2545,7 +2693,8 @@
           "end": "2027-04-05T00:00:00.000Z"
         }
       ],
-      "venue": null,
+      "venue": "San Francisco County Fair Building",
+      "address": "9th and Lincoln Street, San Francisco",
       "city": "San Francisco",
       "neighborhood": null,
       "zone": "san-francisco",

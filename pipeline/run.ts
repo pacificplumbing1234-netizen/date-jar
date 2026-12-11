@@ -13,7 +13,8 @@
  *   -> read each new event's own page for a time or price the feed left out
  *   -> write data/events.json, data/seen.json, data/report/YYYY-MM-DD.json
  */
-import { describe as describePages, enrichEvents, loadPages, PAGES_FILE } from "./enrich";
+import { loadCatalog } from "../lib/catalog";
+import { describe as describePages, enrichEvents, knownPlaces, loadPages, PAGES_FILE } from "./enrich";
 import { createHash } from "node:crypto";
 import fs from "node:fs";
 import os from "node:os";
@@ -326,13 +327,13 @@ async function main() {
     .map((e) => ({ ...e, occurrences: e.occurrences.filter((o) => (o.end ?? o.start) >= (o.end ? nowIso : todayStart)) }))
     .filter((e) => e.occurrences.length > 0)
     .sort((a, b) => a.occurrences[0].start.localeCompare(b.occurrences[0].start));
-  // 8. Times and prices the feeds left out, from each event's own page (pipeline/enrich.ts).
-  // One read per event, robots.txt first. If this step fails, the events still go out as they are.
+  // 8. What the feeds left out, from each event's own page (pipeline/enrich.ts): time, price, venue and
+  // address, and whether it is still on. robots.txt first. If this step fails, the events still go out as they are.
   let listed = events;
   let pageLog = loadPages();
   if (!DRY) {
     try {
-      const got = await enrichEvents(events, pageLog, now, log);
+      const got = await enrichEvents(events, pageLog, now, log, { places, known: knownPlaces(loadCatalog().spots, venues) });
       listed = got.events;
       pageLog = got.pages;
       Object.assign(report, { pages: got.counts });

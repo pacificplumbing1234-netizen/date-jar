@@ -454,6 +454,7 @@ export function buildCandidates(catalog: Catalog, windows: DayWindow[], env: Env
             label: placeLabel(spot.city, spot.neighborhood),
             city: spot.city,
             point: { lat: spot.lat, lng: spot.lng },
+            address: spot.address ? [spot.address, spot.city].filter(Boolean).join(", ") : null,
             approximate: false,
             region: drive.to,
           },
@@ -564,6 +565,7 @@ export function buildCandidates(catalog: Catalog, windows: DayWindow[], env: Env
           label: placeLabel(rule.city, rule.neighborhood),
           city: rule.city,
           point: { lat: rule.lat, lng: rule.lng },
+          address: rule.address ? [rule.address, rule.city].filter(Boolean).join(", ") : null,
           approximate: false,
           region: drive.to,
         },
@@ -626,6 +628,7 @@ export function buildCandidates(catalog: Catalog, windows: DayWindow[], env: Env
           label: placeLabel(rule.city, rule.neighborhood),
           city: rule.city,
           point: { lat: rule.lat, lng: rule.lng },
+          address: rule.address ? [rule.address, rule.city].filter(Boolean).join(", ") : null,
           approximate: false,
           region: drive.to,
         },
@@ -680,8 +683,11 @@ export function buildCandidates(catalog: Catalog, windows: DayWindow[], env: Env
         if (!s || s.ymd !== w.ymd) continue;
         const e = occ.end ? isoToPacific(occ.end) : null;
         const zone = places.get(ev.zone);
-        if (zone && !allowed(zone)) continue;
-        const drive = zone ? estimateDrive(start, zone) : null;
+        // The event's own page sometimes publishes the venue's map point. Then it is placed exactly, like a spot.
+        const exact = typeof ev.lat === "number" && typeof ev.lng === "number" ? { lat: ev.lat, lng: ev.lng } : null;
+        const spot = exact ?? zone ?? null;
+        if (spot && !allowed(spot)) continue;
+        const drive = spot ? estimateDrive(start, spot) : null;
         const minutes = ev.minutes ?? kind.typicalMinutes;
         // A listing with only a date arrives as midnight: treat the time as unknown.
         const startMin = s.minutes === 0 && !occ.end ? null : s.minutes;
@@ -703,12 +709,14 @@ export function buildCandidates(catalog: Catalog, windows: DayWindow[], env: Env
                 : placeLabel(ev.city, ev.venue)
               : placeLabel(ev.city ?? zone?.name, ev.neighborhood),
             city: ev.city ?? null,
-            point: zone ? { lat: zone.lat, lng: zone.lng } : null,
-            approximate: true,
-            near: Boolean(zone) && !WIDE_ZONES.has(ev.zone),
+            point: spot ? { lat: spot.lat, lng: spot.lng } : null,
+            address: ev.address ?? null,
+            approximate: !exact,
+            near: !exact && Boolean(zone) && !WIDE_ZONES.has(ev.zone),
             region: drive?.to ?? null,
           },
-          mapsQuery: ev.venue ? [ev.venue, ev.city, "CA"].filter(Boolean).join(", ") : null,
+          // A street address makes the map link land on the door. Without one, the venue and its town are searched.
+          mapsQuery: ev.address ? [ev.venue, ev.address, "CA"].filter(Boolean).join(", ") : ev.venue ? [ev.venue, ev.city, "CA"].filter(Boolean).join(", ") : null,
           date: w.ymd,
           startMin,
           endMin: occ.end ? fit.endMin : null,

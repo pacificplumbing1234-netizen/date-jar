@@ -127,6 +127,8 @@ export interface Candidate {
     city: string | null;
     point: Point | null;
     approximate: boolean;
+    /** street address and town, when it is known: shown in the details, never on the card */
+    address?: string | null;
     /**
      * Approximate, but only to within a neighborhood (a feed event placed in "Downtown Berkeley",
      * not just "Oakland"): close enough to offer something nearby, as long as the distance is said with "about".

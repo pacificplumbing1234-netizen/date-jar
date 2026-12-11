@@ -146,6 +146,19 @@ He allowed one exception to "feeds only": read each event's own page, once, for 
 
 First run: 63 pages read, 19 events gained a time (2 still have none) and 15 gained a price (43 still have none). The 43 are pages that do not state a price at all (BAMPFA films, campus recitals, bike rides, markets), so those cards still say "check the listing". No model is involved, so the step costs nothing.
 
+### Everything the page states (later the same day)
+
+Blake asked for as few gaps as possible, so the same read now also takes:
+
+- **Where it is.** The venue name, the street address, and a map point when the page publishes a precise one (Visit Oakland does for every listing). A point rounded to a whole number, or outside the Bay Area, is treated as a mistake on the page.
+- **Whether it is still on.** A page that says cancelled, postponed, online only or sold out takes the event off the list.
+- **Tickets.** If tickets are being sold or a sign-up is asked for, the card says to get them ahead. "Few tickets left" and the catch on a free event ("Free with registration") are kept in the page's words.
+- **A second look** in the two days before an event, which is when a cancellation or a sell-out shows up.
+
+An event whose venue is already in the catalog (a film at BAMPFA, a class at a garden) is placed at that venue's own point without reading anything.
+
+Result on 75 events: 74 have a venue, 54 a street address, and 43 an exact map point (from 0). Still open: 43 events whose pages state no price, and campus events whose pages cannot be read without running their scripts.
+
 ## 10. What Blake has to do
 
 Done on 2026-12-11: the key is set as the repository secret `ANTHROPIC_API_KEY`. Nothing else is needed for the daily run.

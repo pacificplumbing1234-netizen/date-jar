@@ -9,6 +9,10 @@
 // 2. A plainly labelled line in the page's own words: "Time: 8:00 PM",
 //    "Price: $25".
 //
+// From the structured data also comes where it is (venue, street address, and
+// a map point when the page publishes one), whether tickets are being sold,
+// and whether it is still on: cancelled, postponed, moved online or sold out.
+//
 // Anything not stated one of those two ways stays unknown, and the card keeps
 // saying "check the listing". Nothing here guesses. Pure: no network, so it
 // can be tested against saved page shapes.
@@ -28,11 +32,19 @@ export interface PageFacts {
   anyDay: Span | null;
   /** per person, in dollars. `free` only when every price the page gives is zero, or it says so outright. */
   price: { free: boolean; min: number; max: number } | null;
-  /** the page's own words where it gives no number ("Make a purchase inside the store.") */
+  /** the page's own words where it gives no number ("Make a purchase inside the store."), or the catch on a free one ("Free with registration") */
   priceNote: string | null;
+  /** where it is, as the page's structured data gives it. A map point only when the page publishes a precise one. */
+  place: { venue: string | null; address: string | null; city: string | null; lat: number | null; lng: number | null } | null;
+  /** "on" unless the page says otherwise */
+  status: "on" | "cancelled" | "postponed" | "online" | "sold-out";
+  /** tickets are being sold or a sign-up is asked for: worth doing ahead */
+  ticketed: boolean;
+  /** the page says few tickets are left */
+  limited: boolean;
 }
 
-const EMPTY: PageFacts = { times: {}, anyDay: null, price: null, priceNote: null };
+const EMPTY: PageFacts = { times: {}, anyDay: null, price: null, priceNote: null, place: null, status: "on", ticketed: false, limited: false };
 
 // Dashes are written as character codes on purpose: this repo keeps the characters themselves out of its files.
 const DASHES = [0x2010, 0x2011, 0x2012, 0x2013, 0x2014, 0x2015].map((c) => String.fromCharCode(c)).join("");
@@ -127,9 +139,54 @@ function offerPrices(offers: unknown): number[] {
   return out;
 }
 
-// ---- the page's own words --------------------------------------------------------------
-
 const ENTITIES: Record<string, string> = { amp: "&", nbsp: " ", quot: '"', apos: "'", lt: "<", gt: ">", "#36": "$", "#036": "$", "#39": "'", "#8217": "'", "#8211": "-", "#8212": "-" };
+const decode = (text: string) => text.replace(/&(#?\w+);/g, (whole, name: string) => ENTITIES[name.toLowerCase()] ?? whole);
+
+/** The Bay Area and a bit around it. A point outside is a mistake on the page, not a venue. */
+const inRange = (lat: number, lng: number) => lat > 36.8 && lat < 38.7 && lng > -123.3 && lng < -121.3;
+const num = (v: unknown) => (typeof v === "number" ? v : typeof v === "string" && /^-?\d+(\.\d+)?$/.test(v.trim()) ? Number(v) : NaN);
+/** A short piece of text from structured data, with any HTML entities a careless page left in it turned back into characters. */
+function words(v: unknown, max = 120): string | null {
+  if (typeof v !== "string") return null;
+  const t = decode(v).replace(/\s+/g, " ").trim();
+  return t.length > 1 && t.length <= max ? t : null;
+}
+
+/** A schema.org location: a venue name, a street address, and a map point when it is a precise one. */
+function placeOf(location: unknown): PageFacts["place"] {
+  const loc = [location].flat().find((l) => l && typeof l === "object") as Record<string, unknown> | undefined;
+  if (!loc || [loc["@type"]].flat().includes("VirtualLocation")) return null;
+  const a = loc.address;
+  let address: string | null = null;
+  let city: string | null = null;
+  // "1951 Embarcadero, Oakland, CA 94606, USA" reads better, and maps the same, as "1951 Embarcadero, Oakland".
+  const trim = (v: string) =>
+    v
+      .replace(/\s+/g, " ")
+      .trim()
+      .replace(/,?\s*(USA?|United States)\.?$/i, "")
+      .replace(/,?\s*(CA|California)\.?(,?\s*\d{5}(-\d{4})?)?$/i, "");
+  if (typeof a === "string") address = words(trim(a));
+  else if (a && typeof a === "object") {
+    const pa = a as Record<string, unknown>;
+    city = words(pa.addressLocality, 60);
+    const street = words(typeof pa.streetAddress === "string" ? trim(pa.streetAddress) : null);
+    // Some pages put the town in the street line already: it is said once.
+    address = street ? (city && !street.toLowerCase().includes(city.toLowerCase()) ? `${street}, ${city}` : street) : null;
+  }
+  const geo = (loc.geo && typeof loc.geo === "object" ? loc.geo : loc) as Record<string, unknown>;
+  const lat = num(geo.latitude);
+  const lng = num(geo.longitude);
+  // A whole number is a rounding mistake, not a location (one site publishes "37").
+  const precise = Number.isFinite(lat) && Number.isFinite(lng) && inRange(lat, lng) && !Number.isInteger(lat) && !Number.isInteger(lng);
+  const venue = words(loc.name);
+  if (!venue && !address && !precise) return null;
+  return { venue, address, city, lat: precise ? lat : null, lng: precise ? lng : null };
+}
+
+const tail = (v: unknown) => (typeof v === "string" ? v.split(/[/#]/).pop()! : "");
+
+// ---- the page's own words --------------------------------------------------------------
 
 /** What a person would read on the page, on one line. */
 export function visibleText(html: string): string {
@@ -176,6 +233,19 @@ export function factsFromHtml(html: string): PageFacts {
     }
     prices.push(...offerPrices(node.offers));
     if (node.isAccessibleForFree === true || node.isAccessibleForFree === "true") saysFree = true;
+    facts.place ??= placeOf(node.location);
+
+    // Is it still on, and are tickets being sold?
+    const status = tail(node.eventStatus);
+    if (/Cancel/i.test(status)) facts.status = "cancelled";
+    else if (/Postponed|Rescheduled/i.test(status) && facts.status === "on") facts.status = "postponed";
+    else if ((/MovedOnline/i.test(status) || /^Online/i.test(tail(node.eventAttendanceMode))) && facts.status === "on") facts.status = "online";
+    const stock = [node.offers].flat().map((o) => (o && typeof o === "object" ? tail((o as Record<string, unknown>).availability) : "")).filter(Boolean);
+    if (stock.length > 0) {
+      if (stock.every((x) => /SoldOut|Discontinued/i.test(x)) && facts.status === "on") facts.status = "sold-out";
+      if (stock.some((x) => /InStock|Limited|PreOrder|PreSale|OnlineOnly/i.test(x))) facts.ticketed = true;
+      if (stock.some((x) => /Limited/i.test(x))) facts.limited = true;
+    }
   }
   if (prices.length > 0) facts.price = { free: Math.max(...prices) === 0, min: Math.min(...prices), max: Math.max(...prices) };
   else if (saysFree) facts.price = { free: true, min: 0, max: 0 };
@@ -184,15 +254,28 @@ export function factsFromHtml(html: string): PageFacts {
   const text = visibleText(html);
   const timeWords = after(text, /\b(?:Start time|Time)\s*:\s*/g).find((w) => CLOCK_RE.test(w.slice(0, 12)));
   if (timeWords) facts.anyDay = parseTimeText(timeWords);
+  // The event's own details sit together ("Date: ... Time: ... Cost: ..."). A price label far from them belongs
+  // to something else on the page (a sidebar of other events), so only the details block is read. A page with
+  // no such block gets its first price label and no other.
+  const anchor = text.search(/\b(?:Date|Time|Dates)\s*:\s/);
+  const block = anchor >= 0 ? text.slice(Math.max(0, anchor - 200), anchor + 520) : text;
+  const priceWords = after(block, /\b(?:Price|Admission|Cost|Tickets?)\s*:\s*/g).slice(0, anchor >= 0 ? 4 : 1);
+  // "FREE* *Free with registration": the catch on a free event, in the page's words. Only where the line ends
+  // there (the next label follows it), so a venue name running on after it is never taken for part of it.
+  const catchLine = after(text, /\bCost\s*:\s*/g)
+    .slice(0, 3)
+    .map((w) => /^free\*\s*\*\s*([A-Za-z][^*|:]{6,70})$/i.exec(w))
+    .find(Boolean);
+  const signUp = /\b(registration|register|rsvp|reserve|reservation)\b/i;
+  if (priceWords.some((w) => signUp.test(w.slice(0, 90))) || (catchLine && signUp.test(catchLine[1]))) facts.ticketed = true;
   if (!facts.price) {
     // A page can label it more than once ("Price: 21+ event" then "Tickets: $28 each"): the first that gives a number wins.
-    const priceWords = after(text, /\b(?:Price|Admission|Cost|Tickets?)\s*:\s*/g);
     for (const words of priceWords) {
       facts.price = parsePriceText(words);
       if (facts.price) break;
     }
     // No number anywhere, but a short sentence about paying: keep the page's words.
-    if (!facts.price) {
+    if (!facts.price && !facts.priceNote) {
       for (const words of priceWords) {
         const sentence = /^[A-Z][^.!?]{8,78}[.!]/.exec(words);
         if (sentence && ABOUT_PAYING.test(sentence[0])) {
@@ -202,5 +285,6 @@ export function factsFromHtml(html: string): PageFacts {
       }
     }
   }
+  if (catchLine && facts.price?.free) facts.priceNote = catchLine[1].trim().replace(/^./, (c) => c.toUpperCase());
   return facts;
 }

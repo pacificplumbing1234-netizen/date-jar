@@ -113,6 +113,12 @@ export function DetailSheet({
             <span>{hoursLine}</span>
           </p>
         )}
+        {c.place?.address && (
+          <p className="fact">
+            <MapPin aria-hidden="true" />
+            <span>{c.place.address}</span>
+          </p>
+        )}
         {c.flags.bart && c.place && (
           <p className="fact">
             <TrainFront aria-hidden="true" />
