@@ -13,7 +13,8 @@ Live: https://date-jar-chi.vercel.app (Vercel, Git integration on `main`). Repo:
 - `npm run validate` : every data file against its schema, plus house rules. CI runs it on every push.
 - `npm run geocode` : fill missing coordinates from OpenStreetMap (one request a second, cached in `data/geocache.json`). Run after adding spots or rules.
 - `npm run collect` : fetch the event feeds into `data/inbox/` (no model calls)
-- `npm run pipeline` : turn the inbox into `data/events.json` (needs `ANTHROPIC_API_KEY`; without it, listings wait in the inbox). `-- --dry` writes nothing.
+- `npm run pipeline` : turn the inbox into `data/events.json` (needs `ANTHROPIC_API_KEY`; without it, listings wait in the inbox). `-- --dry` writes nothing. Its last step is `npm run enrich`.
+- `npm run enrich` : read the pages of events still missing a time or a price (no model calls, so no cost)
 - `npm run feeds:check` : test every source, write `data/feeds-health.json`
 - `npm run typecheck`, `npm run lint`, `npm run build`
 
@@ -39,7 +40,8 @@ Local keys go in `.env.local` (git-ignored). In GitHub they are Actions secrets.
 - Opening hours (`hours` on a spot) come from the official page only, and "not known" is a real answer: the card then says "Not confirmed: opening hours". Seasonal hours carry an `until` date. The picker only offers a place while it is open (`lib/picker/hours.ts`). The record of the first pass is `docs/research/opening-hours-2026-12.md`.
 - A food place carries one `cuisineFamily` (`CUISINE_FAMILIES` in `lib/schema.ts`), read off its own `cuisine` wording, so "food we love" and "food we skip" in Settings can reach it. Leave it out when the cuisine is not known.
 - A past event is a ruined night: anything without a parseable date is dropped, past items are pruned, every card links to its listing.
-- Official feeds and calendar exports only (RSS, Atom, iCalendar). robots.txt is read before every fetch (`pipeline/robots.ts`). Never scrape, never work around a block. One User-Agent, set in `lib/site.ts`. A new source goes in `pipeline/sources.ts` only after it passes `npm run feeds:check`. How the current ones were chosen, and what was turned down: `docs/research/sources-2026-12.md`.
+- What is on comes from official feeds and calendar exports only (RSS, Atom, iCalendar). robots.txt is read before every fetch (`pipeline/robots.ts`). Never work around a block.
+- One exception to feeds only, which Blake allowed on 2026-12-11: an event's own page (the one its card links to) is read once for the time and the price the feed left out (`pipeline/enrich.ts`, `pipeline/pagefacts.ts`, log in `data/pages.json`). Only the page's structured event data and a plainly labelled line ("Time: 8:00 PM", "Price: $25") are used, nothing the feed gave is overwritten, a page that robots.txt refuses is never read, at most one request a second goes to any one site, and hand-added events are left alone. Do not widen this to crawling a site for events. One User-Agent, set in `lib/site.ts`. A new source goes in `pipeline/sources.ts` only after it passes `npm run feeds:check`. How the current ones were chosen, and what was turned down: `docs/research/sources-2026-12.md`.
 - The best small things have no feed. They come in by hand, each read from its official page: a place in `data/spots/`, a rule in `data/recurring.json` or `data/annual.json`, or a dated event in `data/events.json` with an id that starts with `hand-` (the daily run keeps those). Check before adding: on 2026-12-11 nearly half the candidates turned out closed, unbookable or without dates.
 - Never geocode events on a schedule (Nominatim policy). Events get a zone from `places.json`.
 - The bar is a very premium, polished feel (Blake, 2026-12-10). Judge every UI change against it: fewer things, each done with care.

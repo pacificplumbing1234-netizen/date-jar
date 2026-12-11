@@ -7,7 +7,7 @@
       "title": "Friday Night Funnies",
       "occurrences": [
         {
-          "start": "2026-12-11T08:00:00.000Z"
+          "start": "2026-12-12T04:00:00.000Z"
         }
       ],
       "venue": null,
@@ -16,8 +16,8 @@
       "zone": "oakland",
       "cost": {
         "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
+        "minPerPerson": 25,
+        "maxPerPerson": 25,
         "note": null
       },
       "rsvpRequired": false,
@@ -40,7 +40,8 @@
       "title": "Karaoke Night with Root'd in the 510",
       "occurrences": [
         {
-          "start": "2026-12-11T08:00:00.000Z"
+          "start": "2026-12-12T02:00:00.000Z",
+          "end": "2026-12-12T05:00:00.000Z"
         }
       ],
       "venue": "Root'd in the 510",
@@ -51,7 +52,7 @@
         "free": false,
         "minPerPerson": null,
         "maxPerPerson": null,
-        "note": null
+        "note": "Make a purchase inside the store."
       },
       "rsvpRequired": false,
       "setting": "inside",
@@ -72,7 +73,7 @@
       "title": "Olivia Rodrigo: The Unraveled Tour",
       "occurrences": [
         {
-          "start": "2026-12-11T08:00:00.000Z"
+          "start": "2026-12-12T03:00:00.000Z"
         }
       ],
       "venue": "Oakland Arena",
@@ -104,7 +105,8 @@
       "title": "Twas the Night",
       "occurrences": [
         {
-          "start": "2026-12-11T08:00:00.000Z"
+          "start": "2026-12-12T02:00:00.000Z",
+          "end": "2026-12-12T06:00:00.000Z"
         }
       ],
       "venue": "Children's Fairyland",
@@ -113,8 +115,8 @@
       "zone": "lake-merritt",
       "cost": {
         "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
+        "minPerPerson": 25,
+        "maxPerPerson": 60,
         "note": null
       },
       "rsvpRequired": false,
@@ -383,7 +385,8 @@
       "title": "Jensen Huang Look Alike Contest",
       "occurrences": [
         {
-          "start": "2026-12-12T08:00:00.000Z"
+          "start": "2026-12-12T22:00:00.000Z",
+          "end": "2026-12-12T23:00:00.000Z"
         }
       ],
       "venue": null,
@@ -416,7 +419,8 @@
       "title": "AfterGlow Chorus: Ring Dem Bells | Holiday Concert in Oakland",
       "occurrences": [
         {
-          "start": "2026-12-12T08:00:00.000Z"
+          "start": "2026-12-13T04:00:00.000Z",
+          "end": "2026-12-13T05:30:00.000Z"
         }
       ],
       "venue": null,
@@ -425,8 +429,8 @@
       "zone": "oakland",
       "cost": {
         "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
+        "minPerPerson": 25,
+        "maxPerPerson": 40,
         "note": null
       },
       "rsvpRequired": false,
@@ -449,7 +453,8 @@
       "title": "All Out Comedy Soft Opening Shows",
       "occurrences": [
         {
-          "start": "2026-12-12T08:00:00.000Z"
+          "start": "2026-12-13T04:00:00.000Z",
+          "end": "2026-12-13T05:30:00.000Z"
         }
       ],
       "venue": null,
@@ -482,7 +487,7 @@
       "title": "Comedy Machine",
       "occurrences": [
         {
-          "start": "2026-12-12T08:00:00.000Z"
+          "start": "2026-12-13T03:00:00.000Z"
         }
       ],
       "venue": null,
@@ -491,8 +496,8 @@
       "zone": "oakland",
       "cost": {
         "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
+        "minPerPerson": 25,
+        "maxPerPerson": 25,
         "note": null
       },
       "rsvpRequired": false,
@@ -515,7 +520,8 @@
       "title": "Critical Hit Comedy",
       "occurrences": [
         {
-          "start": "2026-12-12T08:00:00.000Z"
+          "start": "2026-12-13T04:00:00.000Z",
+          "end": "2026-12-13T06:00:00.000Z"
         }
       ],
       "venue": null,
@@ -524,8 +530,8 @@
       "zone": "oakland",
       "cost": {
         "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
+        "minPerPerson": 12,
+        "maxPerPerson": 15,
         "note": null
       },
       "rsvpRequired": false,
@@ -548,7 +554,7 @@
       "title": "East Bay Front Runners & Walkers",
       "occurrences": [
         {
-          "start": "2026-12-12T08:00:00.000Z"
+          "start": "2026-12-12T17:00:00.000Z"
         }
       ],
       "venue": "Lake Merritt",
@@ -581,7 +587,8 @@
       "title": "East Bay Open Studios",
       "occurrences": [
         {
-          "start": "2026-12-12T08:00:00.000Z"
+          "start": "2026-12-12T19:00:00.000Z",
+          "end": "2026-12-13T01:00:00.000Z"
         }
       ],
       "venue": null,
@@ -614,7 +621,8 @@
       "title": "Edna Brewer Holiday Craft Fair",
       "occurrences": [
         {
-          "start": "2026-12-12T08:00:00.000Z"
+          "start": "2026-12-12T19:00:00.000Z",
+          "end": "2026-12-12T23:00:00.000Z"
         }
       ],
       "venue": null,
@@ -622,9 +630,9 @@
       "neighborhood": null,
       "zone": "oakland",
       "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
         "note": null
       },
       "rsvpRequired": false,
@@ -647,7 +655,8 @@
       "title": "Gallery Chats at OMCA",
       "occurrences": [
         {
-          "start": "2026-12-12T08:00:00.000Z"
+          "start": "2026-12-12T21:00:00.000Z",
+          "end": "2026-12-12T23:00:00.000Z"
         }
       ],
       "venue": "Oakland Museum of California",
@@ -680,7 +689,8 @@
       "title": "Hella Plants Holiday Market Oakland - Bay Area",
       "occurrences": [
         {
-          "start": "2026-12-12T08:00:00.000Z"
+          "start": "2026-12-12T19:00:00.000Z",
+          "end": "2026-12-13T00:00:00.000Z"
         }
       ],
       "venue": "Valdez St Event Center",
@@ -713,7 +723,8 @@
       "title": "Holiday Show & Sale",
       "occurrences": [
         {
-          "start": "2026-12-12T08:00:00.000Z"
+          "start": "2026-12-13T01:00:00.000Z",
+          "end": "2026-12-13T04:00:00.000Z"
         }
       ],
       "venue": null,
@@ -721,9 +732,9 @@
       "neighborhood": null,
       "zone": "oakland",
       "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
         "note": null
       },
       "rsvpRequired": false,
@@ -746,7 +757,8 @@
       "title": "Nicolas Bearde",
       "occurrences": [
         {
-          "start": "2026-12-12T08:00:00.000Z"
+          "start": "2026-12-13T01:30:00.000Z",
+          "end": "2026-12-13T03:00:00.000Z"
         }
       ],
       "venue": null,
@@ -755,8 +767,8 @@
       "zone": "oakland",
       "cost": {
         "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
+        "minPerPerson": 30,
+        "maxPerPerson": 30,
         "note": null
       },
       "rsvpRequired": false,
@@ -779,7 +791,8 @@
       "title": "Oakland Improv - All Out Comedy Presents: Challenge Tonight!",
       "occurrences": [
         {
-          "start": "2026-12-12T08:00:00.000Z"
+          "start": "2026-12-13T03:30:00.000Z",
+          "end": "2026-12-13T05:00:00.000Z"
         }
       ],
       "venue": null,
@@ -788,8 +801,8 @@
       "zone": "oakland",
       "cost": {
         "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
+        "minPerPerson": 12,
+        "maxPerPerson": 12,
         "note": null
       },
       "rsvpRequired": false,
@@ -957,9 +970,9 @@
       "neighborhood": null,
       "zone": "oakland",
       "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
         "note": null
       },
       "rsvpRequired": false,
@@ -1126,9 +1139,9 @@
       "neighborhood": null,
       "zone": "oakland",
       "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
         "note": null
       },
       "rsvpRequired": false,
@@ -1606,8 +1619,8 @@
       "zone": "walnut-creek",
       "cost": {
         "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
+        "minPerPerson": 45,
+        "maxPerPerson": 55,
         "note": null
       },
       "rsvpRequired": false,
@@ -1682,8 +1695,8 @@
       "zone": "walnut-creek",
       "cost": {
         "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
+        "minPerPerson": 70,
+        "maxPerPerson": 85,
         "note": null
       },
       "rsvpRequired": false,
@@ -1995,8 +2008,8 @@
       "zone": "berkeley",
       "cost": {
         "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
+        "minPerPerson": 5,
+        "maxPerPerson": 20,
         "note": null
       },
       "rsvpRequired": true,
@@ -2236,8 +2249,8 @@
       "zone": "berkeley",
       "cost": {
         "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
+        "minPerPerson": 40,
+        "maxPerPerson": 45,
         "note": null
       },
       "rsvpRequired": true,
@@ -2529,7 +2542,8 @@
       "title": "\"Cartoonist Conspiracy of San Francisco\" Collaborative Drawing Jam",
       "occurrences": [
         {
-          "start": "2027-02-09T08:00:00.000Z"
+          "start": "2027-02-10T03:00:00.000Z",
+          "end": "2027-02-10T05:00:00.000Z"
         },
         {
           "start": "2027-03-09T08:00:00.000Z"
@@ -2565,7 +2579,8 @@
       "title": "San Francisco Spring Chocolate Salon and Festival",
       "occurrences": [
         {
-          "start": "2027-04-04T07:00:00.000Z"
+          "start": "2027-04-04T18:00:00.000Z",
+          "end": "2027-04-05T00:00:00.000Z"
         }
       ],
       "venue": null,

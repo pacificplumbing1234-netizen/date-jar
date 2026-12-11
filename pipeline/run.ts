@@ -10,8 +10,10 @@
  *   -> Haiku triage and tag (needs ANTHROPIC_API_KEY; without it listings wait in the inbox)
  *   -> locate (zone)
  *   -> prune past occurrences and anything in hidden.json
+ *   -> read each new event's own page for a time or price the feed left out
  *   -> write data/events.json, data/seen.json, data/report/YYYY-MM-DD.json
  */
+import { describe as describePages, enrichEvents, loadPages, PAGES_FILE } from "./enrich";
 import { createHash } from "node:crypto";
 import fs from "node:fs";
 import os from "node:os";
@@ -324,7 +326,22 @@ async function main() {
     .map((e) => ({ ...e, occurrences: e.occurrences.filter((o) => (o.end ?? o.start) >= (o.end ? nowIso : todayStart)) }))
     .filter((e) => e.occurrences.length > 0)
     .sort((a, b) => a.occurrences[0].start.localeCompare(b.occurrences[0].start));
-  const checked = EventsFileSchema.parse({ generatedAt: nowIso, events });
+  // 8. Times and prices the feeds left out, from each event's own page (pipeline/enrich.ts).
+  // One read per event, robots.txt first. If this step fails, the events still go out as they are.
+  let listed = events;
+  let pageLog = loadPages();
+  if (!DRY) {
+    try {
+      const got = await enrichEvents(events, pageLog, now, log);
+      listed = got.events;
+      pageLog = got.pages;
+      Object.assign(report, { pages: got.counts });
+      log(describePages(got.counts));
+    } catch (err) {
+      warn(`reading event pages failed, times and prices wait for the next run: ${describeError(err)}`);
+    }
+  }
+  const checked = EventsFileSchema.parse({ generatedAt: nowIso, events: listed });
 
   const in14 = pacificToDate(addDays(today, 14), 0).toISOString();
   const next14 = checked.events.filter((e) => e.occurrences.some((o) => o.start < in14)).length;
@@ -352,6 +369,7 @@ async function main() {
     return;
   }
   writeJson(path.join(DATA_DIR, "events.json"), checked);
+  writeJson(PAGES_FILE, pageLog);
   writeJson(path.join(DATA_DIR, "recurring.json"), recurring);
   writeJson(path.join(DATA_DIR, "annual.json"), annual);
   writeJson(SEEN_FILE, pruneSeen(seen, today));

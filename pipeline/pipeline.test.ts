@@ -13,6 +13,9 @@ import { parseFeed } from "./normalize";
 import { parseListingTitle, parsePrice, titleKey } from "./parse-title";
 import { parseRobots, robotsAllow } from "./robots";
 import { SOURCES, type Source } from "./sources";
+import type { DatedEvent } from "../lib/schema";
+import { applyFacts, enrichEvents, missing } from "./enrich";
+import { factsFromHtml, parsePriceText, parseTimeText, visibleText } from "./pagefacts";
 
 const data = (f: string) => JSON.parse(fs.readFileSync(path.join(process.cwd(), "data", f), "utf8"));
 const places = z.array(PlaceSchema).parse(data("places.json"));
@@ -223,4 +226,144 @@ test("an address settles the city, and a one-place source knows where it is", ()
   // A ride that starts in another town is not pulled back to the source's home.
   const ride = "Hayward City Hall Plaza, 777 B St., Hayward, CA, 94541";
   assert.equal(locateListing([ride], ride, { city: "Oakland", zone: "oakland" }, venues, places).zone, "hayward");
+});
+
+// ---- an event's own page: its time and price ------------------------------------------
+
+const ld = (data: unknown) => `<html><head><script type="application/ld+json">${JSON.stringify(data)}</script></head><body><h1>An event</h1></body></html>`;
+
+test("a page's structured data gives the time and the price, and nothing is guessed", () => {
+  // A full start and end with an offset, and one ticket price.
+  const full = factsFromHtml(ld({ "@type": "Event", startDate: "2026-12-12T14:00:00-08:00", endDate: "2026-12-12T15:00:00-08:00", offers: { price: "0.00", priceCurrency: "USD" } }));
+  assert.deepEqual(full.times, { "2026-12-12": { startMin: 14 * 60, endMin: 15 * 60 } });
+  assert.deepEqual(full.price, { free: true, min: 0, max: 0 });
+
+  // Two ticket prices: a range, not free.
+  const range = factsFromHtml(ld({ "@graph": [{ "@type": "Event", startDate: "2026-12-14T18:00:00-08:00", endDate: "2026-12-14T20:00:00-08:00", offers: [{ price: 45, priceCurrency: "USD" }, { price: 55, priceCurrency: "USD" }] }] }));
+  assert.deepEqual(range.price, { free: false, min: 45, max: 55 });
+  assert.equal(range.times["2026-12-14"].startMin, 18 * 60);
+
+  // A film: the time is there, the offer is empty, so the price stays unknown.
+  const film = factsFromHtml(ld({ "@type": "ScreeningEvent", startDate: "2026-12-11T19:30:00-08:00", endDate: "2026-12-11T21:15:00-08:00", offers: {} }));
+  assert.equal(film.times["2026-12-11"].endMin, 21 * 60 + 15);
+  assert.equal(film.price, null);
+
+  // A date with no clock time, or midnight standing in for one, is not a time.
+  assert.deepEqual(factsFromHtml(ld({ "@type": "Event", startDate: "2026-12-11" })).times, {});
+  assert.deepEqual(factsFromHtml(ld({ "@type": "Event", startDate: "2026-12-11T08:00:00.000Z" })).times, {});
+  // No offset: it is already the venue's wall clock, whatever clock this computer keeps.
+  assert.equal(factsFromHtml(ld({ "@type": "MusicEvent", startDate: "2026-12-12T20:00:00" })).times["2026-12-12"].startMin, 20 * 60);
+  // A late show ends after midnight.
+  assert.equal(factsFromHtml(ld({ "@type": "Event", startDate: "2026-12-12T21:00:00-08:00", endDate: "2026-12-13T01:00:00-08:00" })).times["2026-12-12"].endMin, 25 * 60);
+  // Prices in another currency, absurd prices and things that are not events are ignored.
+  assert.equal(factsFromHtml(ld({ "@type": "Event", startDate: "2026-12-12", offers: { price: 30, priceCurrency: "EUR" } })).price, null);
+  assert.equal(factsFromHtml(ld({ "@type": "Event", startDate: "2026-12-12", offers: { price: 99999 } })).price, null);
+  assert.deepEqual(factsFromHtml(ld({ "@type": "Organization", startDate: "2026-12-12T20:00:00-08:00", offers: { price: 5 } })), { times: {}, anyDay: null, price: null, priceNote: null });
+  assert.deepEqual(factsFromHtml("<script type='application/ld+json'>{ not json</script>").times, {});
+  assert.deepEqual(factsFromHtml(ld({ "@type": "Event", startDate: "2026-12-12", isAccessibleForFree: true })).price, { free: true, min: 0, max: 0 });
+});
+
+test("a page's labelled lines give the time and the price in its own words", () => {
+  const page = (body: string) => `<html><body><nav>Stay Two Nights, Get Tickets on Us!</nav><div>${body}</div><footer>481 Water Street &#169; 2026</footer></body></html>`;
+  const a = factsFromHtml(page("<span>Phone: (510) 555-0100</span> <b>Time:</b> 8:00 PM <b>Price:</b> $25 <a>Get Directions</a>"));
+  assert.deepEqual(a.anyDay, { startMin: 20 * 60, endMin: null });
+  assert.deepEqual(a.price, { free: false, min: 25, max: 25 });
+
+  const b = factsFromHtml(page("Time: 6:00 PM to 9:00 PM Price: Make a purchase inside the store. Get Directions"));
+  assert.deepEqual(b.anyDay, { startMin: 18 * 60, endMin: 21 * 60 });
+  assert.equal(b.price, null);
+  assert.equal(b.priceNote, "Make a purchase inside the store.");
+
+  const c = factsFromHtml(page("Time: 7:00 PM (Doors open at 6:00 PM) Location: The Arena"));
+  assert.deepEqual(c.anyDay, { startMin: 19 * 60, endMin: null }, "the show time, not the doors");
+  assert.equal(c.price, null, "no price line, no price: the nav's 'Tickets on Us' is not one");
+
+  assert.deepEqual(factsFromHtml(page("Admission: Free. Donations welcome.")).price, { free: true, min: 0, max: 0 });
+  assert.deepEqual(factsFromHtml(page("Cost: $10 to $20 at the door")).price, { free: false, min: 10, max: 20 });
+  // Labelled twice: the first that gives a number wins.
+  assert.deepEqual(factsFromHtml(page("Time: 6:00 PM to 10:00 PM Price: 21+ event. Tickets: $28 each, $25 for members Get Directions")).price, { free: false, min: 25, max: 28 });
+  // A sentence that is not about paying is not kept as a price note.
+  assert.equal(factsFromHtml(page("Price: Join us for a day of plants, shopping, creativity, and community. Get Directions")).priceNote, null);
+  // A label followed by something that is not a clock time is not a time.
+  assert.equal(factsFromHtml(page("Run Time: 105 minutes")).anyDay, null);
+  assert.equal(factsFromHtml(page("Time: TBA")).anyDay, null);
+  assert.deepEqual(parseTimeText("9pm to 1am"), { startMin: 21 * 60, endMin: 25 * 60 });
+  assert.equal(parsePriceText("call for pricing"), null);
+  assert.equal(visibleText("<p>Fish &amp; chips</p><script>var x = 'Time: 9:00 PM';</script>"), "Fish & chips");
+});
+
+const feedEvent = (over: Partial<DatedEvent> = {}): DatedEvent => ({
+  id: "ev-test",
+  kind: "comedy-show",
+  title: "A made-up comedy night",
+  occurrences: [{ start: "2026-12-11T08:00:00.000Z" }],
+  zone: "oakland",
+  cost: { free: false },
+  rsvpRequired: false,
+  setting: "inside",
+  vibes: [],
+  dateScore: 7,
+  summary: "A made-up show.",
+  url: "https://example.com/event/comedy",
+  source: "visit-oakland",
+  firstSeen: "2026-12-11",
+  ...over,
+});
+
+test("what a page states fills the gaps and changes nothing the feed gave", () => {
+  const e = feedEvent();
+  assert.deepEqual(missing(e), { time: true, price: true });
+  const got = applyFacts(e, { times: {}, anyDay: { startMin: 20 * 60, endMin: null }, price: { free: false, min: 25, max: 25 }, priceNote: null });
+  assert.equal(got.event.occurrences[0].start, "2026-12-12T04:00:00.000Z", "8pm Pacific on Dec 11");
+  assert.equal(got.event.occurrences[0].end, undefined);
+  assert.deepEqual(got.event.cost, { free: false, minPerPerson: 25, maxPerPerson: 25 });
+  assert.deepEqual([got.time, got.price], [true, true]);
+  assert.deepEqual(missing(got.event), { time: false, price: false });
+
+  // A time for the day itself wins over a general one, and an end after midnight lands on the next day.
+  const dated = applyFacts(e, { times: { "2026-12-11": { startMin: 21 * 60, endMin: 25 * 60 } }, anyDay: { startMin: 600, endMin: null }, price: null, priceNote: "Pay at the door." });
+  assert.deepEqual(dated.event.occurrences[0], { start: "2026-12-12T05:00:00.000Z", end: "2026-12-12T09:00:00.000Z" });
+  assert.equal(dated.event.cost.note, "Pay at the door.");
+  assert.equal(dated.price, false, "words are kept, but they are not a price");
+
+  // The feed's own time and price are never overwritten.
+  const known = feedEvent({ occurrences: [{ start: "2026-12-12T03:30:00.000Z", end: "2026-12-12T05:15:00.000Z" }], cost: { free: false, minPerPerson: 14, maxPerPerson: 14 } });
+  const same = applyFacts(known, { times: { "2026-12-11": { startMin: 600, endMin: null } }, anyDay: { startMin: 600, endMin: null }, price: { free: true, min: 0, max: 0 }, priceNote: null });
+  assert.deepEqual(same.event, known);
+  assert.deepEqual([same.time, same.price], [false, false]);
+});
+
+test("pages are read politely: robots first, once per event, never a hand-added one", async () => {
+  const asked: string[] = [];
+  const read = async (url: string) => {
+    asked.push(url);
+    if (url.includes("down")) return { ok: false, status: 503, text: "", error: "HTTP 503" };
+    return { ok: true, status: 200, text: "<body>Time: 8:00 PM Price: $25 Get Directions</body>" };
+  };
+  const allowed = async (url: string) => !url.includes("private");
+  const events = [
+    feedEvent({ id: "a", url: "https://example.com/a" }),
+    feedEvent({ id: "b", url: "https://example.com/private/b" }),
+    feedEvent({ id: "c", url: "https://example.com/down/c" }),
+    feedEvent({ id: "hand-d", url: "https://example.com/d" }),
+    feedEvent({ id: "e", url: "https://example.com/e", occurrences: [{ start: "2026-12-12T04:00:00.000Z" }], cost: { free: true, minPerPerson: 0, maxPerPerson: 0 } }),
+  ];
+  const now = new Date("2026-12-11T20:00:00Z");
+  const first = await enrichEvents(events, {}, now, () => {}, read, allowed, 0);
+  assert.deepEqual(asked, ["https://example.com/a", "https://example.com/down/c"], "not the refused page, the hand-added one, or the one missing nothing");
+  assert.deepEqual(first.counts, { asked: 2, times: 1, prices: 1, notAllowed: 1, failed: 1, waiting: 0 });
+  assert.equal(first.events[0].cost.minPerPerson, 25);
+  assert.equal(first.pages.a.result, "read");
+  assert.equal(first.pages.b.result, "not-allowed");
+  assert.deepEqual(first.events.map((e) => e.id), events.map((e) => e.id), "same events, same order");
+
+  // The next day: the one that was down gets one more try, and nothing else is asked again.
+  asked.length = 0;
+  const second = await enrichEvents(first.events, first.pages, new Date("2026-12-12T20:00:00Z"), () => {}, read, allowed, 0);
+  assert.deepEqual(asked, ["https://example.com/down/c"]);
+  asked.length = 0;
+  const third = await enrichEvents(second.events, second.pages, new Date("2026-12-13T20:00:00Z"), () => {}, read, allowed, 0);
+  assert.deepEqual(asked, [], "two tries, then it is left alone");
+  // An event that has left the list leaves the log too.
+  assert.deepEqual(Object.keys((await enrichEvents(third.events.slice(0, 1), third.pages, now, () => {}, read, allowed, 0)).pages), ["a"]);
 });

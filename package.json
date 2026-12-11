@@ -13,7 +13,8 @@
     "geocode": "tsx scripts/geocode.ts",
     "collect": "tsx pipeline/collect.ts",
     "pipeline": "tsx pipeline/run.ts",
-    "feeds:check": "tsx pipeline/check-feeds.ts"
+    "feeds:check": "tsx pipeline/check-feeds.ts",
+    "enrich": "tsx pipeline/enrich.ts"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.19.0",

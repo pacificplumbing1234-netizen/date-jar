@@ -135,6 +135,17 @@ What it showed, and what was fixed the same day:
 - **Two listings that are not events:** a kit pickup and a garden's ordinary hours. Both are in `data/hidden.json`, and the tagger's instructions now refuse both kinds.
 - **"One time only" was a claim nobody could make** from a feed that lists one date. The card now says "The only date listed".
 
-## 9. What Blake has to do
+## 9. Times and prices from the event's own page (2026-12-11)
+
+Blake saw cards with no time and a guessed price beside listings that stated both. The cause: the feeds leave them out. Visit Oakland's feed carries a date and a blurb, Funcheap's a title, and neither a time or a price. 20 of 76 events had no time and 58 had no price.
+
+He allowed one exception to "feeds only": read each event's own page, once, for those two facts. Every source's robots.txt allows our reader on its event pages (checked that day). What is read:
+
+- The page's structured event data (schema.org JSON-LD): start, end, ticket offers. Funcheap, Ruth Bancroft Garden, Oakland Art Murmur, BAMPFA, Point Richmond and Bike East Bay publish it.
+- A plainly labelled line. Visit Oakland's pages say "Time: 8:00 PM" and "Price: $25" in a fixed place.
+
+First run: 63 pages read, 19 events gained a time (2 still have none) and 15 gained a price (43 still have none). The 43 are pages that do not state a price at all (BAMPFA films, campus recitals, bike rides, markets), so those cards still say "check the listing". No model is involved, so the step costs nothing.
+
+## 10. What Blake has to do
 
 Done on 2026-12-11: the key is set as the repository secret `ANTHROPIC_API_KEY`. Nothing else is needed for the daily run.
