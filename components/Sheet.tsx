@@ -2,7 +2,17 @@
 
 import { Drawer } from "@base-ui/react/drawer";
 import { X } from "lucide-react";
-import type { CSSProperties, ReactNode } from "react";
+import type { CSSProperties, ReactNode, UIEvent } from "react";
+
+/**
+ * Marks the sheet once its content scrolls, so a soft fade rises behind the
+ * close button. Written straight to the element: no re-render on scroll.
+ */
+function markScrolled(e: UIEvent<HTMLElement>) {
+  const el = e.currentTarget;
+  const scrolled = String(el.scrollTop > 4);
+  if (el.dataset.scrolled !== scrolled) el.dataset.scrolled = scrolled;
+}
 
 /**
  * Bottom sheet shell (Base UI Drawer, per the pick-ui-library skill). Swiping
@@ -28,7 +38,7 @@ export function Sheet({
       <Drawer.Portal>
         <Drawer.Backdrop className="drawer-backdrop" />
         <Drawer.Viewport className="drawer-viewport">
-          <Drawer.Popup className="drawer-popup" style={style}>
+          <Drawer.Popup className="drawer-popup" style={style} onScroll={markScrolled}>
             <div className="drawer-bar">
               <Drawer.Close className="icon-btn drawer-close" aria-label="Close">
                 <X aria-hidden="true" />

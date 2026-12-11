@@ -1,8 +1,9 @@
 "use client";
 
-import { ChevronRight, Clock, MapPin, Wallet } from "lucide-react";
+import { ChevronRight, Clock, Map as MapIcon, MapPin, Wallet } from "lucide-react";
 import type { CSSProperties } from "react";
 import { capitalize, costText, SETTING_LABEL, whenText, whereText } from "@/lib/format";
+import { mapsUrl } from "@/lib/picker/links";
 import type { Scored } from "@/lib/picker/types";
 import { groupVars, KindChip } from "./KindChip";
 
@@ -24,6 +25,13 @@ export function BigCard({
     <article className="card" style={groupVars(c.kind.group)} data-leaving={leaving} aria-live="polite">
       <div className="card-top" style={step(0)}>
         <KindChip kind={c.kind} />
+        {c.mapsQuery && (
+          // Directions in one tap. A new tab, so the card is still here on the way back.
+          <a className="card-map" href={mapsUrl(c.mapsQuery)} target="_blank" rel="noopener noreferrer">
+            <MapIcon aria-hidden="true" />
+            Map
+          </a>
+        )}
       </div>
       <h2 className="card-title" style={step(1)}>
         {c.title}

@@ -1,6 +1,6 @@
 "use client";
 
-import { CalendarHeart, ChevronLeft, Info, Lock, RefreshCw, Settings as SettingsIcon, SlidersHorizontal, Sparkles, TriangleAlert } from "lucide-react";
+import { CalendarHeart, ChevronLeft, Info, Lock, Settings as SettingsIcon, SlidersHorizontal, Sparkles, TriangleAlert } from "lucide-react";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { toast } from "sonner";
 import { APP_NAME } from "@/lib/site";
@@ -14,6 +14,7 @@ import { dayLabel, monthDay, pacific, weekdayName } from "@/lib/picker/time";
 import type { DateEntry, Env, Filters, PickResult, Rating, Scored, Settings } from "@/lib/picker/types";
 import { fetchForecast, sunFor, windowWeather, type Forecast } from "@/lib/picker/weather";
 import { loadDates, loadNevers, loadSettings, RATING_LABELS, saveDates, saveNevers, saveSettings } from "@/lib/storage";
+import { ActionBar } from "./ActionBar";
 import { DatesSheet } from "./DatesSheet";
 import { JarMark } from "./JarMark";
 import { DetailSheet } from "./DetailSheet";
@@ -28,9 +29,11 @@ interface Result {
   mode: Mode;
   pick: PickResult;
   today: string;
-  /** surprise: the idea on screen, and everything shown in this draw so far */
+  /** surprise: the idea on screen */
   current: Scored | null;
+  /** everything shown in this run so far, so a reroll or three more never repeats */
   shown: Scored[];
+  /** one turn each: a reroll in surprise, three more in show me 3 */
   rerolled: [boolean, boolean];
   /** show me 3 */
   three: Scored[];
@@ -159,14 +162,15 @@ export function Picker({ catalog }: { catalog: Catalog }) {
       const env = { ...makeEnv(at, from), ...(overrides?.nevers ? { nevers: overrides.nevers } : {}), ...(overrides?.dates ? { history: overrides.dates } : {}) };
       const pick = runPicker(catalog, filters, env);
       const first = mode === "surprise" ? drawSurprise(pick.candidates, Math.random) : null;
+      const three = mode === "three" ? topThree(pick.candidates, Math.random) : [];
       const next: Result = {
         mode,
         pick,
         today: pacific(at).ymd,
         current: first,
-        shown: first ? [first] : [],
+        shown: first ? [first] : three,
         rerolled: [false, false],
-        three: mode === "three" ? topThree(pick.candidates, Math.random) : [],
+        three,
       };
       setNow(at);
       setSheet(null);
@@ -176,21 +180,37 @@ export function Picker({ catalog }: { catalog: Catalog }) {
     [catalog, filters, makeEnv, resolveStart, swapView],
   );
 
+  /** One turn each, in both modes: a new idea in Surprise us, three new ones in Show me 3. */
   const reroll = useCallback(
     (who: 0 | 1) => {
       if (!result || result.rerolled[who] || cardLeaving) return;
-      const next = drawSurprise(result.pick.candidates, Math.random, {
-        refIds: new Set(result.shown.map((c) => c.refId)),
-        kindIds: new Set(result.shown.map((c) => c.kind.id)),
-      });
-      if (!next) {
-        toast("That is the only idea that fits right now");
-        return;
-      }
+      const seen = new Set(result.shown.map((c) => c.refId));
       const rerolled: [boolean, boolean] = [...result.rerolled];
       rerolled[who] = true;
+      let next: Partial<Result>;
+      if (result.mode === "three") {
+        const three = topThree(
+          result.pick.candidates.filter((c) => !seen.has(c.refId)),
+          Math.random,
+        );
+        if (three.length === 0) {
+          toast("Those are the only ideas that fit right now");
+          return;
+        }
+        next = { three, shown: [...result.shown, ...three] };
+      } else {
+        const current = drawSurprise(result.pick.candidates, Math.random, {
+          refIds: seen,
+          kindIds: new Set(result.shown.map((c) => c.kind.id)),
+        });
+        if (!current) {
+          toast("That is the only idea that fits right now");
+          return;
+        }
+        next = { current, shown: [...result.shown, current] };
+      }
       const apply = () => {
-        setResult({ ...result, current: next, shown: [...result.shown, next], rerolled });
+        setResult({ ...result, ...next, rerolled });
         setCardLeaving(false);
       };
       if (prefersReducedMotion()) return apply();
@@ -253,7 +273,26 @@ export function Picker({ catalog }: { catalog: Catalog }) {
     (id: string, rating: Rating | undefined) => setDates(dates.map((d) => (d.id === id ? { ...d, status: "done", rating } : d))),
     [dates, setDates],
   );
-  const removeDate = useCallback((id: string) => setDates(dates.filter((d) => d.id !== id)), [dates, setDates]);
+  // The newest list, so an Undo that lands after other changes keeps them.
+  const latestDates = useRef(dates);
+  useEffect(() => {
+    latestDates.current = dates;
+  }, [dates]);
+
+  /** Cancel a plan or remove a past date, with Undo (every caller gets it). */
+  const removeDate = useCallback(
+    (id: string) => {
+      const gone = dates.find((d) => d.id === id);
+      if (!gone) return;
+      setDates(dates.filter((d) => d.id !== id));
+      toast(gone.date >= today ? "Plan cancelled" : "Removed", {
+        description: gone.title,
+        action: { label: "Undo", onClick: () => setDates([...latestDates.current.filter((d) => d.id !== gone.id), gone]) },
+        duration: 5000,
+      });
+    },
+    [dates, setDates, today],
+  );
 
   const openDetail = (c: Scored) => {
     setDetail(c);
@@ -284,8 +323,9 @@ export function Picker({ catalog }: { catalog: Catalog }) {
     filters.setting !== "either" ? filters.setting : null,
     filters.vibe !== "any" ? filters.vibe : null,
   ]
-    .filter(Boolean)
-    .join(" · ");
+    // Each part stays whole (no-break spaces), so a wrap only falls after a dot.
+    .flatMap((part) => (part ? [part.replace(/ /g, "\u00a0")] : []))
+    .join("\u00a0· ");
 
   // ---- render -----------------------------------------------------------------
 
@@ -368,7 +408,11 @@ export function Picker({ catalog }: { catalog: Catalog }) {
           </div>
         </div>
       ) : (
-        <div className="view result" data-leaving={viewLeaving}>
+        <div
+          className="view result"
+          data-leaving={viewLeaving}
+          data-bar={(result.mode === "surprise" && result.current !== null) || (result.mode === "three" && result.three.length > 0)}
+        >
           {(result.pick.notes.length > 0 || result.pick.warnings.length > 0) && (
             <div className="notes">
               {result.pick.warnings.map((text) => (
@@ -395,41 +439,41 @@ export function Picker({ catalog }: { catalog: Catalog }) {
                 leaving={cardLeaving}
                 onMore={() => openDetail(result.current!)}
               />
-              <div className="rerolls" role="group" aria-label="Rerolls, one each">
-                {([0, 1] as const).map((i) => (
-                  <button key={i} type="button" className="reroll" disabled={result.rerolled[i]} onClick={() => reroll(i)}>
-                    <RefreshCw aria-hidden="true" />
-                    <span>{result.rerolled[i] ? `${names[i]} rerolled` : `${names[i]}: reroll`}</span>
-                  </button>
-                ))}
-              </div>
-              <div className="sticky-actions">
+              <ActionBar
+                label="Rerolls, one each"
+                pill={(i) => (result.rerolled[i] ? `${names[i]} rerolled` : `${names[i]}: reroll`)}
+                used={result.rerolled}
+                onUse={reroll}
+                spentLine="That’s both rerolls. This is the one."
+              >
                 <button type="button" className="btn btn-primary" onClick={() => lockIn(result.current!)}>
                   <Lock aria-hidden="true" />
                   Lock it in
                 </button>
-              </div>
+              </ActionBar>
             </>
           )}
 
           {result.mode === "three" && result.three.length > 0 && (
             <>
               <h2 className="result-head">{result.three.length === 3 ? "Three that fit" : "What fits"}</h2>
-              {result.three.map((c, i) => (
-                <MiniCard key={c.id} c={c} today={result.today} index={i} onOpen={() => openDetail(c)} />
-              ))}
-              <div className="sticky-actions">
-                <div className="btn-row">
-                  <button type="button" className="btn btn-quiet" onClick={() => void run("three")}>
-                    <RefreshCw aria-hidden="true" />
-                    Three more
-                  </button>
-                  <button type="button" className="btn btn-quiet" onClick={() => setSheet("filters")}>
-                    <SlidersHorizontal aria-hidden="true" />
-                    Filters
-                  </button>
-                </div>
+              <div className="three-list" data-leaving={cardLeaving}>
+                {result.three.map((c, i) => (
+                  <MiniCard key={c.id} c={c} today={result.today} index={i} onOpen={() => openDetail(c)} />
+                ))}
               </div>
+              <ActionBar
+                label="Three more, once each"
+                pill={(i) => (result.rerolled[i] ? `${names[i]} rerolled` : `${names[i]}: 3 more`)}
+                used={result.rerolled}
+                onUse={reroll}
+                spentLine="That’s both rerolls. Pick one of these."
+              >
+                <button type="button" className="btn btn-quiet" onClick={() => setSheet("filters")}>
+                  <SlidersHorizontal aria-hidden="true" />
+                  Filters
+                </button>
+              </ActionBar>
             </>
           )}
 
@@ -465,6 +509,7 @@ export function Picker({ catalog }: { catalog: Catalog }) {
         today={today}
         onRate={rate}
         onRemove={removeDate}
+        onSurprise={() => void run("surprise")}
       />
       <SettingsSheet
         open={sheet === "settings"}
@@ -479,7 +524,6 @@ export function Picker({ catalog }: { catalog: Catalog }) {
       <DetailSheet
         c={detail}
         open={detailOpen}
-        today={result?.today ?? today}
         onOpenChange={setDetailOpen}
         onLock={lockIn}
         onNever={never}
