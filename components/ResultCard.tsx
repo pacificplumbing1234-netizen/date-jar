@@ -1,9 +1,24 @@
 "use client";
 
-import { ChevronRight, Clock, Map as MapIcon, MapPin, Ticket, Wallet } from "lucide-react";
+import { ChevronRight, Clock, Hourglass, Map as MapIcon, MapPin, Plus, Ticket, Wallet } from "lucide-react";
 import type { CSSProperties } from "react";
-import { cardCautionText, cardOpenText, costText, whenText, whereText } from "@/lib/format";
-import { mapsUrl } from "@/lib/picker/links";
+import {
+  cardCautionText,
+  cardOpenText,
+  costText,
+  durationText,
+  pairChip,
+  pairGapText,
+  pairLine,
+  pairOfferTitle,
+  pairOpenText,
+  stackedCostText,
+  stackedTitle,
+  whenText,
+  whereText,
+} from "@/lib/format";
+import { mapsRouteUrl, mapsUrl } from "@/lib/picker/links";
+import type { Pairing } from "@/lib/picker/pair";
 import type { Scored } from "@/lib/picker/types";
 import { groupVars, KindChip } from "./KindChip";
 
@@ -31,6 +46,10 @@ function whenLine(c: Scored, today: string, dayLabel: string): string | null {
  * and how far, a time when there is a real one, the cost, anything to do
  * first, and one line of our own. Setting and vibe tags, and a price nobody
  * confirmed, live in the details sheet.
+ *
+ * A date can stack: when something nearby goes well with the idea (dinner
+ * after a sunset, food to pick up before a picnic), one quiet row offers it.
+ * Added, the card becomes the two stops in the order they happen.
  */
 export function BigCard({
   c,
@@ -39,6 +58,11 @@ export function BigCard({
   enter,
   leaving,
   onMore,
+  offer,
+  paired,
+  onPair,
+  onAnother,
+  onUnpair,
 }: {
   c: Scored;
   today: string;
@@ -47,46 +71,115 @@ export function BigCard({
   enter: "draw" | "swap";
   leaving: boolean;
   onMore: () => void;
+  /** the add-on on offer for this idea, if anything fits */
+  offer: Pairing | null;
+  /** true once the offer has been added */
+  paired: boolean;
+  onPair: () => void;
+  /** only when there is more than one add-on to choose from */
+  onAnother?: () => void;
+  onUnpair: () => void;
 }) {
   const when = whenLine(c, today, dayLabel);
   const caution = cardCautionText(c);
   // A place's summary is its cuisine, which the line under the title already says.
   const tip = c.tips ?? (c.type === "spot" || c.summary === c.reason ? null : c.summary);
+  const p = paired ? offer : null;
+
+  const mainStop = { key: "main", name: c.title, line: when ?? c.place?.label ?? null, group: c.kind.group };
+  const addStop = p
+    ? { key: "add", name: p.name, line: [p.cuisine, pairGapText(p), pairOpenText(p)].filter(Boolean).join(" · "), group: "food" as const }
+    : null;
+  const stops = addStop ? (p?.order === "after" ? [mainStop, addStop] : [addStop, mainStop]) : [];
+  const mapHref = p
+    ? c.mapsQuery
+      ? p.order === "after"
+        ? mapsRouteUrl(c.mapsQuery, p.mapsQuery)
+        : mapsRouteUrl(p.mapsQuery, c.mapsQuery)
+      : mapsUrl(p.mapsQuery)
+    : c.mapsQuery
+      ? mapsUrl(c.mapsQuery)
+      : null;
+  const addChip = p && (
+    <span className="kind-chip" style={groupVars("food")}>
+      <i aria-hidden="true" />
+      {pairChip(p)}
+    </span>
+  );
+
   return (
-    <article className="card" style={groupVars(c.kind.group)} data-enter={enter} data-leaving={leaving} aria-live="polite">
+    <article
+      className="card"
+      style={groupVars(c.kind.group)}
+      data-enter={enter}
+      data-leaving={leaving}
+      data-paired={Boolean(p)}
+      aria-live="polite"
+    >
       <div className="card-top" style={step(0)}>
-        <KindChip kind={c.kind} />
-        {c.mapsQuery && (
-          // Directions in one tap. A new tab, so the card is still here on the way back.
-          <a className="card-map" href={mapsUrl(c.mapsQuery)} target="_blank" rel="noopener noreferrer">
+        {p ? (
+          <span className="chips">
+            {p.order === "before" && addChip}
+            {p.order === "before" && <span className="chips-then">then</span>}
+            <KindChip kind={c.kind} />
+            {p.order === "after" && <span className="chips-then">then</span>}
+            {p.order === "after" && addChip}
+          </span>
+        ) : (
+          <KindChip kind={c.kind} />
+        )}
+        {mapHref && (
+          // Directions in one tap (both stops, in order, once there are two). A new tab, so the card is still here on the way back.
+          <a className="card-map" href={mapHref} target="_blank" rel="noopener noreferrer">
             <MapIcon aria-hidden="true" />
             Map
           </a>
         )}
       </div>
       <h2 className="card-title" style={step(1)}>
-        {c.title}
+        {p ? stackedTitle(c.title, p.name, p.order) : c.title}
       </h2>
-      {(c.cuisine || c.reason) && (
+      {!p && (c.cuisine || c.reason) && (
         <p className="card-reason" style={step(2)}>
           {c.cuisine && <span className="card-what">{c.cuisine}</span>}
           {c.reason && <span className="card-why">{c.reason}</span>}
         </p>
+      )}
+      {p && (
+        <ol className="stops" style={step(2)}>
+          {stops.map((s, i) => (
+            <li className="stop" key={s.key} style={groupVars(s.group)}>
+              <span className="stop-n" aria-hidden="true">
+                {i + 1}
+              </span>
+              <div>
+                <p className="stop-name">{s.name}</p>
+                {s.line && <p className="stop-line">{s.line}</p>}
+              </div>
+            </li>
+          ))}
+        </ol>
       )}
       <div className="facts" style={step(3)}>
         <p className="fact">
           <MapPin aria-hidden="true" />
           <span>{whereText(c)}</span>
         </p>
-        {when && (
+        {!p && when && (
           <p className="fact">
             <Clock aria-hidden="true" />
             <span>{when}</span>
           </p>
         )}
+        {p && (
+          <p className="fact">
+            <Hourglass aria-hidden="true" />
+            <span>Plan on {durationText(c.minutes + p.addsMinutes)}</span>
+          </p>
+        )}
         <p className="fact">
           <Wallet aria-hidden="true" />
-          <span>{costText(c)}</span>
+          <span>{p ? stackedCostText(c, p) : costText(c)}</span>
         </p>
         {c.flags.booking && (
           <p className="fact">
@@ -96,15 +189,40 @@ export function BigCard({
         )}
         {caution && <p className="fact-note">{caution}</p>}
       </div>
-      {tip && (
+      {!p && tip && (
         <p className="card-tip" style={step(4)}>
           {tip}
         </p>
       )}
-      <button type="button" className="more-btn" style={step(5)} onClick={onMore}>
-        Details
-        <ChevronRight aria-hidden="true" />
-      </button>
+      {!p && offer && (
+        <div className="pair-offer" style={{ ...groupVars("food"), ...step(5) }}>
+          <button type="button" className="pair-add" onClick={onPair}>
+            <span className="pair-plus" aria-hidden="true">
+              <Plus />
+            </span>
+            <span className="pair-text">
+              <strong>{pairOfferTitle(offer)}</strong>
+              {pairLine(offer)}
+            </span>
+          </button>
+          {onAnother && (
+            <button type="button" className="pair-swap" onClick={onAnother} aria-label="Show another place to add">
+              Another
+            </button>
+          )}
+        </div>
+      )}
+      <div className="card-foot" style={step(6)}>
+        <button type="button" className="more-btn" onClick={onMore}>
+          Details
+          <ChevronRight aria-hidden="true" />
+        </button>
+        {p && (
+          <button type="button" className="pair-remove" onClick={onUnpair}>
+            Remove {p.role === "pickup" ? "the pickup" : p.label.replace(/^an? /, "")}
+          </button>
+        )}
+      </div>
     </article>
   );
 }

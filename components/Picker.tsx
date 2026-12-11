@@ -3,13 +3,14 @@
 import { CalendarHeart, ChevronLeft, Info, Lock, Map as MapIcon, Settings as SettingsIcon, SlidersHorizontal, Sparkles, TriangleAlert } from "lucide-react";
 import { type CSSProperties, type PointerEvent, useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { toast } from "sonner";
-import { isEvening, listReasons } from "@/lib/format";
+import { isEvening, listReasons, planTitle } from "@/lib/format";
 import { APP_NAME } from "@/lib/site";
 import type { Catalog } from "@/lib/schema";
 import { currentPosition } from "@/lib/geocode-home";
 import { windowsFor } from "@/lib/picker/candidates";
 import { PLACEHOLDER_START, roundForWeather, type Point } from "@/lib/picker/geo";
-import { mapsUrl } from "@/lib/picker/links";
+import { mapsRouteUrl, mapsUrl } from "@/lib/picker/links";
+import { pairingsFor, type Pairing } from "@/lib/picker/pair";
 import { defaultFilters, drawSurprise, runPicker, topThree } from "@/lib/picker/pick";
 import { dayLabel, formatClock, monthDay, pacific, weekdayName } from "@/lib/picker/time";
 import type { DateEntry, Env, Filters, PickResult, Rating, Scored, Settings } from "@/lib/picker/types";
@@ -103,6 +104,8 @@ export function Picker({ catalog }: { catalog: Catalog }) {
   const [detail, setDetail] = useState<Scored | null>(null);
   const [detailOpen, setDetailOpen] = useState(false);
   const timer = useRef<ReturnType<typeof setTimeout> | null>(null);
+  // Stacking: which add-on is on offer for the idea on screen, and whether it has been added.
+  const [pair, setPair] = useState<{ i: number; on: boolean }>({ i: 0, on: false });
   // When the reveal on screen ends (performance.now() time). 0 when none is playing.
   const revealUntil = useRef(0);
   // "Lock it in": the card settles, then the home hero arrives as the plan.
@@ -226,7 +229,10 @@ export function Picker({ catalog }: { catalog: Catalog }) {
       setNow(at);
       setSheet(null);
       setDetailOpen(false);
-      swapView(() => setResult(next));
+      swapView(() => {
+        setPair({ i: 0, on: false });
+        setResult(next);
+      });
     },
     [catalog, filters, makeEnv, resolveStart, swapView],
   );
@@ -261,6 +267,7 @@ export function Picker({ catalog }: { catalog: Catalog }) {
         next = { current, shown: [...result.shown, current], enter: "swap" };
       }
       const apply = () => {
+        setPair({ i: 0, on: false }); // a new idea, a new pairing to offer
         setResult({ ...result, ...next, rerolled });
         setCardLeaving(false);
       };
@@ -283,7 +290,13 @@ export function Picker({ catalog }: { catalog: Catalog }) {
   }, [swapView]);
 
   const lockIn = useCallback(
-    (c: Scored) => {
+    (c: Scored, add: Pairing | null = null) => {
+      const route =
+        add && c.mapsQuery
+          ? add.order === "after"
+            ? mapsRouteUrl(c.mapsQuery, add.mapsQuery)
+            : mapsRouteUrl(add.mapsQuery, c.mapsQuery)
+          : null;
       const entry: DateEntry = {
         id: `${c.refId}:${c.date}:${Date.now().toString(36)}`,
         date: c.date,
@@ -298,7 +311,8 @@ export function Picker({ catalog }: { catalog: Catalog }) {
         timeNote: c.timeNote,
         evening: isEvening(c),
         url: c.url,
-        mapsUrl: c.mapsQuery ? mapsUrl(c.mapsQuery) : null,
+        mapsUrl: route ?? (c.mapsQuery ? mapsUrl(c.mapsQuery) : add ? mapsUrl(add.mapsQuery) : null),
+        ...(add ? { then: { title: add.name, label: add.label, order: add.order, where: add.where, url: add.url } } : {}),
         status: "planned",
       };
       // One plan per idea per day: locking the same thing twice replaces it.
@@ -312,7 +326,7 @@ export function Picker({ catalog }: { catalog: Catalog }) {
       setSettling(true);
       setViewLeaving(true);
       const at = pacific(new Date());
-      setAnnounce(`Locked in. ${planDay(entry, at.ymd, at.minutes)}: ${entry.title}.`);
+      setAnnounce(`Locked in. ${planDay(entry, at.ymd, at.minutes)}: ${planTitle(entry)}.`);
       if (timer.current) clearTimeout(timer.current);
       timer.current = setTimeout(() => {
         setResult(null);
@@ -375,6 +389,14 @@ export function Picker({ catalog }: { catalog: Catalog }) {
     setDetailOpen(true);
   };
 
+  // Stacking: what goes well with the idea on screen. Only Surprise us offers it, one add-on at a time.
+  const pairings = useMemo(
+    () => (result?.mode === "surprise" && result.current ? pairingsFor(result.current, catalog, makeEnv(now, start), filters) : []),
+    [catalog, filters, makeEnv, now, result, start],
+  );
+  const offer = pairings.length > 0 ? pairings[pair.i % pairings.length] : null;
+  const added = pair.on ? offer : null;
+
   // Show me 3: a reason all three share is said once, above the list.
   const threeReasons = listReasons(result?.three ?? []);
 
@@ -421,7 +443,7 @@ export function Picker({ catalog }: { catalog: Catalog }) {
   // rated until it has faded, so the card never swaps under a finger.
   const plan = nextUp
     ? {
-        headline: `${planDay(nextUp, today, pacific(now).minutes)}: ${nextUp.title}`,
+        headline: `${planDay(nextUp, today, pacific(now).minutes)}: ${planTitle(nextUp)}`,
         where: nextUp.where ?? (nextUp.group === "home" ? "At home" : null),
         time: planTime(nextUp),
       }
@@ -586,6 +608,11 @@ export function Picker({ catalog }: { catalog: Catalog }) {
                   enter={result.enter}
                   leaving={cardLeaving}
                   onMore={() => openDetail(result.current!)}
+                  offer={offer}
+                  paired={pair.on}
+                  onPair={() => setPair({ i: pair.i, on: true })}
+                  onAnother={pairings.length > 1 ? () => setPair({ i: pair.i + 1, on: false }) : undefined}
+                  onUnpair={() => setPair({ i: pair.i, on: false })}
                 />
               </div>
               <ActionBar
@@ -595,7 +622,7 @@ export function Picker({ catalog }: { catalog: Catalog }) {
                 onUse={reroll}
                 spentLine="That’s both rerolls. This is the one."
               >
-                <button type="button" className="btn btn-primary" onClick={() => lockIn(result.current!)}>
+                <button type="button" className="btn btn-primary" onClick={() => lockIn(result.current!, added)}>
                   <Lock aria-hidden="true" />
                   Lock it in
                 </button>
@@ -676,7 +703,8 @@ export function Picker({ catalog }: { catalog: Catalog }) {
         today={result?.today ?? today}
         open={detailOpen}
         onOpenChange={setDetailOpen}
-        onLock={lockIn}
+        pair={detail && detail.id === result?.current?.id ? added : null}
+        onLock={(c) => lockIn(c, detail && detail.id === result?.current?.id ? added : null)}
         onNever={never}
       />
       {/* Says "Locked in" for screen readers, now that there is no toast. */}

@@ -1,8 +1,9 @@
 "use client";
 
-import { CalendarPlus, Clock, ExternalLink, Hourglass, Info, Lock, Map as MapIcon, Tag, TrainFront } from "lucide-react";
-import { checkedText, durationText, openText, rangeText, SETTING_LABEL, unconfirmedText } from "@/lib/format";
+import { CalendarPlus, Clock, ExternalLink, Hourglass, Info, Lock, Map as MapIcon, Tag, TrainFront, Utensils } from "lucide-react";
+import { capitalize, checkedText, durationText, openText, pairGapText, pairOpenText, rangeText, SETTING_LABEL, unconfirmedText } from "@/lib/format";
 import { downloadIcs, mapsUrl } from "@/lib/picker/links";
+import type { Pairing } from "@/lib/picker/pair";
 import type { Scored } from "@/lib/picker/types";
 import { groupVars } from "./KindChip";
 import { Sheet } from "./Sheet";
@@ -25,6 +26,7 @@ function activityLabel(c: Scored): string {
  */
 export function DetailSheet({
   c,
+  pair,
   today,
   open,
   onOpenChange,
@@ -32,6 +34,8 @@ export function DetailSheet({
   onNever,
 }: {
   c: Scored | null;
+  /** the second stop, when the date on screen has been stacked */
+  pair: Pairing | null;
   /** for the "checked on" line, which names the year only when it is not this one */
   today: string;
   open: boolean;
@@ -60,7 +64,7 @@ export function DetailSheet({
       <div className="facts">
         <p className="fact">
           <Hourglass aria-hidden="true" />
-          <span>Plan on {durationText(c.minutes)}</span>
+          <span>Plan on {durationText(c.minutes + (pair?.addsMinutes ?? 0))}</span>
         </p>
         {hoursLine && (
           <p className="fact">
@@ -96,11 +100,42 @@ export function DetailSheet({
           <ExternalLink aria-hidden="true" />
           Listing
         </a>
-        <button type="button" className="link-btn" onClick={() => downloadIcs(c)}>
+        <button type="button" className="link-btn" onClick={() => downloadIcs(c, pair)}>
           <CalendarPlus aria-hidden="true" />
           Calendar
         </button>
       </div>
+
+      {pair && (
+        <>
+          <h3 className="section-title">
+            {pair.order === "after" ? "Then" : "First"}: {pair.name}
+          </h3>
+          <div className="facts" style={{ marginTop: 0 }}>
+            <p className="fact">
+              <Utensils aria-hidden="true" />
+              <span>{[pair.cuisine, pair.where, pairGapText(pair)].filter(Boolean).join(" · ")}</span>
+            </p>
+            <p className="fact">
+              <Clock aria-hidden="true" />
+              <span>
+                {capitalize(pairOpenText(pair))}
+                {pair.hoursNote ? `. ${pair.hoursNote}` : ""}
+              </span>
+            </p>
+          </div>
+          <div className="link-row mt-3">
+            <a className="link-btn" href={mapsUrl(pair.mapsQuery)} target="_blank" rel="noopener noreferrer">
+              <MapIcon aria-hidden="true" />
+              Map
+            </a>
+            <a className="link-btn" href={pair.url} target="_blank" rel="noopener noreferrer">
+              <ExternalLink aria-hidden="true" />
+              Listing
+            </a>
+          </div>
+        </>
+      )}
 
       {cautions.length > 0 && (
         <div className="notes mt-4">
@@ -138,9 +173,15 @@ export function DetailSheet({
             <dd>about {money(c.cost.parking)}</dd>
           </div>
         )}
+        {pair && (
+          <div className="row">
+            <dt>{capitalize(pair.label.replace(/^an? /, ""))}</dt>
+            <dd>{pair.costConfirmed ? rangeText(pair.cost) : `usually ${rangeText(pair.cost).toLowerCase()}`}</dd>
+          </div>
+        )}
         <div className="row" data-total="true">
           <dt>Total</dt>
-          <dd>{rangeText(c.cost.total)}</dd>
+          <dd>{rangeText(pair ? [c.cost.total[0] + pair.cost[0], c.cost.total[1] + pair.cost[1]] : c.cost.total)}</dd>
         </div>
       </dl>
       {c.costNote && <p className="field-help">{c.costNote}</p>}

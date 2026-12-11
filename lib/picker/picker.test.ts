@@ -4,13 +4,30 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 import { loadCatalog } from "../catalog";
-import { cardCautionText, cardOpenText, checkedText, costText, isEvening, listReasons, openText, unconfirmedText, whenText, whereText } from "../format";
+import {
+  cardCautionText,
+  cardOpenText,
+  checkedText,
+  costText,
+  isEvening,
+  listReasons,
+  openText,
+  pairLine,
+  pairOfferTitle,
+  planTitle,
+  stackedCostText,
+  stackedTitle,
+  unconfirmedText,
+  whenText,
+  whereText,
+} from "../format";
 import { defaultSettings } from "../storage";
 import { annualRunsOn, buildCandidates, placeLabel, recurringOccursOn, windowsFor } from "./candidates";
 import { estimateDrive, PLACEHOLDER_START, regionOf } from "./geo";
 import { clockMin, openSpans } from "./hours";
 import { buildIcs, calendarStart } from "./links";
-import { defaultFilters, drawSurprise, runPicker, topThree } from "./pick";
+import { pairingsFor } from "./pair";
+import { budgetLimit, defaultFilters, drawSurprise, runPicker, topThree } from "./pick";
 import { addDays, formatClock, pacific, pacificToDate, weekdayOf } from "./time";
 import type { DateEntry, Env, Filters } from "./types";
 import { parseForecast, type Forecast } from "./weather";
@@ -367,6 +384,78 @@ test("a place with known hours is only offered while it is open", () => {
   const unknown = tonight.find((c) => c.flags.hoursUnknown);
   assert.ok(unknown, "every place has hours?");
   assert.match(cardCautionText(unknown) ?? "", /opening hours/);
+});
+
+test("a stacked date only adds a place that is near, open and inside the budget", () => {
+  const e = env({ forecast: flatForecast(5) });
+  const mid = (r: [number, number]) => (r[0] + r[1]) / 2;
+  const runs: Partial<Filters>[] = [
+    {},
+    { budget: "splurge" },
+    { when: "date", date: "2026-12-12", timeOfDay: "morning", budget: "splurge" },
+    { when: "date", date: "2026-12-12", timeOfDay: "afternoon", budget: "splurge" },
+    { when: "date", date: "2026-12-12", timeOfDay: "afternoon", budget: "splurge", timeAvailable: "2h" },
+  ];
+  for (const r of runs) {
+    const f = filters({ distance: "adventure", ...r });
+    const pick = runPicker(catalog, f, e);
+    let offered = 0;
+    for (const c of pick.candidates) {
+      const ps = pairingsFor(c, catalog, e, f);
+      if (!c.place || c.place.approximate) assert.equal(ps.length, 0, `${c.id} has no place to be near`);
+      assert.equal(new Set(ps.map((p) => p.spotId)).size, ps.length, `${c.id} offers a place twice`);
+      for (const p of ps) {
+        offered++;
+        const spot = catalog.spots.find((s) => s.id === p.spotId)!;
+        assert.notEqual(p.spotId, c.refId);
+        assert.ok(spot.hours, `${p.name} has no known hours`);
+        assert.ok(p.gap.mode === "walk" ? p.gap.minutes <= 15 : p.gap.minutes <= 12, `${p.name} is ${p.gap.minutes} min by ${p.gap.mode}`);
+        assert.ok(p.at >= p.open.from && p.at + 15 <= p.open.to, `${p.name} is not open at ${p.at}`);
+        if (p.order === "after") assert.ok(p.at >= c.suggestedStart, `${p.name} comes after`);
+        if (p.role === "meal") assert.ok(!spot.kinds.includes("dessert-crawl"), `${p.name} is not a meal`);
+        assert.ok(mid(c.cost.total) + mid(p.cost) <= budgetLimit(f, settings) * 1.25, `${c.title} with ${p.name} is over budget`);
+        if (f.timeAvailable === "2h") assert.ok(c.minutes + p.addsMinutes <= 120);
+        assert.ok(!/[\u2012-\u2015]/.test(pairLine(p) + pairOfferTitle(p)));
+      }
+    }
+    assert.ok(f.timeAvailable === "2h" || offered > 10, `only ${offered} pairings offered`);
+  }
+
+  // A sunset gets dinner after. A picnic gets its food first.
+  const any = filters({ distance: "adventure", budget: "splurge" });
+  const sunset = runPicker(catalog, any, e).candidates.find((c) => c.kind.id === "sunset-spot" && c.refId === "albany-bulb");
+  assert.ok(sunset, "no Albany Bulb sunset tonight");
+  const dinner = pairingsFor(sunset, catalog, e, any)[0];
+  assert.ok(dinner, "no dinner near the Albany Bulb");
+  assert.equal(dinner.order, "after");
+  assert.equal(dinner.label, "dinner");
+  assert.equal(pairOfferTitle(dinner), "Add dinner after");
+  assert.equal(stackedTitle("Albany Bulb", dinner.name, dinner.order), `Albany Bulb, then ${dinner.name}`);
+  assert.match(stackedCostText(sunset, dinner), /for two, in all$/);
+  const ics = buildIcs(sunset, new Date("2026-12-10T18:00:00Z"), dinner);
+  assert.ok(ics.replace(/\r\n /g, "").includes(`SUMMARY:Date: Albany Bulb\\, then ${dinner.name}`), "the calendar entry names both stops");
+
+  const sat = filters({ distance: "adventure", budget: "splurge", when: "date", date: "2026-12-12", timeOfDay: "afternoon" });
+  const picnic = runPicker(catalog, sat, e).candidates.find((c) => c.kind.id === "picnic" && c.refId === "berkeley-rose-garden");
+  assert.ok(picnic, "no picnic at the Rose Garden on Saturday");
+  const food = pairingsFor(picnic, catalog, e, sat)[0];
+  assert.ok(food, "nowhere to pick up food near the Rose Garden");
+  assert.equal(food.role, "pickup");
+  assert.equal(food.order, "before");
+  assert.ok(food.at < picnic.suggestedStart);
+  assert.equal(pairOfferTitle(food), "Pick up food on the way");
+  assert.equal(stackedTitle("Berkeley Rose Garden", food.name, food.order), `${food.name}, then Berkeley Rose Garden`);
+
+  // At-home dates and anything marked never get no add-on.
+  const home = runPicker(catalog, any, e).candidates.find((c) => c.type === "template");
+  if (home) assert.deepEqual(pairingsFor(home, catalog, e, any), []);
+  const without = pairingsFor(sunset, catalog, { ...e, nevers: [dinner.spotId] }, any);
+  assert.ok(!without.some((p) => p.spotId === dinner.spotId), "a never is never an add-on either");
+
+  // A saved plan reads as both stops.
+  const plan = { title: "Albany Bulb", then: { title: dinner.name, label: "dinner", order: "after", where: null, url: null } } as DateEntry;
+  assert.equal(planTitle(plan), `Albany Bulb, then ${dinner.name}`);
+  assert.equal(planTitle({ title: "Albany Bulb" } as DateEntry), "Albany Bulb");
 });
 
 test("show me 3 never repeats one reason on every card", () => {

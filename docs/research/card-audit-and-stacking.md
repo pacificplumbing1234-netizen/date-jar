@@ -2,7 +2,7 @@
 
 Written 2026-12-11 after Blake asked for the leanest card that still says what the date is, and for dates that stack (an activity plus a meal nearby, picnics, other combos), with food and time preferences and opening hours in mind.
 
-Part 1 is done and live. Parts 2 to 4 are the plan, not built.
+Parts 1 to 4 are live as of 2026-12-11 (the leaner card, opening hours, stacked dates). Preferences (section 4, last part) and the catalog gaps are not built.
 
 ## 1. What the card said (measured)
 
@@ -50,7 +50,19 @@ Done on 2026-12-11 for 71 of 112 places: see `opening-hours-2026-12.md`. The pla
 - Picker: a place is offered only when it is open for the whole visit. Unknown hours keep today's behavior and add "start time" style caution ("Hours not confirmed").
 - Card: a real fact replaces prose ("Open until 9pm"), and tips go back to being tips.
 
-## 4. Stacked dates (design, not built)
+## 4. Stacked dates (built 2026-12-11)
+
+What shipped, against the design below:
+
+- `lib/picker/pair.ts` holds the rules (`WANTS`: what each kind likes added, `ROLES`: what a food place can be) and `pairingsFor`. The table lives in code, not in `data/kinds.json`.
+- An add-on is only ever a place with known opening hours, open for long enough after the two of you would arrive (an hour for a meal, 45 minutes for a treat).
+- Near means a 15 minute walk, or up to 12 minutes by car.
+- The combined cost may run to 1.25 times the budget, the same stretch the picker allows itself.
+- Only Surprise us offers a pairing. Show me 3 does not yet.
+- At-home dates and events without an exact place get no offer.
+- Not built: food and time preferences, a setting to turn offers off, and the extra food places near remote parks.
+
+The design as written:
 
 ### The model
 

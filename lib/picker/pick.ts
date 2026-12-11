@@ -66,7 +66,7 @@ function fitsBudget(c: Candidate, filters: Filters, settings: Settings, stretche
   return mid <= limit * (stretched ? 1.25 : 1);
 }
 
-const TIME_LIMIT: Record<Filters["timeAvailable"], number> = { any: Infinity, "2h": 120, half: 300, full: Infinity };
+export const TIME_LIMIT: Record<Filters["timeAvailable"], number> = { any: Infinity, "2h": 120, half: 300, full: Infinity };
 
 interface Evaluation {
   scored: Scored[];

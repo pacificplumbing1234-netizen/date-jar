@@ -1,10 +1,16 @@
 // Links out: Google Maps deep links (free, no key) and a calendar file made on
 // the phone (no API).
 import { addDays, pacificToDate } from "./time";
+import type { Pairing } from "./pair";
 import type { Candidate } from "./types";
 
 export function mapsUrl(query: string): string {
   return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(query)}`;
+}
+
+/** Directions that take in both stops, in order. The start is wherever the phone is. */
+export function mapsRouteUrl(first: string, second: string): string {
+  return `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(second)}&waypoints=${encodeURIComponent(first)}`;
 }
 
 function icsStamp(d: Date): string {
@@ -38,9 +44,11 @@ export function calendarStart(c: Candidate): number | null {
   return null;
 }
 
-export function buildIcs(c: Candidate, now: Date = new Date()): string {
+export function buildIcs(c: Candidate, now: Date = new Date(), pair: Pairing | null = null): string {
   const at = calendarStart(c);
-  const details = [c.summary, c.timeNote, c.tips, c.url ? `Listing: ${c.url}` : null].filter(Boolean).join("\n");
+  const title = pair ? (pair.order === "after" ? `${c.title}, then ${pair.name}` : `${pair.name}, then ${c.title}`) : c.title;
+  const second = pair ? `${pair.order === "after" ? "Then" : "First"}: ${pair.name}${pair.cuisine ? ` (${pair.cuisine})` : ""}. ${pair.url}` : null;
+  const details = [c.summary, c.timeNote, c.tips, second, c.url ? `Listing: ${c.url}` : null].filter(Boolean).join("\n");
   let when: string[];
   let uidStamp: string;
   if (at === null) {
@@ -64,7 +72,7 @@ export function buildIcs(c: Candidate, now: Date = new Date()): string {
     `UID:${c.id.replace(/[^a-zA-Z0-9-]/g, "-")}-${uidStamp}@date-jar`,
     `DTSTAMP:${icsStamp(now)}`,
     ...when,
-    `SUMMARY:${icsText(`Date: ${c.title}`)}`,
+    `SUMMARY:${icsText(`Date: ${title}`)}`,
     c.mapsQuery ? `LOCATION:${icsText(c.mapsQuery)}` : null,
     details ? `DESCRIPTION:${icsText(details)}` : null,
     c.url ? `URL:${c.url}` : null,
@@ -75,8 +83,8 @@ export function buildIcs(c: Candidate, now: Date = new Date()): string {
 }
 
 /** Hands the calendar file to the phone, which offers to add it. */
-export function downloadIcs(c: Candidate): void {
-  const blob = new Blob([buildIcs(c)], { type: "text/calendar;charset=utf-8" });
+export function downloadIcs(c: Candidate, pair: Pairing | null = null): void {
+  const blob = new Blob([buildIcs(c, new Date(), pair)], { type: "text/calendar;charset=utf-8" });
   const url = URL.createObjectURL(blob);
   const a = document.createElement("a");
   a.href = url;

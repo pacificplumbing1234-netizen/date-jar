@@ -2,7 +2,8 @@
 // be confirmed is named once, in one quiet line (unconfirmedText), not hedged
 // inside each fact.
 import { dayLabel, formatClock, monthDay } from "./picker/time";
-import type { Candidate, Scored } from "./picker/types";
+import type { Pairing } from "./picker/pair";
+import type { Candidate, DateEntry, Scored } from "./picker/types";
 
 const usd = (n: number) => `$${Math.round(n)}`;
 
@@ -165,4 +166,51 @@ export const SETTING_LABEL = { inside: "Inside", outside: "Outside", either: "In
 
 export function capitalize(s: string): string {
   return s.charAt(0).toUpperCase() + s.slice(1);
+}
+
+// ---- stacked dates ---------------------------------------------------------
+
+/** "Add dinner after", "Add dinner before", "Pick up food on the way". */
+export function pairOfferTitle(p: Pairing): string {
+  if (p.role === "pickup") return "Pick up food on the way";
+  return `Add ${p.label} ${p.order}`;
+}
+
+/** "5 min walk away", "9 min drive away": between the two stops, not from home. */
+export function pairGapText(p: Pairing): string {
+  return `${p.gap.minutes} min ${p.gap.mode} away`;
+}
+
+/** "Divan · Modern Turkish · 9 min drive away" */
+export function pairLine(p: Pairing): string {
+  return [p.name, p.cuisine, pairGapText(p)].filter(Boolean).join(" · ");
+}
+
+/** "open until 8:45pm": the add-on is only offered when it is open at the time the two of you would arrive. */
+export function pairOpenText(p: Pairing): string {
+  return `open until ${closeClock(p.open.to)}`;
+}
+
+/** The chip for the second stop: "Dinner", "Dessert", "A drink", "Pickup". */
+export function pairChip(p: Pairing): string {
+  return p.role === "pickup" ? "Pickup" : capitalize(p.label.replace(/^an? /, ""));
+}
+
+/** The two stops in the order they happen. */
+export function stackedTitle(main: string, other: string, order: "before" | "after"): string {
+  return order === "after" ? `${main}, then ${other}` : `${other}, then ${main}`;
+}
+
+/** Cost for both stops: "About $40 to $80 for two, in all", or "Usually ..." when either price is not from a listing. */
+export function stackedCostText(c: Candidate, p: Pairing): string {
+  const total: [number, number] = [c.cost.total[0] + p.cost[0], c.cost.total[1] + p.cost[1]];
+  const t = rangeText(total);
+  if (t === "Free") return "Free";
+  const confirmed = c.cost.activity !== null && p.costConfirmed;
+  return `${confirmed ? capitalize(t) : `Usually ${t}`} for two, in all`;
+}
+
+/** A saved plan's title, with its second stop when it has one. */
+export function planTitle(d: DateEntry): string {
+  return d.then ? stackedTitle(d.title, d.then.title, d.then.order) : d.title;
 }

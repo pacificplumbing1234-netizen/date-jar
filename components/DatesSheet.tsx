@@ -1,6 +1,7 @@
 "use client";
 
 import { Sparkles } from "lucide-react";
+import { planTitle } from "@/lib/format";
 import { dayLabel, formatClock, monthDay, weekdayName } from "@/lib/picker/time";
 import type { DateEntry, Rating } from "@/lib/picker/types";
 import { RATING_LABELS } from "@/lib/storage";
@@ -58,7 +59,7 @@ export function DatesSheet({
           <h3 className="section-title">Coming up</h3>
           {upcoming.map((d) => (
             <div className="date-item" key={d.id}>
-              <h4>{d.title}</h4>
+              <h4>{planTitle(d)}</h4>
               <p>
                 {dayLabel(d.date, today)}
                 {d.startMin !== null ? `, ${formatClock(d.startMin)}` : ""}
@@ -89,7 +90,7 @@ export function DatesSheet({
           <h3 className="section-title">Done</h3>
           {past.map((d) => (
             <div className="date-item" key={d.id}>
-              <h4>{d.title}</h4>
+              <h4>{planTitle(d)}</h4>
               <p>
                 {weekdayName(d.date, true)}, {monthDay(d.date)}
                 {d.where ? ` · ${d.where}` : ""}
