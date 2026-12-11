@@ -82,6 +82,35 @@ Worth a research pass next (each needs its official page opened, as every rule d
 - Makers: open houses and one-night classes at The Crucible.
 - Park district naturalist programs.
 
+### What a first pass found (2026-12-11)
+
+Each one was looked up on its own official page. Nearly half did not survive the check, which is the point of checking.
+
+**Added:**
+
+- Six music rooms, as places of a new kind, "Live music": Piedmont Piano Company, The Back Room, The Sound Room, Yoshi's, Ivy Room, The UC Theatre. Their shows are dated, so the card says "Not confirmed: what is on that night" and links the calendar.
+- Victory Point Cafe, a board game cafe in Berkeley, with its real hours and its $8 game fee (new kind, "Board game cafe").
+- Tilden Little Farm and Nature Area, free. Its page says feeding the animals is no longer allowed, so the tip says so.
+- Free lawn bowling lessons at Berkeley Lawn Bowling Club, Sundays 10 to 12 (a recurring rule).
+- At the Regional Parks Botanic Garden, from the park district's own sheet: free docent tours (Saturday 2pm, Sunday 11am and 2pm) and the free Wayne Roderick Lectures (Saturdays 10 to 12, November through February).
+- Five Berkeley Path Wanderers walks, Dec 13 to Jan 23, as dated events added by hand (new kind, "Guided walk"). Their site has no feed and its robots.txt disallows the calendar and JSON views, so the walks cannot be collected automatically. Their page needs reading again each month.
+
+**Checked and not added:**
+
+- The Crucible: temporarily closed, all events cancelled (board message of Oct 30, 2026).
+- Gondola Servizio on Lake Merritt: the site says bookings are closed.
+- Cal Sailing Club's free Open House sails: real, but the 2026 dates have passed. The page says to check back in January for 2027 dates.
+- Oakland Heritage Alliance: tours are one-off and dated, and none is listed after Dec 10.
+- Oakland Urban Paths: walks are announced one at a time, and none is listed now.
+- Golden Gate Bird Alliance: field trips need advance registration and the page gives no fixed East Bay pattern.
+- Friends of Sausal Creek: "monthly tours" with no dates given.
+- Jazz at the Chimes: no such series on the Chapel of the Chimes pages read.
+- California Jazz Conservatory: its address now redirects to another site, which could not be read.
+- Thee Stork Club: no street address on the pages read.
+- Berkeley Historical Society: its site was serving unrelated content. Oakland Lawn Bowling Club and the city's walking tours page could not be reached.
+
+**Events added by hand** carry ids that start with `hand-` in `data/events.json`. The daily run keeps them and prunes them once they are past, like any other event.
+
 ## 6. What changed in the code
 
 - `pipeline/ics.ts`: reads iCalendar exports. Pacific, UTC and floating times are handled. An entry in a zone it cannot place is skipped.

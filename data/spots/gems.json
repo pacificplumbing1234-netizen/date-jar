@@ -1,0 +1,337 @@
+[
+  {
+    "id": "piedmont-piano-oakland",
+    "kinds": [
+      "live-music"
+    ],
+    "name": "Piedmont Piano Company",
+    "city": "Oakland",
+    "neighborhood": "Uptown",
+    "address": "1728 San Pablo Avenue",
+    "geocodeQuery": "1728 San Pablo Avenue, Oakland, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "romantic",
+      "cozy"
+    ],
+    "minutes": 120,
+    "bestTime": "night",
+    "bookingNeeded": null,
+    "bartFriendly": true,
+    "tips": "Concerts start at 5 or 5:30pm. BART is one block away.",
+    "url": "https://piedmontpiano.com/concerts",
+    "sourceUrl": "https://piedmontpiano.com/",
+    "lastVerified": "2026-12-11",
+    "status": "active",
+    "lat": 37.80766,
+    "lng": -122.27204
+  },
+  {
+    "id": "the-back-room-berkeley",
+    "kinds": [
+      "live-music"
+    ],
+    "name": "The Back Room",
+    "city": "Berkeley",
+    "neighborhood": "Downtown",
+    "address": "1984 Bonita Avenue",
+    "geocodeQuery": "1984 Bonita Avenue, Berkeley, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "romantic"
+    ],
+    "minutes": 120,
+    "bestTime": "night",
+    "bookingNeeded": null,
+    "bartFriendly": null,
+    "tips": "A room for about 100. Adults can bring their own drinks, with no corkage.",
+    "url": "https://backroommusic.com/calendar",
+    "sourceUrl": "https://backroommusic.com/",
+    "lastVerified": "2026-12-11",
+    "status": "active",
+    "lat": 37.87208,
+    "lng": -122.27205
+  },
+  {
+    "id": "the-sound-room-oakland",
+    "kinds": [
+      "live-music"
+    ],
+    "name": "The Sound Room",
+    "city": "Oakland",
+    "neighborhood": null,
+    "address": "3022 Broadway",
+    "geocodeQuery": "3022 Broadway, Oakland, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "social"
+    ],
+    "minutes": 120,
+    "bestTime": "night",
+    "bookingNeeded": true,
+    "bartFriendly": null,
+    "tips": "Shows usually start at 7:30pm. Closed for a holiday break Dec 20 to 29.",
+    "url": "https://soundroom.org/events",
+    "sourceUrl": "https://soundroom.org/events",
+    "lastVerified": "2026-12-11",
+    "status": "active",
+    "lat": 37.8191,
+    "lng": -122.26158
+  },
+  {
+    "id": "yoshis-oakland",
+    "kinds": [
+      "live-music"
+    ],
+    "name": "Yoshi's",
+    "city": "Oakland",
+    "neighborhood": null,
+    "address": "510 Embarcadero West",
+    "geocodeQuery": "510 Embarcadero West, Oakland, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "romantic",
+      "social"
+    ],
+    "minutes": 120,
+    "bestTime": "night",
+    "bookingNeeded": true,
+    "bartFriendly": null,
+    "tips": "Shows are usually at 7:30 or 8pm. The restaurant takes reservations too.",
+    "url": "https://yoshis.com/events/calendar",
+    "sourceUrl": "https://yoshis.com/events/calendar",
+    "lastVerified": "2026-12-11",
+    "status": "active",
+    "lat": 37.79619,
+    "lng": -122.27844
+  },
+  {
+    "id": "ivy-room-albany",
+    "kinds": [
+      "live-music"
+    ],
+    "name": "Ivy Room",
+    "city": "Albany",
+    "neighborhood": null,
+    "address": "860 San Pablo Avenue",
+    "geocodeQuery": "860 San Pablo Avenue, Albany, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "adventurous"
+    ],
+    "minutes": 120,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "bartFriendly": null,
+    "tips": "Mostly standing room, 21 and over. Door tickets are cash only.",
+    "url": "https://www.ivyroom.com/",
+    "sourceUrl": "https://www.ivyroom.com/faq",
+    "lastVerified": "2026-12-11",
+    "status": "active",
+    "lat": 37.89044,
+    "lng": -122.2992
+  },
+  {
+    "id": "the-uc-theatre-berkeley",
+    "kinds": [
+      "live-music"
+    ],
+    "name": "The UC Theatre",
+    "city": "Berkeley",
+    "neighborhood": "Downtown",
+    "address": "2036 University Avenue",
+    "geocodeQuery": "2036 University Avenue, Berkeley, California",
+    "costForTwo": [
+      30,
+      120
+    ],
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "adventurous"
+    ],
+    "minutes": 120,
+    "bestTime": "night",
+    "bookingNeeded": true,
+    "bartFriendly": null,
+    "tips": "Listings show door and show times separately, so check both.",
+    "url": "https://www.theuctheatre.org/events",
+    "sourceUrl": "https://www.theuctheatre.org/events",
+    "lastVerified": "2026-12-11",
+    "status": "active",
+    "lat": 37.87181,
+    "lng": -122.26981
+  },
+  {
+    "id": "victory-point-cafe-berkeley",
+    "kinds": [
+      "game-cafe"
+    ],
+    "name": "Victory Point Cafe",
+    "city": "Berkeley",
+    "neighborhood": null,
+    "address": "1797 Shattuck Avenue, Suite A",
+    "geocodeQuery": "1797 Shattuck Avenue, Berkeley, California",
+    "costForTwo": [
+      16,
+      24
+    ],
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "social"
+    ],
+    "minutes": 120,
+    "bestTime": null,
+    "bookingNeeded": false,
+    "bartFriendly": null,
+    "hours": {
+      "week": [
+        [
+          [
+            "10:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "01:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "01:00"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-25",
+          "to": "2026-12-25"
+        }
+      ],
+      "note": "Hours differ around Christmas and New Year."
+    },
+    "tips": "Games are $8 each, or $12 each with a reservation. Food and drinks are extra.",
+    "url": "https://www.victorypointcafe.com/",
+    "sourceUrl": "https://www.victorypointcafe.com/pages/faq",
+    "lastVerified": "2026-12-11",
+    "status": "active",
+    "lat": 37.87517,
+    "lng": -122.26844
+  },
+  {
+    "id": "tilden-little-farm",
+    "kinds": [
+      "tourists-at-home"
+    ],
+    "name": "Tilden Little Farm and Nature Area",
+    "city": "Berkeley",
+    "neighborhood": "Tilden Park",
+    "address": "1500 Central Park Drive",
+    "geocodeQuery": "Tilden Little Farm, Berkeley, California",
+    "costForTwo": "free",
+    "setting": "outside",
+    "vibes": [
+      "chill",
+      "cozy"
+    ],
+    "minutes": 90,
+    "bestTime": null,
+    "bookingNeeded": false,
+    "bartFriendly": false,
+    "hours": {
+      "week": [
+        [
+          [
+            "10:00",
+            "16:30"
+          ]
+        ],
+        [],
+        [
+          [
+            "10:00",
+            "16:30"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "16:30"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "16:30"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "16:30"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "16:30"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-25",
+          "to": "2026-12-25"
+        },
+        {
+          "from": "2027-01-01",
+          "to": "2027-01-01"
+        }
+      ],
+      "note": "These are the education center's hours. The Little Farm itself keeps park hours."
+    },
+    "tips": "Feeding the farm animals is no longer allowed. No dogs in the Nature Area.",
+    "url": "https://www.ebparks.org/parks/tilden/tna",
+    "sourceUrl": "https://www.ebparks.org/parks/tilden/tna",
+    "lastVerified": "2026-12-11",
+    "status": "active",
+    "lat": 37.90229,
+    "lng": -122.25803
+  }
+]

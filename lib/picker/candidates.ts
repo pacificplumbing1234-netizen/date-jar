@@ -340,7 +340,7 @@ function openedDaysAgo(opened: string | null | undefined, ymd: string): number |
 }
 
 /** Kinds where the place is a venue and the date depends on its calendar. */
-const SCHEDULE_KINDS = new Set(["theater", "comedy-show", "dance", "live-music-free"]);
+const SCHEDULE_KINDS = new Set(["theater", "comedy-show", "dance", "live-music-free", "live-music"]);
 /** Kinds that run on a schedule of shows, sailings or classes, so opening hours are not the question. */
 const NO_HOURS_KINDS = new Set([...SCHEDULE_KINDS, "ferry-ride", "cooking-class"]);
 
@@ -463,6 +463,7 @@ export function buildCandidates(catalog: Catalog, windows: DayWindow[], env: Env
             booking: Boolean(spot.bookingNeeded),
             bart: Boolean(spot.bartFriendly),
             timeUnknown: false,
+            showsVary: SCHEDULE_KINDS.has(kindId),
             hoursUnknown: !spans && !spot.noFixedHours && !NO_HOURS_KINDS.has(kindId),
             sponsored: false,
           },
@@ -515,7 +516,7 @@ export function buildCandidates(catalog: Catalog, windows: DayWindow[], env: Env
         summary: kind.blurb,
         tips: null,
         note: null,
-        flags: { unconfirmed: false, booking: false, bart: !atHome, timeUnknown: false, hoursUnknown: false, sponsored: false },
+        flags: { unconfirmed: false, booking: false, bart: !atHome, timeUnknown: false, showsVary: false, hoursUnknown: false, sponsored: false },
         fresh: { justAdded: false, openedDaysAgo: null },
         timely: { lastChance: false, lastChanceLabel: null, inSeason: false },
       });
@@ -572,7 +573,7 @@ export function buildCandidates(catalog: Catalog, windows: DayWindow[], env: Env
           booking: rule.rsvpRequired,
           bart: false,
           timeUnknown: fit.timeUnknown,
-          hoursUnknown: false,
+          showsVary: false, hoursUnknown: false,
           sponsored: false,
         },
         fresh: { justAdded: false, openedDaysAgo: null },
@@ -628,7 +629,7 @@ export function buildCandidates(catalog: Catalog, windows: DayWindow[], env: Env
         summary: rule.summary,
         tips: null,
         note: rule.note ?? null,
-        flags: { unconfirmed: false, booking: rule.rsvpRequired, bart: false, timeUnknown: fit.timeUnknown, hoursUnknown: false, sponsored: false },
+        flags: { unconfirmed: false, booking: rule.rsvpRequired, bart: false, timeUnknown: fit.timeUnknown, showsVary: false, hoursUnknown: false, sponsored: false },
         fresh: { justAdded: false, openedDaysAgo: null },
         timely: {
           lastChance,
@@ -672,7 +673,12 @@ export function buildCandidates(catalog: Catalog, windows: DayWindow[], env: Env
           kind,
           title: ev.title,
           place: {
-            label: ev.venue ? `${ev.venue}, ${placeLabel(ev.city, ev.neighborhood)}` : placeLabel(ev.city ?? zone?.name, ev.neighborhood),
+            // A venue named for its town ("Berkeley Rose Garden") does not need the town said again.
+            label: ev.venue
+              ? ev.neighborhood
+                ? `${ev.venue}, ${placeLabel(ev.city, ev.neighborhood)}`
+                : placeLabel(ev.city, ev.venue)
+              : placeLabel(ev.city ?? zone?.name, ev.neighborhood),
             city: ev.city ?? null,
             point: zone ? { lat: zone.lat, lng: zone.lng } : null,
             approximate: true,
@@ -701,7 +707,7 @@ export function buildCandidates(catalog: Catalog, windows: DayWindow[], env: Env
           summary: ev.summary,
           tips: null,
           note: null,
-          flags: { unconfirmed: false, booking: ev.rsvpRequired, bart: false, timeUnknown: fit.timeUnknown, hoursUnknown: false, sponsored: Boolean(ev.sponsored) },
+          flags: { unconfirmed: false, booking: ev.rsvpRequired, bart: false, timeUnknown: fit.timeUnknown, showsVary: false, hoursUnknown: false, sponsored: Boolean(ev.sponsored) },
           fresh: { justAdded: daysBetween(ev.firstSeen, now.ymd) <= 7, openedDaysAgo: null },
           timely: {
             lastChance: thisWeekOnly,

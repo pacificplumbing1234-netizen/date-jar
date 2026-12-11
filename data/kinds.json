@@ -208,6 +208,28 @@
     "blurb": "Find a dark spot or a public telescope and look up."
   },
   {
+    "id": "guided-walk",
+    "name": "Guided walk",
+    "group": "outdoors",
+    "vibes": [
+      "adventurous",
+      "chill"
+    ],
+    "setting": "outside",
+    "timesOfDay": [
+      "morning",
+      "midday",
+      "afternoon"
+    ],
+    "typicalMinutes": 120,
+    "typicalCostForTwo": [
+      0,
+      20
+    ],
+    "source": "events",
+    "blurb": "Follow someone who knows the stairways, the history or the birds."
+  },
+  {
     "id": "bike-ride",
     "name": "Bike ride",
     "group": "outdoors",
@@ -505,6 +527,27 @@
     "blurb": "Live music with no cover charge."
   },
   {
+    "id": "live-music",
+    "name": "Live music",
+    "group": "culture",
+    "vibes": [
+      "social",
+      "romantic"
+    ],
+    "setting": "inside",
+    "timesOfDay": [
+      "evening",
+      "night"
+    ],
+    "typicalMinutes": 120,
+    "typicalCostForTwo": [
+      40,
+      100
+    ],
+    "source": "spots",
+    "blurb": "A concert in a room small enough to see the players' hands."
+  },
+  {
     "id": "comedy-show",
     "name": "Comedy show",
     "group": "culture",
@@ -610,6 +653,29 @@
     ],
     "source": "spots",
     "blurb": "Browse the shelves, pick a book for each other, then coffee."
+  },
+  {
+    "id": "game-cafe",
+    "name": "Board game cafe",
+    "group": "culture",
+    "vibes": [
+      "cozy",
+      "social"
+    ],
+    "setting": "inside",
+    "timesOfDay": [
+      "midday",
+      "afternoon",
+      "evening",
+      "night"
+    ],
+    "typicalMinutes": 120,
+    "typicalCostForTwo": [
+      16,
+      50
+    ],
+    "source": "spots",
+    "blurb": "Pick a game off the shelf and settle in with snacks."
   },
   {
     "id": "dance",

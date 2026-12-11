@@ -1016,5 +1016,185 @@
     "status": "active",
     "lat": 37.77566,
     "lng": -122.24043
+  },
+  {
+    "id": "berkeley-lawn-bowling-free-lessons",
+    "kind": "bowling-arcade",
+    "name": "Free lawn bowling lessons at Berkeley Lawn Bowling Club",
+    "pattern": {
+      "type": "weekly",
+      "weekday": 0
+    },
+    "startTime": "10:00",
+    "endTime": "12:00",
+    "venue": "Berkeley Lawn Bowling Club",
+    "address": "2270 Acton Street",
+    "city": "Berkeley",
+    "neighborhood": null,
+    "geocodeQuery": "2270 Acton Street, Berkeley, California",
+    "cost": {
+      "free": true,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "The club lends the equipment."
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "active",
+      "social",
+      "chill"
+    ],
+    "minutes": 120,
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-11",
+    "confirmPattern": "berkeley lawn bowling",
+    "summary": "Free beginner lawn bowling lessons with club coaches, on the green in central Berkeley.",
+    "note": "Weather permitting. Wear flat soled shoes. Ages 12 and up.",
+    "url": "https://berkeleylawnbowling.org/free-lessons/",
+    "sourceUrl": "https://berkeleylawnbowling.org/free-lessons/",
+    "status": "active",
+    "lat": 37.86577,
+    "lng": -122.28419
+  },
+  {
+    "id": "botanic-garden-saturday-tour",
+    "kind": "botanical-garden",
+    "name": "Docent tour of the Regional Parks Botanic Garden (Saturday)",
+    "pattern": {
+      "type": "weekly",
+      "weekday": 6
+    },
+    "startTime": "14:00",
+    "endTime": null,
+    "venue": "Regional Parks Botanic Garden",
+    "address": "1550 Wildcat Canyon Rd",
+    "city": "Berkeley",
+    "neighborhood": "Tilden Park",
+    "geocodeQuery": null,
+    "cost": {
+      "free": true,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": null
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "chill",
+      "romantic"
+    ],
+    "minutes": 60,
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-11",
+    "confirmPattern": "botanic garden docent tour",
+    "summary": "A free docent tour of California native plants at the botanic garden in Tilden.",
+    "note": "Weather permitting. From the park district's Tilden Attractions sheet for November and December 2026.",
+    "url": "https://ebparks.org/parks/tilden-botanic-garden",
+    "sourceUrl": "https://www.ebparks.org/parks/venues/merry-go-round",
+    "status": "active",
+    "lat": 37.89364,
+    "lng": -122.24332
+  },
+  {
+    "id": "botanic-garden-sunday-tour",
+    "kind": "botanical-garden",
+    "name": "Docent tour of the Regional Parks Botanic Garden (Sunday)",
+    "pattern": {
+      "type": "weekly",
+      "weekday": 0
+    },
+    "startTime": "11:00",
+    "endTime": null,
+    "venue": "Regional Parks Botanic Garden",
+    "address": "1550 Wildcat Canyon Rd",
+    "city": "Berkeley",
+    "neighborhood": "Tilden Park",
+    "geocodeQuery": null,
+    "cost": {
+      "free": true,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": null
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "chill",
+      "romantic"
+    ],
+    "minutes": 60,
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-11",
+    "confirmPattern": "botanic garden sunday tour",
+    "summary": "A free docent tour of California native plants at the botanic garden in Tilden.",
+    "note": "A second tour starts at 2pm. Weather permitting. From the park district's Tilden Attractions sheet for November and December 2026.",
+    "url": "https://ebparks.org/parks/tilden-botanic-garden",
+    "sourceUrl": "https://www.ebparks.org/parks/venues/merry-go-round",
+    "status": "active",
+    "lat": 37.89364,
+    "lng": -122.24332
+  },
+  {
+    "id": "wayne-roderick-lectures",
+    "kind": "talk-lecture",
+    "name": "Wayne Roderick Lectures at the Botanic Garden",
+    "pattern": {
+      "type": "weekly",
+      "weekday": 6
+    },
+    "startTime": "10:00",
+    "endTime": "12:00",
+    "venue": "Regional Parks Botanic Garden",
+    "address": "1550 Wildcat Canyon Rd",
+    "city": "Berkeley",
+    "neighborhood": "Tilden Park",
+    "geocodeQuery": null,
+    "cost": {
+      "free": true,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": null
+    },
+    "rsvpRequired": false,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "adventurous"
+    ],
+    "minutes": 120,
+    "monthsOff": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "seasonStart": null,
+    "seasonEnd": null,
+    "exceptions": [
+      "2026-12-26"
+    ],
+    "lastConfirmed": "2026-12-11",
+    "confirmPattern": "wayne roderick",
+    "summary": "Free Saturday morning talks on California native plants and wild places, at the botanic garden in Tilden.",
+    "note": "Runs November through February. From the park district's Tilden Attractions sheet for November and December 2026.",
+    "url": "https://ebparks.org/parks/tilden-botanic-garden",
+    "sourceUrl": "https://www.ebparks.org/parks/venues/merry-go-round",
+    "status": "active",
+    "lat": 37.89364,
+    "lng": -122.24332
   }
 ]

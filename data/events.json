@@ -1,4 +1,170 @@
 {
   "generatedAt": "2026-12-10T19:08:06.028Z",
-  "events": []
+  "events": [
+    {
+      "id": "hand-bpw-2026-12-13",
+      "kind": "guided-walk",
+      "title": "From the Rose Garden to Vollmer Peak",
+      "occurrences": [
+        {
+          "start": "2026-12-13T16:30:00.000Z",
+          "end": "2026-12-13T21:00:00.000Z"
+        }
+      ],
+      "venue": "Berkeley Rose Garden",
+      "city": "Berkeley",
+      "neighborhood": null,
+      "zone": "north-berkeley",
+      "cost": {
+        "free": true,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "outside",
+      "vibes": [
+        "active",
+        "adventurous"
+      ],
+      "minutes": 270,
+      "dateScore": 7,
+      "summary": "A strenuous 8 mile guided hike from the Rose Garden up to Vollmer Peak in Tilden and back, free.",
+      "url": "https://www.berkeleypaths.org/upcoming-events/2026/12/13/rose-garden-to-vollmer-peak",
+      "source": "berkeley-path-wanderers",
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "id": "hand-bpw-2026-12-19",
+      "kind": "guided-walk",
+      "title": "Murals, History and Poetry Walk",
+      "occurrences": [
+        {
+          "start": "2026-12-19T22:00:00.000Z",
+          "end": "2026-12-20T00:00:00.000Z"
+        }
+      ],
+      "venue": "Ohlone Park",
+      "city": "Berkeley",
+      "neighborhood": null,
+      "zone": "downtown-berkeley",
+      "cost": {
+        "free": true,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "outside",
+      "vibes": [
+        "chill",
+        "adventurous"
+      ],
+      "minutes": 120,
+      "dateScore": 8,
+      "summary": "A free guided walk from Ohlone Park through downtown Berkeley, past murals, sidewalk poetry and landmark buildings.",
+      "url": "https://www.berkeleypaths.org/upcoming-events/2027/1/1/murals-history-poetry-walk",
+      "source": "berkeley-path-wanderers",
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "id": "hand-bpw-2027-01-01",
+      "kind": "guided-walk",
+      "title": "Step Into the New Year",
+      "occurrences": [
+        {
+          "start": "2027-01-01T18:00:00.000Z",
+          "end": "2027-01-01T21:00:00.000Z"
+        }
+      ],
+      "venue": "Live Oak Park Community Center",
+      "city": "Berkeley",
+      "neighborhood": null,
+      "zone": "north-berkeley",
+      "cost": {
+        "free": true,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "outside",
+      "vibes": [
+        "active",
+        "chill"
+      ],
+      "minutes": 180,
+      "dateScore": 9,
+      "summary": "A free New Year's Day walk up Berkeley's stairways, from Live Oak Park to Indian Rock and the Rose Garden.",
+      "url": "https://www.berkeleypaths.org/upcoming-events/2027/1/1/step-into-new-year",
+      "source": "berkeley-path-wanderers",
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "id": "hand-bpw-2027-01-09",
+      "kind": "guided-walk",
+      "title": "Solano Northbrae Walk",
+      "occurrences": [
+        {
+          "start": "2027-01-09T18:00:00.000Z",
+          "end": "2027-01-09T20:00:00.000Z"
+        }
+      ],
+      "venue": "941 The Alameda",
+      "city": "Berkeley",
+      "neighborhood": null,
+      "zone": "north-berkeley",
+      "cost": {
+        "free": true,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "outside",
+      "vibes": [
+        "chill",
+        "adventurous"
+      ],
+      "minutes": 120,
+      "dateScore": 8,
+      "summary": "A free guided walk through Northbrae: early houses, street trees, rock parks and the Marin Circle.",
+      "url": "https://www.berkeleypaths.org/upcoming-events/2027/1/9/solano-northbrae-walk",
+      "source": "berkeley-path-wanderers",
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "id": "hand-bpw-2027-01-23",
+      "kind": "guided-walk",
+      "title": "Berkeley in the '60s",
+      "occurrences": [
+        {
+          "start": "2027-01-23T18:00:00.000Z",
+          "end": "2027-01-23T20:00:00.000Z"
+        }
+      ],
+      "venue": "Sproul Hall",
+      "city": "Berkeley",
+      "neighborhood": null,
+      "zone": "uc-berkeley",
+      "cost": {
+        "free": true,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": true,
+      "setting": "outside",
+      "vibes": [
+        "adventurous",
+        "chill"
+      ],
+      "minutes": 120,
+      "dateScore": 8,
+      "summary": "A free guided walk to the sites of the Free Speech Movement, starting at Sproul Hall. Signup needed.",
+      "url": "https://www.berkeleypaths.org/upcoming-events/2027/1/23/berkeley-in-the-60s",
+      "source": "berkeley-path-wanderers",
+      "firstSeen": "2026-12-11"
+    }
+  ]
 }

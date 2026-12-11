@@ -154,6 +154,8 @@ export interface Candidate {
     booking: boolean;
     bart: boolean;
     timeUnknown: boolean;
+    /** a venue whose shows change from night to night, so the calendar decides whether tonight works */
+    showsVary: boolean;
     /** a place you walk into, whose opening hours its official page did not make clear */
     hoursUnknown: boolean;
     /** the source marked the listing as sponsored (a paid placement) */

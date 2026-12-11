@@ -15,6 +15,7 @@ const rows = [
   ["botanical-garden", "Botanical garden", "outdoors", ["romantic", "chill"], "outside", [M, D, A], 90, [0, 40], "spots", "Wander a garden and see what is in bloom."],
   ["farmers-market", "Farmers market", "outdoors", ["social", "chill"], "outside", [M, D, A], 75, [0, 0], "events", "Graze the stalls and build tonight's dinner.", { extraFoodForTwo: [10, 35] }],
   ["stargazing", "Stargazing", "outdoors", ["romantic", "adventurous"], "outside", [E, N], 90, [0, 0], "events", "Find a dark spot or a public telescope and look up."],
+  ["guided-walk", "Guided walk", "outdoors", ["adventurous", "chill"], "outside", [M, D, A], 120, [0, 20], "events", "Follow someone who knows the stairways, the history or the birds."],
   ["bike-ride", "Bike ride", "outdoors", ["active", "adventurous"], "outside", [M, D, A], 120, [0, 40], "spots", "A ride with a view and a snack stop."],
   ["paddle", "Paddle", "outdoors", ["active", "adventurous"], "outside", [M, D, A], 90, [30, 80], "spots", "Rent a kayak, canoe or pedal boat and get on the water."],
   // food
@@ -31,11 +32,13 @@ const rows = [
   ["art-walk", "Art walk", "culture", ["social", "adventurous"], "either", [A, E], 120, [0, 0], "events", "Gallery hop on a night when every door is open."],
   ["gallery-opening", "Gallery opening", "culture", ["social", "cozy"], "inside", [E], 75, [0, 0], "events", "A new show, a glass of something, and people watching."],
   ["live-music-free", "Free live music", "culture", ["social", "chill"], "either", [A, E, N], 120, [0, 30], "spots", "Live music with no cover charge."],
+  ["live-music", "Live music", "culture", ["social", "romantic"], "inside", [E, N], 120, [40, 100], "spots", "A concert in a room small enough to see the players' hands."],
   ["comedy-show", "Comedy show", "culture", ["social", "cozy"], "inside", [E, N], 120, [20, 70], "spots", "An evening of strangers telling jokes."],
   ["theater", "Theater", "culture", ["romantic", "cozy"], "inside", [A, E], 150, [20, 120], "spots", "A play, or a movie in a grand old theater."],
   ["talk-lecture", "Talk or lecture", "culture", ["cozy", "adventurous"], "inside", [A, E], 90, [0, 30], "events", "Learn something odd together, then argue about it."],
   ["outdoor-movie", "Outdoor movie", "culture", ["romantic", "chill"], "outside", [E, N], 150, [0, 20], "events", "A film under the sky. Bring a blanket."],
   ["bookstore-cafe", "Bookstore and a cafe", "culture", ["cozy", "chill"], "inside", [M, D, A, E], 90, [10, 40], "spots", "Browse the shelves, pick a book for each other, then coffee."],
+  ["game-cafe", "Board game cafe", "culture", ["cozy", "social"], "inside", [D, A, E, N], 120, [16, 50], "spots", "Pick a game off the shelf and settle in with snacks."],
   // active
   ["dance", "Dancing", "active", ["active", "social", "romantic"], "inside", [E, N], 120, [0, 40], "spots", "A drop-in class or a social dance night."],
   ["climbing-gym", "Climbing gym", "active", ["active", "adventurous"], "inside", [D, A, E], 120, [50, 90], "spots", "Day passes and rental shoes at a climbing gym."],

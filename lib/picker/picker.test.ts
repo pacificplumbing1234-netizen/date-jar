@@ -311,7 +311,7 @@ test("the card keeps only what could spoil the night, and says what the food is"
     // A price nobody confirmed is said by the cost line ("Usually ..."), not twice.
     assert.ok(!onCard || !/price/.test(onCard), `${c.id}: ${onCard}`);
     if (c.cost.activity === null) assert.match(costText(c), /^Usually/, `${c.id}: ${costText(c)}`);
-    if (!c.flags.unconfirmed && !c.flags.timeUnknown && !c.flags.hoursUnknown && !(c.place?.approximate && !c.mapsQuery)) assert.equal(onCard, null);
+    if (!c.flags.unconfirmed && !c.flags.timeUnknown && !c.flags.showsVary && !c.flags.hoursUnknown && !(c.place?.approximate && !c.mapsQuery)) assert.equal(onCard, null);
     // The details sheet still lists everything.
     if (c.cost.activity === null) assert.match(unconfirmedText(c) ?? "", /price/);
   }
@@ -514,6 +514,48 @@ test("food and time preferences shape what is offered", () => {
     assert.ok(CUISINE_LABEL[s.cuisineFamily], `${s.cuisineFamily} has no label`);
   }
   assert.ok(!Object.values(CUISINE_LABEL).some((l) => /[\u2012-\u2015]/.test(l)));
+});
+
+test("the hand-added gems show up when they are really on", () => {
+  const wide: Partial<Filters> = { distance: "adventure", budget: "splurge" };
+  const on = (date: string, timeOfDay: Filters["timeOfDay"]) => runPicker(catalog, filters({ ...wide, when: "date", date, timeOfDay }), env()).candidates;
+
+  // Sunday morning, Dec 13: free lawn bowling lessons, a garden tour, and a guided walk that starts at 8:30.
+  const sunday = on("2026-12-13", "morning");
+  const bowls = sunday.find((c) => c.refId === "berkeley-lawn-bowling-free-lessons");
+  assert.ok(bowls, "no lawn bowling on a Sunday morning");
+  assert.equal(whenText(bowls, "2026-12-10"), "Sunday, 10am to 12pm");
+  assert.equal(costText(bowls), "Free");
+  assert.ok(sunday.some((c) => c.refId === "botanic-garden-sunday-tour"));
+  const walk = sunday.find((c) => c.refId === "hand-bpw-2026-12-13");
+  assert.ok(walk, "the Path Wanderers walk is missing on its day");
+  assert.equal(walk.kind.id, "guided-walk");
+  assert.equal(whenText(walk, "2026-12-10"), "Sunday, 8:30am to 1pm");
+  assert.equal(walk.place?.label, "Berkeley Rose Garden", "a venue named for its town does not repeat it");
+  assert.equal(costText(walk), "Free");
+  // And not on a day they are not on.
+  const saturday = on("2026-12-12", "morning");
+  assert.ok(!saturday.some((c) => c.refId === "berkeley-lawn-bowling-free-lessons" || c.refId === "hand-bpw-2026-12-13"));
+  assert.ok(saturday.some((c) => c.refId === "wayne-roderick-lectures"), "the Saturday garden talk runs in winter");
+  assert.ok(!on("2026-12-26", "morning").some((c) => c.refId === "wayne-roderick-lectures"), "no talk on Dec 26");
+  assert.ok(!on("2026-12-19", "afternoon").some((c) => c.refId === "botanic-garden-sunday-tour"));
+  assert.ok(on("2026-12-19", "afternoon").some((c) => c.refId === "botanic-garden-saturday-tour"));
+
+  // A small music room is an evening idea whose card says the calendar decides.
+  const tonight = runPicker(catalog, filters(wide), env()).candidates;
+  const rooms = tonight.filter((c) => c.kind.id === "live-music");
+  assert.ok(rooms.length >= 5, `only ${rooms.length} music rooms tonight`);
+  for (const r of rooms) {
+    assert.match(r.note ?? "", /Check the calendar/);
+    assert.match(cardCautionText(r) ?? "", /what is on that night/, "the card itself says the calendar decides");
+    assert.equal(r.flags.hoursUnknown, false, "a room with shows has a schedule, not opening hours");
+  }
+  // The board game cafe keeps real hours, and the Little Farm is shut on Mondays.
+  const cafe = tonight.find((c) => c.refId === "victory-point-cafe-berkeley");
+  assert.ok(cafe?.open, "the game cafe is open on a Thursday night");
+  assert.equal(openText(cafe, "2026-12-10"), "Open until 11pm");
+  assert.ok(!on("2026-12-14", "afternoon").some((c) => c.refId === "tilden-little-farm"), "closed on Mondays");
+  assert.ok(on("2026-12-15", "afternoon").some((c) => c.refId === "tilden-little-farm"));
 });
 
 test("show me 3 never repeats one reason on every card", () => {
