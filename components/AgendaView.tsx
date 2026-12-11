@@ -1,9 +1,9 @@
 "use client";
 
 import { ChevronRight, CloudRain } from "lucide-react";
-import { useMemo } from "react";
+import { useMemo, useRef } from "react";
 import { agendaDay, agendaLine, agendaTime, isFree, repeatWords } from "@/lib/format";
-import { agendaFor, type Agenda } from "@/lib/picker/agenda";
+import { AGENDA_TYPES, agendaCounts, agendaFor, narrowAgenda, type Agenda, type AgendaPick } from "@/lib/picker/agenda";
 import { daysBetween, formatClock, monthDay, weekdayName } from "@/lib/picker/time";
 import type { Scored } from "@/lib/picker/types";
 import { RAIN_LIKELY_PCT, windowWeather, type Forecast } from "@/lib/picker/weather";
@@ -56,6 +56,8 @@ export function AgendaView({
   forecast,
   span,
   onSpan,
+  pick,
+  onPick,
   onOpen,
 }: {
   /** every dated thing in the next 30 days (lib/picker/agenda.ts) */
@@ -64,11 +66,29 @@ export function AgendaView({
   forecast: Forecast | null;
   span: AgendaSpan;
   onSpan: (span: AgendaSpan) => void;
+  /** what the list is narrowed to */
+  pick: AgendaPick;
+  onPick: (pick: AgendaPick) => void;
   onOpen: (c: Scored) => void;
 }) {
   const week = useMemo(() => agendaFor(pool, today, 7), [pool, today]);
   const month = useMemo(() => agendaFor(pool, today, 30), [pool, today]);
-  const agenda: Agenda = span === "7" ? week : month;
+  const whole: Agenda = span === "7" ? week : month;
+  // The types on offer are the ones that have something in this stretch; the one picked stays even at zero.
+  const counts = useMemo(() => agendaCounts(whole), [whole]);
+  const every: { id: AgendaPick; label: string }[] = [{ id: "all", label: "All" }, { id: "free", label: "Free" }, ...AGENDA_TYPES.map((t) => ({ id: t.id, label: t.label }))];
+  const choices = every.filter((c) => c.id === "all" || c.id === pick || counts[c.id] > 0);
+  const agenda = useMemo(() => narrowAgenda(whole, pick), [whole, pick]);
+  const picked = choices.find((c) => c.id === pick)?.label ?? "All";
+
+  // The filter row stays in reach while the list scrolls. Picking a type from deep in
+  // the list brings the top of the narrowed list back under it, so the eye is not lost.
+  const top = useRef<HTMLDivElement>(null);
+  const choose = (next: AgendaPick) => {
+    onPick(next === pick ? "all" : next);
+    const el = top.current;
+    if (el && el.getBoundingClientRect().top < 0) el.scrollIntoView({ block: "start" });
+  };
   const rainy = (ymd: string) => (windowWeather(forecast, ymd, 9 * 60, 22 * 60)?.rainPct ?? 0) >= RAIN_LIKELY_PCT;
 
   return (
@@ -89,10 +109,32 @@ export function AgendaView({
         />
       </div>
 
-      {agenda.count === 0 && (
+      <div ref={top} className="ag-top" aria-hidden="true" />
+      {whole.count > 0 && (
+        <div className="ag-filters" role="group" aria-label="Show only">
+          {choices.map((c) => (
+            <button key={c.id} type="button" className="chip" aria-pressed={c.id === pick} onClick={() => choose(c.id)}>
+              {c.label}
+              {c.id !== "all" && <small>{counts[c.id]}</small>}
+            </button>
+          ))}
+        </div>
+      )}
+
+      {whole.count === 0 && (
         <div className="empty">
           <h2>Nothing listed yet</h2>
           <p>New listings arrive every morning.</p>
+        </div>
+      )}
+      {whole.count > 0 && agenda.count === 0 && (
+        <div className="empty">
+          <h2>Nothing under {picked} in these days</h2>
+          <div className="mt-3">
+            <button type="button" className="btn btn-primary btn-small" onClick={() => onPick("all")}>
+              Show everything
+            </button>
+          </div>
         </div>
       )}
 

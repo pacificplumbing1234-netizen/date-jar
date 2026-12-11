@@ -2267,13 +2267,54 @@ button:disabled {
 }
 
 /* ---- What's on: days, each a short list ---------------------------------------- */
+
+/* Where the list starts, for scrolling back to it. Sits just above the filter row's resting place. */
+.ag-top {
+  height: 0;
+  scroll-margin-top: env(safe-area-inset-top, 0px);
+}
+
+/* Narrow the list to one type. One row that scrolls sideways and stays in reach
+   at the top while the days scroll under it. */
+.ag-filters {
+  --filters-h: 4rem;
+  position: sticky;
+  top: env(safe-area-inset-top, 0px);
+  z-index: 3;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  height: var(--filters-h);
+  margin: 0.5rem -1.25rem 0;
+  padding-inline: 1.25rem;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scrollbar-width: none;
+  background: rgb(21 14 26 / 0.84);
+  -webkit-backdrop-filter: blur(16px);
+  backdrop-filter: blur(16px);
+}
+
+.ag-filters::-webkit-scrollbar {
+  display: none;
+}
+
+.ag-filters .chip {
+  flex: none;
+  white-space: nowrap;
+}
+
+.ag-filters .chip small {
+  font-variant-numeric: tabular-nums;
+}
 .ag-day {
-  margin-top: 0.75rem;
+  margin-top: 0.25rem;
 }
 
 .ag-head {
   position: sticky;
-  top: env(safe-area-inset-top, 0px);
+  /* under the filter row, which is 4rem tall */
+  top: calc(env(safe-area-inset-top, 0px) + 4rem);
   z-index: 2;
   display: flex;
   align-items: baseline;
@@ -2454,6 +2495,7 @@ button:disabled {
 
 @media (prefers-reduced-transparency: reduce) {
   .tabbar,
+  .ag-filters,
   .ag-head {
     background: var(--color-ink);
     -webkit-backdrop-filter: none;
@@ -2463,6 +2505,7 @@ button:disabled {
 
 @media (prefers-contrast: more) {
   .tabbar,
+  .ag-filters,
   .ag-head {
     background: var(--color-ink);
     -webkit-backdrop-filter: none;

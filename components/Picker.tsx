@@ -9,7 +9,7 @@ import { useJar } from "@/lib/jar/useJar";
 import { APP_NAME } from "@/lib/site";
 import { CUISINE_FAMILIES, type Catalog, type CuisineFamily } from "@/lib/schema";
 import { currentPosition } from "@/lib/geocode-home";
-import { agendaPool } from "@/lib/picker/agenda";
+import { agendaPool, type AgendaPick } from "@/lib/picker/agenda";
 import { windowsFor } from "@/lib/picker/candidates";
 import { PLACEHOLDER_START, roundForWeather, type Point } from "@/lib/picker/geo";
 import { mapsRouteUrl, mapsUrl } from "@/lib/picker/links";
@@ -108,6 +108,7 @@ export function Picker({ catalog, linking }: { catalog: Catalog; linking: boolea
   // The three places: the jar, the list of what is on, and our dates. An idea on screen sits over whichever is open.
   const [tab, setTab] = useState<Tab>("jar");
   const [span, setSpan] = useState<AgendaSpan>("7");
+  const [agendaPick, setAgendaPick] = useState<AgendaPick>("all");
   const shell = useRef<HTMLElement | null>(null);
   const [sheet, setSheet] = useState<"filters" | "settings" | null>(null);
   const [detail, setDetail] = useState<Scored | null>(null);
@@ -604,7 +605,7 @@ export function Picker({ catalog, linking }: { catalog: Catalog; linking: boolea
 
       {!result && tab === "on" && (
         <div className="view" data-leaving={viewLeaving}>
-          <AgendaView pool={pool} today={today} forecast={forecast} span={span} onSpan={setSpan} onOpen={openDetail} />
+          <AgendaView pool={pool} today={today} forecast={forecast} span={span} onSpan={setSpan} pick={agendaPick} onPick={setAgendaPick} onOpen={openDetail} />
         </div>
       )}
 

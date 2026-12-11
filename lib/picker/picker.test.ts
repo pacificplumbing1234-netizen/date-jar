@@ -28,7 +28,7 @@ import {
   whereText,
 } from "../format";
 import { defaultSettings } from "../storage";
-import { AGENDA_DAYS, agendaFor, agendaPool } from "./agenda";
+import { AGENDA_DAYS, AGENDA_TYPES, agendaCounts, agendaFor, agendaPool, agendaTypeOf, narrowAgenda } from "./agenda";
 import { annualRunsOn, buildCandidates, placeLabel, recurringOccursOn, windowsFor } from "./candidates";
 import { estimateDrive, PLACEHOLDER_START, regionOf } from "./geo";
 import { clockMin, openSpans } from "./hours";
@@ -607,6 +607,7 @@ test("what's on lists every dated thing once, in order, and nothing else", () =>
   assert.ok(pool.length > 0, "something is on in the next 30 days");
   assert.ok(pool.every((c) => c.type === "event" || c.type === "annual" || c.type === "recurring"), "only things with a date of their own");
   assert.ok(pool.every((c) => c.date >= today && c.date <= addDays(today, AGENDA_DAYS - 1)), "all inside the stretch");
+  assert.equal(new Set(pool.map((c) => c.id)).size, pool.length, "every row has an id of its own, two showings on one day included");
 
   for (const span of [7, 30]) {
     const agenda = agendaFor(pool, today, span);
@@ -652,4 +653,42 @@ test("what's on lists every dated thing once, in order, and nothing else", () =>
   if (untimed) assert.equal(agendaTime(untimed).exact, false);
   assert.ok(pool.filter(isFree).every((c) => c.cost.activity !== null), "Free is only said when the listing said it");
   assert.ok(!/min/.test(agendaLine(timed).main) && /^\d+ min$/.test(agendaLine(timed).drive ?? "0 min"));
+});
+
+test("what's on can be narrowed to one type, and every kind has a type", () => {
+  const e = env();
+  const today = pacific(e.now).ymd;
+  const month = agendaFor(agendaPool(catalog, e), today, 30);
+  const counts = agendaCounts(month);
+  assert.equal(counts.all, month.count);
+
+  // Every kind that can carry a date is placed by name, not left to the fallback.
+  const named = new Set<string>(AGENDA_TYPES.flatMap((t) => [...t.kinds]));
+  const unnamed = catalog.kinds.filter((k) => k.source !== "template" && !named.has(k.id)).map((k) => k.id);
+  assert.deepEqual(unnamed, [], "a new kind needs a line in AGENDA_TYPES");
+  // And no kind is claimed by two types.
+  assert.equal(named.size, AGENDA_TYPES.reduce((n, t) => n + t.kinds.length, 0));
+
+  // The types split the list: each thing is in exactly one.
+  assert.equal(AGENDA_TYPES.reduce((n, t) => n + counts[t.id], 0), month.count);
+
+  for (const t of AGENDA_TYPES) {
+    const narrowed = narrowAgenda(month, t.id);
+    assert.equal(narrowed.count, counts[t.id], `${t.label} shows what its chip counts`);
+    const shown = [...narrowed.days.flatMap((d) => d.items), ...narrowed.repeats.map((r) => r.next)];
+    assert.ok(shown.every((c) => agendaTypeOf(c.kind) === t.id));
+    assert.ok(narrowed.days.every((d) => d.items.length > 0), "no empty days are left behind");
+  }
+  assert.ok(counts.music > 0 && counts.shows > 0 && counts.outdoors > 0, "the common ones have something in December");
+
+  const free = narrowAgenda(month, "free");
+  assert.equal(free.count, counts.free);
+  assert.ok([...free.days.flatMap((d) => d.items), ...free.repeats.map((r) => r.next)].every(isFree));
+  assert.equal(narrowAgenda(month, "all"), month);
+  // A film at the museum is a show, a market is a market, a guided walk is outdoors.
+  const kind = (id: string) => catalog.kinds.find((k) => k.id === id)!;
+  assert.equal(agendaTypeOf(kind("theater")), "shows");
+  assert.equal(agendaTypeOf(kind("farmers-market")), "markets");
+  assert.equal(agendaTypeOf(kind("guided-walk")), "outdoors");
+  assert.equal(agendaTypeOf({ id: "some-new-kind", group: "culture" }), "shows");
 });

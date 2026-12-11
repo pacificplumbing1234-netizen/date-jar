@@ -2,6 +2,7 @@
 // just because the jar did not draw it. No distance, budget or weather filter
 // here (each row says how far and the sheet says how much); only what the
 // picker never shows anyway: the never list, hidden items, things already over.
+import { isFree } from "../format";
 import type { Catalog } from "../schema";
 import { buildCandidates, wholeDays } from "./candidates";
 import { historyStats, scoreCandidate } from "./score";
@@ -43,13 +44,21 @@ export function agendaPool(catalog: Catalog, env: Env, span = AGENDA_DAYS): Scor
   const stats = historyStats(env.history, today);
   // Places and home dates have no date of their own, so they are not built at all.
   const dated: Catalog = { ...catalog, spots: [] };
-  return buildCandidates(dated, wholeDays(env, span), env)
+  const pool = buildCandidates(dated, wholeDays(env, span), env)
     .filter((c) => c.type === "event" || c.type === "annual" || c.type === "recurring")
     .map((c) => {
       const wx = windowWeather(env.forecast, c.date, c.suggestedStart, c.suggestedStart + Math.min(c.minutes, 180));
       return scoreCandidate(c, stats, wx, env.settings.foodLove);
     })
     .sort(byStart);
+  // Two showings on one day (a matinee and an evening) share an id in the picker, which only ever
+  // keeps one. Here both are listed, so the later ones get an id of their own.
+  const used = new Map<string, number>();
+  return pool.map((c) => {
+    const n = used.get(c.id) ?? 0;
+    used.set(c.id, n + 1);
+    return n === 0 ? c : { ...c, id: `${c.id}:${n + 1}` };
+  });
 }
 
 /** The pool cut to the first `span` days and grouped: by day, with anything on several days listed once. */
@@ -77,4 +86,67 @@ export function agendaFor(pool: Scored[], today: string, span: number): Agenda {
     repeats: [...repeats.values()].sort((a, b) => byStart(a.next, b.next)),
     count: datesOf.size,
   };
+}
+
+// ---- narrowing the list ---------------------------------------------------------------
+// A long list is easier with a few plain types to pick from. They are coarser
+// than the 48 kinds on purpose: "is there any music on?" is the question, not
+// "free live music or ticketed live music?".
+
+export const AGENDA_TYPES = [
+  { id: "music", label: "Music", kinds: ["live-music", "live-music-free"] },
+  { id: "shows", label: "Comedy & shows", kinds: ["comedy-show", "theater", "outdoor-movie"] },
+  { id: "art", label: "Art", kinds: ["gallery-opening", "art-walk", "free-museum-day", "bookstore-cafe"] },
+  { id: "talks", label: "Talks & classes", kinds: ["talk-lecture", "cooking-class", "wine-cider-tasting"] },
+  {
+    id: "outdoors",
+    label: "Outdoors",
+    kinds: ["guided-walk", "bike-ride", "bike-party", "stargazing", "botanical-garden", "shoreline-walk", "paddle", "hike-short", "hike-big", "picnic", "sunset-spot", "sunrise-spot", "takeout-park-picnic", "ferry-ride", "tourists-at-home", "steam-train-carousel"],
+  },
+  { id: "markets", label: "Markets & fairs", kinds: ["farmers-market", "street-fair", "festival", "food-truck-night"] },
+  { id: "seasonal", label: "Seasonal", kinds: ["holiday-market-lights", "seasonal"] },
+  { id: "active", label: "Dancing & games", kinds: ["dance", "bowling-arcade", "climbing-gym", "roller-skating", "game-cafe"] },
+  { id: "food", label: "Food", kinds: ["new-restaurant", "brunch", "cheap-eats-crawl", "dessert-crawl"] },
+] as const;
+
+export type AgendaTypeId = (typeof AGENDA_TYPES)[number]["id"];
+/** What the list is narrowed to: everything, only what is free for certain, or one type. */
+export type AgendaPick = "all" | "free" | AgendaTypeId;
+
+const TYPE_OF_KIND = new Map<string, AgendaTypeId>(AGENDA_TYPES.flatMap((t) => t.kinds.map((k) => [k, t.id] as [string, AgendaTypeId])));
+/** A kind added later without a type still lands somewhere sensible, by its group. */
+const TYPE_OF_GROUP: Record<Scored["kind"]["group"], AgendaTypeId> = {
+  outdoors: "outdoors",
+  food: "food",
+  culture: "shows",
+  active: "active",
+  events: "markets",
+  home: "active",
+  "micro-adventure": "outdoors",
+};
+
+export function agendaTypeOf(kind: { id: string; group: Scored["kind"]["group"] }): AgendaTypeId {
+  return TYPE_OF_KIND.get(kind.id) ?? TYPE_OF_GROUP[kind.group];
+}
+
+const matches = (c: Scored, pick: AgendaPick) => pick === "all" || (pick === "free" ? isFree(c) : agendaTypeOf(c.kind) === pick);
+
+/** The same list, narrowed. Days left with nothing are dropped. */
+export function narrowAgenda(agenda: Agenda, pick: AgendaPick): Agenda {
+  if (pick === "all") return agenda;
+  const days = agenda.days.map((d) => ({ ymd: d.ymd, items: d.items.filter((c) => matches(c, pick)) })).filter((d) => d.items.length > 0);
+  const repeats = agenda.repeats.filter((r) => matches(r.next, pick));
+  return { days, repeats, count: new Set([...days.flatMap((d) => d.items), ...repeats.map((r) => r.next)].map((c) => c.refId)).size };
+}
+
+/** How many different things each choice would show, so an empty one is never offered. */
+export function agendaCounts(agenda: Agenda): Record<AgendaPick, number> {
+  const seen = new Map<string, Scored>();
+  for (const c of [...agenda.days.flatMap((d) => d.items), ...agenda.repeats.map((r) => r.next)]) if (!seen.has(c.refId)) seen.set(c.refId, c);
+  const counts = Object.fromEntries([["all", seen.size], ["free", 0], ...AGENDA_TYPES.map((t) => [t.id, 0])]) as Record<AgendaPick, number>;
+  for (const c of seen.values()) {
+    counts[agendaTypeOf(c.kind)]++;
+    if (isFree(c)) counts.free++;
+  }
+  return counts;
 }
