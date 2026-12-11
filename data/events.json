@@ -1,6 +1,136 @@
 {
-  "generatedAt": "2026-12-11T19:29:52.508Z",
+  "generatedAt": "2026-12-11T19:38:06.416Z",
   "events": [
+    {
+      "id": "ev-012b640fbd",
+      "kind": "comedy-show",
+      "title": "Friday Night Funnies",
+      "occurrences": [
+        {
+          "start": "2026-12-11T08:00:00.000Z"
+        }
+      ],
+      "venue": null,
+      "city": "Oakland",
+      "neighborhood": null,
+      "zone": "oakland",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "Standup comedy night, a Reader's Poll winner for best comedy in the East Bay.",
+      "url": "https://www.visitoakland.com/event/friday-night-funnies/36247/",
+      "source": "visit-oakland",
+      "sponsored": false,
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "id": "ev-3635c947e7",
+      "kind": "live-music",
+      "title": "Karaoke Night with Root'd in the 510",
+      "occurrences": [
+        {
+          "start": "2026-12-11T08:00:00.000Z"
+        }
+      ],
+      "venue": "Root'd in the 510",
+      "city": "Oakland",
+      "neighborhood": null,
+      "zone": "oakland",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "Monthly 21+ karaoke night at a cannabis dispensary in Oakland.",
+      "url": "https://www.visitoakland.com/event/karaoke-night-with-rootd-in-the-510/33676/",
+      "source": "visit-oakland",
+      "sponsored": false,
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "id": "ev-8c6551228b",
+      "kind": "live-music",
+      "title": "Olivia Rodrigo: The Unraveled Tour",
+      "occurrences": [
+        {
+          "start": "2026-12-11T08:00:00.000Z"
+        }
+      ],
+      "venue": "Oakland Arena",
+      "city": "Oakland",
+      "neighborhood": null,
+      "zone": "oakland",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "Olivia Rodrigo tours Oakland Arena with two nights of live pop.",
+      "url": "https://www.visitoakland.com/event/olivia-rodrigo%3a-the-unraveled-tour/36228/",
+      "source": "visit-oakland",
+      "sponsored": false,
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "id": "ev-8583d2a782",
+      "kind": "holiday-market-lights",
+      "title": "Twas the Night",
+      "occurrences": [
+        {
+          "start": "2026-12-11T08:00:00.000Z"
+        }
+      ],
+      "venue": "Children's Fairyland",
+      "city": "Oakland",
+      "neighborhood": null,
+      "zone": "lake-merritt",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "outside",
+      "vibes": [
+        "romantic",
+        "cozy"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "Night before Fairy Winterland opens, with twinkling lights taking over the park.",
+      "url": "https://www.visitoakland.com/event/twas-the-night/36180/",
+      "source": "visit-oakland",
+      "sponsored": false,
+      "firstSeen": "2026-12-11"
+    },
     {
       "id": "ev-d8e654c113",
       "kind": "farmers-market",
@@ -36,40 +166,6 @@
       "summary": "A weekly Friday farmers market at Civic Center Plaza with affordable fruit and vegetables.",
       "url": "https://www.pointrichmond.com/event/richmond-certified-farmers-market-28/",
       "source": "point-richmond",
-      "sponsored": false,
-      "firstSeen": "2026-12-11"
-    },
-    {
-      "id": "ev-5355083549",
-      "kind": "seasonal",
-      "title": "At-Home Wreathmaking Kit (pick-up)",
-      "occurrences": [
-        {
-          "start": "2026-12-11T17:00:00.000Z",
-          "end": "2026-12-12T01:00:00.000Z"
-        }
-      ],
-      "venue": "UC Botanical Garden",
-      "city": "Berkeley",
-      "neighborhood": null,
-      "zone": "berkeley",
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": true,
-      "setting": "either",
-      "vibes": [
-        "cozy",
-        "chill"
-      ],
-      "minutes": null,
-      "dateScore": 6,
-      "summary": "Pick up a wreath-making kit at the UC Botanical Garden and build it together at home.",
-      "url": "https://botanicalgarden.berkeley.edu/event/at-home-wreathmaking-kit-pick-up-2/",
-      "source": "uc-botanical-garden",
       "sponsored": false,
       "firstSeen": "2026-12-11"
     },
@@ -579,39 +675,6 @@
       "firstSeen": "2026-12-11"
     },
     {
-      "id": "ev-f84f852a40",
-      "kind": "botanical-garden",
-      "title": "Gardens at Lake Merritt",
-      "occurrences": [
-        {
-          "start": "2026-12-12T08:00:00.000Z"
-        }
-      ],
-      "venue": "Gardens at Lake Merritt",
-      "city": "Oakland",
-      "neighborhood": null,
-      "zone": "oakland",
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "outside",
-      "vibes": [
-        "chill",
-        "romantic"
-      ],
-      "minutes": null,
-      "dateScore": 6,
-      "summary": "A monthly rotation of Lake Merritt garden walks, featuring different gardens each Saturday.",
-      "url": "https://www.visitoakland.com/event/gardens-at-lake-merritt/32578/",
-      "source": "visit-oakland",
-      "sponsored": false,
-      "firstSeen": "2026-12-11"
-    },
-    {
       "id": "ev-553ef3f26b",
       "kind": "holiday-market-lights",
       "title": "Hella Plants Holiday Market Oakland - Bay Area",
@@ -880,6 +943,40 @@
       "firstSeen": "2026-12-11"
     },
     {
+      "id": "ev-f94f4bcd44",
+      "kind": "gallery-opening",
+      "title": "2026 FM Annual: \"I Left My Heart In Oakland\" ARTIST RECEPTION",
+      "occurrences": [
+        {
+          "start": "2026-12-12T21:00:00.000Z",
+          "end": "2026-12-13T01:00:00.000Z"
+        }
+      ],
+      "venue": "FM Gallery",
+      "city": "Oakland",
+      "neighborhood": null,
+      "zone": "oakland",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "Artist reception for a studio group show on the year theme Oakland.",
+      "url": "https://oaklandartmurmur.org/event/2026-fm-annual-i-left-my-heart-in-oakland-reception-2/",
+      "source": "oakland-art-murmur",
+      "sponsored": false,
+      "firstSeen": "2026-12-11"
+    },
+    {
       "id": "ev-5ceffe2b3d",
       "kind": "live-music-free",
       "title": "Erin Jung Flute Capstone",
@@ -914,6 +1011,73 @@
       "firstSeen": "2026-12-11"
     },
     {
+      "id": "ev-9863f66977",
+      "kind": "talk-lecture",
+      "title": "Tilt Toward Joy, Artists' Talks with Maricris Briones Hansen and Jenny Hacker at GearBox Gallery",
+      "occurrences": [
+        {
+          "start": "2026-12-12T22:00:00.000Z",
+          "end": "2026-12-13T00:00:00.000Z"
+        }
+      ],
+      "venue": "GearBox Gallery",
+      "city": "Oakland",
+      "neighborhood": null,
+      "zone": "oakland",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "cozy",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "Artists talk on color and play with two gallery artists, on view through December 19.",
+      "url": "https://oaklandartmurmur.org/event/tilt-toward-joy-artists-talks-with-maricris-briones-hansen-and-jenny-hacker-at-gearbox-gallery/",
+      "source": "oakland-art-murmur",
+      "sponsored": false,
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "id": "ev-adda5ed4e7",
+      "kind": "talk-lecture",
+      "title": "Second Sight, Artist Talk with Joy Every at GearBox Gallery",
+      "occurrences": [
+        {
+          "start": "2026-12-12T22:00:00.000Z",
+          "end": "2026-12-13T00:00:00.000Z"
+        }
+      ],
+      "venue": "GearBox Gallery",
+      "city": "Oakland",
+      "neighborhood": null,
+      "zone": "oakland",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "cozy"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "Artist Joy Every discusses her nature-themed Second Sight exhibition with two others.",
+      "url": "https://oaklandartmurmur.org/event/second-sight-artist-talk-with-joy-every-at-gearbox-gallery/",
+      "source": "oakland-art-murmur",
+      "sponsored": false,
+      "firstSeen": "2026-12-11"
+    },
+    {
       "id": "ev-c6f957272f",
       "kind": "talk-lecture",
       "title": "Roundtable Reading / The Golden Swift by Lev Grossman",
@@ -944,6 +1108,73 @@
       "summary": "A roundtable reading and discussion of Lev Grossman's The Golden Swift, a story about a magical train.",
       "url": "https://bampfa.org/event/roundtable-reading-golden-swift-lev-grossman",
       "source": "bampfa",
+      "sponsored": false,
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "id": "ev-a67e2bf9e4",
+      "kind": "gallery-opening",
+      "title": "Opening Reception - Mercury 20 at 20",
+      "occurrences": [
+        {
+          "start": "2026-12-12T23:00:00.000Z",
+          "end": "2026-12-13T01:00:00.000Z"
+        }
+      ],
+      "venue": "Mercury Twenty Gallery",
+      "city": "Oakland",
+      "neighborhood": null,
+      "zone": "oakland",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "Opening reception marking twenty years of an artist-run Oakland gallery.",
+      "url": "https://oaklandartmurmur.org/event/opening-reception-mercury-20-at-20/",
+      "source": "oakland-art-murmur",
+      "sponsored": false,
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "id": "ev-31fdefd580",
+      "kind": "street-fair",
+      "title": "Closing Reception: Hindsight is 20/20 - Wayne Armstrong, Patrick Crotty, Gina Gaiser, Pam Jue, Sandra Wong Orloff, Alexander Yoshikawa",
+      "occurrences": [
+        {
+          "start": "2026-12-12T23:00:00.000Z",
+          "end": "2026-12-13T01:00:00.000Z"
+        }
+      ],
+      "venue": "Manna Gallery",
+      "city": "Oakland",
+      "neighborhood": "Uptown",
+      "zone": "oakland",
+      "cost": {
+        "free": true,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "outside",
+      "vibes": [
+        "social",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "Closing party for a group show with a 25th Street block party alongside neighboring galleries.",
+      "url": "https://oaklandartmurmur.org/event/closing-reception-hindsight-is-20-20-wayne-armstrong-patrick-crotty-gina-gaiser-pam-jue-sandra-wong-orloff-alexander-yoshikawa/",
+      "source": "oakland-art-murmur",
       "sponsored": false,
       "firstSeen": "2026-12-11"
     },
@@ -1011,6 +1242,40 @@
       "summary": "A holiday concert at the historic Beebe Memorial Cathedral in Oakland.",
       "url": "https://www.visitoakland.com/event/2026-christmas-at-the-cathedral/36227/",
       "source": "visit-oakland",
+      "sponsored": false,
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "id": "ev-c5ffbf1062",
+      "kind": "talk-lecture",
+      "title": "Discover Suul: A Live Demonstration of Korean Brewing, Culture, and Tradition",
+      "occurrences": [
+        {
+          "start": "2026-12-13T02:00:00.000Z",
+          "end": "2026-12-13T04:00:00.000Z"
+        }
+      ],
+      "venue": "Oakland Asian Cultural Center",
+      "city": "Oakland",
+      "neighborhood": null,
+      "zone": "oakland-chinatown",
+      "cost": {
+        "free": true,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "cozy",
+        "adventurous"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "Live demonstration of Korean brewing, culture and tradition at the Oakland Asian Cultural Center.",
+      "url": "https://oacc.cc/event/suul-demo/",
+      "source": "oacc",
       "sponsored": false,
       "firstSeen": "2026-12-11"
     },
@@ -1145,6 +1410,40 @@
       "summary": "Martin Scorsese's adaptation of Edith Wharton's novel about a Gilded Age New York romance.",
       "url": "https://bampfa.org/event/age-innocence",
       "source": "bampfa",
+      "sponsored": false,
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "id": "ev-a80e171f98",
+      "kind": "cooking-class",
+      "title": "Suul: From Kitchen to Table",
+      "occurrences": [
+        {
+          "start": "2026-12-14T00:00:00.000Z",
+          "end": "2026-12-14T04:00:00.000Z"
+        }
+      ],
+      "venue": "Oakland Asian Cultural Center",
+      "city": "Oakland",
+      "neighborhood": null,
+      "zone": "oakland-chinatown",
+      "cost": {
+        "free": true,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "cozy",
+        "adventurous"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "Program on Korean food from kitchen to table at the Oakland Asian Cultural Center.",
+      "url": "https://oacc.cc/event/suul-dinner/",
+      "source": "oacc",
       "sponsored": false,
       "firstSeen": "2026-12-11"
     },
@@ -1292,6 +1591,40 @@
       "firstSeen": "2026-12-11"
     },
     {
+      "id": "ev-21d770831e",
+      "kind": "botanical-garden",
+      "title": "Winter Wellness: Yoga, Evening Stroll & Tea Ceremony",
+      "occurrences": [
+        {
+          "start": "2026-12-15T02:00:00.000Z",
+          "end": "2026-12-15T04:00:00.000Z"
+        }
+      ],
+      "venue": "Ruth Bancroft Garden",
+      "city": "Walnut Creek",
+      "neighborhood": null,
+      "zone": "walnut-creek",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "outside",
+      "vibes": [
+        "romantic",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "Evening yoga, a garden stroll through glowing lights, and a tea ceremony.",
+      "url": "https://www.ruthbancroftgarden.org/event/winter-wellness-yoga-evening-stroll-tea-ceremony/",
+      "source": "ruth-bancroft-garden",
+      "sponsored": false,
+      "firstSeen": "2026-12-11"
+    },
+    {
       "id": "ev-d2c256751f",
       "kind": "bike-ride",
       "title": "Bikes Burgers Brews",
@@ -1330,6 +1663,40 @@
       "summary": "A relaxed weekly Tuesday night group ride ending with burgers and beers, all rider levels welcome.",
       "url": "https://bikeeastbay.org/event/bike-burgers-brews/2026-12-15/",
       "source": "bike-east-bay",
+      "sponsored": false,
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "id": "ev-6ef87b8615",
+      "kind": "botanical-garden",
+      "title": "Winter Wellness: Sound Bath, Evening Stroll, & Tea Ceremony",
+      "occurrences": [
+        {
+          "start": "2026-12-16T02:00:00.000Z",
+          "end": "2026-12-16T04:00:00.000Z"
+        }
+      ],
+      "venue": "The Ruth Bancroft Garden",
+      "city": "Walnut Creek",
+      "neighborhood": null,
+      "zone": "walnut-creek",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "outside",
+      "vibes": [
+        "chill",
+        "romantic"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "Sound bath, glowing garden stroll and tea ceremony on a winter evening.",
+      "url": "https://www.ruthbancroftgarden.org/event/sound-bath-12-15/",
+      "source": "ruth-bancroft-garden",
       "sponsored": false,
       "firstSeen": "2026-12-11"
     },
@@ -1643,6 +2010,40 @@
       "summary": "A slideshow on unusual conifers, then a guided or self-guided walk through the UC Botanical Garden.",
       "url": "https://botanicalgarden.berkeley.edu/event/explore-conifers-of-the-garden/",
       "source": "uc-botanical-garden",
+      "sponsored": false,
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "id": "ev-bfec53d05b",
+      "kind": "holiday-market-lights",
+      "title": "Garden of D'Lights Themed Night: Holiday Sweater Night",
+      "occurrences": [
+        {
+          "start": "2026-12-19T01:30:00.000Z",
+          "end": "2026-12-19T04:00:00.000Z"
+        }
+      ],
+      "venue": "Ruth Bancroft Garden",
+      "city": "Walnut Creek",
+      "neighborhood": null,
+      "zone": "walnut-creek",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": true,
+      "setting": "outside",
+      "vibes": [
+        "social",
+        "romantic"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "Ugly sweater night among thousands of garden lights, with hot cocoa and spiced wine.",
+      "url": "https://www.ruthbancroftgarden.org/event/garden-of-dlights-themed-night-holiday-sweater-night/",
+      "source": "ruth-bancroft-garden",
       "sponsored": false,
       "firstSeen": "2026-12-11"
     },
@@ -2020,6 +2421,40 @@
       "summary": "A free New Year's Day walk up Berkeley's stairways, from Live Oak Park to Indian Rock and the Rose Garden.",
       "url": "https://www.berkeleypaths.org/upcoming-events/2027/1/1/step-into-new-year",
       "source": "berkeley-path-wanderers",
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "id": "ev-eba07d552e",
+      "kind": "holiday-market-lights",
+      "title": "Garden of D'Lights Themed Night: Disco Night",
+      "occurrences": [
+        {
+          "start": "2027-01-02T01:30:00.000Z",
+          "end": "2027-01-02T03:30:00.000Z"
+        }
+      ],
+      "venue": "Ruth Bancroft Garden",
+      "city": "Walnut Creek",
+      "neighborhood": null,
+      "zone": "walnut-creek",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": true,
+      "setting": "outside",
+      "vibes": [
+        "social",
+        "active"
+      ],
+      "minutes": null,
+      "dateScore": 9,
+      "summary": "New Year's Day disco night among garden lights, lasers and hot drinks.",
+      "url": "https://www.ruthbancroftgarden.org/event/garden-of-dlights-themed-night-disco-night/",
+      "source": "ruth-bancroft-garden",
+      "sponsored": false,
       "firstSeen": "2026-12-11"
     },
     {
