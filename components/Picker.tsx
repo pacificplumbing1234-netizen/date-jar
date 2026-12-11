@@ -431,7 +431,7 @@ export function Picker({ catalog }: { catalog: Catalog }) {
   // ---- render -----------------------------------------------------------------
 
   return (
-    <main className="shell" data-settling={settling || undefined}>
+    <main className="shell" data-settling={settling || undefined} data-mood={result || nextUp ? "candle" : "dusk"}>
       <header className="topbar">
         {result ? (
           <button type="button" className="back-btn" onClick={goHome}>

@@ -38,6 +38,7 @@ Local keys go in `.env.local` (git-ignored). In GitHub they are Actions secrets.
 - Official RSS or Atom feeds only. Respect robots.txt. Never scrape, never work around a block. One User-Agent, set in `lib/site.ts`.
 - Never geocode events on a schedule (Nominatim policy). Events get a zone from `places.json`.
 - The bar is a very premium, polished feel (Blake, 2026-12-10). Judge every UI change against it: fewer things, each done with care.
+- Colors (Blake, 2026-12-11): a plum night sky with blush text, a blend of the "Dusk" and "Candlelight" mockups he picked. The glow has two moods that cross-fade (`.shell` in `app/globals.css`, `data-mood` in `Picker.tsx`): dusk (rose and gold) while the question is open, candlelight (redder, from above) once an idea is on screen or a plan is locked in. The main button is blush. Icons come from `node scripts/make-icons.mjs`.
 - UI work follows the Emil Kowalski skills (`emil-design-eng`, `apple-design`, `mobile-native`, `review-animations`, `pick-ui-library`). Install with `npx skills@latest add emilkowalski/skills`. Drawer is Base UI Drawer and toasts are Sonner, per `pick-ui-library`.
 - Blake works from his phone. Keep messages to him short.
 

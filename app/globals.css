@@ -3,15 +3,16 @@
 /* ------------------------------------------------------------------ tokens */
 
 @theme {
-  /* Warm near-black and cream, shared with Good News Daily: calm at night. */
-  --color-ink: #14110e;
-  --color-ink-2: #1d1915;
-  --color-ink-3: #2a241d;
-  --color-paper: #f6efe4;
-  --color-paper-dim: #cdc4b5;
-  --color-paper-faint: #958c7f; /* 5.2:1 on ink, the lowest contrast used for text */
-  --color-line: rgb(246 239 228 / 0.12);
-  --color-rose: #ff8f78;
+  /* A plum night sky with blush text: dusk and candlelight (Blake, 2026-12-11).
+     The glow over it changes with the screen, see ".shell" below. */
+  --color-ink: #150e1a;
+  --color-ink-2: #1f1626;
+  --color-ink-3: #2b2035;
+  --color-paper: #f8ede6;
+  --color-paper-dim: #d1c5c0;
+  --color-paper-faint: #9b8f8f; /* 5.6:1 on a card (ink-2), the lowest contrast used for text */
+  --color-line: rgb(248 237 230 / 0.12);
+  --color-rose: #ff7d8c;
 
   /* One accent per group of date kinds (components/KindChip.tsx mirrors these). */
   --color-outdoors: #7fd88f;
@@ -90,14 +91,50 @@ button:disabled {
   max-width: 30rem;
   margin-inline: auto;
   padding: calc(env(safe-area-inset-top, 0px) + 0.75rem) 1.25rem calc(env(safe-area-inset-bottom, 0px) + 1.25rem);
+  background: var(--color-ink);
+  isolation: isolate; /* the glow layers sit behind the content, above the page color */
+}
+
+/* The light in the room, in two moods. Dusk while the question is open: a rose
+   and gold sunset over the night sky. Candlelight once there is an idea on
+   screen or a plan locked in: warmer and redder, lit from above. A gradient
+   cannot be transitioned but opacity can, so the two layers cross-fade. */
+.shell::before,
+.shell::after {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto;
+  height: 100dvh;
+  z-index: -1;
+  pointer-events: none;
+  transition: opacity 700ms ease;
+}
+
+.shell::before {
   background:
-    radial-gradient(120% 55% at 50% -8%, rgb(255 143 120 / 0.13), transparent 62%),
-    var(--color-ink);
+    radial-gradient(120% 56% at 8% -10%, rgb(255 92 132 / 0.36), transparent 68%),
+    radial-gradient(120% 52% at 96% -12%, rgb(255 174 84 / 0.28), transparent 66%),
+    radial-gradient(140% 40% at 50% 112%, rgb(150 104 255 / 0.14), transparent 64%);
+}
+
+.shell::after {
+  background:
+    radial-gradient(130% 60% at 50% -14%, rgb(255 84 112 / 0.34), transparent 68%),
+    radial-gradient(110% 46% at 100% 4%, rgb(255 160 96 / 0.14), transparent 64%);
+  opacity: 0;
+}
+
+.shell[data-mood="candle"]::before {
+  opacity: 0;
+}
+
+.shell[data-mood="candle"]::after {
+  opacity: 1;
 }
 
 @media (min-width: 40rem) {
   body:has(.shell) {
-    background: #0c0a08;
+    background: #0b0810;
   }
   .shell {
     box-shadow:
@@ -204,7 +241,7 @@ button:disabled {
   padding: 0 0.875rem;
   border-radius: 999px;
   border: 1px solid var(--color-line);
-  background: rgb(246 239 228 / 0.05);
+  background: rgb(248 237 230 / 0.05);
   font-size: 0.8125rem;
   font-variant-numeric: tabular-nums;
   color: var(--color-paper-dim);
@@ -558,15 +595,16 @@ button:disabled {
   flex: none;
 }
 
+/* The main action, in candlelight: blush, a touch deeper at the foot. */
 .btn-primary {
-  background: var(--color-paper);
+  background: linear-gradient(180deg, #fff1e8, #f9d8cd);
   color: var(--color-ink);
 }
 
 .btn-quiet {
-  background: rgb(246 239 228 / 0.09);
+  background: rgb(248 237 230 / 0.09);
   color: var(--color-paper);
-  border: 1px solid rgb(246 239 228 / 0.14);
+  border: 1px solid rgb(248 237 230 / 0.14);
 }
 
 .btn-small {
@@ -587,13 +625,13 @@ button:disabled {
 
 @media (hover: hover) and (pointer: fine) {
   .btn-primary:hover:not(:disabled) {
-    background: #fff;
+    background: linear-gradient(180deg, #fff8f3, #fbe3da);
   }
   .btn-quiet:hover:not(:disabled),
   .icon-btn:hover,
   .link-btn:hover,
   .chip:hover:not([aria-pressed="true"]) {
-    background: rgb(246 239 228 / 0.14);
+    background: rgb(248 237 230 / 0.14);
   }
 }
 
@@ -613,7 +651,7 @@ button:disabled {
   min-height: 3.75rem;
   border-radius: 1rem;
   border: 1px solid var(--color-line);
-  background: rgb(246 239 228 / 0.05);
+  background: rgb(248 237 230 / 0.05);
   font-size: 0.8125rem;
   font-weight: 550;
   color: var(--color-paper-dim);
@@ -643,7 +681,7 @@ button:disabled {
   font-size: 0.875rem;
   color: var(--color-paper-faint);
   text-decoration: underline;
-  text-decoration-color: rgb(246 239 228 / 0.25);
+  text-decoration-color: rgb(248 237 230 / 0.25);
   text-underline-offset: 0.2em;
 }
 
@@ -662,7 +700,7 @@ button:disabled {
   min-height: 2.75rem;
   padding: 0 1rem;
   border-radius: 999px;
-  border: 1px solid rgb(246 239 228 / 0.16);
+  border: 1px solid rgb(248 237 230 / 0.16);
   background: transparent;
   font-size: 0.9375rem;
   font-weight: 500;
@@ -721,7 +759,7 @@ button:disabled {
   height: 1.625rem;
   padding: 0 0.6rem;
   border-radius: 999px;
-  background: rgb(246 239 228 / 0.08);
+  background: rgb(248 237 230 / 0.08);
   font-size: 0.75rem;
   color: var(--color-paper-dim);
 }
@@ -755,7 +793,7 @@ button:disabled {
   gap: 0.5rem;
   padding: 0.625rem 0.875rem;
   border-radius: 0.875rem;
-  background: rgb(246 239 228 / 0.06);
+  background: rgb(248 237 230 / 0.06);
   font-size: 0.875rem;
   line-height: 1.4;
   color: var(--color-paper-dim);
@@ -786,8 +824,8 @@ button:disabled {
   padding: 1.25rem 1.25rem 1.125rem;
   border-radius: 1.5rem;
   background: var(--color-ink-2);
-  border: 1px solid rgb(246 239 228 / 0.1);
-  border-top-color: rgb(246 239 228 / 0.18); /* light catching the top edge */
+  border: 1px solid rgb(248 237 230 / 0.1);
+  border-top-color: rgb(248 237 230 / 0.18); /* light catching the top edge */
   box-shadow: 0 1.25rem 3rem rgb(0 0 0 / 0.35);
   overflow: hidden;
   opacity: 1;
@@ -954,7 +992,7 @@ button:disabled {
   min-height: 2.75rem;
   padding: 0 0.75rem;
   border-radius: 999px;
-  border: 1px dashed rgb(246 239 228 / 0.3);
+  border: 1px dashed rgb(248 237 230 / 0.3);
   font-size: 0.875rem;
   font-weight: 550;
   color: var(--color-paper);
@@ -1015,8 +1053,8 @@ button:disabled {
   padding: var(--bar-pad-top) 1.25rem var(--bar-pad-bottom);
   background: linear-gradient(
     to bottom,
-    rgb(20 17 14 / 0),
-    rgb(20 17 14 / 0.8) calc(var(--bar-pad-top) * 0.6),
+    rgb(21 14 26 / 0),
+    rgb(21 14 26 / 0.8) calc(var(--bar-pad-top) * 0.6),
     var(--color-ink) var(--bar-pad-top)
   );
   pointer-events: none; /* the faded top lets taps through to the card */
@@ -1108,8 +1146,8 @@ button:disabled {
   margin: 0 -0.25rem 0 auto;
   padding: 0 0.75rem 0 0.6rem;
   border-radius: 999px;
-  border: 1px solid rgb(246 239 228 / 0.16);
-  background: rgb(246 239 228 / 0.06);
+  border: 1px solid rgb(248 237 230 / 0.16);
+  background: rgb(248 237 230 / 0.06);
   font-size: 0.8125rem;
   font-weight: 600;
   color: var(--color-paper);
@@ -1136,7 +1174,7 @@ button:disabled {
 
 @media (hover: hover) and (pointer: fine) {
   .card-map:hover {
-    background: rgb(246 239 228 / 0.12);
+    background: rgb(248 237 230 / 0.12);
   }
 }
 
@@ -1148,7 +1186,7 @@ button:disabled {
   top: -0.625rem;
   inset-inline: -1.25rem;
   height: 4.5rem;
-  background: linear-gradient(to bottom, var(--color-ink-2) 50%, rgb(29 25 21 / 0));
+  background: linear-gradient(to bottom, var(--color-ink-2) 50%, rgb(31 22 38 / 0));
   opacity: 0;
   transition: opacity 160ms ease;
   pointer-events: none;
@@ -1246,7 +1284,7 @@ button:disabled {
   padding: 1rem 1.125rem;
   border-radius: 1.25rem;
   background: var(--color-ink-2);
-  border: 1px solid rgb(246 239 228 / 0.1);
+  border: 1px solid rgb(248 237 230 / 0.1);
   text-align: left;
   overflow: hidden;
   opacity: 1;
@@ -1371,7 +1409,7 @@ button:disabled {
   border-radius: 1.5rem 1.5rem 0 0;
   background: var(--color-ink-2);
   color: var(--color-paper);
-  border-top: 1px solid rgb(246 239 228 / 0.14); /* bright top edge: light catching the sheet */
+  border-top: 1px solid rgb(248 237 230 / 0.14); /* bright top edge: light catching the sheet */
   box-shadow: 0 -1.5rem 4rem rgb(0 0 0 / 0.45);
   outline: 0;
   overflow-y: auto;
@@ -1409,7 +1447,7 @@ button:disabled {
 .drawer-close {
   margin: -0.125rem -0.5rem 0 0;
   background: var(--color-ink-3);
-  border: 1px solid rgb(246 239 228 / 0.14);
+  border: 1px solid rgb(248 237 230 / 0.14);
 }
 
 .drawer-handle {
@@ -1417,7 +1455,7 @@ button:disabled {
   height: 0.3rem;
   margin: 0 auto 1rem;
   border-radius: 999px;
-  background: rgb(246 239 228 / 0.28);
+  background: rgb(248 237 230 / 0.28);
 }
 
 .drawer-title {
@@ -1484,7 +1522,7 @@ button:disabled {
   min-height: 3rem;
   padding: 0 0.95rem;
   border-radius: 0.875rem;
-  border: 1px solid rgb(246 239 228 / 0.18);
+  border: 1px solid rgb(248 237 230 / 0.18);
   background: var(--color-ink);
   font-size: 1rem; /* 16px: iOS does not zoom the page on focus */
   color: var(--color-paper);
@@ -1552,7 +1590,7 @@ button:disabled {
   width: 3.1rem;
   height: 1.9rem;
   border-radius: 999px;
-  background: rgb(246 239 228 / 0.18);
+  background: rgb(248 237 230 / 0.18);
   transition: background-color 200ms ease;
 }
 
@@ -1608,7 +1646,7 @@ button:disabled {
 }
 
 .row[data-total="true"] {
-  background: rgb(246 239 228 / 0.05);
+  background: rgb(248 237 230 / 0.05);
   font-weight: 600;
 }
 
@@ -1695,7 +1733,7 @@ button:disabled {
 .prose a {
   color: var(--color-paper);
   text-decoration: underline;
-  text-decoration-color: rgb(246 239 228 / 0.35);
+  text-decoration-color: rgb(248 237 230 / 0.35);
   text-underline-offset: 0.18em;
 }
 
@@ -1876,6 +1914,10 @@ button:disabled {
   .toggle i::after {
     transition: none;
   }
+  .shell::before,
+  .shell::after {
+    transition-duration: 200ms;
+  }
   /* The reveal becomes a plain cross-fade: no jar, no travel, no stagger. */
   .jar-draw {
     display: none;
@@ -1899,6 +1941,6 @@ button:disabled {
   :root {
     --color-paper-dim: #e6ded0;
     --color-paper-faint: #c2b9aa;
-    --color-line: rgb(246 239 228 / 0.4);
+    --color-line: rgb(248 237 230 / 0.4);
   }
 }

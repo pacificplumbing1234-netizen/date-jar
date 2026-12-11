@@ -29,7 +29,7 @@ export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
   viewportFit: "cover", // paint under the notch; content pads itself with env(safe-area-inset-*)
-  themeColor: "#14110e",
+  themeColor: "#150e1a",
   colorScheme: "dark",
 };
 
@@ -46,9 +46,9 @@ export default function RootLayout({ children }: { children: ReactNode }) {
           toastOptions={{
             duration: 2600,
             style: {
-              background: "#2a241d",
-              color: "#f6efe4",
-              border: "1px solid rgb(246 239 228 / 0.14)",
+              background: "#2b2035",
+              color: "#f8ede6",
+              border: "1px solid rgb(248 237 230 / 0.14)",
               borderRadius: "1rem",
             },
           }}
