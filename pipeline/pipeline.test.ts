@@ -8,7 +8,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { PlaceSchema, VenueSchema } from "../lib/schema";
 import { icsTime, parseIcs, parseIcsEvents } from "./ics";
-import { locate } from "./locate";
+import { addressCity, locate, locateListing } from "./locate";
 import { parseFeed } from "./normalize";
 import { parseListingTitle, parsePrice, titleKey } from "./parse-title";
 import { parseRobots, robotsAllow } from "./robots";
@@ -198,4 +198,29 @@ test("every source is well formed", () => {
     if (s.format === "ics") assert.equal(s.dates, "event", `${s.id}: a calendar dates its own events`);
     assert.ok(!/[\u2012-\u2015]/.test(`${s.name}${s.notes ?? ""}`), `${s.id} has a dash`);
   }
+});
+
+test("an address settles the city, and a one-place source knows where it is", () => {
+  assert.equal(addressCity("Civic Center Plaza, Civic Center Plaza, Richmond, CA, 94804, United States"), "Richmond");
+  assert.equal(addressCity("101 Zellerbach Hall, Berkeley, CA 94720"), "Berkeley");
+  assert.equal(addressCity("Wu Performance Hall"), null);
+
+  // "Civic Center Plaza" in Richmond is not San Francisco's Civic Center.
+  const market = "Civic Center Plaza, Civic Center Plaza, Richmond, CA, 94804, United States";
+  assert.equal(locate([market], venues, places).zone, "sf-civic-center", "the plain lookup is fooled by the name");
+  assert.equal(locateListing([market], market, undefined, venues, places).zone, "richmond");
+  // A neighborhood inside the address's city is more exact than the city, so it stays.
+  const pergola = "Lake Merritt Pergola, El Embarcadero & Lakeshore Ave, Oakland, CA, 94610";
+  assert.equal(locateListing([pergola], pergola, undefined, venues, places).zone, "lake-merritt");
+  const ship = "SS Red Oak Victory, 1337 Canal Boulevard, Point Richmond, CA, 94804";
+  assert.equal(locateListing([ship], ship, { city: "Richmond", zone: "point-richmond" }, venues, places).zone, "point-richmond");
+
+  // A one-place source: text that only gets as far as its city, or nowhere, lands on the source's own zone.
+  const campus = { city: "Berkeley", zone: "uc-berkeley" };
+  assert.equal(locateListing(["Hertz Concert Hall | Berkeley"], "Hertz Concert Hall", campus, venues, places).zone, "uc-berkeley");
+  assert.equal(locateListing(["Wu Performance Hall"], "Wu Performance Hall", campus, venues, places).zone, "uc-berkeley");
+  assert.equal(locateListing(["somewhere with no name we know"], null, undefined, venues, places).zone, "unknown");
+  // A ride that starts in another town is not pulled back to the source's home.
+  const ride = "Hayward City Hall Plaza, 777 B St., Hayward, CA, 94541";
+  assert.equal(locateListing([ride], ride, { city: "Oakland", zone: "oakland" }, venues, places).zone, "hayward");
 });

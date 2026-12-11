@@ -21,7 +21,7 @@ Local keys go in `.env.local` (git-ignored). In GitHub they are Actions secrets.
 
 ## How it fits together
 
-- `data/` is the catalog and is public: `kinds.json` (45 kinds of date), `spots/*.json` (evergreen places), `recurring.json` and `annual.json` (hand-made rules), `events.json` (dated events from feeds), `places.json` (zone centroids), `venues.json`, `hidden.json`.
+- `data/` is the catalog and is public: `kinds.json` (48 kinds of date), `spots/*.json` (evergreen places), `recurring.json` and `annual.json` (hand-made rules), `events.json` (dated events from feeds), `places.json` (zone centroids), `venues.json`, `hidden.json`.
 - `lib/schema.ts` is the single source of truth for the data shapes. Types are inferred from the zod schemas.
 - `lib/picker/` is the engine and runs on the phone: `candidates.ts` (hard filters: day, time, closed, never, done recently), `pick.ts` (chosen filters, loosening order, Surprise us, Show me 3), `score.ts` (the score and the reason line), `weather.ts` (Open-Meteo), `geo.ts` (distance, drive time, bridge), `links.ts` (Maps link, calendar file), `hours.ts` (opening hours), `pair.ts` (stacked dates: the one add-on a card can offer, such as dinner after a sunset).
 - `components/` is the UI. `App.tsx` shows a plain first frame, then `Picker.tsx` takes over in the browser because it reads the phone's saved state.

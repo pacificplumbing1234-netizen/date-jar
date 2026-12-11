@@ -711,7 +711,8 @@ export function buildCandidates(catalog: Catalog, windows: DayWindow[], env: Env
           fresh: { justAdded: daysBetween(ev.firstSeen, now.ymd) <= 7, openedDaysAgo: null },
           timely: {
             lastChance: thisWeekOnly,
-            lastChanceLabel: thisWeekOnly ? (ev.occurrences.length === 1 ? "One time only" : "This week only") : null,
+            // What the listing shows, not a promise about the future: a feed that lists one date does not say it never repeats.
+            lastChanceLabel: thisWeekOnly ? (ev.occurrences.length === 1 ? "The only date listed" : "Listed for this week only") : null,
             inSeason: false,
           },
         });

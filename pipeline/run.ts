@@ -29,7 +29,7 @@ import {
 import { addDays, pacificToDate, parseClock } from "../lib/picker/time";
 import { jaccard, titleTokens } from "./dedupe";
 import { describeError, getUsage, MODEL } from "./llm";
-import { locate } from "./locate";
+import { locateListing } from "./locate";
 import { parseListingTitle, plainPunctuation, titleKey, type ParsedPrice } from "./parse-title";
 import { sourceById } from "./sources";
 import {
@@ -277,13 +277,14 @@ async function main() {
         const l = [...g.listings].sort((a, b) => originality(b) - originality(a) || a.date.localeCompare(b.date))[0];
         const price = g.listings.find((x) => x.price)?.price ?? null;
         const home = sourceById(l.item.sourceId)?.place;
-        const found = locate(
+        // The address the source gave settles the city. A one-place source knows where it is.
+        const where = locateListing(
           [l.item.rssCategories.join(" | "), l.hints.join(" | "), g.title, [t.venue, t.neighborhood, t.city].filter(Boolean).join(" | "), l.item.description],
+          l.item.event?.location,
+          home,
           venues,
           places,
         );
-        // A one-place source knows where its events are even when a listing does not say.
-        const where = found.zone === "unknown" && home?.zone ? { ...found, zone: home.zone } : found;
         kept.push({
           id: g.id,
           kind: t.kind,

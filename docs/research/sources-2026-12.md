@@ -124,6 +124,17 @@ Each one was looked up on its own official page. Nearly half did not survive the
 
 The tagger (Claude Haiku) judges about 25 listings a call. The first run has 99 events, then roughly 20 to 40 new ones a day. That is cents a day, inside the $5 a month the plan allows.
 
-## 8. What Blake has to do
+## 8. The first run (2026-12-11)
 
-Add the API key. In GitHub: the date-jar repository, Settings, Secrets and variables, Actions, New repository secret, named `ANTHROPIC_API_KEY`. Until then the app shows no events from any source, old or new.
+Blake added the key and the daily job ran on GitHub: 100 new events judged, 58 kept, 17 turned down, 25 left for the next run, about 2 cents.
+
+What it showed, and what was fixed the same day:
+
+- **A lookalike place name.** "Civic Center Plaza, Richmond" was placed at San Francisco's Civic Center. An address that names its city now settles the city (`locateListing` in `pipeline/locate.ts`), and a one-place source lands on its own zone.
+- **A batch that failed twice.** The model's reply was cut off, which the SDK reports as a JSON error before the stop reason can be read. A cut-off reply now halves the batch and retries, the same as running out of tokens.
+- **Two listings that are not events:** a kit pickup and a garden's ordinary hours. Both are in `data/hidden.json`, and the tagger's instructions now refuse both kinds.
+- **"One time only" was a claim nobody could make** from a feed that lists one date. The card now says "The only date listed".
+
+## 9. What Blake has to do
+
+Done on 2026-12-11: the key is set as the repository secret `ANTHROPIC_API_KEY`. Nothing else is needed for the daily run.

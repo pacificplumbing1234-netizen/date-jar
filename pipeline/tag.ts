@@ -70,8 +70,12 @@ async function tagBatch(system: string, schema: ReturnType<typeof schemaFor>, ba
       maxTokens: 16000,
     });
   } catch (err) {
-    // Thinking counts toward max_tokens: a batch that ran out gets halved and retried.
-    if (err instanceof LlmError && /max_tokens|too large/.test(err.message) && batch.length > 1) {
+    // Thinking counts toward max_tokens: a batch that ran out gets halved and retried. The SDK
+    // reports a reply cut off mid-answer as a JSON parse failure, before the stop reason can be read.
+    const message = err instanceof Error ? err.message : String(err);
+    const tooBig = err instanceof LlmError && /max_tokens|too large/.test(message);
+    const cutOff = /parse structured output|Unexpected end of JSON|Unterminated string/i.test(message);
+    if ((tooBig || cutOff) && batch.length > 1) {
       const mid = Math.ceil(batch.length / 2);
       return [...(await tagBatch(system, schema, batch.slice(0, mid))), ...(await tagBatch(system, schema, batch.slice(mid)))];
     }
