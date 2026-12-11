@@ -1,9 +1,11 @@
 "use client";
 
+import { Sparkles } from "lucide-react";
 import { dayLabel, formatClock, monthDay, weekdayName } from "@/lib/picker/time";
 import type { DateEntry, Rating } from "@/lib/picker/types";
 import { RATING_LABELS } from "@/lib/storage";
 import { ChipGroup } from "./ChipGroup";
+import { JarMark } from "./JarMark";
 import { Sheet } from "./Sheet";
 
 const RATINGS: Rating[] = ["again", "good", "nope"];
@@ -16,6 +18,7 @@ export function DatesSheet({
   today,
   onRate,
   onRemove,
+  onSurprise,
 }: {
   open: boolean;
   onOpenChange: (open: boolean) => void;
@@ -23,6 +26,8 @@ export function DatesSheet({
   today: string;
   onRate: (id: string, rating: Rating | undefined) => void;
   onRemove: (id: string) => void;
+  /** the empty state's one way forward: close this and draw an idea */
+  onSurprise: () => void;
 }) {
   const upcoming = dates.filter((d) => d.date >= today).sort((a, b) => a.date.localeCompare(b.date));
   const past = dates.filter((d) => d.date < today).sort((a, b) => b.date.localeCompare(a.date));
@@ -32,8 +37,22 @@ export function DatesSheet({
       open={open}
       onOpenChange={onOpenChange}
       title="Our dates"
-      description={dates.length === 0 ? "Nothing yet. Lock one in and it shows up here." : "Saved on this phone for now."}
+      description={dates.length === 0 ? undefined : "Saved on this phone for now."}
     >
+      {dates.length === 0 && (
+        <div className="dates-empty">
+          <span className="dates-empty-mark">
+            <JarMark />
+          </span>
+          <h3>No dates yet</h3>
+          <p>Lock one in and it shows up here.</p>
+          <button type="button" className="btn btn-primary" onClick={onSurprise}>
+            <Sparkles aria-hidden="true" />
+            Surprise us
+          </button>
+        </div>
+      )}
+
       {upcoming.length > 0 && (
         <>
           <h3 className="section-title">Coming up</h3>
