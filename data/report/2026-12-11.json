@@ -1,68 +1,41 @@
 {
   "date": "2026-12-11",
-  "startedAt": "2026-12-11T19:38:06.416Z",
+  "startedAt": "2026-12-11T22:04:24.494Z",
   "dry": false,
   "model": "claude-haiku-5-5",
-  "tag": {
-    "input": 25,
-    "batches": 1,
-    "failedBatches": 0,
-    "skipped": 0,
-    "tagged": 25,
-    "kept": 15
+  "pages": {
+    "asked": 0,
+    "times": 0,
+    "prices": 0,
+    "notAllowed": 0,
+    "failed": 0,
+    "waiting": 0
   },
   "counts": {
-    "inbox": 26,
+    "inbox": 0,
     "undated": 0,
     "past": 0,
     "tooFar": 0,
     "hidden": 0,
     "confirmedRules": 0,
-    "listings": 26
+    "listings": 0
   },
-  "newEvents": [
-    "8 [comedy-show] Friday Night Funnies (oakland)",
-    "6 [live-music] Karaoke Night with Root'd in the 510 (oakland)",
-    "7 [live-music] Olivia Rodrigo: The Unraveled Tour (oakland)",
-    "7 [holiday-market-lights] Twas the Night (lake-merritt)",
-    "7 [gallery-opening] 2026 FM Annual: \"I Left My Heart In Oakland\" ARTIST RECEPTION (oakland)",
-    "7 [talk-lecture] Tilt Toward Joy, Artists' Talks with Maricris Briones Hansen and Jenny Hacker at GearBox Gallery (oakland)",
-    "6 [talk-lecture] Second Sight, Artist Talk with Joy Every at GearBox Gallery (oakland)",
-    "7 [gallery-opening] Opening Reception - Mercury 20 at 20 (oakland)",
-    "8 [street-fair] Closing Reception: Hindsight is 20/20 - Wayne Armstrong, Patrick Crotty, Gina Gaiser, Pam Jue, Sandra Wong Orloff, Alexander Yoshikawa (oakland)",
-    "7 [botanical-garden] Winter Wellness: Yoga, Evening Stroll & Tea Ceremony (walnut-creek)",
-    "7 [botanical-garden] Winter Wellness: Sound Bath, Evening Stroll, & Tea Ceremony (walnut-creek)",
-    "8 [holiday-market-lights] Garden of D'Lights Themed Night: Holiday Sweater Night (walnut-creek)",
-    "9 [holiday-market-lights] Garden of D'Lights Themed Night: Disco Night (walnut-creek)",
-    "8 [talk-lecture] Discover Suul: A Live Demonstration of Korean Brewing, Culture, and Tradition (oakland-chinatown)",
-    "6 [cooking-class] Suul: From Kitchen to Table (oakland-chinatown)"
-  ],
-  "rejected": [
-    "4 Puff N Paint 🖌: Mostly promotion for a cannabis business",
-    "3 Lake Chalet: After Dark Happy Hour: Restaurant happy hour promotion",
-    "3 The Banksy Exhibit: Long-running exhibit on view for weeks",
-    "3 inStudio: The Distance Between: Traveling Beyond Count Time: Long-running exhibit on view for weeks",
-    "2 Holidays Breads + Freshly Baked Gifts: Bakery holiday menu, mostly promotion",
-    "2 Closing Reception & 25th St Block Party: Duplicate of the Manna Gallery closing block party",
-    "2 Myths, Maps, and Matter: A History of the Moon with Smithsonian Curator Matthew Shindell: Online-only talk",
-    "1 Community Yoga: Routine weekly yoga class, not a date",
-    "1 Fairyland Toddler Storytime: Toddler program, plainly for children",
-    "1 Bilingual Chinese Storytime: Celebrating the Laba Festival: Online-only event, and a children's storytime"
-  ],
+  "newEvents": [],
+  "rejected": [],
   "confirmedRules": [],
   "unknownZones": [],
   "totals": {
-    "events": 76,
-    "next14Days": 70
+    "events": 75,
+    "next14Days": 69
   },
   "usage": {
-    "calls": 1,
-    "inputTokens": 7473,
-    "outputTokens": 15875,
+    "calls": 0,
+    "inputTokens": 0,
+    "outputTokens": 0,
     "cacheReadTokens": 0,
-    "cacheWriteTokens": 3557,
-    "estimatedCostUsd": 0.0091
+    "cacheWriteTokens": 0,
+    "estimatedCostUsd": 0
   },
   "warnings": [],
-  "finishedAt": "2026-12-11T19:39:08.480Z"
+  "finishedAt": "2026-12-11T22:04:24.514Z"
 }

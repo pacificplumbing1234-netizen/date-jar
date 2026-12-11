@@ -1,39 +1,6 @@
 {
-  "generatedAt": "2026-12-11T19:38:06.416Z",
+  "generatedAt": "2026-12-11T22:04:24.494Z",
   "events": [
-    {
-      "id": "ev-012b640fbd",
-      "kind": "comedy-show",
-      "title": "Friday Night Funnies",
-      "occurrences": [
-        {
-          "start": "2026-12-12T04:00:00.000Z"
-        }
-      ],
-      "venue": null,
-      "city": "Oakland",
-      "neighborhood": null,
-      "zone": "oakland",
-      "cost": {
-        "free": false,
-        "minPerPerson": 25,
-        "maxPerPerson": 25,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "chill"
-      ],
-      "minutes": null,
-      "dateScore": 8,
-      "summary": "Standup comedy night, a Reader's Poll winner for best comedy in the East Bay.",
-      "url": "https://www.visitoakland.com/event/friday-night-funnies/36247/",
-      "source": "visit-oakland",
-      "sponsored": false,
-      "firstSeen": "2026-12-11"
-    },
     {
       "id": "ev-3635c947e7",
       "kind": "live-music",
@@ -63,38 +30,6 @@
       "dateScore": 6,
       "summary": "Monthly 21+ karaoke night at a cannabis dispensary in Oakland.",
       "url": "https://www.visitoakland.com/event/karaoke-night-with-rootd-in-the-510/33676/",
-      "source": "visit-oakland",
-      "sponsored": false,
-      "firstSeen": "2026-12-11"
-    },
-    {
-      "id": "ev-8c6551228b",
-      "kind": "live-music",
-      "title": "Olivia Rodrigo: The Unraveled Tour",
-      "occurrences": [
-        {
-          "start": "2026-12-12T03:00:00.000Z"
-        }
-      ],
-      "venue": "Oakland Arena",
-      "city": "Oakland",
-      "neighborhood": null,
-      "zone": "oakland",
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social"
-      ],
-      "minutes": null,
-      "dateScore": 7,
-      "summary": "Olivia Rodrigo tours Oakland Arena with two nights of live pop.",
-      "url": "https://www.visitoakland.com/event/olivia-rodrigo%3a-the-unraveled-tour/36228/",
       "source": "visit-oakland",
       "sponsored": false,
       "firstSeen": "2026-12-11"
@@ -134,78 +69,6 @@
       "firstSeen": "2026-12-11"
     },
     {
-      "id": "ev-d8e654c113",
-      "kind": "farmers-market",
-      "title": "Richmond Certified Farmers' Market",
-      "occurrences": [
-        {
-          "start": "2026-12-11T15:00:00.000Z",
-          "end": "2026-12-11T21:00:00.000Z"
-        },
-        {
-          "start": "2026-12-18T15:00:00.000Z",
-          "end": "2026-12-18T21:00:00.000Z"
-        }
-      ],
-      "venue": "Civic Center Plaza",
-      "city": "Richmond",
-      "neighborhood": null,
-      "zone": "richmond",
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "outside",
-      "vibes": [
-        "chill",
-        "social"
-      ],
-      "minutes": null,
-      "dateScore": 6,
-      "summary": "A weekly Friday farmers market at Civic Center Plaza with affordable fruit and vegetables.",
-      "url": "https://www.pointrichmond.com/event/richmond-certified-farmers-market-28/",
-      "source": "point-richmond",
-      "sponsored": false,
-      "firstSeen": "2026-12-11"
-    },
-    {
-      "id": "ev-e7ab14287e",
-      "kind": "live-music-free",
-      "title": "Chi Lin Piano Capstone",
-      "occurrences": [
-        {
-          "start": "2026-12-11T20:00:00.000Z",
-          "end": "2026-12-11T21:00:00.000Z"
-        }
-      ],
-      "venue": "Wu Performance Hall",
-      "city": "Berkeley",
-      "neighborhood": null,
-      "zone": "uc-berkeley",
-      "cost": {
-        "free": true,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "chill",
-        "romantic"
-      ],
-      "minutes": null,
-      "dateScore": 7,
-      "summary": "A free senior piano capstone recital by Chi Lin at Wu Performance Hall.",
-      "url": "https://events.berkeley.edu/music/event/338590-chi-lin-piano-capstone",
-      "source": "ucb-arts",
-      "sponsored": false,
-      "firstSeen": "2026-12-11"
-    },
-    {
       "id": "ev-75a37d816f",
       "kind": "bike-party",
       "title": "Third Annual Holiday Light Bike Ride!",
@@ -236,6 +99,38 @@
       "summary": "A holiday light bike ride from a Pleasanton barber shop to Candy Cane Lane, with cookies and cocoa first.",
       "url": "https://bikeeastbay.org/event/third-annual-holiday-light-bike-ride/",
       "source": "bike-east-bay",
+      "sponsored": false,
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "id": "ev-8c6551228b",
+      "kind": "live-music",
+      "title": "Olivia Rodrigo: The Unraveled Tour",
+      "occurrences": [
+        {
+          "start": "2026-12-12T03:00:00.000Z"
+        }
+      ],
+      "venue": "Oakland Arena",
+      "city": "Oakland",
+      "neighborhood": null,
+      "zone": "oakland",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "Olivia Rodrigo tours Oakland Arena with two nights of live pop.",
+      "url": "https://www.visitoakland.com/event/olivia-rodrigo%3a-the-unraveled-tour/36228/",
+      "source": "visit-oakland",
       "sponsored": false,
       "firstSeen": "2026-12-11"
     },
@@ -346,6 +241,39 @@
       "firstSeen": "2026-12-11"
     },
     {
+      "id": "ev-012b640fbd",
+      "kind": "comedy-show",
+      "title": "Friday Night Funnies",
+      "occurrences": [
+        {
+          "start": "2026-12-12T04:00:00.000Z"
+        }
+      ],
+      "venue": null,
+      "city": "Oakland",
+      "neighborhood": null,
+      "zone": "oakland",
+      "cost": {
+        "free": false,
+        "minPerPerson": 25,
+        "maxPerPerson": 25,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "Standup comedy night, a Reader's Poll winner for best comedy in the East Bay.",
+      "url": "https://www.visitoakland.com/event/friday-night-funnies/36247/",
+      "source": "visit-oakland",
+      "sponsored": false,
+      "firstSeen": "2026-12-11"
+    },
+    {
       "id": "ev-f9e9cde615",
       "kind": "dance",
       "title": "TDPS' Fall Choreography Showcase - Friday @8:30pm",
@@ -376,175 +304,6 @@
       "summary": "A student dance showcase of solos and duets by many choreographers, staged at Zellerbach Hall.",
       "url": "https://events.berkeley.edu/TDPS/event/338309-tdps-fall-choreography-showcase-friday-830pm",
       "source": "ucb-arts",
-      "sponsored": false,
-      "firstSeen": "2026-12-11"
-    },
-    {
-      "id": "ev-3360168895",
-      "kind": "festival",
-      "title": "Jensen Huang Look Alike Contest",
-      "occurrences": [
-        {
-          "start": "2026-12-12T22:00:00.000Z",
-          "end": "2026-12-12T23:00:00.000Z"
-        }
-      ],
-      "venue": null,
-      "city": "San Francisco",
-      "neighborhood": null,
-      "zone": "san-francisco",
-      "cost": {
-        "free": true,
-        "minPerPerson": 0,
-        "maxPerPerson": 0,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "outside",
-      "vibes": [
-        "social",
-        "chill"
-      ],
-      "minutes": null,
-      "dateScore": 8,
-      "summary": "A look alike contest for tech executive Jensen Huang, emceed by Broke-Ass Stuart.",
-      "url": "https://sf.funcheap.com/jensen-huang-alike-contest-sf/",
-      "source": "funcheap",
-      "sponsored": false,
-      "firstSeen": "2026-12-11"
-    },
-    {
-      "id": "ev-2c7161566b",
-      "kind": "live-music",
-      "title": "AfterGlow Chorus: Ring Dem Bells | Holiday Concert in Oakland",
-      "occurrences": [
-        {
-          "start": "2026-12-13T04:00:00.000Z",
-          "end": "2026-12-13T05:30:00.000Z"
-        }
-      ],
-      "venue": null,
-      "city": "Oakland",
-      "neighborhood": null,
-      "zone": "oakland",
-      "cost": {
-        "free": false,
-        "minPerPerson": 25,
-        "maxPerPerson": 40,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "cozy",
-        "romantic"
-      ],
-      "minutes": null,
-      "dateScore": 7,
-      "summary": "A holiday concert by AfterGlow Chorus mixing classical, carols, spirituals, jazz and soul.",
-      "url": "https://www.visitoakland.com/event/afterglow-chorus%3a-ring-dem-bells-%7c-holiday-concert-in-oakland/36272/",
-      "source": "visit-oakland",
-      "sponsored": false,
-      "firstSeen": "2026-12-11"
-    },
-    {
-      "id": "ev-113945cb96",
-      "kind": "comedy-show",
-      "title": "All Out Comedy Soft Opening Shows",
-      "occurrences": [
-        {
-          "start": "2026-12-13T04:00:00.000Z",
-          "end": "2026-12-13T05:30:00.000Z"
-        }
-      ],
-      "venue": null,
-      "city": "Oakland",
-      "neighborhood": null,
-      "zone": "oakland",
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "chill"
-      ],
-      "minutes": null,
-      "dateScore": 7,
-      "summary": "Fast improv shows from the main stage cast, built on audience suggestions.",
-      "url": "https://www.visitoakland.com/event/all-out-comedy-soft-opening-shows/29734/",
-      "source": "visit-oakland",
-      "sponsored": false,
-      "firstSeen": "2026-12-11"
-    },
-    {
-      "id": "ev-e1e4ee494f",
-      "kind": "comedy-show",
-      "title": "Comedy Machine",
-      "occurrences": [
-        {
-          "start": "2026-12-13T03:00:00.000Z"
-        }
-      ],
-      "venue": null,
-      "city": "Oakland",
-      "neighborhood": null,
-      "zone": "oakland",
-      "cost": {
-        "free": false,
-        "minPerPerson": 25,
-        "maxPerPerson": 25,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "chill"
-      ],
-      "minutes": null,
-      "dateScore": 8,
-      "summary": "A standup comedy night with real comedians, an award-winning local comedy night.",
-      "url": "https://www.visitoakland.com/event/comedy-machine/36246/",
-      "source": "visit-oakland",
-      "sponsored": false,
-      "firstSeen": "2026-12-11"
-    },
-    {
-      "id": "ev-10931b933b",
-      "kind": "comedy-show",
-      "title": "Critical Hit Comedy",
-      "occurrences": [
-        {
-          "start": "2026-12-13T04:00:00.000Z",
-          "end": "2026-12-13T06:00:00.000Z"
-        }
-      ],
-      "venue": null,
-      "city": "Oakland",
-      "neighborhood": null,
-      "zone": "oakland",
-      "cost": {
-        "free": false,
-        "minPerPerson": 12,
-        "maxPerPerson": 15,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "chill"
-      ],
-      "minutes": null,
-      "dateScore": 8,
-      "summary": "A Saturday night standup show with new comics each week and touring headliners.",
-      "url": "https://www.visitoakland.com/event/critical-hit-comedy/32331/",
-      "source": "visit-oakland",
       "sponsored": false,
       "firstSeen": "2026-12-11"
     },
@@ -650,40 +409,6 @@
       "firstSeen": "2026-12-11"
     },
     {
-      "id": "ev-261d782251",
-      "kind": "talk-lecture",
-      "title": "Gallery Chats at OMCA",
-      "occurrences": [
-        {
-          "start": "2026-12-12T21:00:00.000Z",
-          "end": "2026-12-12T23:00:00.000Z"
-        }
-      ],
-      "venue": "Oakland Museum of California",
-      "city": "Oakland",
-      "neighborhood": null,
-      "zone": "oakland-chinatown",
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "cozy",
-        "chill"
-      ],
-      "minutes": null,
-      "dateScore": 7,
-      "summary": "A gallery chat with museum facilitators who take questions about the art.",
-      "url": "https://www.visitoakland.com/event/gallery-chats-at-omca/33286/",
-      "source": "visit-oakland",
-      "sponsored": false,
-      "firstSeen": "2026-12-11"
-    },
-    {
       "id": "ev-553ef3f26b",
       "kind": "holiday-market-lights",
       "title": "Hella Plants Holiday Market Oakland - Bay Area",
@@ -713,108 +438,6 @@
       "dateScore": 7,
       "summary": "A holiday plant market with local growers at an Oakland event center.",
       "url": "https://www.visitoakland.com/event/hella-plants-holiday-market-oakland-bay-area/36129/",
-      "source": "visit-oakland",
-      "sponsored": false,
-      "firstSeen": "2026-12-11"
-    },
-    {
-      "id": "ev-b3406c8f6b",
-      "kind": "gallery-opening",
-      "title": "Holiday Show & Sale",
-      "occurrences": [
-        {
-          "start": "2026-12-13T01:00:00.000Z",
-          "end": "2026-12-13T04:00:00.000Z"
-        }
-      ],
-      "venue": null,
-      "city": "Oakland",
-      "neighborhood": null,
-      "zone": "oakland",
-      "cost": {
-        "free": true,
-        "minPerPerson": 0,
-        "maxPerPerson": 0,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "cozy",
-        "chill"
-      ],
-      "minutes": null,
-      "dateScore": 6,
-      "summary": "A studio holiday show and sale with over 160 works by every artist there.",
-      "url": "https://www.visitoakland.com/event/holiday-show-%26-sale/36226/",
-      "source": "visit-oakland",
-      "sponsored": false,
-      "firstSeen": "2026-12-11"
-    },
-    {
-      "id": "ev-398db6604e",
-      "kind": "live-music",
-      "title": "Nicolas Bearde",
-      "occurrences": [
-        {
-          "start": "2026-12-13T01:30:00.000Z",
-          "end": "2026-12-13T03:00:00.000Z"
-        }
-      ],
-      "venue": null,
-      "city": "Oakland",
-      "neighborhood": null,
-      "zone": "oakland",
-      "cost": {
-        "free": false,
-        "minPerPerson": 30,
-        "maxPerPerson": 30,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "romantic",
-        "cozy"
-      ],
-      "minutes": null,
-      "dateScore": 8,
-      "summary": "An 18th annual holiday show of contemporary jazz, blues and soul with guests.",
-      "url": "https://www.visitoakland.com/event/nicolas-bearde/36142/",
-      "source": "visit-oakland",
-      "sponsored": false,
-      "firstSeen": "2026-12-11"
-    },
-    {
-      "id": "ev-d91420d280",
-      "kind": "comedy-show",
-      "title": "Oakland Improv - All Out Comedy Presents: Challenge Tonight!",
-      "occurrences": [
-        {
-          "start": "2026-12-13T03:30:00.000Z",
-          "end": "2026-12-13T05:00:00.000Z"
-        }
-      ],
-      "venue": null,
-      "city": "Oakland",
-      "neighborhood": null,
-      "zone": "oakland",
-      "cost": {
-        "free": false,
-        "minPerPerson": 12,
-        "maxPerPerson": 12,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "chill"
-      ],
-      "minutes": null,
-      "dateScore": 7,
-      "summary": "A fast improv show from the main stage players using audience suggestions.",
-      "url": "https://www.visitoakland.com/event/oakland-improv-all-out-comedy-presents%3a-challenge-tonight!/32382/",
       "source": "visit-oakland",
       "sponsored": false,
       "firstSeen": "2026-12-11"
@@ -956,6 +579,40 @@
       "firstSeen": "2026-12-11"
     },
     {
+      "id": "ev-261d782251",
+      "kind": "talk-lecture",
+      "title": "Gallery Chats at OMCA",
+      "occurrences": [
+        {
+          "start": "2026-12-12T21:00:00.000Z",
+          "end": "2026-12-12T23:00:00.000Z"
+        }
+      ],
+      "venue": "Oakland Museum of California",
+      "city": "Oakland",
+      "neighborhood": null,
+      "zone": "oakland-chinatown",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "cozy",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "A gallery chat with museum facilitators who take questions about the art.",
+      "url": "https://www.visitoakland.com/event/gallery-chats-at-omca/33286/",
+      "source": "visit-oakland",
+      "sponsored": false,
+      "firstSeen": "2026-12-11"
+    },
+    {
       "id": "ev-f94f4bcd44",
       "kind": "gallery-opening",
       "title": "2026 FM Annual: \"I Left My Heart In Oakland\" ARTIST RECEPTION",
@@ -986,6 +643,40 @@
       "summary": "Artist reception for a studio group show on the year theme Oakland.",
       "url": "https://oaklandartmurmur.org/event/2026-fm-annual-i-left-my-heart-in-oakland-reception-2/",
       "source": "oakland-art-murmur",
+      "sponsored": false,
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "id": "ev-3360168895",
+      "kind": "festival",
+      "title": "Jensen Huang Look Alike Contest",
+      "occurrences": [
+        {
+          "start": "2026-12-12T22:00:00.000Z",
+          "end": "2026-12-12T23:00:00.000Z"
+        }
+      ],
+      "venue": null,
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "san-francisco",
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "outside",
+      "vibes": [
+        "social",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "A look alike contest for tech executive Jensen Huang, emceed by Broke-Ass Stuart.",
+      "url": "https://sf.funcheap.com/jensen-huang-alike-contest-sf/",
+      "source": "funcheap",
       "sponsored": false,
       "firstSeen": "2026-12-11"
     },
@@ -1192,6 +883,74 @@
       "firstSeen": "2026-12-11"
     },
     {
+      "id": "ev-b3406c8f6b",
+      "kind": "gallery-opening",
+      "title": "Holiday Show & Sale",
+      "occurrences": [
+        {
+          "start": "2026-12-13T01:00:00.000Z",
+          "end": "2026-12-13T04:00:00.000Z"
+        }
+      ],
+      "venue": null,
+      "city": "Oakland",
+      "neighborhood": null,
+      "zone": "oakland",
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "cozy",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "A studio holiday show and sale with over 160 works by every artist there.",
+      "url": "https://www.visitoakland.com/event/holiday-show-%26-sale/36226/",
+      "source": "visit-oakland",
+      "sponsored": false,
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "id": "ev-398db6604e",
+      "kind": "live-music",
+      "title": "Nicolas Bearde",
+      "occurrences": [
+        {
+          "start": "2026-12-13T01:30:00.000Z",
+          "end": "2026-12-13T03:00:00.000Z"
+        }
+      ],
+      "venue": null,
+      "city": "Oakland",
+      "neighborhood": null,
+      "zone": "oakland",
+      "cost": {
+        "free": false,
+        "minPerPerson": 30,
+        "maxPerPerson": 30,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "romantic",
+        "cozy"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "An 18th annual holiday show of contemporary jazz, blues and soul with guests.",
+      "url": "https://www.visitoakland.com/event/nicolas-bearde/36142/",
+      "source": "visit-oakland",
+      "sponsored": false,
+      "firstSeen": "2026-12-11"
+    },
+    {
       "id": "ev-4b41ccb89b",
       "kind": "theater",
       "title": "Everlasting Moments",
@@ -1293,6 +1052,73 @@
       "firstSeen": "2026-12-11"
     },
     {
+      "id": "ev-e1e4ee494f",
+      "kind": "comedy-show",
+      "title": "Comedy Machine",
+      "occurrences": [
+        {
+          "start": "2026-12-13T03:00:00.000Z"
+        }
+      ],
+      "venue": null,
+      "city": "Oakland",
+      "neighborhood": null,
+      "zone": "oakland",
+      "cost": {
+        "free": false,
+        "minPerPerson": 25,
+        "maxPerPerson": 25,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "A standup comedy night with real comedians, an award-winning local comedy night.",
+      "url": "https://www.visitoakland.com/event/comedy-machine/36246/",
+      "source": "visit-oakland",
+      "sponsored": false,
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "id": "ev-d91420d280",
+      "kind": "comedy-show",
+      "title": "Oakland Improv - All Out Comedy Presents: Challenge Tonight!",
+      "occurrences": [
+        {
+          "start": "2026-12-13T03:30:00.000Z",
+          "end": "2026-12-13T05:00:00.000Z"
+        }
+      ],
+      "venue": null,
+      "city": "Oakland",
+      "neighborhood": null,
+      "zone": "oakland",
+      "cost": {
+        "free": false,
+        "minPerPerson": 12,
+        "maxPerPerson": 12,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "A fast improv show from the main stage players using audience suggestions.",
+      "url": "https://www.visitoakland.com/event/oakland-improv-all-out-comedy-presents%3a-challenge-tonight!/32382/",
+      "source": "visit-oakland",
+      "sponsored": false,
+      "firstSeen": "2026-12-11"
+    },
+    {
       "id": "ev-1f16a41398",
       "kind": "live-music",
       "title": "Concert Series: Melford, Davis, Goldberg",
@@ -1323,6 +1149,108 @@
       "summary": "A trio of Myra Melford, Ben Davis and Ben Goldberg plays improvised music at CNMAT.",
       "url": "https://events.berkeley.edu/live/events/329014-concert-series-melford-davis-goldberg",
       "source": "ucb-arts",
+      "sponsored": false,
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "id": "ev-2c7161566b",
+      "kind": "live-music",
+      "title": "AfterGlow Chorus: Ring Dem Bells | Holiday Concert in Oakland",
+      "occurrences": [
+        {
+          "start": "2026-12-13T04:00:00.000Z",
+          "end": "2026-12-13T05:30:00.000Z"
+        }
+      ],
+      "venue": null,
+      "city": "Oakland",
+      "neighborhood": null,
+      "zone": "oakland",
+      "cost": {
+        "free": false,
+        "minPerPerson": 25,
+        "maxPerPerson": 40,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "cozy",
+        "romantic"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "A holiday concert by AfterGlow Chorus mixing classical, carols, spirituals, jazz and soul.",
+      "url": "https://www.visitoakland.com/event/afterglow-chorus%3a-ring-dem-bells-%7c-holiday-concert-in-oakland/36272/",
+      "source": "visit-oakland",
+      "sponsored": false,
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "id": "ev-113945cb96",
+      "kind": "comedy-show",
+      "title": "All Out Comedy Soft Opening Shows",
+      "occurrences": [
+        {
+          "start": "2026-12-13T04:00:00.000Z",
+          "end": "2026-12-13T05:30:00.000Z"
+        }
+      ],
+      "venue": null,
+      "city": "Oakland",
+      "neighborhood": null,
+      "zone": "oakland",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "Fast improv shows from the main stage cast, built on audience suggestions.",
+      "url": "https://www.visitoakland.com/event/all-out-comedy-soft-opening-shows/29734/",
+      "source": "visit-oakland",
+      "sponsored": false,
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "id": "ev-10931b933b",
+      "kind": "comedy-show",
+      "title": "Critical Hit Comedy",
+      "occurrences": [
+        {
+          "start": "2026-12-13T04:00:00.000Z",
+          "end": "2026-12-13T06:00:00.000Z"
+        }
+      ],
+      "venue": null,
+      "city": "Oakland",
+      "neighborhood": null,
+      "zone": "oakland",
+      "cost": {
+        "free": false,
+        "minPerPerson": 12,
+        "maxPerPerson": 15,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "A Saturday night standup show with new comics each week and touring headliners.",
+      "url": "https://www.visitoakland.com/event/critical-hit-comedy/32331/",
+      "source": "visit-oakland",
       "sponsored": false,
       "firstSeen": "2026-12-11"
     },
@@ -1989,6 +1917,40 @@
       "summary": "The Hot Sardines bring a swinging retro jazz holiday show to Zellerbach Hall.",
       "url": "https://events.berkeley.edu/calperfs/event/323616-the-hot-sardines-holiday-stomp",
       "source": "ucb-arts",
+      "sponsored": false,
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "id": "ev-d8e654c113",
+      "kind": "farmers-market",
+      "title": "Richmond Certified Farmers' Market",
+      "occurrences": [
+        {
+          "start": "2026-12-18T15:00:00.000Z",
+          "end": "2026-12-18T21:00:00.000Z"
+        }
+      ],
+      "venue": "Civic Center Plaza",
+      "city": "Richmond",
+      "neighborhood": null,
+      "zone": "richmond",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "outside",
+      "vibes": [
+        "chill",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "A weekly Friday farmers market at Civic Center Plaza with affordable fruit and vegetables.",
+      "url": "https://www.pointrichmond.com/event/richmond-certified-farmers-market-28/",
+      "source": "point-richmond",
       "sponsored": false,
       "firstSeen": "2026-12-11"
     },
