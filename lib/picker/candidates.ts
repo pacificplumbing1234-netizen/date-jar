@@ -47,6 +47,18 @@ const DAY_END = 23 * 60;
 const NOON = 12 * 60;
 const FIVE_PM = 17 * 60;
 
+/** Every whole day from today on, for the What's on list: no filters, just what is left of today and all of the days after. */
+export function wholeDays(env: Env, span: number): DayWindow[] {
+  const now = pacific(env.now);
+  const out: DayWindow[] = [];
+  for (let i = 0; i < span; i++) {
+    const startMin = i === 0 ? Math.max(DAY_START, now.minutes) : DAY_START;
+    if (DAY_END - startMin < 30) continue;
+    out.push({ ymd: addDays(now.ymd, i), startMin, endMin: DAY_END, allDay: true });
+  }
+  return out;
+}
+
 /**
  * The stretch of each day the filters point at. "Tonight" means this evening;
  * everything else is the whole day unless a time of day was picked. Evening

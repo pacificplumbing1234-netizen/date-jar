@@ -1,7 +1,7 @@
 // Words for the numbers on a card. Every estimate says "about". What could not
 // be confirmed is named once, in one quiet line (unconfirmedText), not hedged
 // inside each fact.
-import { dayLabel, formatClock, monthDay } from "./picker/time";
+import { dayLabel, formatClock, monthDay, weekdayName, weekdayOf } from "./picker/time";
 import type { Pairing } from "./picker/pair";
 import type { Candidate, DateEntry, Scored } from "./picker/types";
 
@@ -219,4 +219,36 @@ export function stackedCostText(c: Candidate, p: Pairing): string {
 /** A saved plan's title, with its second stop when it has one. */
 export function planTitle(d: DateEntry): string {
   return d.then ? stackedTitle(d.title, d.then.title, d.then.order) : d.title;
+}
+
+// ---- What's on -----------------------------------------------------------------
+
+/** The list's time column: the listing's start, or the part of the day when it gave none. */
+export function agendaTime(c: Candidate): { text: string; exact: boolean } {
+  if (!c.flags.timeUnknown && c.startMin !== null) return { text: formatClock(c.startMin), exact: true };
+  return { text: capitalize(partOf(c)), exact: false };
+}
+
+/** Free for certain: the listing said so and nothing else is added on. */
+export function isFree(c: Candidate): boolean {
+  return c.cost.activity !== null && c.cost.total[1] === 0;
+}
+
+/** Under the title: what kind of thing and where. The drive is kept apart so a long place name never pushes it off the row. */
+export function agendaLine(c: Candidate, withKind = true): { main: string; drive: string | null } {
+  return {
+    main: [withKind ? c.kind.name : null, c.place?.label].filter(Boolean).join(" · "),
+    drive: c.driveMin !== null ? `${c.driveMin} min` : null,
+  };
+}
+
+/** The day a row stands for, short enough for the time column: "Today", "Sat 12". */
+export function agendaDay(ymd: string, today: string): string {
+  return ymd === today ? "Today" : `${weekdayName(ymd, true)} ${Number(ymd.slice(8))}`;
+}
+
+/** How a thing on several days repeats, said only as far as the list shows: "Sundays", "On 12 days". */
+export function repeatWords(dates: string[]): string {
+  const weekdays = new Set(dates.map((d) => weekdayOf(d)));
+  return weekdays.size === 1 ? `${weekdayName(dates[0])}s` : `On ${dates.length} days`;
 }

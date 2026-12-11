@@ -1,12 +1,13 @@
 "use client";
 
-import { CalendarHeart, ChevronLeft, Info, Lock, Map as MapIcon, Settings as SettingsIcon, SlidersHorizontal, Sparkles, TriangleAlert } from "lucide-react";
+import { ChevronLeft, Info, Lock, Map as MapIcon, Settings as SettingsIcon, SlidersHorizontal, Sparkles, TriangleAlert } from "lucide-react";
 import { type CSSProperties, type PointerEvent, useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { toast } from "sonner";
 import { isEvening, listReasons, planTitle } from "@/lib/format";
 import { APP_NAME } from "@/lib/site";
 import { CUISINE_FAMILIES, type Catalog, type CuisineFamily } from "@/lib/schema";
 import { currentPosition } from "@/lib/geocode-home";
+import { agendaPool } from "@/lib/picker/agenda";
 import { windowsFor } from "@/lib/picker/candidates";
 import { PLACEHOLDER_START, roundForWeather, type Point } from "@/lib/picker/geo";
 import { mapsRouteUrl, mapsUrl } from "@/lib/picker/links";
@@ -17,7 +18,8 @@ import type { DateEntry, Env, Filters, PickResult, Rating, Scored, Settings } fr
 import { fetchForecast, sunFor, windowWeather, type Forecast } from "@/lib/picker/weather";
 import { loadDates, loadNevers, loadSettings, RATING_LABELS, saveDates, saveNevers, saveSettings } from "@/lib/storage";
 import { ActionBar } from "./ActionBar";
-import { DatesSheet } from "./DatesSheet";
+import { AgendaView, type AgendaSpan } from "./AgendaView";
+import { DatesView } from "./DatesView";
 import { JarDraw } from "./JarDraw";
 import { JarMark } from "./JarMark";
 import { DetailSheet } from "./DetailSheet";
@@ -25,6 +27,7 @@ import { groupVars } from "./KindChip";
 import { FilterSheet } from "./FilterSheet";
 import { BigCard, MiniCard } from "./ResultCard";
 import { SettingsSheet } from "./SettingsSheet";
+import { TabBar, type Tab } from "./TabBar";
 import { WeatherStrip } from "./WeatherStrip";
 
 type Mode = "surprise" | "three";
@@ -100,7 +103,11 @@ export function Picker({ catalog }: { catalog: Catalog }) {
   const [result, setResult] = useState<Result | null>(null);
   const [viewLeaving, setViewLeaving] = useState(false);
   const [cardLeaving, setCardLeaving] = useState(false);
-  const [sheet, setSheet] = useState<"filters" | "dates" | "settings" | null>(null);
+  // The three places: the jar, the list of what is on, and our dates. An idea on screen sits over whichever is open.
+  const [tab, setTab] = useState<Tab>("jar");
+  const [span, setSpan] = useState<AgendaSpan>("7");
+  const shell = useRef<HTMLElement | null>(null);
+  const [sheet, setSheet] = useState<"filters" | "settings" | null>(null);
   const [detail, setDetail] = useState<Scored | null>(null);
   const [detailOpen, setDetailOpen] = useState(false);
   const timer = useRef<ReturnType<typeof setTimeout> | null>(null);
@@ -231,6 +238,8 @@ export function Picker({ catalog }: { catalog: Catalog }) {
       setDetailOpen(false);
       swapView(() => {
         setPairs({});
+        setTab("jar");
+        window.scrollTo(0, 0);
         setResult(next);
       });
     },
@@ -288,6 +297,33 @@ export function Picker({ catalog }: { catalog: Catalog }) {
     swapView(() => setResult(null));
   }, [swapView]);
 
+  /** Switch tabs. Tapping the tab you are on goes back to its top. */
+  const goTab = useCallback(
+    (next: Tab) => {
+      if (next === tab) return window.scrollTo({ top: 0, behavior: prefersReducedMotion() ? "auto" : "smooth" });
+      setDetailOpen(false);
+      setHeroEnter(null);
+      setRated(null);
+      swapView(() => {
+        setTab(next);
+        window.scrollTo(0, 0);
+      });
+    },
+    [swapView, tab],
+  );
+
+  // A list that scrolls under the status bar needs a backing there, but only once it has moved.
+  useEffect(() => {
+    const mark = () => {
+      const el = shell.current;
+      const scrolled = String(window.scrollY > 4);
+      if (el && el.dataset.scrolled !== scrolled) el.dataset.scrolled = scrolled;
+    };
+    mark();
+    window.addEventListener("scroll", mark, { passive: true });
+    return () => window.removeEventListener("scroll", mark);
+  }, []);
+
   const lockIn = useCallback(
     (c: Scored, add: Pairing | null = null) => {
       const route =
@@ -329,6 +365,9 @@ export function Picker({ catalog }: { catalog: Catalog }) {
       if (timer.current) clearTimeout(timer.current);
       timer.current = setTimeout(() => {
         setResult(null);
+        // Locked in from the list: the plan is on the jar's home, so that is where it lands.
+        setTab("jar");
+        window.scrollTo(0, 0);
         setViewLeaving(false);
         setSettling(false);
         setCardLeaving(false); // in case a reroll was mid-swap
@@ -419,6 +458,9 @@ export function Picker({ catalog }: { catalog: Catalog }) {
     [catalog],
   );
 
+  // What's on: built only while its tab is open.
+  const pool = useMemo(() => (tab === "on" ? agendaPool(catalog, makeEnv(now, start)) : []), [catalog, makeEnv, now, start, tab]);
+
   // Show me 3: a reason all three share is said once, above the list.
   const threeReasons = listReasons(result?.three ?? []);
 
@@ -475,7 +517,8 @@ export function Picker({ catalog }: { catalog: Catalog }) {
   // ---- render -----------------------------------------------------------------
 
   return (
-    <main className="shell" data-settling={settling || undefined} data-mood={result || nextUp ? "candle" : "dusk"}>
+    <main ref={shell} className="shell" data-tabs={!result} data-settling={settling || undefined} data-mood={result || nextUp ? "candle" : "dusk"}>
+      {!result && tab !== "jar" && <div className="top-scrim" aria-hidden="true" />}
       <header className="topbar">
         {result ? (
           <button type="button" className="back-btn" onClick={goHome}>
@@ -489,19 +532,29 @@ export function Picker({ catalog }: { catalog: Catalog }) {
           </span>
         )}
         <div className="topbar-actions">
-          <button type="button" className="icon-btn" aria-label="Our dates" onClick={() => setSheet("dates")}>
-            <CalendarHeart aria-hidden="true" />
-            {toRate && <span className="dot" aria-hidden="true" />}
-          </button>
           <button type="button" className="icon-btn" aria-label="Settings" onClick={() => setSheet("settings")}>
             <SettingsIcon aria-hidden="true" />
           </button>
         </div>
       </header>
 
-      <WeatherStrip label={strip.label} wx={strip.wx} sunsetMin={strip.sun.sunsetMin} sunIsLive={strip.sun.live} state={wxState} />
+      {(result || tab === "jar") && (
+        <WeatherStrip label={strip.label} wx={strip.wx} sunsetMin={strip.sun.sunsetMin} sunIsLive={strip.sun.live} state={wxState} />
+      )}
 
-      {!result ? (
+      {!result && tab === "on" && (
+        <div className="view" data-leaving={viewLeaving}>
+          <AgendaView pool={pool} today={today} forecast={forecast} span={span} onSpan={setSpan} onOpen={openDetail} />
+        </div>
+      )}
+
+      {!result && tab === "dates" && (
+        <div className="view" data-leaving={viewLeaving}>
+          <DatesView dates={dates} today={today} onRate={rate} onRemove={removeDate} onSurprise={() => void run("surprise")} />
+        </div>
+      )}
+
+      {result || tab !== "jar" ? null : (
         <div className="view" data-leaving={viewLeaving}>
           {nextUp && plan ? (
             <section
@@ -532,7 +585,7 @@ export function Picker({ catalog }: { catalog: Catalog }) {
                     Map
                   </a>
                 )}
-                <button type="button" className="btn btn-quiet btn-small" onClick={() => setSheet("dates")}>
+                <button type="button" className="btn btn-quiet btn-small" onClick={() => goTab("dates")}>
                   Our dates
                 </button>
                 <button type="button" className="plan-cancel" onClick={() => cancelPlan(nextUp.id)}>
@@ -592,7 +645,9 @@ export function Picker({ catalog }: { catalog: Catalog }) {
             )}
           </div>
         </div>
-      ) : (
+      )}
+
+      {result && (
         <div
           className="view result"
           data-leaving={viewLeaving}
@@ -711,15 +766,6 @@ export function Picker({ catalog }: { catalog: Catalog }) {
         onSurprise={() => void run("surprise")}
         onThree={() => void run("three")}
       />
-      <DatesSheet
-        open={sheet === "dates"}
-        onOpenChange={(open) => setSheet(open ? "dates" : null)}
-        dates={dates}
-        today={today}
-        onRate={rate}
-        onRemove={removeDate}
-        onSurprise={() => void run("surprise")}
-      />
       <SettingsSheet
         open={sheet === "settings"}
         onOpenChange={(open) => setSheet(open ? "settings" : null)}
@@ -747,7 +793,9 @@ export function Picker({ catalog }: { catalog: Catalog }) {
         onUnpair={opened.onUnpair}
         onLock={(c) => lockIn(c, opened.added)}
         onNever={never}
+        full={!result}
       />
+      <TabBar tab={tab} onChange={goTab} datesDot={Boolean(toRate)} hidden={Boolean(result)} />
       {/* Says "Locked in" for screen readers, now that there is no toast. */}
       <p className="sr-only" role="status">
         {announce}

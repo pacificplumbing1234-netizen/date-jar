@@ -6,6 +6,7 @@ import type { Catalog } from "@/lib/schema";
 import { APP_NAME } from "@/lib/site";
 import { JarMark } from "./JarMark";
 import { Picker } from "./Picker";
+import { TabBar } from "./TabBar";
 
 const subscribe = () => () => {};
 
@@ -22,7 +23,7 @@ export function App({ catalog }: { catalog: Catalog }) {
   );
   if (live) return <Picker catalog={catalog} />;
   return (
-    <main className="shell">
+    <main className="shell" data-tabs="true">
       <header className="topbar">
         <span className="wordmark">
           <JarMark />
@@ -49,6 +50,7 @@ export function App({ catalog }: { catalog: Catalog }) {
           <div className="quiet-line" aria-hidden="true" />
         </div>
       </div>
+      <TabBar tab="jar" inert />
     </main>
   );
 }

@@ -1,9 +1,10 @@
 "use client";
 
-import { CalendarPlus, Clock, ExternalLink, Hourglass, Info, Lock, Map as MapIcon, Minus, Plus, Tag, TrainFront, Utensils } from "lucide-react";
+import { CalendarPlus, Clock, ExternalLink, Hourglass, Info, Lock, Map as MapIcon, MapPin, Minus, Plus, Tag, TrainFront, Utensils, Wallet } from "lucide-react";
 import {
   capitalize,
   checkedText,
+  costText,
   durationText,
   openText,
   pairGapText,
@@ -13,11 +14,13 @@ import {
   rangeText,
   SETTING_LABEL,
   unconfirmedText,
+  whenText,
+  whereText,
 } from "@/lib/format";
 import { downloadIcs, mapsUrl } from "@/lib/picker/links";
 import type { Pairing } from "@/lib/picker/pair";
 import type { Scored } from "@/lib/picker/types";
-import { groupVars } from "./KindChip";
+import { groupVars, KindChip } from "./KindChip";
 import { Sheet } from "./Sheet";
 
 const money = (n: number) => `${Number.isInteger(n) ? n : n.toFixed(2)}`;
@@ -35,6 +38,8 @@ function activityLabel(c: Scored): string {
  * ways out to maps, the listing and the calendar, everything that was not
  * confirmed (price included), and the cost breakdown. The card itself already
  * says what, where, when and roughly how much, so the sheet does not repeat it.
+ * Opened from the What's on list there is no card behind it, so `full` puts
+ * those card facts at the top.
  */
 export function DetailSheet({
   c,
@@ -48,6 +53,7 @@ export function DetailSheet({
   onOpenChange,
   onLock,
   onNever,
+  full,
 }: {
   c: Scored | null;
   /** an add-on that goes with this idea, offered until it is added */
@@ -63,6 +69,8 @@ export function DetailSheet({
   onOpenChange: (open: boolean) => void;
   onLock: (c: Scored) => void;
   onNever: (c: Scored) => void;
+  /** no card is on screen behind the sheet: lead with the kind, where, when and cost */
+  full?: boolean;
 }) {
   if (!c) return null;
   // The same quiet line as the card, plus practical notes. No alarm colors: these are facts, not warnings.
@@ -82,6 +90,25 @@ export function DetailSheet({
       title={c.title}
       description={c.reason ? <span style={{ color: "var(--accent)" }}>{c.reason}</span> : undefined}
     >
+      {full && (
+        <div className="facts sheet-lead">
+          <p>
+            <KindChip kind={c.kind} />
+          </p>
+          <p className="fact">
+            <MapPin aria-hidden="true" />
+            <span>{whereText(c)}</span>
+          </p>
+          <p className="fact">
+            <Clock aria-hidden="true" />
+            <span>{whenText(c, today)}</span>
+          </p>
+          <p className="fact">
+            <Wallet aria-hidden="true" />
+            <span>{costText(c)}</span>
+          </p>
+        </div>
+      )}
       <div className="facts">
         <p className="fact">
           <Hourglass aria-hidden="true" />

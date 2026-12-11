@@ -6,16 +6,21 @@ import { test } from "node:test";
 import { loadCatalog } from "../catalog";
 import { CUISINE_LABEL } from "../schema";
 import {
+  agendaDay,
+  agendaLine,
+  agendaTime,
   cardCautionText,
   cardOpenText,
   checkedText,
   costText,
   isEvening,
+  isFree,
   listReasons,
   openText,
   pairLine,
   pairOfferTitle,
   planTitle,
+  repeatWords,
   stackedCostText,
   stackedTitle,
   unconfirmedText,
@@ -23,6 +28,7 @@ import {
   whereText,
 } from "../format";
 import { defaultSettings } from "../storage";
+import { AGENDA_DAYS, agendaFor, agendaPool } from "./agenda";
 import { annualRunsOn, buildCandidates, placeLabel, recurringOccursOn, windowsFor } from "./candidates";
 import { estimateDrive, PLACEHOLDER_START, regionOf } from "./geo";
 import { clockMin, openSpans } from "./hours";
@@ -592,4 +598,58 @@ test("every weekday in the next two weeks has something to do in each part of th
       assert.ok(pick.candidates.length >= 3, `${date} (${weekdayOf(date)}) ${timeOfDay}: ${pick.candidates.length}`);
     }
   }
+});
+
+test("what's on lists every dated thing once, in order, and nothing else", () => {
+  const e = env();
+  const today = pacific(e.now).ymd;
+  const pool = agendaPool(catalog, e);
+  assert.ok(pool.length > 0, "something is on in the next 30 days");
+  assert.ok(pool.every((c) => c.type === "event" || c.type === "annual" || c.type === "recurring"), "only things with a date of their own");
+  assert.ok(pool.every((c) => c.date >= today && c.date <= addDays(today, AGENDA_DAYS - 1)), "all inside the stretch");
+
+  for (const span of [7, 30]) {
+    const agenda = agendaFor(pool, today, span);
+    const last = addDays(today, span - 1);
+    const listed = [...agenda.days.flatMap((d) => d.items), ...agenda.repeats.map((r) => r.next)];
+    assert.equal(new Set(listed.map((c) => c.refId)).size, agenda.count, "the count is of different things");
+    assert.ok(listed.every((c) => c.date <= last), `nothing past day ${span}`);
+    // Days run in order, and so does each day.
+    assert.deepEqual(agenda.days.map((d) => d.ymd), [...agenda.days.map((d) => d.ymd)].sort());
+    for (const d of agenda.days) {
+      assert.ok(d.items.every((c) => c.date === d.ymd));
+      const starts = d.items.map((c) => (c.startMin !== null && !c.flags.timeUnknown ? c.startMin : c.suggestedStart));
+      assert.deepEqual(starts, [...starts].sort((a, b) => a - b), `${d.ymd} is in time order`);
+    }
+    // On three days or more: listed once, never also under a day.
+    const repeated = new Set(agenda.repeats.map((r) => r.next.refId));
+    assert.ok(agenda.days.every((d) => d.items.every((c) => !repeated.has(c.refId))));
+    for (const r of agenda.repeats) {
+      assert.ok(r.dates.length >= 3);
+      assert.equal(r.next.date, r.dates[0], "it shows its next day");
+    }
+  }
+
+  // A weekly regular sits on its day in the week view, and is said once in the month view.
+  const week = agendaFor(pool, today, 7);
+  const month = agendaFor(pool, today, 30);
+  const bowling = "berkeley-lawn-bowling-free-lessons";
+  assert.ok(week.days.some((d) => d.items.some((c) => c.refId === bowling)), "Sunday's lesson is under Sunday");
+  const once = month.repeats.find((r) => r.next.refId === bowling);
+  assert.ok(once, "and listed once across the month");
+  assert.equal(repeatWords(once.dates), "Sundays");
+  assert.equal(agendaDay(once.next.date, today), `Sun ${Number(once.next.date.slice(8))}`);
+  assert.ok(month.count >= week.count);
+
+  // Never means never, here too.
+  const first = pool[0];
+  assert.ok(!agendaPool(catalog, env({ nevers: [first.refId] })).some((c) => c.refId === first.refId));
+
+  // The row: a real clock time when the listing gave one, else the part of the day, said as such.
+  const timed = pool.find((c) => c.startMin !== null && !c.flags.timeUnknown)!;
+  assert.deepEqual(agendaTime(timed), { text: formatClock(timed.startMin!), exact: true });
+  const untimed = pool.find((c) => c.flags.timeUnknown);
+  if (untimed) assert.equal(agendaTime(untimed).exact, false);
+  assert.ok(pool.filter(isFree).every((c) => c.cost.activity !== null), "Free is only said when the listing said it");
+  assert.ok(!/min/.test(agendaLine(timed).main) && /^\d+ min$/.test(agendaLine(timed).drive ?? "0 min"));
 });
