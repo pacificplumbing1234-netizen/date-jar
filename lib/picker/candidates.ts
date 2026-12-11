@@ -90,7 +90,7 @@ export function windowsFor(filters: Filters, env: Env, keepDates: string[] = [])
     } else if (p === "evening") startMin = Math.min(FIVE_PM, sun.sunsetMin - 60);
     if (ymd === now.ymd) startMin = Math.max(startMin, now.minutes);
     if (endMin - startMin < 30) continue; // too late in the day for this window
-    out.push({ ymd, startMin, endMin, allDay: p === "all" });
+    out.push({ ymd, startMin, endMin, allDay: p === "all", evening: p === "evening" });
   }
   return out;
 }
@@ -196,7 +196,9 @@ function fitOpenEnded(
     };
   }
 
-  const tags = kind.timesOfDay;
+  // An evening window starts an hour before a winter sunset so sunset spots
+  // count, but an afternoon-only idea in that hour would not be "tonight".
+  const tags = w.evening ? kind.timesOfDay.filter((t) => t === "evening" || t === "night") : kind.timesOfDay;
   const morningOnly = it.bestTime === "morning" && (tags.includes("morning") || tags.includes("midday"));
   const ranges: { tag: TimeOfDay; r: [number, number] }[] = morningOnly
     ? [{ tag: "morning", r: [7 * 60, 13 * 60] }]
@@ -319,8 +321,11 @@ function pickIdea(kind: Kind, history: DateEntry[], rng: () => number): string |
   return pool[Math.floor(rng() * pool.length)] ?? null;
 }
 
-function placeLabel(city: string | null | undefined, neighborhood: string | null | undefined): string {
-  if (neighborhood && city && neighborhood !== city) return `${neighborhood}, ${city}`;
+/** "Northbrae, Berkeley", but "North Berkeley" rather than "North Berkeley, Berkeley". */
+export function placeLabel(city: string | null | undefined, neighborhood: string | null | undefined): string {
+  if (neighborhood && city && !new RegExp(`\\b${city.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}\\b`, "i").test(neighborhood)) {
+    return `${neighborhood}, ${city}`;
+  }
   return neighborhood || city || "Bay Area";
 }
 
@@ -398,6 +403,7 @@ export function buildCandidates(catalog: Catalog, windows: DayWindow[], env: Env
           cost: buildCost(kind, spotActivity(spot.costForTwo), drive, settings),
           costNote: null,
           url: spot.url,
+          checked: spot.lastVerified,
           summary: spot.cuisine ? `${spot.cuisine}.` : null,
           tips: spot.tips ?? null,
           // A venue is only as good as what is on that night.
@@ -407,6 +413,7 @@ export function buildCandidates(catalog: Catalog, windows: DayWindow[], env: Env
             booking: Boolean(spot.bookingNeeded),
             bart: Boolean(spot.bartFriendly),
             timeUnknown: false,
+            sponsored: false,
           },
           fresh: { justAdded: false, openedDaysAgo: openedDaysAgo(spot.opened, w.ymd) },
           timely: { lastChance: false, lastChanceLabel: null, inSeason: Boolean(spot.seasons?.length) },
@@ -449,10 +456,11 @@ export function buildCandidates(catalog: Catalog, windows: DayWindow[], env: Env
         cost: buildCost(kind, kind.typicalCostForTwo, null, settings),
         costNote: null,
         url: null,
+        checked: null,
         summary: kind.blurb,
         tips: null,
         note: null,
-        flags: { unconfirmed: false, booking: false, bart: !atHome, timeUnknown: false },
+        flags: { unconfirmed: false, booking: false, bart: !atHome, timeUnknown: false, sponsored: false },
         fresh: { justAdded: false, openedDaysAgo: null },
         timely: { lastChance: false, lastChanceLabel: null, inSeason: false },
       });
@@ -496,6 +504,7 @@ export function buildCandidates(catalog: Catalog, windows: DayWindow[], env: Env
         cost: buildCost(kind, eventActivity(rule.cost), drive, settings),
         costNote: rule.cost.note ?? null,
         url: rule.url,
+        checked: null,
         summary: rule.summary,
         tips: null,
         note: rule.note ?? null,
@@ -504,6 +513,7 @@ export function buildCandidates(catalog: Catalog, windows: DayWindow[], env: Env
           booking: rule.rsvpRequired,
           bart: false,
           timeUnknown: fit.timeUnknown,
+          sponsored: false,
         },
         fresh: { justAdded: false, openedDaysAgo: null },
         timely: { lastChance: false, lastChanceLabel: null, inSeason: rule.pattern.type === "nth-weekday" },
@@ -550,10 +560,11 @@ export function buildCandidates(catalog: Catalog, windows: DayWindow[], env: Env
         cost: buildCost(kind, eventActivity(rule.cost), drive, settings),
         costNote: rule.cost.note ?? null,
         url: rule.url,
+        checked: null,
         summary: rule.summary,
         tips: null,
         note: rule.note ?? null,
-        flags: { unconfirmed: false, booking: rule.rsvpRequired, bart: false, timeUnknown: fit.timeUnknown },
+        flags: { unconfirmed: false, booking: rule.rsvpRequired, bart: false, timeUnknown: fit.timeUnknown, sponsored: false },
         fresh: { justAdded: false, openedDaysAgo: null },
         timely: {
           lastChance,
@@ -618,10 +629,11 @@ export function buildCandidates(catalog: Catalog, windows: DayWindow[], env: Env
           cost: buildCost(kind, eventActivity(ev.cost), drive, settings),
           costNote: ev.cost.note ?? null,
           url: ev.url,
+          checked: null,
           summary: ev.summary,
           tips: null,
           note: null,
-          flags: { unconfirmed: false, booking: ev.rsvpRequired, bart: false, timeUnknown: fit.timeUnknown },
+          flags: { unconfirmed: false, booking: ev.rsvpRequired, bart: false, timeUnknown: fit.timeUnknown, sponsored: Boolean(ev.sponsored) },
           fresh: { justAdded: daysBetween(ev.firstSeen, now.ymd) <= 7, openedDaysAgo: null },
           timely: {
             lastChance: thisWeekOnly,

@@ -714,6 +714,29 @@ button:disabled {
   color: var(--color-paper-faint);
 }
 
+/* Truth on the card: everything the source did not confirm, said once and
+   quietly, lined up with the fact text (icon width plus gap). */
+.fact-note {
+  padding-left: 1.7rem;
+  font-size: 0.8125rem;
+  line-height: 1.4;
+  color: var(--color-paper-faint);
+}
+
+.result-sub {
+  margin-top: -0.5rem;
+  font-size: 0.875rem;
+  line-height: 1.4;
+  color: var(--color-paper-dim);
+}
+
+.checked-line {
+  margin-top: 0.75rem;
+  font-size: 0.8125rem;
+  line-height: 1.4;
+  color: var(--color-paper-faint);
+}
+
 .card-tags {
   display: flex;
   flex-wrap: wrap;

@@ -3,6 +3,7 @@
 import { CalendarHeart, ChevronLeft, Info, Lock, RefreshCw, Settings as SettingsIcon, SlidersHorizontal, Sparkles, TriangleAlert } from "lucide-react";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { toast } from "sonner";
+import { listReasons } from "@/lib/format";
 import { APP_NAME } from "@/lib/site";
 import type { Catalog } from "@/lib/schema";
 import { currentPosition } from "@/lib/geocode-home";
@@ -218,7 +219,8 @@ export function Picker({ catalog }: { catalog: Catalog }) {
         group: c.kind.group,
         title: c.title,
         where: c.place?.label ?? null,
-        startMin: c.flags.timeUnknown ? null : c.suggestedStart,
+        startMin: c.flags.timeUnknown ? null : c.startMin,
+        timeNote: c.timeNote,
         url: c.url,
         mapsUrl: c.mapsQuery ? mapsUrl(c.mapsQuery) : null,
         status: "planned",
@@ -259,6 +261,9 @@ export function Picker({ catalog }: { catalog: Catalog }) {
     setDetail(c);
     setDetailOpen(true);
   };
+
+  // Show me 3: a reason all three share is said once, above the list.
+  const threeReasons = listReasons(result?.three ?? []);
 
   // ---- derived bits for the home screen -------------------------------------
 
@@ -415,8 +420,9 @@ export function Picker({ catalog }: { catalog: Catalog }) {
           {result.mode === "three" && result.three.length > 0 && (
             <>
               <h2 className="result-head">{result.three.length === 3 ? "Three that fit" : "What fits"}</h2>
+              {threeReasons.shared && <p className="result-sub">{threeReasons.shared}</p>}
               {result.three.map((c, i) => (
-                <MiniCard key={c.id} c={c} today={result.today} index={i} onOpen={() => openDetail(c)} />
+                <MiniCard key={c.id} c={c} today={result.today} index={i} reason={threeReasons.each[i]} onOpen={() => openDetail(c)} />
               ))}
               <div className="sticky-actions">
                 <div className="btn-row">

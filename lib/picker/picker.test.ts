@@ -4,10 +4,11 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 import { loadCatalog } from "../catalog";
+import { checkedText, costText, listReasons, unconfirmedText, whenText, whereText } from "../format";
 import { defaultSettings } from "../storage";
-import { annualRunsOn, buildCandidates, recurringOccursOn, windowsFor } from "./candidates";
+import { annualRunsOn, buildCandidates, placeLabel, recurringOccursOn, windowsFor } from "./candidates";
 import { estimateDrive, PLACEHOLDER_START, regionOf } from "./geo";
-import { buildIcs } from "./links";
+import { buildIcs, calendarStart } from "./links";
 import { defaultFilters, drawSurprise, runPicker, topThree } from "./pick";
 import { addDays, formatClock, pacific, pacificToDate, weekdayOf } from "./time";
 import type { DateEntry, Env, Filters } from "./types";
@@ -115,6 +116,21 @@ test("tonight means this evening, and nothing in it has already passed", () => {
     assert.notEqual(c.kind.id, "hike-big");
     assert.notEqual(c.kind.id, "brunch");
     assert.notEqual(c.refId, "calacademy-nightlife");
+    // Tonight means tonight: nothing that only fits the afternoon before sunset.
+    assert.ok(c.part === null || c.part === "evening" || c.part === "night", `${c.id} is a ${c.part} idea`);
+  }
+});
+
+test("place names never repeat the city", () => {
+  assert.equal(placeLabel("Berkeley", "Downtown Berkeley"), "Downtown Berkeley");
+  assert.equal(placeLabel("Alameda", "Alameda Point"), "Alameda Point");
+  assert.equal(placeLabel("Berkeley", "Northbrae"), "Northbrae, Berkeley");
+  assert.equal(placeLabel("Oakland", null), "Oakland");
+  const all = buildCandidates(catalog, windowsFor(filters({ when: "weekend" }), env()), env());
+  for (const c of all) {
+    if (!c.place) continue;
+    const [first, second] = c.place.label.split(", ").slice(-2);
+    if (second) assert.ok(!first.toLowerCase().includes(second.toLowerCase()), `${c.id}: ${c.place.label}`);
   }
 });
 
@@ -135,8 +151,9 @@ test("default pick: enough ideas, inside distance and budget", () => {
     const mid = (c.cost.total[0] + c.cost.total[1]) / 2;
     assert.ok(mid <= 60, `${c.id} costs about ${mid}`);
     assert.ok(c.score > 0);
-    assert.ok(c.reason.length > 0);
-    assert.ok(!/[\u2012-\u2015]/.test(c.title + c.reason + (c.summary ?? "") + (c.tips ?? "")), `${c.id} has a dash`);
+    assert.ok(c.reason === null || c.reason.length > 0);
+    assert.notEqual(c.reason, c.kind.blurb, `${c.id} shows the generic kind blurb as its reason`);
+    assert.ok(!/[\u2012-\u2015]/.test(c.title + (c.reason ?? "") + (c.summary ?? "") + (c.tips ?? "")), `${c.id} has a dash`);
   }
   const s = drawSurprise(pick.candidates, seeded(7));
   assert.ok(s);
@@ -230,13 +247,52 @@ test("never and recently done are hard filters", () => {
   if (sameGroup && before) assert.ok(sameGroup.score < before.score);
 });
 
-test("calendar file is well formed", () => {
+test("calendar file is well formed, and only ever uses a true time", () => {
+  const pick = runPicker(catalog, filters({ when: "weekend" }), env({ forecast: flatForecast(5) }));
+  for (const c of pick.candidates) {
+    const ics = buildIcs(c, THURSDAY_10AM);
+    assert.match(ics, /^BEGIN:VCALENDAR\r\n/);
+    assert.match(ics, /END:VCALENDAR\r\n$/);
+    assert.ok(ics.split("\r\n").every((line) => line.length <= 75));
+    const at = calendarStart(c);
+    if (at === null) {
+      // No start on the listing and no sun time: a day, never a made-up hour.
+      assert.match(ics, /DTSTART;VALUE=DATE:\d{8}\r\n/, c.id);
+    } else {
+      assert.match(ics, /DTSTART:\d{8}T\d{6}Z\r\n/, c.id);
+      assert.ok(at === c.startMin || (c.timeNote !== null && c.part === null), `${c.id} uses an invented time`);
+    }
+  }
+  const spot = pick.candidates.find((c) => c.type === "spot" && c.kind.id !== "sunset-spot" && c.part !== null);
+  assert.ok(spot);
+  assert.equal(calendarStart(spot), null, "a place with no listed time gets a day, not an hour");
+  const sunset = pick.candidates.find((c) => c.kind.id === "sunset-spot");
+  if (sunset) assert.equal(calendarStart(sunset), sunset.suggestedStart, "a sunset spot keeps its arrive-by time");
+});
+
+test("what was not confirmed is said once, quietly", () => {
+  const pick = runPicker(catalog, filters({ when: "weekend", budget: "splurge" }), env());
+  for (const c of pick.candidates) {
+    const line = unconfirmedText(c);
+    assert.ok(!/check the listing/.test(costText(c) + whenText(c, "2026-12-10") + whereText(c)), `${c.id} hedges inside a fact`);
+    if (c.cost.activity === null) assert.match(line ?? "", /^Not confirmed: .*price/);
+    if (line) assert.ok(!/[\u2012-\u2015]/.test(line));
+  }
+  const listed = pick.candidates.find((c) => c.type === "spot" && c.checked);
+  assert.ok(listed);
+  assert.match(checkedText(listed, "2026-12-10") ?? "", /^Checked against its official page on [A-Z][a-z]{2} \d{1,2}\.$/);
+  assert.ok(pick.candidates.filter((c) => c.type !== "spot").every((c) => checkedText(c, "2026-12-10") === null), "only places get a checked date");
+});
+
+test("show me 3 never repeats one reason on every card", () => {
   const pick = runPicker(catalog, filters(), env());
-  const ics = buildIcs(pick.candidates[0], THURSDAY_10AM);
-  assert.match(ics, /^BEGIN:VCALENDAR\r\n/);
-  assert.match(ics, /DTSTART:202612(10|11)T\d{6}Z\r\n/);
-  assert.match(ics, /END:VCALENDAR\r\n$/);
-  assert.ok(ics.split("\r\n").every((line) => line.length <= 75));
+  const three = topThree(pick.candidates, seeded(7)).map((c) => ({ ...c, reason: "New to you" }));
+  const r = listReasons(three);
+  assert.equal(r.shared, "New to you");
+  assert.deepEqual(r.each, [null, null, null]);
+  const mixed = listReasons([three[0], { ...three[1], reason: "Just added" }, three[2]]);
+  assert.equal(mixed.shared, null);
+  assert.deepEqual(mixed.each, ["New to you", "Just added", "New to you"]);
 });
 
 test("every weekday in the next two weeks has something to do in each part of the day", () => {

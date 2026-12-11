@@ -1,7 +1,7 @@
 "use client";
 
 import { CalendarPlus, Clock, ExternalLink, Hourglass, Info, Lock, Map as MapIcon, MapPin, Wallet } from "lucide-react";
-import { costText, durationText, rangeText, whenText, whereText } from "@/lib/format";
+import { checkedText, costText, durationText, rangeText, unconfirmedText, whenText, whereText } from "@/lib/format";
 import { downloadIcs, mapsUrl } from "@/lib/picker/links";
 import type { Scored } from "@/lib/picker/types";
 import { groupVars, KindChip } from "./KindChip";
@@ -34,13 +34,13 @@ export function DetailSheet({
   onNever: (c: Scored) => void;
 }) {
   if (!c) return null;
+  // The same quiet line as the card, plus practical notes. No alarm colors: these are facts, not warnings.
   const cautions = [
-    c.flags.unconfirmed && "This usually happens on this schedule, but nothing has confirmed this date yet. Check the listing before you go.",
-    c.flags.timeUnknown && "The listing gives no start time. Check it before you go.",
+    unconfirmedText(c),
     c.flags.booking && "Book or buy tickets ahead.",
-    c.place?.approximate && "The location is approximate. The listing has the address.",
-    c.cost.activity === null && "We could not confirm the price. The estimate below uses what this kind of date usually costs.",
+    c.flags.sponsored && "The source marks this listing as sponsored.",
   ].filter((x): x is string => Boolean(x));
+  const checked = checkedText(c, today);
 
   return (
     <Sheet
@@ -48,7 +48,7 @@ export function DetailSheet({
       onOpenChange={onOpenChange}
       style={groupVars(c.kind.group)}
       title={c.title}
-      description={<span style={{ color: "var(--accent)" }}>{c.reason}</span>}
+      description={c.reason ? <span style={{ color: "var(--accent)" }}>{c.reason}</span> : undefined}
     >
       <div className="mt-3.5">
         <KindChip kind={c.kind} />
@@ -87,13 +87,14 @@ export function DetailSheet({
       {cautions.length > 0 && (
         <div className="notes mt-4">
           {cautions.map((text) => (
-            <p className="note" data-tone="warn" key={text}>
+            <p className="note" key={text}>
               <Info aria-hidden="true" />
               <span>{text}</span>
             </p>
           ))}
         </div>
       )}
+      {checked && <p className="checked-line">{checked}</p>}
 
       <h3 className="section-title">Cost for two, roughly</h3>
       <dl className="rows" style={{ marginTop: 0 }}>

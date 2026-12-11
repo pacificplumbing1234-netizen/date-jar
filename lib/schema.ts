@@ -129,6 +129,8 @@ export const EventSchema = z.object({
   summary: text,
   url,
   source: z.string().min(1),
+  /** The source marked the listing "Sponsored" (a paid placement). The details sheet says so. */
+  sponsored: z.boolean().nullish(),
   /** YYYY-MM-DD, for "just added" */
   firstSeen: ymd,
 });

@@ -53,8 +53,10 @@ export interface DateEntry {
   group: Group;
   title: string;
   where: string | null;
-  /** minutes after midnight, when known */
+  /** minutes after midnight, only when the listing gave a start time */
   startMin: number | null;
+  /** a true timing note the app worked out, such as the sunset arrive-by; null when there is none */
+  timeNote?: string | null;
   url: string | null;
   mapsUrl: string | null;
   status: "planned" | "done";
@@ -69,6 +71,8 @@ export interface DayWindow {
   endMin: number;
   /** true when the window is a whole day rather than one part of it */
   allDay: boolean;
+  /** true for "tonight" and a picked evening: only evening and night ideas fit, plus sunset spots */
+  evening?: boolean;
 }
 
 export interface CostBreakdown {
@@ -117,6 +121,8 @@ export interface Candidate {
   cost: CostBreakdown;
   costNote: string | null;
   url: string | null;
+  /** places only: the day its details were last checked against its official page (YYYY-MM-DD) */
+  checked: string | null;
   summary: string | null;
   tips: string | null;
   note: string | null;
@@ -126,6 +132,8 @@ export interface Candidate {
     booking: boolean;
     bart: boolean;
     timeUnknown: boolean;
+    /** the source marked the listing as sponsored (a paid placement) */
+    sponsored: boolean;
   };
   /** inputs to the score */
   fresh: { justAdded: boolean; openedDaysAgo: number | null };
@@ -134,7 +142,8 @@ export interface Candidate {
 
 export interface Scored extends Candidate {
   score: number;
-  reason: string;
+  /** a true reason to go now; null when there is none (never the generic kind blurb) */
+  reason: string | null;
 }
 
 export interface Env {

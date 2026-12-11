@@ -77,7 +77,9 @@ export function scoreCandidate(c: Candidate, stats: HistoryStats, wx: WindowWx |
 
   score = Math.max(0.05, score);
 
-  let reason: string;
+  // Only a reason that is true of this idea right now. With none, the card
+  // shows no reason line (the kind's blurb can be wrong for a given place).
+  let reason: string | null;
   if (c.timely.lastChance && c.timely.lastChanceLabel) reason = c.timely.lastChanceLabel;
   else if (c.fresh.justAdded) reason = "Just added";
   else if (freshOpening) reason = openedLabel(opened);
@@ -89,7 +91,7 @@ export function scoreCandidate(c: Candidate, stats: HistoryStats, wx: WindowWx |
   else if (c.timely.inSeason) reason = "In season now";
   else if (c.kind.id === "sunset-spot" && wx && wx.rainPct < 20) reason = "Dry skies for sunset";
   else if (wx && wx.rainPct >= RAIN_LIKELY_PCT && c.setting === "inside") reason = "A good one for a rainy day";
-  else reason = c.kind.blurb;
+  else reason = null;
 
   return { ...c, score, reason };
 }

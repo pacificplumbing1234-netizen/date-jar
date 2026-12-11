@@ -2,7 +2,7 @@
 
 import { ChevronRight, Clock, MapPin, Wallet } from "lucide-react";
 import type { CSSProperties } from "react";
-import { capitalize, costText, SETTING_LABEL, whenText, whereText } from "@/lib/format";
+import { capitalize, costText, SETTING_LABEL, unconfirmedText, whenText, whereText } from "@/lib/format";
 import type { Scored } from "@/lib/picker/types";
 import { groupVars, KindChip } from "./KindChip";
 
@@ -20,6 +20,7 @@ export function BigCard({
   leaving: boolean;
   onMore: () => void;
 }) {
+  const unconfirmed = unconfirmedText(c);
   return (
     <article className="card" style={groupVars(c.kind.group)} data-leaving={leaving} aria-live="polite">
       <div className="card-top" style={step(0)}>
@@ -28,9 +29,11 @@ export function BigCard({
       <h2 className="card-title" style={step(1)}>
         {c.title}
       </h2>
-      <p className="card-reason" style={step(2)}>
-        {c.reason}
-      </p>
+      {c.reason && (
+        <p className="card-reason" style={step(2)}>
+          {c.reason}
+        </p>
+      )}
       <div className="facts" style={step(3)}>
         <p className="fact">
           <MapPin aria-hidden="true" />
@@ -44,6 +47,7 @@ export function BigCard({
           <Wallet aria-hidden="true" />
           <span>{costText(c)}</span>
         </p>
+        {unconfirmed && <p className="fact-note">{unconfirmed}</p>}
       </div>
       <div className="card-tags" style={step(4)}>
         <span className="tag">{SETTING_LABEL[c.setting]}</span>
@@ -52,7 +56,6 @@ export function BigCard({
             {capitalize(v)}
           </span>
         ))}
-        {c.flags.unconfirmed && <span className="tag">Check before you go</span>}
         {c.flags.booking && <span className="tag">Book ahead</span>}
       </div>
       {(c.tips || (c.summary && c.summary !== c.reason)) && (
@@ -68,8 +71,20 @@ export function BigCard({
   );
 }
 
-/** One of the three in "Show me 3". The whole card opens its sheet. */
-export function MiniCard({ c, today, index, onOpen }: { c: Scored; today: string; index: number; onOpen: () => void }) {
+/** One of the three in "Show me 3". The whole card opens its sheet. `reason` overrides the idea's own (see listReasons). */
+export function MiniCard({
+  c,
+  today,
+  index,
+  onOpen,
+  reason = c.reason,
+}: {
+  c: Scored;
+  today: string;
+  index: number;
+  onOpen: () => void;
+  reason?: string | null;
+}) {
   return (
     <button type="button" className="mini" style={{ ...groupVars(c.kind.group), ...step(index) }} onClick={onOpen}>
       <KindChip kind={c.kind} />
@@ -79,7 +94,7 @@ export function MiniCard({ c, today, index, onOpen }: { c: Scored; today: string
       <p className="mini-line">
         {whenText(c, today)} · {costText(c)}
       </p>
-      <p className="mini-reason">{c.reason}</p>
+      {reason && <p className="mini-reason">{reason}</p>}
     </button>
   );
 }

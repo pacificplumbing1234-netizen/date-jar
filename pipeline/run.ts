@@ -259,7 +259,7 @@ async function main() {
           zone: where.zone,
           cost: price
             ? { free: price.free, minPerPerson: price.minPerPerson, maxPerPerson: price.maxPerPerson, note: price.note }
-            : { free: t.priceStated === "free", minPerPerson: null, maxPerPerson: null, note: t.priceStated === "unknown" ? "Price not stated, check the listing" : null },
+            : { free: t.priceStated === "free", minPerPerson: null, maxPerPerson: null, note: null }, // an unknown price is said once, on the card
           rsvpRequired: t.rsvpRequired,
           setting: t.setting,
           vibes: t.vibes,
@@ -268,6 +268,8 @@ async function main() {
           summary: t.summary || g.title,
           url: l.item.url,
           source: l.item.sourceId,
+          // The tagger never sees this label (it is filtered from its categories above), but the card should.
+          sponsored: g.listings.some((x) => x.item.rssCategories.some((c) => /\bsponsored\b/i.test(c))),
           firstSeen: today,
         });
         for (const x of g.listings) mark(x.item.id, "kept", x.item.title);

@@ -1,6 +1,8 @@
-// Words for the numbers on a card. Every estimate says "about".
-import { dayLabel, formatClock } from "./picker/time";
-import type { Candidate } from "./picker/types";
+// Words for the numbers on a card. Every estimate says "about". What could not
+// be confirmed is named once, in one quiet line (unconfirmedText), not hedged
+// inside each fact.
+import { dayLabel, formatClock, monthDay } from "./picker/time";
+import type { Candidate, Scored } from "./picker/types";
 
 const usd = (n: number) => `$${Math.round(n)}`;
 
@@ -13,14 +15,14 @@ export function rangeText(range: [number, number]): string {
   return `about ${usd(lo)} to ${usd(hi)}`;
 }
 
-/** "About $40 to $70 for two", or what to check when the listing gave no price. */
+/** "About $40 to $70 for two", or "Usually ..." when the listing gave no price. */
 export function costText(c: Candidate): string {
   const extras = c.cost.toll + c.cost.parking;
   if (c.cost.activity === null) {
-    // The listing gave no price: say what this kind of date usually runs, and say so.
+    // The listing gave no price: say what this kind of date usually runs. unconfirmedText says the rest.
     const usual = rangeText(c.cost.total);
     const lead = usual === "Free" ? "Usually free" : `Usually ${usual} for two`;
-    return `${lead}${extras > 0 ? " with toll and parking" : ""}, check the listing`;
+    return `${lead}${extras > 0 ? " with toll and parking" : ""}`;
   }
   // A free museum across the bay still costs the bridge and a parking spot.
   if (c.cost.activity[1] === 0 && !c.cost.food && extras > 0) return `Free, plus about ${usd(extras)} toll and parking`;
@@ -31,7 +33,7 @@ export function costText(c: Candidate): string {
 
 export function whereText(c: Candidate): string {
   if (!c.place) return c.kind.group === "home" ? "At home" : "Starts at your nearest BART station";
-  if (c.driveMin === null) return `${c.place.label} (location approximate)`;
+  if (c.driveMin === null) return c.place.label;
   return `${c.place.label}, about ${c.driveMin} min drive${c.crossesBay ? " over the bridge" : ""}`;
 }
 
@@ -50,13 +52,53 @@ function dayPart(c: Candidate, today: string): string {
 
 export function whenText(c: Candidate, today: string): string {
   const day = c.date === today ? (c.suggestedStart >= 16 * 60 ? "Tonight" : "Today") : dayLabel(c.date, today);
-  if (c.flags.timeUnknown) return `${dayPart(c, today)}, check the listing for times`;
+  if (c.flags.timeUnknown) return dayPart(c, today);
   if (c.startMin !== null) {
     const end = c.endMin !== null ? ` to ${formatClock(c.endMin)}` : "";
     return `${day}, ${formatClock(c.startMin)}${end}`;
   }
   if (c.timeNote && c.part === null) return `${day}. ${c.timeNote}`;
   return dayPart(c, today);
+}
+
+function listJoin(items: string[]): string {
+  if (items.length <= 1) return items.join("");
+  return `${items.slice(0, -1).join(", ")} and ${items[items.length - 1]}`;
+}
+
+/**
+ * The one quiet line for everything the source did not confirm:
+ * "Not confirmed: price and start time. Check the listing."
+ * null when everything on the card came from the source.
+ */
+export function unconfirmedText(c: Candidate): string | null {
+  const items: string[] = [];
+  if (c.flags.unconfirmed) items.push("this date");
+  if (c.flags.timeUnknown) items.push("start time");
+  if (c.cost.activity === null) items.push("price");
+  if (c.place?.approximate && !c.mapsQuery) items.push("address");
+  if (items.length === 0) return null;
+  const line = `Not confirmed: ${listJoin(items)}.`;
+  return c.url ? `${line} Check the listing.` : line;
+}
+
+/** "Checked against its official page on Dec 3." Places only; the year shows once it is not this year. */
+export function checkedText(c: Candidate, today: string): string | null {
+  if (!c.checked) return null;
+  const year = c.checked.slice(0, 4);
+  return `Checked against its official page on ${monthDay(c.checked)}${year === today.slice(0, 4) ? "" : `, ${year}`}.`;
+}
+
+/**
+ * Reasons for the Show me 3 list. A reason every card shares is said once,
+ * above the list, instead of three times.
+ */
+export function listReasons(list: Scored[]): { shared: string | null; each: (string | null)[] } {
+  const first = list[0]?.reason ?? null;
+  if (list.length >= 2 && first !== null && list.every((c) => c.reason === first)) {
+    return { shared: first, each: list.map(() => null) };
+  }
+  return { shared: null, each: list.map((c) => c.reason) };
 }
 
 export function durationText(minutes: number): string {
