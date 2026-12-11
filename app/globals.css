@@ -1495,6 +1495,19 @@ button:disabled {
   color: var(--color-paper-dim);
 }
 
+/* Something goes with this one: a hint here, the offer itself in its sheet. */
+.mini-add {
+  margin-top: 0.375rem;
+  font-size: 0.8125rem;
+  font-weight: 550;
+  color: var(--accent);
+}
+
+/* In a sheet the offer row sits on the sheet's own surface. */
+.drawer-popup .pair-offer {
+  margin-top: 1rem;
+}
+
 .mini-chevron {
   position: absolute;
   top: 1rem;

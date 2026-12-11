@@ -5,7 +5,7 @@ import { type CSSProperties, type PointerEvent, useCallback, useEffect, useMemo,
 import { toast } from "sonner";
 import { isEvening, listReasons, planTitle } from "@/lib/format";
 import { APP_NAME } from "@/lib/site";
-import type { Catalog } from "@/lib/schema";
+import { CUISINE_FAMILIES, type Catalog, type CuisineFamily } from "@/lib/schema";
 import { currentPosition } from "@/lib/geocode-home";
 import { windowsFor } from "@/lib/picker/candidates";
 import { PLACEHOLDER_START, roundForWeather, type Point } from "@/lib/picker/geo";
@@ -104,8 +104,8 @@ export function Picker({ catalog }: { catalog: Catalog }) {
   const [detail, setDetail] = useState<Scored | null>(null);
   const [detailOpen, setDetailOpen] = useState(false);
   const timer = useRef<ReturnType<typeof setTimeout> | null>(null);
-  // Stacking: which add-on is on offer for the idea on screen, and whether it has been added.
-  const [pair, setPair] = useState<{ i: number; on: boolean }>({ i: 0, on: false });
+  // Stacking, per idea on screen: which add-on is on offer, and whether it has been added.
+  const [pairs, setPairs] = useState<Record<string, { i: number; on: boolean }>>({});
   // When the reveal on screen ends (performance.now() time). 0 when none is playing.
   const revealUntil = useRef(0);
   // "Lock it in": the card settles, then the home hero arrives as the plan.
@@ -230,7 +230,7 @@ export function Picker({ catalog }: { catalog: Catalog }) {
       setSheet(null);
       setDetailOpen(false);
       swapView(() => {
-        setPair({ i: 0, on: false });
+        setPairs({});
         setResult(next);
       });
     },
@@ -267,7 +267,6 @@ export function Picker({ catalog }: { catalog: Catalog }) {
         next = { current, shown: [...result.shown, current], enter: "swap" };
       }
       const apply = () => {
-        setPair({ i: 0, on: false }); // a new idea, a new pairing to offer
         setResult({ ...result, ...next, rerolled });
         setCardLeaving(false);
       };
@@ -390,12 +389,35 @@ export function Picker({ catalog }: { catalog: Catalog }) {
   };
 
   // Stacking: what goes well with the idea on screen. Only Surprise us offers it, one add-on at a time.
-  const pairings = useMemo(
-    () => (result?.mode === "surprise" && result.current ? pairingsFor(result.current, catalog, makeEnv(now, start), filters) : []),
-    [catalog, filters, makeEnv, now, result, start],
+  // What goes well with each idea on screen (the one drawn, or the three), and with the one open in the sheet.
+  const stack = useMemo(() => {
+    const ideas = [...(result?.current ? [result.current] : []), ...(result?.three ?? []), ...(detail ? [detail] : [])];
+    const env = makeEnv(now, start);
+    const byId: Record<string, Pairing[]> = {};
+    if (settings.pairings) for (const c of ideas) byId[c.id] ??= pairingsFor(c, catalog, env, filters);
+    return byId;
+  }, [catalog, detail, filters, makeEnv, now, result, settings.pairings, start]);
+  /** The add-on on offer for an idea, whether it has been added, and the ways to change that. */
+  const stackOf = (c: Scored | null) => {
+    const list = c ? (stack[c.id] ?? []) : [];
+    const at = (c && pairs[c.id]) || { i: 0, on: false };
+    const offer = list.length > 0 ? list[at.i % list.length] : null;
+    const put = (next: { i: number; on: boolean }) => c && setPairs((all) => ({ ...all, [c.id]: next }));
+    return {
+      offer,
+      added: at.on ? offer : null,
+      onPair: () => put({ i: at.i, on: true }),
+      onAnother: list.length > 1 ? () => put({ i: at.i + 1, on: false }) : undefined,
+      onUnpair: () => put({ i: at.i, on: false }),
+    };
+  };
+  const drawn = stackOf(result?.mode === "surprise" ? result.current : null);
+  const opened = stackOf(detail);
+  // Settings lists only the kinds of food the catalog actually has.
+  const foodFamilies = useMemo(
+    () => CUISINE_FAMILIES.filter((f) => catalog.spots.some((sp) => sp.status === "active" && sp.cuisineFamily === f)) as CuisineFamily[],
+    [catalog],
   );
-  const offer = pairings.length > 0 ? pairings[pair.i % pairings.length] : null;
-  const added = pair.on ? offer : null;
 
   // Show me 3: a reason all three share is said once, above the list.
   const threeReasons = listReasons(result?.three ?? []);
@@ -608,11 +630,11 @@ export function Picker({ catalog }: { catalog: Catalog }) {
                   enter={result.enter}
                   leaving={cardLeaving}
                   onMore={() => openDetail(result.current!)}
-                  offer={offer}
-                  paired={pair.on}
-                  onPair={() => setPair({ i: pair.i, on: true })}
-                  onAnother={pairings.length > 1 ? () => setPair({ i: pair.i + 1, on: false }) : undefined}
-                  onUnpair={() => setPair({ i: pair.i, on: false })}
+                  offer={drawn.offer}
+                  paired={drawn.added !== null}
+                  onPair={drawn.onPair}
+                  onAnother={drawn.onAnother}
+                  onUnpair={drawn.onUnpair}
                 />
               </div>
               <ActionBar
@@ -622,7 +644,7 @@ export function Picker({ catalog }: { catalog: Catalog }) {
                 onUse={reroll}
                 spentLine="That’s both rerolls. This is the one."
               >
-                <button type="button" className="btn btn-primary" onClick={() => lockIn(result.current!, added)}>
+                <button type="button" className="btn btn-primary" onClick={() => lockIn(result.current!, drawn.added)}>
                   <Lock aria-hidden="true" />
                   Lock it in
                 </button>
@@ -636,7 +658,17 @@ export function Picker({ catalog }: { catalog: Catalog }) {
               {threeReasons.shared && <p className="result-sub">{threeReasons.shared}</p>}
               <div className="three-list" data-leaving={cardLeaving}>
                 {result.three.map((c, i) => (
-                  <MiniCard key={c.id} c={c} today={result.today} dayLabel={strip.label} index={i} reason={threeReasons.each[i]} onOpen={() => openDetail(c)} />
+                  <MiniCard
+                    key={c.id}
+                    c={c}
+                    today={result.today}
+                    dayLabel={strip.label}
+                    index={i}
+                    reason={threeReasons.each[i]}
+                    offer={stackOf(c).offer}
+                    paired={stackOf(c).added !== null}
+                    onOpen={() => openDetail(c)}
+                  />
                 ))}
               </div>
               <ActionBar
@@ -692,9 +724,14 @@ export function Picker({ catalog }: { catalog: Catalog }) {
         open={sheet === "settings"}
         onOpenChange={(open) => setSheet(open ? "settings" : null)}
         settings={settings}
+        foodFamilies={foodFamilies}
         onChange={(next) => {
-          // The usual distance is also the filter's starting point.
+          // The usual distance, day and time of day are also where a search starts.
+          const starts = defaultFilters(next);
           if (next.distance !== settings.distance) setFilters({ ...filters, distance: next.distance });
+          if (next.usualWhen !== settings.usualWhen || next.usualTime !== settings.usualTime) {
+            setFilters({ ...filters, distance: next.distance, when: starts.when, date: undefined, timeOfDay: starts.timeOfDay });
+          }
           setSettings(next);
         }}
       />
@@ -703,8 +740,12 @@ export function Picker({ catalog }: { catalog: Catalog }) {
         today={result?.today ?? today}
         open={detailOpen}
         onOpenChange={setDetailOpen}
-        pair={detail && detail.id === result?.current?.id ? added : null}
-        onLock={(c) => lockIn(c, detail && detail.id === result?.current?.id ? added : null)}
+        offer={opened.offer}
+        pair={opened.added}
+        onPair={opened.onPair}
+        onAnother={opened.onAnother}
+        onUnpair={opened.onUnpair}
+        onLock={(c) => lockIn(c, opened.added)}
         onNever={never}
       />
       {/* Says "Locked in" for screen readers, now that there is no toast. */}

@@ -16,6 +16,42 @@ export const GROUPS = [
 export const SETTINGS = ["inside", "outside", "either"] as const;
 export const TIMES_OF_DAY = ["morning", "midday", "afternoon", "evening", "night"] as const;
 export const SEASONS = ["winter", "spring", "summer", "fall"] as const;
+/**
+ * Broad families of food and drink, for "food we love" and "food we skip" in
+ * Settings. One per place, read off its own `cuisine` wording. Settings only
+ * lists the families the catalog actually has.
+ */
+export const CUISINE_FAMILIES = [
+  "american",
+  "bakery-dessert",
+  "chinese",
+  "french",
+  "himalayan",
+  "japanese",
+  "korean",
+  "lao-thai",
+  "mediterranean",
+  "pizza-italian",
+  "tea",
+  "vietnamese",
+  "wine-drinks",
+] as const;
+export type CuisineFamily = (typeof CUISINE_FAMILIES)[number];
+export const CUISINE_LABEL: Record<CuisineFamily, string> = {
+  american: "American, diners and delis",
+  "bakery-dessert": "Bakery and dessert",
+  chinese: "Chinese",
+  french: "French",
+  himalayan: "Himalayan",
+  japanese: "Japanese",
+  korean: "Korean",
+  "lao-thai": "Lao and Thai",
+  mediterranean: "Turkish and Mediterranean",
+  "pizza-italian": "Pizza and Italian",
+  tea: "Afternoon tea",
+  vietnamese: "Vietnamese",
+  "wine-drinks": "Wine and drinks",
+};
 
 /** House rule: no em or en dashes in anything a person reads. */
 const text = z
@@ -108,6 +144,7 @@ export const SpotSchema = z.object({
   bookingNeeded: z.boolean().nullish(),
   bartFriendly: z.boolean().nullish(),
   cuisine: text.nullish(),
+  cuisineFamily: z.enum(CUISINE_FAMILIES).nullish(),
   /** New restaurants: when it opened (YYYY-MM-DD or YYYY-MM), for the freshness boost. */
   opened: z
     .string()

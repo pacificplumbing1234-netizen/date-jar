@@ -9,6 +9,7 @@ import {
   durationText,
   pairChip,
   pairGapText,
+  pairHint,
   pairLine,
   pairOfferTitle,
   pairOpenText,
@@ -235,6 +236,8 @@ export function MiniCard({
   index,
   onOpen,
   reason = c.reason,
+  offer = null,
+  paired = false,
 }: {
   c: Scored;
   today: string;
@@ -242,19 +245,27 @@ export function MiniCard({
   index: number;
   onOpen: () => void;
   reason?: string | null;
+  /** the add-on that goes with it, if any: hinted here, added from its sheet */
+  offer?: Pairing | null;
+  paired?: boolean;
 }) {
   const when = whenLine(c, today, dayLabel);
   return (
     <button type="button" className="mini" style={{ ...groupVars(c.kind.group), ...step(index) }} onClick={onOpen}>
       <KindChip kind={c.kind} />
       <ChevronRight className="mini-chevron" aria-hidden="true" />
-      <h3 className="mini-title">{c.title}</h3>
+      <h3 className="mini-title">{paired && offer ? stackedTitle(c.title, offer.name, offer.order) : c.title}</h3>
       <p className="mini-line">{whereText(c)}</p>
       <p className="mini-line">{when ? `${when} · ${costText(c)}` : costText(c)}</p>
       {(c.cuisine || reason) && (
         <p className="mini-reason">
           {c.cuisine && <span className="mini-what">{c.cuisine}</span>}
           {reason && <span className="mini-why">{reason}</span>}
+        </p>
+      )}
+      {offer && !paired && (
+        <p className="mini-add" style={groupVars("food")}>
+          {pairHint(offer)}
         </p>
       )}
     </button>

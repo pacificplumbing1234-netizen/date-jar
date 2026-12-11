@@ -410,6 +410,7 @@ export function buildCandidates(catalog: Catalog, windows: DayWindow[], env: Env
       if (spot.status !== "active") continue;
       if (spot.seasons?.length && !spot.seasons.includes(season)) continue;
       if (spot.closedDays?.includes(weekday)) continue;
+      if (spot.cuisineFamily && settings.foodSkip.includes(spot.cuisineFamily)) continue; // food the two of us skip
       // Known hours: [] is a closed day. null means the official page was not clear.
       const spans = openSpans(spot.hours, w.ymd, weekday, sun);
       if (spans && spans.length === 0) continue;
@@ -451,6 +452,7 @@ export function buildCandidates(catalog: Catalog, windows: DayWindow[], env: Env
           checked: spot.lastVerified,
           open: fit.open ? { from: fit.open[0], to: fit.open[1] } : null,
           hoursNote: fit.open ? (spot.hours?.note ?? null) : null,
+          cuisineFamily: spot.cuisineFamily ?? null,
           cuisine: spot.cuisine ?? null,
           summary: spot.cuisine ? `${spot.cuisine}.` : null,
           tips: spot.tips ?? null,
@@ -508,6 +510,7 @@ export function buildCandidates(catalog: Catalog, windows: DayWindow[], env: Env
         checked: null,
         open: null,
         hoursNote: null,
+        cuisineFamily: null,
         cuisine: null,
         summary: kind.blurb,
         tips: null,
@@ -559,6 +562,7 @@ export function buildCandidates(catalog: Catalog, windows: DayWindow[], env: Env
         checked: null,
         open: null,
         hoursNote: null,
+        cuisineFamily: null,
         cuisine: null,
         summary: rule.summary,
         tips: null,
@@ -619,6 +623,7 @@ export function buildCandidates(catalog: Catalog, windows: DayWindow[], env: Env
         checked: null,
         open: null,
         hoursNote: null,
+        cuisineFamily: null,
         cuisine: null,
         summary: rule.summary,
         tips: null,
@@ -691,6 +696,7 @@ export function buildCandidates(catalog: Catalog, windows: DayWindow[], env: Env
           checked: null,
           open: null,
           hoursNote: null,
+          cuisineFamily: null,
           cuisine: null,
           summary: ev.summary,
           tips: null,

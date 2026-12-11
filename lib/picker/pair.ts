@@ -143,7 +143,7 @@ function mainEnd(main: Scored, sunsetMin: number): number {
 
 /**
  * Add-ons that fit an idea, best first: the kind of add-on this date likes,
- * then walkable before a drive, then the nearest.
+ * then food the two of us love, then walkable before a drive, then the nearest.
  */
 export function pairingsFor(main: Scored, catalog: Catalog, env: Env, filters: Filters): Pairing[] {
   const wants = WANTS[main.kind.id];
@@ -158,10 +158,11 @@ export function pairingsFor(main: Scored, catalog: Catalog, env: Env, filters: F
   const mainMid = (main.cost.total[0] + main.cost.total[1]) / 2;
   const end = mainEnd(main, sun.sunsetMin);
 
-  const out: { rank: number; pairing: Pairing }[] = [];
+  const out: { rank: number; loved: boolean; pairing: Pairing }[] = [];
   wants.forEach((want, rank) => {
     for (const spot of catalog.spots) {
       if (spot.status !== "active" || spot.id === main.refId || never.has(spot.id)) continue;
+      if (spot.cuisineFamily && env.settings.foodSkip.includes(spot.cuisineFamily)) continue;
       const kindId = spot.kinds.find((k) => ROLES[k]?.includes(want.role));
       if (!kindId || never.has(`kind:${kindId}`)) continue;
       // A creamery or a bakery is a treat or a pickup, not dinner.
@@ -196,6 +197,7 @@ export function pairingsFor(main: Scored, catalog: Catalog, env: Env, filters: F
 
       out.push({
         rank,
+        loved: Boolean(spot.cuisineFamily && env.settings.foodLove.includes(spot.cuisineFamily)),
         pairing: {
         id: `${main.id}+${spot.id}`,
         role: want.role,
@@ -220,6 +222,12 @@ export function pairingsFor(main: Scored, catalog: Catalog, env: Env, filters: F
   });
   const drive = (p: Pairing) => Number(p.gap.mode === "drive");
   return out
-    .sort((a, b) => a.rank - b.rank || drive(a.pairing) - drive(b.pairing) || a.pairing.gap.minutes - b.pairing.gap.minutes)
+    .sort(
+      (a, b) =>
+        a.rank - b.rank ||
+        Number(b.loved) - Number(a.loved) || // food the two of us love comes first
+        drive(a.pairing) - drive(b.pairing) ||
+        a.pairing.gap.minutes - b.pairing.gap.minutes,
+    )
     .map((o) => o.pairing);
 }

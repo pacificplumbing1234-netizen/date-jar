@@ -11,6 +11,7 @@
     "address": "464 8th St",
     "geocodeQuery": "464 8th St, Oakland, California",
     "cuisine": "Southern comfort brunch",
+    "cuisineFamily": "american",
     "opened": "2026-11-01",
     "costForTwo": [
       35,
@@ -71,6 +72,7 @@
     "address": "528 34th St",
     "geocodeQuery": "528 34th St, Oakland, California",
     "cuisine": "Japanese all-you-can-eat barbecue",
+    "cuisineFamily": "japanese",
     "opened": "2026-11-16",
     "costForTwo": null,
     "setting": "inside",
@@ -148,6 +150,7 @@
     "address": "4086 Piedmont Ave",
     "geocodeQuery": "4086 Piedmont Ave, Oakland, California",
     "cuisine": "Himalayan",
+    "cuisineFamily": "himalayan",
     "opened": "2026-11",
     "costForTwo": [
       40,
@@ -228,6 +231,7 @@
     "address": "1812A University Ave",
     "geocodeQuery": "1812 University Ave, Berkeley, California",
     "cuisine": "Bakery (babka, challah)",
+    "cuisineFamily": "bakery-dessert",
     "opened": "2026-11-13",
     "costForTwo": [
       14,
@@ -301,6 +305,7 @@
     "address": "1788 Fourth St",
     "geocodeQuery": "1788 Fourth St, Berkeley, California",
     "cuisine": "Modern Turkish",
+    "cuisineFamily": "mediterranean",
     "opened": "2026-06-23",
     "costForTwo": null,
     "setting": "inside",
@@ -405,6 +410,7 @@
     "address": "1312 Broadway",
     "geocodeQuery": "1312 Broadway, Oakland, California",
     "cuisine": "Vietnamese (com tam, broken rice)",
+    "cuisineFamily": "vietnamese",
     "opened": "2026-08-10",
     "costForTwo": null,
     "setting": "inside",
@@ -472,6 +478,7 @@
     "address": "230 W. MacArthur Blvd",
     "geocodeQuery": "230 W MacArthur Blvd, Oakland, California",
     "cuisine": "Japanese robata grill",
+    "cuisineFamily": "japanese",
     "opened": "2026-07",
     "costForTwo": null,
     "setting": "inside",
@@ -546,6 +553,7 @@
     "address": "3905 Broadway",
     "geocodeQuery": "3905 Broadway, Oakland, California",
     "cuisine": "Korean seafood noodle soup",
+    "cuisineFamily": "korean",
     "opened": "2026-06-30",
     "costForTwo": null,
     "setting": "inside",
@@ -643,6 +651,7 @@
     "address": "2040 San Pablo Ave",
     "geocodeQuery": "2040 San Pablo Ave, Berkeley, California",
     "cuisine": "Wine bar and vinyl lounge",
+    "cuisineFamily": "wine-drinks",
     "opened": "2026-06-30",
     "costForTwo": null,
     "setting": "inside",
@@ -720,6 +729,7 @@
     "address": "920 Central Ave",
     "geocodeQuery": "920 Central Ave, Alameda, California",
     "cuisine": "Afternoon tea",
+    "cuisineFamily": "tea",
     "opened": "2026-07-08",
     "costForTwo": [
       90,
@@ -797,6 +807,7 @@
     "address": "1511 Shattuck Ave C",
     "geocodeQuery": "1511 Shattuck Ave, Berkeley, California",
     "cuisine": "Ice cream",
+    "cuisineFamily": "bakery-dessert",
     "opened": "2026-06-19",
     "costForTwo": null,
     "setting": "inside",
@@ -827,6 +838,7 @@
     "address": "576 Grand Ave",
     "geocodeQuery": "576 Grand Ave, Oakland, California",
     "cuisine": "American brunch",
+    "cuisineFamily": "american",
     "costForTwo": null,
     "setting": "inside",
     "vibes": [
@@ -903,6 +915,7 @@
     "address": "2377 Shattuck Ave",
     "geocodeQuery": "2377 Shattuck Ave, Berkeley, California",
     "cuisine": "Provencal French",
+    "cuisineFamily": "french",
     "costForTwo": null,
     "setting": "either",
     "vibes": [
@@ -978,6 +991,7 @@
     "address": "1807 Fourth St",
     "geocodeQuery": "1807 Fourth St, Berkeley, California",
     "cuisine": "American diner",
+    "cuisineFamily": "american",
     "costForTwo": null,
     "setting": "inside",
     "vibes": [
@@ -1054,6 +1068,7 @@
     "address": "328 10th St, #101",
     "geocodeQuery": "328 10th St, Oakland, California",
     "cuisine": "Mandarin noodles and dumplings",
+    "cuisineFamily": "chinese",
     "costForTwo": null,
     "setting": "inside",
     "vibes": [
@@ -1148,6 +1163,7 @@
     "address": "5008 Telegraph Ave",
     "geocodeQuery": "5008 Telegraph Ave, Oakland, California",
     "cuisine": "Pizza and California Italian",
+    "cuisineFamily": "pizza-italian",
     "costForTwo": null,
     "setting": "either",
     "vibes": [
@@ -1179,6 +1195,7 @@
     "address": "1512 Shattuck Ave",
     "geocodeQuery": "1512 Shattuck Ave, Berkeley, California",
     "cuisine": "Bakery and pizza",
+    "cuisineFamily": "pizza-italian",
     "costForTwo": null,
     "setting": "either",
     "vibes": [
@@ -1262,6 +1279,7 @@
     "address": "1181 Solano Ave",
     "geocodeQuery": "1181 Solano Ave, Albany, California",
     "cuisine": "Pizza",
+    "cuisineFamily": "pizza-italian",
     "costForTwo": null,
     "setting": "inside",
     "vibes": [
@@ -1292,6 +1310,7 @@
     "address": "4226 Piedmont Ave",
     "geocodeQuery": "4226 Piedmont Ave, Oakland, California",
     "cuisine": "Ice cream and sandwiches",
+    "cuisineFamily": "bakery-dessert",
     "costForTwo": null,
     "setting": "inside",
     "vibes": [
@@ -1367,6 +1386,7 @@
     "address": "4395 Piedmont Ave",
     "geocodeQuery": "4395 Piedmont Ave, Oakland, California",
     "cuisine": "Laotian",
+    "cuisineFamily": "lao-thai",
     "costForTwo": null,
     "setting": "outside",
     "vibes": [
@@ -1442,6 +1462,7 @@
     "address": "1340 5th St",
     "geocodeQuery": "1340 5th St, Berkeley, California",
     "cuisine": "Natural wine",
+    "cuisineFamily": "wine-drinks",
     "costForTwo": null,
     "setting": "inside",
     "vibes": [
@@ -1471,6 +1492,7 @@
     "address": null,
     "geocodeQuery": "Broc Cellars, Berkeley, California",
     "cuisine": "Natural wine",
+    "cuisineFamily": "wine-drinks",
     "costForTwo": null,
     "setting": "inside",
     "vibes": [
@@ -1533,6 +1555,7 @@
     "address": "1951 Monarch St, Hangar 25",
     "geocodeQuery": "1951 Monarch St, Alameda, California",
     "cuisine": "Winery tasting room",
+    "cuisineFamily": "wine-drinks",
     "costForTwo": null,
     "setting": "either",
     "vibes": [
@@ -1563,6 +1586,7 @@
     "address": null,
     "geocodeQuery": "Monarch Street, Alameda, California",
     "cuisine": "Distilleries, wineries and breweries",
+    "cuisineFamily": "wine-drinks",
     "costForTwo": null,
     "setting": "either",
     "vibes": [

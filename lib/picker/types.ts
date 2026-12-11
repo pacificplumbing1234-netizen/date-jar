@@ -38,6 +38,16 @@ export interface Settings {
   /** typical San Francisco parking, USD */
   parking: number;
   includeSf: boolean;
+  /** the day a new search starts on */
+  usualWhen: "tonight" | "tomorrow" | "weekend";
+  /** the time of day a new search starts on, when it is not for tonight */
+  usualTime: TimeOfDayChoice;
+  /** cuisine families (lib/schema.ts) that get a small boost */
+  foodLove: string[];
+  /** cuisine families that are never offered, as an idea or as an add-on */
+  foodSkip: string[];
+  /** offer an add-on (dinner after, dessert, food for a picnic) when one fits */
+  pairings: boolean;
 }
 
 export type Rating = "again" | "good" | "nope";
@@ -131,6 +141,8 @@ export interface Candidate {
   open: { from: number; to: number } | null;
   /** a caveat about the hours, from the official page ("Last seating an hour before closing.") */
   hoursNote: string | null;
+  /** food places only: the broad family, for the food preferences in Settings */
+  cuisineFamily: string | null;
   /** food places only: what kind of food, in the source's words ("Laotian") */
   cuisine: string | null;
   summary: string | null;

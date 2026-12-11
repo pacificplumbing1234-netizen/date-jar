@@ -1,7 +1,19 @@
 "use client";
 
-import { CalendarPlus, Clock, ExternalLink, Hourglass, Info, Lock, Map as MapIcon, Tag, TrainFront, Utensils } from "lucide-react";
-import { capitalize, checkedText, durationText, openText, pairGapText, pairOpenText, rangeText, SETTING_LABEL, unconfirmedText } from "@/lib/format";
+import { CalendarPlus, Clock, ExternalLink, Hourglass, Info, Lock, Map as MapIcon, Minus, Plus, Tag, TrainFront, Utensils } from "lucide-react";
+import {
+  capitalize,
+  checkedText,
+  durationText,
+  openText,
+  pairGapText,
+  pairLine,
+  pairOfferTitle,
+  pairOpenText,
+  rangeText,
+  SETTING_LABEL,
+  unconfirmedText,
+} from "@/lib/format";
 import { downloadIcs, mapsUrl } from "@/lib/picker/links";
 import type { Pairing } from "@/lib/picker/pair";
 import type { Scored } from "@/lib/picker/types";
@@ -26,7 +38,11 @@ function activityLabel(c: Scored): string {
  */
 export function DetailSheet({
   c,
+  offer,
   pair,
+  onPair,
+  onAnother,
+  onUnpair,
   today,
   open,
   onOpenChange,
@@ -34,8 +50,13 @@ export function DetailSheet({
   onNever,
 }: {
   c: Scored | null;
-  /** the second stop, when the date on screen has been stacked */
+  /** an add-on that goes with this idea, offered until it is added */
+  offer: Pairing | null;
+  /** the second stop, once the offer has been added */
   pair: Pairing | null;
+  onPair: () => void;
+  onAnother?: () => void;
+  onUnpair: () => void;
   /** for the "checked on" line, which names the year only when it is not this one */
   today: string;
   open: boolean;
@@ -106,6 +127,25 @@ export function DetailSheet({
         </button>
       </div>
 
+      {!pair && offer && (
+        <div className="pair-offer" style={groupVars("food")}>
+          <button type="button" className="pair-add" onClick={onPair}>
+            <span className="pair-plus" aria-hidden="true">
+              <Plus />
+            </span>
+            <span className="pair-text">
+              <strong>{pairOfferTitle(offer)}</strong>
+              {pairLine(offer)}
+            </span>
+          </button>
+          {onAnother && (
+            <button type="button" className="pair-swap" onClick={onAnother} aria-label="Show another place to add">
+              Another
+            </button>
+          )}
+        </div>
+      )}
+
       {pair && (
         <>
           <h3 className="section-title">
@@ -133,6 +173,10 @@ export function DetailSheet({
               <ExternalLink aria-hidden="true" />
               Listing
             </a>
+            <button type="button" className="link-btn" onClick={onUnpair}>
+              <Minus aria-hidden="true" />
+              Remove
+            </button>
           </div>
         </>
       )}

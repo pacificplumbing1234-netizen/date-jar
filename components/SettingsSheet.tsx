@@ -6,6 +6,7 @@ import { useState } from "react";
 import { toast } from "sonner";
 import { currentPosition, geocodeAddress } from "@/lib/geocode-home";
 import type { Settings } from "@/lib/picker/types";
+import { CUISINE_LABEL, type CuisineFamily } from "@/lib/schema";
 import { ChipGroup } from "./ChipGroup";
 import { Sheet } from "./Sheet";
 
@@ -32,21 +33,58 @@ function MoneyInput({ label, value, onCommit }: { label: string; value: number; 
   );
 }
 
+/** Chips where any number can be on, for the kinds of food we love or skip. */
+function FamilyChips({
+  label,
+  families,
+  chosen,
+  onToggle,
+}: {
+  label: string;
+  families: CuisineFamily[];
+  chosen: string[];
+  onToggle: (family: CuisineFamily) => void;
+}) {
+  return (
+    <div className="chips" role="group" aria-label={label}>
+      {families.map((f) => (
+        <button key={f} type="button" className="chip" aria-pressed={chosen.includes(f)} onClick={() => onToggle(f)}>
+          {CUISINE_LABEL[f]}
+        </button>
+      ))}
+    </div>
+  );
+}
+
 /** Everything here stays on this phone until accounts arrive (milestone 6). */
 export function SettingsSheet({
   open,
   onOpenChange,
   settings,
+  foodFamilies,
   onChange,
 }: {
   open: boolean;
   onOpenChange: (open: boolean) => void;
   settings: Settings;
+  /** the kinds of food the catalog has, so no chip leads nowhere */
+  foodFamilies: CuisineFamily[];
   onChange: (next: Settings) => void;
 }) {
   const [address, setAddress] = useState("");
   const [busy, setBusy] = useState(false);
   const set = <K extends keyof Settings>(key: K, value: Settings[K]) => onChange({ ...settings, [key]: value });
+
+  /** Loving a kind of food un-skips it, and the other way round: it cannot be both. */
+  const toggleFood = (list: "foodLove" | "foodSkip", family: CuisineFamily) => {
+    const other = list === "foodLove" ? "foodSkip" : "foodLove";
+    const on = settings[list].includes(family);
+    onChange({
+      ...settings,
+      [list]: on ? settings[list].filter((f) => f !== family) : [...settings[list], family],
+      [other]: settings[other].filter((f) => f !== family),
+    });
+  };
 
   async function saveAddress() {
     const q = address.trim();
@@ -165,6 +203,65 @@ export function SettingsSheet({
             ]}
           />
         </div>
+      </div>
+
+      <div className="field">
+        <div className="field-label">When we usually go out</div>
+        <ChipGroup
+          label="The day a search starts on"
+          value={settings.usualWhen}
+          onChange={(v) => v && set("usualWhen", v)}
+          options={[
+            { value: "tonight", label: "Tonight" },
+            { value: "tomorrow", label: "Tomorrow" },
+            { value: "weekend", label: "The weekend" },
+          ]}
+        />
+        {settings.usualWhen !== "tonight" && (
+          <div className="mt-2.5">
+            <ChipGroup
+              label="Time of day"
+              value={settings.usualTime}
+              onChange={(v) => v && set("usualTime", v)}
+              options={[
+                { value: "auto", label: "Any time" },
+                { value: "morning", label: "Morning" },
+                { value: "afternoon", label: "Afternoon" },
+                { value: "evening", label: "Evening" },
+              ]}
+            />
+          </div>
+        )}
+        <p className="field-help">Where a new search starts. You can still change it each time.</p>
+      </div>
+
+      {foodFamilies.length > 0 && (
+        <div className="field">
+          <div className="field-label">
+            Food we love <em>{settings.foodLove.length > 0 ? "comes up more" : "none picked"}</em>
+          </div>
+          <FamilyChips label="Food we love" families={foodFamilies} chosen={settings.foodLove} onToggle={(f) => toggleFood("foodLove", f)} />
+          <div className="field-label mt-4">
+            Food we skip <em>{settings.foodSkip.length > 0 ? "never comes up" : "none picked"}</em>
+          </div>
+          <FamilyChips label="Food we skip" families={foodFamilies} chosen={settings.foodSkip} onToggle={(f) => toggleFood("foodSkip", f)} />
+          <p className="field-help">Only the kinds of food in the catalog are listed. Places whose food we do not know are not affected.</p>
+        </div>
+      )}
+
+      <div className="field">
+        <div className="field-label">Add-ons</div>
+        <button
+          type="button"
+          role="switch"
+          className="toggle"
+          aria-checked={settings.pairings}
+          onClick={() => set("pairings", !settings.pairings)}
+        >
+          Suggest something to go with a date
+          <i aria-hidden="true" />
+        </button>
+        <p className="field-help">Dinner after a sunset, dessert after a meal, food to pick up for a picnic. Only when it is close and open.</p>
       </div>
 
       <div className="field">

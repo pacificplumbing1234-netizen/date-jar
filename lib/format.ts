@@ -191,6 +191,11 @@ export function pairOpenText(p: Pairing): string {
   return `open until ${closeClock(p.open.to)}`;
 }
 
+/** The quiet hint on a small card that something goes with it: "+ dinner nearby". */
+export function pairHint(p: Pairing): string {
+  return p.role === "pickup" ? "+ food to pick up nearby" : `+ ${p.label.replace(/^an? /, "")} nearby`;
+}
+
 /** The chip for the second stop: "Dinner", "Dessert", "A drink", "Pickup". */
 export function pairChip(p: Pairing): string {
   return p.role === "pickup" ? "Pickup" : capitalize(p.label.replace(/^an? /, ""));

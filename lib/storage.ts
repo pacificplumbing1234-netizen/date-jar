@@ -3,6 +3,7 @@
 // Every access is wrapped because private browsing can throw. Milestone 6 moves
 // all of this behind login in Supabase so both phones share it.
 import { DISTANCE_BANDS, type DistanceBand } from "./picker/geo";
+import { CUISINE_FAMILIES } from "./schema";
 import { isYmd } from "./picker/time";
 import type { DateEntry, Rating, Settings } from "./picker/types";
 
@@ -43,7 +44,21 @@ export function defaultSettings(today: string): Settings {
     toll: defaultToll(today),
     parking: 20,
     includeSf: true,
+    usualWhen: "tonight",
+    usualTime: "auto",
+    foodLove: [],
+    foodSkip: [],
+    pairings: true,
   };
+}
+
+const WHENS = ["tonight", "tomorrow", "weekend"] as const;
+const TIMES = ["auto", "morning", "afternoon", "evening"] as const;
+
+/** Known cuisine families only, no repeats. */
+function families(v: unknown): string[] {
+  if (!Array.isArray(v)) return [];
+  return [...new Set(v.filter((x): x is string => typeof x === "string" && (CUISINE_FAMILIES as readonly string[]).includes(x)))];
 }
 
 function num(v: unknown, fallback: number, min: number, max: number): number {
@@ -70,6 +85,12 @@ export function loadSettings(today: string): Settings {
     toll: num(s.toll, d.toll, 0, 100),
     parking: num(s.parking, d.parking, 0, 200),
     includeSf: typeof s.includeSf === "boolean" ? s.includeSf : d.includeSf,
+    usualWhen: (WHENS as readonly unknown[]).includes(s.usualWhen) ? (s.usualWhen as Settings["usualWhen"]) : d.usualWhen,
+    usualTime: (TIMES as readonly unknown[]).includes(s.usualTime) ? (s.usualTime as Settings["usualTime"]) : d.usualTime,
+    // A family cannot be both loved and skipped: skip wins.
+    foodLove: families(s.foodLove).filter((f) => !families(s.foodSkip).includes(f)),
+    foodSkip: families(s.foodSkip),
+    pairings: typeof s.pairings === "boolean" ? s.pairings : d.pairings,
   };
 }
 

@@ -41,8 +41,12 @@ function openedLabel(days: number): string {
 
 const FRESH_OPENING_DAYS = 120;
 
-export function scoreCandidate(c: Candidate, stats: HistoryStats, wx: WindowWx | null): Scored {
+export function scoreCandidate(c: Candidate, stats: HistoryStats, wx: WindowWx | null, foodLove: string[] = []): Scored {
   let score = 1;
+
+  // taste: food the two of us said we love (Settings)
+  const loved = c.cuisineFamily !== null && foodLove.includes(c.cuisineFamily);
+  if (loved) score += 0.5;
 
   // novelty: new and exciting beats pleasant and familiar (Aron and colleagues)
   const newKind = !stats.kindsDone.has(c.kind.id);
@@ -83,6 +87,7 @@ export function scoreCandidate(c: Candidate, stats: HistoryStats, wx: WindowWx |
   if (c.timely.lastChance && c.timely.lastChanceLabel) reason = c.timely.lastChanceLabel;
   else if (c.fresh.justAdded) reason = "Just added";
   else if (freshOpening) reason = openedLabel(opened);
+  else if (loved) reason = "Food you said you love";
   else if (c.type === "recurring" && c.timely.inSeason) reason = "Only happens once a month";
   else if (c.type === "annual") reason = "On now, this season only";
   else if (again > 0) reason = "You said again to this kind of date";

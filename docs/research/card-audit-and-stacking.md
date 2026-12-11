@@ -2,7 +2,7 @@
 
 Written 2026-12-11 after Blake asked for the leanest card that still says what the date is, and for dates that stack (an activity plus a meal nearby, picnics, other combos), with food and time preferences and opening hours in mind.
 
-Parts 1 to 4 are live as of 2026-12-11 (the leaner card, opening hours, stacked dates). Preferences (section 4, last part) and the catalog gaps are not built.
+Parts 1 to 4 are live as of 2026-12-11 (the leaner card, opening hours, stacked dates). Preferences and pairings in Show me 3 followed the same day. The catalog gaps (food near remote parks) are not filled.
 
 ## 1. What the card said (measured)
 
@@ -58,9 +58,10 @@ What shipped, against the design below:
 - An add-on is only ever a place with known opening hours, open for long enough after the two of you would arrive (an hour for a meal, 45 minutes for a treat).
 - Near means a 15 minute walk, or up to 12 minutes by car.
 - The combined cost may run to 1.25 times the budget, the same stretch the picker allows itself.
-- Only Surprise us offers a pairing. Show me 3 does not yet.
+- Surprise us offers the pairing on the card. Show me 3 hints at it on each small card ("+ dinner nearby") and offers it in the details sheet. The state is kept per idea in `Picker.tsx` (`pairs`, `stackOf`), so the card, the list and the sheet agree.
 - At-home dates and events without an exact place get no offer.
-- Not built: food and time preferences, a setting to turn offers off, and the extra food places near remote parks.
+- Preferences (Settings): the day and time of day a search starts on (`usualWhen`, `usualTime`), food we love (a small score boost, a reason line, first among add-ons of its kind), food we skip (a hard filter for ideas and add-ons), and a switch for add-ons. Food is matched by `cuisineFamily` on a spot (`CUISINE_FAMILIES` in `lib/schema.ts`), read off the place's own `cuisine` wording. Places with no known cuisine are not affected.
+- Not built: dietary needs (the catalog does not record them) and the extra food places near remote parks.
 
 The design as written:
 

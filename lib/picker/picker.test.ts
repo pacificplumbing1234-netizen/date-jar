@@ -4,6 +4,7 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 import { loadCatalog } from "../catalog";
+import { CUISINE_LABEL } from "../schema";
 import {
   cardCautionText,
   cardOpenText,
@@ -456,6 +457,63 @@ test("a stacked date only adds a place that is near, open and inside the budget"
   const plan = { title: "Albany Bulb", then: { title: dinner.name, label: "dinner", order: "after", where: null, url: null } } as DateEntry;
   assert.equal(planTitle(plan), `Albany Bulb, then ${dinner.name}`);
   assert.equal(planTitle({ title: "Albany Bulb" } as DateEntry), "Albany Bulb");
+});
+
+test("food and time preferences shape what is offered", () => {
+  const wide: Partial<Filters> = { distance: "adventure", budget: "splurge" };
+  const base = runPicker(catalog, filters(wide), env());
+  const pizza = base.candidates.filter((c) => c.cuisineFamily === "pizza-italian");
+  assert.ok(pizza.length > 0, "no pizza offered to begin with");
+  assert.ok(base.candidates.filter((c) => c.type !== "spot").every((c) => c.cuisineFamily === null));
+
+  // Food we skip never comes up: not as an idea, not as an add-on.
+  const noPizza = { ...settings, foodSkip: ["pizza-italian", "wine-drinks"] };
+  const skipEnv = env({ settings: noPizza });
+  const skipped = runPicker(catalog, filters(wide), skipEnv);
+  assert.ok(!skipped.candidates.some((c) => c.cuisineFamily === "pizza-italian" || c.cuisineFamily === "wine-drinks"));
+  assert.ok(!skipped.candidates.some((c) => c.kind.id === "wine-cider-tasting" && c.type === "spot"), "wine tasting rooms are wine");
+  for (const c of skipped.candidates) {
+    for (const p of pairingsFor(c, catalog, skipEnv, filters(wide))) {
+      const fam = catalog.spots.find((s) => s.id === p.spotId)!.cuisineFamily;
+      assert.ok(fam !== "pizza-italian" && fam !== "wine-drinks", `${p.name} is food we skip`);
+    }
+  }
+
+  // Food we love scores higher, says why, and leads the add-ons of its kind.
+  const lovesJapanese = { ...settings, foodLove: ["japanese"] };
+  const loveEnv = env({ settings: lovesJapanese });
+  const loved = runPicker(catalog, filters(wide), loveEnv);
+  const before = base.candidates.find((c) => c.refId === "twin-flame-oakland");
+  const after = loved.candidates.find((c) => c.refId === "twin-flame-oakland");
+  assert.ok(before && after, "Twin Flame is not offered tonight");
+  assert.ok(after.score > before.score);
+  assert.equal(after.reason, "Food you said you love");
+  for (const c of loved.candidates) {
+    const ps = pairingsFor(c, catalog, loveEnv, filters(wide));
+    const firstLoved = ps.findIndex((p) => catalog.spots.find((s) => s.id === p.spotId)!.cuisineFamily === "japanese");
+    if (firstLoved > 0) {
+      // Anything ahead of a loved place must be a better kind of add-on (a meal before a treat), never the same kind.
+      assert.ok(ps.slice(0, firstLoved).every((p) => p.role !== ps[firstLoved].role || p.order !== ps[firstLoved].order), `${c.title}: a loved place is not first`);
+    }
+  }
+
+  // A search starts where the two of us usually go out. "Tonight" is always this evening.
+  assert.deepEqual([defaultFilters(settings).when, defaultFilters(settings).timeOfDay], ["tonight", "auto"]);
+  const weekenders = { ...settings, usualWhen: "weekend" as const, usualTime: "morning" as const };
+  assert.deepEqual([defaultFilters(weekenders).when, defaultFilters(weekenders).timeOfDay], ["weekend", "morning"]);
+  const mixed = { ...settings, usualWhen: "tonight" as const, usualTime: "morning" as const };
+  assert.equal(defaultFilters(mixed).timeOfDay, "auto");
+  const mornings = runPicker(catalog, defaultFilters(weekenders), env({ settings: weekenders }));
+  assert.ok(mornings.candidates.length > 10);
+  assert.ok(mornings.candidates.every((c) => c.date >= "2026-12-12" && c.suggestedStart < 13 * 60), "weekend mornings only");
+
+  // Every food place with a cuisine has a family, so the preference can reach it.
+  const foodKinds = new Set(catalog.kinds.filter((k) => k.group === "food" && k.id !== "cooking-class").map((k) => k.id));
+  for (const s of catalog.spots.filter((x) => x.status === "active" && x.cuisine && x.kinds.some((k) => foodKinds.has(k)))) {
+    assert.ok(s.cuisineFamily, `${s.id} has a cuisine but no family`);
+    assert.ok(CUISINE_LABEL[s.cuisineFamily], `${s.cuisineFamily} has no label`);
+  }
+  assert.ok(!Object.values(CUISINE_LABEL).some((l) => /[\u2012-\u2015]/.test(l)));
 });
 
 test("show me 3 never repeats one reason on every card", () => {

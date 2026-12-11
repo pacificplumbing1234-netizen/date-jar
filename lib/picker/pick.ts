@@ -11,8 +11,9 @@ import type { Candidate, DayWindow, Env, Filters, PickResult, Scored, Settings }
 
 export function defaultFilters(settings: Settings): Filters {
   return {
-    when: "tonight",
-    timeOfDay: "auto",
+    when: settings.usualWhen,
+    // "Tonight" already means this evening, so a usual time of day only applies to other days.
+    timeOfDay: settings.usualWhen === "tonight" ? "auto" : settings.usualTime,
     timeAvailable: "any",
     distance: settings.distance,
     setting: "either",
@@ -112,7 +113,7 @@ function evaluate(catalog: Catalog, base: Filters, relax: Relax, env: Env): Eval
       rainWarning = Math.max(rainWarning ?? 0, wx.rainPct);
     }
 
-    const s = scoreCandidate(c, stats, wx);
+    const s = scoreCandidate(c, stats, wx, env.settings.foodLove);
     // The same place can qualify on two days of a weekend: keep its better day.
     const key = `${c.refId}:${c.kind.id}`;
     const prev = best.get(key);
