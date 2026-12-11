@@ -1,22 +1,23 @@
 "use client";
 
 import { CalendarHeart, ChevronLeft, Info, Lock, Map as MapIcon, Settings as SettingsIcon, SlidersHorizontal, Sparkles, TriangleAlert } from "lucide-react";
-import { type CSSProperties, useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { type CSSProperties, type PointerEvent, useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { toast } from "sonner";
 import { isEvening, listReasons } from "@/lib/format";
 import { APP_NAME } from "@/lib/site";
 import type { Catalog } from "@/lib/schema";
 import { currentPosition } from "@/lib/geocode-home";
 import { windowsFor } from "@/lib/picker/candidates";
-import { BAND_MINUTES, PLACEHOLDER_START, roundForWeather, type Point } from "@/lib/picker/geo";
+import { PLACEHOLDER_START, roundForWeather, type Point } from "@/lib/picker/geo";
 import { mapsUrl } from "@/lib/picker/links";
-import { budgetLimit, defaultFilters, drawSurprise, runPicker, topThree } from "@/lib/picker/pick";
+import { defaultFilters, drawSurprise, runPicker, topThree } from "@/lib/picker/pick";
 import { dayLabel, formatClock, monthDay, pacific, weekdayName } from "@/lib/picker/time";
 import type { DateEntry, Env, Filters, PickResult, Rating, Scored, Settings } from "@/lib/picker/types";
 import { fetchForecast, sunFor, windowWeather, type Forecast } from "@/lib/picker/weather";
 import { loadDates, loadNevers, loadSettings, RATING_LABELS, saveDates, saveNevers, saveSettings } from "@/lib/storage";
 import { ActionBar } from "./ActionBar";
 import { DatesSheet } from "./DatesSheet";
+import { JarDraw } from "./JarDraw";
 import { JarMark } from "./JarMark";
 import { DetailSheet } from "./DetailSheet";
 import { groupVars } from "./KindChip";
@@ -39,9 +40,15 @@ interface Result {
   rerolled: [boolean, boolean];
   /** show me 3 */
   three: Scored[];
+  /** how the idea on screen arrives: the full reveal for a first draw, a light swap for a reroll */
+  enter: "draw" | "swap";
 }
 
 const SWAP_MS = 150;
+/** A reroll's old card is gone sooner than a first draw's view swap: no build-up on a repeat. */
+const REROLL_OUT_MS = 110;
+/** The reveal is over by about a second after the tap. Until then, a touch finishes it at once. */
+const REVEAL_MS = 1100;
 const RATINGS: Rating[] = ["again", "good", "nope"];
 
 function prefersReducedMotion(): boolean {
@@ -96,6 +103,8 @@ export function Picker({ catalog }: { catalog: Catalog }) {
   const [detail, setDetail] = useState<Scored | null>(null);
   const [detailOpen, setDetailOpen] = useState(false);
   const timer = useRef<ReturnType<typeof setTimeout> | null>(null);
+  // When the reveal on screen ends (performance.now() time). 0 when none is playing.
+  const revealUntil = useRef(0);
   // "Lock it in": the card settles, then the home hero arrives as the plan.
   const [settling, setSettling] = useState(false);
   // Starts as "fade": the first frame holds its hero back (App.tsx), so this one eases in.
@@ -195,7 +204,7 @@ export function Picker({ catalog }: { catalog: Catalog }) {
   }, [filters.startFrom, here, settings.home]);
 
   const run = useCallback(
-    async (mode: Mode, overrides?: { nevers?: string[]; dates?: DateEntry[] }) => {
+    async (mode: Mode, overrides?: { nevers?: string[]; dates?: DateEntry[]; enter?: Result["enter"] }) => {
       const at = new Date();
       const from = await resolveStart();
       const env = { ...makeEnv(at, from), ...(overrides?.nevers ? { nevers: overrides.nevers } : {}), ...(overrides?.dates ? { history: overrides.dates } : {}) };
@@ -210,7 +219,10 @@ export function Picker({ catalog }: { catalog: Catalog }) {
         shown: first ? [first] : three,
         rerolled: [false, false],
         three,
+        enter: overrides?.enter ?? "draw",
       };
+      // The reveal plays once the view has swapped; a touch before it ends finishes it.
+      revealUntil.current = first && next.enter === "draw" ? performance.now() + SWAP_MS + REVEAL_MS : 0;
       setNow(at);
       setSheet(null);
       setDetailOpen(false);
@@ -236,7 +248,7 @@ export function Picker({ catalog }: { catalog: Catalog }) {
           toast("Those are the only ideas that fit right now");
           return;
         }
-        next = { three, shown: [...result.shown, ...three] };
+        next = { three, shown: [...result.shown, ...three], enter: "swap" };
       } else {
         const current = drawSurprise(result.pick.candidates, Math.random, {
           refIds: seen,
@@ -246,7 +258,7 @@ export function Picker({ catalog }: { catalog: Catalog }) {
           toast("That is the only idea that fits right now");
           return;
         }
-        next = { current, shown: [...result.shown, current] };
+        next = { current, shown: [...result.shown, current], enter: "swap" };
       }
       const apply = () => {
         setResult({ ...result, ...next, rerolled });
@@ -255,7 +267,9 @@ export function Picker({ catalog }: { catalog: Catalog }) {
       if (prefersReducedMotion()) return apply();
       setCardLeaving(true);
       if (timer.current) clearTimeout(timer.current);
-      timer.current = setTimeout(apply, 140);
+      // A reroll is a repeat: a quicker swap, with none of the build-up a first draw gets.
+      revealUntil.current = 0;
+      timer.current = setTimeout(apply, result.mode === "surprise" ? REROLL_OUT_MS : 140);
     },
     [cardLeaving, result],
   );
@@ -319,7 +333,7 @@ export function Picker({ catalog }: { catalog: Catalog }) {
       toast("Got it. That will not come up again.", {
         action: { label: "Undo", onClick: () => setNevers(next.filter((k) => k !== key)) },
       });
-      if (result) void run(result.mode, { nevers: next });
+      if (result) void run(result.mode, { nevers: next, enter: "swap" });
     },
     [nevers, result, run, setNevers],
   );
@@ -348,6 +362,13 @@ export function Picker({ catalog }: { catalog: Catalog }) {
     },
     [dates, setDates, today],
   );
+
+  /** Tap to skip: any touch during the reveal finishes it at once, and still does what it touched. */
+  const skipReveal = (e: PointerEvent<HTMLDivElement>) => {
+    if (performance.now() > revealUntil.current) return;
+    revealUntil.current = 0;
+    for (const a of e.currentTarget.getAnimations({ subtree: true })) a.finish();
+  };
 
   const openDetail = (c: Scored) => {
     setDetail(c);
@@ -395,17 +416,6 @@ export function Picker({ catalog }: { catalog: Catalog }) {
           : filters.date
             ? `on ${weekdayName(filters.date, true)}, ${monthDay(filters.date)}`
             : "that day";
-  const limit = budgetLimit(filters, settings);
-  const summary = [
-    filters.when === "date" && filters.date ? `${weekdayName(filters.date, true)}, ${monthDay(filters.date)}` : whenWords.replace(/^t/, "T"),
-    `within about ${BAND_MINUTES[filters.distance]} min`,
-    limit === Infinity ? "any budget" : limit === 0 ? "free" : `about $${limit} for two`,
-    filters.setting !== "either" ? filters.setting : null,
-    filters.vibe !== "any" ? filters.vibe : null,
-  ]
-    // Each part stays whole (no-break spaces), so a wrap only falls after a dot.
-    .flatMap((part) => (part ? [part.replace(/ /g, "\u00a0")] : []))
-    .join("\u00a0· ");
 
   // With a plan, the home hero is the plan. The rating card shows the date just
   // rated until it has faded, so the card never swaps under a finger.
@@ -490,10 +500,6 @@ export function Picker({ catalog }: { catalog: Catalog }) {
           <section className="hero" key="ask" data-enter={heroEnter ?? undefined}>
             <h1>What are we doing {whenWords}?</h1>
             <p>One real, local idea that fits the weather, the drive and the budget.</p>
-            <button type="button" className="summary-btn" onClick={() => setSheet("filters")} aria-label={`Filters: ${summary}. Change them.`}>
-              <SlidersHorizontal aria-hidden="true" />
-              <span>{summary}</span>
-            </button>
           </section>
           )}
 
@@ -547,6 +553,8 @@ export function Picker({ catalog }: { catalog: Catalog }) {
           className="view result"
           data-leaving={viewLeaving}
           data-bar={(result.mode === "surprise" && result.current !== null) || (result.mode === "three" && result.three.length > 0)}
+          data-enter={result.mode === "surprise" ? result.enter : undefined}
+          onPointerDown={skipReveal}
         >
           {(result.pick.notes.length > 0 || result.pick.warnings.length > 0) && (
             <div className="notes">
@@ -567,13 +575,18 @@ export function Picker({ catalog }: { catalog: Catalog }) {
 
           {result.mode === "surprise" && result.current && (
             <>
-              <BigCard
-                key={result.current.id}
-                c={result.current}
-                today={result.today}
-                leaving={cardLeaving}
-                onMore={() => openDetail(result.current!)}
-              />
+              <div className="draw">
+                {/* Its own key: it sits beside the card, which is keyed by the same idea. */}
+                {result.enter === "draw" && <JarDraw key={`jar:${result.current.id}`} group={result.current.kind.group} />}
+                <BigCard
+                  key={result.current.id}
+                  c={result.current}
+                  today={result.today}
+                  enter={result.enter}
+                  leaving={cardLeaving}
+                  onMore={() => openDetail(result.current!)}
+                />
+              </div>
               <ActionBar
                 label="Rerolls, one each"
                 pill={(i) => (result.rerolled[i] ? `${names[i]} rerolled` : `${names[i]}: reroll`)}

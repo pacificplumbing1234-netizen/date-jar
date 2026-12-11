@@ -9,21 +9,26 @@ import { groupVars, KindChip } from "./KindChip";
 
 const step = (i: number) => ({ "--i": i }) as CSSProperties;
 
-/** The one idea "Surprise us" drew. Remounted (by key) for each draw so the reveal plays. */
+/**
+ * The one idea "Surprise us" drew. Remounted (by key) for each draw so its
+ * entrance plays: the full reveal for a first draw, a light swap for a reroll.
+ */
 export function BigCard({
   c,
   today,
+  enter,
   leaving,
   onMore,
 }: {
   c: Scored;
   today: string;
+  enter: "draw" | "swap";
   leaving: boolean;
   onMore: () => void;
 }) {
   const unconfirmed = unconfirmedText(c);
   return (
-    <article className="card" style={groupVars(c.kind.group)} data-leaving={leaving} aria-live="polite">
+    <article className="card" style={groupVars(c.kind.group)} data-enter={enter} data-leaving={leaving} aria-live="polite">
       <div className="card-top" style={step(0)}>
         <KindChip kind={c.kind} />
         {c.mapsQuery && (
