@@ -7,11 +7,14 @@
  */
 import pLimit from "p-limit";
 import { fetchText } from "./fetch";
+import { parseIcs } from "./ics";
 import { parseFeed } from "./normalize";
+import { allowedByRobots } from "./robots";
 import { SOURCES, type Source } from "./sources";
 import {
   FEEDS_HEALTH_FILE,
   loadFeedsHealth,
+  pacificDate,
   writeJson,
   type FeedHealth,
   type FeedsHealthFile,
@@ -36,13 +39,21 @@ async function checkOne(source: Source, previous?: FeedHealth): Promise<FeedHeal
     disabled: false,
   };
 
-  const res = await fetchText(source.url);
+  if (!(await allowedByRobots(source.url))) {
+    base.error = "robots.txt does not allow this feed";
+    base.consecutiveFailures += 1;
+    base.disabled = true;
+    base.disabledReason = "robots.txt does not allow it";
+    return base;
+  }
+  const calendar = source.format === "ics";
+  const res = await fetchText(source.url, calendar ? { timeoutMs: 20_000, accept: "text/calendar, */*;q=0.5" } : {});
   base.status = res.status;
   if (!res.ok) {
     base.error = res.error;
   } else {
     try {
-      const items = await parseFeed(res.text, source);
+      const items = calendar ? parseIcs(res.text, source, pacificDate()) : await parseFeed(res.text, source);
       base.itemCount = items.length;
       const dated = items.filter((i) => i.publishedAt).map((i) => new Date(i.publishedAt!).getTime());
       if (dated.length) {
@@ -55,7 +66,9 @@ async function checkOne(source: Source, previous?: FeedHealth): Promise<FeedHeal
         base.itemsPerDay7d = Math.round((dated.filter((t) => t >= weekAgo).length / 7) * 10) / 10;
       }
       base.ok = items.length > 0;
-      if (!base.ok) base.error = "parsed, but no items";
+      // A calendar is alive when it has something coming up: its entries are dated ahead, not behind.
+      if (calendar && base.ok) base.newestItem = new Date().toISOString();
+      if (!base.ok) base.error = calendar ? "parsed, but nothing coming up" : "parsed, but no items";
     } catch (err) {
       base.error = `parse error: ${(err as Error).message.slice(0, 80)}`;
     }

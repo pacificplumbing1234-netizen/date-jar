@@ -3,7 +3,7 @@
  * npm run pipeline -- --dry     same, but write nothing (safe to repeat)
  *
  * load new inbox items
- *   -> parse the title in code: date prefix, price suffix, brackets
+ *   -> take the date from the source (a calendar entry), or parse the title in code: date prefix, price suffix, brackets
  *   -> drop anything undated or already past
  *   -> listings that match a recurring or annual rule confirm that rule's date
  *   -> group repeats of one event (same cleaned title) into one event with occurrences
@@ -78,6 +78,9 @@ interface Listing {
   title: string;
   price: ParsedPrice | null;
   hints: string[];
+  /** clock times the source itself gave (a calendar entry); null when it gave none */
+  startMin: number | null;
+  endMin: number | null;
 }
 
 interface Group {
@@ -119,7 +122,16 @@ async function main() {
   // 2. Parse in code, drop what has no usable date.
   const listings: Listing[] = [];
   for (const item of inbox) {
-    const parsed = parseListingTitle(item.title);
+    const src = sourceById(item.sourceId);
+    // A calendar entry carries its own date, time and place. Funcheap carries them in the title.
+    const parsed = item.event
+      ? {
+          date: item.event.date,
+          title: plainPunctuation(item.title),
+          price: null,
+          hints: [...new Set([item.event.location, src?.place?.venue, src?.place?.city].filter((h): h is string => Boolean(h)))],
+        }
+      : parseListingTitle(item.title);
     if (hidden.ids.includes(item.id) || hidden.urls.includes(item.url)) {
       counts.hidden++;
       mark(item.id, "rejected", item.title);
@@ -132,7 +144,15 @@ async function main() {
     } else if (parsed.date > horizon) {
       counts.tooFar++; // left unseen: it will be picked up once it is closer, if still in the inbox
     } else {
-      listings.push({ item, date: parsed.date, title: parsed.title, price: parsed.price, hints: parsed.hints });
+      listings.push({
+        item,
+        date: parsed.date,
+        title: parsed.title,
+        price: parsed.price,
+        hints: parsed.hints,
+        startMin: item.event?.startMin ?? null,
+        endMin: item.event?.endMin ?? null,
+      });
     }
   }
 
@@ -181,11 +201,22 @@ async function main() {
   const occurrencesFor = (g: Group, startTime: string | null, endTime: string | null) => {
     const start = parseClock(startTime);
     const end = parseClock(endTime);
-    return [...new Set(g.listings.map((l) => l.date))].sort().map((date) => ({
-      // Midnight with no end means "the listing gave no time".
-      start: pacificToDate(date, start ?? 0).toISOString(),
-      ...(start !== null && end !== null ? { end: pacificToDate(end > start ? date : addDays(date, 1), end).toISOString() } : {}),
-    }));
+    const seen = new Set<string>();
+    const out: { start: string; end?: string }[] = [];
+    for (const l of g.listings) {
+      // The source's own clock time wins over anything read out of the text.
+      const s = l.startMin ?? start;
+      const e = l.startMin !== null ? l.endMin : end;
+      const key = `${l.date}|${s ?? "none"}`;
+      if (seen.has(key)) continue;
+      seen.add(key);
+      out.push({
+        // Midnight with no end means "the listing gave no time".
+        start: pacificToDate(l.date, s ?? 0).toISOString(),
+        ...(s !== null && e !== null ? { end: pacificToDate(e > s ? l.date : addDays(l.date, 1), e).toISOString() } : {}),
+      });
+    }
+    return out.sort((a, b) => a.start.localeCompare(b.start));
   };
   for (const g of groups) {
     const ev = byId.get(g.id);
@@ -197,7 +228,7 @@ async function main() {
       if (!known.has(l.date)) {
         // Reuse the clock time the event already has.
         const template = occurrencesFor({ ...g, listings: [l] }, null, null)[0];
-        if (startClock && first) {
+        if (startClock && first && l.startMin === null) {
           const minutes = Math.round((startClock.getTime() - pacificToDate(pacificDate(startClock), 0).getTime()) / 60_000);
           template.start = pacificToDate(l.date, minutes).toISOString();
         }
@@ -241,20 +272,25 @@ async function main() {
           for (const l of g.listings) mark(l.item.id, "rejected", l.item.title);
           continue;
         }
-        const l = [...g.listings].sort((a, b) => a.date.localeCompare(b.date))[0];
-        const price = l.price;
-        const where = locate(
+        // The organizer's own listing speaks for the event; among equals, the earliest date.
+        const originality = (x: Listing) => sourceById(x.item.sourceId)?.originality ?? 1;
+        const l = [...g.listings].sort((a, b) => originality(b) - originality(a) || a.date.localeCompare(b.date))[0];
+        const price = g.listings.find((x) => x.price)?.price ?? null;
+        const home = sourceById(l.item.sourceId)?.place;
+        const found = locate(
           [l.item.rssCategories.join(" | "), l.hints.join(" | "), g.title, [t.venue, t.neighborhood, t.city].filter(Boolean).join(" | "), l.item.description],
           venues,
           places,
         );
+        // A one-place source knows where its events are even when a listing does not say.
+        const where = found.zone === "unknown" && home?.zone ? { ...found, zone: home.zone } : found;
         kept.push({
           id: g.id,
           kind: t.kind,
           title: g.title,
           occurrences: occurrencesFor(g, t.startTime, t.endTime),
-          venue: where.venue ?? t.venue,
-          city: t.city,
+          venue: where.venue ?? t.venue ?? home?.venue ?? null,
+          city: t.city ?? home?.city ?? null,
           neighborhood: t.neighborhood,
           zone: where.zone,
           cost: price

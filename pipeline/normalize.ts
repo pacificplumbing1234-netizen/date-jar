@@ -16,6 +16,13 @@ export interface RawItem {
   /** HTML stripped, max 600 chars */
   description: string;
   imageUrl?: string;
+  /**
+   * When the source itself dates the event (a calendar export, or a feed that
+   * dates each item with the day it is on): the day in Pacific time, the clock
+   * times when the source gives them, and the place as the source wrote it.
+   * Funcheap items have none: their date is in the title.
+   */
+  event?: { date: string; startMin: number | null; endMin: number | null; location: string | null };
 }
 
 type MediaNode = { $?: { url?: string; width?: string; medium?: string; type?: string } };
@@ -191,6 +198,9 @@ function categoriesOf(item: FeedItem): string[] {
   return out.map((c) => stripHtml(c)).filter(Boolean);
 }
 
+const PACIFIC_DAY = new Intl.DateTimeFormat("en-CA", { timeZone: "America/Los_Angeles", year: "numeric", month: "2-digit", day: "2-digit" });
+const pacificDay = (d: Date) => PACIFIC_DAY.format(d);
+
 export async function parseFeed(xml: string, source: Source): Promise<RawItem[]> {
   const feed = await parser.parseString(xml);
   const items: RawItem[] = [];
@@ -210,9 +220,13 @@ export async function parseFeed(xml: string, source: Source): Promise<RawItem[]>
     const dateRaw = item.isoDate ?? item.pubDate;
     const date = dateRaw ? new Date(dateRaw) : null;
     const publishedAt = date && !Number.isNaN(date.getTime()) ? date.toISOString() : null;
+    // A feed that dates each item with the day the event is on: that day is the event's date.
+    const eventDay = source.dates === "pubdate" && publishedAt ? pacificDay(new Date(publishedAt)) : null;
+    if (source.dates === "pubdate" && !eventDay) continue;
 
     items.push({
-      id: idForUrl(url),
+      // The same listing comes back each day it runs, so the day is part of its id.
+      id: eventDay ? idForUrl(`${url}|${eventDay}`) : idForUrl(url),
       title,
       url,
       sourceId: source.id,
@@ -221,9 +235,10 @@ export async function parseFeed(xml: string, source: Source): Promise<RawItem[]>
       publishedAt,
       description,
       imageUrl: pickImage(item, url),
+      ...(eventDay ? { event: { date: eventDay, startMin: null, endMin: null, location: null } } : {}),
     });
   }
   // Newest first, capped so one chatty feed cannot flood the run.
   items.sort((a, b) => (b.publishedAt ?? "").localeCompare(a.publishedAt ?? ""));
-  return items.slice(0, MAX_ITEMS_PER_FEED);
+  return items.slice(0, source.maxItems ?? MAX_ITEMS_PER_FEED);
 }

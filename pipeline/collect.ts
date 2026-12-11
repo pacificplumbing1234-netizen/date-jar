@@ -5,10 +5,16 @@
  * and files anything new under data/inbox/YYYY-MM-DD.json. No model calls: the
  * Funcheap feed only carries ten items and they arrive in bursts, so catching
  * them often is the whole game, and it has to stay free.
+ *
+ * Calendar exports change slowly and can be large, so they are read twice a
+ * day (the runs at 00:07 and 12:07 UTC), on a manual run, or with --all.
+ * robots.txt is read before every fetch.
  */
 import pLimit from "p-limit";
 import { fetchText } from "./fetch";
+import { parseIcs } from "./ics";
 import { parseFeed, type RawItem } from "./normalize";
+import { allowedByRobots } from "./robots";
 import { SOURCES } from "./sources";
 import { appendInbox, loadInbox, loadSeen, pacificDate, type InboxItem } from "./store";
 
@@ -19,7 +25,8 @@ async function main() {
   const date = pacificDate(now);
   // Openings sources (the two newsrooms) join at milestone 8; their main feeds
   // are mostly news, so they are not collected until something reads them.
-  const sources = SOURCES.filter((s) => s.enabled && s.use === "events");
+  const calendarsDue = process.argv.includes("--all") || process.env.GITHUB_EVENT_NAME === "workflow_dispatch" || now.getUTCHours() % 12 < 2;
+  const sources = SOURCES.filter((s) => s.enabled && s.use === "events" && (s.format !== "ics" || calendarsDue));
   const known = new Set([...loadInbox().map((i) => i.id), ...Object.keys(loadSeen().items)]);
 
   const limit = pLimit(4);
@@ -28,7 +35,12 @@ async function main() {
   await Promise.all(
     sources.map((source) =>
       limit(async () => {
-        const res = await fetchText(source.url);
+        if (!(await allowedByRobots(source.url))) {
+          // Not a failure and not something to retry another way: the site said no.
+          console.warn(`[collect] ${source.id} skipped: its robots.txt does not allow this feed`);
+          return;
+        }
+        const res = await fetchText(source.url, source.format === "ics" ? { timeoutMs: 20_000, accept: "text/calendar, */*;q=0.5" } : {});
         if (!res.ok) {
           failures++;
           console.warn(`[collect] ${source.id} failed: ${res.error}`);
@@ -36,12 +48,12 @@ async function main() {
         }
         let items: RawItem[];
         try {
-          items = await parseFeed(res.text, source);
+          items = source.format === "ics" ? parseIcs(res.text, source, date) : await parseFeed(res.text, source);
           // Busy feeds now and then serve a stale cached copy: ask once more
           // with a dated query string and keep whichever copy is newer.
           const newest = (list: RawItem[]) =>
             list.reduce((max, i) => Math.max(max, i.publishedAt ? Date.parse(i.publishedAt) : 0), 0);
-          if (items.length > 0 && now.getTime() - newest(items) > STALE_RETRY_MS) {
+          if (source.format !== "ics" && items.length > 0 && now.getTime() - newest(items) > STALE_RETRY_MS) {
             const again = await fetchText(`${source.url}${source.url.includes("?") ? "&" : "?"}t=${date}`);
             if (again.ok) {
               const retry = await parseFeed(again.text, source).catch(() => [] as RawItem[]);

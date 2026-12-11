@@ -26,7 +26,7 @@ Local keys go in `.env.local` (git-ignored). In GitHub they are Actions secrets.
 - `lib/picker/` is the engine and runs on the phone: `candidates.ts` (hard filters: day, time, closed, never, done recently), `pick.ts` (chosen filters, loosening order, Surprise us, Show me 3), `score.ts` (the score and the reason line), `weather.ts` (Open-Meteo), `geo.ts` (distance, drive time, bridge), `links.ts` (Maps link, calendar file), `hours.ts` (opening hours), `pair.ts` (stacked dates: the one add-on a card can offer, such as dinner after a sunset).
 - `components/` is the UI. `App.tsx` shows a plain first frame, then `Picker.tsx` takes over in the browser because it reads the phone's saved state.
 - `lib/storage.ts` keeps settings, home point, planned and past dates and the never list in localStorage until Supabase (milestone 6).
-- `pipeline/` runs in GitHub Actions: `collect.yml` every 2 hours, `daily.yml` about 4am Pacific. Vercel redeploys on push; commits that only touch `data/inbox/` skip the build (`vercel.json` + `scripts/skip-build.mjs`).
+- `pipeline/` reads 12 event sources: Funcheap, a visitor bureau feed, and ten organizers' own calendars (`ics.ts` reads iCalendar). It runs in GitHub Actions: `collect.yml` every 2 hours, `daily.yml` about 4am Pacific. Vercel redeploys on push; commits that only touch `data/inbox/` skip the build (`vercel.json` + `scripts/skip-build.mjs`).
 - To hide something: add its id or URL to `data/hidden.json` and commit.
 
 ## House rules
@@ -37,7 +37,8 @@ Local keys go in `.env.local` (git-ignored). In GitHub they are Actions secrets.
 - Opening hours (`hours` on a spot) come from the official page only, and "not known" is a real answer: the card then says "Not confirmed: opening hours". Seasonal hours carry an `until` date. The picker only offers a place while it is open (`lib/picker/hours.ts`). The record of the first pass is `docs/research/opening-hours-2026-12.md`.
 - A food place carries one `cuisineFamily` (`CUISINE_FAMILIES` in `lib/schema.ts`), read off its own `cuisine` wording, so "food we love" and "food we skip" in Settings can reach it. Leave it out when the cuisine is not known.
 - A past event is a ruined night: anything without a parseable date is dropped, past items are pruned, every card links to its listing.
-- Official RSS or Atom feeds only. Respect robots.txt. Never scrape, never work around a block. One User-Agent, set in `lib/site.ts`.
+- Official feeds and calendar exports only (RSS, Atom, iCalendar). robots.txt is read before every fetch (`pipeline/robots.ts`). Never scrape, never work around a block. One User-Agent, set in `lib/site.ts`. A new source goes in `pipeline/sources.ts` only after it passes `npm run feeds:check`. How the current ones were chosen, and what was turned down: `docs/research/sources-2026-12.md`.
+- The best small things have no feed. They come in as hand-made rules in `data/recurring.json` and `data/annual.json`, each read from its official page.
 - Never geocode events on a schedule (Nominatim policy). Events get a zone from `places.json`.
 - The bar is a very premium, polished feel (Blake, 2026-12-10). Judge every UI change against it: fewer things, each done with care.
 - Colors (Blake, 2026-12-11): a plum night sky with blush text, a blend of the "Dusk" and "Candlelight" mockups he picked. The glow has two moods that cross-fade (`.shell` in `app/globals.css`, `data-mood` in `Picker.tsx`): dusk (rose and gold) while the question is open, candlelight (redder, from above) once an idea is on screen or a plan is locked in. The main button is blush. Icons come from `node scripts/make-icons.mjs`.

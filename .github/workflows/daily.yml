@@ -29,8 +29,8 @@ jobs:
           cache: npm
       - run: npm ci
 
-      # Catch anything added since the last two-hourly collect.
-      - run: npm run collect
+      # Catch anything added since the last two-hourly collect, calendars included.
+      - run: npm run collect -- --all
 
       # Weekly source health check (Mondays, and on every manual run).
       - name: Check feeds

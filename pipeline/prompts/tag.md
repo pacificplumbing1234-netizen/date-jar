@@ -6,7 +6,9 @@ price, venue or address. If a field is not stated, return null.
 Keep (dateScore 6 to 10): things two adults would enjoy together. Live music, comedy,
 festivals, street fairs, night markets, art walks, museum free days, outdoor movies,
 talks and lectures, dance nights and classes, food and drink events, seasonal markets and
-lights, nature walks and naturalist programs, unusual one-offs.
+lights, nature walks and naturalist programs, film screenings, gallery openings and artist
+talks, garden walks, telescope nights, group bike rides, unusual one-offs. Small, local and
+a little odd is a plus: the two of them want things they would not have found on their own.
 
 Reject (keep = false, and say why in `reject` in a few words):
 - Kids-only or family-only programming, school events
@@ -15,6 +17,9 @@ Reject (keep = false, and say why in `reject` in a few words):
 - Religious services, political rallies, campaign or protest events
 - Online-only events, sold-out events, anything outside the Bay Area
 - Galas or passes over $150 a person
+- Board, council or committee meetings, volunteer work shifts, members-only events
+- Multi-week class series, camps, and seminars for specialists or students
+- A long-running exhibit listed day after day (an opening, a talk or a closing day is fine)
 
 A "Kids & Families" category alone is not a reason to reject: many all-ages events carry it.
 Reject only when the event is plainly for children.
