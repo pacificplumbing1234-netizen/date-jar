@@ -1,6 +1,6 @@
 "use client";
 
-import { CalendarPlus, Clock, ExternalLink, Hourglass, Info, Lock, Map as MapIcon, MapPin, Minus, Plus, Tag, TrainFront, Utensils, Wallet } from "lucide-react";
+import { CalendarPlus, Clock, ExternalLink, Hourglass, Info, Lock, Map as MapIcon, MapPin, Minus, Plus, Send, Tag, TrainFront, Utensils, Wallet } from "lucide-react";
 import {
   capitalize,
   checkedText,
@@ -54,6 +54,7 @@ export function DetailSheet({
   onLock,
   onNever,
   full,
+  askName,
 }: {
   c: Scored | null;
   /** an add-on that goes with this idea, offered until it is added */
@@ -71,6 +72,8 @@ export function DetailSheet({
   onNever: (c: Scored) => void;
   /** no card is on screen behind the sheet: lead with the kind, where, when and cost */
   full?: boolean;
+  /** linked phones set to "we both say yes": locking in sends it to this person first */
+  askName?: string | null;
 }) {
   if (!c) return null;
   // The same quiet line as the card, plus practical notes. No alarm colors: these are facts, not warnings.
@@ -277,8 +280,8 @@ export function DetailSheet({
 
       <div className="drawer-foot">
         <button type="button" className="btn btn-primary w-full" onClick={() => onLock(c)}>
-          <Lock aria-hidden="true" />
-          Lock it in
+          {askName ? <Send aria-hidden="true" /> : <Lock aria-hidden="true" />}
+          {askName ? `Send to ${askName}` : "Lock it in"}
         </button>
       </div>
     </Sheet>

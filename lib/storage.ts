@@ -1,7 +1,8 @@
-// Day-1 memory lives only in this phone's localStorage: settings, the home
-// point, planned and past dates, and the never list. Nothing is sent anywhere.
-// Every access is wrapped because private browsing can throw. Milestone 6 moves
-// all of this behind login in Supabase so both phones share it.
+// What this phone remembers, in its own localStorage: settings, the home point,
+// planned and past dates, and the never list. Every access is wrapped because
+// private browsing can throw. On its own, nothing here is sent anywhere. Linked
+// to a second phone (lib/jar/), the dates and the never list are shared and this
+// is their copy on the phone; settings and the home point still never leave it.
 import { DISTANCE_BANDS, type DistanceBand } from "./picker/geo";
 import { CUISINE_FAMILIES } from "./schema";
 import { isYmd } from "./picker/time";

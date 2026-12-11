@@ -1,9 +1,11 @@
 "use client";
 
-import { ChevronLeft, Info, Lock, Map as MapIcon, Settings as SettingsIcon, SlidersHorizontal, Sparkles, TriangleAlert } from "lucide-react";
+import { Check, ChevronLeft, Heart, Hourglass, Info, Lock, Map as MapIcon, Send, Settings as SettingsIcon, SlidersHorizontal, Sparkles, TriangleAlert } from "lucide-react";
 import { type CSSProperties, type PointerEvent, useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { toast } from "sonner";
 import { isEvening, listReasons, planTitle } from "@/lib/format";
+import { isPlan } from "@/lib/jar/doc";
+import { useJar } from "@/lib/jar/useJar";
 import { APP_NAME } from "@/lib/site";
 import { CUISINE_FAMILIES, type Catalog, type CuisineFamily } from "@/lib/schema";
 import { currentPosition } from "@/lib/geocode-home";
@@ -88,7 +90,7 @@ function planTime(d: DateEntry): string | null {
 const step = (i: number) => ({ "--i": i }) as CSSProperties;
 
 
-export function Picker({ catalog }: { catalog: Catalog }) {
+export function Picker({ catalog, linking }: { catalog: Catalog; linking: boolean }) {
   // This component only ever mounts in the browser (see App.tsx), so reading
   // the phone's saved state during the first render is safe.
   const [now, setNow] = useState(() => new Date());
@@ -129,14 +131,27 @@ export function Picker({ catalog }: { catalog: Catalog }) {
     setSettingsState(next);
     saveSettings(next);
   }, []);
-  const setDates = useCallback((next: DateEntry[]) => {
-    setDatesState(next);
-    saveDates(next);
+  // Dates and the never list change only through the jar (lib/jar/useJar.ts): it applies a change here at
+  // once and, when this phone is linked, sends it on. Either way the result lands here and is kept on the phone.
+  const showState = useCallback((nextDates: DateEntry[], nextNevers: string[]) => {
+    setDatesState(nextDates);
+    saveDates(nextDates);
+    setNeversState(nextNevers);
+    saveNevers(nextNevers);
   }, []);
-  const setNevers = useCallback((next: string[]) => {
-    setNeversState(next);
-    saveNevers(next);
-  }, []);
+  const jar = useJar({
+    available: linking,
+    dates,
+    nevers,
+    name: settings.names[0],
+    partnerFallback: settings.names[1].trim() || "your partner",
+    today,
+    onState: showState,
+    onNews: (n) => toast(n.title, { description: n.description }),
+  });
+  const partnerName = jar.partner?.name ?? null;
+  // Only a real plan counts as a date. Something still waiting for an answer is an idea.
+  const plans = useMemo(() => dates.filter(isPlan), [dates]);
 
   // Keep "now" fresh when the app comes back from the background.
   useEffect(() => {
@@ -171,8 +186,8 @@ export function Picker({ catalog }: { catalog: Catalog }) {
   const wxState = weather?.key !== wxKey ? "loading" : weather.failed ? "error" : "ready";
 
   const makeEnv = useCallback(
-    (at: Date, from: Point): Env => ({ now: at, start: from, forecast, history: dates, nevers, settings, rng: Math.random }),
-    [forecast, dates, nevers, settings],
+    (at: Date, from: Point): Env => ({ now: at, start: from, forecast, history: plans, nevers, settings, rng: Math.random }),
+    [forecast, plans, nevers, settings],
   );
 
   // What the weather strip describes: the first day and stretch the filters point at.
@@ -348,10 +363,14 @@ export function Picker({ catalog }: { catalog: Catalog }) {
         url: c.url,
         mapsUrl: route ?? (c.mapsQuery ? mapsUrl(c.mapsQuery) : add ? mapsUrl(add.mapsQuery) : null),
         ...(add ? { then: { title: add.name, label: add.label, order: add.order, where: add.where, url: add.url } } : {}),
+        minutes: c.minutes + (add?.addsMinutes ?? 0),
         status: "planned",
       };
-      // One plan per idea per day: locking the same thing twice replaces it.
-      setDates([...dates.filter((d) => !(d.refId === c.refId && d.date === c.date)), entry]);
+      // One plan per idea per day: locking the same thing twice replaces it (lib/jar/doc.ts).
+      // Linked and set to "we both say yes", this sends it to the other phone instead.
+      const asking = jar.asks ? (partnerName ?? "your partner") : null;
+      jar.mutate({ t: "date.put", entry });
+      if (asking) toast(`Sent to ${asking}`, { description: "It becomes a date when they say yes." });
       // No toast: the card settles and the home screen becomes the plan. Unlike
       // other view swaps this one fades even under reduced motion (opacity only
       // there), so the ending never just cuts.
@@ -361,7 +380,7 @@ export function Picker({ catalog }: { catalog: Catalog }) {
       setSettling(true);
       setViewLeaving(true);
       const at = pacific(new Date());
-      setAnnounce(`Locked in. ${planDay(entry, at.ymd, at.minutes)}: ${planTitle(entry)}.`);
+      setAnnounce(`${asking ? `Sent to ${asking}` : "Locked in"}. ${planDay(entry, at.ymd, at.minutes)}: ${planTitle(entry)}.`);
       if (timer.current) clearTimeout(timer.current);
       timer.current = setTimeout(() => {
         setResult(null);
@@ -373,46 +392,39 @@ export function Picker({ catalog }: { catalog: Catalog }) {
         setCardLeaving(false); // in case a reroll was mid-swap
       }, SWAP_MS);
     },
-    [dates, setDates],
+    [jar, partnerName],
   );
 
   const never = useCallback(
     (c: Scored) => {
       const key = c.type === "template" ? `kind:${c.kind.id}` : c.refId;
       const next = nevers.includes(key) ? nevers : [...nevers, key];
-      setNevers(next);
+      jar.mutate({ t: "never.add", key });
       setDetailOpen(false);
       toast("Got it. That will not come up again.", {
-        action: { label: "Undo", onClick: () => setNevers(next.filter((k) => k !== key)) },
+        action: { label: "Undo", onClick: () => jar.mutate({ t: "never.remove", key }) },
       });
       if (result) void run(result.mode, { nevers: next, enter: "swap" });
     },
-    [nevers, result, run, setNevers],
+    [jar, nevers, result, run],
   );
 
-  const rate = useCallback(
-    (id: string, rating: Rating | undefined) => setDates(dates.map((d) => (d.id === id ? { ...d, status: "done", rating } : d))),
-    [dates, setDates],
-  );
-  // The newest list, so an Undo that lands after other changes keeps them.
-  const latestDates = useRef(dates);
-  useEffect(() => {
-    latestDates.current = dates;
-  }, [dates]);
+  const rate = useCallback((id: string, rating: Rating | undefined) => jar.mutate({ t: "date.rate", dateId: id, rating: rating ?? null }), [jar]);
 
   /** Cancel a plan or remove a past date, with Undo (every caller gets it). */
   const removeDate = useCallback(
     (id: string) => {
       const gone = dates.find((d) => d.id === id);
       if (!gone) return;
-      setDates(dates.filter((d) => d.id !== id));
-      toast(gone.date >= today ? "Plan cancelled" : "Removed", {
+      jar.mutate({ t: "date.remove", dateId: id });
+      // Undo puts it back exactly as it was, on both phones.
+      toast(gone.ask ? (gone.ask === "waiting" ? "Taken back" : "Removed") : gone.date >= today ? "Plan cancelled" : "Removed", {
         description: gone.title,
-        action: { label: "Undo", onClick: () => setDates([...latestDates.current.filter((d) => d.id !== gone.id), gone]) },
+        action: { label: "Undo", onClick: () => jar.mutate({ t: "date.restore", dateId: gone.id }) },
         duration: 5000,
       });
     },
-    [dates, setDates, today],
+    [dates, jar, today],
   );
 
   /** Tap to skip: any touch during the reveal finishes it at once, and still does what it touched. */
@@ -488,8 +500,46 @@ export function Picker({ catalog }: { catalog: Catalog }) {
 
   // ---- derived bits for the home screen -------------------------------------
 
-  const nextUp = dates.filter((d) => d.date >= today).sort((a, b) => a.date.localeCompare(b.date))[0];
-  const toRate = dates.filter((d) => d.date < today && !d.rating).sort((a, b) => b.date.localeCompare(a.date))[0];
+  const byDay = (a: DateEntry, b: DateEntry) => a.date.localeCompare(b.date);
+  const nextUp = plans.filter((d) => d.date >= today).sort(byDay)[0];
+  const toRate = plans.filter((d) => d.date < today && !d.rating).sort((a, b) => b.date.localeCompare(a.date))[0];
+  // Linked phones set to "we both say yes": what the other one sent here, and what this phone sent there.
+  const mine = (d: DateEntry) => !d.by || d.by === jar.me;
+  const askedOfMe = dates.filter((d) => d.ask === "waiting" && !mine(d) && d.date >= today).sort(byDay);
+  const myAsks = dates.filter((d) => d.ask && mine(d) && d.date >= today).sort(byDay);
+  const who = partnerName ?? "your partner";
+  const Who = who.charAt(0).toUpperCase() + who.slice(1);
+  // What leads the home screen: a question waiting for this phone's answer, then the next plan, then what this phone is waiting on.
+  const lead: { kind: "asked" | "plan" | "waiting" | "declined"; d: DateEntry } | null = askedOfMe[0]
+    ? { kind: "asked", d: askedOfMe[0] }
+    : nextUp
+      ? { kind: "plan", d: nextUp }
+      : myAsks[0]
+        ? { kind: myAsks[0].ask === "declined" ? "declined" : "waiting", d: myAsks[0] }
+        : null;
+
+  /** Yes makes it a date on both phones. No tells the one who asked. Neither can be taken back, by design: the answer is the answer. */
+  const answer = (d: DateEntry, yes: boolean) => {
+    setHeroEnter(yes ? "settle" : "fade");
+    jar.mutate({ t: "date.answer", dateId: d.id, yes });
+    const at = pacific(new Date());
+    if (yes) setAnnounce(`Locked in. ${planDay(d, at.ymd, at.minutes)}: ${planTitle(d)}.`);
+    else toast("Passed on that one", { description: `${Who} will see it.` });
+  };
+
+  /** A text to the other one, through the phone's own share sheet. */
+  const nudge = async (d: DateEntry) => {
+    const text = `I found a date for us, ${dayLabel(d.date, today).toLowerCase()}: ${planTitle(d)}. Open ${APP_NAME} to say yes.`;
+    try {
+      if (navigator.share) await navigator.share({ text });
+      else {
+        await navigator.clipboard.writeText(text);
+        toast("Copied. Paste it in a message.");
+      }
+    } catch {
+      // the share sheet was closed
+    }
+  };
   const names: [string, string] = [settings.names[0].trim() || "You", settings.names[1].trim() || "Partner"];
 
   const whenWords =
@@ -505,11 +555,21 @@ export function Picker({ catalog }: { catalog: Catalog }) {
 
   // With a plan, the home hero is the plan. The rating card shows the date just
   // rated until it has faded, so the card never swaps under a finger.
-  const plan = nextUp
+  const plan = lead
     ? {
-        headline: `${planDay(nextUp, today, pacific(now).minutes)}: ${planTitle(nextUp)}`,
-        where: nextUp.where ?? (nextUp.group === "home" ? "At home" : null),
-        time: planTime(nextUp),
+        headline: `${planDay(lead.d, today, pacific(now).minutes)}: ${planTitle(lead.d)}`,
+        where: lead.d.where ?? (lead.d.group === "home" ? "At home" : null),
+        time: planTime(lead.d),
+        label:
+          lead.kind === "asked"
+            ? `${Who} wants to do this`
+            : lead.kind === "waiting"
+              ? `Waiting for ${who}`
+              : lead.kind === "declined"
+                ? `${Who} passed on this one`
+                : mine(lead.d)
+                  ? "Locked in"
+                  : `Locked in by ${who}`,
       }
     : null;
   const rateShown = rated ?? toRate;
@@ -517,7 +577,7 @@ export function Picker({ catalog }: { catalog: Catalog }) {
   // ---- render -----------------------------------------------------------------
 
   return (
-    <main ref={shell} className="shell" data-tabs={!result} data-settling={settling || undefined} data-mood={result || nextUp ? "candle" : "dusk"}>
+    <main ref={shell} className="shell" data-tabs={!result} data-settling={settling || undefined} data-mood={result || lead ? "candle" : "dusk"}>
       {!result && tab !== "jar" && <div className="top-scrim" aria-hidden="true" />}
       <header className="topbar">
         {result ? (
@@ -550,24 +610,34 @@ export function Picker({ catalog }: { catalog: Catalog }) {
 
       {!result && tab === "dates" && (
         <div className="view" data-leaving={viewLeaving}>
-          <DatesView dates={dates} today={today} onRate={rate} onRemove={removeDate} onSurprise={() => void run("surprise")} />
+          <DatesView
+            dates={dates}
+            today={today}
+            onRate={rate}
+            onRemove={removeDate}
+            onSurprise={() => void run("surprise")}
+            me={jar.me}
+            partner={partnerName}
+            onAnswer={answer}
+          />
         </div>
       )}
 
       {result || tab !== "jar" ? null : (
         <div className="view" data-leaving={viewLeaving}>
-          {nextUp && plan ? (
+          {lead && plan ? (
             <section
               className="hero plan"
-              key={nextUp.id}
+              key={`${lead.d.id}:${lead.kind}`}
               data-enter={heroEnter ?? undefined}
+              data-kind={lead.kind}
               data-long={plan.headline.length > 34}
-              style={groupVars(nextUp.group)}
+              style={groupVars(lead.d.group)}
               aria-labelledby="plan-headline"
             >
               <p className="plan-label" style={step(0)}>
-                <Lock aria-hidden="true" />
-                Locked in
+                {lead.kind === "asked" ? <Heart aria-hidden="true" /> : lead.kind === "plan" ? <Lock aria-hidden="true" /> : <Hourglass aria-hidden="true" />}
+                {plan.label}
               </p>
               <h1 id="plan-headline" style={step(1)}>
                 {plan.headline}
@@ -578,20 +648,63 @@ export function Picker({ catalog }: { catalog: Catalog }) {
                   {plan.time && <span className="plan-time">{plan.time}</span>}
                 </p>
               )}
-              <div className="plan-actions" style={step(3)}>
-                {nextUp.mapsUrl && (
-                  <a className="btn btn-primary btn-small" href={nextUp.mapsUrl} target="_blank" rel="noopener noreferrer">
-                    <MapIcon aria-hidden="true" />
-                    Map
-                  </a>
-                )}
-                <button type="button" className="btn btn-quiet btn-small" onClick={() => goTab("dates")}>
-                  Our dates
-                </button>
-                <button type="button" className="plan-cancel" onClick={() => cancelPlan(nextUp.id)}>
-                  Cancel
-                </button>
-              </div>
+              {lead.kind === "plan" && (
+                <div className="plan-actions" style={step(3)}>
+                  {lead.d.mapsUrl && (
+                    <a className="btn btn-primary btn-small" href={lead.d.mapsUrl} target="_blank" rel="noopener noreferrer">
+                      <MapIcon aria-hidden="true" />
+                      Map
+                    </a>
+                  )}
+                  <button type="button" className="btn btn-quiet btn-small" onClick={() => goTab("dates")}>
+                    Our dates
+                  </button>
+                  <button type="button" className="plan-cancel" onClick={() => cancelPlan(lead.d.id)}>
+                    Cancel
+                  </button>
+                </div>
+              )}
+              {lead.kind === "asked" && (
+                <div className="plan-actions" style={step(3)}>
+                  <button type="button" className="btn btn-primary btn-small" onClick={() => answer(lead.d, true)}>
+                    <Check aria-hidden="true" />
+                    Yes, lock it in
+                  </button>
+                  <button type="button" className="btn btn-quiet btn-small" onClick={() => answer(lead.d, false)}>
+                    Not this one
+                  </button>
+                  {lead.d.url && (
+                    <a className="plan-more" href={lead.d.url} target="_blank" rel="noopener noreferrer">
+                      See the listing first
+                    </a>
+                  )}
+                </div>
+              )}
+              {lead.kind === "waiting" && (
+                <div className="plan-actions" style={step(3)}>
+                  <button type="button" className="btn btn-quiet btn-small" onClick={() => void nudge(lead.d)}>
+                    <Send aria-hidden="true" />
+                    Text {who}
+                  </button>
+                  <button type="button" className="plan-cancel" onClick={() => cancelPlan(lead.d.id)}>
+                    Take it back
+                  </button>
+                </div>
+              )}
+              {lead.kind === "declined" && (
+                <div className="plan-actions" style={step(3)}>
+                  <button
+                    type="button"
+                    className="btn btn-quiet btn-small"
+                    onClick={() => {
+                      setHeroEnter("fade");
+                      jar.mutate({ t: "date.remove", dateId: lead.d.id });
+                    }}
+                  >
+                    OK
+                  </button>
+                </div>
+              )}
             </section>
           ) : (
           <section className="hero" key="ask" data-enter={heroEnter ?? undefined}>
@@ -628,7 +741,7 @@ export function Picker({ catalog }: { catalog: Catalog }) {
 
           <div className="actions">
             {/* With a plan, the plan leads and picking again steps back to quiet. */}
-            <button type="button" className={`btn ${nextUp ? "btn-quiet" : "btn-primary"}`} onClick={() => void run("surprise")}>
+            <button type="button" className={`btn ${lead ? "btn-quiet" : "btn-primary"}`} onClick={() => void run("surprise")}>
               <Sparkles aria-hidden="true" />
               Surprise us
             </button>
@@ -636,7 +749,7 @@ export function Picker({ catalog }: { catalog: Catalog }) {
               <SlidersHorizontal aria-hidden="true" />
               Plan a date
             </button>
-            {!nextUp && !settings.home ? (
+            {!lead && !settings.home ? (
               <button type="button" className="quiet-line" onClick={() => setSheet("settings")}>
                 Set your home for better distances
               </button>
@@ -700,8 +813,8 @@ export function Picker({ catalog }: { catalog: Catalog }) {
                 spentLine="That’s both rerolls. This is the one."
               >
                 <button type="button" className="btn btn-primary" onClick={() => lockIn(result.current!, drawn.added)}>
-                  <Lock aria-hidden="true" />
-                  Lock it in
+                  {jar.asks ? <Send aria-hidden="true" /> : <Lock aria-hidden="true" />}
+                  {jar.asks ? `Send to ${who}` : "Lock it in"}
                 </button>
               </ActionBar>
             </>
@@ -771,6 +884,7 @@ export function Picker({ catalog }: { catalog: Catalog }) {
         onOpenChange={(open) => setSheet(open ? "settings" : null)}
         settings={settings}
         foodFamilies={foodFamilies}
+        jar={jar}
         onChange={(next) => {
           // The usual distance, day and time of day are also where a search starts.
           const starts = defaultFilters(next);
@@ -794,8 +908,9 @@ export function Picker({ catalog }: { catalog: Catalog }) {
         onLock={(c) => lockIn(c, opened.added)}
         onNever={never}
         full={!result}
+        askName={jar.asks ? who : null}
       />
-      <TabBar tab={tab} onChange={goTab} datesDot={Boolean(toRate)} hidden={Boolean(result)} />
+      <TabBar tab={tab} onChange={goTab} datesDot={Boolean(toRate) || askedOfMe.length > 0} hidden={Boolean(result)} />
       {/* Says "Locked in" for screen readers, now that there is no toast. */}
       <p className="sr-only" role="status">
         {announce}

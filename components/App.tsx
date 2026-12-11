@@ -15,13 +15,13 @@ const subscribe = () => () => {};
  * cannot know, so the server sends a plain first frame with the same layout and
  * the real thing takes over once the page is live.
  */
-export function App({ catalog }: { catalog: Catalog }) {
+export function App({ catalog, linking }: { catalog: Catalog; linking: boolean }) {
   const live = useSyncExternalStore(
     subscribe,
     () => true,
     () => false,
   );
-  if (live) return <Picker catalog={catalog} />;
+  if (live) return <Picker catalog={catalog} linking={linking} />;
   return (
     <main className="shell" data-tabs="true">
       <header className="topbar">

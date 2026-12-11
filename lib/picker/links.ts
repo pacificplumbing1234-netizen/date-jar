@@ -13,16 +13,16 @@ export function mapsRouteUrl(first: string, second: string): string {
   return `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(second)}&waypoints=${encodeURIComponent(first)}`;
 }
 
-function icsStamp(d: Date): string {
+export function icsStamp(d: Date): string {
   return d.toISOString().replace(/[-:]/g, "").replace(/\.\d{3}Z$/, "Z");
 }
 
-function icsText(s: string): string {
+export function icsText(s: string): string {
   return s.replace(/\\/g, "\\\\").replace(/;/g, "\\;").replace(/,/g, "\\,").replace(/\r?\n/g, "\\n");
 }
 
 /** Lines longer than 75 bytes must be folded (RFC 5545). */
-function fold(line: string): string {
+export function fold(line: string): string {
   const parts: string[] = [];
   let rest = line;
   while (rest.length > 73) {

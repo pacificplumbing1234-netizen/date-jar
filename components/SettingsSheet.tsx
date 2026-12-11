@@ -1,5 +1,7 @@
 "use client";
 
+import type { Jar } from "@/lib/jar/useJar";
+import { PartnerSection } from "./PartnerSection";
 import { LocateFixed } from "lucide-react";
 import Link from "next/link";
 import { useState } from "react";
@@ -63,6 +65,7 @@ export function SettingsSheet({
   settings,
   foodFamilies,
   onChange,
+  jar,
 }: {
   open: boolean;
   onOpenChange: (open: boolean) => void;
@@ -70,6 +73,8 @@ export function SettingsSheet({
   /** the kinds of food the catalog has, so no chip leads nowhere */
   foodFamilies: CuisineFamily[];
   onChange: (next: Settings) => void;
+  /** the link to the other phone, when this deployment can link at all */
+  jar: Jar;
 }) {
   const [address, setAddress] = useState("");
   const [busy, setBusy] = useState(false);
@@ -120,7 +125,13 @@ export function SettingsSheet({
   }
 
   return (
-    <Sheet open={open} onOpenChange={onOpenChange} title="Settings" description="Saved on this phone only.">
+    <Sheet
+      open={open}
+      onOpenChange={onOpenChange}
+      title="Settings"
+      description={jar.partner ? "Your dates and the never list are shared. Everything else stays on this phone." : "Saved on this phone only."}
+    >
+      {jar.available && <PartnerSection jar={jar} />}
       <div className="field">
         <div className="field-label">
           Home <em>{settings.home ? "set" : "not set, using downtown Oakland"}</em>

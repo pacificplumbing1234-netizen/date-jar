@@ -75,6 +75,16 @@ export interface DateEntry {
   mapsUrl: string | null;
   status: "planned" | "done";
   rating?: Rating;
+  /** how long to plan on, in minutes (both stops of a stacked date): the shared calendar ends the entry with it */
+  minutes?: number;
+  /** linked phones: the member who locked it in or asked for it */
+  by?: string;
+  /**
+   * Linked phones set to "we both say yes": "waiting" until the other one
+   * answers, "declined" after a no. Absent on a plan, which is the only thing
+   * the picker, the home screen and the calendar count as a date.
+   */
+  ask?: "waiting" | "declined";
 }
 
 // ---- the picker's working set ----------------------------------------------

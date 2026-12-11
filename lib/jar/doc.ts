@@ -1,0 +1,268 @@
+// The shared jar: what two linked phones hold in common. One small document per
+// couple (dates, the never list, how they decide), changed only by the named
+// operations below. Everything here is pure, so the rules can be tested without
+// a server: lib/jar/server.ts loads the document, applies operations and saves.
+//
+// Nothing about where anyone lives is in it. The home point stays on each phone.
+import { GROUPS } from "../schema";
+import { isYmd } from "../picker/time";
+import type { DateEntry, Rating } from "../picker/types";
+
+export type DecideMode = "either" | "both";
+
+export interface JarMember {
+  id: string;
+  /** SHA-256 of the phone's own key. The key itself is never stored. */
+  keyHash: string;
+  name: string;
+  joinedAt: string;
+}
+
+export interface JarDoc {
+  members: JarMember[];
+  /** "either": one of us locks it in for both. "both": one asks, the other answers. */
+  decide: DecideMode;
+  dates: DateEntry[];
+  nevers: string[];
+  /** entries removed lately, so an Undo can put one back exactly as it was */
+  removed: DateEntry[];
+  /** ids of operations already applied, so a retry after a dropped connection changes nothing */
+  seen: string[];
+}
+
+export type JarOp = { id: string } & (
+  | { t: "date.put"; entry: DateEntry }
+  | { t: "date.answer"; dateId: string; yes: boolean }
+  | { t: "date.remove"; dateId: string }
+  | { t: "date.restore"; dateId: string }
+  | { t: "date.rate"; dateId: string; rating: Rating | null }
+  | { t: "never.add"; key: string }
+  | { t: "never.remove"; key: string }
+  | { t: "decide"; mode: DecideMode }
+  | { t: "name"; name: string }
+);
+
+/** What a phone is sent: the document without anyone's key. */
+export interface JarView {
+  version: number;
+  me: string;
+  members: { id: string; name: string }[];
+  decide: DecideMode;
+  dates: DateEntry[];
+  nevers: string[];
+  /** the shared calendar's address token */
+  feed: string;
+}
+
+export const MAX_MEMBERS = 2;
+const MAX_DATES = 400;
+const MAX_NEVERS = 400;
+const KEEP_REMOVED = 20;
+const KEEP_SEEN = 80;
+const RATINGS: Rating[] = ["again", "good", "nope"];
+const REF_TYPES: DateEntry["refType"][] = ["spot", "event", "recurring", "annual", "template"];
+
+export function emptyDoc(): JarDoc {
+  return { members: [], decide: "either", dates: [], nevers: [], removed: [], seen: [] };
+}
+
+// ---- what comes in from a phone is checked before it is kept ------------------
+
+const str = (v: unknown, max: number): string | null => (typeof v === "string" && v.length > 0 && v.length <= max ? v : null);
+const optStr = (v: unknown, max: number): string | null => (typeof v === "string" && v.length <= max ? v : null);
+const link = (v: unknown): string | null => (typeof v === "string" && v.length <= 900 && /^https?:\/\//.test(v) ? v : null);
+
+export function cleanName(v: unknown): string {
+  return typeof v === "string" ? v.trim().slice(0, 20) : "";
+}
+
+export function cleanNever(v: unknown): string | null {
+  return str(v, 120);
+}
+
+/** A date as a phone sent it, kept only if every field is the shape it should be. Never trusts `by` or `ask`. */
+export function cleanEntry(raw: unknown): DateEntry | null {
+  if (!raw || typeof raw !== "object") return null;
+  const r = raw as Record<string, unknown>;
+  const id = str(r.id, 200);
+  const refId = str(r.refId, 160);
+  const kindId = str(r.kindId, 80);
+  const title = str(r.title, 240);
+  if (!id || !refId || !kindId || !title || !isYmd(r.date)) return null;
+  if (!REF_TYPES.includes(r.refType as DateEntry["refType"]) || !(GROUPS as readonly unknown[]).includes(r.group)) return null;
+  const startMin = typeof r.startMin === "number" && r.startMin >= 0 && r.startMin < 1440 ? Math.round(r.startMin) : null;
+  const t = r.then && typeof r.then === "object" ? (r.then as Record<string, unknown>) : null;
+  const thenTitle = t ? str(t.title, 240) : null;
+  const entry: DateEntry = {
+    id,
+    date: r.date as string,
+    createdAt: str(r.createdAt, 40) ?? new Date(0).toISOString(),
+    refType: r.refType as DateEntry["refType"],
+    refId,
+    kindId,
+    group: r.group as DateEntry["group"],
+    title,
+    where: optStr(r.where, 240),
+    startMin,
+    timeNote: optStr(r.timeNote, 240),
+    url: link(r.url),
+    mapsUrl: link(r.mapsUrl),
+    status: r.status === "done" ? "done" : "planned",
+  };
+  if (typeof r.evening === "boolean") entry.evening = r.evening;
+  if (typeof r.minutes === "number" && r.minutes >= 15 && r.minutes <= 1440) entry.minutes = Math.round(r.minutes);
+  if (RATINGS.includes(r.rating as Rating)) entry.rating = r.rating as Rating;
+  if (t && thenTitle) {
+    entry.then = {
+      title: thenTitle,
+      label: optStr(t.label, 80) ?? "",
+      order: t.order === "before" ? "before" : "after",
+      where: optStr(t.where, 240),
+      url: link(t.url),
+    };
+  }
+  return entry;
+}
+
+// ---- joining ---------------------------------------------------------------------
+
+/** What a phone already had before it was linked, folded into the jar so nothing is lost. */
+export function mergeSeed(doc: JarDoc, memberId: string, dates: unknown, nevers: unknown): JarDoc {
+  const have = new Set(doc.dates.map((d) => d.id));
+  const added: DateEntry[] = [];
+  for (const raw of Array.isArray(dates) ? dates.slice(0, MAX_DATES) : []) {
+    const e = cleanEntry(raw);
+    // The same plan made on both phones before linking is one plan.
+    if (!e || have.has(e.id) || doc.dates.some((d) => d.refId === e.refId && d.date === e.date)) continue;
+    have.add(e.id);
+    added.push({ ...e, by: memberId });
+  }
+  const more = (Array.isArray(nevers) ? nevers : []).map(cleanNever).filter((k): k is string => k !== null);
+  return {
+    ...doc,
+    dates: [...doc.dates, ...added].slice(-MAX_DATES),
+    nevers: [...new Set([...doc.nevers, ...more])].slice(-MAX_NEVERS),
+  };
+}
+
+/**
+ * A second phone joins. A jar holds two: when it is already full (a new phone
+ * replacing an old one), the newcomer takes the place of whoever did not send
+ * the invite.
+ */
+export function addMember(doc: JarDoc, member: JarMember, inviterId: string | null): JarDoc {
+  let members = doc.members.filter((m) => m.id !== member.id);
+  if (members.length >= MAX_MEMBERS) members = members.filter((m) => m.id === inviterId).slice(0, MAX_MEMBERS - 1);
+  return { ...doc, members: [...members, member] };
+}
+
+export function removeMember(doc: JarDoc, memberId: string): JarDoc {
+  return { ...doc, members: doc.members.filter((m) => m.id !== memberId) };
+}
+
+/** True while both of us have to say yes: the mode is on and there are two of us. */
+export function asksFirst(doc: { decide: DecideMode; members: unknown[] }): boolean {
+  return doc.decide === "both" && doc.members.length >= MAX_MEMBERS;
+}
+
+// ---- the operations ----------------------------------------------------------------
+
+/** One change, by one member. Returns the document unchanged when the change does not apply. */
+export function applyOp(doc: JarDoc, me: string, op: JarOp): JarDoc {
+  if (!op || typeof op.id !== "string" || op.id.length === 0 || op.id.length > 60 || doc.seen.includes(op.id)) return doc;
+  const next = change(doc, me, op);
+  return { ...next, seen: [...next.seen, op.id].slice(-KEEP_SEEN) };
+}
+
+function change(doc: JarDoc, me: string, op: JarOp): JarDoc {
+  const withDate = (id: string, f: (d: DateEntry) => DateEntry | null): JarDoc => ({
+    ...doc,
+    dates: doc.dates.flatMap((d) => {
+      if (d.id !== id) return [d];
+      const out = f(d);
+      return out ? [out] : [];
+    }),
+  });
+
+  switch (op.t) {
+    case "date.put": {
+      const e = cleanEntry(op.entry);
+      if (!e || doc.dates.some((d) => d.id === e.id)) return doc;
+      const entry: DateEntry = { ...e, status: "planned", by: me };
+      delete entry.rating;
+      if (asksFirst(doc)) entry.ask = "waiting";
+      // One plan per idea per day: asking or locking the same thing again replaces it.
+      const kept = doc.dates.filter((d) => !(d.refId === e.refId && d.date === e.date && d.status !== "done"));
+      return { ...doc, dates: [...kept, entry].slice(-MAX_DATES) };
+    }
+    case "date.answer":
+      // Only the one who was asked can answer, and only while it waits.
+      return withDate(op.dateId, (d) => {
+        if (d.ask !== "waiting" || d.by === me) return d;
+        if (!op.yes) return { ...d, ask: "declined" };
+        const plan = { ...d };
+        delete plan.ask;
+        return plan;
+      });
+    case "date.remove": {
+      const gone = doc.dates.find((d) => d.id === op.dateId);
+      if (!gone) return doc;
+      return { ...doc, dates: doc.dates.filter((d) => d.id !== gone.id), removed: [...doc.removed, gone].slice(-KEEP_REMOVED) };
+    }
+    case "date.restore": {
+      const back = doc.removed.find((d) => d.id === op.dateId);
+      if (!back || doc.dates.some((d) => d.id === back.id)) return doc;
+      return { ...doc, dates: [...doc.dates, back], removed: doc.removed.filter((d) => d.id !== back.id) };
+    }
+    case "date.rate":
+      return withDate(op.dateId, (d) => {
+        if (d.ask) return d; // only a real plan can be rated
+        const rated: DateEntry = { ...d, status: "done" };
+        if (op.rating && RATINGS.includes(op.rating)) rated.rating = op.rating;
+        else delete rated.rating;
+        return rated;
+      });
+    case "never.add": {
+      const key = cleanNever(op.key);
+      if (!key || doc.nevers.includes(key)) return doc;
+      return { ...doc, nevers: [...doc.nevers, key].slice(-MAX_NEVERS) };
+    }
+    case "never.remove":
+      return { ...doc, nevers: doc.nevers.filter((k) => k !== op.key) };
+    case "decide": {
+      if (op.mode !== "either" && op.mode !== "both") return doc;
+      // Going back to "either of us" settles what was waiting: it is a plan now.
+      const dates =
+        op.mode === "either"
+          ? doc.dates.map((d) => {
+              if (d.ask !== "waiting") return d;
+              const plan = { ...d };
+              delete plan.ask;
+              return plan;
+            })
+          : doc.dates;
+      return { ...doc, decide: op.mode, dates };
+    }
+    case "name":
+      return { ...doc, members: doc.members.map((m) => (m.id === me ? { ...m, name: cleanName(op.name) } : m)) };
+    default:
+      return doc;
+  }
+}
+
+export function viewFor(doc: JarDoc, me: string, version: number, feed: string): JarView {
+  return {
+    version,
+    me,
+    members: doc.members.map((m) => ({ id: m.id, name: m.name })),
+    decide: doc.decide,
+    dates: doc.dates,
+    nevers: doc.nevers,
+    feed,
+  };
+}
+
+// ---- reading the shared dates, on either side ----------------------------------------
+
+/** A real plan or a past date: what the picker, the home screen and the calendar count. */
+export const isPlan = (d: DateEntry): boolean => !d.ask;

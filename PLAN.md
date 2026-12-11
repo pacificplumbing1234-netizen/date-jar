@@ -436,9 +436,11 @@ Restaurants and brunch: seed from Nosh openings in the last 6 months plus a shor
 3. **Picker v1 (local only).** Main screen, filters drawer, Surprise us, Show me 3, result card, weather strip, distance and cost estimates, relaxation messages, Maps and calendar links. Settings in localStorage for now. Deploy. **Blake can use it tonight.**
 4. **Events pipeline.** `collect.yml` every 2 hours, `daily.yml` at about 4am, Funcheap parsing, grouping, triage and tag, zones, recurring and annual expansion, prune, report. Then three manual runs over a 72h window and tune from the reports.
 5. **Sources check.** `feeds:check` with item counts and time spans; flag any feed whose 10 newest items span less than the collector interval. Try the candidates in section 6.
-6. **Supabase.** Auth for two emails, settings (move home out of localStorage), dates, ratings, rerolls, keep-alive ping.
+6. **Shared jar.** Built 2026-12-11, differently from the first plan (see the note under this list): two phones linked by a code, dates and the never list shared, a choice of how to decide, one calendar feed. Settings and the home point stay on each phone.
 7. **Swipe together + log.** Swipe stack, matches, never list, photos and notes on dates, post-date rating prompt.
 8. **Openings.** Nosh openings into `new-openings.json` with the freshness boost.
+
+**Milestone 6 as built (2026-12-11).** The first plan was Supabase with magic-link sign-in for two emails. Three things changed it. A magic link tapped in Mail or Messages opens Safari, which shares no storage with the app on the home screen, so sign-in would land in the wrong place. A free Supabase project pauses after a week without use and has to be resumed by hand. And a couple should not need accounts to share a jar. So: no sign-in, a typed code links the phones (`lib/jar/`), and the store is one small Postgres table on Neon, which sleeps and wakes by itself and is never paused or deleted for inactivity. Photos, per-person ratings and swipes (milestone 7) are not part of this.
 
 Definition of done for day 1 (milestones 1 to 3): the link opens on Blake's phone, Surprise us returns a real idea that respects weather, budget and distance, the Maps link works, and the repo (including history) contains no home address or home coordinates.
 
