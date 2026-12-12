@@ -1,6 +1,6 @@
 "use client";
 
-import { Check, ChevronLeft, Heart, Hourglass, ImagePlus, Info, Lock, Map as MapIcon, Send, Settings as SettingsIcon, SlidersHorizontal, Sparkles, TriangleAlert } from "lucide-react";
+import { Check, ChevronLeft, Heart, Hourglass, ImagePlus, Info, Send, Settings as SettingsIcon, TriangleAlert } from "lucide-react";
 import { type CSSProperties, type PointerEvent, useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { toast } from "sonner";
 import { isEvening, listReasons, planStops, planTitle } from "@/lib/format";
@@ -28,6 +28,7 @@ import { AgendaView, type AgendaSpan } from "./AgendaView";
 import { DatesView } from "./DatesView";
 import { JarDraw } from "./JarDraw";
 import { JarMark } from "./JarMark";
+import { LockedIn } from "./LockedIn";
 import { DetailSheet } from "./DetailSheet";
 import { groupVars } from "./KindChip";
 import { FilterSheet } from "./FilterSheet";
@@ -144,6 +145,11 @@ export function Picker({ catalog, linking }: { catalog: Catalog; linking: boolea
   // Starts as "fade": the first frame holds its hero back (App.tsx), so this one eases in.
   const [heroEnter, setHeroEnter] = useState<"settle" | "fade" | null>("fade");
   const [announce, setAnnounce] = useState("");
+  // The locked-in screen stands in for the home question. "Plan another date" brings the question back
+  // for a while; and the date just locked in is the one shown, even when an earlier plan exists.
+  const [another, setAnother] = useState(false);
+  const [justLocked, setJustLocked] = useState<string | null>(null);
+  const [planStopsOpen, setPlanStopsOpen] = useState(false);
   // The home rating card, after a tap: a short "Noted." in place, then it fades
   // and keeps its space until the home screen is next shown, so nothing jumps.
   // After Again or Good the card offers one line to remember the date by ("note"), and says "Kept." when one is written.
@@ -361,6 +367,8 @@ export function Picker({ catalog, linking }: { catalog: Catalog; linking: boolea
     (next: Tab) => {
       if (next === tab) return window.scrollTo({ top: 0, behavior: prefersReducedMotion() ? "auto" : "smooth" });
       setDetailOpen(false);
+      setAnother(false);
+      setJustLocked(null);
       setHeroEnter(null);
       setRated(null);
       swapView(() => {
@@ -420,6 +428,8 @@ export function Picker({ catalog, linking }: { catalog: Catalog; linking: boolea
       // there), so the ending never just cuts.
       setDetailOpen(false);
       setRated(null);
+      setAnother(false);
+      setJustLocked(entry.id);
       setHeroEnter("settle");
       setSettling(true);
       setViewLeaving(true);
@@ -555,9 +565,10 @@ export function Picker({ catalog, linking }: { catalog: Catalog; linking: boolea
     const others = result?.all ?? pool;
     const byId: Record<string, AddSlot[]> = {};
     // Asking for a stacked date in Plan a date counts even when the everyday offer is switched off in Settings.
-    if (settings.pairings || wantStack !== "one") for (const c of ideas) byId[c.id] ??= addSlots(c, catalog, env, filters, others);
+    // A second stop is always on offer (the switch that turned the offer off is gone: stacking is meant to be seen).
+    for (const c of ideas) byId[c.id] ??= addSlots(c, catalog, env, filters, others);
     return byId;
-  }, [catalog, detail, filters, makeEnv, now, pool, result, settings.pairings, start, wantStack]);
+  }, [catalog, detail, filters, makeEnv, now, pool, result, start]);
   /** What can be added to an idea, which option is on show, whether it has been added, and the ways to change that. */
   const stackOf = (c: Scored | null): Adding => {
     const slots = c ? (stack[c.id] ?? []) : [];
@@ -591,10 +602,10 @@ export function Picker({ catalog, linking }: { catalog: Catalog; linking: boolea
       onRemove: () => put({ slot: key, i: at.i, on: false }),
     };
   };
-  // Our dates: what could go with each plan still ahead. Built only while that tab is open.
+  // The locked-in screen and Our dates: what could go with each plan still ahead.
   const planAdds = useMemo(() => {
     const out: Record<string, { main: Scored; slots: AddSlot[] }> = {};
-    if (tab !== "dates" || result) return out;
+    if (tab === "on" || result) return out;
     const env = makeEnv(now, start);
     const base = defaultFilters(settings);
     for (const d of dates) {
@@ -693,11 +704,13 @@ export function Picker({ catalog, linking }: { catalog: Catalog; linking: boolea
   const myAsks = dates.filter((d) => d.ask && mine(d) && d.date >= today).sort(byDay);
   const who = partnerName ?? "your partner";
   const Who = who.charAt(0).toUpperCase() + who.slice(1);
+  // The date just locked in is the one its own moment is about, even with an earlier plan on the books.
+  const fresh = justLocked ? plans.find((d) => d.id === justLocked && d.date >= today) : undefined;
   // What leads the home screen: a question waiting for this phone's answer, then the next plan, then what this phone is waiting on.
   const lead: { kind: "asked" | "plan" | "waiting" | "declined"; d: DateEntry } | null = askedOfMe[0]
     ? { kind: "asked", d: askedOfMe[0] }
-    : nextUp
-      ? { kind: "plan", d: nextUp }
+    : (fresh ?? nextUp)
+      ? { kind: "plan", d: fresh ?? nextUp }
       : myAsks[0]
         ? { kind: myAsks[0].ask === "declined" ? "declined" : "waiting", d: myAsks[0] }
         : null;
@@ -781,6 +794,9 @@ export function Picker({ catalog, linking }: { catalog: Catalog; linking: boolea
                   : `Locked in by ${who}`,
       }
     : null;
+  // A plan (not a question still waiting on an answer) takes over the home screen, until "Plan another date".
+  const lockedView = !result && tab === "jar" && lead?.kind === "plan" && !another;
+  const planAdd = lead?.kind === "plan" ? stopsFor(lead.d) : null;
   const rateShown = rated ?? toRate;
   // The date just rated, as it stands now (its photos are counted on the card).
   const ratedDate = rated ? dates.find((d) => d.id === rated.id) : undefined;
@@ -789,7 +805,7 @@ export function Picker({ catalog, linking }: { catalog: Catalog; linking: boolea
   // ---- render -----------------------------------------------------------------
 
   return (
-    <main ref={shell} className="shell" data-tabs={!result} data-settling={settling || undefined} data-mood={result || lead ? "candle" : "dusk"}>
+    <main ref={shell} className="shell" data-tabs={!result} data-settling={settling || undefined} data-mood={result || (lead && !another) ? "candle" : "dusk"}>
       {!result && tab !== "jar" && <div className="top-scrim" aria-hidden="true" />}
       <header className="topbar">
         {result ? (
@@ -798,10 +814,7 @@ export function Picker({ catalog, linking }: { catalog: Catalog; linking: boolea
             Back
           </button>
         ) : (
-          <span className="wordmark">
-            <JarMark />
-            {APP_NAME}
-          </span>
+          <span className="wordmark">{APP_NAME}</span>
         )}
         <div className="topbar-actions">
           <button type="button" className="icon-btn" aria-label="Settings" onClick={() => setSheet("settings")}>
@@ -844,7 +857,26 @@ export function Picker({ catalog, linking }: { catalog: Catalog; linking: boolea
 
       {result || tab !== "jar" ? null : (
         <div className="view" data-leaving={viewLeaving}>
-          {lead && plan ? (
+          {lockedView && lead && plan ? (
+            <LockedIn
+              key={lead.d.id}
+              d={lead.d}
+              day={planDayText}
+              label={plan.label}
+              time={plan.time}
+              idea={planAdds[lead.d.id]?.main ?? null}
+              add={planAdd}
+              enter={heroEnter}
+              tellName={mine(lead.d) ? tellName : null}
+              onTell={() => void tell(lead.d)}
+              onStops={() => setPlanStopsOpen(true)}
+              onAnother={() => {
+                setHeroEnter("fade");
+                setAnother(true);
+              }}
+              onCancel={() => cancelPlan(lead.d.id)}
+            />
+          ) : lead && plan && !another ? (
             <section
               className="hero plan"
               key={`${lead.d.id}:${lead.kind}`}
@@ -855,7 +887,7 @@ export function Picker({ catalog, linking }: { catalog: Catalog; linking: boolea
               aria-labelledby="plan-headline"
             >
               <p className="plan-label" style={step(0)}>
-                {lead.kind === "asked" ? <Heart aria-hidden="true" /> : lead.kind === "plan" ? <Lock aria-hidden="true" /> : <Hourglass aria-hidden="true" />}
+                {lead.kind === "asked" ? <Heart aria-hidden="true" /> : <Hourglass aria-hidden="true" />}
                 {plan.label}
               </p>
               <h1 id="plan-headline" style={step(1)} aria-label={plan.stops ? plan.headline : undefined}>
@@ -867,30 +899,6 @@ export function Picker({ catalog, linking }: { catalog: Catalog; linking: boolea
                   {plan.where && <span>{plan.where}</span>}
                   {plan.time && <span className="plan-time">{plan.time}</span>}
                 </p>
-              )}
-              {lead.kind === "plan" && (
-                <div className="plan-actions" style={step(3)}>
-                  {lead.d.mapsUrl && (
-                    <a className="btn btn-primary btn-small" href={lead.d.mapsUrl} target="_blank" rel="noopener noreferrer">
-                      <MapIcon aria-hidden="true" />
-                      Map
-                    </a>
-                  )}
-                  {mine(lead.d) && tellName ? (
-                    // A plan is news worth one text. It replaces "Our dates", which the tab bar already offers.
-                    <button type="button" className="btn btn-quiet btn-small" onClick={() => void tell(lead.d)}>
-                      <Send aria-hidden="true" />
-                      Text {tellName}
-                    </button>
-                  ) : (
-                    <button type="button" className="btn btn-quiet btn-small" onClick={() => goTab("dates")}>
-                      Our dates
-                    </button>
-                  )}
-                  <button type="button" className="plan-cancel" onClick={() => cancelPlan(lead.d.id)}>
-                    Cancel
-                  </button>
-                </div>
               )}
               {lead.kind === "asked" && (
                 <div className="plan-actions" style={step(3)}>
@@ -945,7 +953,8 @@ export function Picker({ catalog, linking }: { catalog: Catalog; linking: boolea
             <h1>
               What are we doing <em>{whenWords}</em>?
             </h1>
-            <p>One real, local idea that fits the weather, the drive and the budget.</p>
+            {/* What the jar does, said until the first date is in. After that it is known, and the question stands alone. */}
+            {dates.length === 0 && <p>One real, local idea that fits the weather, the drive and the budget.</p>}
           </section>
           )}
 
@@ -1005,17 +1014,34 @@ export function Picker({ catalog, linking }: { catalog: Catalog; linking: boolea
             </section>
           )}
 
+          {/* A locked-in date has its own screen, with no question and so no way to answer one. */}
+          {!lockedView && (
           <div className="actions">
-            {/* With a plan, the plan leads and picking again steps back to quiet. */}
-            <button type="button" className={`btn ${lead ? "btn-quiet" : "btn-primary"}`} onClick={() => void run("surprise")}>
-              <Sparkles aria-hidden="true" />
+            {/* Under a question from the other phone, picking again steps back to quiet. */}
+            <button type="button" className={`btn ${lead && !another ? "btn-quiet" : "btn-primary"}`} onClick={() => void run("surprise")}>
               Surprise us
             </button>
             <button type="button" className="btn btn-quiet" onClick={() => setSheet("filters")}>
-              <SlidersHorizontal aria-hidden="true" />
               Plan a date
             </button>
-            {ending ? (
+            {another && lead?.kind === "plan" ? (
+              // The way back to the plan that is already locked in.
+              <button
+                type="button"
+                className="quiet-line"
+                onClick={() => {
+                  setHeroEnter("fade");
+                  setAnother(false);
+                }}
+              >
+                <span>
+                  <strong>
+                    {planDayText}: {lead.d.title}
+                  </strong>{" "}
+                  is locked in
+                </span>
+              </button>
+            ) : ending ? (
               // Something the two of you saved is about to end. Said once, quietly, and only because it is true.
               <button type="button" className="quiet-line" onClick={() => openDetail(ending.next)}>
                 <span>
@@ -1035,6 +1061,7 @@ export function Picker({ catalog, linking }: { catalog: Catalog; linking: boolea
               <div className="quiet-line" aria-hidden="true" />
             )}
           </div>
+          )}
         </div>
       )}
 
@@ -1090,7 +1117,6 @@ export function Picker({ catalog, linking }: { catalog: Catalog; linking: boolea
                 spentLine="That’s both rerolls. This is the one."
               >
                 <button type="button" className="btn btn-primary" onClick={() => lockIn(result.current!, drawn.added)}>
-                  {jar.asks ? <Send aria-hidden="true" /> : <Lock aria-hidden="true" />}
                   {jar.asks ? `Send to ${who}` : "Lock it in"}
                 </button>
               </ActionBar>
@@ -1124,7 +1150,6 @@ export function Picker({ catalog, linking }: { catalog: Catalog; linking: boolea
                 spentLine="That’s both rerolls. Pick one of these."
               >
                 <button type="button" className="btn btn-quiet" onClick={() => setSheet("filters")}>
-                  <SlidersHorizontal aria-hidden="true" />
                   Filters
                 </button>
               </ActionBar>
@@ -1175,6 +1200,7 @@ export function Picker({ catalog, linking }: { catalog: Catalog; linking: boolea
         }}
       />
       <StopSheet open={stopsOpen && Boolean(result?.current)} onOpenChange={setStopsOpen} title={result?.current?.title ?? ""} add={drawn} />
+      {lockedView && lead && planAdd && <StopSheet open={planStopsOpen} onOpenChange={setPlanStopsOpen} title={lead.d.title} add={planAdd} />}
       <DetailSheet
         key={detail?.id ?? "none"}
         c={detail}

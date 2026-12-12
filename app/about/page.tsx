@@ -1,7 +1,6 @@
 import { ChevronLeft } from "lucide-react";
 import type { Metadata } from "next";
 import Link from "next/link";
-import { JarMark } from "@/components/JarMark";
 import { loadCatalog } from "@/lib/catalog";
 import { APP_NAME, REPO_URL } from "@/lib/site";
 
@@ -16,10 +15,7 @@ export default function About() {
           <ChevronLeft aria-hidden="true" />
           Back
         </Link>
-        <span className="wordmark">
-          <JarMark />
-          {APP_NAME}
-        </span>
+        <span className="wordmark">{APP_NAME}</span>
       </header>
 
       <div className="prose" style={{ paddingTop: "1rem" }}>
@@ -46,7 +42,7 @@ export default function About() {
         <h2>Privacy</h2>
         <p>
           Your home point, names, plans and ratings stay on this phone. The public site and its code hold only the
-          catalog. The weather service gets a point rounded to about 1 km. There are no analytics and no cookies.
+          catalog. A home address is looked up once with OpenStreetMap and only the map point is kept. The weather service gets a point rounded to about 1 km. There are no analytics and no cookies.
         </p>
 
         <h2>Sources and credits</h2>

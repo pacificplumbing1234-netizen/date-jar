@@ -46,6 +46,7 @@
   --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
   --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
   --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
+  --ease-land: cubic-bezier(0.34, 1.56, 0.64, 1); /* a small overshoot, for the one thing that lands: the seal on a locked-in date */
 }
 
 /* ----------------------------------------------------------- the system
@@ -187,7 +188,9 @@ button:disabled {
 .prose h2,
 .wall-head span,
 .viewer-title,
-.stop-name {
+.stop-name,
+.locked-day,
+.locked-title {
   font-family: var(--font-serif);
   font-style: var(--title-style);
   font-weight: var(--weight-title);
@@ -3503,4 +3506,303 @@ button.quiet-line svg {
     backdrop-filter: none;
     background: var(--color-ink-3);
   }
+}
+
+/* ---- Locked in ------------------------------------------------------------------
+   A date that is locked in has a screen of its own (Blake, 2026-12-12: under a
+   plan, "Surprise us" and "Plan a date" made no sense, and locking in should
+   feel different from the home screen). The question is set left and asks; this
+   is centered and answers: a seal, the day, and the plan on a ticket with what
+   the night needs. Picking something else is one quiet line at the foot. */
+.locked {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 1.75rem;
+  text-align: center;
+}
+
+.locked-seal {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 3.5rem;
+  height: 3.5rem;
+  border-radius: 999px;
+  background: var(--color-rose-fill);
+  box-shadow: inset 0 0 0 1px var(--color-rose-line);
+  color: var(--color-rose);
+}
+
+.locked-seal > svg {
+  width: var(--icon-xl);
+  height: var(--icon-xl);
+  stroke-width: var(--icon-xl-w);
+}
+
+/* the ring that goes out from the seal, and the hearts that go up: both only at the moment of locking in */
+.locked-seal::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  border: 1px solid var(--color-rose-line);
+  opacity: 0;
+}
+
+.locked-seal i {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: var(--icon-xs);
+  height: var(--icon-xs);
+  margin: calc(var(--icon-xs) / -2);
+  opacity: 0;
+}
+
+.locked-seal i svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  fill: currentColor;
+  stroke-width: 0;
+}
+
+.locked-label {
+  margin-top: 0.875rem;
+  font-size: var(--text-label);
+  font-weight: var(--weight-strong);
+  letter-spacing: var(--tracking-caps);
+  text-transform: uppercase;
+  color: var(--color-rose);
+}
+
+.locked-day {
+  margin-top: 0.25rem;
+  font-size: var(--title-display);
+  line-height: 1.04;
+}
+
+/* the ticket: the same surface as an idea card, so the plan reads as the card that was kept */
+.locked-card {
+  align-self: stretch;
+  margin-top: 1.25rem;
+  padding: 1.25rem;
+  border-radius: var(--radius-card);
+  background: var(--color-ink-2);
+  border: 1px solid var(--color-line);
+  border-top-color: var(--color-line-2);
+  text-align: left;
+}
+
+.locked-title {
+  font-size: var(--title-card);
+  line-height: 1.08;
+  text-wrap: balance;
+}
+
+.locked-card .stops {
+  margin-top: 0;
+}
+
+.locked-card .btn {
+  width: 100%;
+  margin-top: 1.125rem;
+}
+
+.locked-chips {
+  justify-content: center;
+  margin-top: 0.875rem;
+}
+
+.locked-foot {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  margin-top: auto;
+  padding-top: 1rem;
+}
+
+/* Arriving: each part eases up in turn. */
+.locked[data-enter] > * {
+  transition:
+    opacity 320ms ease,
+    transform 420ms var(--ease-out);
+  transition-delay: calc(var(--i, 0) * 60ms);
+
+  @starting-style {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+}
+
+/* The moment of locking in, once: the seal lands, a ring goes out, six small
+   hearts go up, and the plan follows a beat behind. It happens about once a
+   week, which is what makes a little play welcome here and nowhere else. */
+.locked[data-enter="settle"] > * {
+  transition-delay: calc(260ms + var(--i, 0) * 70ms);
+}
+
+.locked[data-enter="settle"] .locked-seal {
+  animation: seal-land 520ms var(--ease-land) both;
+}
+
+.locked[data-enter="settle"] .locked-seal::before {
+  animation: seal-ring 800ms var(--ease-out) 180ms both;
+}
+
+.locked[data-enter="settle"] .locked-seal i {
+  animation: seal-heart 1000ms var(--ease-out) calc(220ms + var(--n, 0) * 45ms) both;
+}
+
+@keyframes seal-land {
+  from {
+    opacity: 0;
+    transform: scale(0.6);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes seal-ring {
+  from {
+    opacity: 0.9;
+    transform: scale(1);
+  }
+  to {
+    opacity: 0;
+    transform: scale(2.1);
+  }
+}
+
+@keyframes seal-heart {
+  0% {
+    opacity: 0;
+    transform: translate(0, 0) scale(0.4);
+  }
+  25% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    transform: translate(var(--x), var(--y)) scale(1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .locked[data-enter] > * {
+    transition: opacity 200ms ease;
+    transition-delay: 0ms;
+
+    @starting-style {
+      transform: none;
+    }
+  }
+  .locked[data-enter="settle"] .locked-seal,
+  .locked[data-enter="settle"] .locked-seal::before,
+  .locked[data-enter="settle"] .locked-seal i {
+    animation: none;
+  }
+}
+
+/* ---- A row that opens --------------------------------------------------------
+   "More" in Plan a date, and the two food lists in Settings: a line that says
+   what is inside, and a chevron that turns when it is open. */
+.more-row,
+.fold-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  width: 100%;
+  min-height: 2.75rem;
+  text-align: left;
+}
+
+.more-row {
+  margin-top: 1.25rem;
+  border-top: 1px solid var(--color-line);
+  font-size: var(--text-body);
+  font-weight: var(--weight-medium);
+}
+
+.more-row em {
+  margin-left: 0.6rem;
+  font-style: normal;
+  font-size: var(--text-caption);
+  font-weight: var(--weight-body);
+  color: var(--color-paper-faint);
+}
+
+/* something in there is set: said in rose, so a choice that shapes the answer is never out of sight */
+.more-row[data-set] em {
+  color: var(--color-rose);
+}
+
+.fold-row .field-label {
+  margin-bottom: 0;
+}
+
+.fold-row + .chips {
+  margin-bottom: 0.75rem;
+}
+
+.more-row svg,
+.fold-row svg {
+  width: var(--icon-sm);
+  height: var(--icon-sm);
+  stroke-width: var(--icon-sm-w);
+  color: var(--color-paper-faint);
+  transition: transform 200ms var(--ease-out);
+}
+
+.more-row[aria-expanded="true"] svg,
+.fold-row[aria-expanded="true"] svg {
+  transform: rotate(180deg);
+}
+
+/* ---- Our dates: a rating once given is one word; the rest waits behind three dots */
+.date-rate {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-top: 0.625rem;
+}
+
+.rated {
+  display: inline-flex;
+  align-items: center;
+  height: 1.875rem;
+  padding: 0 0.8rem;
+  border-radius: 999px;
+  background: var(--color-fill-2);
+  font-size: var(--text-small);
+  font-weight: var(--weight-medium);
+}
+
+.date-dots {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  margin-right: -0.75rem;
+  border-radius: 999px;
+  color: var(--color-paper-dim);
+  transition:
+    transform 140ms var(--ease-out),
+    background-color 160ms ease;
+}
+
+.date-dots:active {
+  transform: scale(0.94);
+  background-color: var(--color-fill-1);
+}
+
+.date-dots[aria-expanded="true"] {
+  color: var(--color-paper);
 }

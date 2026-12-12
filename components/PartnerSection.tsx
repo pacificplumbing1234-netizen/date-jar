@@ -114,7 +114,7 @@ export function PartnerSection({ jar }: { jar: Jar }) {
       {!partner && mode === "idle" && (
         <>
           <p className="field-help partner-lead">
-            Link your two phones and you share one jar: the dates you lock in, the ones you have done, and the never list.
+            Share one jar across both phones.
           </p>
           <div className="chips mt-2.5">
             <button type="button" className="chip" onClick={() => void makeCode()} disabled={busy}>

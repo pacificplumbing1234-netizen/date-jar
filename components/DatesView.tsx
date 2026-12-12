@@ -1,6 +1,6 @@
 "use client";
 
-import { Check, Plus, RefreshCw, Sparkles } from "lucide-react";
+import { Check, Ellipsis, Plus, RefreshCw } from "lucide-react";
 import { useState } from "react";
 import { isPlan } from "@/lib/jar/doc";
 import { agendaTime, planStops, planTitle } from "@/lib/format";
@@ -95,6 +95,8 @@ export function DatesView({
 }) {
   // Which past date's line is being written. One at a time, so the list is never a wall of fields.
   const [writing, setWriting] = useState<string | null>(null);
+  // The past date whose three dots are open: its rating can be changed and it can be removed. One at a time.
+  const [editing, setEditing] = useState<string | null>(null);
   // Dates, or every photo together. The switch only appears once there is a photo to show.
   const [view, setView] = useState<"dates" | "photos">("dates");
   // The photo open full screen, and whether swiping stays within its date or runs through them all.
@@ -142,7 +144,7 @@ export function DatesView({
       <h1 id="dates-title" className="page-title">
         Our dates
       </h1>
-      {(dates.length > 0 || saved.length > 0 || partner) && <p className="page-sub">{partner ? `Shared with ${who}.` : "Saved on this phone for now."}</p>}
+      {partner && <p className="page-sub">Shared with {who}.</p>}
       {photoCount > 0 && (
         <div className="page-switch">
           <ChipGroup<"dates" | "photos">
@@ -220,7 +222,6 @@ export function DatesView({
           <h2>No dates yet</h2>
           <p>Lock one in and it shows up here.</p>
           <button type="button" className="btn btn-primary" onClick={onSurprise}>
-            <Sparkles aria-hidden="true" />
             Surprise us
           </button>
         </div>
@@ -325,14 +326,28 @@ export function DatesView({
               <DateHead d={d} line={`${weekdayName(d.date, true)}, ${monthDay(d.date)}${d.where ? ` · ${d.where}` : ""}`} />
               {d.note && writing !== d.id && <p className="date-note">{d.note}</p>}
               {strip(d)}
-              <div className="mt-2.5">
-                <ChipGroup
-                  label={`How was ${d.title}?`}
-                  clearable
-                  value={d.rating ?? null}
-                  onChange={(v) => onRate(d.id, v ?? undefined)}
-                  options={RATINGS.map((r) => ({ value: r, label: RATING_LABELS[r] }))}
-                />
+              {/* A question that has been answered shows its answer. The three choices come back behind the dots. */}
+              <div className="date-rate">
+                {d.rating && editing !== d.id ? (
+                  <span className="rated">{RATING_LABELS[d.rating]}</span>
+                ) : (
+                  <ChipGroup
+                    label={`How was ${d.title}?`}
+                    clearable
+                    value={d.rating ?? null}
+                    onChange={(v) => onRate(d.id, v ?? undefined)}
+                    options={RATINGS.map((r) => ({ value: r, label: RATING_LABELS[r] }))}
+                  />
+                )}
+                <button
+                  type="button"
+                  className="date-dots"
+                  aria-expanded={editing === d.id}
+                  aria-label={`More for ${d.title}`}
+                  onClick={() => setEditing(editing === d.id ? null : d.id)}
+                >
+                  <Ellipsis aria-hidden="true" />
+                </button>
               </div>
               {writing === d.id && (
                 <NoteForm
@@ -351,14 +366,17 @@ export function DatesView({
                   </AddPhotos>
                 )}
                 {/* A date marked "Not for us" is not asked about again, though a line already written can be changed. */}
-                {writing !== d.id && (d.note || d.rating !== "nope") && (
+                {/* An empty line is an invitation and stays in view; changing one that is written waits behind the dots. */}
+                {writing !== d.id && (d.note ? editing === d.id : d.rating !== "nope") && (
                   <button type="button" className="text-btn" onClick={() => setWriting(d.id)}>
                     {d.note ? "Change the line" : "Add a line to remember it"}
                   </button>
                 )}
-                <button type="button" className="text-btn" onClick={() => onRemove(d.id)}>
-                  We did not go, remove it
-                </button>
+                {editing === d.id && (
+                  <button type="button" className="text-btn" onClick={() => onRemove(d.id)}>
+                    We did not go, remove it
+                  </button>
+                )}
               </div>
             </div>
           ))}

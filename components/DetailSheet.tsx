@@ -1,6 +1,6 @@
 "use client";
 
-import { CalendarPlus, Clock, ExternalLink, Heart, Hourglass, Info, Lock, Map as MapIcon, MapPin, Send, Tag, TrainFront, Utensils, Wallet } from "lucide-react";
+import { CalendarPlus, Clock, ExternalLink, Heart, Hourglass, Info, Map as MapIcon, MapPin, Tag, TrainFront, Utensils, Wallet } from "lucide-react";
 import { useState } from "react";
 import {
   capitalize,
@@ -283,7 +283,6 @@ export function DetailSheet({
 
       <div className="drawer-foot">
         <button type="button" className="btn btn-primary w-full" onClick={() => onLock(c)}>
-          {askName ? <Send aria-hidden="true" /> : <Lock aria-hidden="true" />}
           {askName ? `Send to ${askName}` : "Lock it in"}
         </button>
       </div>

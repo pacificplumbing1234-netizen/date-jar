@@ -4,7 +4,7 @@ import type { Ritual } from "@/lib/jar/doc";
 import type { Jar } from "@/lib/jar/useJar";
 import { JarNightSection } from "./JarNightSection";
 import { PartnerSection } from "./PartnerSection";
-import { LocateFixed } from "lucide-react";
+import { ChevronDown, LocateFixed } from "lucide-react";
 import Link from "next/link";
 import { useState } from "react";
 import { toast } from "sonner";
@@ -85,6 +85,8 @@ export function SettingsSheet({
 }) {
   const [address, setAddress] = useState("");
   const [busy, setBusy] = useState(false);
+  // The two food lists are set once and then left alone, so each stays folded to a line until it is tapped.
+  const [food, setFood] = useState<"foodLove" | "foodSkip" | null>(null);
   const set = <K extends keyof Settings>(key: K, value: Settings[K]) => onChange({ ...settings, [key]: value });
 
   /** Loving a kind of food un-skips it, and the other way round: it cannot be both. */
@@ -176,10 +178,7 @@ export function SettingsSheet({
             </button>
           )}
         </div>
-        <p className="field-help">
-          The address is looked up once with OpenStreetMap and only the map point is kept, on this phone. Weather uses a
-          point rounded to about 1 km.
-        </p>
+        <p className="field-help">Only a map point is kept, and only on this phone.</p>
       </div>
 
       <div className="field">
@@ -202,7 +201,7 @@ export function SettingsSheet({
             />
           ))}
         </div>
-        <p className="field-help">Shown on the reroll buttons. One reroll each.</p>
+        <p className="field-help">Shown on your reroll buttons.</p>
       </div>
 
       <div className="field">
@@ -251,37 +250,27 @@ export function SettingsSheet({
             />
           </div>
         )}
-        <p className="field-help">Where a new search starts. You can still change it each time.</p>
       </div>
 
       {foodFamilies.length > 0 && (
         <div className="field">
-          <div className="field-label">
-            Food we love <em>{settings.foodLove.length > 0 ? "comes up more" : "none picked"}</em>
-          </div>
-          <FamilyChips label="Food we love" families={foodFamilies} chosen={settings.foodLove} onToggle={(f) => toggleFood("foodLove", f)} />
-          <div className="field-label mt-4">
-            Food we skip <em>{settings.foodSkip.length > 0 ? "never comes up" : "none picked"}</em>
-          </div>
-          <FamilyChips label="Food we skip" families={foodFamilies} chosen={settings.foodSkip} onToggle={(f) => toggleFood("foodSkip", f)} />
-          <p className="field-help">Only the kinds of food in the catalog are listed. Places whose food we do not know are not affected.</p>
+          {(["foodLove", "foodSkip"] as const).map((list) => {
+            const name = list === "foodLove" ? "Food we love" : "Food we skip";
+            const n = settings[list].length;
+            return (
+              <div key={list}>
+                <button type="button" className="fold-row" aria-expanded={food === list} onClick={() => setFood(food === list ? null : list)}>
+                  <span className="field-label">
+                    {name} <em>{n > 0 ? `${n} picked` : "none picked"}</em>
+                  </span>
+                  <ChevronDown aria-hidden="true" />
+                </button>
+                {food === list && <FamilyChips label={name} families={foodFamilies} chosen={settings[list]} onToggle={(f) => toggleFood(list, f)} />}
+              </div>
+            );
+          })}
         </div>
       )}
-
-      <div className="field">
-        <div className="field-label">Add-ons</div>
-        <button
-          type="button"
-          role="switch"
-          className="toggle"
-          aria-checked={settings.pairings}
-          onClick={() => set("pairings", !settings.pairings)}
-        >
-          Suggest something to go with a date
-          <i aria-hidden="true" />
-        </button>
-        <p className="field-help">Dinner after a sunset, dessert after a meal, food to pick up for a picnic. Only when it is close and open.</p>
-      </div>
 
       <div className="field">
         <div className="field-label">Crossing the bay</div>
@@ -295,11 +284,7 @@ export function SettingsSheet({
           Include San Francisco
           <i aria-hidden="true" />
         </button>
-        <div className="grid-2 mt-2.5">
-          <MoneyInput key={`t${settings.toll}`} label="Bridge toll" value={settings.toll} onCommit={(n) => set("toll", n)} />
-          <MoneyInput key={`p${settings.parking}`} label="Parking in the city" value={settings.parking} onCommit={(n) => set("parking", n)} />
-        </div>
-        <p className="field-help">Added to the cost estimate whenever a trip crosses the bay.</p>
+        <p className="field-help">A trip over the bridge counts the toll and parking in its cost.</p>
       </div>
 
       <div className="mt-5 text-center">

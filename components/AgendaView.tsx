@@ -100,7 +100,6 @@ export function AgendaView({
       <h1 id="agenda-title" className="page-title">
         What’s on
       </h1>
-      <p className="page-sub">Everything with a date, so nothing slips past. Tap one to see it or lock it in.</p>
       <div className="page-switch">
         <ChipGroup<AgendaSpan>
           label="How far ahead"

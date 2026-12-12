@@ -86,15 +86,17 @@ export function loadSettings(today: string): Settings {
     names,
     budget: num(s.budget, d.budget, 0, 2000),
     distance: DISTANCE_BANDS.includes(s.distance as DistanceBand) ? (s.distance as DistanceBand) : d.distance,
-    toll: num(s.toll, d.toll, 0, 100),
-    parking: num(s.parking, d.parking, 0, 200),
+    // Settings no longer asks for these two (2026-12-12), so they are always the app's own: a figure saved
+    // back when it could be typed would otherwise stay put when the toll changes.
+    toll: d.toll,
+    parking: d.parking,
     includeSf: typeof s.includeSf === "boolean" ? s.includeSf : d.includeSf,
     usualWhen: (WHENS as readonly unknown[]).includes(s.usualWhen) ? (s.usualWhen as Settings["usualWhen"]) : d.usualWhen,
     usualTime: (TIMES as readonly unknown[]).includes(s.usualTime) ? (s.usualTime as Settings["usualTime"]) : d.usualTime,
     // A family cannot be both loved and skipped: skip wins.
     foodLove: families(s.foodLove).filter((f) => !families(s.foodSkip).includes(f)),
     foodSkip: families(s.foodSkip),
-    pairings: typeof s.pairings === "boolean" ? s.pairings : d.pairings,
+    pairings: true, // the switch is gone: a second stop is always on offer
   };
 }
 

@@ -54,7 +54,7 @@ export function JarNightSection({
       <div className="field-label">
         Jar night <em>{ritual ? ritualText(ritual) : "not set"}</em>
       </div>
-      {!ritual && <p className="field-help partner-lead">One evening a week when the two of you pick the next date. Tap a day to set it.</p>}
+      {!ritual && <p className="field-help partner-lead">One evening a week to pick the next date.</p>}
       <ChipGroup
         label="Which evening"
         clearable

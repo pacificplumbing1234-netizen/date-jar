@@ -1,6 +1,7 @@
 "use client";
 
-import { Shuffle, Sparkles } from "lucide-react";
+import { ChevronDown } from "lucide-react";
+import { useState } from "react";
 import { VIBES } from "@/lib/schema";
 import { capitalize } from "@/lib/format";
 import { addDays } from "@/lib/picker/time";
@@ -31,9 +32,12 @@ export function FilterSheet({
   onThree: () => void;
 }) {
   const set = <K extends keyof Filters>(key: K, value: Filters[K]) => onChange({ ...filters, [key]: value });
+  // How many of the tucked-away choices are set to something other than the usual.
+  const tucked = [filters.distance !== settings.distance, filters.setting !== "either", filters.timeAvailable !== "any", filters.startFrom !== "home"].filter(Boolean).length;
+  const [more, setMore] = useState(tucked > 0);
 
   return (
-    <Sheet open={open} onOpenChange={onOpenChange} title="Plan a date" description="Set what matters, skip the rest.">
+    <Sheet open={open} onOpenChange={onOpenChange} title="Plan a date">
       <div className="field">
         <div className="field-label">What kind of date</div>
         <ChipGroup<StackChoice>
@@ -97,50 +101,8 @@ export function FilterSheet({
         />
       </div>
 
-      <div className="field">
-        <div className="field-label">Time we have</div>
-        <ChipGroup
-          label="Time we have"
-          value={filters.timeAvailable}
-          onChange={(v) => v && set("timeAvailable", v)}
-          options={[
-            { value: "any", label: "Any" },
-            { value: "2h", label: "Up to 2 hours" },
-            { value: "half", label: "Half day" },
-            { value: "full", label: "Full day" },
-          ]}
-        />
-      </div>
 
-      <div className="field">
-        <div className="field-label">How far</div>
-        <ChipGroup
-          label="How far"
-          value={filters.distance}
-          onChange={(v) => v && set("distance", v)}
-          options={[
-            { value: "close", label: "Close", hint: "about 15 min" },
-            { value: "easy", label: "Easy", hint: "about 30 min" },
-            { value: "adventure", label: "Adventure", hint: "about 60 min" },
-          ]}
-        />
-      </div>
 
-      <div className="field">
-        <div className="field-label">
-          Inside or outside <em>{filters.setting === "either" ? "weather decides" : ""}</em>
-        </div>
-        <ChipGroup
-          label="Inside or outside"
-          value={filters.setting}
-          onChange={(v) => v && set("setting", v)}
-          options={[
-            { value: "either", label: "Either" },
-            { value: "inside", label: "Inside" },
-            { value: "outside", label: "Outside" },
-          ]}
-        />
-      </div>
 
       <div className="field">
         <div className="field-label">Vibe</div>
@@ -168,21 +130,80 @@ export function FilterSheet({
         />
       </div>
 
-      <div className="field">
-        <div className="field-label">Start from</div>
-        <ChipGroup
-          label="Start from"
-          value={filters.startFrom}
-          onChange={(v) => v && set("startFrom", v)}
-          options={[
-            { value: "home", label: "Home" },
-            { value: "here", label: "Where we are now" },
-          ]}
-        />
-        {filters.startFrom === "home" && !settings.home && (
-          <p className="field-help">Home is not set yet, so distances start from downtown Oakland. Set it in Settings.</p>
-        )}
-      </div>
+
+      {/* The four choices people reach for are above. These four are set less often, so they wait here; when one
+          is set while this is shut, the row says so: nothing that shapes the answer is ever out of sight. */}
+      <button type="button" className="more-row" aria-expanded={more} data-set={tucked > 0 || undefined} onClick={() => setMore(!more)}>
+        <span>
+          More
+          {!more && <em>{tucked > 0 ? `${tucked} set` : "how far, inside or outside, time, start"}</em>}
+        </span>
+        <ChevronDown aria-hidden="true" />
+      </button>
+      {more && (
+        <>
+          <div className="field">
+            <div className="field-label">How far</div>
+            <ChipGroup
+              label="How far"
+              value={filters.distance}
+              onChange={(v) => v && set("distance", v)}
+              options={[
+                { value: "close", label: "Close", hint: "about 15 min" },
+                { value: "easy", label: "Easy", hint: "about 30 min" },
+                { value: "adventure", label: "Adventure", hint: "about 60 min" },
+              ]}
+            />
+          </div>
+
+          <div className="field">
+            <div className="field-label">
+              Inside or outside <em>{filters.setting === "either" ? "weather decides" : ""}</em>
+            </div>
+            <ChipGroup
+              label="Inside or outside"
+              value={filters.setting}
+              onChange={(v) => v && set("setting", v)}
+              options={[
+                { value: "either", label: "Either" },
+                { value: "inside", label: "Inside" },
+                { value: "outside", label: "Outside" },
+              ]}
+            />
+          </div>
+
+          <div className="field">
+            <div className="field-label">Time we have</div>
+            <ChipGroup
+              label="Time we have"
+              value={filters.timeAvailable}
+              onChange={(v) => v && set("timeAvailable", v)}
+              options={[
+                { value: "any", label: "Any" },
+                { value: "2h", label: "Up to 2 hours" },
+                { value: "half", label: "Half day" },
+                { value: "full", label: "Full day" },
+              ]}
+            />
+          </div>
+
+          <div className="field">
+            <div className="field-label">Start from</div>
+            <ChipGroup
+              label="Start from"
+              value={filters.startFrom}
+              onChange={(v) => v && set("startFrom", v)}
+              options={[
+                { value: "home", label: "Home" },
+                { value: "here", label: "Where we are now" },
+              ]}
+            />
+            {filters.startFrom === "home" && !settings.home && (
+              <p className="field-help">Home is not set yet, so distances start from downtown Oakland. Set it in Settings.</p>
+            )}
+          </div>
+        </>
+      )}
 
       <div className="mt-3 text-center">
         <button type="button" className="text-btn" onClick={onReset}>
@@ -193,11 +214,9 @@ export function FilterSheet({
       <div className="drawer-foot">
         <div className="btn-row">
           <button type="button" className="btn btn-quiet" onClick={onThree}>
-            <Shuffle aria-hidden="true" />
             Show me 3
           </button>
           <button type="button" className="btn btn-primary" onClick={onSurprise}>
-            <Sparkles aria-hidden="true" />
             Surprise us
           </button>
         </div>
