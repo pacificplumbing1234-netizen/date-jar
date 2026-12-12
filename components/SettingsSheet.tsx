@@ -1,6 +1,8 @@
 "use client";
 
+import type { Ritual } from "@/lib/jar/doc";
 import type { Jar } from "@/lib/jar/useJar";
+import { JarNightSection } from "./JarNightSection";
 import { PartnerSection } from "./PartnerSection";
 import { LocateFixed } from "lucide-react";
 import Link from "next/link";
@@ -66,6 +68,8 @@ export function SettingsSheet({
   foodFamilies,
   onChange,
   jar,
+  ritual,
+  onRitual,
 }: {
   open: boolean;
   onOpenChange: (open: boolean) => void;
@@ -75,6 +79,9 @@ export function SettingsSheet({
   onChange: (next: Settings) => void;
   /** the link to the other phone, when this deployment can link at all */
   jar: Jar;
+  /** jar night: the evening the two of you pick the next date, or null when none is set */
+  ritual: Ritual | null;
+  onRitual: (ritual: Ritual | null) => void;
 }) {
   const [address, setAddress] = useState("");
   const [busy, setBusy] = useState(false);
@@ -129,9 +136,10 @@ export function SettingsSheet({
       open={open}
       onOpenChange={onOpenChange}
       title="Settings"
-      description={jar.partner ? "Your dates and the never list are shared. Everything else stays on this phone." : "Saved on this phone only."}
+      description={jar.partner ? "Your dates, saved ideas, jar night and the never list are shared. Everything else stays on this phone." : "Saved on this phone only."}
     >
       {jar.available && <PartnerSection jar={jar} />}
+      <JarNightSection ritual={ritual} onChange={onRitual} partner={jar.partner?.name ?? null} />
       <div className="field">
         <div className="field-label">
           Home <em>{settings.home ? "set" : "not set, using downtown Oakland"}</em>

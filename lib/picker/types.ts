@@ -78,6 +78,8 @@ export interface DateEntry {
   mapsUrl: string | null;
   status: "planned" | "done";
   rating?: Rating;
+  /** one line to remember it by, written the morning after (optional, private to the two phones) */
+  note?: string;
   /** how long to plan on, in minutes (both stops of a stacked date): the shared calendar ends the entry with it */
   minutes?: number;
   /** linked phones: the member who locked it in or asked for it */
@@ -199,6 +201,8 @@ export interface Env {
   history: DateEntry[];
   /** spot, event, rule ids or "kind:<id>" that either of us marked never */
   nevers: string[];
+  /** ids of ideas the two of us saved for later: the jar leans toward them */
+  saved?: string[];
   settings: Settings;
   rng: () => number;
 }

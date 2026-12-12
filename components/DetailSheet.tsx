@@ -1,6 +1,6 @@
 "use client";
 
-import { CalendarPlus, Clock, ExternalLink, Hourglass, Info, Lock, Map as MapIcon, MapPin, Send, Tag, TrainFront, Utensils, Wallet } from "lucide-react";
+import { CalendarPlus, Clock, ExternalLink, Heart, Hourglass, Info, Lock, Map as MapIcon, MapPin, Send, Tag, TrainFront, Utensils, Wallet } from "lucide-react";
 import { useState } from "react";
 import {
   capitalize,
@@ -51,6 +51,8 @@ export function DetailSheet({
   onNever,
   full,
   askName,
+  saved,
+  onSave,
 }: {
   c: Scored | null;
   /** what can be added to this idea, and what has been */
@@ -65,6 +67,9 @@ export function DetailSheet({
   full?: boolean;
   /** linked phones set to "we both say yes": locking in sends it to this person first */
   askName?: string | null;
+  /** on the saved list */
+  saved: boolean;
+  onSave: (c: Scored) => void;
 }) {
   // The list of second stops opens in place, inside this sheet (a sheet on a sheet is one too many).
   const [listOpen, setListOpen] = useState(false);
@@ -140,7 +145,7 @@ export function DetailSheet({
         </p>
       </div>
 
-      <div className="link-row mt-4">
+      <div className="link-row mt-4" data-four="true">
         <a
           className="link-btn"
           href={c.mapsQuery ? mapsUrl(c.mapsQuery) : undefined}
@@ -158,6 +163,10 @@ export function DetailSheet({
         <button type="button" className="link-btn" onClick={() => downloadIcs(c, pair)}>
           <CalendarPlus aria-hidden="true" />
           Calendar
+        </button>
+        <button type="button" className="link-btn link-save" aria-pressed={saved} onClick={() => onSave(c)}>
+          <Heart aria-hidden="true" />
+          {saved ? "Saved" : "Save"}
         </button>
       </div>
 

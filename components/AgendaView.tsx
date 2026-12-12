@@ -1,6 +1,6 @@
 "use client";
 
-import { ChevronRight, CloudRain } from "lucide-react";
+import { ChevronRight, CloudRain, Heart } from "lucide-react";
 import { useMemo, useRef } from "react";
 import { agendaDay, agendaLine, agendaTime, isFree, repeatWords } from "@/lib/format";
 import { AGENDA_TYPES, agendaCounts, agendaFor, narrowAgenda, type Agenda, type AgendaPick } from "@/lib/picker/agenda";
@@ -21,7 +21,7 @@ function dayHead(ymd: string, today: string): { main: string; sub: string } {
   return { main: weekdayName(ymd), sub: date };
 }
 
-function Row({ c, lead, line, exact, onOpen }: { c: Scored; lead: string; line: { main: string; drive: string | null }; exact: boolean; onOpen: (c: Scored) => void }) {
+function Row({ c, lead, line, exact, saved, onOpen }: { c: Scored; lead: string; line: { main: string; drive: string | null }; exact: boolean; saved: boolean; onOpen: (c: Scored) => void }) {
   return (
     <li>
       <button type="button" className="ag-row" style={groupVars(c.kind.group)} onClick={() => onOpen(c)}>
@@ -35,6 +35,7 @@ function Row({ c, lead, line, exact, onOpen }: { c: Scored; lead: string; line: 
             <span>{line.main}</span>
             {line.drive && <span className="ag-drive">{line.drive}</span>}
             {isFree(c) && <b>Free</b>}
+            {saved && <Heart className="ag-saved" aria-label="Saved" />}
           </span>
         </span>
         <ChevronRight className="ag-chevron" aria-hidden="true" />
@@ -59,6 +60,7 @@ export function AgendaView({
   pick,
   onPick,
   onOpen,
+  saved,
 }: {
   /** every dated thing in the next 30 days (lib/picker/agenda.ts) */
   pool: Scored[];
@@ -70,15 +72,17 @@ export function AgendaView({
   pick: AgendaPick;
   onPick: (pick: AgendaPick) => void;
   onOpen: (c: Scored) => void;
+  /** what the two of us saved for later, by id */
+  saved: ReadonlySet<string>;
 }) {
   const week = useMemo(() => agendaFor(pool, today, 7), [pool, today]);
   const month = useMemo(() => agendaFor(pool, today, 30), [pool, today]);
   const whole: Agenda = span === "7" ? week : month;
   // The types on offer are the ones that have something in this stretch; the one picked stays even at zero.
-  const counts = useMemo(() => agendaCounts(whole), [whole]);
-  const every: { id: AgendaPick; label: string }[] = [{ id: "all", label: "All" }, { id: "free", label: "Free" }, ...AGENDA_TYPES.map((t) => ({ id: t.id, label: t.label }))];
+  const counts = useMemo(() => agendaCounts(whole, saved), [whole, saved]);
+  const every: { id: AgendaPick; label: string }[] = [{ id: "all", label: "All" }, { id: "saved", label: "Saved" }, { id: "free", label: "Free" }, ...AGENDA_TYPES.map((t) => ({ id: t.id, label: t.label }))];
   const choices = every.filter((c) => c.id === "all" || c.id === pick || counts[c.id] > 0);
-  const agenda = useMemo(() => narrowAgenda(whole, pick), [whole, pick]);
+  const agenda = useMemo(() => narrowAgenda(whole, pick, saved), [whole, pick, saved]);
   const picked = choices.find((c) => c.id === pick)?.label ?? "All";
 
   // The filter row stays in reach while the list scrolls. Picking a type from deep in
@@ -157,7 +161,7 @@ export function AgendaView({
             <ul className="ag-list">
               {day.items.map((c) => {
                 const t = agendaTime(c);
-                return <Row key={c.id} c={c} lead={t.text} exact={t.exact} line={agendaLine(c)} onOpen={onOpen} />;
+                return <Row key={c.id} c={c} lead={t.text} exact={t.exact} line={agendaLine(c)} saved={saved.has(c.refId)} onOpen={onOpen} />;
               })}
             </ul>
           </section>
@@ -182,6 +186,7 @@ export function AgendaView({
                   c={next}
                   lead={agendaDay(next.date, today)}
                   exact
+                  saved={saved.has(next.refId)}
                   line={{ main: [`${repeatWords(dates)}, ${clock}`, agendaLine(next, false).main].filter(Boolean).join(" · "), drive: agendaLine(next).drive }}
                   onOpen={onOpen}
                 />

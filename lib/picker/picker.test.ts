@@ -37,6 +37,8 @@ import { clockMin, openSpans } from "./hours";
 import { buildIcs, calendarStart } from "./links";
 import { addSlots, pairingsFor, sameVenue } from "./pair";
 import { budgetLimit, defaultFilters, drawSurprise, runPicker, topThree } from "./pick";
+import type { SavedIdea } from "../jar/doc";
+import { savedEnding, savedIsOver, savedViews } from "./saved";
 import { addDays, formatClock, pacific, pacificToDate, weekdayOf } from "./time";
 import type { DateEntry, Env, Filters } from "./types";
 import { forecastUrl, parseForecast, sunFor, windowWeather, type Forecast } from "./weather";
@@ -855,4 +857,60 @@ test("a price is only shown when it is there, and in the fewest honest words", (
     }
   }
   assert.ok(both > 10 && oneSided > 0, `${both} with both prices, ${oneSided} with one`);
+});
+
+// ---- saved for later ---------------------------------------------------------------------
+
+test("a saved idea is leaned toward, and the card says why", () => {
+  const plain = runPicker(catalog, filters(), env()).candidates;
+  const one = plain.find((c) => !c.timely.lastChance)!;
+  const leaned = runPicker(catalog, filters(), env({ saved: [one.refId] })).candidates.find((c) => c.id === one.id)!;
+  assert.ok(Math.abs(leaned.score - one.score - 0.7) < 1e-9, "a lean, not a certainty");
+  assert.equal(leaned.reason, "You saved this one");
+  // A true last day still leads: it is the more useful thing to know.
+  const ending = plain.find((c) => c.timely.lastChance && c.timely.lastChanceLabel);
+  if (ending) {
+    const again = runPicker(catalog, filters(), env({ saved: [ending.refId] })).candidates.find((c) => c.id === ending.id)!;
+    assert.equal(again.reason, ending.timely.lastChanceLabel);
+  }
+});
+
+test("saved for later knows the next day each can be done, and drops what is over", () => {
+  const e = env();
+  const today = pacific(e.now).ymd;
+  const at = "2026-12-10T18:00:00.000Z";
+  const spot = runPicker(catalog, filters(), e).candidates.find((c) => c.type === "spot")!;
+  const pool = agendaPool(catalog, e);
+  const event = pool.find((c) => c.type === "event")!;
+  const saved: SavedIdea[] = [
+    { refId: spot.refId, refType: "spot", kindId: spot.kind.id, title: spot.title, at },
+    { refId: event.refId, refType: "event", kindId: event.kind.id, title: event.title, at, until: event.date },
+    { refId: "event-long-gone", refType: "event", kindId: "live-music", title: "A made-up show that is over", at, until: addDays(today, -1) },
+    { refId: "spot-not-in-the-catalog", refType: "spot", kindId: "live-music", title: "A made-up place", at },
+  ];
+  assert.ok(savedIsOver(saved[2], today) && !savedIsOver(saved[1], today) && !savedIsOver(saved[0], today));
+  const views = savedViews(catalog, e, saved);
+  assert.deepEqual(views.map((v) => v.idea.refId).sort(), [event.refId, spot.refId, "spot-not-in-the-catalog"].sort(), "what is over is left out");
+  const of = (id: string) => views.find((v) => v.idea.refId === id)!;
+  assert.equal(of(event.refId).next!.date, event.date, "an event has its day");
+  assert.ok(of(spot.refId).next!.date >= today);
+  assert.equal(of("spot-not-in-the-catalog").next, null, "nothing is guessed for what the catalog does not have");
+  assert.equal(views.at(-1)!.next, null, "what has no next day goes last");
+
+  // One line on the home screen, only for something that really is about to end.
+  const line = savedEnding(views, today);
+  if (line) {
+    assert.ok(line.next.timely.lastChance && line.next.timely.lastChanceLabel);
+    assert.ok(!/[\u2012-\u2015]/.test(line.next.timely.lastChanceLabel!));
+  }
+  assert.equal(savedEnding(views.filter((v) => !v.next?.timely.lastChance), today), null);
+
+  // What's on can show just these.
+  const month = agendaFor(pool, today, 30);
+  const mine = new Set([event.refId]);
+  assert.equal(agendaCounts(month, mine).saved, 1);
+  const narrowed = narrowAgenda(month, "saved", mine);
+  assert.equal(narrowed.count, 1);
+  assert.ok([...narrowed.days.flatMap((d) => d.items), ...narrowed.repeats.map((r) => r.next)].every((c) => c.refId === event.refId));
+  assert.equal(agendaCounts(month).saved, 0);
 });

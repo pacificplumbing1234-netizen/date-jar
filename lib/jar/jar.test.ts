@@ -4,8 +4,9 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 import type { DateEntry } from "../picker/types";
-import { applyOp, asksFirst, cleanEntry, emptyDoc, isPlan, type JarDoc, type JarOp, type JarView } from "./doc";
-import { buildFeed } from "./feed";
+import { applyOp, asksFirst, cleanEntry, cleanRitual, cleanSaved, emptyDoc, isPlan, normalize, NOTE_LENGTH, type JarDoc, type JarOp, type JarView, type SavedIdea } from "./doc";
+import { buildFeed, buildRitualIcs } from "./feed";
+import { newsFrom } from "./useJar";
 import { CODE_LENGTH, handle, normalCode } from "./server";
 import { memoryStore } from "./store";
 
@@ -228,4 +229,105 @@ test("two phones writing at the same moment both land", async () => {
   assert.equal(rb.status, 200);
   const jar = await store.get(a.jarId);
   assert.deepEqual(jar!.doc.dates.map((d) => d.id).sort(), ["one", "two"]);
+});
+
+// ---- saved for later, jar night, one line about a date ------------------------------
+
+const idea = (over: Partial<SavedIdea> = {}): SavedIdea => ({ refId: "spot-a", refType: "spot", kindId: "live-music", title: "A made-up music room", at: "2026-12-11T20:00:00.000Z", ...over });
+
+test("saved for later: kept once, and off the list when picked or nevered", () => {
+  let doc = docWith(["ash", "bo"]);
+  doc = applyOp(doc, "ash", { id: opId(), t: "save.add", idea: idea() });
+  doc = applyOp(doc, "bo", { id: opId(), t: "save.add", idea: idea() });
+  assert.equal(doc.saved.length, 1, "the same idea is not saved twice");
+  assert.equal(doc.saved[0].by, "ash", "who saved it is decided here, not by the phone");
+
+  // What a phone sends is checked: no title, no place on the list. A last day must be a day.
+  assert.equal(cleanSaved({ ...idea(), title: "" }), null);
+  assert.equal(cleanSaved({ ...idea(), refType: "nonsense" }), null);
+  assert.equal(cleanSaved({ ...idea(), until: "next week" })!.until, undefined);
+  assert.equal(cleanSaved({ ...idea(), until: "2026-12-20" })!.until, "2026-12-20");
+
+  // Picking it is what saving was for: it comes off the list.
+  const picked = applyOp(doc, "bo", put(entry({ refId: "spot-a" })));
+  assert.equal(picked.saved.length, 0);
+  // So does "never show this again", for the place or for its whole kind.
+  assert.equal(applyOp(doc, "bo", { id: opId(), t: "never.add", key: "spot-a" }).saved.length, 0);
+  assert.equal(applyOp(doc, "bo", { id: opId(), t: "never.add", key: "kind:live-music" }).saved.length, 0);
+  assert.equal(applyOp(doc, "bo", { id: opId(), t: "never.add", key: "spot-other" }).saved.length, 1);
+  assert.equal(applyOp(doc, "bo", { id: opId(), t: "save.remove", refId: "spot-a" }).saved.length, 0);
+});
+
+test("jar night: one evening a week, in the shared calendar with one alert", () => {
+  let doc = docWith(["ash", "bo"]);
+  doc = applyOp(doc, "ash", { id: opId(), t: "ritual", ritual: { day: 4, minute: 20 * 60 } });
+  assert.deepEqual(doc.ritual, { day: 4, minute: 1200 });
+  // Nonsense leaves what was there.
+  doc = applyOp(doc, "bo", { id: opId(), t: "ritual", ritual: { day: 9, minute: -5 } as never });
+  assert.deepEqual(doc.ritual, { day: 4, minute: 1200 });
+  assert.equal(cleanRitual({ day: 2.5, minute: 60 }), null);
+
+  // Friday Dec 11, 2026: a Thursday jar night starts the next Thursday, and a Friday one starts today.
+  const friday = new Date("2026-12-11T20:00:00Z");
+  const ics = buildFeed([], friday, doc.ritual);
+  assert.ok(ics.includes("DTSTART;TZID=America/Los_Angeles:20261217T200000"));
+  assert.ok(ics.includes("RRULE:FREQ=WEEKLY") && ics.includes("BEGIN:VTIMEZONE"));
+  assert.equal(ics.match(/BEGIN:VALARM/g)?.length, 1, "one alert, never more");
+  assert.ok(buildFeed([], friday, { day: 5, minute: 18 * 60 + 30 }).includes("DTSTART;TZID=America/Los_Angeles:20261211T183000"));
+  assert.ok(buildRitualIcs({ day: 4, minute: 1200 }, friday).includes("SUMMARY:Jar night"));
+
+  // Turned off, it is gone from the calendar.
+  doc = applyOp(doc, "bo", { id: opId(), t: "ritual", ritual: null });
+  assert.equal(doc.ritual, null);
+  assert.ok(!buildFeed([], friday, doc.ritual).includes("RRULE"));
+
+  // The other phone is told, because a ritual only works when both know it exists.
+  const before = { dates: [], nevers: [], saved: [], ritual: null };
+  assert.deepEqual(newsFrom(before, { ...before, ritual: { day: 4, minute: 1200 } }, "ash", "bo", "2026-12-11"), [{ title: "Bo set jar night", description: "Thursdays at 8pm" }]);
+  assert.deepEqual(newsFrom(before, { ...before, saved: [idea()] }, "ash", "bo", "2026-12-11"), [], "a save is not news");
+});
+
+test("one line about a date: short, optional, and only about a real plan", () => {
+  const plan = entry({ id: "plan", date: "2026-12-05" });
+  let doc = applyOp(docWith(["ash", "bo"]), "ash", put(plan));
+  doc = applyOp(doc, "bo", { id: opId(), t: "date.note", dateId: "plan", note: "  the corner table,\nand the rain  " });
+  assert.equal(doc.dates[0].note, "the corner table, and the rain");
+  doc = applyOp(doc, "ash", { id: opId(), t: "date.note", dateId: "plan", note: "x".repeat(400) });
+  assert.equal(doc.dates[0].note!.length, NOTE_LENGTH);
+  doc = applyOp(doc, "ash", { id: opId(), t: "date.note", dateId: "plan", note: "   " });
+  assert.ok(!("note" in doc.dates[0]), "an empty line takes it away");
+
+  // Something still only asked is not a date yet.
+  let asking = applyOp(docWith(["ash", "bo"], "both"), "ash", put(entry({ id: "ask" })));
+  asking = applyOp(asking, "ash", { id: opId(), t: "date.note", dateId: "ask", note: "too soon" });
+  assert.equal(asking.dates[0].note, undefined);
+});
+
+test("a jar from before the saved list still loads, and two phones share what each had saved", async () => {
+  const old = { ...emptyDoc() } as Partial<JarDoc>;
+  delete old.saved;
+  delete old.ritual;
+  assert.deepEqual(normalize(old as JarDoc).saved, []);
+  assert.equal(normalize(old as JarDoc).ritual, null);
+
+  const store = memoryStore();
+  const made = await call(store, { action: "create", name: "Ash", saved: [idea()], ritual: { day: 4, minute: 1200 } });
+  const a = { jarId: made.body.jarId as string, key: made.body.key as string };
+  assert.deepEqual((made.body.view as JarView).ritual, { day: 4, minute: 1200 });
+  const code = (await call(store, { action: "invite", ...a })).body.code;
+  const joined = await call(store, { action: "join", code, name: "Bo", saved: [idea(), idea({ refId: "spot-b", title: "Another made-up place" })] });
+  const view = joined.body.view as JarView;
+  assert.deepEqual(view.saved.map((x) => x.refId), ["spot-a", "spot-b"]);
+  assert.deepEqual(view.ritual, { day: 4, minute: 1200 }, "the jar's night stands when a second phone joins");
+
+  // A stored jar that predates the fields is read without a hitch.
+  const stored = await store.get(a.jarId);
+  const bare = { ...stored!.doc } as Partial<JarDoc>;
+  delete bare.saved;
+  delete bare.ritual;
+  assert.ok(await store.save(a.jarId, stored!.version, bare as JarDoc));
+  const b = { jarId: a.jarId, key: joined.body.key as string };
+  const after = await call(store, { action: "ops", ...b, ops: [{ id: "s1", t: "save.add", idea: idea({ refId: "spot-c" }) }] });
+  assert.equal(after.status, 200);
+  assert.deepEqual((after.body.view as JarView).saved.map((x) => x.refId), ["spot-c"]);
 });

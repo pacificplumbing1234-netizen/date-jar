@@ -10,6 +10,32 @@ import type { DateEntry, Rating } from "../picker/types";
 
 export type DecideMode = "either" | "both";
 
+/** An idea saved for later. Saved by what it is (a place, an event, a kind of home date), not by day. */
+export interface SavedIdea {
+  refId: string;
+  refType: DateEntry["refType"];
+  kindId: string;
+  title: string;
+  /** who saved it, on linked phones */
+  by?: string;
+  /** a dated event's last listed day (YYYY-MM-DD): once it has passed, the idea drops off the list */
+  until?: string;
+  /** when, ISO */
+  at: string;
+}
+
+/**
+ * Jar night: the one evening a week the two of you pick the next date. A named
+ * day and time, because that is what turns an intention into a plan. It is the
+ * picking that is scheduled, never the date itself.
+ */
+export interface Ritual {
+  /** 0 Sunday to 6 Saturday */
+  day: number;
+  /** minutes after midnight, Pacific */
+  minute: number;
+}
+
 export interface JarMember {
   id: string;
   /** SHA-256 of the phone's own key. The key itself is never stored. */
@@ -24,6 +50,8 @@ export interface JarDoc {
   decide: DecideMode;
   dates: DateEntry[];
   nevers: string[];
+  saved: SavedIdea[];
+  ritual: Ritual | null;
   /** entries removed lately, so an Undo can put one back exactly as it was */
   removed: DateEntry[];
   /** ids of operations already applied, so a retry after a dropped connection changes nothing */
@@ -36,6 +64,10 @@ export type JarOp = { id: string } & (
   | { t: "date.remove"; dateId: string }
   | { t: "date.restore"; dateId: string }
   | { t: "date.rate"; dateId: string; rating: Rating | null }
+  | { t: "date.note"; dateId: string; note: string }
+  | { t: "save.add"; idea: SavedIdea }
+  | { t: "save.remove"; refId: string }
+  | { t: "ritual"; ritual: Ritual | null }
   | { t: "never.add"; key: string }
   | { t: "never.remove"; key: string }
   | { t: "decide"; mode: DecideMode }
@@ -50,6 +82,8 @@ export interface JarView {
   decide: DecideMode;
   dates: DateEntry[];
   nevers: string[];
+  saved: SavedIdea[];
+  ritual: Ritual | null;
   /** the shared calendar's address token */
   feed: string;
 }
@@ -57,13 +91,21 @@ export interface JarView {
 export const MAX_MEMBERS = 2;
 const MAX_DATES = 400;
 const MAX_NEVERS = 400;
+/** Kept short on purpose: a list too long to get through is a list nobody starts on. */
+const MAX_SAVED = 60;
+export const NOTE_LENGTH = 140;
 const KEEP_REMOVED = 20;
 const KEEP_SEEN = 80;
 const RATINGS: Rating[] = ["again", "good", "nope"];
 const REF_TYPES: DateEntry["refType"][] = ["spot", "event", "recurring", "annual", "template"];
 
 export function emptyDoc(): JarDoc {
-  return { members: [], decide: "either", dates: [], nevers: [], removed: [], seen: [] };
+  return { members: [], decide: "either", dates: [], nevers: [], saved: [], ritual: null, removed: [], seen: [] };
+}
+
+/** A jar saved before the saved list and jar night existed has neither: give it empty ones. */
+export function normalize(doc: JarDoc): JarDoc {
+  return { ...doc, saved: Array.isArray(doc.saved) ? doc.saved : [], ritual: doc.ritual ?? null };
 }
 
 // ---- what comes in from a phone is checked before it is kept ------------------
@@ -78,6 +120,33 @@ export function cleanName(v: unknown): string {
 
 export function cleanNever(v: unknown): string | null {
   return str(v, 120);
+}
+
+/** One line, as typed: trimmed, on one line, not longer than a short text. */
+export function cleanNote(v: unknown): string {
+  return typeof v === "string" ? v.replace(/\s+/g, " ").trim().slice(0, NOTE_LENGTH) : "";
+}
+
+export function cleanRitual(v: unknown): Ritual | null {
+  if (!v || typeof v !== "object") return null;
+  const r = v as Record<string, unknown>;
+  const day = r.day;
+  const minute = r.minute;
+  if (typeof day !== "number" || !Number.isInteger(day) || day < 0 || day > 6) return null;
+  if (typeof minute !== "number" || !Number.isInteger(minute) || minute < 0 || minute >= 1440) return null;
+  return { day, minute };
+}
+
+export function cleanSaved(raw: unknown): SavedIdea | null {
+  if (!raw || typeof raw !== "object") return null;
+  const r = raw as Record<string, unknown>;
+  const refId = str(r.refId, 160);
+  const kindId = str(r.kindId, 80);
+  const title = str(r.title, 240);
+  if (!refId || !kindId || !title || !REF_TYPES.includes(r.refType as DateEntry["refType"])) return null;
+  const idea: SavedIdea = { refId, refType: r.refType as DateEntry["refType"], kindId, title, at: str(r.at, 40) ?? new Date(0).toISOString() };
+  if (typeof r.until === "string" && /^\d{4}-\d{2}-\d{2}$/.test(r.until)) idea.until = r.until;
+  return idea;
 }
 
 /** A date as a phone sent it, kept only if every field is the shape it should be. Never trusts `by` or `ask`. */
@@ -112,6 +181,7 @@ export function cleanEntry(raw: unknown): DateEntry | null {
   if (typeof r.evening === "boolean") entry.evening = r.evening;
   if (typeof r.minutes === "number" && r.minutes >= 15 && r.minutes <= 1440) entry.minutes = Math.round(r.minutes);
   if (RATINGS.includes(r.rating as Rating)) entry.rating = r.rating as Rating;
+  if (cleanNote(r.note)) entry.note = cleanNote(r.note);
   if (t && thenTitle) {
     entry.then = {
       title: thenTitle,
@@ -127,7 +197,7 @@ export function cleanEntry(raw: unknown): DateEntry | null {
 // ---- joining ---------------------------------------------------------------------
 
 /** What a phone already had before it was linked, folded into the jar so nothing is lost. */
-export function mergeSeed(doc: JarDoc, memberId: string, dates: unknown, nevers: unknown): JarDoc {
+export function mergeSeed(doc: JarDoc, memberId: string, dates: unknown, nevers: unknown, saved: unknown = []): JarDoc {
   const have = new Set(doc.dates.map((d) => d.id));
   const added: DateEntry[] = [];
   for (const raw of Array.isArray(dates) ? dates.slice(0, MAX_DATES) : []) {
@@ -138,10 +208,19 @@ export function mergeSeed(doc: JarDoc, memberId: string, dates: unknown, nevers:
     added.push({ ...e, by: memberId });
   }
   const more = (Array.isArray(nevers) ? nevers : []).map(cleanNever).filter((k): k is string => k !== null);
+  const kept = new Set(doc.saved.map((x) => x.refId));
+  const ideas: SavedIdea[] = [];
+  for (const raw of Array.isArray(saved) ? saved.slice(0, MAX_SAVED) : []) {
+    const idea = cleanSaved(raw);
+    if (!idea || kept.has(idea.refId)) continue;
+    kept.add(idea.refId);
+    ideas.push({ ...idea, by: memberId });
+  }
   return {
     ...doc,
     dates: [...doc.dates, ...added].slice(-MAX_DATES),
     nevers: [...new Set([...doc.nevers, ...more])].slice(-MAX_NEVERS),
+    saved: [...doc.saved, ...ideas].slice(-MAX_SAVED),
   };
 }
 
@@ -193,7 +272,8 @@ function change(doc: JarDoc, me: string, op: JarOp): JarDoc {
       if (asksFirst(doc)) entry.ask = "waiting";
       // One plan per idea per day: asking or locking the same thing again replaces it.
       const kept = doc.dates.filter((d) => !(d.refId === e.refId && d.date === e.date && d.status !== "done"));
-      return { ...doc, dates: [...kept, entry].slice(-MAX_DATES) };
+      // Saved for later has done its job once the idea is picked: it comes off the list.
+      return { ...doc, dates: [...kept, entry].slice(-MAX_DATES), saved: doc.saved.filter((x) => x.refId !== e.refId) };
     }
     case "date.answer":
       // Only the one who was asked can answer, and only while it waits.
@@ -222,10 +302,31 @@ function change(doc: JarDoc, me: string, op: JarOp): JarDoc {
         else delete rated.rating;
         return rated;
       });
+    case "date.note":
+      // A line about a date that happened (or is about to): never about something still only asked.
+      return withDate(op.dateId, (d) => {
+        if (d.ask) return d;
+        const note = cleanNote(op.note);
+        const next: DateEntry = { ...d };
+        if (note) next.note = note;
+        else delete next.note;
+        return next;
+      });
+    case "save.add": {
+      const idea = cleanSaved(op.idea);
+      if (!idea || doc.saved.some((x) => x.refId === idea.refId)) return doc;
+      // On a phone that is not linked there is nobody to name.
+      return { ...doc, saved: [...doc.saved, me ? { ...idea, by: me } : idea].slice(-MAX_SAVED) };
+    }
+    case "save.remove":
+      return { ...doc, saved: doc.saved.filter((x) => x.refId !== op.refId) };
+    case "ritual":
+      return { ...doc, ritual: op.ritual === null ? null : (cleanRitual(op.ritual) ?? doc.ritual) };
     case "never.add": {
       const key = cleanNever(op.key);
       if (!key || doc.nevers.includes(key)) return doc;
-      return { ...doc, nevers: [...doc.nevers, key].slice(-MAX_NEVERS) };
+      // Never beats saved: the idea leaves the saved list too.
+      return { ...doc, nevers: [...doc.nevers, key].slice(-MAX_NEVERS), saved: doc.saved.filter((x) => x.refId !== key && `kind:${x.kindId}` !== key) };
     }
     case "never.remove":
       return { ...doc, nevers: doc.nevers.filter((k) => k !== op.key) };
@@ -258,6 +359,8 @@ export function viewFor(doc: JarDoc, me: string, version: number, feed: string):
     decide: doc.decide,
     dates: doc.dates,
     nevers: doc.nevers,
+    saved: doc.saved,
+    ritual: doc.ritual,
     feed,
   };
 }

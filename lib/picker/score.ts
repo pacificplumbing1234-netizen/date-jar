@@ -41,8 +41,12 @@ function openedLabel(days: number): string {
 
 const FRESH_OPENING_DAYS = 120;
 
-export function scoreCandidate(c: Candidate, stats: HistoryStats, wx: WindowWx | null, foodLove: string[] = []): Scored {
+export function scoreCandidate(c: Candidate, stats: HistoryStats, wx: WindowWx | null, foodLove: string[] = [], saved: ReadonlySet<string> | null = null): Scored {
   let score = 1;
+
+  // saved for later: the two of you already said you want this one. A lean, not a promise.
+  const wanted = saved !== null && saved.has(c.refId);
+  if (wanted) score += 0.7;
 
   // taste: food the two of us said we love (Settings)
   const loved = c.cuisineFamily !== null && foodLove.includes(c.cuisineFamily);
@@ -85,6 +89,7 @@ export function scoreCandidate(c: Candidate, stats: HistoryStats, wx: WindowWx |
   // shows no reason line (the kind's blurb can be wrong for a given place).
   let reason: string | null;
   if (c.timely.lastChance && c.timely.lastChanceLabel) reason = c.timely.lastChanceLabel;
+  else if (wanted) reason = "You saved this one";
   else if (c.fresh.justAdded) reason = "Just added";
   else if (freshOpening) reason = openedLabel(opened);
   else if (loved) reason = "Food you said you love";

@@ -42,13 +42,14 @@ const byStart = (a: Scored, b: Scored) => a.date.localeCompare(b.date) || startO
 export function agendaPool(catalog: Catalog, env: Env, span = AGENDA_DAYS): Scored[] {
   const today = pacific(env.now).ymd;
   const stats = historyStats(env.history, today);
+  const saved = new Set(env.saved ?? []);
   // Places and home dates have no date of their own, so they are not built at all.
   const dated: Catalog = { ...catalog, spots: [] };
   const pool = buildCandidates(dated, wholeDays(env, span), env)
     .filter((c) => c.type === "event" || c.type === "annual" || c.type === "recurring")
     .map((c) => {
       const wx = windowWeather(env.forecast, c.date, c.suggestedStart, c.suggestedStart + Math.min(c.minutes, 180));
-      return scoreCandidate(c, stats, wx, env.settings.foodLove);
+      return scoreCandidate(c, stats, wx, env.settings.foodLove, saved);
     })
     .sort(byStart);
   // Two showings on one day (a matinee and an evening) share an id in the picker, which only ever
@@ -110,8 +111,10 @@ export const AGENDA_TYPES = [
 ] as const;
 
 export type AgendaTypeId = (typeof AGENDA_TYPES)[number]["id"];
-/** What the list is narrowed to: everything, only what is free for certain, or one type. */
-export type AgendaPick = "all" | "free" | AgendaTypeId;
+/** What the list is narrowed to: everything, only what is free for certain, what the two of you saved, or one type. */
+export type AgendaPick = "all" | "free" | "saved" | AgendaTypeId;
+
+const NONE: ReadonlySet<string> = new Set();
 
 const TYPE_OF_KIND = new Map<string, AgendaTypeId>(AGENDA_TYPES.flatMap((t) => t.kinds.map((k) => [k, t.id] as [string, AgendaTypeId])));
 /** A kind added later without a type still lands somewhere sensible, by its group. */
@@ -129,24 +132,26 @@ export function agendaTypeOf(kind: { id: string; group: Scored["kind"]["group"] 
   return TYPE_OF_KIND.get(kind.id) ?? TYPE_OF_GROUP[kind.group];
 }
 
-const matches = (c: Scored, pick: AgendaPick) => pick === "all" || (pick === "free" ? isFree(c) : agendaTypeOf(c.kind) === pick);
+const matches = (c: Scored, pick: AgendaPick, saved: ReadonlySet<string>) =>
+  pick === "all" || (pick === "free" ? isFree(c) : pick === "saved" ? saved.has(c.refId) : agendaTypeOf(c.kind) === pick);
 
 /** The same list, narrowed. Days left with nothing are dropped. */
-export function narrowAgenda(agenda: Agenda, pick: AgendaPick): Agenda {
+export function narrowAgenda(agenda: Agenda, pick: AgendaPick, saved: ReadonlySet<string> = NONE): Agenda {
   if (pick === "all") return agenda;
-  const days = agenda.days.map((d) => ({ ymd: d.ymd, items: d.items.filter((c) => matches(c, pick)) })).filter((d) => d.items.length > 0);
-  const repeats = agenda.repeats.filter((r) => matches(r.next, pick));
+  const days = agenda.days.map((d) => ({ ymd: d.ymd, items: d.items.filter((c) => matches(c, pick, saved)) })).filter((d) => d.items.length > 0);
+  const repeats = agenda.repeats.filter((r) => matches(r.next, pick, saved));
   return { days, repeats, count: new Set([...days.flatMap((d) => d.items), ...repeats.map((r) => r.next)].map((c) => c.refId)).size };
 }
 
 /** How many different things each choice would show, so an empty one is never offered. */
-export function agendaCounts(agenda: Agenda): Record<AgendaPick, number> {
+export function agendaCounts(agenda: Agenda, saved: ReadonlySet<string> = NONE): Record<AgendaPick, number> {
   const seen = new Map<string, Scored>();
   for (const c of [...agenda.days.flatMap((d) => d.items), ...agenda.repeats.map((r) => r.next)]) if (!seen.has(c.refId)) seen.set(c.refId, c);
-  const counts = Object.fromEntries([["all", seen.size], ["free", 0], ...AGENDA_TYPES.map((t) => [t.id, 0])]) as Record<AgendaPick, number>;
+  const counts = Object.fromEntries([["all", seen.size], ["free", 0], ["saved", 0], ...AGENDA_TYPES.map((t) => [t.id, 0])]) as Record<AgendaPick, number>;
   for (const c of seen.values()) {
     counts[agendaTypeOf(c.kind)]++;
     if (isFree(c)) counts.free++;
+    if (saved.has(c.refId)) counts.saved++;
   }
   return counts;
 }

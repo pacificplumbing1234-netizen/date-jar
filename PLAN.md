@@ -492,3 +492,7 @@ Defaults in bold. Ask only if Blake is around; otherwise use the default and not
 - Supabase Data API grants change: https://supabase.com/changelog/45329-breaking-change-tables-not-exposed-to-data-and-graphql-api-automatically
 - Supabase free plan pausing: https://supabase.com/docs/guides/platform/free-plan-pausing
 - Vercel commit author and deploy blocking: https://vercel.com/kb/guide/why-aren-t-commits-triggering-deployments-on-vercel
+
+## Coming back (built 2026-12-11)
+
+Four small things from the audit of sold apps: jar night (one evening a week to pick, in the shared calendar), a shared saved list the jar leans toward, a soft "your turn to pick" with a text that carries the plan, and one optional line about a date the morning after. The rules for each are in CLAUDE.md under "Coming back".

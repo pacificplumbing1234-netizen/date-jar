@@ -6,12 +6,15 @@
 import { DISTANCE_BANDS, type DistanceBand } from "./picker/geo";
 import { CUISINE_FAMILIES } from "./schema";
 import { isYmd } from "./picker/time";
+import type { Ritual, SavedIdea } from "./jar/doc";
 import type { DateEntry, Rating, Settings } from "./picker/types";
 
 const KEYS = {
   settings: "datejar:settings",
   dates: "datejar:dates",
   nevers: "datejar:nevers",
+  saved: "datejar:saved",
+  ritual: "datejar:ritual",
 } as const;
 
 function read(key: string): unknown {
@@ -119,6 +122,32 @@ export function loadNevers(): string[] {
 
 export function saveNevers(nevers: string[]): void {
   write(KEYS.nevers, nevers);
+}
+
+export function loadSaved(): SavedIdea[] {
+  const raw = read(KEYS.saved);
+  return Array.isArray(raw) ? raw.filter((x): x is SavedIdea => Boolean(x) && typeof x.refId === "string" && typeof x.title === "string" && typeof x.kindId === "string") : [];
+}
+
+export function saveSaved(saved: SavedIdea[]): void {
+  write(KEYS.saved, saved);
+}
+
+export function loadRitual(): Ritual | null {
+  const r = read(KEYS.ritual) as Ritual | null;
+  return r && Number.isInteger(r.day) && r.day >= 0 && r.day <= 6 && Number.isInteger(r.minute) && r.minute >= 0 && r.minute < 1440 ? { day: r.day, minute: r.minute } : null;
+}
+
+export function saveRitual(ritual: Ritual | null): void {
+  write(KEYS.ritual, ritual);
+}
+
+/** True the first time it is asked about a thing on this phone, false ever after. For a hint that should be said once. */
+export function firstTime(what: string): boolean {
+  const key = `datejar:once:${what}`;
+  if (read(key)) return false;
+  write(key, true);
+  return true;
 }
 
 export const RATING_LABELS: Record<Rating, string> = {

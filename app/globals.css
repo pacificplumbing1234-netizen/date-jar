@@ -2781,3 +2781,206 @@ button:disabled {
     transform: none;
   }
 }
+
+/* ---- Saved for later, jar night, whose turn, one line about a date --------
+   Four small things that make the jar a habit. Each is quiet on purpose: a
+   heart, a label, a line. Nothing here counts, scores or hurries. */
+
+/* The card's two small tools, top right: the heart, then Map. */
+.card-tools {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin: 0 -0.25rem 0 auto;
+}
+
+.card-tools .card-map {
+  margin: 0;
+}
+
+.card-save {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 2rem;
+  height: 2rem;
+  border-radius: 999px;
+  border: 1px solid rgb(248 237 230 / 0.16);
+  background: rgb(248 237 230 / 0.06);
+  color: var(--color-paper-dim);
+  transition:
+    transform 140ms var(--ease-out),
+    color 160ms ease,
+    border-color 160ms ease,
+    background-color 160ms ease;
+}
+
+/* A finger-sized target around a small mark. */
+.card-save::after {
+  content: "";
+  position: absolute;
+  inset: -0.375rem;
+}
+
+.card-save svg {
+  width: 1rem;
+  height: 1rem;
+  fill: transparent;
+  transition: fill 160ms ease;
+}
+
+.card-save:active {
+  transform: scale(0.92);
+}
+
+.card-save[aria-pressed="true"],
+.link-save[aria-pressed="true"] {
+  color: var(--color-rose);
+  border-color: rgb(255 125 140 / 0.38);
+  background: rgb(255 125 140 / 0.1);
+}
+
+.card-save[aria-pressed="true"] svg,
+.link-save[aria-pressed="true"] svg {
+  fill: currentColor;
+}
+
+/* The details sheet: Save joins Map, Listing and Calendar. */
+.link-row[data-four="true"] {
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.4rem;
+}
+
+.link-save svg {
+  fill: transparent;
+  transition: fill 160ms ease;
+}
+
+/* What's on: a saved row carries a small heart at the end of its line. */
+.ag-saved {
+  flex: none;
+  width: 0.8125rem;
+  height: 0.8125rem;
+  margin-left: 0.1rem;
+  color: var(--color-rose);
+  fill: currentColor;
+}
+
+/* Above the question: jar night, and whose turn it is to pick. */
+.hero .hero-label {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  max-width: none;
+  margin: 0 0 0.875rem;
+  font-size: 0.75rem;
+  font-weight: 650;
+  line-height: 1.2;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-paper-faint);
+}
+
+.hero .hero-label[data-night] {
+  color: var(--color-rose);
+}
+
+.hero .hero-label svg {
+  width: 0.9375rem;
+  height: 0.9375rem;
+  flex: none;
+}
+
+/* The saved thing about to end, under the buttons. Two lines at most. */
+button.quiet-line {
+  padding-inline: 0.5rem;
+  line-height: 1.35;
+  text-wrap: balance;
+}
+
+button.quiet-line svg {
+  display: inline;
+  margin-right: 0.4rem;
+  vertical-align: -0.12em;
+  color: var(--color-rose);
+  fill: currentColor;
+}
+
+/* A section's first row needs no rule above it: the heading is the divider. */
+.section-title + .date-item {
+  border-top: 0;
+}
+
+/* Our dates: a true last day on a saved idea, and the line kept about a past date. */
+/* No single word left alone on a second line ("... · Bo saved / it"). */
+.date-item p {
+  text-wrap: pretty;
+}
+
+.date-item p.date-last {
+  color: var(--color-rose);
+}
+
+.date-item p.date-note {
+  margin-top: 0.5rem;
+  padding-left: 0.75rem;
+  border-left: 2px solid rgb(255 125 140 / 0.45);
+  font-family: var(--font-serif);
+  font-size: 1rem;
+  line-height: 1.4;
+  color: var(--color-paper);
+}
+
+.date-more {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 1.25rem;
+}
+
+.date-more .text-btn {
+  padding-left: 0;
+  padding-right: 0;
+}
+
+/* One line to remember it by. */
+.note-form {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 0.75rem;
+}
+
+.note-form .input {
+  flex: 1;
+  min-width: 0;
+  min-height: 2.75rem;
+}
+
+.note-form .btn {
+  flex: none;
+}
+
+/* The rating card once Again or Good is tapped: the thanks, and the optional line, in place of the choices. */
+.rate-card[data-state="note"] > :not(.rate-ack) {
+  opacity: 1;
+  transition: opacity 220ms ease 60ms;
+
+  @starting-style {
+    opacity: 0;
+  }
+}
+
+.rate-card[data-state="note"] > p {
+  color: var(--color-paper);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .card-save:hover {
+    background: rgb(248 237 230 / 0.12);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .card-save:active {
+    transform: none;
+  }
+}

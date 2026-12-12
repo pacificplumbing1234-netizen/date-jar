@@ -4,8 +4,8 @@ import { Check, ChevronLeft, Heart, Hourglass, Info, Lock, Map as MapIcon, Send,
 import { type CSSProperties, type PointerEvent, useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { toast } from "sonner";
 import { isEvening, listReasons, planTitle } from "@/lib/format";
-import { isPlan } from "@/lib/jar/doc";
-import { useJar } from "@/lib/jar/useJar";
+import { isPlan, type Ritual, type SavedIdea } from "@/lib/jar/doc";
+import { ritualText, useJar, type JarState } from "@/lib/jar/useJar";
 import { APP_NAME } from "@/lib/site";
 import { CUISINE_FAMILIES, type Catalog, type CuisineFamily } from "@/lib/schema";
 import { currentPosition } from "@/lib/geocode-home";
@@ -15,10 +15,11 @@ import { PLACEHOLDER_START, roundForWeather, type Point } from "@/lib/picker/geo
 import { mapsRouteUrl, mapsUrl } from "@/lib/picker/links";
 import { addSlots, type AddSlot, type Pairing } from "@/lib/picker/pair";
 import { defaultFilters, drawSurprise, runPicker, topThree } from "@/lib/picker/pick";
-import { dayLabel, formatClock, monthDay, pacific, weekdayName } from "@/lib/picker/time";
+import { savedEnding, savedIsOver, savedViews } from "@/lib/picker/saved";
+import { dayLabel, formatClock, isoToPacific, monthDay, pacific, weekdayName } from "@/lib/picker/time";
 import type { DateEntry, Env, Filters, PickResult, Rating, Scored, Settings, StackChoice } from "@/lib/picker/types";
 import { fetchForecast, sunFor, windowWeather, type Forecast } from "@/lib/picker/weather";
-import { loadDates, loadNevers, loadSettings, RATING_LABELS, saveDates, saveNevers, saveSettings } from "@/lib/storage";
+import { firstTime, loadDates, loadNevers, loadRitual, loadSaved, loadSettings, RATING_LABELS, saveDates, saveNevers, saveRitual, saveSaved, saveSettings } from "@/lib/storage";
 import { ActionBar } from "./ActionBar";
 import { StopSheet, type Adding } from "./SecondStop";
 import { AgendaView, type AgendaSpan } from "./AgendaView";
@@ -28,6 +29,7 @@ import { JarMark } from "./JarMark";
 import { DetailSheet } from "./DetailSheet";
 import { groupVars } from "./KindChip";
 import { FilterSheet } from "./FilterSheet";
+import { NoteForm } from "./NoteForm";
 import { BigCard, MiniCard } from "./ResultCard";
 import { SettingsSheet } from "./SettingsSheet";
 import { TabBar, type Tab } from "./TabBar";
@@ -70,6 +72,10 @@ function prefersReducedMotion(): boolean {
 
 /** How long "Noted." stays on the rating card before it fades. */
 const RATED_HOLD_MS = 1600;
+/** How long the one-line note waits to be touched before the card bows out. Long enough to read and decide. */
+const NOTE_WAIT_MS = 12_000;
+/** And once the field has been left empty. */
+const NOTE_LEFT_MS = 2500;
 /** Again lifts the kind and Not for us sinks it (lib/picker/score.ts); Good changes nothing. */
 const RATED_WORDS: Record<Rating, string> = {
   again: "Noted. More like that.",
@@ -103,6 +109,9 @@ export function Picker({ catalog, linking }: { catalog: Catalog; linking: boolea
   const [settings, setSettingsState] = useState<Settings>(() => loadSettings(pacific(new Date()).ymd));
   const [dates, setDatesState] = useState<DateEntry[]>(() => loadDates());
   const [nevers, setNeversState] = useState<string[]>(() => loadNevers());
+  // Saved for later, and jar night: shared with the other phone when linked, like dates and the never list.
+  const [saved, setSavedState] = useState<SavedIdea[]>(() => loadSaved());
+  const [ritual, setRitualState] = useState<Ritual | null>(() => loadRitual());
   const [filters, setFilters] = useState<Filters>(() => defaultFilters(loadSettings(pacific(new Date()).ymd)));
   const [here, setHere] = useState<Point | null>(null);
   const [weather, setWeather] = useState<{ key: string; forecast: Forecast | null; failed: boolean } | null>(null);
@@ -132,25 +141,31 @@ export function Picker({ catalog, linking }: { catalog: Catalog; linking: boolea
   const [announce, setAnnounce] = useState("");
   // The home rating card, after a tap: a short "Noted." in place, then it fades
   // and keeps its space until the home screen is next shown, so nothing jumps.
-  const [rated, setRated] = useState<{ id: string; title: string; rating: Rating; gone: boolean } | null>(null);
+  // After Again or Good the card offers one line to remember the date by ("note"), and says "Kept." when one is written.
+  const [rated, setRated] = useState<{ id: string; title: string; rating: Rating; gone: boolean; step: "ack" | "note" | "kept" } | null>(null);
   const rateTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
 
   const setSettings = useCallback((next: Settings) => {
     setSettingsState(next);
     saveSettings(next);
   }, []);
-  // Dates and the never list change only through the jar (lib/jar/useJar.ts): it applies a change here at
-  // once and, when this phone is linked, sends it on. Either way the result lands here and is kept on the phone.
-  const showState = useCallback((nextDates: DateEntry[], nextNevers: string[]) => {
-    setDatesState(nextDates);
-    saveDates(nextDates);
-    setNeversState(nextNevers);
-    saveNevers(nextNevers);
+  // What the two of us share (dates, the never list, the saved list, jar night) changes only through the jar
+  // (lib/jar/useJar.ts): it applies a change here at once and, when this phone is linked, sends it on. Either
+  // way the result lands here and is kept on the phone.
+  const showState = useCallback((next: JarState) => {
+    setDatesState(next.dates);
+    saveDates(next.dates);
+    setNeversState(next.nevers);
+    saveNevers(next.nevers);
+    setSavedState(next.saved);
+    saveSaved(next.saved);
+    setRitualState(next.ritual);
+    saveRitual(next.ritual);
   }, []);
+  const jarState = useMemo<JarState>(() => ({ dates, nevers, saved, ritual }), [dates, nevers, saved, ritual]);
   const jar = useJar({
     available: linking,
-    dates,
-    nevers,
+    state: jarState,
     name: settings.names[0],
     partnerFallback: settings.names[1].trim() || "your partner",
     today,
@@ -160,6 +175,8 @@ export function Picker({ catalog, linking }: { catalog: Catalog; linking: boolea
   const partnerName = jar.partner?.name ?? null;
   // Only a real plan counts as a date. Something still waiting for an answer is an idea.
   const plans = useMemo(() => dates.filter(isPlan), [dates]);
+  const savedIds = useMemo(() => saved.map((x) => x.refId), [saved]);
+  const savedSet = useMemo(() => new Set(savedIds), [savedIds]);
 
   // Keep "now" fresh when the app comes back from the background.
   useEffect(() => {
@@ -194,8 +211,8 @@ export function Picker({ catalog, linking }: { catalog: Catalog; linking: boolea
   const wxState = weather?.key !== wxKey ? "loading" : weather.failed ? "error" : "ready";
 
   const makeEnv = useCallback(
-    (at: Date, from: Point): Env => ({ now: at, start: from, forecast, history: plans, nevers, settings, rng: Math.random }),
-    [forecast, plans, nevers, settings],
+    (at: Date, from: Point): Env => ({ now: at, start: from, forecast, history: plans, nevers, saved: savedIds, settings, rng: Math.random }),
+    [forecast, plans, nevers, savedIds, settings],
   );
 
   // What the weather strip describes: the first day and stretch the filters point at.
@@ -433,6 +450,40 @@ export function Picker({ catalog, linking }: { catalog: Catalog; linking: boolea
 
   const rate = useCallback((id: string, rating: Rating | undefined) => jar.mutate({ t: "date.rate", dateId: id, rating: rating ?? null }), [jar]);
 
+  /** The heart: not tonight, but one day. On the list the jar leans toward it; a second tap takes it off. */
+  const toggleSave = useCallback(
+    (c: Scored) => {
+      if (savedSet.has(c.refId)) return jar.mutate({ t: "save.remove", refId: c.refId });
+      // A dated event carries its last listed day, so it can leave the list by itself once that has passed.
+      const ev = c.type === "event" ? catalog.events.find((e) => e.id === c.refId) : undefined;
+      const until = ev
+        ?.occurrences.map((o) => isoToPacific(o.start)?.ymd ?? o.start.slice(0, 10))
+        .sort()
+        .at(-1);
+      jar.mutate({ t: "save.add", idea: { refId: c.refId, refType: c.type, kindId: c.kind.id, title: c.title, at: new Date().toISOString(), ...(until ? { until } : {}) } });
+      // Said once, the first time: where it went and what it changes.
+      if (firstTime("saved")) toast("Saved for later", { description: "It is in Our dates, and the jar will lean toward it." });
+    },
+    [catalog, jar, savedSet],
+  );
+
+  /** Off the saved list from Our dates, with Undo. */
+  const unsave = useCallback(
+    (refId: string) => {
+      const idea = saved.find((x) => x.refId === refId);
+      if (!idea) return;
+      jar.mutate({ t: "save.remove", refId });
+      toast("Off the saved list", { description: idea.title, action: { label: "Undo", onClick: () => jar.mutate({ t: "save.add", idea }) }, duration: 5000 });
+    },
+    [jar, saved],
+  );
+
+  // A saved event whose last day has passed is worth nothing: it leaves the list (on both phones).
+  const { mutate } = jar;
+  useEffect(() => {
+    for (const idea of saved) if (savedIsOver(idea, today)) mutate({ t: "save.remove", refId: idea.refId });
+  }, [mutate, saved, today]);
+
   /** Cancel a plan or remove a past date, with Undo (every caller gets it). */
   const removeDate = useCallback(
     (id: string) => {
@@ -460,6 +511,13 @@ export function Picker({ catalog, linking }: { catalog: Catalog; linking: boolea
     setDetail(c);
     setDetailOpen(true);
   };
+
+  // Saved for later with the next day each can be done: for Our dates, and for one line on the home screen.
+  const savedList = useMemo(
+    () => (result || tab === "on" || saved.length === 0 ? [] : savedViews(catalog, makeEnv(now, start), saved)),
+    [catalog, makeEnv, now, result, saved, start, tab],
+  );
+  const ending = savedEnding(savedList, today);
 
   // What's on: built only while its tab is open.
   const pool = useMemo(() => (tab === "on" ? agendaPool(catalog, makeEnv(now, start)) : []), [catalog, makeEnv, now, start, tab]);
@@ -521,12 +579,25 @@ export function Picker({ catalog, linking }: { catalog: Catalog; linking: boolea
   const threeReasons = listReasons(result?.three ?? []);
 
   /** Rating from the home card: saved at once, acknowledged in place, then the card fades. */
+  const fadeRated = (ms: number) => {
+    if (rateTimer.current) clearTimeout(rateTimer.current);
+    rateTimer.current = setTimeout(() => setRated((r) => (r ? { ...r, gone: true } : r)), ms);
+  };
   const rateHere = (d: DateEntry, rating: Rating) => {
     if (rated) return;
     rate(d.id, rating);
-    setRated({ id: d.id, title: d.title, rating, gone: false });
-    if (rateTimer.current) clearTimeout(rateTimer.current);
-    rateTimer.current = setTimeout(() => setRated((r) => (r ? { ...r, gone: true } : r)), RATED_HOLD_MS);
+    // A good night gets one optional line to remember it by. One that was not for us is simply noted.
+    const step = rating === "nope" ? "ack" : "note";
+    setRated({ id: d.id, title: d.title, rating, gone: false, step });
+    fadeRated(step === "note" ? NOTE_WAIT_MS : RATED_HOLD_MS);
+  };
+  /** The line is kept on the date (and on the other phone). Never required: leaving the field alone is an answer too. */
+  const keepNote = (note: string) => {
+    if (!rated) return;
+    jar.mutate({ t: "date.note", dateId: rated.id, note });
+    if (document.activeElement instanceof HTMLElement) document.activeElement.blur();
+    setRated({ ...rated, step: "kept" });
+    fadeRated(RATED_HOLD_MS);
   };
 
   /** The plan's own Cancel. removeDate shows the Undo toast. */
@@ -571,9 +642,17 @@ export function Picker({ catalog, linking }: { catalog: Catalog; linking: boolea
     else toast("Passed on that one", { description: `${Who} will see it.` });
   };
 
+  // Whose turn it is to pick: the one who did not lock in the last date. Said softly and never enforced
+  // (either of you can still pick), and only on linked phones, where the app knows who did what.
+  const lastBy = jar.partner ? ([...plans].filter((d) => d.by).sort((a, b) => b.createdAt.localeCompare(a.createdAt))[0]?.by ?? null) : null;
+  const turn = lastBy === null ? null : lastBy === jar.me ? "theirs" : lastBy === jar.partner?.id ? "mine" : null;
+  const turnText = turn === "mine" ? "Your turn to pick" : turn === "theirs" ? `${Who}’s turn to pick` : null;
+  // Jar night: the evening the two of you set for picking. The app says so on the day, and never counts the weeks.
+  const jarNight = ritual !== null && pacific(now).weekday === ritual.day;
+  const askLabel = jarNight ? (turnText ? `Jar night · ${turnText.charAt(0).toLowerCase()}${turnText.slice(1)}` : "Jar night") : turnText;
+
   /** A text to the other one, through the phone's own share sheet. */
-  const nudge = async (d: DateEntry) => {
-    const text = `I found a date for us, ${dayLabel(d.date, today).toLowerCase()}: ${planTitle(d)}. Open ${APP_NAME} to say yes.`;
+  const send = async (text: string) => {
     try {
       if (navigator.share) await navigator.share({ text });
       else {
@@ -584,6 +663,20 @@ export function Picker({ catalog, linking }: { catalog: Catalog; linking: boolea
       // the share sheet was closed
     }
   };
+  const nudge = (d: DateEntry) => send(`I found a date for us, ${dayLabel(d.date, today).toLowerCase()}: ${planTitle(d)}. Open ${APP_NAME} to say yes.`);
+  /** The plan itself, in a text: what, which day, and the time when there is a real one. News, not a reminder to do something. */
+  const tell = (d: DateEntry) => {
+    const at = pacific(new Date());
+    const day = planDay(d, at.ymd, at.minutes);
+    const time = planTime(d);
+    const spoken = day === "Tonight" || day === "Today" || day === "Tomorrow" ? day.toLowerCase() : day;
+    // The place is said unless the title already names it ("Karaoke Night at the Vine").
+    const title = planTitle(d);
+    const place = d.where && !title.toLowerCase().includes(d.where.split(",")[0].trim().toLowerCase()) ? ` (${d.where})` : "";
+    return send(`Date night is set for ${spoken}: ${title}${place}.${time ? ` ${time}.` : ""}`);
+  };
+  // Who a text would go to: the linked partner, or the second name in Settings.
+  const tellName = jar.partner?.name ?? (settings.names[1].trim() || null);
   const names: [string, string] = [settings.names[0].trim() || "You", settings.names[1].trim() || "Partner"];
 
   const whenWords =
@@ -648,7 +741,7 @@ export function Picker({ catalog, linking }: { catalog: Catalog; linking: boolea
 
       {!result && tab === "on" && (
         <div className="view" data-leaving={viewLeaving}>
-          <AgendaView pool={pool} today={today} forecast={forecast} span={span} onSpan={setSpan} pick={agendaPick} onPick={setAgendaPick} onOpen={openDetail} />
+          <AgendaView pool={pool} today={today} forecast={forecast} span={span} onSpan={setSpan} pick={agendaPick} onPick={setAgendaPick} onOpen={openDetail} saved={savedSet} />
         </div>
       )}
 
@@ -663,6 +756,10 @@ export function Picker({ catalog, linking }: { catalog: Catalog; linking: boolea
             me={jar.me}
             partner={partnerName}
             onAnswer={answer}
+            saved={savedList}
+            onOpenSaved={openDetail}
+            onUnsave={unsave}
+            onNote={(id, note) => jar.mutate({ t: "date.note", dateId: id, note })}
           />
         </div>
       )}
@@ -700,9 +797,17 @@ export function Picker({ catalog, linking }: { catalog: Catalog; linking: boolea
                       Map
                     </a>
                   )}
-                  <button type="button" className="btn btn-quiet btn-small" onClick={() => goTab("dates")}>
-                    Our dates
-                  </button>
+                  {mine(lead.d) && tellName ? (
+                    // A plan is news worth one text. It replaces "Our dates", which the tab bar already offers.
+                    <button type="button" className="btn btn-quiet btn-small" onClick={() => void tell(lead.d)}>
+                      <Send aria-hidden="true" />
+                      Text {tellName}
+                    </button>
+                  ) : (
+                    <button type="button" className="btn btn-quiet btn-small" onClick={() => goTab("dates")}>
+                      Our dates
+                    </button>
+                  )}
                   <button type="button" className="plan-cancel" onClick={() => cancelPlan(lead.d.id)}>
                     Cancel
                   </button>
@@ -752,6 +857,12 @@ export function Picker({ catalog, linking }: { catalog: Catalog; linking: boolea
             </section>
           ) : (
           <section className="hero" key="ask" data-enter={heroEnter ?? undefined}>
+            {askLabel && (
+              <p className="hero-label" data-night={jarNight || undefined}>
+                {jarNight && <JarMark />}
+                {askLabel}
+              </p>
+            )}
             <h1>What are we doing {whenWords}?</h1>
             <p>One real, local idea that fits the weather, the drive and the budget.</p>
           </section>
@@ -761,23 +872,37 @@ export function Picker({ catalog, linking }: { catalog: Catalog; linking: boolea
             <section
               className="rate-card"
               key={rateShown.id}
-              data-state={rated ? (rated.gone ? "gone" : "noted") : undefined}
+              data-state={rated ? (rated.gone ? "gone" : rated.step === "note" ? "note" : "noted") : undefined}
               aria-hidden={rated?.gone || undefined}
               aria-label="Rate your last date"
             >
-              <p>
-                How was <strong>{rateShown.title}</strong>?
-              </p>
-              <div className="rate-row">
-                {RATINGS.map((r) => (
-                  <button key={r} type="button" className="chip" disabled={Boolean(rated)} onClick={() => toRate && rateHere(toRate, r)}>
-                    {RATING_LABELS[r]}
-                  </button>
-                ))}
-              </div>
-              {rated && (
+              {rated && rated.rating !== "nope" ? (
+                <>
+                  <p role="status">{RATED_WORDS[rated.rating]}</p>
+                  <NoteForm
+                    label={`One line about ${rated.title}`}
+                    onSave={keepNote}
+                    onFocus={() => rateTimer.current && clearTimeout(rateTimer.current)}
+                    onBlur={(empty) => empty && rated.step === "note" && fadeRated(NOTE_LEFT_MS)}
+                  />
+                </>
+              ) : (
+                <>
+                  <p>
+                    How was <strong>{rateShown.title}</strong>?
+                  </p>
+                  <div className="rate-row">
+                    {RATINGS.map((r) => (
+                      <button key={r} type="button" className="chip" disabled={Boolean(rated)} onClick={() => toRate && rateHere(toRate, r)}>
+                        {RATING_LABELS[r]}
+                      </button>
+                    ))}
+                  </div>
+                </>
+              )}
+              {rated && rated.step !== "note" && (
                 <p className="rate-ack" role="status">
-                  {RATED_WORDS[rated.rating]}
+                  {rated.step === "kept" ? "Kept." : RATED_WORDS[rated.rating]}
                 </p>
               )}
             </section>
@@ -793,10 +918,22 @@ export function Picker({ catalog, linking }: { catalog: Catalog; linking: boolea
               <SlidersHorizontal aria-hidden="true" />
               Plan a date
             </button>
-            {!lead && !settings.home ? (
+            {ending ? (
+              // Something the two of you saved is about to end. Said once, quietly, and only because it is true.
+              <button type="button" className="quiet-line" onClick={() => openDetail(ending.next)}>
+                <span>
+                  <Heart aria-hidden="true" />
+                  <strong>{ending.idea.title}</strong>
+                  {" · "}
+                  {ending.next.type === "event" ? `${dayLabel(ending.next.date, today)}, ${ending.next.timely.lastChanceLabel!.charAt(0).toLowerCase()}${ending.next.timely.lastChanceLabel!.slice(1)}` : ending.next.timely.lastChanceLabel}
+                </span>
+              </button>
+            ) : !lead && !settings.home ? (
               <button type="button" className="quiet-line" onClick={() => setSheet("settings")}>
                 Set your home for better distances
               </button>
+            ) : !lead && ritual && !jarNight ? (
+              <div className="quiet-line">Jar night is {ritualText(ritual).replace(/s at /, " at ")}</div>
             ) : (
               <div className="quiet-line" aria-hidden="true" />
             )}
@@ -844,6 +981,8 @@ export function Picker({ catalog, linking }: { catalog: Catalog; linking: boolea
                   onMore={() => openDetail(result.current!)}
                   add={drawn}
                   onStops={() => setStopsOpen(true)}
+                  saved={savedSet.has(result.current.refId)}
+                  onSave={() => toggleSave(result.current!)}
                 />
               </div>
               <ActionBar
@@ -926,6 +1065,8 @@ export function Picker({ catalog, linking }: { catalog: Catalog; linking: boolea
         settings={settings}
         foodFamilies={foodFamilies}
         jar={jar}
+        ritual={ritual}
+        onRitual={(next) => jar.mutate({ t: "ritual", ritual: next })}
         onChange={(next) => {
           // The usual distance, day and time of day are also where a search starts.
           const starts = defaultFilters(next);
@@ -948,6 +1089,8 @@ export function Picker({ catalog, linking }: { catalog: Catalog; linking: boolea
         onNever={never}
         full={!result}
         askName={jar.asks ? who : null}
+        saved={detail ? savedSet.has(detail.refId) : false}
+        onSave={toggleSave}
       />
       <TabBar tab={tab} onChange={goTab} datesDot={Boolean(toRate) || askedOfMe.length > 0} hidden={Boolean(result)} />
       {/* Says "Locked in" for screen readers, now that there is no toast. */}

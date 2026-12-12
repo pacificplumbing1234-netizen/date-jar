@@ -3,7 +3,7 @@
 // random key, and both are needed for every request. A second phone gets in
 // with a short code the first one shows, good for a day and for one use.
 import { createHash, randomBytes, randomInt } from "node:crypto";
-import { addMember, applyOp, cleanName, emptyDoc, mergeSeed, removeMember, viewFor, type JarDoc, type JarOp, type JarView } from "./doc";
+import { addMember, applyOp, cleanName, cleanRitual, emptyDoc, mergeSeed, normalize, removeMember, viewFor, type JarDoc, type JarOp, type JarView } from "./doc";
 import type { JarStore, StoredJar } from "./store";
 
 export interface Reply {
@@ -26,6 +26,12 @@ const makeCode = () => Array.from({ length: CODE_LENGTH }, () => CODE_LETTERS[ra
 /** What was typed, as the code it means: spaces and dashes dropped, upper case. */
 export const normalCode = (v: unknown) => (typeof v === "string" ? v.toUpperCase().replace(/[^A-Z0-9]/g, "") : "");
 
+/** A jar as stored, with anything an older jar lacks filled in. */
+async function load(store: JarStore, jarId: string): Promise<StoredJar | null> {
+  const jar = await store.get(jarId);
+  return jar ? { ...jar, doc: normalize(jar.doc) } : null;
+}
+
 interface Session {
   jarId: string;
   me: string;
@@ -35,7 +41,7 @@ interface Session {
 async function session(store: JarStore, body: Record<string, unknown>): Promise<Session | null> {
   const { jarId, key } = body;
   if (typeof jarId !== "string" || typeof key !== "string" || jarId.length > 80 || key.length > 120) return null;
-  const jar = await store.get(jarId);
+  const jar = await load(store, jarId);
   if (!jar) return null;
   const hash = hashKey(key);
   const member = jar.doc.members.find((m) => m.keyHash === hash);
@@ -52,7 +58,7 @@ async function update(store: JarStore, jarId: string, first: StoredJar, change: 
     const next = change(jar.doc);
     if (!next) return jar;
     if (await store.save(jarId, jar.version, next)) return { version: jar.version + 1, doc: next, feed: jar.feed };
-    jar = await store.get(jarId);
+    jar = await load(store, jarId);
   }
   return null;
 }
@@ -70,7 +76,7 @@ export async function handle(store: JarStore, body: Record<string, unknown>, add
       const key = token(24);
       const me = token(6);
       let doc: JarDoc = { ...emptyDoc(), members: [{ id: me, keyHash: hashKey(key), name: cleanName(body.name), joinedAt: new Date().toISOString() }] };
-      doc = mergeSeed(doc, me, body.dates, body.nevers);
+      doc = { ...mergeSeed(doc, me, body.dates, body.nevers, body.saved), ritual: cleanRitual(body.ritual) };
       const feed = token(18);
       await store.create(jarId, doc, feed);
       return reply(200, { jarId, key, view: viewFor(doc, me, 1, feed) });
@@ -94,12 +100,12 @@ export async function handle(store: JarStore, body: Record<string, unknown>, add
       const code = normalCode(body.code);
       if (code.length !== CODE_LENGTH) return reply(400, { error: "bad-code" });
       const invite = await store.takeInvite(code);
-      const jar = invite ? await store.get(invite.jarId) : null;
+      const jar = invite ? await load(store, invite.jarId) : null;
       if (!invite || !jar) return reply(404, { error: "bad-code" });
       const key = token(24);
       const me = token(6);
       const member = { id: me, keyHash: hashKey(key), name: cleanName(body.name), joinedAt: new Date().toISOString() };
-      const saved = await update(store, invite.jarId, jar, (doc) => mergeSeed(addMember(doc, member, invite.inviter), me, body.dates, body.nevers));
+      const saved = await update(store, invite.jarId, jar, (doc) => mergeSeed(addMember(doc, member, invite.inviter), me, body.dates, body.nevers, body.saved));
       if (!saved) return reply(409, { error: "try-again" });
       return reply(200, { jarId: invite.jarId, key, view: view(saved, me) });
     }

@@ -1,6 +1,6 @@
 "use client";
 
-import { ChevronRight, Clock, Hourglass, Map as MapIcon, MapPin, Ticket, Wallet } from "lucide-react";
+import { ChevronRight, Clock, Heart, Hourglass, Map as MapIcon, MapPin, Ticket, Wallet } from "lucide-react";
 import { AddStopButton, StopActions, type Adding } from "./SecondStop";
 import type { CSSProperties } from "react";
 import {
@@ -60,6 +60,8 @@ export function BigCard({
   onMore,
   add,
   onStops,
+  saved,
+  onSave,
 }: {
   c: Scored;
   today: string;
@@ -72,6 +74,10 @@ export function BigCard({
   add: Adding;
   /** open the full list of second stops */
   onStops: () => void;
+  /** on the two of us's saved list */
+  saved: boolean;
+  /** save it for later, or take it back off the list */
+  onSave: () => void;
 }) {
   const when = whenLine(c, today, dayLabel);
   const caution = cardCautionText(c);
@@ -123,13 +129,19 @@ export function BigCard({
         ) : (
           <KindChip kind={c.kind} />
         )}
-        {mapHref && (
-          // Directions in one tap (both stops, in order, once there are two). A new tab, so the card is still here on the way back.
-          <a className="card-map" href={mapHref} target="_blank" rel="noopener noreferrer">
-            <MapIcon aria-hidden="true" />
-            Map
-          </a>
-        )}
+        <span className="card-tools">
+          {/* Not tonight, but one day: it goes on the saved list and the jar leans toward it. */}
+          <button type="button" className="card-save" aria-pressed={saved} aria-label={saved ? "Saved for later. Tap to take it off the list." : "Save for later"} onClick={onSave}>
+            <Heart aria-hidden="true" />
+          </button>
+          {mapHref && (
+            // Directions in one tap (both stops, in order, once there are two). A new tab, so the card is still here on the way back.
+            <a className="card-map" href={mapHref} target="_blank" rel="noopener noreferrer">
+              <MapIcon aria-hidden="true" />
+              Map
+            </a>
+          )}
+        </span>
       </div>
       <h2 className="card-title" style={step(1)}>
         {p ? stackedTitle(c.title, p.name, p.order) : c.title}

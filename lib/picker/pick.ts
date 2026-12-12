@@ -90,6 +90,7 @@ function evaluate(catalog: Catalog, base: Filters, relax: Relax, env: Env): Eval
   const windows = windowsFor(f, env, keepDates);
   const today = pacific(env.now).ymd;
   const stats = historyStats(env.history, today);
+  const saved = new Set(env.saved ?? []);
   const limit = TIME_LIMIT[f.timeAvailable];
 
   let rainedOut = 0;
@@ -114,7 +115,7 @@ function evaluate(catalog: Catalog, base: Filters, relax: Relax, env: Env): Eval
       rainWarning = Math.max(rainWarning ?? 0, wx.rainPct);
     }
 
-    const s = scoreCandidate(c, stats, wx, env.settings.foodLove);
+    const s = scoreCandidate(c, stats, wx, env.settings.foodLove, saved);
     // The same place can qualify on two days of a weekend: keep its better day.
     const key = `${c.refId}:${c.kind.id}`;
     const prev = best.get(key);
