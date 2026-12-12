@@ -167,7 +167,7 @@ export function SettingsSheet({
         </form>
         <div className="chips mt-2.5">
           <button type="button" className="chip" onClick={() => void saveCurrentLocation()} disabled={busy}>
-            <LocateFixed aria-hidden="true" width={16} height={16} />
+            <LocateFixed aria-hidden="true" />
             Use where I am now
           </button>
           {settings.home && (

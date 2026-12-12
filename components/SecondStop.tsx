@@ -1,6 +1,6 @@
 "use client";
 
-import { Check, Plus, Shuffle } from "lucide-react";
+import { Check, Plus, RefreshCw, Shuffle } from "lucide-react";
 import type { CSSProperties } from "react";
 import { pairGapText, pairOpenText, pairPriceText } from "@/lib/format";
 import type { AddSlot, Pairing } from "@/lib/picker/pair";
@@ -59,7 +59,8 @@ export function StopActions({ add, onAll }: { add: Adding; onAll: () => void }) 
     <div className="stop-actions">
       {add.onShuffle && (
         <button type="button" className="stop-action" onClick={add.onShuffle}>
-          <Shuffle aria-hidden="true" />
+          {/* the same mark as a reroll: "a different one" looks the same wherever it is offered */}
+          <RefreshCw aria-hidden="true" />
           Another
         </button>
       )}

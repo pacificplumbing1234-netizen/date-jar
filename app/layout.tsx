@@ -45,11 +45,13 @@ export default function RootLayout({ children }: { children: ReactNode }) {
           mobileOffset={{ top: "calc(env(safe-area-inset-top, 0px) + 0.75rem)" }}
           toastOptions={{
             duration: 2600,
+            // the same surface, edge and corner as everything else that floats (app/globals.css)
             style: {
-              background: "#2b2035",
-              color: "#f8ede6",
-              border: "1px solid rgb(248 237 230 / 0.14)",
-              borderRadius: "1rem",
+              background: "var(--color-ink-3)",
+              color: "var(--color-paper)",
+              border: "1px solid var(--color-line-2)",
+              borderRadius: "var(--radius-box)",
+              fontFamily: "var(--font-sans)",
             },
           }}
         />

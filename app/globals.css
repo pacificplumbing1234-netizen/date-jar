@@ -11,8 +11,21 @@
   --color-paper: #f8ede6;
   --color-paper-dim: #d1c5c0;
   --color-paper-faint: #9b8f8f; /* 5.6:1 on a card (ink-2), the lowest contrast used for text */
-  --color-line: rgb(248 237 230 / 0.12);
+  --color-ink-0: #09060c; /* behind everything: the dim behind a sheet, the dark around a photo */
   --color-rose: #ff7d8c;
+  --color-rose-fill: rgb(255 125 140 / 0.12); /* behind a rose mark */
+  --color-rose-line: rgb(255 125 140 / 0.4); /* its edge, and the rule beside a kept line */
+  --color-blush-hi: #fff1e8; /* the main button: blush, a touch deeper at the foot */
+  --color-blush-lo: #f9d8cd;
+
+  /* Tints of the blush for surfaces and edges: three fills, three lines, and no others. */
+  --color-fill-1: rgb(248 237 230 / 0.06); /* a quiet surface: a pill, a tile, a row under a finger */
+  --color-fill-2: rgb(248 237 230 / 0.1); /* a button at rest, or a quiet surface under a pointer */
+  --color-fill-3: rgb(248 237 230 / 0.15); /* a button under a pointer, a switch that is off, glass over a photo */
+  --color-line: rgb(248 237 230 / 0.12); /* a divider, the edge of a surface */
+  --color-line-2: rgb(248 237 230 / 0.18); /* the edge of a control, the lit top edge of a card or sheet */
+  --color-line-3: rgb(248 237 230 / 0.28); /* a dashed offer, an underline, the sheet's handle */
+  --color-glass: rgb(21 14 26 / 0.82); /* a bar that content scrolls under, with --glass-blur */
 
   /* One accent per group of date kinds (components/KindChip.tsx mirrors these). */
   --color-outdoors: #7fd88f;
@@ -30,6 +43,68 @@
   --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
   --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
   --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
+}
+
+/* ----------------------------------------------------------- the system
+   Everything below draws from these and from the colors above. A new size,
+   weight, corner or tint is a decision about the whole app: add it here or
+   use one that exists.
+
+   Type. Serif (Newsreader) for the name of a thing and for a page's heading,
+   sans (the phone's own) for everything else. Bigger type sits tighter. */
+:root {
+  /* serif titles: size, with its leading and tracking beside it where it is used */
+  --title-display: clamp(2.25rem, 10.5vw, 2.875rem); /* the question, the plan: 1.04, -0.022em */
+  --title-1: 2.125rem; /* a page, the drawn idea: 1.08, -0.02em */
+  --title-2: 1.625rem; /* a sheet, a result heading: 1.12, -0.015em */
+  --title-3: 1.375rem; /* one of three, a section of prose: 1.15, -0.012em */
+  --title-4: 1.1875rem; /* a row in a list, a date in Our dates: 1.2, -0.01em */
+
+  /* sans */
+  --text-lead: 1.0625rem; /* 17: the line under a headline, a full-width button */
+  --text-plus: 1rem; /* 16: a name inside a card, a text field (iOS zooms below 16) */
+  --text-body: 0.9375rem; /* 15: what is read */
+  --text-small: 0.875rem; /* 14: the line under a name, a quiet action */
+  --text-caption: 0.8125rem; /* 13: a footnote, the label under an icon */
+  --text-label: 0.75rem; /* 12: capitals */
+  --text-micro: 0.6875rem; /* 11: a tab's name, a count */
+
+  /* Three weights, the ones a phone's own font really has. In-between numbers
+     (550, 650) only work on some phones and round up to bold on the rest. */
+  --weight-body: 400;
+  --weight-medium: 500; /* every serif title; a control's label: a chip, a pill, a tab, a quiet action */
+  --weight-strong: 600; /* a button, a name, a figure, a line of capitals */
+
+  --tracking-caps: 0.06em; /* every line set in capitals */
+  --tracking-micro: 0.01em; /* 11px text */
+
+  /* Corners. Pills are 999px. */
+  --radius-card: 1.5rem; /* the idea card, a sheet */
+  --radius-panel: 1.25rem; /* a smaller card: one of three, the morning after, the code */
+  --radius-box: 1rem; /* a box inside a card or sheet: a button in a row, a table, an offer, a block of photos */
+  --radius-field: 0.875rem; /* a text field, a note, a photo in a row, a tab */
+
+  /* Icons: five sizes. A line icon's stroke scales with its size, so each size
+     carries the stroke that draws it at about 1.5px: small icons are not
+     spindly and large ones are not heavy. */
+  --icon-xs: 0.875rem; /* 14: inside a line of capitals or a small action */
+  --icon-xs-w: 2.5;
+  --icon-sm: 1rem; /* 16: beside 13 to 15px text, a chevron */
+  --icon-sm-w: 2.25;
+  --icon-md: 1.125rem; /* 18: a fact on a card, a small button */
+  --icon-md-w: 2;
+  --icon-lg: 1.25rem; /* 20: a full-width button, an icon over a label */
+  --icon-lg-w: 1.9;
+  --icon-xl: 1.375rem; /* 22: an icon that is the whole button, a tab */
+  --icon-xl-w: 1.75;
+
+  /* Weather and warnings borrow two of the kind colors; named for what they mean. */
+  --color-sun: var(--color-events);
+  --color-rain: var(--color-active);
+  --color-warn: var(--color-events);
+
+  --glass-blur: blur(20px) saturate(160%);
+  --disabled: 0.45; /* how far a control that cannot be used steps back */
 }
 
 /* ------------------------------------------------------------- base layer */
@@ -72,6 +147,14 @@ button:disabled {
   outline-offset: 2px;
 }
 
+/* An icon no rule below sizes is the middle size, never the library's own 24px. */
+:where(svg.lucide) {
+  width: var(--icon-md);
+  height: var(--icon-md);
+  stroke-width: var(--icon-md-w);
+  flex: none;
+}
+
 .sr-only {
   position: absolute;
   width: 1px;
@@ -79,6 +162,30 @@ button:disabled {
   overflow: hidden;
   clip-path: inset(50%);
   white-space: nowrap;
+}
+
+/* Messages that drop in from the top (Sonner): the app's own type, a strong
+   line and then a quiet one. The surface and edge are set in app/layout.tsx. */
+[data-sonner-toaster][data-sonner-theme="dark"] [data-sonner-toast] [data-title] {
+  font-size: var(--text-small);
+  font-weight: var(--weight-strong);
+  line-height: 1.4;
+}
+
+[data-sonner-toaster][data-sonner-theme="dark"] [data-sonner-toast] [data-description] {
+  font-size: var(--text-caption);
+  line-height: 1.4;
+  color: var(--color-paper-dim);
+}
+
+[data-sonner-toaster][data-sonner-theme="dark"] [data-sonner-toast] [data-button] {
+  height: 2rem;
+  padding-inline: 0.875rem;
+  border-radius: 999px;
+  background: var(--color-paper);
+  font-size: var(--text-caption);
+  font-weight: var(--weight-strong);
+  color: var(--color-ink);
 }
 
 /* ------------------------------------------------------------------- shell */
@@ -134,7 +241,7 @@ button:disabled {
 
 @media (min-width: 40rem) {
   body:has(.shell) {
-    background: #0b0810;
+    background: var(--color-ink-0);
   }
   .shell {
     box-shadow:
@@ -155,14 +262,15 @@ button:disabled {
   align-items: center;
   gap: 0.5rem;
   font-family: var(--font-serif);
-  font-size: 1.1875rem;
-  font-weight: 550;
+  font-size: var(--title-4);
+  font-weight: 550; /* the name's own weight: the serif is a variable font, so this one is safe everywhere */
   letter-spacing: -0.01em;
 }
 
 .wordmark svg {
-  width: 1.375rem;
-  height: 1.375rem;
+  width: var(--icon-xl);
+  height: var(--icon-xl);
+  stroke-width: var(--icon-xl-w);
   color: var(--color-rose);
 }
 
@@ -191,8 +299,9 @@ button:disabled {
 }
 
 .icon-btn svg {
-  width: 1.3125rem;
-  height: 1.3125rem;
+  width: var(--icon-xl);
+  height: var(--icon-xl);
+  stroke-width: var(--icon-xl-w);
 }
 
 .icon-btn .dot {
@@ -214,8 +323,8 @@ button:disabled {
   margin-left: -0.5rem;
   padding: 0 0.75rem 0 0.5rem;
   border-radius: 999px;
-  font-size: 0.9375rem;
-  font-weight: 550;
+  font-size: var(--text-body);
+  font-weight: var(--weight-medium);
   color: var(--color-paper-dim);
   transition: transform 140ms var(--ease-out);
 }
@@ -225,8 +334,9 @@ button:disabled {
 }
 
 .back-btn svg {
-  width: 1.125rem;
-  height: 1.125rem;
+  width: var(--icon-md);
+  height: var(--icon-md);
+  stroke-width: var(--icon-md-w);
 }
 
 /* ----------------------------------------------------------- weather strip */
@@ -241,8 +351,8 @@ button:disabled {
   padding: 0 0.875rem;
   border-radius: 999px;
   border: 1px solid var(--color-line);
-  background: rgb(248 237 230 / 0.05);
-  font-size: 0.8125rem;
+  background: var(--color-fill-1);
+  font-size: var(--text-caption);
   font-variant-numeric: tabular-nums;
   color: var(--color-paper-dim);
   white-space: nowrap;
@@ -250,14 +360,15 @@ button:disabled {
 }
 
 .weather svg {
-  width: 0.95rem;
-  height: 0.95rem;
+  width: var(--icon-sm);
+  height: var(--icon-sm);
+  stroke-width: var(--icon-sm-w);
   flex: none;
-  color: var(--color-events);
+  color: var(--color-sun);
 }
 
 .weather[data-rain="true"] svg {
-  color: var(--color-active);
+  color: var(--color-rain);
 }
 
 .weather span + span::before {
@@ -291,8 +402,8 @@ button:disabled {
 .hero h1 {
   font-family: var(--font-serif);
   font-optical-sizing: auto;
-  font-weight: 500;
-  font-size: clamp(2.25rem, 10.5vw, 2.875rem);
+  font-weight: var(--weight-medium);
+  font-size: var(--title-display);
   line-height: 1.04;
   letter-spacing: -0.022em;
   text-wrap: balance;
@@ -301,7 +412,7 @@ button:disabled {
 .hero p {
   margin-top: 0.875rem;
   max-width: 22rem;
-  font-size: 1.0625rem;
+  font-size: var(--text-lead);
   line-height: 1.45;
   color: var(--color-paper-dim);
 }
@@ -319,19 +430,20 @@ button:disabled {
   gap: 0.4rem;
   min-height: 2.75rem;
   width: 100%;
-  font-size: 0.875rem;
+  font-size: var(--text-small);
   color: var(--color-paper-faint);
   text-align: center;
 }
 
 .quiet-line strong {
-  font-weight: 550;
+  font-weight: var(--weight-medium);
   color: var(--color-paper-dim);
 }
 
 .quiet-line svg {
-  width: 0.95rem;
-  height: 0.95rem;
+  width: var(--icon-sm);
+  height: var(--icon-sm);
+  stroke-width: var(--icon-sm-w);
   flex: none;
 }
 
@@ -339,20 +451,21 @@ button:disabled {
 .rate-card {
   margin-bottom: 0.875rem;
   padding: 0.875rem 1rem 1rem;
-  border-radius: 1.125rem;
+  border-radius: var(--radius-panel);
   background: var(--color-ink-2);
   border: 1px solid var(--color-line);
+  border-top-color: var(--color-line-2);
 }
 
 .rate-card p {
-  font-size: 0.9375rem;
-  line-height: 1.35;
+  font-size: var(--text-body);
+  line-height: 1.4;
   color: var(--color-paper-dim);
 }
 
 .rate-card p strong {
   color: var(--color-paper);
-  font-weight: 600;
+  font-weight: var(--weight-strong);
 }
 
 .rate-row {
@@ -375,17 +488,18 @@ button:disabled {
   gap: 0.4rem;
   max-width: none;
   margin: 0 0 0.875rem;
-  font-size: 0.75rem;
-  font-weight: 650;
+  font-size: var(--text-label);
+  font-weight: var(--weight-strong);
   line-height: 1;
-  letter-spacing: 0.08em;
+  letter-spacing: var(--tracking-caps);
   text-transform: uppercase;
   color: var(--accent);
 }
 
 .hero .plan-label svg {
-  width: 0.8125rem;
-  height: 0.8125rem;
+  width: var(--icon-xs);
+  height: var(--icon-xs);
+  stroke-width: var(--icon-xs-w);
   flex: none;
 }
 
@@ -414,8 +528,9 @@ button:disabled {
 }
 
 .plan-actions .btn svg {
-  width: 1.05rem;
-  height: 1.05rem;
+  width: var(--icon-md);
+  height: var(--icon-md);
+  stroke-width: var(--icon-md-w);
 }
 
 /* Quiet, and away from Map. */
@@ -423,7 +538,7 @@ button:disabled {
   margin-left: auto;
   min-height: 2.75rem;
   padding: 0 0.25rem 0 0.75rem;
-  font-size: 0.9375rem;
+  font-size: var(--text-body);
   color: var(--color-paper-faint);
   transition:
     transform 140ms var(--ease-out),
@@ -527,7 +642,7 @@ button:disabled {
   align-items: center;
   justify-content: center;
   padding: 0 1rem;
-  font-size: 0.9375rem;
+  font-size: var(--text-body);
   color: var(--color-paper);
   transition: opacity 220ms ease 100ms;
 
@@ -573,8 +688,8 @@ button:disabled {
   min-height: 3.5rem;
   padding: 0 1.25rem;
   border-radius: 999px;
-  font-size: 1.0625rem;
-  font-weight: 600;
+  font-size: var(--text-lead);
+  font-weight: var(--weight-strong);
   transition:
     transform 140ms var(--ease-out),
     background-color 160ms ease,
@@ -586,31 +701,39 @@ button:disabled {
 }
 
 .btn:disabled {
-  opacity: 0.5;
+  opacity: var(--disabled);
+}
+
+/* The main button that cannot be used yet steps back to a quiet one: half-lit blush reads as mud. */
+.btn-primary:disabled {
+  background: var(--color-fill-2);
+  color: var(--color-paper-dim);
+  box-shadow: inset 0 0 0 1px var(--color-line-2);
 }
 
 .btn svg {
-  width: 1.2rem;
-  height: 1.2rem;
+  width: var(--icon-lg);
+  height: var(--icon-lg);
+  stroke-width: var(--icon-lg-w);
   flex: none;
 }
 
 /* The main action, in candlelight: blush, a touch deeper at the foot. */
 .btn-primary {
-  background: linear-gradient(180deg, #fff1e8, #f9d8cd);
+  background: linear-gradient(180deg, var(--color-blush-hi), var(--color-blush-lo));
   color: var(--color-ink);
 }
 
 .btn-quiet {
-  background: rgb(248 237 230 / 0.09);
+  background: var(--color-fill-2);
   color: var(--color-paper);
-  border: 1px solid rgb(248 237 230 / 0.14);
+  border: 1px solid var(--color-line-2);
 }
 
 .btn-small {
   min-height: 2.75rem;
   padding: 0 1rem;
-  font-size: 0.9375rem;
+  font-size: var(--text-body);
 }
 
 .btn-row {
@@ -625,13 +748,13 @@ button:disabled {
 
 @media (hover: hover) and (pointer: fine) {
   .btn-primary:hover:not(:disabled) {
-    background: linear-gradient(180deg, #fff8f3, #fbe3da);
+    background: linear-gradient(180deg, #fff8f3, var(--color-blush-hi));
   }
   .btn-quiet:hover:not(:disabled),
   .icon-btn:hover,
   .link-btn:hover,
   .chip:hover:not([aria-pressed="true"]) {
-    background: rgb(248 237 230 / 0.14);
+    background: var(--color-fill-3);
   }
 }
 
@@ -649,11 +772,11 @@ button:disabled {
   justify-content: center;
   gap: 0.3rem;
   min-height: 3.75rem;
-  border-radius: 1rem;
+  border-radius: var(--radius-box);
   border: 1px solid var(--color-line);
-  background: rgb(248 237 230 / 0.05);
-  font-size: 0.8125rem;
-  font-weight: 550;
+  background: var(--color-fill-1);
+  font-size: var(--text-caption);
+  font-weight: var(--weight-medium);
   color: var(--color-paper-dim);
   transition:
     transform 140ms var(--ease-out),
@@ -665,23 +788,24 @@ button:disabled {
 }
 
 .link-btn svg {
-  width: 1.2rem;
-  height: 1.2rem;
+  width: var(--icon-lg);
+  height: var(--icon-lg);
+  stroke-width: var(--icon-lg-w);
   color: var(--color-paper);
 }
 
 .link-btn[aria-disabled="true"] {
-  opacity: 0.4;
+  opacity: var(--disabled);
   pointer-events: none;
 }
 
 .text-btn {
   min-height: 2.75rem;
   padding: 0 0.5rem;
-  font-size: 0.875rem;
+  font-size: var(--text-small);
   color: var(--color-paper-faint);
   text-decoration: underline;
-  text-decoration-color: rgb(248 237 230 / 0.25);
+  text-decoration-color: var(--color-line-3);
   text-underline-offset: 0.2em;
 }
 
@@ -689,8 +813,9 @@ button:disabled {
 
 .chips {
   display: flex;
+  align-items: center;
   flex-wrap: wrap;
-  gap: 0.5rem;
+  gap: 0.4rem;
 }
 
 .chip {
@@ -700,10 +825,10 @@ button:disabled {
   min-height: 2.75rem;
   padding: 0 1rem;
   border-radius: 999px;
-  border: 1px solid rgb(248 237 230 / 0.16);
+  border: 1px solid var(--color-line-2);
   background: transparent;
-  font-size: 0.9375rem;
-  font-weight: 500;
+  font-size: var(--text-body);
+  font-weight: var(--weight-medium); /* the same chosen or not, so choosing one never nudges its neighbours */
   color: var(--color-paper);
   transition:
     transform 140ms var(--ease-out),
@@ -720,12 +845,11 @@ button:disabled {
   background: var(--color-paper);
   border-color: var(--color-paper);
   color: var(--color-ink);
-  font-weight: 600;
 }
 
 .chip small {
-  font-size: 0.8125rem;
-  font-weight: 400;
+  font-size: var(--text-caption);
+  font-weight: var(--weight-body);
   opacity: 0.7;
 }
 
@@ -738,9 +862,9 @@ button:disabled {
   border-radius: 999px;
   background: color-mix(in oklab, var(--accent) 16%, transparent);
   border: 1px solid color-mix(in oklab, var(--accent) 34%, transparent);
-  font-size: 0.75rem;
-  font-weight: 650;
-  letter-spacing: 0.04em;
+  font-size: var(--text-label);
+  font-weight: var(--weight-strong);
+  letter-spacing: var(--tracking-caps);
   text-transform: uppercase;
   color: var(--accent);
   white-space: nowrap;
@@ -751,17 +875,6 @@ button:disabled {
   height: 0.4rem;
   border-radius: 999px;
   background: var(--accent);
-}
-
-.tag {
-  display: inline-flex;
-  align-items: center;
-  height: 1.625rem;
-  padding: 0 0.6rem;
-  border-radius: 999px;
-  background: rgb(248 237 230 / 0.08);
-  font-size: 0.75rem;
-  color: var(--color-paper-dim);
 }
 
 /* ------------------------------------------------------------------ result */
@@ -776,9 +889,9 @@ button:disabled {
 
 .result-head {
   font-family: var(--font-serif);
-  font-weight: 500;
-  font-size: 1.5rem;
-  line-height: 1.15;
+  font-weight: var(--weight-medium);
+  font-size: var(--title-2);
+  line-height: 1.12;
   letter-spacing: -0.015em;
 }
 
@@ -792,28 +905,29 @@ button:disabled {
   display: flex;
   gap: 0.5rem;
   padding: 0.625rem 0.875rem;
-  border-radius: 0.875rem;
-  background: rgb(248 237 230 / 0.06);
-  font-size: 0.875rem;
+  border-radius: var(--radius-field);
+  background: var(--color-fill-1);
+  font-size: var(--text-small);
   line-height: 1.4;
   color: var(--color-paper-dim);
 }
 
 .note svg {
-  width: 1rem;
-  height: 1rem;
+  width: var(--icon-sm);
+  height: var(--icon-sm);
+  stroke-width: var(--icon-sm-w);
   flex: none;
   margin-top: 0.12rem;
   color: var(--color-paper-faint);
 }
 
 .note[data-tone="warn"] {
-  background: color-mix(in oklab, var(--color-events) 12%, transparent);
+  background: color-mix(in oklab, var(--color-warn) 12%, transparent);
   color: var(--color-paper);
 }
 
 .note[data-tone="warn"] svg {
-  color: var(--color-events);
+  color: var(--color-warn);
 }
 
 /* The drawn idea. It arrives like a slip pulled from the jar: a short rise, a
@@ -822,10 +936,10 @@ button:disabled {
 .card {
   position: relative;
   padding: 1.25rem 1.25rem 1.125rem;
-  border-radius: 1.5rem;
+  border-radius: var(--radius-card);
   background: var(--color-ink-2);
-  border: 1px solid rgb(248 237 230 / 0.1);
-  border-top-color: rgb(248 237 230 / 0.18); /* light catching the top edge */
+  border: 1px solid var(--color-line);
+  border-top-color: var(--color-line-2); /* light catching the top edge */
   box-shadow: 0 1.25rem 3rem rgb(0 0 0 / 0.35);
   overflow: hidden;
   opacity: 1;
@@ -884,16 +998,16 @@ button:disabled {
   margin-top: 0.875rem;
   font-family: var(--font-serif);
   font-optical-sizing: auto;
-  font-weight: 500;
+  font-weight: var(--weight-medium);
   font-size: clamp(1.75rem, 8vw, 2.125rem);
   line-height: 1.08;
-  letter-spacing: -0.018em;
+  letter-spacing: -0.02em;
   text-wrap: balance;
 }
 
 .card-reason {
   margin-top: 0.5rem;
-  font-size: 0.9375rem;
+  font-size: var(--text-body);
   line-height: 1.4;
   color: var(--accent);
 }
@@ -919,54 +1033,48 @@ button:disabled {
 .fact {
   display: flex;
   gap: 0.65rem;
-  font-size: 0.9375rem;
+  font-size: var(--text-body);
   line-height: 1.4;
   color: var(--color-paper);
 }
 
 .fact svg {
-  width: 1.05rem;
-  height: 1.05rem;
+  width: var(--icon-md);
+  height: var(--icon-md);
+  stroke-width: var(--icon-md-w);
   flex: none;
-  margin-top: 0.14rem;
+  margin-top: 0.1rem;
   color: var(--color-paper-faint);
 }
 
 /* Truth on the card: everything the source did not confirm, said once and
    quietly, lined up with the fact text (icon width plus gap). */
 .fact-note {
-  padding-left: 1.7rem;
-  font-size: 0.8125rem;
+  padding-left: calc(var(--icon-md) + 0.65rem);
+  font-size: var(--text-caption);
   line-height: 1.4;
   color: var(--color-paper-faint);
 }
 
 .result-sub {
   margin-top: -0.5rem;
-  font-size: 0.875rem;
+  font-size: var(--text-small);
   line-height: 1.4;
   color: var(--color-paper-dim);
 }
 
 .checked-line {
   margin-top: 0.75rem;
-  font-size: 0.8125rem;
+  font-size: var(--text-caption);
   line-height: 1.4;
   color: var(--color-paper-faint);
-}
-
-.card-tags {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.375rem;
-  margin-top: 1rem;
 }
 
 .card-tip {
   margin-top: 0.875rem;
   padding-top: 0.875rem;
   border-top: 1px solid var(--color-line);
-  font-size: 0.9375rem;
+  font-size: var(--text-body);
   line-height: 1.45;
   color: var(--color-paper-dim);
 }
@@ -978,53 +1086,27 @@ button:disabled {
   min-height: 2.75rem;
   margin: 0.25rem 0 -0.625rem -0.25rem;
   padding: 0 0.25rem;
-  font-size: 0.875rem;
-  font-weight: 550;
+  font-size: var(--text-small);
+  font-weight: var(--weight-medium);
   color: var(--color-paper-dim);
 }
 
 .more-btn svg {
-  width: 1rem;
-  height: 1rem;
+  width: var(--icon-sm);
+  height: var(--icon-sm);
+  stroke-width: var(--icon-sm-w);
 }
 
 /* ------------------------------------------------------- stacked dates
-   A date can take one add-on: a meal, a treat, or food to pick up. The card
-   offers it in one quiet dashed row (the main idea always comes first), and
-   once added it lists the two stops in the order they happen. */
+   A date can take a second stop. The card offers it in one quiet dashed row
+   (".stop-add", further down), and once added it lists the two stops in the
+   order they happen. */
 
 .card-foot {
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 0.5rem;
-}
-
-.pair-offer {
-  display: flex;
-  align-items: stretch;
-  margin-top: 0.875rem;
-  border-radius: 1rem;
-  border: 1px dashed rgb(248 237 230 / 0.26);
-}
-
-.pair-add {
-  flex: 1;
-  min-width: 0;
-  display: flex;
-  align-items: center;
-  gap: 0.75rem;
-  min-height: 3.5rem;
-  padding: 0.625rem 0.5rem 0.625rem 0.75rem;
-  border-radius: 1rem;
-  text-align: left;
-  transition: transform 140ms var(--ease-out);
-}
-
-.pair-add:active,
-.pair-swap:active,
-.pair-remove:active {
-  transform: scale(0.97);
 }
 
 .pair-plus {
@@ -1039,43 +1121,27 @@ button:disabled {
 }
 
 .pair-plus svg {
-  width: 1.05rem;
-  height: 1.05rem;
+  width: var(--icon-md);
+  height: var(--icon-md);
+  stroke-width: var(--icon-md-w);
 }
 
 .pair-text {
   min-width: 0;
-  font-size: 0.875rem;
-  line-height: 1.35;
+  font-size: var(--text-small);
+  line-height: 1.4;
   color: var(--color-paper-dim);
 }
 
 .pair-text strong {
   display: block;
-  font-size: 0.9375rem;
-  font-weight: 600;
+  font-size: var(--text-body);
+  font-weight: var(--weight-strong);
   color: var(--color-paper);
 }
 
-.pair-swap {
-  flex: none;
-  min-width: 2.75rem;
-  padding: 0 0.875rem 0 0.5rem;
-  border-radius: 1rem;
-  font-size: 0.8125rem;
-  color: var(--color-paper-faint);
-  transition: transform 140ms var(--ease-out);
-}
-
-.chips {
-  display: flex;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 0.4rem;
-}
-
 .chips-then {
-  font-size: 0.75rem;
+  font-size: var(--text-label);
   color: var(--color-paper-faint);
 }
 
@@ -1100,42 +1166,22 @@ button:disabled {
   margin-top: 0.1rem;
   border-radius: 999px;
   background: var(--accent);
-  font-size: 0.75rem;
-  font-weight: 700;
+  font-size: var(--text-label);
+  font-weight: var(--weight-strong);
   font-variant-numeric: tabular-nums;
   color: var(--color-ink);
 }
 
 .stop-name {
-  font-size: 1rem;
-  font-weight: 600;
+  font-size: var(--text-plus);
+  font-weight: var(--weight-strong);
   line-height: 1.3;
 }
 
 .stop-line {
-  font-size: 0.875rem;
+  font-size: var(--text-small);
   line-height: 1.4;
   color: var(--color-paper-dim);
-}
-
-.pair-remove {
-  min-height: 2.75rem;
-  margin: 0.25rem -0.25rem -0.625rem 0;
-  padding: 0 0.25rem;
-  font-size: 0.875rem;
-  color: var(--color-paper-faint);
-  transition: transform 140ms var(--ease-out);
-}
-
-@media (hover: hover) and (pointer: fine) {
-  .pair-add:hover .pair-text strong,
-  .pair-swap:hover,
-  .pair-remove:hover {
-    color: var(--color-paper-dim);
-  }
-  .pair-offer:hover {
-    border-color: rgb(248 237 230 / 0.4);
-  }
 }
 
 /* Reroll pills: one each, so random stays random. */
@@ -1154,9 +1200,9 @@ button:disabled {
   min-height: 2.75rem;
   padding: 0 0.75rem;
   border-radius: 999px;
-  border: 1px dashed rgb(248 237 230 / 0.3);
-  font-size: 0.875rem;
-  font-weight: 550;
+  border: 1px dashed var(--color-line-3);
+  font-size: var(--text-small);
+  font-weight: var(--weight-medium);
   color: var(--color-paper);
   transition:
     transform 140ms var(--ease-out),
@@ -1174,13 +1220,14 @@ button:disabled {
 }
 
 .reroll svg {
-  width: 0.95rem;
-  height: 0.95rem;
+  width: var(--icon-sm);
+  height: var(--icon-sm);
+  stroke-width: var(--icon-sm-w);
   flex: none;
 }
 
 .reroll:disabled {
-  opacity: 0.38;
+  opacity: var(--disabled);
   border-style: solid;
 }
 
@@ -1215,8 +1262,8 @@ button:disabled {
   padding: var(--bar-pad-top) 1.25rem var(--bar-pad-bottom);
   background: linear-gradient(
     to bottom,
-    rgb(21 14 26 / 0),
-    rgb(21 14 26 / 0.8) calc(var(--bar-pad-top) * 0.6),
+    transparent,
+    var(--color-glass) calc(var(--bar-pad-top) * 0.6),
     var(--color-ink) var(--bar-pad-top)
   );
   pointer-events: none; /* the faded top lets taps through to the card */
@@ -1249,7 +1296,7 @@ button:disabled {
   justify-content: center;
   min-height: 2.75rem;
   padding-inline: 0.5rem;
-  font-size: 0.9375rem;
+  font-size: var(--text-body);
   line-height: 1.3;
   text-align: center;
   text-wrap: balance;
@@ -1308,10 +1355,10 @@ button:disabled {
   margin: 0 -0.25rem 0 auto;
   padding: 0 0.75rem 0 0.6rem;
   border-radius: 999px;
-  border: 1px solid rgb(248 237 230 / 0.16);
-  background: rgb(248 237 230 / 0.06);
-  font-size: 0.8125rem;
-  font-weight: 600;
+  border: 1px solid var(--color-line-2);
+  background: var(--color-fill-1);
+  font-size: var(--text-caption);
+  font-weight: var(--weight-medium);
   color: var(--color-paper);
   transition:
     transform 140ms var(--ease-out),
@@ -1329,14 +1376,15 @@ button:disabled {
 }
 
 .card-map svg {
-  width: 0.95rem;
-  height: 0.95rem;
+  width: var(--icon-sm);
+  height: var(--icon-sm);
+  stroke-width: var(--icon-sm-w);
   flex: none;
 }
 
 @media (hover: hover) and (pointer: fine) {
   .card-map:hover {
-    background: rgb(248 237 230 / 0.12);
+    background: var(--color-fill-2);
   }
 }
 
@@ -1348,7 +1396,7 @@ button:disabled {
   top: -0.625rem;
   inset-inline: -1.25rem;
   height: 4.5rem;
-  background: linear-gradient(to bottom, var(--color-ink-2) 50%, rgb(31 22 38 / 0));
+  background: linear-gradient(to bottom, var(--color-ink-2) 50%, transparent);
   opacity: 0;
   transition: opacity 160ms ease;
   pointer-events: none;
@@ -1373,28 +1421,29 @@ button:disabled {
   width: 3.25rem;
   height: 3.25rem;
   border-radius: 999px;
-  background: color-mix(in oklab, var(--color-rose) 14%, transparent);
+  background: var(--color-rose-fill);
   color: var(--color-rose);
 }
 
 .dates-empty-mark svg {
-  width: 1.625rem;
+  width: 1.625rem; /* the one large mark in the app */
   height: 1.625rem;
+  stroke-width: 1.6;
 }
 
 .dates-empty h2 {
   margin-top: 1rem;
   font-family: var(--font-serif);
   font-optical-sizing: auto;
-  font-weight: 500;
-  font-size: 1.375rem;
+  font-weight: var(--weight-medium);
+  font-size: var(--title-3);
   line-height: 1.15;
-  letter-spacing: -0.01em;
+  letter-spacing: -0.012em;
 }
 
 .dates-empty p {
   margin-top: 0.375rem;
-  font-size: 0.9375rem;
+  font-size: var(--text-body);
   line-height: 1.45;
   color: var(--color-paper-dim);
 }
@@ -1417,7 +1466,7 @@ button:disabled {
   .weather {
     gap: 0.3rem;
     padding-inline: 0.75rem;
-    font-size: 0.75rem;
+    font-size: var(--text-label);
   }
   .weather span + span::before {
     margin-right: 0.3rem;
@@ -1444,9 +1493,10 @@ button:disabled {
   display: block;
   width: 100%;
   padding: 1rem 1.125rem;
-  border-radius: 1.25rem;
+  border-radius: var(--radius-panel);
   background: var(--color-ink-2);
-  border: 1px solid rgb(248 237 230 / 0.1);
+  border: 1px solid var(--color-line);
+  border-top-color: var(--color-line-2);
   text-align: left;
   overflow: hidden;
   opacity: 1;
@@ -1471,8 +1521,8 @@ button:disabled {
 .mini-title {
   margin-top: 0.625rem;
   font-family: var(--font-serif);
-  font-weight: 500;
-  font-size: 1.375rem;
+  font-weight: var(--weight-medium);
+  font-size: var(--title-3);
   line-height: 1.15;
   letter-spacing: -0.012em;
   text-wrap: balance;
@@ -1480,14 +1530,14 @@ button:disabled {
 
 .mini-line {
   margin-top: 0.375rem;
-  font-size: 0.875rem;
+  font-size: var(--text-small);
   line-height: 1.4;
   color: var(--color-paper-dim);
 }
 
 .mini-reason {
   margin-top: 0.25rem;
-  font-size: 0.875rem;
+  font-size: var(--text-small);
   color: var(--accent);
 }
 
@@ -1498,22 +1548,18 @@ button:disabled {
 /* Something goes with this one: a hint here, the offer itself in its sheet. */
 .mini-add {
   margin-top: 0.375rem;
-  font-size: 0.8125rem;
-  font-weight: 550;
+  font-size: var(--text-caption);
+  font-weight: var(--weight-medium);
   color: var(--accent);
-}
-
-/* In a sheet the offer row sits on the sheet's own surface. */
-.drawer-popup .pair-offer {
-  margin-top: 1rem;
 }
 
 .mini-chevron {
   position: absolute;
   top: 1rem;
   right: 0.875rem;
-  width: 1.125rem;
-  height: 1.125rem;
+  width: var(--icon-sm);
+  height: var(--icon-sm);
+  stroke-width: var(--icon-sm-w);
   color: var(--color-paper-faint);
 }
 
@@ -1530,20 +1576,23 @@ button:disabled {
 
 .empty h2 {
   font-family: var(--font-serif);
-  font-size: 1.625rem;
-  font-weight: 500;
+  font-size: var(--title-2);
+  font-weight: var(--weight-medium);
+  line-height: 1.12;
+  letter-spacing: -0.015em;
+  text-wrap: balance;
   color: var(--color-paper);
 }
 
 /* ------------------------------------------------------------------ drawer */
 
 .drawer-backdrop {
-  --backdrop-opacity: 0.62;
+  --backdrop-opacity: 0.68;
   position: fixed;
   inset: 0;
   min-height: 100dvh;
   z-index: 40;
-  background: #000;
+  background: var(--color-ink-0);
   opacity: calc(var(--backdrop-opacity) * (1 - var(--drawer-swipe-progress, 0)));
   transition: opacity 450ms var(--ease-drawer);
 }
@@ -1585,10 +1634,10 @@ button:disabled {
   max-height: calc(92dvh + var(--bleed));
   margin-bottom: calc(-1 * var(--bleed));
   padding: 0.625rem 1.25rem calc(1.25rem + env(safe-area-inset-bottom, 0px) + var(--bleed));
-  border-radius: 1.5rem 1.5rem 0 0;
+  border-radius: var(--radius-card) var(--radius-card) 0 0;
   background: var(--color-ink-2);
   color: var(--color-paper);
-  border-top: 1px solid rgb(248 237 230 / 0.14); /* bright top edge: light catching the sheet */
+  border-top: 1px solid var(--color-line-2); /* bright top edge: light catching the sheet */
   box-shadow: 0 -1.5rem 4rem rgb(0 0 0 / 0.45);
   outline: 0;
   overflow-y: auto;
@@ -1626,7 +1675,7 @@ button:disabled {
 .drawer-close {
   margin: -0.125rem -0.5rem 0 0;
   background: var(--color-ink-3);
-  border: 1px solid rgb(248 237 230 / 0.14);
+  border: 1px solid var(--color-line-2);
 }
 
 .drawer-handle {
@@ -1634,23 +1683,23 @@ button:disabled {
   height: 0.3rem;
   margin: 0 auto 1rem;
   border-radius: 999px;
-  background: rgb(248 237 230 / 0.28);
+  background: var(--color-line-3);
 }
 
 .drawer-title {
   padding-right: 2.75rem;
   font-family: var(--font-serif);
   font-optical-sizing: auto;
-  font-weight: 500;
-  font-size: 1.625rem;
+  font-weight: var(--weight-medium);
+  font-size: var(--title-2);
   line-height: 1.12;
-  letter-spacing: -0.012em;
+  letter-spacing: -0.015em;
   text-wrap: balance;
 }
 
 .drawer-sub {
   margin-top: 0.375rem;
-  font-size: 0.9375rem;
+  font-size: var(--text-body);
   line-height: 1.45;
   color: var(--color-paper-dim);
 }
@@ -1674,24 +1723,24 @@ button:disabled {
   align-items: baseline;
   gap: 0.6rem; /* hint sits beside the label, clear of the sheet's close button */
   margin-bottom: 0.625rem;
-  font-size: 0.75rem;
-  font-weight: 650;
-  letter-spacing: 0.08em;
+  font-size: var(--text-label);
+  font-weight: var(--weight-strong);
+  letter-spacing: var(--tracking-caps);
   text-transform: uppercase;
   color: var(--color-paper-faint);
 }
 
 .field-label em {
   font-style: normal;
-  font-weight: 400;
+  font-weight: var(--weight-body);
   letter-spacing: 0;
   text-transform: none;
-  font-size: 0.8125rem;
+  font-size: var(--text-caption);
 }
 
 .field-help {
   margin-top: 0.5rem;
-  font-size: 0.8125rem;
+  font-size: var(--text-caption);
   line-height: 1.4;
   color: var(--color-paper-faint);
 }
@@ -1700,10 +1749,10 @@ button:disabled {
   width: 100%;
   min-height: 3rem;
   padding: 0 0.95rem;
-  border-radius: 0.875rem;
-  border: 1px solid rgb(248 237 230 / 0.18);
+  border-radius: var(--radius-field);
+  border: 1px solid var(--color-line-2);
   background: var(--color-ink);
-  font-size: 1rem; /* 16px: iOS does not zoom the page on focus */
+  font-size: var(--text-plus); /* 16px: iOS does not zoom the page on focus */
   color: var(--color-paper);
   color-scheme: dark;
 }
@@ -1748,7 +1797,7 @@ button:disabled {
 .grid-2 label span {
   display: block;
   margin-bottom: 0.375rem;
-  font-size: 0.8125rem;
+  font-size: var(--text-caption);
   color: var(--color-paper-dim);
 }
 
@@ -1759,7 +1808,7 @@ button:disabled {
   gap: 1rem;
   width: 100%;
   min-height: 3rem;
-  font-size: 1rem;
+  font-size: var(--text-plus);
   text-align: left;
 }
 
@@ -1769,7 +1818,7 @@ button:disabled {
   width: 3.1rem;
   height: 1.9rem;
   border-radius: 999px;
-  background: rgb(248 237 230 / 0.18);
+  background: var(--color-fill-3);
   transition: background-color 200ms ease;
 }
 
@@ -1783,21 +1832,25 @@ button:disabled {
   border-radius: 999px;
   background: var(--color-paper);
   box-shadow: 0 1px 3px rgb(0 0 0 / 0.4);
-  transition: transform 220ms var(--ease-out);
+  transition:
+    transform 220ms var(--ease-out),
+    background-color 200ms ease;
 }
 
+/* On is blush, the way a chosen chip and the main button are: one color means "this one". */
 .toggle[aria-checked="true"] i {
-  background: var(--color-outdoors);
+  background: var(--color-paper);
 }
 
 .toggle[aria-checked="true"] i::after {
   transform: translateX(1.2rem);
+  background: var(--color-ink);
 }
 
 /* Cost breakdown and other label / value pairs in a sheet. */
 .rows {
   margin-top: 1.125rem;
-  border-radius: 1rem;
+  border-radius: var(--radius-box);
   border: 1px solid var(--color-line);
   overflow: hidden;
 }
@@ -1807,8 +1860,8 @@ button:disabled {
   justify-content: space-between;
   gap: 1rem;
   padding: 0.7rem 0.95rem;
-  font-size: 0.9375rem;
-  line-height: 1.35;
+  font-size: var(--text-body);
+  line-height: 1.4;
 }
 
 .row + .row {
@@ -1825,8 +1878,8 @@ button:disabled {
 }
 
 .row[data-total="true"] {
-  background: rgb(248 237 230 / 0.05);
-  font-weight: 600;
+  background: var(--color-fill-1);
+  font-weight: var(--weight-strong);
 }
 
 .row[data-total="true"] dt {
@@ -1835,9 +1888,9 @@ button:disabled {
 
 .section-title {
   margin: 1.5rem 0 0.625rem;
-  font-size: 0.75rem;
-  font-weight: 650;
-  letter-spacing: 0.08em;
+  font-size: var(--text-label);
+  font-weight: var(--weight-strong);
+  letter-spacing: var(--tracking-caps);
   text-transform: uppercase;
   color: var(--color-paper-faint);
 }
@@ -1851,15 +1904,20 @@ button:disabled {
   border-top: 0;
 }
 
+/* The name of a date is serif wherever it is read: the card, What's on, the photos, and here. */
 .date-item h3 {
-  font-size: 1rem;
-  font-weight: 600;
-  line-height: 1.3;
+  font-family: var(--font-serif);
+  font-optical-sizing: auto;
+  font-weight: var(--weight-medium);
+  font-size: var(--title-4);
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+  text-wrap: balance;
 }
 
 .date-item p {
-  margin-top: 0.2rem;
-  font-size: 0.875rem;
+  margin-top: 0.25rem;
+  font-size: var(--text-small);
   color: var(--color-paper-dim);
 }
 
@@ -1870,11 +1928,11 @@ button:disabled {
 .date-item .chip {
   min-height: 2.5rem;
   padding: 0 0.85rem;
-  font-size: 0.875rem;
+  font-size: var(--text-small);
 }
 
 .prose {
-  font-size: 1rem;
+  font-size: var(--text-plus);
   line-height: 1.55;
   color: var(--color-paper-dim);
 }
@@ -1882,8 +1940,10 @@ button:disabled {
 .prose h2 {
   margin: 1.75rem 0 0.5rem;
   font-family: var(--font-serif);
-  font-size: 1.375rem;
-  font-weight: 500;
+  font-size: var(--title-3);
+  font-weight: var(--weight-medium);
+  line-height: 1.15;
+  letter-spacing: -0.012em;
   color: var(--color-paper);
 }
 
@@ -1912,7 +1972,7 @@ button:disabled {
 .prose a {
   color: var(--color-paper);
   text-decoration: underline;
-  text-decoration-color: rgb(248 237 230 / 0.35);
+  text-decoration-color: var(--color-line-3);
   text-underline-offset: 0.18em;
 }
 
@@ -2084,10 +2144,7 @@ button:disabled {
   .link-btn:active,
   .reroll:active,
   .back-btn:active,
-  .card-map:active,
-  .pair-add:active,
-  .pair-swap:active,
-  .pair-remove:active {
+  .card-map:active {
     transform: none;
   }
   .turns-done {
@@ -2124,6 +2181,8 @@ button:disabled {
     --color-paper-dim: #e6ded0;
     --color-paper-faint: #c2b9aa;
     --color-line: rgb(248 237 230 / 0.4);
+    --color-line-2: rgb(248 237 230 / 0.5);
+    --color-line-3: rgb(248 237 230 / 0.6);
   }
 }
 
@@ -2149,9 +2208,9 @@ button:disabled {
   max-width: 30rem;
   margin-inline: auto;
   padding: 0.375rem 0.75rem max(env(safe-area-inset-bottom, 0px), 0.375rem);
-  background: rgb(21 14 26 / 0.78);
-  -webkit-backdrop-filter: blur(20px) saturate(160%);
-  backdrop-filter: blur(20px) saturate(160%);
+  background: var(--color-glass);
+  -webkit-backdrop-filter: var(--glass-blur);
+  backdrop-filter: var(--glass-blur);
   border-top: 1px solid var(--color-line); /* a bright top edge: light catching the glass */
   opacity: 1;
   transition: opacity 160ms ease;
@@ -2169,10 +2228,10 @@ button:disabled {
   justify-content: center;
   gap: 0.2rem;
   min-height: 3rem;
-  border-radius: 0.875rem;
-  font-size: 0.6875rem;
-  font-weight: 550;
-  letter-spacing: 0.01em;
+  border-radius: var(--radius-field);
+  font-size: var(--text-micro);
+  font-weight: var(--weight-medium);
+  letter-spacing: var(--tracking-micro);
   color: var(--color-paper-faint);
   transition:
     color 160ms ease,
@@ -2196,8 +2255,9 @@ button:disabled {
 }
 
 .tab-icon svg {
-  width: 1.375rem;
-  height: 1.375rem;
+  width: var(--icon-xl);
+  height: var(--icon-xl);
+  stroke-width: var(--icon-xl-w);
 }
 
 .tab-icon .dot {
@@ -2222,16 +2282,16 @@ button:disabled {
 .page-title {
   font-family: var(--font-serif);
   font-optical-sizing: auto;
-  font-weight: 500;
-  font-size: 2.125rem;
-  line-height: 1.06;
+  font-weight: var(--weight-medium);
+  font-size: var(--title-1);
+  line-height: 1.08;
   letter-spacing: -0.02em;
 }
 
 .page-sub {
   margin-top: 0.5rem;
   max-width: 22rem;
-  font-size: 0.9375rem;
+  font-size: var(--text-body);
   line-height: 1.45;
   color: var(--color-paper-dim);
 }
@@ -2242,7 +2302,7 @@ button:disabled {
 
 .page-foot {
   margin-top: 1.75rem;
-  font-size: 0.8125rem;
+  font-size: var(--text-caption);
   line-height: 1.45;
   text-align: center;
   text-wrap: balance;
@@ -2290,9 +2350,9 @@ button:disabled {
   overflow-x: auto;
   overscroll-behavior-x: contain;
   scrollbar-width: none;
-  background: rgb(21 14 26 / 0.84);
-  -webkit-backdrop-filter: blur(16px);
-  backdrop-filter: blur(16px);
+  background: var(--color-glass);
+  -webkit-backdrop-filter: var(--glass-blur);
+  backdrop-filter: var(--glass-blur);
 }
 
 .ag-filters::-webkit-scrollbar {
@@ -2322,19 +2382,18 @@ button:disabled {
   gap: 0.75rem;
   margin-inline: -1.25rem;
   padding: 0.75rem 1.25rem 0.5rem;
-  background: rgb(21 14 26 / 0.84);
-  -webkit-backdrop-filter: blur(16px);
-  backdrop-filter: blur(16px);
-  font-size: 0.9375rem;
-  font-weight: 650;
-  letter-spacing: -0.005em;
+  background: var(--color-glass);
+  -webkit-backdrop-filter: var(--glass-blur);
+  backdrop-filter: var(--glass-blur);
+  font-size: var(--text-body);
+  font-weight: var(--weight-strong);
   color: var(--color-paper);
 }
 
 .ag-head small {
   margin-left: 0.5rem;
-  font-size: 0.8125rem;
-  font-weight: 400;
+  font-size: var(--text-caption);
+  font-weight: var(--weight-body);
   letter-spacing: 0;
   color: var(--color-paper-faint);
 }
@@ -2344,15 +2403,16 @@ button:disabled {
   align-items: center;
   gap: 0.3rem;
   font-style: normal;
-  font-size: 0.75rem;
-  font-weight: 500;
-  color: var(--color-active);
+  font-size: var(--text-label);
+  font-weight: var(--weight-medium);
+  color: var(--color-rain);
   white-space: nowrap;
 }
 
 .ag-head em svg {
-  width: 0.875rem;
-  height: 0.875rem;
+  width: var(--icon-xs);
+  height: var(--icon-xs);
+  stroke-width: var(--icon-xs-w);
 }
 
 .ag-list {
@@ -2379,13 +2439,13 @@ button:disabled {
 
 /* The press is felt at once: the whole row lights, edge to edge. */
 .ag-row:active {
-  background-color: rgb(248 237 230 / 0.06);
+  background-color: var(--color-fill-1);
 }
 
 .ag-time {
   padding-top: 0.2rem;
-  font-size: 0.875rem;
-  font-weight: 600;
+  font-size: var(--text-small);
+  font-weight: var(--weight-strong);
   font-variant-numeric: tabular-nums;
   white-space: nowrap;
   color: var(--color-paper);
@@ -2393,7 +2453,7 @@ button:disabled {
 
 /* No clock time on the listing: the part of the day, said more quietly. */
 .ag-time[data-exact="false"] {
-  font-weight: 450;
+  font-weight: var(--weight-body);
   color: var(--color-paper-faint);
 }
 
@@ -2410,8 +2470,8 @@ button:disabled {
   overflow: hidden;
   font-family: var(--font-serif);
   font-optical-sizing: auto;
-  font-weight: 500;
-  font-size: 1.1875rem;
+  font-weight: var(--weight-medium);
+  font-size: var(--title-4);
   line-height: 1.2;
   letter-spacing: -0.01em;
 }
@@ -2421,8 +2481,8 @@ button:disabled {
   align-items: center;
   gap: 0.4rem;
   min-width: 0;
-  font-size: 0.8125rem;
-  line-height: 1.35;
+  font-size: var(--text-caption);
+  line-height: 1.4;
   color: var(--color-paper-dim);
 }
 
@@ -2454,23 +2514,24 @@ button:disabled {
   flex: none;
   padding: 0.05rem 0.4rem;
   border-radius: 999px;
-  border: 1px solid rgb(248 237 230 / 0.22);
-  font-size: 0.6875rem;
-  font-weight: 600;
-  letter-spacing: 0.03em;
+  border: 1px solid var(--color-line-2);
+  font-size: var(--text-micro);
+  font-weight: var(--weight-strong);
+  letter-spacing: var(--tracking-micro);
   color: var(--color-paper);
 }
 
 .ag-chevron {
-  width: 1rem;
-  height: 1rem;
+  width: var(--icon-sm);
+  height: var(--icon-sm);
+  stroke-width: var(--icon-sm-w);
   margin-top: 0.3rem;
   color: var(--color-paper-faint);
 }
 
 @media (hover: hover) and (pointer: fine) {
   .ag-row:hover {
-    background-color: rgb(248 237 230 / 0.04);
+    background-color: var(--color-fill-1);
   }
   .tab:hover {
     color: var(--color-paper-dim);
@@ -2511,9 +2572,6 @@ button:disabled {
     -webkit-backdrop-filter: none;
     backdrop-filter: none;
   }
-  .tabbar {
-    border-top-color: rgb(248 237 230 / 0.4);
-  }
 }
 
 /* ---- Linked phones ----------------------------------------------------------------
@@ -2521,15 +2579,15 @@ button:disabled {
    two of you decide, and the shared calendar. */
 .partner-lead {
   margin-top: 0;
-  font-size: 0.9375rem;
+  font-size: var(--text-body);
   line-height: 1.45;
   color: var(--color-paper-dim);
 }
 
 .code-card {
   padding: 1.125rem 1.125rem 1.25rem;
-  border-radius: 1.125rem;
-  border: 1px solid rgb(248 237 230 / 0.14);
+  border-radius: var(--radius-panel);
+  border: 1px solid var(--color-line);
   background: var(--color-ink);
 }
 
@@ -2537,16 +2595,16 @@ button:disabled {
 .code-value {
   font-family: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
   font-size: 2.125rem;
-  font-weight: 600;
+  font-weight: var(--weight-strong);
   line-height: 1.1;
-  letter-spacing: 0.14em;
+  letter-spacing: 0.12em;
   text-align: center;
   color: var(--color-paper);
 }
 
 .code-help {
   margin: 0.625rem 0 1rem;
-  font-size: 0.8125rem;
+  font-size: var(--text-caption);
   line-height: 1.45;
   text-align: center;
   text-wrap: balance;
@@ -2573,8 +2631,8 @@ button:disabled {
 
 .partner-q {
   margin-bottom: 0.625rem;
-  font-size: 0.9375rem;
-  font-weight: 600;
+  font-size: var(--text-body);
+  font-weight: var(--weight-strong);
   color: var(--color-paper);
 }
 
@@ -2586,8 +2644,9 @@ button:disabled {
 
 .chip svg {
   flex: none;
-  width: 1rem;
-  height: 1rem;
+  width: var(--icon-sm);
+  height: var(--icon-sm);
+  stroke-width: var(--icon-sm-w);
 }
 
 /* The one chip in a row that is the answer: filled, like a chosen chip, but a plain button. */
@@ -2595,7 +2654,6 @@ button:disabled {
   background: var(--color-paper);
   border-color: var(--color-paper);
   color: var(--color-ink);
-  font-weight: 600;
 }
 
 /* Three things can sit under a question from the other phone: let them wrap on a narrow screen. */
@@ -2609,10 +2667,10 @@ button:disabled {
   display: flex;
   align-items: center;
   min-height: 2.75rem;
-  font-size: 0.9375rem;
+  font-size: var(--text-small);
   color: var(--color-paper-faint);
   text-decoration: underline;
-  text-decoration-color: rgb(248 237 230 / 0.25);
+  text-decoration-color: var(--color-line-3);
   text-underline-offset: 0.2em;
 }
 
@@ -2628,8 +2686,8 @@ button:disabled {
   min-height: 3.5rem;
   margin-top: 0.875rem;
   padding: 0.625rem 0.75rem;
-  border-radius: 1rem;
-  border: 1px dashed rgb(248 237 230 / 0.26);
+  border-radius: var(--radius-box);
+  border: 1px dashed var(--color-line-3);
   text-align: left;
   --accent: var(--color-food);
   transition:
@@ -2639,7 +2697,7 @@ button:disabled {
 
 .stop-add:active {
   transform: scale(0.985);
-  background-color: rgb(248 237 230 / 0.04);
+  background-color: var(--color-fill-1);
 }
 
 .stop-actions {
@@ -2660,8 +2718,8 @@ button:disabled {
   min-height: 2.75rem;
   padding: 0 0.625rem;
   border-radius: 999px;
-  font-size: 0.875rem;
-  font-weight: 550;
+  font-size: var(--text-small);
+  font-weight: var(--weight-medium);
   color: var(--color-paper-dim);
   transition:
     transform 140ms var(--ease-out),
@@ -2669,13 +2727,14 @@ button:disabled {
 }
 
 .stop-action svg {
-  width: 0.9rem;
-  height: 0.9rem;
+  width: var(--icon-xs);
+  height: var(--icon-xs);
+  stroke-width: var(--icon-xs-w);
 }
 
 .stop-action:active {
   transform: scale(0.96);
-  background-color: rgb(248 237 230 / 0.06);
+  background-color: var(--color-fill-1);
 }
 
 .stop-list {
@@ -2713,7 +2772,7 @@ button:disabled {
 }
 
 .stop-row:active {
-  background-color: rgb(248 237 230 / 0.06);
+  background-color: var(--color-fill-1);
 }
 
 /* The mark that says which one is chosen: an empty ring, or the stop's color with a check. */
@@ -2723,14 +2782,14 @@ button:disabled {
   width: 1.375rem;
   height: 1.375rem;
   border-radius: 999px;
-  border: 1.5px solid rgb(248 237 230 / 0.3);
+  border: 1.5px solid var(--color-line-3);
   color: var(--color-ink);
 }
 
 .stop-mark svg {
-  width: 0.875rem;
-  height: 0.875rem;
-  stroke-width: 3;
+  width: var(--icon-xs);
+  height: var(--icon-xs);
+  stroke-width: 3; /* a tick on a filled disc: heavier than a line icon on purpose */
 }
 
 .stop-row[aria-pressed="true"] .stop-mark {
@@ -2742,19 +2801,19 @@ button:disabled {
   display: grid;
   gap: 0.15rem;
   min-width: 0;
-  font-size: 0.8125rem;
-  line-height: 1.35;
+  font-size: var(--text-small);
+  line-height: 1.4;
   color: var(--color-paper-dim);
 }
 
 .stop-row-text strong {
-  font-size: 1rem;
-  font-weight: 600;
+  font-size: var(--text-plus);
+  font-weight: var(--weight-strong);
   color: var(--color-paper);
 }
 
 .stop-price {
-  font-size: 0.8125rem;
+  font-size: var(--text-small);
   font-variant-numeric: tabular-nums;
   white-space: nowrap;
   color: var(--color-paper-dim);
@@ -2768,7 +2827,7 @@ button:disabled {
 @media (hover: hover) and (pointer: fine) {
   .stop-row:hover,
   .stop-add:hover {
-    background-color: rgb(248 237 230 / 0.04);
+    background-color: var(--color-fill-1);
   }
   .stop-action:hover {
     color: var(--color-paper);
@@ -2805,8 +2864,8 @@ button:disabled {
   width: 2rem;
   height: 2rem;
   border-radius: 999px;
-  border: 1px solid rgb(248 237 230 / 0.16);
-  background: rgb(248 237 230 / 0.06);
+  border: 1px solid var(--color-line-2);
+  background: var(--color-fill-1);
   color: var(--color-paper-dim);
   transition:
     transform 140ms var(--ease-out),
@@ -2823,8 +2882,9 @@ button:disabled {
 }
 
 .card-save svg {
-  width: 1rem;
-  height: 1rem;
+  width: var(--icon-sm);
+  height: var(--icon-sm);
+  stroke-width: var(--icon-sm-w);
   fill: transparent;
   transition: fill 160ms ease;
 }
@@ -2836,8 +2896,8 @@ button:disabled {
 .card-save[aria-pressed="true"],
 .link-save[aria-pressed="true"] {
   color: var(--color-rose);
-  border-color: rgb(255 125 140 / 0.38);
-  background: rgb(255 125 140 / 0.1);
+  border-color: var(--color-rose-line);
+  background: var(--color-rose-fill);
 }
 
 .card-save[aria-pressed="true"] svg,
@@ -2859,8 +2919,9 @@ button:disabled {
 /* What's on: a saved row carries a small heart at the end of its line. */
 .ag-saved {
   flex: none;
-  width: 0.8125rem;
-  height: 0.8125rem;
+  width: var(--icon-xs);
+  height: var(--icon-xs);
+  stroke-width: var(--icon-xs-w);
   margin-left: 0.1rem;
   color: var(--color-rose);
   fill: currentColor;
@@ -2873,10 +2934,10 @@ button:disabled {
   gap: 0.4rem;
   max-width: none;
   margin: 0 0 0.875rem;
-  font-size: 0.75rem;
-  font-weight: 650;
+  font-size: var(--text-label);
+  font-weight: var(--weight-strong);
   line-height: 1.2;
-  letter-spacing: 0.08em;
+  letter-spacing: var(--tracking-caps);
   text-transform: uppercase;
   color: var(--color-paper-faint);
 }
@@ -2886,15 +2947,16 @@ button:disabled {
 }
 
 .hero .hero-label svg {
-  width: 0.9375rem;
-  height: 0.9375rem;
+  width: var(--icon-xs);
+  height: var(--icon-xs);
+  stroke-width: var(--icon-xs-w);
   flex: none;
 }
 
 /* The saved thing about to end, under the buttons. Two lines at most. */
 button.quiet-line {
   padding-inline: 0.5rem;
-  line-height: 1.35;
+  line-height: 1.4;
   text-wrap: balance;
 }
 
@@ -2924,9 +2986,9 @@ button.quiet-line svg {
 .date-item p.date-note {
   margin-top: 0.5rem;
   padding-left: 0.75rem;
-  border-left: 2px solid rgb(255 125 140 / 0.45);
+  border-left: 2px solid var(--color-rose-line);
   font-family: var(--font-serif);
-  font-size: 1rem;
+  font-size: var(--text-plus);
   line-height: 1.4;
   color: var(--color-paper);
 }
@@ -2975,7 +3037,7 @@ button.quiet-line svg {
 
 @media (hover: hover) and (pointer: fine) {
   .card-save:hover {
-    background: rgb(248 237 230 / 0.12);
+    background: var(--color-fill-2);
   }
 }
 
@@ -3013,8 +3075,8 @@ button.quiet-line svg {
   width: 4.75rem;
   aspect-ratio: 1;
   overflow: hidden;
-  border-radius: 0.875rem;
-  background: rgb(248 237 230 / 0.06);
+  border-radius: var(--radius-field);
+  background: var(--color-fill-1);
   scroll-snap-align: start;
   transition: transform 140ms var(--ease-out);
 }
@@ -3042,10 +3104,10 @@ button.quiet-line svg {
 
 @keyframes photo-wait {
   from {
-    background-color: rgb(248 237 230 / 0.05);
+    background-color: var(--color-fill-1);
   }
   to {
-    background-color: rgb(248 237 230 / 0.12);
+    background-color: var(--color-fill-2);
   }
 }
 
@@ -3053,14 +3115,15 @@ button.quiet-line svg {
 .photo-add {
   display: grid;
   place-items: center;
-  border: 1px dashed rgb(248 237 230 / 0.24);
+  border: 1px dashed var(--color-line-3);
   background: transparent;
   color: var(--color-paper-dim);
 }
 
 .photo-add svg {
-  width: 1.25rem;
-  height: 1.25rem;
+  width: var(--icon-lg);
+  height: var(--icon-lg);
+  stroke-width: var(--icon-lg-w);
 }
 
 .photo-add svg[data-busy] {
@@ -3096,15 +3159,15 @@ button.quiet-line svg {
   white-space: nowrap;
   font-family: var(--font-serif);
   font-optical-sizing: auto;
-  font-weight: 500;
-  font-size: 1.1875rem;
-  line-height: 1.25;
+  font-weight: var(--weight-medium);
+  font-size: var(--title-4);
+  line-height: 1.2;
   letter-spacing: -0.01em;
 }
 
 .wall-head small {
   flex: none;
-  font-size: 0.8125rem;
+  font-size: var(--text-caption);
   color: var(--color-paper-faint);
 }
 
@@ -3114,7 +3177,7 @@ button.quiet-line svg {
   grid-template-columns: repeat(3, 1fr);
   gap: 3px;
   overflow: hidden;
-  border-radius: 1rem;
+  border-radius: var(--radius-box);
 }
 
 .wall-grid .photo-tile {
@@ -3140,7 +3203,7 @@ button.quiet-line svg {
   position: fixed;
   inset: 0;
   z-index: 60;
-  background: #07040a;
+  background: var(--color-ink-0);
   transition: opacity 220ms ease;
 }
 
@@ -3229,7 +3292,7 @@ button.quiet-line svg {
   align-items: center;
   justify-content: space-between;
   padding: calc(env(safe-area-inset-top, 0px) + 0.5rem) 0.75rem 1.75rem 1.25rem;
-  background: linear-gradient(to bottom, rgb(7 4 10 / 0.72), rgb(7 4 10 / 0));
+  background: linear-gradient(to bottom, color-mix(in srgb, var(--color-ink-0) 72%, transparent), transparent);
 }
 
 .viewer-foot {
@@ -3237,7 +3300,7 @@ button.quiet-line svg {
   align-items: flex-end;
   gap: 0.75rem;
   padding: 3rem 1.25rem calc(env(safe-area-inset-bottom, 0px) + 1.125rem);
-  background: linear-gradient(to top, rgb(7 4 10 / 0.9) 30%, rgb(7 4 10 / 0));
+  background: linear-gradient(to top, color-mix(in srgb, var(--color-ink-0) 90%, transparent) 30%, transparent);
 }
 
 .viewer-in[data-bare] .viewer-top,
@@ -3247,15 +3310,16 @@ button.quiet-line svg {
 }
 
 .viewer-count {
-  font-size: 0.875rem;
+  font-size: var(--text-small);
   font-variant-numeric: tabular-nums;
   color: var(--color-paper-dim);
 }
 
 .viewer .icon-btn {
-  background: rgb(248 237 230 / 0.12);
-  -webkit-backdrop-filter: blur(14px);
-  backdrop-filter: blur(14px);
+  background: var(--color-fill-3);
+  border: 1px solid var(--color-line-2);
+  -webkit-backdrop-filter: var(--glass-blur);
+  backdrop-filter: var(--glass-blur);
 }
 
 .viewer-words {
@@ -3266,8 +3330,8 @@ button.quiet-line svg {
 .viewer-title {
   font-family: var(--font-serif);
   font-optical-sizing: auto;
-  font-weight: 500;
-  font-size: 1.25rem;
+  font-weight: var(--weight-medium);
+  font-size: var(--title-4);
   line-height: 1.2;
   letter-spacing: -0.01em;
   text-wrap: balance;
@@ -3275,16 +3339,16 @@ button.quiet-line svg {
 
 .viewer-sub {
   margin-top: 0.25rem;
-  font-size: 0.8125rem;
+  font-size: var(--text-caption);
   color: var(--color-paper-dim);
 }
 
 .viewer-note {
   margin-top: 0.625rem;
   padding-left: 0.75rem;
-  border-left: 2px solid rgb(255 125 140 / 0.45);
+  border-left: 2px solid var(--color-rose-line);
   font-family: var(--font-serif);
-  font-size: 1rem;
+  font-size: var(--text-plus);
   line-height: 1.4;
 }
 
@@ -3302,8 +3366,8 @@ button.quiet-line svg {
   place-items: center;
   width: 2.75rem;
   height: 2.75rem;
-  border-radius: 0.875rem;
-  border: 1px solid rgb(248 237 230 / 0.18);
+  border-radius: var(--radius-field);
+  border: 1px solid var(--color-line-2);
   background: var(--color-ink);
   color: var(--color-paper-dim);
   transition:
@@ -3317,13 +3381,14 @@ button.quiet-line svg {
 }
 
 .note-photo svg {
-  width: 1.25rem;
-  height: 1.25rem;
+  width: var(--icon-lg);
+  height: var(--icon-lg);
+  stroke-width: var(--icon-lg-w);
 }
 
 .note-photo:has(b) {
   color: var(--color-rose);
-  border-color: rgb(255 125 140 / 0.38);
+  border-color: var(--color-rose-line);
 }
 
 /* How many are on the date so far. */
@@ -3338,8 +3403,8 @@ button.quiet-line svg {
   padding: 0 0.3rem;
   border-radius: 999px;
   background: var(--color-rose);
-  font-size: 0.6875rem;
-  font-weight: 700;
+  font-size: var(--text-micro);
+  font-weight: var(--weight-strong);
   line-height: 1;
   font-variant-numeric: tabular-nums;
   color: var(--color-ink);
