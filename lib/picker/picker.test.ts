@@ -19,7 +19,9 @@ import {
   openText,
   pairLine,
   pairOfferTitle,
+  pairPriceText,
   planTitle,
+  priceText,
   repeatWords,
   stackedCostText,
   stackedTitle,
@@ -299,8 +301,9 @@ test("what was not confirmed is said once, quietly", () => {
   const pick = runPicker(catalog, filters({ when: "weekend", budget: "splurge" }), env());
   for (const c of pick.candidates) {
     const line = unconfirmedText(c);
-    assert.ok(!/check the listing/.test(costText(c) + whenText(c, "2026-12-10") + whereText(c)), `${c.id} hedges inside a fact`);
-    if (c.cost.activity === null) assert.match(line ?? "", /^Not confirmed: .*price/);
+    assert.ok(!/check the listing/.test((costText(c) ?? "") + whenText(c, "2026-12-10") + whereText(c)), `${c.id} hedges inside a fact`);
+    // A missing price is not hedged anywhere: the card says nothing and the details say "not listed".
+    assert.ok(!/price/.test(line ?? ""), `${c.id}: ${line}`);
     if (line) assert.ok(!/[\u2012-\u2015]/.test(line));
   }
   const listed = pick.candidates.find((c) => c.type === "spot" && c.checked);
@@ -314,12 +317,13 @@ test("the card keeps only what could spoil the night, and says what the food is"
   assert.ok(pick.candidates.length > 20);
   for (const c of pick.candidates) {
     const onCard = cardCautionText(c);
-    // A price nobody confirmed is said by the cost line ("Usually ..."), not twice.
+    // A price the listing does not give is not shown at all: no "usually" guessed from the kind of date.
     assert.ok(!onCard || !/price/.test(onCard), `${c.id}: ${onCard}`);
-    if (c.cost.activity === null) assert.match(costText(c), /^Usually/, `${c.id}: ${costText(c)}`);
+    if (c.cost.activity === null) assert.equal(costText(c), null, `${c.id}: ${costText(c)}`);
+    else assert.ok(!/usually/i.test(costText(c) ?? ""), `${c.id}: ${costText(c)}`);
     if (!c.flags.unconfirmed && !c.flags.timeUnknown && !c.flags.showsVary && !c.flags.hoursUnknown && !(c.place?.approximate && !c.mapsQuery)) assert.equal(onCard, null);
-    // The details sheet still lists everything.
-    if (c.cost.activity === null) assert.match(unconfirmedText(c) ?? "", /price/);
+    // The details sheet's list of what is not confirmed leaves the price out too.
+    assert.ok(!/price/.test(unconfirmedText(c) ?? ""));
   }
   const eats = pick.candidates.filter((c) => c.kind.id === "new-restaurant");
   assert.ok(eats.length > 0, "no restaurants offered");
@@ -439,7 +443,8 @@ test("a stacked date only adds a place that is near, open and inside the budget"
   assert.equal(dinner.label, "dinner");
   assert.equal(pairOfferTitle(dinner), "Add dinner after");
   assert.equal(stackedTitle("Albany Bulb", dinner.name, dinner.order), `Albany Bulb, then ${dinner.name}`);
-  assert.match(stackedCostText(sunset, dinner), /for two, in all$/);
+  // A free sunset and a dinner: the total when the dinner's price is known, else what is known and what it leaves out.
+  assert.match(stackedCostText(sunset, dinner) ?? "", dinner.costConfirmed ? /^About \$\d+( to \$\d+)? for two, in all$/ : /^Free, not counting dinner$/);
   const ics = buildIcs(sunset, new Date("2026-12-10T18:00:00Z"), dinner);
   assert.ok(ics.replace(/\r\n /g, "").includes(`SUMMARY:Date: Albany Bulb\\, then ${dinner.name}`), "the calendar entry names both stops");
 
@@ -787,4 +792,67 @@ test("a date can be stacked with food or with a second thing to do, and only hon
   assert.match(pairOfferTitle(second), /^(After|Before): /);
   assert.ok(pairLine(second).startsWith(second.name));
   assert.equal(defaultFilters(settings).stack, "one", "stacking is asked for, never assumed");
+});
+
+test("a price is only shown when it is there, and in the fewest honest words", () => {
+  // A listing's own ticket price: exact, no "about".
+  assert.equal(priceText([50, 50], "listed"), "$50");
+  // Tiers close together stay a range. Tiers far apart (members $25, VIP $60) become "from" the low end.
+  assert.equal(priceText([24, 30], "listed"), "$24 to $30");
+  assert.equal(priceText([50, 120], "listed"), "from $50");
+  assert.equal(priceText([0, 40], "listed"), "free to $40");
+  // What a place tends to run: always "about", and a wide spread becomes its middle, not "$40 to $100".
+  assert.equal(priceText([40, 100], "usual"), "about $70");
+  assert.equal(priceText([16, 24], "usual"), "about $16 to $24");
+  assert.equal(priceText([60, 60], "usual"), "about $60");
+  assert.equal(priceText([120, 260], "usual"), "about $190");
+  assert.equal(priceText([0, 30], "usual"), "up to about $30");
+  assert.equal(priceText([0, 0], "usual"), "Free");
+  assert.equal(priceText([0, 0], "listed"), "Free");
+
+  const pick = runPicker(catalog, filters({ when: "weekend", distance: "adventure", budget: "splurge" }), env());
+  for (const c of pick.candidates) {
+    const text = costText(c);
+    if (c.cost.activity === null) {
+      assert.equal(text, null, `${c.title} has no listed price, so none is shown`);
+      continue;
+    }
+    assert.ok(text, c.title);
+    // No range wider than half again its low end ever reaches the card.
+    const range = /\$(\d+) to \$(\d+)/.exec(text);
+    if (range) assert.ok(Number(range[2]) <= Number(range[1]) * 1.5 || Number(range[2]) - Number(range[1]) <= 15, `${c.title}: ${text}`);
+    assert.ok(!/[\u2012-\u2015]/.test(text));
+  }
+  assert.ok(pick.candidates.some((c) => c.cost.activity === null), "some listings give no price");
+  assert.ok(pick.candidates.some((c) => /^About \$\d+ for two$/.test(costText(c) ?? "")), "a wide estimate is one figure");
+
+  // Stacked: a total only when both prices are known. Otherwise the one that is known, and what it leaves out.
+  const e = env({ settings: { ...settings, budget: 150, distance: "adventure" } });
+  const f = filters({ when: "weekend", distance: "adventure" });
+  const all = runPicker(catalog, f, e).candidates;
+  let both = 0;
+  let oneSided = 0;
+  for (const c of all) {
+    for (const slot of addSlots(c, catalog, e, f, all)) {
+      for (const p of slot.options) {
+        const text = stackedCostText(c, p);
+        const price = pairPriceText(p);
+        assert.equal(price === null, !p.costConfirmed, "an option's price is shown only when it is known");
+        if (c.cost.activity !== null && p.costConfirmed) {
+          both++;
+          assert.ok(text === "Free" || /for two, in all$/.test(text ?? ""), `${c.title} + ${p.name}: ${text}`);
+        } else if (c.cost.activity !== null) {
+          oneSided++;
+          assert.match(text ?? "", /, not counting /, `${c.title} + ${p.name}: ${text}`);
+        } else if (p.costConfirmed && p.cost[1] > 0) {
+          oneSided++;
+          assert.match(text ?? "", / for two for /, `${c.title} + ${p.name}: ${text}`);
+        } else {
+          assert.equal(text, null);
+        }
+        assert.ok(!/usually/i.test(text ?? ""));
+      }
+    }
+  }
+  assert.ok(both > 10 && oneSided > 0, `${both} with both prices, ${oneSided} with one`);
 });

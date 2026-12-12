@@ -1,7 +1,7 @@
 "use client";
 
 import { ChevronRight, Clock, Hourglass, Map as MapIcon, MapPin, Ticket, Wallet } from "lucide-react";
-import { AddOn, type Adding } from "./AddOn";
+import { AddStopButton, StopActions, type Adding } from "./SecondStop";
 import type { CSSProperties } from "react";
 import {
   cardCautionText,
@@ -59,6 +59,7 @@ export function BigCard({
   leaving,
   onMore,
   add,
+  onStops,
 }: {
   c: Scored;
   today: string;
@@ -69,12 +70,16 @@ export function BigCard({
   onMore: () => void;
   /** what can be added to this idea, and what has been */
   add: Adding;
+  /** open the full list of second stops */
+  onStops: () => void;
 }) {
   const when = whenLine(c, today, dayLabel);
   const caution = cardCautionText(c);
   // A place's summary is its cuisine, which the line under the title already says.
   const tip = c.tips ?? (c.type === "spot" || c.summary === c.reason ? null : c.summary);
   const p = add.added;
+  // A price only when there is one: a listing that gives none gets no cost line at all.
+  const cost = p ? stackedCostText(c, p) : costText(c);
 
   const mainStop = { key: "main", name: c.title, line: when ?? c.place?.label ?? null, group: c.kind.group };
   const addStop = p
@@ -150,6 +155,7 @@ export function BigCard({
           ))}
         </ol>
       )}
+      {p && <StopActions add={add} onAll={onStops} />}
       <div className="facts" style={step(3)}>
         <p className="fact">
           <MapPin aria-hidden="true" />
@@ -167,10 +173,12 @@ export function BigCard({
             <span>Plan on {durationText(c.minutes + p.addsMinutes)}</span>
           </p>
         )}
-        <p className="fact">
-          <Wallet aria-hidden="true" />
-          <span>{p ? stackedCostText(c, p) : costText(c)}</span>
-        </p>
+        {cost && (
+          <p className="fact">
+            <Wallet aria-hidden="true" />
+            <span>{cost}</span>
+          </p>
+        )}
         {c.flags.booking && (
           <p className="fact">
             <Ticket aria-hidden="true" />
@@ -184,17 +192,12 @@ export function BigCard({
           {tip}
         </p>
       )}
-      <AddOn add={add} style={step(5)} />
+      <AddStopButton add={add} onOpen={onStops} style={step(5)} />
       <div className="card-foot" style={step(6)}>
         <button type="button" className="more-btn" onClick={onMore}>
           Details
           <ChevronRight aria-hidden="true" />
         </button>
-        {p && (
-          <button type="button" className="pair-remove" onClick={add.onUnpair}>
-            Remove {p.role === "pickup" ? "the pickup" : p.role === "activity" ? "the second stop" : p.label.replace(/^an? /, "")}
-          </button>
-        )}
       </div>
     </article>
   );
@@ -228,7 +231,7 @@ export function MiniCard({
       <ChevronRight className="mini-chevron" aria-hidden="true" />
       <h3 className="mini-title">{paired && offer ? stackedTitle(c.title, offer.name, offer.order) : c.title}</h3>
       <p className="mini-line">{whereText(c)}</p>
-      <p className="mini-line">{when ? `${when} · ${costText(c)}` : costText(c)}</p>
+      {(when || costText(c)) && <p className="mini-line">{[when, costText(c)].filter(Boolean).join(" · ")}</p>}
       {(c.cuisine || reason) && (
         <p className="mini-reason">
           {c.cuisine && <span className="mini-what">{c.cuisine}</span>}

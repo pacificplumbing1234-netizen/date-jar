@@ -122,3 +122,20 @@ So pairing works for about two thirds of ideas now. About 15 more food places ne
 5. Fill the catalog gaps: food near the remote parks, pickup near the five picnic parks without any.
 
 Steps 2 and 3 are the feature Blake asked for. Step 1 has to come first.
+
+## 7. The second stop, redone (2026-12-11, later)
+
+Blake's report after using it: two options were shown and there was no way to go through more, and the prices looked odd with their big ranges.
+
+What was wrong with the first version: it showed one option at a time behind "Show another" (a carousel in all but name), and once a stop was added the only control was Remove, so changing it meant removing and starting over. A date planned "with food" arrived already stacked, which hid the choosing entirely.
+
+What it is now, and why:
+
+- **A list, not one at a time.** Options are compared side by side: name, what it is, how far, open until when, and a price only when one is known. People choose better from a short, grouped list than by cycling through cards they cannot see together.
+- **Groups a person would ask for.** "Dinner before", "Dessert after", "Something after". Only groups that really fit are shown.
+- **A default for the undecided.** "Pick one for us" keeps the jar's character for the second stop too.
+- **Controls where the thing is.** A chosen second stop has Another, All N and Remove directly under it, on the card and in the details sheet. "Another" stays with the same kind of stop when it can and has no limit: the first idea is a draw (the research report found a choice that feels final is liked more), the second stop is plainly a choice.
+- **One way in.** A card with one stop asks one question, "Add a second stop", and says underneath what kinds are on offer.
+
+Prices changed at the same time: nothing is shown when the listing gives no price, and what is shown is tighter ("from $50" for wide ticket tiers, the way ticket sellers say it; "about $70" for what a dinner tends to run).
+

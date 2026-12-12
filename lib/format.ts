@@ -1,6 +1,12 @@
 // Words for the numbers on a card. Every estimate says "about". What could not
 // be confirmed is named once, in one quiet line (unconfirmedText), not hedged
 // inside each fact.
+//
+// Prices (Blake, 2026-12-11): only a price that is really there is shown. When
+// a listing gives none, the card says nothing about cost and the details say
+// "not listed": no "usually $40 to $100" guessed from the kind of date. And a
+// price is said in the fewest honest words (priceText): a range only when it
+// is tight.
 import { dayLabel, formatClock, monthDay, weekdayName, weekdayOf } from "./picker/time";
 import type { Pairing } from "./picker/pair";
 import type { Candidate, DateEntry, Scored } from "./picker/types";
@@ -16,20 +22,43 @@ export function rangeText(range: [number, number]): string {
   return `about ${usd(lo)} to ${usd(hi)}`;
 }
 
-/** "About $40 to $70 for two", or "Usually ..." when the listing gave no price. */
-export function costText(c: Candidate): string {
+/** A figure people would say: to the nearest $5, or $10 once it is over $100. */
+const rounded = (n: number) => (n < 100 ? Math.round(n / 5) * 5 : Math.round(n / 10) * 10);
+
+/**
+ * A price in the fewest honest words, for two.
+ *
+ * "listed" is a price a listing states (tickets): exact figures, and when the
+ * tiers spread wide (members $25, VIP $60) the low end with "from", the way
+ * ticket sellers say it. "usual" is what a place tends to run (a dinner, a
+ * tasting): always "about", and a wide spread becomes its middle figure
+ * instead of a range that says little.
+ */
+export function priceText(range: [number, number], kind: "listed" | "usual"): string {
+  const lo = Math.round(range[0]);
+  const hi = Math.round(range[1]);
+  if (hi === 0) return "Free";
+  const about = kind === "usual" ? "about " : "";
+  if (lo === hi) return `${about}${usd(lo)}`;
+  if (lo === 0) return kind === "listed" ? `free to ${usd(hi)}` : `up to about ${usd(hi)}`;
+  const tight = hi <= lo * 1.5 || hi - lo <= 15;
+  if (tight) return `${about}${usd(lo)} to ${usd(hi)}`;
+  return kind === "listed" ? `from ${usd(lo)}` : `about ${usd(rounded((lo + hi) / 2))}`;
+}
+
+/** Whether a candidate's price is a listing's own figure (an event's tickets) or what a place tends to run. */
+export const priceKind = (c: Candidate): "listed" | "usual" =>
+  (c.type === "event" || c.type === "recurring" || c.type === "annual") && !c.cost.food && c.cost.toll + c.cost.parking === 0 ? "listed" : "usual";
+
+/** "$50 for two", "From $50 for two", "About $70 for two". Null when the listing gives no price: then nothing is said. */
+export function costText(c: Candidate): string | null {
+  if (c.cost.activity === null) return null;
   const extras = c.cost.toll + c.cost.parking;
-  if (c.cost.activity === null) {
-    // The listing gave no price: say what this kind of date usually runs. unconfirmedText says the rest.
-    const usual = rangeText(c.cost.total);
-    const lead = usual === "Free" ? "Usually free" : `Usually ${usual} for two`;
-    return `${lead}${extras > 0 ? " with toll and parking" : ""}`;
-  }
   // A free museum across the bay still costs the bridge and a parking spot.
   if (c.cost.activity[1] === 0 && !c.cost.food && extras > 0) return `Free, plus about ${usd(extras)} toll and parking`;
-  const t = rangeText(c.cost.total);
+  const t = priceText(c.cost.total, priceKind(c));
   if (t === "Free") return "Free";
-  return `${t.charAt(0).toUpperCase()}${t.slice(1)} for two`;
+  return `${capitalize(t)} for two`;
 }
 
 export function whereText(c: Candidate): string {
@@ -122,7 +151,8 @@ export function unconfirmedText(c: Candidate, withPrice = true): string | null {
   if (c.flags.timeUnknown) items.push("start time");
   if (c.flags.showsVary) items.push("what is on that night");
   if (c.flags.hoursUnknown) items.push("opening hours");
-  if (withPrice && c.cost.activity === null) items.push("price");
+  // A missing price is not on this list any more: the details say "not listed" where the price would be.
+  void withPrice;
   if (c.place?.approximate && !c.mapsQuery) items.push("address");
   if (items.length === 0) return null;
   const line = `Not confirmed: ${listJoin(items)}.`;
@@ -213,12 +243,22 @@ export function stackedTitle(main: string, other: string, order: "before" | "aft
 }
 
 /** Cost for both stops: "About $40 to $80 for two, in all", or "Usually ..." when either price is not from a listing. */
-export function stackedCostText(c: Candidate, p: Pairing): string {
-  const total: [number, number] = [c.cost.total[0] + p.cost[0], c.cost.total[1] + p.cost[1]];
-  const t = rangeText(total);
-  if (t === "Free") return "Free";
-  const confirmed = c.cost.activity !== null && p.costConfirmed;
-  return `${confirmed ? capitalize(t) : `Usually ${t}`} for two, in all`;
+export function stackedCostText(c: Candidate, p: Pairing): string | null {
+  const mainKnown = c.cost.activity !== null;
+  const other = p.role === "pickup" ? "the food" : p.role === "activity" ? "the second stop" : p.label;
+  if (mainKnown && p.costConfirmed) {
+    const t = priceText([c.cost.total[0] + p.cost[0], c.cost.total[1] + p.cost[1]], "usual");
+    return t === "Free" ? "Free" : `${capitalize(t)} for two, in all`;
+  }
+  // Only one of the two has a price: say that one, and say what it leaves out.
+  if (mainKnown) return `${costText(c)}, not counting ${other}`;
+  if (p.costConfirmed) return p.cost[1] === 0 ? null : `${capitalize(priceText(p.cost, "usual"))} for two for ${other}`;
+  return null;
+}
+
+/** An add-on's own price for a list of options: "about $50", "Free", or nothing when it is not known. */
+export function pairPriceText(p: Pairing): string | null {
+  return p.costConfirmed ? priceText(p.cost, "usual") : null;
 }
 
 /** A saved plan's title, with its second stop when it has one. */

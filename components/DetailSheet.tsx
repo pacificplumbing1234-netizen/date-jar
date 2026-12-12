@@ -1,6 +1,7 @@
 "use client";
 
-import { CalendarPlus, Clock, ExternalLink, Hourglass, Info, Lock, Map as MapIcon, MapPin, Minus, Send, Tag, TrainFront, Utensils, Wallet } from "lucide-react";
+import { CalendarPlus, Clock, ExternalLink, Hourglass, Info, Lock, Map as MapIcon, MapPin, Send, Tag, TrainFront, Utensils, Wallet } from "lucide-react";
+import { useState } from "react";
 import {
   capitalize,
   checkedText,
@@ -9,7 +10,8 @@ import {
   openText,
   pairGapText,
   pairOpenText,
-  rangeText,
+  priceKind,
+  priceText,
   SETTING_LABEL,
   unconfirmedText,
   whenText,
@@ -17,7 +19,7 @@ import {
 } from "@/lib/format";
 import { downloadIcs, mapsUrl } from "@/lib/picker/links";
 import type { Scored } from "@/lib/picker/types";
-import { AddOn, type Adding } from "./AddOn";
+import { AddStopButton, StopActions, StopList, type Adding } from "./SecondStop";
 import { groupVars, KindChip } from "./KindChip";
 import { Sheet } from "./Sheet";
 
@@ -64,8 +66,12 @@ export function DetailSheet({
   /** linked phones set to "we both say yes": locking in sends it to this person first */
   askName?: string | null;
 }) {
+  // The list of second stops opens in place, inside this sheet (a sheet on a sheet is one too many).
+  const [listOpen, setListOpen] = useState(false);
   if (!c) return null;
   const pair = add.added;
+  const cost = costText(c);
+  const extras = c.cost.toll + c.cost.parking;
   // The same quiet line as the card, plus practical notes. No alarm colors: these are facts, not warnings.
   const cautions = [
     unconfirmedText(c),
@@ -96,10 +102,12 @@ export function DetailSheet({
             <Clock aria-hidden="true" />
             <span>{whenText(c, today)}</span>
           </p>
-          <p className="fact">
-            <Wallet aria-hidden="true" />
-            <span>{costText(c)}</span>
-          </p>
+          {cost && (
+            <p className="fact">
+              <Wallet aria-hidden="true" />
+              <span>{cost}</span>
+            </p>
+          )}
         </div>
       )}
       <div className="facts">
@@ -153,7 +161,7 @@ export function DetailSheet({
         </button>
       </div>
 
-      <AddOn add={add} />
+      {!pair && <AddStopButton add={add} onOpen={() => setListOpen((v) => !v)} />}
 
       {pair && (
         <>
@@ -181,13 +189,11 @@ export function DetailSheet({
               <ExternalLink aria-hidden="true" />
               Listing
             </a>
-            <button type="button" className="link-btn" onClick={add.onUnpair}>
-              <Minus aria-hidden="true" />
-              Remove
-            </button>
           </div>
+          <StopActions add={add} onAll={() => setListOpen((v) => !v)} />
         </>
       )}
+      {listOpen && add.total > 0 && <StopList add={add} onPicked={() => setListOpen(false)} />}
 
       {cautions.length > 0 && (
         <div className="notes mt-4">
@@ -201,41 +207,51 @@ export function DetailSheet({
       )}
       {checked && <p className="checked-line">{checked}</p>}
 
-      <h3 className="section-title">Cost for two, roughly</h3>
-      <dl className="rows" style={{ marginTop: 0 }}>
-        <div className="row">
-          <dt>{activityLabel(c)}</dt>
-          <dd>{c.cost.activity ? rangeText(c.cost.activity) : `usually ${rangeText(c.cost.assumed).toLowerCase()}`}</dd>
-        </div>
-        {c.cost.food && (
+      <h3 className="section-title">Cost for two</h3>
+      {c.cost.activity === null && !c.cost.food && extras === 0 && !pair ? (
+        // Nothing is known: say so in a line, and guess nothing.
+        <p className="field-help" style={{ marginTop: 0 }}>
+          The listing gives no price.{c.url ? " Check it before you go." : ""}
+        </p>
+      ) : (
+        <dl className="rows" style={{ marginTop: 0 }}>
           <div className="row">
-            <dt>Food and drinks</dt>
-            <dd>{rangeText(c.cost.food)}</dd>
+            <dt>{activityLabel(c)}</dt>
+            <dd>{c.cost.activity ? priceText(c.cost.activity, priceKind(c)) : "not listed"}</dd>
           </div>
-        )}
-        {c.cost.toll > 0 && (
-          <div className="row">
-            <dt>Bridge toll</dt>
-            <dd>{money(c.cost.toll)}</dd>
-          </div>
-        )}
-        {c.cost.parking > 0 && (
-          <div className="row">
-            <dt>Parking in the city</dt>
-            <dd>about {money(c.cost.parking)}</dd>
-          </div>
-        )}
-        {pair && (
-          <div className="row">
-            <dt>{capitalize(pair.label.replace(/^an? /, ""))}</dt>
-            <dd>{pair.costConfirmed ? rangeText(pair.cost) : `usually ${rangeText(pair.cost).toLowerCase()}`}</dd>
-          </div>
-        )}
-        <div className="row" data-total="true">
-          <dt>Total</dt>
-          <dd>{rangeText(pair ? [c.cost.total[0] + pair.cost[0], c.cost.total[1] + pair.cost[1]] : c.cost.total)}</dd>
-        </div>
-      </dl>
+          {c.cost.food && (
+            <div className="row">
+              <dt>Food and drinks</dt>
+              <dd>{priceText(c.cost.food, "usual")}</dd>
+            </div>
+          )}
+          {c.cost.toll > 0 && (
+            <div className="row">
+              <dt>Bridge toll</dt>
+              <dd>{money(c.cost.toll)}</dd>
+            </div>
+          )}
+          {c.cost.parking > 0 && (
+            <div className="row">
+              <dt>Parking in the city</dt>
+              <dd>about {money(c.cost.parking)}</dd>
+            </div>
+          )}
+          {pair && (
+            <div className="row">
+              <dt>{capitalize(pair.label.replace(/^an? /, ""))}</dt>
+              <dd>{pair.costConfirmed ? priceText(pair.cost, "usual") : "not listed"}</dd>
+            </div>
+          )}
+          {/* A total only when every part of it is known. */}
+          {c.cost.activity && (!pair || pair.costConfirmed) && (
+            <div className="row" data-total="true">
+              <dt>Total</dt>
+              <dd>{pair ? priceText([c.cost.total[0] + pair.cost[0], c.cost.total[1] + pair.cost[1]], "usual") : priceText(c.cost.total, priceKind(c))}</dd>
+            </div>
+          )}
+        </dl>
+      )}
       {c.costNote && <p className="field-help">{c.costNote}</p>}
 
       {(c.summary || c.tips || c.hoursNote || c.note) && (

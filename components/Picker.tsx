@@ -20,7 +20,7 @@ import type { DateEntry, Env, Filters, PickResult, Rating, Scored, Settings, Sta
 import { fetchForecast, sunFor, windowWeather, type Forecast } from "@/lib/picker/weather";
 import { loadDates, loadNevers, loadSettings, RATING_LABELS, saveDates, saveNevers, saveSettings } from "@/lib/storage";
 import { ActionBar } from "./ActionBar";
-import type { Adding } from "./AddOn";
+import { StopSheet, type Adding } from "./SecondStop";
 import { AgendaView, type AgendaSpan } from "./AgendaView";
 import { DatesView } from "./DatesView";
 import { JarDraw } from "./JarDraw";
@@ -121,6 +121,8 @@ export function Picker({ catalog, linking }: { catalog: Catalog; linking: boolea
   const timer = useRef<ReturnType<typeof setTimeout> | null>(null);
   // Stacking, per idea on screen: which add-on is on offer, and whether it has been added.
   const [pairs, setPairs] = useState<Record<string, { slot: string; i: number; on: boolean }>>({});
+  // The full list of second stops for the idea on the card.
+  const [stopsOpen, setStopsOpen] = useState(false);
   // When the reveal on screen ends (performance.now() time). 0 when none is playing.
   const revealUntil = useRef(0);
   // "Lock it in": the card settles, then the home hero arrives as the plan.
@@ -486,17 +488,25 @@ export function Picker({ catalog, linking }: { catalog: Catalog; linking: boolea
     const offer = list[index] ?? null;
     const put = (next: { slot: string; i: number; on: boolean }) => c && setPairs((all) => ({ ...all, [c.id]: next }));
     const key = slot?.key ?? "";
+    // Every option, to pick another from. "Another" stays with the same kind of stop when it can
+    // (another dinner, not suddenly a bookstore), and never lands on the one already chosen.
+    const every = slots.flatMap((x) => x.options.map((_, i) => ({ slot: x.key, i })));
+    const others = every.filter((o) => !(at.on && o.slot === key && o.i === index));
+    const alike = others.filter((o) => o.slot === key);
+    const from = at.on && alike.length > 0 ? alike : others;
     return {
       slots,
-      slotKey: slot?.key ?? null,
-      offer,
-      index: index + 1,
-      total: list.length,
+      total: every.length,
       added: at.on ? offer : null,
-      onSlot: (next) => put({ slot: next, i: 0, on: false }),
-      onPair: () => put({ slot: key, i: at.i, on: true }),
-      onAnother: list.length > 1 ? () => put({ slot: key, i: at.i + 1, on: false }) : undefined,
-      onUnpair: () => put({ slot: key, i: at.i, on: false }),
+      onChoose: (slotKey, i) => put({ slot: slotKey, i, on: true }),
+      onShuffle:
+        from.length > 0
+          ? () => {
+              const next = from[Math.floor(Math.random() * from.length)];
+              put({ slot: next.slot, i: next.i, on: true });
+            }
+          : undefined,
+      onRemove: () => put({ slot: key, i: at.i, on: false }),
     };
   };
   const drawn = stackOf(result?.mode === "surprise" ? result.current : null);
@@ -833,6 +843,7 @@ export function Picker({ catalog, linking }: { catalog: Catalog; linking: boolea
                   leaving={cardLeaving}
                   onMore={() => openDetail(result.current!)}
                   add={drawn}
+                  onStops={() => setStopsOpen(true)}
                 />
               </div>
               <ActionBar
@@ -863,7 +874,7 @@ export function Picker({ catalog, linking }: { catalog: Catalog; linking: boolea
                     dayLabel={strip.label}
                     index={i}
                     reason={threeReasons.each[i]}
-                    offer={stackOf(c).offer}
+                    offer={stackOf(c).added ?? stackOf(c).slots[0]?.options[0] ?? null}
                     paired={stackOf(c).added !== null}
                     onOpen={() => openDetail(c)}
                   />
@@ -925,7 +936,9 @@ export function Picker({ catalog, linking }: { catalog: Catalog; linking: boolea
           setSettings(next);
         }}
       />
+      <StopSheet open={stopsOpen && Boolean(result?.current)} onOpenChange={setStopsOpen} title={result?.current?.title ?? ""} add={drawn} />
       <DetailSheet
+        key={detail?.id ?? "none"}
         c={detail}
         today={result?.today ?? today}
         open={detailOpen}

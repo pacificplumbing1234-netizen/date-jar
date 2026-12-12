@@ -2616,90 +2616,168 @@ button:disabled {
   text-underline-offset: 0.2em;
 }
 
-/* ---- Add to this date? --------------------------------------------------------------
-   Once an idea is on screen, the next question: food, or a second thing to do. A few
-   chips for what fits, one option at a time under them, and no limit on looking. */
-.addon {
-  margin-top: 1rem;
-  padding-top: 1rem;
-  border-top: 1px solid var(--color-line);
-}
-
-.addon-head {
-  font-size: 0.75rem;
-  font-weight: 650;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--color-paper-faint);
-}
-
-.addon-slots {
-  display: flex;
-  gap: 0.375rem;
-  margin: 0.625rem -1.25rem 0;
-  padding-inline: 1.25rem;
-  overflow-x: auto;
-  overscroll-behavior-x: contain;
-  scrollbar-width: none;
-}
-
-.addon-slots::-webkit-scrollbar {
-  display: none;
-}
-
-/* A quieter chip for a choice inside a card: same 44px tap height, less weight. */
-.chip-small {
-  flex: none;
-  min-height: 2.75rem;
-  padding: 0 0.8rem;
-  font-size: 0.875rem;
-  white-space: nowrap;
-}
-
-.addon .pair-offer {
-  margin-top: 0.625rem;
-}
-
-.pair-text em {
-  display: block;
-  font-style: normal;
-  color: var(--color-paper-faint);
-}
-
-.addon-next {
+/* ---- A second stop ------------------------------------------------------------------
+   The first idea is a draw. The second stop is a choice: one row on the card asks for
+   it, a list shows every option to compare, and a chosen stop carries its own three
+   controls (another, all of them, remove) right where it is. */
+.stop-add {
   display: flex;
   align-items: center;
-  gap: 0.5rem;
+  gap: 0.75rem;
+  width: 100%;
+  min-height: 3.5rem;
+  margin-top: 0.875rem;
+  padding: 0.625rem 0.75rem;
+  border-radius: 1rem;
+  border: 1px dashed rgb(248 237 230 / 0.26);
+  text-align: left;
+  --accent: var(--color-food);
+  transition:
+    transform 140ms var(--ease-out),
+    background-color 160ms ease;
+}
+
+.stop-add:active {
+  transform: scale(0.985);
+  background-color: rgb(248 237 230 / 0.04);
+}
+
+.stop-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 0.5rem;
+  margin: 0.375rem 0 0 2.25rem; /* in line with the stop's name, past its number */
+}
+
+.drawer-popup .stop-actions {
+  margin-left: -0.625rem;
+}
+
+.stop-action {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
   min-height: 2.75rem;
-  margin-left: auto;
-  padding: 0 0.25rem 0 0.75rem;
+  padding: 0 0.625rem;
+  border-radius: 999px;
   font-size: 0.875rem;
   font-weight: 550;
   color: var(--color-paper-dim);
-  transition: transform 140ms var(--ease-out);
+  transition:
+    transform 140ms var(--ease-out),
+    background-color 160ms ease;
 }
 
-.addon-next span {
-  font-weight: 400;
-  font-variant-numeric: tabular-nums;
-  color: var(--color-paper-faint);
+.stop-action svg {
+  width: 0.9rem;
+  height: 0.9rem;
 }
 
-.addon-next:active {
-  transform: scale(0.97);
+.stop-action:active {
+  transform: scale(0.96);
+  background-color: rgb(248 237 230 / 0.06);
 }
 
-.drawer-popup .addon {
+.stop-list {
+  margin-top: 0.875rem;
+}
+
+.stop-list ul {
+  list-style: none;
+}
+
+.stop-list .section-title {
   margin-top: 1.25rem;
 }
 
-.drawer-popup .addon-slots {
+.stop-shuffle {
+  width: 100%;
+}
+
+.stop-row {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 0.75rem;
+  width: calc(100% + 2.5rem);
+  min-height: 3.5rem;
   margin-inline: -1.25rem;
-  padding-inline: 1.25rem;
+  padding: 0.75rem 1.25rem;
+  text-align: left;
+  background-color: transparent;
+  transition: background-color 140ms ease;
+}
+
+.stop-list li + li .stop-row {
+  box-shadow: inset 0 1px 0 var(--color-line);
+}
+
+.stop-row:active {
+  background-color: rgb(248 237 230 / 0.06);
+}
+
+/* The mark that says which one is chosen: an empty ring, or the stop's color with a check. */
+.stop-mark {
+  display: grid;
+  place-items: center;
+  width: 1.375rem;
+  height: 1.375rem;
+  border-radius: 999px;
+  border: 1.5px solid rgb(248 237 230 / 0.3);
+  color: var(--color-ink);
+}
+
+.stop-mark svg {
+  width: 0.875rem;
+  height: 0.875rem;
+  stroke-width: 3;
+}
+
+.stop-row[aria-pressed="true"] .stop-mark {
+  border-color: var(--accent);
+  background: var(--accent);
+}
+
+.stop-row-text {
+  display: grid;
+  gap: 0.15rem;
+  min-width: 0;
+  font-size: 0.8125rem;
+  line-height: 1.35;
+  color: var(--color-paper-dim);
+}
+
+.stop-row-text strong {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--color-paper);
+}
+
+.stop-price {
+  font-size: 0.8125rem;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  color: var(--color-paper-dim);
+}
+
+.stop-none {
+  display: block;
+  margin: 0.75rem auto 0;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .stop-row:hover,
+  .stop-add:hover {
+    background-color: rgb(248 237 230 / 0.04);
+  }
+  .stop-action:hover {
+    color: var(--color-paper);
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .addon-next:active {
+  .stop-add:active,
+  .stop-action:active {
     transform: none;
   }
 }
