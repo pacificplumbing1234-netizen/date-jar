@@ -35,7 +35,9 @@ export function App({ catalog, linking }: { catalog: Catalog; linking: boolean }
       </div>
       <div className="view">
         <section className="hero" data-static>
-          <h1>What are we doing tonight?</h1>
+          <h1>
+            What are we doing <em>tonight</em>?
+          </h1>
           <p>One real, local idea that fits the weather, the drive and the budget.</p>
         </section>
         <div className="actions">

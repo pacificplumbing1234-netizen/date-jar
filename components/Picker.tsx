@@ -890,7 +890,9 @@ export function Picker({ catalog, linking }: { catalog: Catalog; linking: boolea
                 {askLabel}
               </p>
             )}
-            <h1>What are we doing {whenWords}?</h1>
+            <h1>
+              What are we doing <em>{whenWords}</em>?
+            </h1>
             <p>One real, local idea that fits the weather, the drive and the budget.</p>
           </section>
           )}

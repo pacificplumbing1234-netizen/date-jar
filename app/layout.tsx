@@ -1,16 +1,25 @@
 import type { Metadata, Viewport } from "next";
-import { Newsreader } from "next/font/google";
+import { Caveat, Instrument_Serif } from "next/font/google";
 import type { ReactNode } from "react";
 import { Toaster } from "sonner";
 import { APP_NAME, APP_TAGLINE, siteUrl } from "@/lib/site";
 import "./globals.css";
 
-// Editorial serif for headlines. UI text uses the system font. One file only.
-const newsreader = Newsreader({
-  variable: "--font-newsreader",
+// Three voices (app/globals.css): a slanted serif for titles, handwriting for a
+// line somebody wrote, and the phone's own font for everything else. One file
+// each: the serif is only ever used slanted, and the handwriting at one weight.
+const instrument = Instrument_Serif({
+  variable: "--font-instrument",
   subsets: ["latin"],
-  style: ["normal"],
-  axes: ["opsz"],
+  weight: "400",
+  style: ["italic"],
+  display: "swap",
+});
+
+const caveat = Caveat({
+  variable: "--font-caveat",
+  subsets: ["latin"],
+  weight: "500",
   display: "swap",
 });
 
@@ -29,13 +38,13 @@ export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
   viewportFit: "cover", // paint under the notch; content pads itself with env(safe-area-inset-*)
-  themeColor: "#150e1a",
+  themeColor: "#1e0a14",
   colorScheme: "dark",
 };
 
 export default function RootLayout({ children }: { children: ReactNode }) {
   return (
-    <html lang="en" className={newsreader.variable}>
+    <html lang="en" className={`${instrument.variable} ${caveat.variable}`}>
       <body>
         {children}
         <Toaster

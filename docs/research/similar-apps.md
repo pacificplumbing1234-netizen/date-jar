@@ -391,7 +391,7 @@ Status comes from the audit and the code check. "Not checked on a real phone" me
 | Motion can be interrupted, and exits are faster than entrances | Done | CSS transitions with `@starting-style`, no keyframes; 140ms out, 340ms in | [Emil Kowalski](https://emilkowal.ski/ui/building-a-toast-component) |
 | Sheets use the iOS-style curve and follow the finger one to one | Done | Base UI Drawer, 450ms, `cubic-bezier(0.32, 0.72, 0, 1)` | [Emil Kowalski](https://emilkowal.ski/ui/building-a-drawer-component) |
 | **Typography** | | | |
-| Serif headlines with optical sizing, system font for controls, nothing under 11px | Done | Newsreader variable; sizes in rem; smallest is 12px | [Apple, Typography](https://developer.apple.com/design/human-interface-guidelines/typography.md) |
+| Serif headlines with optical sizing, system font for controls, nothing under 11px | Done | Instrument Serif, slanted, since 2026-12-12 (Newsreader with optical sizing before that); sizes in rem; smallest is 12px | [Apple, Typography](https://developer.apple.com/design/human-interface-guidelines/typography.md) |
 | No lone words or clipped lines at 375px wide | Missing | C1 filter pill, C2 weather strip | [Vercel](https://vercel.com/design/guidelines) |
 | **Color and depth** | | | |
 | All text meets 4.5 to 1 contrast | Done | lowest noted in the CSS is 5.2 to 1 | [WCAG](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html) |
