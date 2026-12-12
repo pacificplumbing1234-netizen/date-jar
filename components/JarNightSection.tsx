@@ -3,6 +3,7 @@
 import type { Ritual } from "@/lib/jar/doc";
 import { buildRitualIcs } from "@/lib/jar/feed";
 import { ritualText } from "@/lib/jar/useJar";
+import { saveCalendarFile } from "@/lib/picker/links";
 import { formatClock } from "@/lib/picker/time";
 import { ChipGroup } from "./ChipGroup";
 
@@ -21,14 +22,7 @@ const USUAL_TIME = 20 * 60;
 
 /** Jar night as a weekly entry in this phone's own calendar, with an alert at that time. */
 function addToCalendar(ritual: Ritual): void {
-  const url = URL.createObjectURL(new Blob([buildRitualIcs(ritual)], { type: "text/calendar;charset=utf-8" }));
-  const a = document.createElement("a");
-  a.href = url;
-  a.download = "jar-night.ics";
-  document.body.appendChild(a);
-  a.click();
-  a.remove();
-  setTimeout(() => URL.revokeObjectURL(url), 10_000);
+  saveCalendarFile(buildRitualIcs(ritual), "jar-night.ics");
 }
 
 /**

@@ -82,15 +82,19 @@ export function buildIcs(c: Candidate, now: Date = new Date(), pair: Pairing | n
   return lines.map(fold).join("\r\n") + "\r\n";
 }
 
-/** Hands the calendar file to the phone, which offers to add it. */
-export function downloadIcs(c: Candidate, pair: Pairing | null = null): void {
-  const blob = new Blob([buildIcs(c, new Date(), pair)], { type: "text/calendar;charset=utf-8" });
-  const url = URL.createObjectURL(blob);
+/** Hands a calendar file to the phone, which offers to add it. */
+export function saveCalendarFile(ics: string, name: string): void {
+  const url = URL.createObjectURL(new Blob([ics], { type: "text/calendar;charset=utf-8" }));
   const a = document.createElement("a");
   a.href = url;
-  a.download = "date-night.ics";
+  a.download = name;
   document.body.appendChild(a);
   a.click();
   a.remove();
   setTimeout(() => URL.revokeObjectURL(url), 10_000);
+}
+
+/** An idea, before it is locked in. */
+export function downloadIcs(c: Candidate, pair: Pairing | null = null): void {
+  saveCalendarFile(buildIcs(c, new Date(), pair), "date-night.ics");
 }

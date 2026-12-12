@@ -3,6 +3,8 @@
 import { Clock, Heart, Hourglass, Lock, MapPin, Plus, Send, Ticket, Wallet } from "lucide-react";
 import type { CSSProperties } from "react";
 import { costText, durationText, listingLabel, planStops, planTitle, stackedCostText } from "@/lib/format";
+import { buildPlanIcs } from "@/lib/jar/feed";
+import { saveCalendarFile } from "@/lib/picker/links";
 import type { DateEntry, Scored } from "@/lib/picker/types";
 import { groupVars } from "./KindChip";
 import type { Adding } from "./SecondStop";
@@ -25,7 +27,9 @@ const HEARTS: [number, number][] = [
  * question. The question and its two buttons make no sense under a plan, so
  * they are gone: the day leads, the plan sits on a ticket with what the two
  * of you need for the night, and picking something else is one quiet line at
- * the foot. `enter` is "settle" at the moment of locking in, when the seal
+ * the foot. The ticket's buttons stack one way every time: the date's own
+ * page is the main one, with Directions and Add to calendar side by side
+ * under it. `enter` is "settle" at the moment of locking in, when the seal
  * closes and a few hearts go up, once.
  */
 export function LockedIn({
@@ -72,6 +76,8 @@ export function LockedIn({
     cost ? { icon: <Wallet aria-hidden="true" />, text: cost } : null,
     idea?.flags.booking ? { icon: <Ticket aria-hidden="true" />, text: "Book or buy tickets ahead" } : null,
   ].filter((f) => f !== null);
+  // One stop has one page of its own. Two stops have two, each under its own name.
+  const page = !d.then && d.url ? d.url : null;
 
   return (
     <section className="locked" data-enter={enter ?? undefined} style={groupVars(d.group)} aria-labelledby="plan-headline">
@@ -102,18 +108,31 @@ export function LockedIn({
             ))}
           </div>
         )}
-        {d.mapsUrl && (
-          <a className="btn btn-primary" href={d.mapsUrl} target="_blank" rel="noopener noreferrer">
-            Directions
-          </a>
-        )}
-        {!d.then && d.url && (
-          // Never only directions: the date's own page is where tickets, prices and times are checked.
-          // With two stops each stop carries its own link above.
-          <a className="btn btn-quiet" href={d.url} target="_blank" rel="noopener noreferrer">
-            {listingLabel(d.refType)}
-          </a>
-        )}
+        <div className="locked-actions">
+          {page ? (
+            // The date's own page leads: that is where tickets, prices and times are checked.
+            <a className="btn btn-primary" href={page} target="_blank" rel="noopener noreferrer">
+              {listingLabel(d.refType)}
+            </a>
+          ) : (
+            // With two stops each stop carries its own link above, so the way there leads.
+            d.mapsUrl && (
+              <a className="btn btn-primary" href={d.mapsUrl} target="_blank" rel="noopener noreferrer">
+                Directions
+              </a>
+            )
+          )}
+          <div className="btn-row">
+            {page && d.mapsUrl && (
+              <a className="btn btn-quiet btn-small" href={d.mapsUrl} target="_blank" rel="noopener noreferrer">
+                Directions
+              </a>
+            )}
+            <button type="button" className="btn btn-quiet btn-small" onClick={() => saveCalendarFile(buildPlanIcs(d), "date-night.ics")}>
+              Add to calendar
+            </button>
+          </div>
+        </div>
       </div>
 
       <div className="chips locked-chips" style={step(4)}>

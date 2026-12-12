@@ -3606,9 +3606,23 @@ button.quiet-line svg {
   margin-top: 0;
 }
 
-.locked-card .btn {
-  width: 100%;
+/* One main button, and the smaller ones side by side under it. */
+.locked-actions {
+  display: grid;
+  gap: 0.625rem;
   margin-top: 1.125rem;
+}
+
+.locked-actions .btn-small {
+  padding: 0 0.5rem;
+  white-space: nowrap;
+}
+
+/* On the narrowest phones equal halves leave the longer label no air: each takes the room its words need. */
+@media (max-width: 350px) {
+  .locked-actions .btn-row > * {
+    flex: 1 1 auto;
+  }
 }
 
 .locked-chips {
@@ -3833,8 +3847,4 @@ button.quiet-line svg {
 .card-link {
   margin-left: 0;
   margin-right: -0.25rem;
-}
-
-.locked-card .btn + .btn {
-  margin-top: 0.625rem;
 }

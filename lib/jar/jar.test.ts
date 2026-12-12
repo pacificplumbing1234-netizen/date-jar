@@ -5,7 +5,7 @@ import assert from "node:assert/strict";
 import { test } from "node:test";
 import type { DateEntry, PhotoRef } from "../picker/types";
 import { applyOp, asksFirst, cleanEntry, cleanPhoto, cleanRitual, cleanSaved, emptyDoc, isPlan, MAX_PHOTOS, normalize, NOTE_LENGTH, photoIds, type JarDoc, type JarOp, type JarView, type SavedIdea } from "./doc";
-import { buildFeed, buildRitualIcs } from "./feed";
+import { buildFeed, buildPlanIcs, buildRitualIcs } from "./feed";
 import { newsFrom } from "./useJar";
 import { MAX_PHOTO_BYTES, memoryPhotos } from "./photos";
 import { CODE_LENGTH, handle, handlePhoto, normalCode } from "./server";
@@ -467,4 +467,26 @@ test("the photo store has a ceiling, and linking keeps both phones' photos of th
   const dates = (joined.body.view as JarView).dates;
   assert.equal(dates.length, 1, "one plan, not two");
   assert.deepEqual(dates[0].photos!.map((x) => x.id), [pid(1), pid(2), pid(3)]);
+});
+
+test("one plan as a calendar file: one entry, the same one the shared calendar has", () => {
+  const now = new Date("2026-12-11T20:00:00Z");
+  const timed = entry({ id: "made-up:2026-12-19:x" });
+  const ics = buildPlanIcs(timed, now);
+  assert.match(ics, /^BEGIN:VCALENDAR\r\n/);
+  assert.match(ics, /END:VCALENDAR\r\n$/);
+  assert.equal((ics.match(/BEGIN:VEVENT/g) ?? []).length, 1);
+  assert.match(ics, /DTSTART:20261220T033000Z/, "7:30pm Pacific, said in UTC");
+  assert.ok(ics.replace(/\r\n /g, "").includes("URL:https://example.com/show"), "the date's own page goes along");
+  const uid = /UID:[^\r]+/.exec(ics)?.[0];
+  assert.ok(uid && buildFeed([timed], now).includes(uid), "same id as in the shared calendar");
+
+  // No true clock time: a day, never a made-up hour.
+  const untimed = buildPlanIcs(entry({ startMin: null }), now);
+  assert.match(untimed, /DTSTART;VALUE=DATE:20261219/);
+  assert.ok(!/DTSTART:\d/.test(untimed));
+
+  // Two stops are named in one line, in order.
+  const two = buildPlanIcs(entry({ then: { order: "after", title: "A made-up noodle bar", url: "https://example.com/noodles" } as DateEntry["then"] }), now);
+  assert.ok(two.replace(/\r\n /g, "").includes("SUMMARY:Date: A made-up music room\\, then A made-up noodle bar"));
 });

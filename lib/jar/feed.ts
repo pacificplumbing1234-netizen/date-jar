@@ -68,36 +68,48 @@ export function buildRitualIcs(ritual: Ritual, now: Date = new Date()): string {
   return ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Date Jar//EN", "CALSCALE:GREGORIAN", "METHOD:PUBLISH", ...PACIFIC, ...ritualEvent(ritual, now), "END:VCALENDAR"].map(fold).join("\r\n") + "\r\n";
 }
 
+/** One locked-in date as a calendar entry: the same entry in the shared calendar and in a file for one phone. */
+function planEvent(d: DateEntry, now: Date): string[] {
+  let when: string[];
+  if (d.startMin === null) {
+    // No true clock time (a sunset to catch, a market that runs all morning): an all-day entry.
+    const day = d.date.replace(/-/g, "");
+    when = [`DTSTART;VALUE=DATE:${day}`, `DTEND;VALUE=DATE:${addDays(d.date, 1).replace(/-/g, "")}`];
+  } else {
+    const start = pacificToDate(d.date, d.startMin);
+    const end = new Date(start.getTime() + (d.minutes ?? USUAL_MINUTES) * 60_000);
+    when = [`DTSTART:${icsStamp(start)}`, `DTEND:${icsStamp(end)}`];
+  }
+  const second = d.then ? `${d.then.order === "after" ? "Then" : "First"}: ${d.then.title}${d.then.url ? `. ${d.then.url}` : ""}` : null;
+  const details = [d.timeNote, second, d.url ? `Listing: ${d.url}` : null, d.mapsUrl ? `Map: ${d.mapsUrl}` : null].filter(Boolean).join("\n");
+  return [
+    "BEGIN:VEVENT",
+    `UID:${d.id.replace(/[^a-zA-Z0-9-]/g, "-")}@date-jar`,
+    `DTSTAMP:${icsStamp(now)}`,
+    ...when,
+    `SUMMARY:${icsText(`Date: ${planTitle(d)}`)}`,
+    d.where ? `LOCATION:${icsText(d.where)}` : null,
+    details ? `DESCRIPTION:${icsText(details)}` : null,
+    d.url ? `URL:${d.url}` : null,
+    "END:VEVENT",
+  ].filter((l): l is string => l !== null);
+}
+
+/**
+ * One locked-in date as a calendar file, for the phone it is opened on
+ * ("Add to calendar" on the locked-in screen). It carries the same id as the
+ * shared calendar's entry for that date.
+ */
+export function buildPlanIcs(d: DateEntry, now: Date = new Date()): string {
+  return ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Date Jar//EN", "CALSCALE:GREGORIAN", "METHOD:PUBLISH", ...planEvent(d, now), "END:VCALENDAR"].map(fold).join("\r\n") + "\r\n";
+}
+
 export function buildFeed(dates: DateEntry[], now: Date = new Date(), ritual: Ritual | null = null): string {
   const oldest = addDays(pacific(now).ymd, -KEEP_PAST_DAYS);
   const events = dates
     .filter((d) => isPlan(d) && d.date >= oldest)
     .sort((a, b) => a.date.localeCompare(b.date) || (a.startMin ?? 0) - (b.startMin ?? 0))
-    .flatMap((d) => {
-      let when: string[];
-      if (d.startMin === null) {
-        // No true clock time (a sunset to catch, a market that runs all morning): an all-day entry.
-        const day = d.date.replace(/-/g, "");
-        when = [`DTSTART;VALUE=DATE:${day}`, `DTEND;VALUE=DATE:${addDays(d.date, 1).replace(/-/g, "")}`];
-      } else {
-        const start = pacificToDate(d.date, d.startMin);
-        const end = new Date(start.getTime() + (d.minutes ?? USUAL_MINUTES) * 60_000);
-        when = [`DTSTART:${icsStamp(start)}`, `DTEND:${icsStamp(end)}`];
-      }
-      const second = d.then ? `${d.then.order === "after" ? "Then" : "First"}: ${d.then.title}${d.then.url ? `. ${d.then.url}` : ""}` : null;
-      const details = [d.timeNote, second, d.url ? `Listing: ${d.url}` : null, d.mapsUrl ? `Map: ${d.mapsUrl}` : null].filter(Boolean).join("\n");
-      return [
-        "BEGIN:VEVENT",
-        `UID:${d.id.replace(/[^a-zA-Z0-9-]/g, "-")}@date-jar`,
-        `DTSTAMP:${icsStamp(now)}`,
-        ...when,
-        `SUMMARY:${icsText(`Date: ${planTitle(d)}`)}`,
-        d.where ? `LOCATION:${icsText(d.where)}` : null,
-        details ? `DESCRIPTION:${icsText(details)}` : null,
-        d.url ? `URL:${d.url}` : null,
-        "END:VEVENT",
-      ].filter((l): l is string => l !== null);
-    });
+    .flatMap((d) => planEvent(d, now));
   const lines = [
     "BEGIN:VCALENDAR",
     "VERSION:2.0",
