@@ -20,6 +20,7 @@ import {
   pairLine,
   pairOfferTitle,
   pairPriceText,
+  planStops,
   planTitle,
   priceText,
   repeatWords,
@@ -37,6 +38,7 @@ import { clockMin, openSpans } from "./hours";
 import { buildIcs, calendarStart } from "./links";
 import { addSlots, pairingsFor, sameVenue } from "./pair";
 import { budgetLimit, defaultFilters, drawSurprise, runPicker, topThree } from "./pick";
+import { planSlots } from "./replan";
 import type { SavedIdea } from "../jar/doc";
 import { savedEnding, savedIsOver, savedViews } from "./saved";
 import { addDays, formatClock, pacific, pacificToDate, weekdayOf } from "./time";
@@ -471,6 +473,52 @@ test("a stacked date only adds a place that is near, open and inside the budget"
   const plan = { title: "Albany Bulb", then: { title: dinner.name, label: "dinner", order: "after", where: null, url: null } } as DateEntry;
   assert.equal(planTitle(plan), `Albany Bulb, then ${dinner.name}`);
   assert.equal(planTitle({ title: "Albany Bulb" } as DateEntry), "Albany Bulb");
+});
+
+test("a plan already locked in can still be given a second stop, and its stops read one by one", () => {
+  const e = env({ now: new Date("2026-12-10T22:00:00Z") }); // Thursday, 2pm Pacific
+  const any = filters({ distance: "adventure", budget: "splurge" });
+  const sunset = runPicker(catalog, any, e).candidates.find((c) => c.kind.id === "sunset-spot" && c.refId === "albany-bulb");
+  assert.ok(sunset, "no Albany Bulb sunset tonight");
+  const plan: DateEntry = {
+    id: "plan-1",
+    date: sunset.date,
+    createdAt: "2026-12-10T22:00:00.000Z",
+    refType: sunset.type,
+    refId: sunset.refId,
+    kindId: sunset.kind.id,
+    group: sunset.kind.group,
+    title: sunset.title,
+    where: "Albany",
+    startMin: sunset.flags.timeUnknown ? null : sunset.startMin,
+    evening: true,
+    url: null,
+    mapsUrl: null,
+    status: "planned",
+  };
+  // The plan is in the history, which would normally keep its own idea from being offered again.
+  const got = planSlots(plan, catalog, { ...e, history: [plan] }, any);
+  assert.ok(got, "the idea behind the plan could not be built again");
+  assert.equal(got.main.refId, "albany-bulb");
+  assert.ok(got.slots.some((s) => s.food && s.options.length > 0), "no food to go with the sunset");
+  // Nothing is offered for a day that has passed, or for something still only asked.
+  assert.equal(planSlots({ ...plan, date: "2026-12-01" }, catalog, e, any), null);
+  assert.equal(planSlots({ ...plan, ask: "waiting" }, catalog, e, any), null);
+
+  // Each stop on its own, in the order they happen, the line under the first idea given by the screen.
+  const then = { title: "A made-up kitchen", label: "dinner", order: "after" as const, where: "Albany", url: null, group: "food" as const };
+  assert.deepEqual(
+    planStops({ ...plan, then }, "Tonight").map((s) => [s.name, s.line]),
+    [
+      [plan.title, "Tonight"],
+      ["A made-up kitchen", "Dinner · Albany"],
+    ],
+  );
+  assert.deepEqual(
+    planStops({ ...plan, then: { ...then, order: "before" } }, null).map((s) => s.name),
+    ["A made-up kitchen", plan.title],
+  );
+  assert.equal(planStops(plan, "Tonight").length, 1);
 });
 
 test("food and time preferences shape what is offered", () => {

@@ -304,6 +304,34 @@ test("one line about a date: short, optional, and only about a real plan", () =>
   assert.equal(asking.dates[0].note, undefined);
 });
 
+test("a plan's second stop can be added, changed and taken off by either one", () => {
+  const plan = entry({ id: "plan", minutes: 120 });
+  let doc = applyOp(docWith(["ash", "bo"]), "ash", put(plan));
+  const then = { title: "A made-up noodle house", label: "dinner", order: "after" as const, where: "Oakland", url: "https://example.com/noodles", group: "food" as const };
+  const route = "https://www.google.com/maps/dir/?api=1&destination=example";
+  doc = applyOp(doc, "bo", { id: opId(), t: "date.then", dateId: "plan", then, mapsUrl: route, minutes: 210 });
+  assert.deepEqual(doc.dates[0].then, then);
+  assert.equal(doc.dates[0].by, "ash", "who locked it in stays who locked it in");
+  assert.equal(doc.dates[0].minutes, 210);
+  assert.equal(doc.dates[0].mapsUrl, route);
+  assert.ok(isPlan(doc.dates[0]), "changing a stop never turns a plan back into a question");
+
+  // A different one replaces it; something that is not a stop takes it off.
+  doc = applyOp(doc, "ash", { id: opId(), t: "date.then", dateId: "plan", then: { ...then, title: "A made-up ice cream counter", label: "dessert" }, mapsUrl: route, minutes: 180 });
+  assert.equal(doc.dates[0].then?.title, "A made-up ice cream counter");
+  doc = applyOp(doc, "ash", { id: opId(), t: "date.then", dateId: "plan", then: null, mapsUrl: plan.mapsUrl, minutes: 120 });
+  assert.ok(!("then" in doc.dates[0]));
+  assert.equal(doc.dates[0].minutes, 120);
+  assert.equal(doc.dates[0].mapsUrl, plan.mapsUrl);
+
+  // Not on something still only asked, and not on a date that is done.
+  let asking = applyOp(docWith(["ash", "bo"], "both"), "ash", put(entry({ id: "ask" })));
+  asking = applyOp(asking, "ash", { id: opId(), t: "date.then", dateId: "ask", then, mapsUrl: route });
+  assert.equal(asking.dates[0].then, undefined);
+  const done: JarDoc = { ...docWith(["ash", "bo"]), dates: [entry({ id: "done", status: "done" })] };
+  assert.equal(applyOp(done, "ash", { id: opId(), t: "date.then", dateId: "done", then, mapsUrl: route }).dates[0].then, undefined);
+});
+
 test("a jar from before the saved list still loads, and two phones share what each had saved", async () => {
   const old = { ...emptyDoc() } as Partial<JarDoc>;
   delete old.saved;

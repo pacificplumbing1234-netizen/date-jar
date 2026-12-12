@@ -11,6 +11,7 @@ import {
   pairChip,
   pairGapText,
   pairHint,
+  pairOrderLine,
   pairOpenText,
   stackedCostText,
   stackedTitle,
@@ -21,6 +22,7 @@ import { mapsRouteUrl, mapsUrl } from "@/lib/picker/links";
 import type { Pairing } from "@/lib/picker/pair";
 import type { Scored } from "@/lib/picker/types";
 import { groupVars, KindChip } from "./KindChip";
+import { Stops } from "./Stops";
 
 const step = (i: number) => ({ "--i": i }) as CSSProperties;
 
@@ -143,30 +145,21 @@ export function BigCard({
           )}
         </span>
       </div>
-      <h2 className="card-title" style={step(1)}>
-        {p ? stackedTitle(c.title, p.name, p.order) : c.title}
-      </h2>
+      {p ? (
+        // Two stops are two names, each on its own line below: never one run-on title.
+        <h2 className="sr-only">{stackedTitle(c.title, p.name, p.order)}</h2>
+      ) : (
+        <h2 className="card-title" style={step(1)}>
+          {c.title}
+        </h2>
+      )}
       {!p && (c.cuisine || c.reason) && (
         <p className="card-reason" style={step(2)}>
           {c.cuisine && <span className="card-what">{c.cuisine}</span>}
           {c.reason && <span className="card-why">{c.reason}</span>}
         </p>
       )}
-      {p && (
-        <ol className="stops" style={step(2)}>
-          {stops.map((s, i) => (
-            <li className="stop" key={s.key} style={groupVars(s.group)}>
-              <span className="stop-n" aria-hidden="true">
-                {i + 1}
-              </span>
-              <div>
-                <p className="stop-name">{s.name}</p>
-                {s.line && <p className="stop-line">{s.line}</p>}
-              </div>
-            </li>
-          ))}
-        </ol>
-      )}
+      {p && <Stops stops={stops} style={step(1)} />}
       {p && <StopActions add={add} onAll={onStops} />}
       <div className="facts" style={step(3)}>
         <p className="fact">
@@ -241,7 +234,7 @@ export function MiniCard({
     <button type="button" className="mini" style={{ ...groupVars(c.kind.group), ...step(index) }} onClick={onOpen}>
       <KindChip kind={c.kind} />
       <ChevronRight className="mini-chevron" aria-hidden="true" />
-      <h3 className="mini-title">{paired && offer ? stackedTitle(c.title, offer.name, offer.order) : c.title}</h3>
+      <h3 className="mini-title">{c.title}</h3>
       <p className="mini-line">{whereText(c)}</p>
       {(when || costText(c)) && <p className="mini-line">{[when, costText(c)].filter(Boolean).join(" · ")}</p>}
       {(c.cuisine || reason) && (
@@ -250,9 +243,10 @@ export function MiniCard({
           {reason && <span className="mini-why">{reason}</span>}
         </p>
       )}
-      {offer && !paired && (
-        <p className="mini-add" style={groupVars("food")}>
-          {pairHint(offer)}
+      {offer && (
+        // Asked for as a pair, it says which stop comes with it; otherwise only that one could.
+        <p className="mini-add" style={groupVars(paired ? offer.group : "food")}>
+          {paired ? pairOrderLine(offer) : pairHint(offer)}
         </p>
       )}
     </button>

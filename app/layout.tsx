@@ -5,14 +5,14 @@ import { Toaster } from "sonner";
 import { APP_NAME, APP_TAGLINE, siteUrl } from "@/lib/site";
 import "./globals.css";
 
-// Three voices (app/globals.css): a slanted serif for titles, handwriting for a
-// line somebody wrote, and the phone's own font for everything else. One file
-// each: the serif is only ever used slanted, and the handwriting at one weight.
+// Three voices (app/globals.css): a serif for titles (upright, with its slanted
+// cut for one word in the home question), handwriting for the line kept about a
+// date, and the phone's own font for everything else.
 const instrument = Instrument_Serif({
   variable: "--font-instrument",
   subsets: ["latin"],
   weight: "400",
-  style: ["italic"],
+  style: ["normal", "italic"],
   display: "swap",
 });
 
@@ -38,7 +38,7 @@ export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
   viewportFit: "cover", // paint under the notch; content pads itself with env(safe-area-inset-*)
-  themeColor: "#1e0a14",
+  themeColor: "#121226",
   colorScheme: "dark",
 };
 

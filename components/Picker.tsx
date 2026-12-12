@@ -3,7 +3,7 @@
 import { Check, ChevronLeft, Heart, Hourglass, ImagePlus, Info, Lock, Map as MapIcon, Send, Settings as SettingsIcon, SlidersHorizontal, Sparkles, TriangleAlert } from "lucide-react";
 import { type CSSProperties, type PointerEvent, useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { toast } from "sonner";
-import { isEvening, listReasons, planTitle } from "@/lib/format";
+import { isEvening, listReasons, planStops, planTitle } from "@/lib/format";
 import { isPlan, MAX_PHOTOS, type Ritual, type SavedIdea } from "@/lib/jar/doc";
 import { ritualText, useJar, type JarState } from "@/lib/jar/useJar";
 import { usePhotos } from "@/lib/photos/usePhotos";
@@ -16,6 +16,7 @@ import { PLACEHOLDER_START, roundForWeather, type Point } from "@/lib/picker/geo
 import { mapsRouteUrl, mapsUrl } from "@/lib/picker/links";
 import { addSlots, type AddSlot, type Pairing } from "@/lib/picker/pair";
 import { defaultFilters, drawSurprise, runPicker, topThree } from "@/lib/picker/pick";
+import { planSlots } from "@/lib/picker/replan";
 import { savedEnding, savedIsOver, savedViews } from "@/lib/picker/saved";
 import { dayLabel, formatClock, isoToPacific, monthDay, pacific, weekdayName } from "@/lib/picker/time";
 import type { DateEntry, Env, Filters, PickResult, Rating, Scored, Settings, StackChoice } from "@/lib/picker/types";
@@ -35,6 +36,7 @@ import type { ViewerItem } from "./PhotoViewer";
 import { AddPhotos } from "./Photos";
 import { BigCard, MiniCard } from "./ResultCard";
 import { SettingsSheet } from "./SettingsSheet";
+import { Stops } from "./Stops";
 import { TabBar, type Tab } from "./TabBar";
 import { WeatherStrip } from "./WeatherStrip";
 
@@ -404,7 +406,7 @@ export function Picker({ catalog, linking }: { catalog: Catalog; linking: boolea
         evening: isEvening(c),
         url: c.url,
         mapsUrl: route ?? (c.mapsQuery ? mapsUrl(c.mapsQuery) : add ? mapsUrl(add.mapsQuery) : null),
-        ...(add ? { then: { title: add.name, label: add.label, order: add.order, where: add.where, url: add.url } } : {}),
+        ...(add ? { then: { title: add.name, label: add.label, order: add.order, where: add.where, url: add.url, group: add.group } } : {}),
         minutes: c.minutes + (add?.addsMinutes ?? 0),
         status: "planned",
       };
@@ -589,6 +591,51 @@ export function Picker({ catalog, linking }: { catalog: Catalog; linking: boolea
       onRemove: () => put({ slot: key, i: at.i, on: false }),
     };
   };
+  // Our dates: what could go with each plan still ahead. Built only while that tab is open.
+  const planAdds = useMemo(() => {
+    const out: Record<string, { main: Scored; slots: AddSlot[] }> = {};
+    if (tab !== "dates" || result) return out;
+    const env = makeEnv(now, start);
+    const base = defaultFilters(settings);
+    for (const d of dates) {
+      const got = planSlots(d, catalog, env, base);
+      if (got) out[d.id] = got;
+    }
+    return out;
+  }, [catalog, dates, makeEnv, now, result, settings, start, tab]);
+  /** A plan's second stop in Our dates: the options, the one it has, and the ways to change it. Null when nothing can be offered. */
+  const stopsFor = (d: DateEntry): Adding | null => {
+    const got = planAdds[d.id];
+    if (!got) return null;
+    const { main } = got;
+    const every = got.slots.flatMap((s) => s.options);
+    const then = d.then;
+    const added = then ? (every.find((p) => p.name === then.title && p.order === then.order) ?? null) : null;
+    const route = (p: Pairing) => (main.mapsQuery ? (p.order === "after" ? mapsRouteUrl(main.mapsQuery, p.mapsQuery) : mapsRouteUrl(p.mapsQuery, main.mapsQuery)) : mapsUrl(p.mapsQuery));
+    const put = (p: Pairing | null) =>
+      jar.mutate({
+        t: "date.then",
+        dateId: d.id,
+        then: p ? { title: p.name, label: p.label, order: p.order, where: p.where, url: p.url, group: p.group } : null,
+        mapsUrl: p ? route(p) : main.mapsQuery ? mapsUrl(main.mapsQuery) : null,
+        minutes: main.minutes + (p?.addsMinutes ?? 0),
+      });
+    // "Another" stays with the same kind of stop when it can, and never lands on the one already chosen.
+    const others = every.filter((p) => p !== added);
+    const alike = added ? others.filter((p) => p.role === added.role && p.order === added.order) : [];
+    const from = alike.length > 0 ? alike : others;
+    return {
+      slots: got.slots,
+      total: every.length,
+      added,
+      onChoose: (slotKey, i) => {
+        const p = got.slots.find((s) => s.key === slotKey)?.options[i];
+        if (p) put(p);
+      },
+      onShuffle: from.length > 0 ? () => put(from[Math.floor(Math.random() * from.length)]) : undefined,
+      onRemove: () => put(null),
+    };
+  };
   const drawn = stackOf(result?.mode === "surprise" ? result.current : null);
   const opened = stackOf(detail);
   // Settings lists only the kinds of food the catalog actually has.
@@ -714,9 +761,12 @@ export function Picker({ catalog, linking }: { catalog: Catalog; linking: boolea
 
   // With a plan, the home hero is the plan. The rating card shows the date just
   // rated until it has faded, so the card never swaps under a finger.
+  const planDayText = lead ? planDay(lead.d, today, pacific(now).minutes) : "";
   const plan = lead
     ? {
-        headline: `${planDay(lead.d, today, pacific(now).minutes)}: ${planTitle(lead.d)}`,
+        headline: `${planDayText}: ${planTitle(lead.d)}`,
+        // Two stops are shown each on its own under the day, never as one run-on headline.
+        stops: lead.d.then ? planStops(lead.d, [lead.d.where, planTime(lead.d)].filter(Boolean).join(" · ") || null) : null,
         where: lead.d.where ?? (lead.d.group === "home" ? "At home" : null),
         time: planTime(lead.d),
         label:
@@ -787,6 +837,7 @@ export function Picker({ catalog, linking }: { catalog: Catalog; linking: boolea
             onNote={(id, note) => jar.mutate({ t: "date.note", dateId: id, note })}
             onAddPhotos={addPhotos}
             onRemovePhoto={removePhoto}
+            stopsFor={stopsFor}
           />
         </div>
       )}
@@ -799,7 +850,7 @@ export function Picker({ catalog, linking }: { catalog: Catalog; linking: boolea
               key={`${lead.d.id}:${lead.kind}`}
               data-enter={heroEnter ?? undefined}
               data-kind={lead.kind}
-              data-long={plan.headline.length > 34}
+              data-long={!plan.stops && plan.headline.length > 34}
               style={groupVars(lead.d.group)}
               aria-labelledby="plan-headline"
             >
@@ -807,10 +858,11 @@ export function Picker({ catalog, linking }: { catalog: Catalog; linking: boolea
                 {lead.kind === "asked" ? <Heart aria-hidden="true" /> : lead.kind === "plan" ? <Lock aria-hidden="true" /> : <Hourglass aria-hidden="true" />}
                 {plan.label}
               </p>
-              <h1 id="plan-headline" style={step(1)}>
-                {plan.headline}
+              <h1 id="plan-headline" style={step(1)} aria-label={plan.stops ? plan.headline : undefined}>
+                {plan.stops ? planDayText : plan.headline}
               </h1>
-              {(plan.where || plan.time) && (
+              {plan.stops && <Stops stops={plan.stops} style={step(2)} />}
+              {!plan.stops && (plan.where || plan.time) && (
                 <p className="plan-facts" style={step(2)}>
                   {plan.where && <span>{plan.where}</span>}
                   {plan.time && <span className="plan-time">{plan.time}</span>}

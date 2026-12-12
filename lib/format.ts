@@ -261,7 +261,32 @@ export function pairPriceText(p: Pairing): string | null {
   return p.costConfirmed ? priceText(p.cost, "usual") : null;
 }
 
-/** A saved plan's title, with its second stop when it has one. */
+/** One stop of a date, as a list shows it: its name, a line about it, and the color of its number. */
+export interface StopView {
+  key: string;
+  name: string;
+  line: string | null;
+  group?: DateEntry["group"];
+}
+
+/**
+ * A saved plan's stops in the order they happen, each on its own. `mainLine`
+ * is what the screen says under the first idea (where, and when it has a time).
+ */
+export function planStops(d: DateEntry, mainLine: string | null): StopView[] {
+  const main: StopView = { key: "main", name: d.title, line: mainLine, group: d.group };
+  if (!d.then) return [main];
+  const about = [capitalize(d.then.label), d.then.where].filter(Boolean).join(" · ");
+  const other: StopView = { key: "then", name: d.then.title, line: about || null, group: d.then.group };
+  return d.then.order === "after" ? [main, other] : [other, main];
+}
+
+/** On a small card that comes with a second stop: which comes first, in a line. */
+export function pairOrderLine(p: Pairing): string {
+  return `${p.order === "before" ? "First" : "Then"}: ${p.name}`;
+}
+
+/** A saved plan's title in one line, with its second stop when it has one: for a calendar, a text, a screen reader. */
 export function planTitle(d: DateEntry): string {
   return d.then ? stackedTitle(d.title, d.then.title, d.then.order) : d.title;
 }

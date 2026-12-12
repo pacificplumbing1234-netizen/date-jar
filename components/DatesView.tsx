@@ -1,9 +1,9 @@
 "use client";
 
-import { Check, Sparkles } from "lucide-react";
+import { Check, Plus, RefreshCw, Sparkles } from "lucide-react";
 import { useState } from "react";
 import { isPlan } from "@/lib/jar/doc";
-import { agendaTime, planTitle } from "@/lib/format";
+import { agendaTime, planStops, planTitle } from "@/lib/format";
 import { stateOf, usePhotoVersion } from "@/lib/photos/cache";
 import type { SavedView } from "@/lib/picker/saved";
 import { dayLabel, formatClock, monthDay, weekdayName } from "@/lib/picker/time";
@@ -14,6 +14,8 @@ import { JarMark } from "./JarMark";
 import { NoteForm } from "./NoteForm";
 import { PhotoViewer, type ViewerItem } from "./PhotoViewer";
 import { AddPhotos, PhotoStrip, PhotoWall } from "./Photos";
+import { StopSheet, type Adding } from "./SecondStop";
+import { Stops } from "./Stops";
 
 const RATINGS: Rating[] = ["again", "good", "nope"];
 
@@ -23,6 +25,26 @@ function savedLine(c: Scored, today: string): string {
   const t = agendaTime(c);
   const when = dated ? `${dayLabel(c.date, today)}${t.exact ? `, ${t.text}` : ""}` : c.kind.name;
   return [when, c.place?.label].filter(Boolean).join(" · ");
+}
+
+/**
+ * A date's name and the line under it. With two stops, each stop is on its own
+ * (the line goes under the first idea) and the run-on title is only read aloud.
+ */
+function DateHead({ d, line }: { d: DateEntry; line: string }) {
+  if (!d.then)
+    return (
+      <>
+        <h3>{d.title}</h3>
+        <p>{line}</p>
+      </>
+    );
+  return (
+    <>
+      <h3 className="sr-only">{planTitle(d)}</h3>
+      <Stops stops={planStops(d, line)} size="row" />
+    </>
+  );
 }
 
 /**
@@ -46,6 +68,7 @@ export function DatesView({
   onNote,
   onAddPhotos,
   onRemovePhoto,
+  stopsFor,
 }: {
   dates: DateEntry[];
   today: string;
@@ -67,6 +90,8 @@ export function DatesView({
   /** photos picked for a date; resolves once they are on the phone */
   onAddPhotos: (d: DateEntry, files: File[]) => Promise<unknown>;
   onRemovePhoto: (item: ViewerItem) => void;
+  /** a plan's second stop: what could be added, the one it has, and the ways to change it. Null when nothing can be offered. */
+  stopsFor: (d: DateEntry) => Adding | null;
 }) {
   // Which past date's line is being written. One at a time, so the list is never a wall of fields.
   const [writing, setWriting] = useState<string | null>(null);
@@ -75,6 +100,8 @@ export function DatesView({
   // The photo open full screen, and whether swiping stays within its date or runs through them all.
   const [viewing, setViewing] = useState<{ id: string; scope: string } | null>(null);
   const [adding, setAdding] = useState<string | null>(null);
+  // The plan whose second stops are listed in the sheet. It is kept while the sheet closes, so the list does not empty on the way out.
+  const [stops, setStops] = useState<{ id: string; open: boolean } | null>(null);
   usePhotoVersion();
   const byDay = (a: DateEntry, b: DateEntry) => a.date.localeCompare(b.date);
   const mine = (d: DateEntry) => !d.by || d.by === me;
@@ -105,6 +132,8 @@ export function DatesView({
       setAdding(null);
     }
   };
+  const stopDate = stops ? upcoming.find((d) => d.id === stops.id) : undefined;
+  const stopAdd = stopDate ? stopsFor(stopDate) : null;
   const strip = (d: DateEntry) =>
     (d.photos?.length ?? 0) > 0 && <PhotoStrip date={d} today={today} busy={adding === d.id} onOpen={(id) => setViewing({ id, scope: d.id })} onAdd={(files) => void add(d, files)} />;
 
@@ -127,6 +156,9 @@ export function DatesView({
           />
         </div>
       )}
+      {stopDate && stopAdd && (
+        <StopSheet open={Boolean(stops?.open)} onOpenChange={(open) => setStops((s) => s && { ...s, open })} title={stopDate.title} add={stopAdd} />
+      )}
       <PhotoViewer items={items} startId={items.length > 0 ? (viewing?.id ?? null) : null} today={today} onClose={() => setViewing(null)} onRemove={onRemovePhoto} />
 
       {showing === "photos" && (
@@ -145,8 +177,7 @@ export function DatesView({
           <h2 className="section-title">Waiting for you</h2>
           {forMe.map((d) => (
             <div className="date-item" key={d.id}>
-              <h3>{planTitle(d)}</h3>
-              <p>{line(d)}</p>
+              <DateHead d={d} line={line(d)} />
               <div className="chips">
                 <button type="button" className="chip chip-solid" onClick={() => onAnswer(d, true)}>
                   <Check aria-hidden="true" />
@@ -171,8 +202,7 @@ export function DatesView({
           <h2 className="section-title">Waiting for {who}</h2>
           {fromMe.map((d) => (
             <div className="date-item" key={d.id}>
-              <h3>{planTitle(d)}</h3>
-              <p>{d.ask === "declined" ? `${Who} passed on this one.` : line(d)}</p>
+              <DateHead d={d} line={d.ask === "declined" ? `${Who} passed on this one.` : line(d)} />
               <div className="chips">
                 <button type="button" className="chip" onClick={() => onRemove(d.id)}>
                   {d.ask === "declined" ? "Remove" : "Take it back"}
@@ -199,15 +229,37 @@ export function DatesView({
       {upcoming.length > 0 && (
         <>
           <h2 className="section-title">Coming up</h2>
-          {upcoming.map((d) => (
+          {upcoming.map((d) => {
+            const stop = stopsFor(d);
+            return (
             <div className="date-item" key={d.id}>
-              <h3>{planTitle(d)}</h3>
-              <p>
-                {dayLabel(d.date, today)}
-                {d.startMin !== null ? `, ${formatClock(d.startMin)}` : ""}
-                {d.where ? ` · ${d.where}` : ""}
-              </p>
+              <DateHead d={d} line={line(d)} />
+              {/* A chosen second stop carries its own controls right under it, as on the card. */}
+              {d.then && stop && (
+                <div className="stop-actions">
+                  {stop.onShuffle && (
+                    <button type="button" className="stop-action" onClick={stop.onShuffle}>
+                      <RefreshCw aria-hidden="true" />
+                      Another
+                    </button>
+                  )}
+                  {stop.total > 0 && (
+                    <button type="button" className="stop-action" onClick={() => setStops({ id: d.id, open: true })}>
+                      All {stop.total}
+                    </button>
+                  )}
+                  <button type="button" className="stop-action" onClick={stop.onRemove}>
+                    Remove
+                  </button>
+                </div>
+              )}
               <div className="chips">
+                {!d.then && stop && stop.total > 0 && (
+                  <button type="button" className="chip" onClick={() => setStops({ id: d.id, open: true })}>
+                    <Plus aria-hidden="true" />
+                    Add a second stop
+                  </button>
+                )}
                 {d.mapsUrl && (
                   <a className="chip" href={d.mapsUrl} target="_blank" rel="noopener noreferrer">
                     Map
@@ -230,7 +282,8 @@ export function DatesView({
               </div>
               {d.date === today && strip(d)}
             </div>
-          ))}
+            );
+          })}
         </>
       )}
 
@@ -269,11 +322,7 @@ export function DatesView({
           <h2 className="section-title">Done</h2>
           {past.map((d) => (
             <div className="date-item" key={d.id}>
-              <h3>{planTitle(d)}</h3>
-              <p>
-                {weekdayName(d.date, true)}, {monthDay(d.date)}
-                {d.where ? ` · ${d.where}` : ""}
-              </p>
+              <DateHead d={d} line={`${weekdayName(d.date, true)}, ${monthDay(d.date)}${d.where ? ` · ${d.where}` : ""}`} />
               {d.note && writing !== d.id && <p className="date-note">{d.note}</p>}
               {strip(d)}
               <div className="mt-2.5">

@@ -71,7 +71,7 @@ export interface DateEntry {
   /** a true timing note the app worked out, such as the sunset arrive-by; null when there is none */
   timeNote?: string | null;
   /** the add-on of a stacked date (a meal, a treat, food to take along), when one was added */
-  then?: { title: string; label: string; order: "before" | "after"; where: string | null; url: string | null };
+  then?: { title: string; label: string; order: "before" | "after"; where: string | null; url: string | null; /** the color it wears as a stop; absent on plans made before 2026-12-12 */ group?: Group };
   /** whether the card called it an evening idea ("Tonight"), so the plan on the home screen says the same */
   evening?: boolean;
   url: string | null;

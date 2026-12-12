@@ -66,6 +66,7 @@ export type JarOp = { id: string } & (
   | { t: "date.restore"; dateId: string }
   | { t: "date.rate"; dateId: string; rating: Rating | null }
   | { t: "date.note"; dateId: string; note: string }
+  | { t: "date.then"; dateId: string; then: DateEntry["then"] | null; mapsUrl: string | null; minutes?: number }
   | { t: "photo.add"; dateId: string; photo: PhotoRef }
   | { t: "photo.remove"; dateId: string; photoId: string }
   | { t: "save.add"; idea: SavedIdea }
@@ -192,8 +193,6 @@ export function cleanEntry(raw: unknown): DateEntry | null {
   if (!id || !refId || !kindId || !title || !isYmd(r.date)) return null;
   if (!REF_TYPES.includes(r.refType as DateEntry["refType"]) || !(GROUPS as readonly unknown[]).includes(r.group)) return null;
   const startMin = typeof r.startMin === "number" && r.startMin >= 0 && r.startMin < 1440 ? Math.round(r.startMin) : null;
-  const t = r.then && typeof r.then === "object" ? (r.then as Record<string, unknown>) : null;
-  const thenTitle = t ? str(t.title, 240) : null;
   const entry: DateEntry = {
     id,
     date: r.date as string,
@@ -216,16 +215,25 @@ export function cleanEntry(raw: unknown): DateEntry | null {
   if (cleanNote(r.note)) entry.note = cleanNote(r.note);
   const photos = cleanPhotos(r.photos);
   if (photos.length > 0) entry.photos = photos;
-  if (t && thenTitle) {
-    entry.then = {
-      title: thenTitle,
-      label: optStr(t.label, 80) ?? "",
-      order: t.order === "before" ? "before" : "after",
-      where: optStr(t.where, 240),
-      url: link(t.url),
-    };
-  }
+  const then = cleanThen(r.then);
+  if (then) entry.then = then;
   return entry;
+}
+
+/** The second stop of a date as a phone sent it, or null when it is not one. */
+export function cleanThen(raw: unknown): NonNullable<DateEntry["then"]> | null {
+  const t = raw && typeof raw === "object" ? (raw as Record<string, unknown>) : null;
+  const title = t ? str(t.title, 240) : null;
+  if (!t || !title) return null;
+  const then: NonNullable<DateEntry["then"]> = {
+    title,
+    label: optStr(t.label, 80) ?? "",
+    order: t.order === "before" ? "before" : "after",
+    where: optStr(t.where, 240),
+    url: link(t.url),
+  };
+  if ((GROUPS as readonly unknown[]).includes(t.group)) then.group = t.group as DateEntry["group"];
+  return then;
 }
 
 // ---- joining ---------------------------------------------------------------------
@@ -344,6 +352,18 @@ function change(doc: JarDoc, me: string, op: JarOp): JarDoc {
         if (op.rating && RATINGS.includes(op.rating)) rated.rating = op.rating;
         else delete rated.rating;
         return rated;
+      });
+    case "date.then":
+      // The second stop of a plan still ahead: added, changed or taken off, by either of the two.
+      // The first stop, who locked it in and everything kept about the date stay as they are.
+      return withDate(op.dateId, (d) => {
+        if (d.ask || d.status === "done") return d;
+        const next: DateEntry = { ...d, mapsUrl: link(op.mapsUrl) };
+        const then = cleanThen(op.then);
+        if (then) next.then = then;
+        else delete next.then;
+        if (typeof op.minutes === "number" && op.minutes >= 15 && op.minutes <= 1440) next.minutes = Math.round(op.minutes);
+        return next;
       });
     case "date.note":
       // A line about a date that happened (or is about to): never about something still only asked.
