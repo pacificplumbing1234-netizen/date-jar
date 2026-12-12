@@ -3,6 +3,7 @@
 import { CalendarPlus, Clock, ExternalLink, Heart, Hourglass, Info, Map as MapIcon, MapPin, Tag, TrainFront, Utensils, Wallet } from "lucide-react";
 import { useState } from "react";
 import {
+  listingLabel,
   capitalize,
   checkedText,
   costText,
@@ -158,7 +159,7 @@ export function DetailSheet({
         </a>
         <a className="link-btn" href={c.url ?? undefined} aria-disabled={!c.url} target="_blank" rel="noopener noreferrer">
           <ExternalLink aria-hidden="true" />
-          Listing
+          {listingLabel(c.type)}
         </a>
         <button type="button" className="link-btn" onClick={() => downloadIcs(c, pair)}>
           <CalendarPlus aria-hidden="true" />
@@ -196,7 +197,7 @@ export function DetailSheet({
             </a>
             <a className="link-btn" href={pair.url} target="_blank" rel="noopener noreferrer">
               <ExternalLink aria-hidden="true" />
-              Listing
+              Website
             </a>
           </div>
           <StopActions add={add} onAll={() => setListOpen((v) => !v)} />

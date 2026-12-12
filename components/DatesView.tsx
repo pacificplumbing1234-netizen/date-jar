@@ -3,7 +3,7 @@
 import { Check, Ellipsis, Plus, RefreshCw } from "lucide-react";
 import { useState } from "react";
 import { isPlan } from "@/lib/jar/doc";
-import { agendaTime, planStops, planTitle } from "@/lib/format";
+import { agendaTime, listingLabel, planStops, planTitle } from "@/lib/format";
 import { stateOf, usePhotoVersion } from "@/lib/photos/cache";
 import type { SavedView } from "@/lib/picker/saved";
 import { dayLabel, formatClock, monthDay, weekdayName } from "@/lib/picker/time";
@@ -190,7 +190,7 @@ export function DatesView({
                 </button>
                 {d.url && (
                   <a className="chip" href={d.url} target="_blank" rel="noopener noreferrer">
-                    Listing
+                    {listingLabel(d.refType)}
                   </a>
                 )}
               </div>
@@ -266,9 +266,10 @@ export function DatesView({
                     Map
                   </a>
                 )}
-                {d.url && (
+                {/* With two stops each stop carries its own link above. */}
+                {d.url && !d.then && (
                   <a className="chip" href={d.url} target="_blank" rel="noopener noreferrer">
-                    Listing
+                    {listingLabel(d.refType)}
                   </a>
                 )}
                 {/* The night itself: photos can go on as they are taken. */}

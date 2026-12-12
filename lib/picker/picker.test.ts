@@ -20,6 +20,7 @@ import {
   pairLine,
   pairOfferTitle,
   pairPriceText,
+  listingLabel,
   planStops,
   planTitle,
   priceText,
@@ -519,6 +520,17 @@ test("a plan already locked in can still be given a second stop, and its stops r
     ["A made-up kitchen", plan.title],
   );
   assert.equal(planStops(plan, "Tonight").length, 1);
+  // Each stop carries the link to its own page: an event has an event page, a place a website.
+  const linked = planStops({ ...plan, refType: "event", url: "https://example.com/show", then: { ...then, url: "https://example.com/kitchen" } }, null);
+  assert.deepEqual(
+    linked.map((s) => [s.urlLabel, s.url]),
+    [
+      ["Event page", "https://example.com/show"],
+      ["Website", "https://example.com/kitchen"],
+    ],
+  );
+  assert.equal(listingLabel("spot"), "Website");
+  assert.equal(listingLabel("recurring"), "Event page");
 });
 
 test("food and time preferences shape what is offered", () => {

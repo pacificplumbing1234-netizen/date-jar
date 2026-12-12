@@ -1,3 +1,4 @@
+import { ExternalLink } from "lucide-react";
 import type { CSSProperties } from "react";
 import type { StopView } from "@/lib/format";
 import { groupVars } from "./KindChip";
@@ -20,6 +21,13 @@ export function Stops({ stops, size = "lead", style }: { stops: StopView[]; size
           <div>
             <div className="stop-name">{s.name}</div>
             {s.line && <div className="stop-line">{s.line}</div>}
+            {s.url && (
+              // Each stop carries the way to its own page: tickets, prices and times are one tap from its name.
+              <a className="stop-link" href={s.url} target="_blank" rel="noopener noreferrer">
+                {s.urlLabel ?? "Website"}
+                <ExternalLink aria-hidden="true" />
+              </a>
+            )}
           </div>
         </li>
       ))}

@@ -3806,3 +3806,35 @@ button.quiet-line svg {
 .date-dots[aria-expanded="true"] {
   color: var(--color-paper);
 }
+
+/* ---- The date's own page -----------------------------------------------------
+   Wherever a date is shown there is a link to its own page (Blake, 2026-12-12:
+   "not just directions"): that is where tickets, prices and times are checked.
+   Under a stop it is a quiet line; on a card it sits across from Details. */
+.stop-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  min-height: 2.25rem;
+  font-size: var(--text-small);
+  font-weight: var(--weight-medium);
+  color: var(--color-paper-dim);
+  text-decoration: underline;
+  text-decoration-color: var(--color-line-3);
+  text-underline-offset: 0.2em;
+}
+
+.stop-link svg {
+  width: var(--icon-xs);
+  height: var(--icon-xs);
+  stroke-width: var(--icon-xs-w);
+}
+
+.card-link {
+  margin-left: 0;
+  margin-right: -0.25rem;
+}
+
+.locked-card .btn + .btn {
+  margin-top: 0.625rem;
+}

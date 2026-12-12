@@ -1,6 +1,6 @@
 "use client";
 
-import { ChevronRight, Clock, Heart, Hourglass, Map as MapIcon, MapPin, Ticket, Wallet } from "lucide-react";
+import { ChevronRight, Clock, ExternalLink, Heart, Hourglass, Map as MapIcon, MapPin, Ticket, Wallet } from "lucide-react";
 import { AddStopButton, StopActions, type Adding } from "./SecondStop";
 import type { CSSProperties } from "react";
 import {
@@ -8,6 +8,7 @@ import {
   cardOpenText,
   costText,
   durationText,
+  listingLabel,
   pairChip,
   pairGapText,
   pairHint,
@@ -89,9 +90,9 @@ export function BigCard({
   // A price only when there is one: a listing that gives none gets no cost line at all.
   const cost = p ? stackedCostText(c, p) : costText(c);
 
-  const mainStop = { key: "main", name: c.title, line: when ?? c.place?.label ?? null, group: c.kind.group };
+  const mainStop = { key: "main", name: c.title, line: when ?? c.place?.label ?? null, group: c.kind.group, url: c.url, urlLabel: listingLabel(c.type) };
   const addStop = p
-    ? { key: "add", name: p.name, line: [p.cuisine, pairGapText(p), pairOpenText(p)].filter(Boolean).join(" · "), group: p.group }
+    ? { key: "add", name: p.name, line: [p.cuisine, pairGapText(p), pairOpenText(p)].filter(Boolean).join(" · "), group: p.group, url: p.url, urlLabel: "Website" }
     : null;
   const stops = addStop ? (p?.order === "after" ? [mainStop, addStop] : [addStop, mainStop]) : [];
   const mapHref = p
@@ -203,6 +204,13 @@ export function BigCard({
           Details
           <ChevronRight aria-hidden="true" />
         </button>
+        {!p && c.url && (
+          // The idea's own page, on the card itself. With two stops each stop carries its own link above.
+          <a className="more-btn card-link" href={c.url} target="_blank" rel="noopener noreferrer">
+            {listingLabel(c.type)}
+            <ExternalLink aria-hidden="true" />
+          </a>
+        )}
       </div>
     </article>
   );

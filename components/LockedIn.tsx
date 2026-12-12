@@ -2,7 +2,7 @@
 
 import { Clock, Heart, Hourglass, Lock, MapPin, Plus, Send, Ticket, Wallet } from "lucide-react";
 import type { CSSProperties } from "react";
-import { costText, durationText, planStops, planTitle, stackedCostText } from "@/lib/format";
+import { costText, durationText, listingLabel, planStops, planTitle, stackedCostText } from "@/lib/format";
 import type { DateEntry, Scored } from "@/lib/picker/types";
 import { groupVars } from "./KindChip";
 import type { Adding } from "./SecondStop";
@@ -107,6 +107,13 @@ export function LockedIn({
             Directions
           </a>
         )}
+        {!d.then && d.url && (
+          // Never only directions: the date's own page is where tickets, prices and times are checked.
+          // With two stops each stop carries its own link above.
+          <a className="btn btn-quiet" href={d.url} target="_blank" rel="noopener noreferrer">
+            {listingLabel(d.refType)}
+          </a>
+        )}
       </div>
 
       <div className="chips locked-chips" style={step(4)}>
@@ -116,11 +123,6 @@ export function LockedIn({
             <Send aria-hidden="true" />
             Text {tellName}
           </button>
-        )}
-        {d.url && (
-          <a className="chip" href={d.url} target="_blank" rel="noopener noreferrer">
-            Listing
-          </a>
         )}
         {add && add.total > 0 && (
           <button type="button" className="chip" onClick={onStops}>

@@ -267,6 +267,17 @@ export interface StopView {
   name: string;
   line: string | null;
   group?: DateEntry["group"];
+  /** the stop's own page, and what the link to it is called */
+  url?: string | null;
+  urlLabel?: string;
+}
+
+/**
+ * What the link to a date's own page is called. An event has an event page (tickets, prices, times);
+ * a place has a website. The link is shown wherever the date is, never only inside a sheet.
+ */
+export function listingLabel(type: DateEntry["refType"]): string {
+  return type === "spot" || type === "template" ? "Website" : "Event page";
 }
 
 /**
@@ -274,10 +285,11 @@ export interface StopView {
  * is what the screen says under the first idea (where, and when it has a time).
  */
 export function planStops(d: DateEntry, mainLine: string | null): StopView[] {
-  const main: StopView = { key: "main", name: d.title, line: mainLine, group: d.group };
+  const main: StopView = { key: "main", name: d.title, line: mainLine, group: d.group, url: d.url, urlLabel: listingLabel(d.refType) };
   if (!d.then) return [main];
   const about = [capitalize(d.then.label), d.then.where].filter(Boolean).join(" · ");
-  const other: StopView = { key: "then", name: d.then.title, line: about || null, group: d.then.group };
+  // A second stop does not say whether it is a place or an event, so its link takes the plainer word.
+  const other: StopView = { key: "then", name: d.then.title, line: about || null, group: d.then.group, url: d.then.url, urlLabel: "Website" };
   return d.then.order === "after" ? [main, other] : [other, main];
 }
 
