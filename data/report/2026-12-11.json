@@ -1,13 +1,21 @@
 {
   "date": "2026-12-11",
-  "startedAt": "2026-12-11T23:09:20.912Z",
+  "startedAt": "2026-12-12T05:52:19.785Z",
   "dry": false,
   "model": "claude-haiku-5-5",
+  "tag": {
+    "input": 11,
+    "batches": 1,
+    "failedBatches": 0,
+    "skipped": 0,
+    "tagged": 11,
+    "kept": 5
+  },
   "pages": {
-    "asked": 0,
-    "times": 0,
+    "asked": 4,
+    "times": 4,
     "prices": 0,
-    "places": 0,
+    "places": 4,
     "matched": 0,
     "again": 0,
     "off": 0,
@@ -16,30 +24,46 @@
     "waiting": 0
   },
   "counts": {
-    "inbox": 0,
+    "inbox": 15,
     "undated": 0,
     "past": 0,
     "tooFar": 0,
     "hidden": 0,
     "confirmedRules": 0,
-    "listings": 0
+    "listings": 15
   },
-  "newEvents": [],
-  "rejected": [],
+  "newEvents": [
+    "8 [comedy-show] Stand-Up Comedy Show at de Vine Wine & Beer (redwood-city)",
+    "8 [live-music] Peninsula Women's Chorus - Inspiring Splendor: A Holiday Gathering (palo-alto)",
+    "8 [live-music-free] Truman Capote's A Christmas Memory Choir Concert (unknown)",
+    "7 [live-music] Guided Meditation And Live Harp Music (san-francisco)",
+    "7 [live-music-free] Bad Camper (unknown)"
+  ],
+  "rejected": [
+    "0 2026 \"It's Snowing\" Art Show: Winter in Downtown SF: Ticket-only art show with no stated details beyond a link",
+    "0 Gingerbread Village Workshop: Listed under Adults Only but reads as a family workshop at a",
+    "0 Free 2026 Discussion: Was America Conceived in Liberty?: Political discussion event",
+    "0 Holiday DIY Craft Trinket Globe Ornament Workshop Event: Age 10+ only craft workshop",
+    "0 Christmas Carols & Movie Night: The Best Christmas Pageant Ever: Plainly family programming for all ages",
+    "0 Modified Hours: BAMPFA Closes Early at 5 PM: Museum hours change, not a date event"
+  ],
   "confirmedRules": [],
-  "unknownZones": [],
+  "unknownZones": [
+    "Truman Capote's A Christmas Memory Choir Concert",
+    "Bad Camper"
+  ],
   "totals": {
-    "events": 75,
-    "next14Days": 69
+    "events": 74,
+    "next14Days": 68
   },
   "usage": {
-    "calls": 0,
-    "inputTokens": 0,
-    "outputTokens": 0,
+    "calls": 1,
+    "inputTokens": 2141,
+    "outputTokens": 2165,
     "cacheReadTokens": 0,
-    "cacheWriteTokens": 0,
-    "estimatedCostUsd": 0
+    "cacheWriteTokens": 3557,
+    "estimatedCostUsd": 0.0017
   },
   "warnings": [],
-  "finishedAt": "2026-12-11T23:09:20.951Z"
+  "finishedAt": "2026-12-12T05:52:32.051Z"
 }
