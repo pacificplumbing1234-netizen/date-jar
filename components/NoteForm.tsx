@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { type ReactNode, useState } from "react";
 import { NOTE_LENGTH } from "@/lib/jar/doc";
 
 /**
@@ -13,6 +13,8 @@ export function NoteForm({
   onSave,
   onFocus,
   onBlur,
+  leading,
+  placeholder = "One line to remember it by",
 }: {
   initial?: string;
   /** for screen readers: which date the line is about */
@@ -21,6 +23,9 @@ export function NoteForm({
   onFocus?: () => void;
   /** told whether the field was left empty */
   onBlur?: (empty: boolean) => void;
+  /** a button before the field, the way a message box has one for attaching */
+  leading?: ReactNode;
+  placeholder?: string;
 }) {
   const [text, setText] = useState(initial);
   const changed = text.trim() !== initial.trim();
@@ -32,13 +37,14 @@ export function NoteForm({
         if (changed) onSave(text.trim());
       }}
     >
+      {leading}
       <input
         className="input"
         type="text"
         maxLength={NOTE_LENGTH}
         enterKeyHint="done"
         autoComplete="off"
-        placeholder="One line to remember it by"
+        placeholder={placeholder}
         aria-label={label}
         value={text}
         onChange={(e) => setText(e.target.value)}

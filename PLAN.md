@@ -496,3 +496,7 @@ Defaults in bold. Ask only if Blake is around; otherwise use the default and not
 ## Coming back (built 2026-12-11)
 
 Four small things from the audit of sold apps: jar night (one evening a week to pick, in the shared calendar), a shared saved list the jar leans toward, a soft "your turn to pick" with a text that carries the plan, and one optional line about a date the morning after. The rules for each are in CLAUDE.md under "Coming back".
+
+## Photos (built 2026-12-11)
+
+One or many photos on a date, a row of them under the date, and all of them together under "Photos" in Our dates. Kept on the phones, shared privately between linked ones. The rules are in CLAUDE.md under "Photos".

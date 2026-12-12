@@ -6,6 +6,7 @@
 // Nothing about where anyone lives is in it. The home point stays on each phone.
 import { GROUPS } from "../schema";
 import { isYmd } from "../picker/time";
+import type { PhotoRef } from "../picker/types";
 import type { DateEntry, Rating } from "../picker/types";
 
 export type DecideMode = "either" | "both";
@@ -65,6 +66,8 @@ export type JarOp = { id: string } & (
   | { t: "date.restore"; dateId: string }
   | { t: "date.rate"; dateId: string; rating: Rating | null }
   | { t: "date.note"; dateId: string; note: string }
+  | { t: "photo.add"; dateId: string; photo: PhotoRef }
+  | { t: "photo.remove"; dateId: string; photoId: string }
   | { t: "save.add"; idea: SavedIdea }
   | { t: "save.remove"; refId: string }
   | { t: "ritual"; ritual: Ritual | null }
@@ -94,6 +97,8 @@ const MAX_NEVERS = 400;
 /** Kept short on purpose: a list too long to get through is a list nobody starts on. */
 const MAX_SAVED = 60;
 export const NOTE_LENGTH = 140;
+/** A date keeps its best few, not the whole camera roll: a set small enough to look through. */
+export const MAX_PHOTOS = 12;
 const KEEP_REMOVED = 20;
 const KEEP_SEEN = 80;
 const RATINGS: Rating[] = ["again", "good", "nope"];
@@ -125,6 +130,33 @@ export function cleanNever(v: unknown): string | null {
 /** One line, as typed: trimmed, on one line, not longer than a short text. */
 export function cleanNote(v: unknown): string {
   return typeof v === "string" ? v.replace(/\s+/g, " ").trim().slice(0, NOTE_LENGTH) : "";
+}
+
+/** What points at a photo. The id is made on the phone that added it: letters and digits only, so it is safe as a key anywhere. */
+export function cleanPhoto(raw: unknown): PhotoRef | null {
+  if (!raw || typeof raw !== "object") return null;
+  const r = raw as Record<string, unknown>;
+  const side = (v: unknown) => (typeof v === "number" && Number.isInteger(v) && v >= 1 && v <= 12000 ? v : null);
+  const w = side(r.w);
+  const h = side(r.h);
+  if (typeof r.id !== "string" || !/^[a-z0-9]{12,40}$/.test(r.id) || w === null || h === null) return null;
+  return { id: r.id, w, h, at: str(r.at, 40) ?? new Date(0).toISOString() };
+}
+
+function cleanPhotos(raw: unknown): PhotoRef[] {
+  const out: PhotoRef[] = [];
+  for (const one of Array.isArray(raw) ? raw.slice(0, MAX_PHOTOS * 2) : []) {
+    const photo = cleanPhoto(one);
+    if (photo && !out.some((x) => x.id === photo.id) && out.length < MAX_PHOTOS) out.push(photo);
+  }
+  return out;
+}
+
+/** Every photo a jar still points at, counting dates that can be brought back with Undo. */
+export function photoIds(doc: JarDoc): Set<string> {
+  const ids = new Set<string>();
+  for (const d of [...doc.dates, ...doc.removed]) for (const ph of d.photos ?? []) ids.add(ph.id);
+  return ids;
 }
 
 export function cleanRitual(v: unknown): Ritual | null {
@@ -182,6 +214,8 @@ export function cleanEntry(raw: unknown): DateEntry | null {
   if (typeof r.minutes === "number" && r.minutes >= 15 && r.minutes <= 1440) entry.minutes = Math.round(r.minutes);
   if (RATINGS.includes(r.rating as Rating)) entry.rating = r.rating as Rating;
   if (cleanNote(r.note)) entry.note = cleanNote(r.note);
+  const photos = cleanPhotos(r.photos);
+  if (photos.length > 0) entry.photos = photos;
   if (t && thenTitle) {
     entry.then = {
       title: thenTitle,
@@ -200,12 +234,21 @@ export function cleanEntry(raw: unknown): DateEntry | null {
 export function mergeSeed(doc: JarDoc, memberId: string, dates: unknown, nevers: unknown, saved: unknown = []): JarDoc {
   const have = new Set(doc.dates.map((d) => d.id));
   const added: DateEntry[] = [];
+  // photos a joining phone had on a plan both phones already share
+  const both = new Map<string, PhotoRef[]>();
   for (const raw of Array.isArray(dates) ? dates.slice(0, MAX_DATES) : []) {
     const e = cleanEntry(raw);
-    // The same plan made on both phones before linking is one plan.
-    if (!e || have.has(e.id) || doc.dates.some((d) => d.refId === e.refId && d.date === e.date)) continue;
+    if (!e || have.has(e.id)) continue;
+    const mine = (e.photos ?? []).map((ph) => ({ ...ph, by: memberId }));
+    // The same plan made on both phones before linking is one plan. It keeps the photos from both.
+    const twin = doc.dates.find((d) => d.refId === e.refId && d.date === e.date);
+    if (twin) {
+      const fresh = mine.filter((ph) => !(twin.photos ?? []).some((x) => x.id === ph.id));
+      if (fresh.length > 0) both.set(twin.id, [...(twin.photos ?? []), ...fresh].slice(0, MAX_PHOTOS));
+      continue;
+    }
     have.add(e.id);
-    added.push({ ...e, by: memberId });
+    added.push({ ...e, by: memberId, ...(mine.length > 0 ? { photos: mine } : {}) });
   }
   const more = (Array.isArray(nevers) ? nevers : []).map(cleanNever).filter((k): k is string => k !== null);
   const kept = new Set(doc.saved.map((x) => x.refId));
@@ -218,7 +261,7 @@ export function mergeSeed(doc: JarDoc, memberId: string, dates: unknown, nevers:
   }
   return {
     ...doc,
-    dates: [...doc.dates, ...added].slice(-MAX_DATES),
+    dates: [...doc.dates.map((d) => (both.has(d.id) ? { ...d, photos: both.get(d.id) } : d)), ...added].slice(-MAX_DATES),
     nevers: [...new Set([...doc.nevers, ...more])].slice(-MAX_NEVERS),
     saved: [...doc.saved, ...ideas].slice(-MAX_SAVED),
   };
@@ -310,6 +353,25 @@ function change(doc: JarDoc, me: string, op: JarOp): JarDoc {
         const next: DateEntry = { ...d };
         if (note) next.note = note;
         else delete next.note;
+        return next;
+      });
+    case "photo.add": {
+      const photo = cleanPhoto(op.photo);
+      if (!photo) return doc;
+      return withDate(op.dateId, (d) => {
+        // Photos belong to a real plan, and a date keeps only so many.
+        const had = d.photos ?? [];
+        if (d.ask || had.length >= MAX_PHOTOS || had.some((x) => x.id === photo.id)) return d;
+        return { ...d, photos: [...had, me ? { ...photo, by: me } : photo] };
+      });
+    }
+    case "photo.remove":
+      return withDate(op.dateId, (d) => {
+        const left = (d.photos ?? []).filter((x) => x.id !== op.photoId);
+        if (left.length === (d.photos ?? []).length) return d;
+        const next: DateEntry = { ...d };
+        if (left.length > 0) next.photos = left;
+        else delete next.photos;
         return next;
       });
     case "save.add": {

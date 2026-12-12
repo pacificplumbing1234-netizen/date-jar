@@ -80,6 +80,8 @@ export interface DateEntry {
   rating?: Rating;
   /** one line to remember it by, written the morning after (optional, private to the two phones) */
   note?: string;
+  /** photos from the date, oldest first. Only what points at each one: the pictures are kept on the phones (lib/photos). */
+  photos?: PhotoRef[];
   /** how long to plan on, in minutes (both stops of a stacked date): the shared calendar ends the entry with it */
   minutes?: number;
   /** linked phones: the member who locked it in or asked for it */
@@ -192,6 +194,17 @@ export interface Scored extends Candidate {
   score: number;
   /** a true reason to go now; null when there is none (never the generic kind blurb) */
   reason: string | null;
+}
+
+/** One photo on a date. The picture is found by its id; the size is kept so a tile has its shape before it loads. */
+export interface PhotoRef {
+  id: string;
+  w: number;
+  h: number;
+  /** when it was added, ISO */
+  at: string;
+  /** who added it, on linked phones */
+  by?: string;
 }
 
 export interface Env {

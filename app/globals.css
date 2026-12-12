@@ -2984,3 +2984,387 @@ button.quiet-line svg {
     transform: none;
   }
 }
+
+/* ---- Photos ------------------------------------------------------------------
+   A date's photos sit in a row under it; all of them together make a wall under
+   "Photos"; one tapped opens full screen. The pictures do the talking: tiles
+   have no borders or labels, and the only color added is the dark around them. */
+
+/* A row that runs to the screen's edge and scrolls sideways. */
+.photo-strip {
+  display: flex;
+  gap: 0.5rem;
+  margin: 0.75rem -1.25rem 0;
+  padding: 0 1.25rem;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scroll-snap-type: x proximity;
+  scroll-padding-inline: 1.25rem;
+  scrollbar-width: none;
+}
+
+.photo-strip::-webkit-scrollbar {
+  display: none;
+}
+
+.photo-tile {
+  position: relative;
+  flex: none;
+  width: 4.75rem;
+  aspect-ratio: 1;
+  overflow: hidden;
+  border-radius: 0.875rem;
+  background: rgb(248 237 230 / 0.06);
+  scroll-snap-align: start;
+  transition: transform 140ms var(--ease-out);
+}
+
+.photo-tile img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: opacity 220ms ease;
+
+  @starting-style {
+    opacity: 0;
+  }
+}
+
+.photo-tile:active:not(:disabled) {
+  transform: scale(0.96);
+}
+
+/* Not on this phone yet (it is on its way from the other one): the tile breathes. */
+.photo-tile[data-state="missing"] {
+  animation: photo-wait 1.4s ease-in-out infinite alternate;
+}
+
+@keyframes photo-wait {
+  from {
+    background-color: rgb(248 237 230 / 0.05);
+  }
+  to {
+    background-color: rgb(248 237 230 / 0.12);
+  }
+}
+
+/* The last tile in the row: add more. */
+.photo-add {
+  display: grid;
+  place-items: center;
+  border: 1px dashed rgb(248 237 230 / 0.24);
+  background: transparent;
+  color: var(--color-paper-dim);
+}
+
+.photo-add svg {
+  width: 1.25rem;
+  height: 1.25rem;
+}
+
+.photo-add svg[data-busy] {
+  animation: photo-busy 900ms ease-in-out infinite alternate;
+}
+
+@keyframes photo-busy {
+  from {
+    opacity: 0.25;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* Every photo together, each date's set under its name. */
+.wall-group {
+  margin-top: 1.75rem;
+}
+
+.wall-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 0.625rem;
+}
+
+.wall-head span {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-family: var(--font-serif);
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-size: 1.1875rem;
+  line-height: 1.25;
+  letter-spacing: -0.01em;
+}
+
+.wall-head small {
+  flex: none;
+  font-size: 0.8125rem;
+  color: var(--color-paper-faint);
+}
+
+/* One rounded block per date, a hairline of dark between the pictures. */
+.wall-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 3px;
+  overflow: hidden;
+  border-radius: 1rem;
+}
+
+.wall-grid .photo-tile {
+  width: auto;
+  border-radius: 0;
+}
+
+/* Two share the row; one gets it all, wide. */
+.wall-grid[data-count="2"] {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.wall-grid[data-count="1"] {
+  grid-template-columns: 1fr;
+}
+
+.wall-grid[data-count="1"] .photo-tile {
+  aspect-ratio: 3 / 2;
+}
+
+/* One photo, full screen. */
+.viewer-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  background: #07040a;
+  transition: opacity 220ms ease;
+}
+
+.viewer-backdrop[data-starting-style],
+.viewer-backdrop[data-ending-style] {
+  opacity: 0;
+}
+
+.viewer {
+  position: fixed;
+  inset: 0;
+  z-index: 61;
+  display: flex;
+  flex-direction: column;
+  color: var(--color-paper);
+  outline: none;
+  transition:
+    opacity 220ms ease,
+    transform 260ms var(--ease-out);
+}
+
+.viewer[data-starting-style],
+.viewer[data-ending-style] {
+  opacity: 0;
+  transform: scale(0.97);
+}
+
+/* Leaving is quicker than arriving. */
+.viewer[data-ending-style],
+.viewer-backdrop[data-ending-style] {
+  transition-duration: 160ms;
+}
+
+/* The layout inside the viewer (the popup itself only fades and scales). */
+.viewer-in {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+}
+
+.viewer-track {
+  flex: 1;
+  display: flex;
+  min-height: 0;
+  overflow-x: auto;
+  overflow-y: hidden;
+  overscroll-behavior: contain;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+}
+
+.viewer-track::-webkit-scrollbar {
+  display: none;
+}
+
+.viewer-slide {
+  flex: 0 0 100%;
+  min-width: 0;
+  height: 100%;
+  scroll-snap-align: center;
+  scroll-snap-stop: always;
+}
+
+.viewer-slide img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  /* A long press on the picture offers the phone's own Save and Copy. */
+  -webkit-touch-callout: default;
+}
+
+/* What sits over the picture fades out on a tap, and back on the next. */
+.viewer-top,
+.viewer-foot {
+  position: absolute;
+  inset-inline: 0;
+  z-index: 2;
+  display: flex;
+  transition: opacity 180ms ease;
+}
+
+.viewer-top {
+  top: 0;
+  align-items: center;
+  justify-content: space-between;
+  padding: calc(env(safe-area-inset-top, 0px) + 0.5rem) 0.75rem 1.75rem 1.25rem;
+  background: linear-gradient(to bottom, rgb(7 4 10 / 0.72), rgb(7 4 10 / 0));
+}
+
+.viewer-foot {
+  bottom: 0;
+  align-items: flex-end;
+  gap: 0.75rem;
+  padding: 3rem 1.25rem calc(env(safe-area-inset-bottom, 0px) + 1.125rem);
+  background: linear-gradient(to top, rgb(7 4 10 / 0.9) 30%, rgb(7 4 10 / 0));
+}
+
+.viewer-in[data-bare] .viewer-top,
+.viewer-in[data-bare] .viewer-foot {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.viewer-count {
+  font-size: 0.875rem;
+  font-variant-numeric: tabular-nums;
+  color: var(--color-paper-dim);
+}
+
+.viewer .icon-btn {
+  background: rgb(248 237 230 / 0.12);
+  -webkit-backdrop-filter: blur(14px);
+  backdrop-filter: blur(14px);
+}
+
+.viewer-words {
+  flex: 1;
+  min-width: 0;
+}
+
+.viewer-title {
+  font-family: var(--font-serif);
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-size: 1.25rem;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+  text-wrap: balance;
+}
+
+.viewer-sub {
+  margin-top: 0.25rem;
+  font-size: 0.8125rem;
+  color: var(--color-paper-dim);
+}
+
+.viewer-note {
+  margin-top: 0.625rem;
+  padding-left: 0.75rem;
+  border-left: 2px solid rgb(255 125 140 / 0.45);
+  font-family: var(--font-serif);
+  font-size: 1rem;
+  line-height: 1.4;
+}
+
+.viewer-actions {
+  flex: none;
+  display: flex;
+  gap: 0.5rem;
+}
+
+/* The morning-after card: pictures go in from the left of the line, the way a message box has it. */
+.note-photo {
+  position: relative;
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  border-radius: 0.875rem;
+  border: 1px solid rgb(248 237 230 / 0.18);
+  background: var(--color-ink);
+  color: var(--color-paper-dim);
+  transition:
+    transform 140ms var(--ease-out),
+    color 160ms ease,
+    border-color 160ms ease;
+}
+
+.note-photo:active {
+  transform: scale(0.94);
+}
+
+.note-photo svg {
+  width: 1.25rem;
+  height: 1.25rem;
+}
+
+.note-photo:has(b) {
+  color: var(--color-rose);
+  border-color: rgb(255 125 140 / 0.38);
+}
+
+/* How many are on the date so far. */
+.note-photo b {
+  position: absolute;
+  top: -0.35rem;
+  right: -0.35rem;
+  display: grid;
+  place-items: center;
+  min-width: 1.15rem;
+  height: 1.15rem;
+  padding: 0 0.3rem;
+  border-radius: 999px;
+  background: var(--color-rose);
+  font-size: 0.6875rem;
+  font-weight: 700;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+  color: var(--color-ink);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .viewer,
+  .viewer[data-starting-style],
+  .viewer[data-ending-style] {
+    transform: none;
+  }
+  .photo-tile:active:not(:disabled),
+  .note-photo:active {
+    transform: none;
+  }
+  .photo-tile[data-state="missing"],
+  .photo-add svg[data-busy] {
+    animation: none;
+  }
+}
+
+@media (prefers-reduced-transparency: reduce) {
+  .viewer .icon-btn {
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+    background: var(--color-ink-3);
+  }
+}

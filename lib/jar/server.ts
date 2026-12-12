@@ -3,7 +3,8 @@
 // random key, and both are needed for every request. A second phone gets in
 // with a short code the first one shows, good for a day and for one use.
 import { createHash, randomBytes, randomInt } from "node:crypto";
-import { addMember, applyOp, cleanName, cleanRitual, emptyDoc, mergeSeed, normalize, removeMember, viewFor, type JarDoc, type JarOp, type JarView } from "./doc";
+import { addMember, applyOp, cleanName, cleanRitual, emptyDoc, mergeSeed, normalize, photoIds, removeMember, viewFor, type JarDoc, type JarOp, type JarView } from "./doc";
+import { MAX_PHOTO_BYTES, type PhotoStore } from "./photos";
 import type { JarStore, StoredJar } from "./store";
 
 export interface Reply {
@@ -65,7 +66,56 @@ async function update(store: JarStore, jarId: string, first: StoredJar, change: 
 
 const view = (jar: StoredJar, me: string): JarView => viewFor(jar.doc, me, jar.version, jar.feed);
 
-export async function handle(store: JarStore, body: Record<string, unknown>, address: string): Promise<Reply> {
+/** The pictures no date points at any more (a photo removed, a date gone past Undo) are deleted for good. */
+async function sweep(photos: PhotoStore | undefined, jarId: string, before: JarDoc, after: JarDoc): Promise<void> {
+  if (!photos) return;
+  const kept = photoIds(after);
+  const gone = [...photoIds(before)].filter((id) => !kept.has(id));
+  if (gone.length > 0) await photos.drop(jarId, gone);
+}
+
+/** A JPEG starts with these three bytes. Nothing else is taken. */
+const isJpeg = (b: Uint8Array) => b.length > 3 && b[0] === 0xff && b[1] === 0xd8 && b[2] === 0xff;
+
+/**
+ * The pictures, between two linked phones. A phone may only send a photo one
+ * of the jar's dates already points at (so the list of dates, which is small
+ * and checked, decides what can be stored), and only a member can fetch one.
+ */
+export async function handlePhoto(
+  store: JarStore,
+  photos: PhotoStore,
+  body: Record<string, unknown>,
+  address: string,
+): Promise<Reply | { status: 200; bytes: Uint8Array }> {
+  const ip = hashKey(address).slice(0, 16);
+  const s = await session(store, body);
+  if (!s) return reply(401, { error: "gone" });
+  const id = typeof body.id === "string" && /^[a-z0-9]{12,40}$/.test(body.id) ? body.id : null;
+  if (!id) return reply(400, { error: "bad-request" });
+  switch (body.action) {
+    case "put": {
+      if (!(await store.allow(`photo-put:${ip}`, 240, 3600)) || !(await store.allow(`photo-put:${s.jarId}`, 400, 86400))) return reply(429, { error: "slow-down" });
+      // The date has to know about it first (the phone sends that change ahead of the picture).
+      if (!photoIds(s.jar.doc).has(id)) return reply(404, { error: "not-listed" });
+      if (typeof body.data !== "string" || body.data.length > MAX_PHOTO_BYTES * 1.4) return reply(413, { error: "too-big" });
+      const bytes = new Uint8Array(Buffer.from(body.data, "base64"));
+      if (bytes.length > MAX_PHOTO_BYTES) return reply(413, { error: "too-big" });
+      if (!isJpeg(bytes)) return reply(400, { error: "not-a-photo" });
+      return (await photos.put(s.jarId, id, bytes)) === "ok" ? reply(200, { ok: true }) : reply(507, { error: "full" });
+    }
+    case "get": {
+      if (!(await store.allow(`photo-get:${ip}`, 1500, 3600))) return reply(429, { error: "slow-down" });
+      if (!photoIds(s.jar.doc).has(id)) return reply(404, { error: "not-listed" });
+      const bytes = await photos.get(s.jarId, id);
+      return bytes ? { status: 200, bytes } : reply(404, { error: "not-yet" });
+    }
+    default:
+      return reply(400, { error: "unknown" });
+  }
+}
+
+export async function handle(store: JarStore, body: Record<string, unknown>, address: string, photos?: PhotoStore): Promise<Reply> {
   // The address only slows down guessing. It is counted as a short hash, never kept as it is.
   const ip = hashKey(address).slice(0, 16);
   switch (body.action) {
@@ -131,6 +181,7 @@ export async function handle(store: JarStore, body: Record<string, unknown>, add
       });
       if (!saved) return reply(409, { error: "try-again" });
       if (!saved.doc.members.some((m) => m.id === s.me)) return reply(401, { error: "gone" });
+      await sweep(photos, s.jarId, s.jar.doc, saved.doc);
       return reply(200, { view: view(saved, s.me) });
     }
 
@@ -139,7 +190,11 @@ export async function handle(store: JarStore, body: Record<string, unknown>, add
       const s = await session(store, body);
       if (!s) return reply(200, { ok: true });
       const saved = await update(store, s.jarId, s.jar, (doc) => removeMember(doc, s.me));
-      if (saved && saved.doc.members.length === 0) await store.remove(s.jarId);
+      if (saved && saved.doc.members.length === 0) {
+        await store.remove(s.jarId);
+        // The jar is gone, so are its pictures. Each phone still has its own copies.
+        await photos?.dropAll(s.jarId);
+      }
       return reply(200, { ok: true });
     }
 

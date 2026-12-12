@@ -1,11 +1,12 @@
 "use client";
 
-import { Check, ChevronLeft, Heart, Hourglass, Info, Lock, Map as MapIcon, Send, Settings as SettingsIcon, SlidersHorizontal, Sparkles, TriangleAlert } from "lucide-react";
+import { Check, ChevronLeft, Heart, Hourglass, ImagePlus, Info, Lock, Map as MapIcon, Send, Settings as SettingsIcon, SlidersHorizontal, Sparkles, TriangleAlert } from "lucide-react";
 import { type CSSProperties, type PointerEvent, useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { toast } from "sonner";
 import { isEvening, listReasons, planTitle } from "@/lib/format";
-import { isPlan, type Ritual, type SavedIdea } from "@/lib/jar/doc";
+import { isPlan, MAX_PHOTOS, type Ritual, type SavedIdea } from "@/lib/jar/doc";
 import { ritualText, useJar, type JarState } from "@/lib/jar/useJar";
+import { usePhotos } from "@/lib/photos/usePhotos";
 import { APP_NAME } from "@/lib/site";
 import { CUISINE_FAMILIES, type Catalog, type CuisineFamily } from "@/lib/schema";
 import { currentPosition } from "@/lib/geocode-home";
@@ -30,6 +31,8 @@ import { DetailSheet } from "./DetailSheet";
 import { groupVars } from "./KindChip";
 import { FilterSheet } from "./FilterSheet";
 import { NoteForm } from "./NoteForm";
+import type { ViewerItem } from "./PhotoViewer";
+import { AddPhotos } from "./Photos";
 import { BigCard, MiniCard } from "./ResultCard";
 import { SettingsSheet } from "./SettingsSheet";
 import { TabBar, type Tab } from "./TabBar";
@@ -467,6 +470,25 @@ export function Picker({ catalog, linking }: { catalog: Catalog; linking: boolea
     [catalog, jar, savedSet],
   );
 
+  // Photos on a date: kept on this phone at once, and sent to the other one behind the scenes.
+  const photos = usePhotos({ dates, jar });
+  const addPhotos = useCallback(
+    async (d: DateEntry, files: File[]) => {
+      const r = await photos.add(d, files);
+      if (r.over > 0) toast(`A date keeps ${MAX_PHOTOS} photos`, { description: r.added > 0 ? `Added the first ${r.added}.` : "Remove one to add another." });
+      if (r.unread > 0) toast(r.unread === 1 ? "One file could not be read as a photo" : `${r.unread} files could not be read as photos`);
+      return r;
+    },
+    [photos],
+  );
+  const removePhoto = useCallback(
+    (it: ViewerItem) => {
+      photos.remove(it.date.id, it.photo.id);
+      toast("Photo removed", { action: { label: "Undo", onClick: () => photos.putBack(it.date.id, it.photo) }, duration: 5000 });
+    },
+    [photos],
+  );
+
   /** Off the saved list from Our dates, with Undo. */
   const unsave = useCallback(
     (refId: string) => {
@@ -710,6 +732,9 @@ export function Picker({ catalog, linking }: { catalog: Catalog; linking: boolea
       }
     : null;
   const rateShown = rated ?? toRate;
+  // The date just rated, as it stands now (its photos are counted on the card).
+  const ratedDate = rated ? dates.find((d) => d.id === rated.id) : undefined;
+  const ratedPhotos = ratedDate?.photos?.length ?? 0;
 
   // ---- render -----------------------------------------------------------------
 
@@ -760,6 +785,8 @@ export function Picker({ catalog, linking }: { catalog: Catalog; linking: boolea
             onOpenSaved={openDetail}
             onUnsave={unsave}
             onNote={(id, note) => jar.mutate({ t: "date.note", dateId: id, note })}
+            onAddPhotos={addPhotos}
+            onRemovePhoto={removePhoto}
           />
         </div>
       )}
@@ -881,6 +908,22 @@ export function Picker({ catalog, linking }: { catalog: Catalog; linking: boolea
                   <p role="status">{RATED_WORDS[rated.rating]}</p>
                   <NoteForm
                     label={`One line about ${rated.title}`}
+                    placeholder="A line to remember it"
+                    leading={
+                      ratedDate && (
+                        // Like a message box: pictures go in from the left, words in the middle.
+                        <AddPhotos
+                          className="note-photo"
+                          label={ratedPhotos > 0 ? `${ratedPhotos} added. Add more photos` : "Add photos"}
+                          onOpen={() => rateTimer.current && clearTimeout(rateTimer.current)}
+                          onCancel={() => fadeRated(NOTE_WAIT_MS)}
+                          onFiles={(files) => void addPhotos(ratedDate, files).then(() => fadeRated(NOTE_WAIT_MS))}
+                        >
+                          <ImagePlus aria-hidden="true" />
+                          {ratedPhotos > 0 && <b>{ratedPhotos}</b>}
+                        </AddPhotos>
+                      )
+                    }
                     onSave={keepNote}
                     onFocus={() => rateTimer.current && clearTimeout(rateTimer.current)}
                     onBlur={(empty) => empty && rated.step === "note" && fadeRated(NOTE_LEFT_MS)}

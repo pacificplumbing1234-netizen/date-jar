@@ -3,11 +3,12 @@
 // database, and nobody's real plans: every date here is made up.
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import type { DateEntry } from "../picker/types";
-import { applyOp, asksFirst, cleanEntry, cleanRitual, cleanSaved, emptyDoc, isPlan, normalize, NOTE_LENGTH, type JarDoc, type JarOp, type JarView, type SavedIdea } from "./doc";
+import type { DateEntry, PhotoRef } from "../picker/types";
+import { applyOp, asksFirst, cleanEntry, cleanPhoto, cleanRitual, cleanSaved, emptyDoc, isPlan, MAX_PHOTOS, normalize, NOTE_LENGTH, photoIds, type JarDoc, type JarOp, type JarView, type SavedIdea } from "./doc";
 import { buildFeed, buildRitualIcs } from "./feed";
 import { newsFrom } from "./useJar";
-import { CODE_LENGTH, handle, normalCode } from "./server";
+import { MAX_PHOTO_BYTES, memoryPhotos } from "./photos";
+import { CODE_LENGTH, handle, handlePhoto, normalCode } from "./server";
 import { memoryStore } from "./store";
 
 let n = 0;
@@ -330,4 +331,112 @@ test("a jar from before the saved list still loads, and two phones share what ea
   const after = await call(store, { action: "ops", ...b, ops: [{ id: "s1", t: "save.add", idea: idea({ refId: "spot-c" }) }] });
   assert.equal(after.status, 200);
   assert.deepEqual((after.body.view as JarView).saved.map((x) => x.refId), ["spot-c"]);
+});
+
+// ---- photos on a date ---------------------------------------------------------------
+// No real pictures here: a few bytes that start the way a JPEG does.
+
+const pid = (n: number) => `madeupphoto${String(n).padStart(4, "0")}`;
+const ref = (n: number): PhotoRef => ({ id: pid(n), w: 1600, h: 1200, at: "2026-12-11T20:00:00.000Z" });
+const jpeg = (fill: number, size = 2000) => {
+  const b = new Uint8Array(size).fill(fill);
+  b.set([0xff, 0xd8, 0xff, 0xe0]);
+  return b;
+};
+const b64 = (b: Uint8Array) => Buffer.from(b).toString("base64");
+
+test("a date keeps a small set of photos, and only a real plan has any", () => {
+  let doc = applyOp(docWith(["ash", "bo"]), "ash", put(entry({ id: "plan", date: "2026-12-05" })));
+  for (let i = 0; i < MAX_PHOTOS + 5; i++) doc = applyOp(doc, i % 2 ? "ash" : "bo", { id: opId(), t: "photo.add", dateId: "plan", photo: ref(i) });
+  assert.equal(doc.dates[0].photos!.length, MAX_PHOTOS, "the best few, not the camera roll");
+  assert.equal(doc.dates[0].photos![1].by, "ash", "who added it is decided here");
+  doc = applyOp(doc, "ash", { id: opId(), t: "photo.add", dateId: "plan", photo: ref(0) });
+  assert.equal(doc.dates[0].photos!.filter((x) => x.id === pid(0)).length, 1, "the same photo is not added twice");
+
+  doc = applyOp(doc, "bo", { id: opId(), t: "photo.remove", dateId: "plan", photoId: pid(0) });
+  assert.equal(doc.dates[0].photos!.length, MAX_PHOTOS - 1);
+  assert.ok(!photoIds(doc).has(pid(0)) && photoIds(doc).has(pid(1)));
+
+  // What a phone sends is checked: an id is letters and digits only, a size is a size.
+  assert.equal(cleanPhoto({ ...ref(1), id: "../../etc/passwd" }), null);
+  assert.equal(cleanPhoto({ ...ref(1), w: 0 }), null);
+  assert.equal(cleanPhoto({ ...ref(1), by: "someone-else" })!.by, undefined);
+  assert.equal(cleanEntry({ ...entry(), photos: [ref(1), ref(1), { id: "bad" }] })!.photos!.length, 1);
+
+  // Something still only asked is not a date yet.
+  let asking = applyOp(docWith(["ash", "bo"], "both"), "ash", put(entry({ id: "ask" })));
+  asking = applyOp(asking, "ash", { id: opId(), t: "photo.add", dateId: "ask", photo: ref(1) });
+  assert.equal(asking.dates[0].photos, undefined);
+
+  // The last one off leaves no empty list behind.
+  let one = applyOp(docWith(["ash"]), "ash", put(entry({ id: "p" })));
+  one = applyOp(one, "ash", { id: opId(), t: "photo.add", dateId: "p", photo: ref(1) });
+  one = applyOp(one, "ash", { id: opId(), t: "photo.remove", dateId: "p", photoId: pid(1) });
+  assert.ok(!("photos" in one.dates[0]));
+});
+
+test("a photo reaches the other phone, only members can fetch it, and removing it removes it for good", async () => {
+  const store = memoryStore();
+  const photos = memoryPhotos();
+  const go = (body: Record<string, unknown>, ip = "1.1.1.1") => handle(store, body, ip, photos);
+  const pic = (body: Record<string, unknown>, ip = "1.1.1.1") => handlePhoto(store, photos, body, ip);
+
+  const plan = entry({ id: "plan", date: "2026-12-05" });
+  const made = await go({ action: "create", name: "Ash", dates: [{ ...plan, photos: [ref(1)] }] });
+  const a = { jarId: made.body.jarId as string, key: made.body.key as string };
+  const joined = await go({ action: "join", code: (await go({ action: "invite", ...a })).body.code, name: "Bo" });
+  const b = { jarId: a.jarId, key: joined.body.key as string };
+  assert.equal((joined.body.view as JarView).dates[0].photos![0].id, pid(1), "a photo added before linking comes along");
+
+  const one = jpeg(7);
+  // The date has to point at a photo before its picture is taken in.
+  assert.equal((await pic({ action: "put", ...a, id: pid(2), data: b64(one) })).status, 404);
+  assert.equal((await pic({ action: "put", ...a, id: pid(1), data: b64(one) })).status, 200);
+  assert.equal((await pic({ action: "put", ...a, id: pid(1), data: b64(jpeg(9)) })).status, 200, "sending it twice is harmless");
+
+  // The other phone gets exactly what was sent. Nobody else gets anything.
+  const got = await pic({ action: "get", ...b, id: pid(1) });
+  assert.ok("bytes" in got && Buffer.from(got.bytes).equals(Buffer.from(one)));
+  assert.equal((await pic({ action: "get", jarId: a.jarId, key: "not-a-key", id: pid(1) })).status, 401);
+  assert.equal((await pic({ action: "get", ...b, id: "../" + pid(1) })).status, 400);
+  const other = await go({ action: "create", name: "Stranger" }, "7.7.7.7");
+  assert.equal((await pic({ action: "get", jarId: other.body.jarId, key: other.body.key, id: pid(1) }, "7.7.7.7")).status, 404, "another jar's key opens nothing here");
+
+  // Only a picture, and only a small one.
+  await go({ action: "ops", ...b, ops: [{ id: "o1", t: "photo.add", dateId: "plan", photo: ref(2) }] });
+  assert.equal((await pic({ action: "put", ...b, id: pid(2), data: b64(new Uint8Array(500).fill(65)) })).status, 400);
+  assert.equal((await pic({ action: "put", ...b, id: pid(2), data: b64(jpeg(1, MAX_PHOTO_BYTES + 10)) })).status, 413);
+  assert.equal((await pic({ action: "get", ...a, id: pid(2) })).status, 404, "listed, but its picture has not arrived yet");
+  assert.equal((await pic({ action: "put", ...b, id: pid(2), data: b64(jpeg(2)) })).status, 200);
+
+  // Removed from the date: gone from the server too.
+  await go({ action: "ops", ...a, ops: [{ id: "o2", t: "photo.remove", dateId: "plan", photoId: pid(1) }] });
+  assert.equal(await photos.get(a.jarId, pid(1)), null);
+  // A cancelled date can come back with Undo, so its pictures wait with it.
+  await go({ action: "ops", ...a, ops: [{ id: "o3", t: "date.remove", dateId: "plan" }] });
+  assert.ok(await photos.get(a.jarId, pid(2)));
+  await go({ action: "ops", ...a, ops: [{ id: "o4", t: "date.restore", dateId: "plan" }] });
+  assert.equal((await pic({ action: "get", ...a, id: pid(2) })).status, 200);
+
+  // Both unlink: the jar and every picture in it are gone.
+  await go({ action: "leave", ...a });
+  await go({ action: "leave", ...b });
+  assert.equal(await photos.get(a.jarId, pid(2)), null);
+});
+
+test("the photo store has a ceiling, and linking keeps both phones' photos of the same night", async () => {
+  const store = memoryStore();
+  const photos = memoryPhotos({ jar: 1 });
+  const plan = entry({ id: "plan", date: "2026-12-05", refId: "spot-same" });
+  const made = await handle(store, { action: "create", name: "Ash", dates: [{ ...plan, photos: [ref(1), ref(2)] }] }, "1.1.1.1", photos);
+  const a = { jarId: made.body.jarId as string, key: made.body.key as string };
+  assert.equal((await handlePhoto(store, photos, { action: "put", ...a, id: pid(1), data: b64(jpeg(1)) }, "1.1.1.1")).status, 200);
+  assert.equal((await handlePhoto(store, photos, { action: "put", ...a, id: pid(2), data: b64(jpeg(2)) }, "1.1.1.1")).status, 507, "past the ceiling a photo stays on its phone");
+
+  // Bo had the same plan on his own phone, with his own photos of it.
+  const code = (await handle(store, { action: "invite", ...a }, "1.1.1.1", photos)).body.code;
+  const joined = await handle(store, { action: "join", code, name: "Bo", dates: [{ ...plan, id: "plan-on-bo", photos: [ref(2), ref(3)] }] }, "2.2.2.2", photos);
+  const dates = (joined.body.view as JarView).dates;
+  assert.equal(dates.length, 1, "one plan, not two");
+  assert.deepEqual(dates[0].photos!.map((x) => x.id), [pid(1), pid(2), pid(3)]);
 });

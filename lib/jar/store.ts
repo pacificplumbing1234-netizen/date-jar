@@ -89,7 +89,7 @@ export function memoryStore(mem: Mem = { jars: new Map(), invites: new Map(), hi
 type Sql = NeonQueryFunction<false, false>;
 type Row = Record<string, unknown>;
 
-async function createTables(sql: Sql): Promise<void> {
+export async function createTables(sql: Sql): Promise<void> {
   await sql`create table if not exists jar (
     id text primary key,
     version integer not null default 1,
@@ -102,6 +102,15 @@ async function createTables(sql: Sql): Promise<void> {
     jar_id text not null,
     inviter text not null,
     expires_at timestamptz not null
+  )`;
+  // The pictures of a jar's dates (lib/jar/photos.ts). `size` is kept beside the bytes so the total is cheap to add up.
+  await sql`create table if not exists jar_photo (
+    jar_id text not null,
+    id text not null,
+    bytes bytea not null,
+    size integer not null,
+    created_at timestamptz not null default now(),
+    primary key (jar_id, id)
   )`;
   await sql`create table if not exists jar_hit (
     key text primary key,
@@ -180,7 +189,7 @@ function postgresStore(url: string): JarStore {
 
 // ---- which one --------------------------------------------------------------------------
 
-const databaseUrl = () => process.env.DATABASE_URL?.trim() || process.env.POSTGRES_URL?.trim() || "";
+export const databaseUrl = () => process.env.DATABASE_URL?.trim() || process.env.POSTGRES_URL?.trim() || "";
 
 /** True when this deployment can link phones at all. The app hides linking when it cannot. */
 export function linkingOn(): boolean {

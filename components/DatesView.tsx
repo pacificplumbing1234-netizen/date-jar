@@ -4,6 +4,7 @@ import { Check, Sparkles } from "lucide-react";
 import { useState } from "react";
 import { isPlan } from "@/lib/jar/doc";
 import { agendaTime, planTitle } from "@/lib/format";
+import { stateOf, usePhotoVersion } from "@/lib/photos/cache";
 import type { SavedView } from "@/lib/picker/saved";
 import { dayLabel, formatClock, monthDay, weekdayName } from "@/lib/picker/time";
 import type { DateEntry, Rating, Scored } from "@/lib/picker/types";
@@ -11,6 +12,8 @@ import { RATING_LABELS } from "@/lib/storage";
 import { ChipGroup } from "./ChipGroup";
 import { JarMark } from "./JarMark";
 import { NoteForm } from "./NoteForm";
+import { PhotoViewer, type ViewerItem } from "./PhotoViewer";
+import { AddPhotos, PhotoStrip, PhotoWall } from "./Photos";
 
 const RATINGS: Rating[] = ["again", "good", "nope"];
 
@@ -25,7 +28,8 @@ function savedLine(c: Scored, today: string): string {
 /**
  * Planned and past dates, one of the three tabs, with what the two of us saved
  * for later in between. Ratings feed the picker: Again lifts a kind, Not for
- * us sinks it. A past date can carry one line to remember it by.
+ * us sinks it. A past date can carry one line to remember it by, and its
+ * photos: in a row under the date, and all together under "Photos".
  */
 export function DatesView({
   dates,
@@ -40,6 +44,8 @@ export function DatesView({
   onOpenSaved,
   onUnsave,
   onNote,
+  onAddPhotos,
+  onRemovePhoto,
 }: {
   dates: DateEntry[];
   today: string;
@@ -58,9 +64,18 @@ export function DatesView({
   onUnsave: (refId: string) => void;
   /** one line about a past date; an empty line takes it away */
   onNote: (id: string, note: string) => void;
+  /** photos picked for a date; resolves once they are on the phone */
+  onAddPhotos: (d: DateEntry, files: File[]) => Promise<unknown>;
+  onRemovePhoto: (item: ViewerItem) => void;
 }) {
   // Which past date's line is being written. One at a time, so the list is never a wall of fields.
   const [writing, setWriting] = useState<string | null>(null);
+  // Dates, or every photo together. The switch only appears once there is a photo to show.
+  const [view, setView] = useState<"dates" | "photos">("dates");
+  // The photo open full screen, and whether swiping stays within its date or runs through them all.
+  const [viewing, setViewing] = useState<{ id: string; scope: string } | null>(null);
+  const [adding, setAdding] = useState<string | null>(null);
+  usePhotoVersion();
   const byDay = (a: DateEntry, b: DateEntry) => a.date.localeCompare(b.date);
   const mine = (d: DateEntry) => !d.by || d.by === me;
   const upcoming = dates.filter((d) => isPlan(d) && d.date >= today).sort(byDay);
@@ -72,6 +87,26 @@ export function DatesView({
   const Who = who.charAt(0).toUpperCase() + who.slice(1);
   const line = (d: DateEntry) => `${dayLabel(d.date, today)}${d.startMin !== null ? `, ${formatClock(d.startMin)}` : ""}${d.where ? ` · ${d.where}` : ""}`;
   const nothing = upcoming.length + past.length + forMe.length + fromMe.length === 0;
+  // Dates with photos, newest first.
+  const pictured = dates.filter((d) => isPlan(d) && (d.photos?.length ?? 0) > 0).sort((a, b) => b.date.localeCompare(a.date));
+  const photoCount = pictured.reduce((n, d) => n + (d.photos?.length ?? 0), 0);
+  const showing = photoCount > 0 ? view : "dates";
+  // What the viewer pages through: only pictures this phone has (one still on its way has nothing to show).
+  const items: ViewerItem[] = viewing
+    ? pictured
+        .filter((d) => viewing.scope === "all" || d.id === viewing.scope)
+        .flatMap((d) => (d.photos ?? []).filter((ph) => stateOf(ph.id) === "have").map((photo) => ({ photo, date: d })))
+    : [];
+  const add = async (d: DateEntry, files: File[]) => {
+    setAdding(d.id);
+    try {
+      await onAddPhotos(d, files);
+    } finally {
+      setAdding(null);
+    }
+  };
+  const strip = (d: DateEntry) =>
+    (d.photos?.length ?? 0) > 0 && <PhotoStrip date={d} today={today} busy={adding === d.id} onOpen={(id) => setViewing({ id, scope: d.id })} onAdd={(files) => void add(d, files)} />;
 
   return (
     <section className="page" aria-labelledby="dates-title">
@@ -79,6 +114,31 @@ export function DatesView({
         Our dates
       </h1>
       {(dates.length > 0 || saved.length > 0 || partner) && <p className="page-sub">{partner ? `Shared with ${who}.` : "Saved on this phone for now."}</p>}
+      {photoCount > 0 && (
+        <div className="page-switch">
+          <ChipGroup<"dates" | "photos">
+            label="Show"
+            value={showing}
+            onChange={(v) => v && setView(v)}
+            options={[
+              { value: "dates", label: "Dates" },
+              { value: "photos", label: "Photos", hint: String(photoCount) },
+            ]}
+          />
+        </div>
+      )}
+      <PhotoViewer items={items} startId={items.length > 0 ? (viewing?.id ?? null) : null} today={today} onClose={() => setViewing(null)} onRemove={onRemovePhoto} />
+
+      {showing === "photos" && (
+        <PhotoWall
+          dates={pictured}
+          today={today}
+          onOpen={(id) => setViewing({ id, scope: "all" })}
+          foot={`${partner ? `Shared with ${who} only.` : "Kept on this phone."} Where a photo was taken is removed before it is kept.`}
+        />
+      )}
+      {showing === "dates" && (
+        <>
 
       {forMe.length > 0 && (
         <>
@@ -158,10 +218,17 @@ export function DatesView({
                     Listing
                   </a>
                 )}
+                {/* The night itself: photos can go on as they are taken. */}
+                {d.date === today && !d.photos?.length && (
+                  <AddPhotos className="chip" disabled={adding === d.id} onFiles={(files) => void add(d, files)}>
+                    {adding === d.id ? "Adding…" : "Add photos"}
+                  </AddPhotos>
+                )}
                 <button type="button" className="chip" onClick={() => onRemove(d.id)}>
                   Cancel it
                 </button>
               </div>
+              {d.date === today && strip(d)}
             </div>
           ))}
         </>
@@ -208,6 +275,7 @@ export function DatesView({
                 {d.where ? ` · ${d.where}` : ""}
               </p>
               {d.note && writing !== d.id && <p className="date-note">{d.note}</p>}
+              {strip(d)}
               <div className="mt-2.5">
                 <ChipGroup
                   label={`How was ${d.title}?`}
@@ -228,6 +296,11 @@ export function DatesView({
                 />
               )}
               <div className="date-more">
+                {!d.photos?.length && (
+                  <AddPhotos className="text-btn" disabled={adding === d.id} onFiles={(files) => void add(d, files)}>
+                    {adding === d.id ? "Adding…" : "Add photos"}
+                  </AddPhotos>
+                )}
                 {/* A date marked "Not for us" is not asked about again, though a line already written can be changed. */}
                 {writing !== d.id && (d.note || d.rating !== "nope") && (
                   <button type="button" className="text-btn" onClick={() => setWriting(d.id)}>
@@ -240,6 +313,8 @@ export function DatesView({
               </div>
             </div>
           ))}
+        </>
+      )}
         </>
       )}
     </section>

@@ -2,6 +2,7 @@
 // `action` (create, invite, join, sync, ops, leave): the jar's id and the
 // phone's key travel in the body, never in the address. The rules are in
 // lib/jar/server.ts.
+import { getPhotoStore } from "@/lib/jar/photos";
 import { handle } from "@/lib/jar/server";
 import { getStore } from "@/lib/jar/store";
 
@@ -27,7 +28,7 @@ export async function POST(request: Request) {
   // Only used to slow down guessing at codes, and only as a short hash (lib/jar/server.ts).
   const ip = request.headers.get("x-forwarded-for")?.split(",")[0]?.trim() || "unknown";
   try {
-    const out = await handle(store, body as Record<string, unknown>, ip);
+    const out = await handle(store, body as Record<string, unknown>, ip, getPhotoStore() ?? undefined);
     return json(out.status, out.body);
   } catch (err) {
     console.error("[jar]", err instanceof Error ? err.message : err);
