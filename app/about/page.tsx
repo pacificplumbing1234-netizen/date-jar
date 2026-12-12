@@ -2,6 +2,7 @@ import { ChevronLeft } from "lucide-react";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { loadCatalog } from "@/lib/catalog";
+import { JarMark } from "@/components/JarMark";
 import { APP_NAME, REPO_URL } from "@/lib/site";
 
 export const metadata: Metadata = { title: "About" };
@@ -15,7 +16,10 @@ export default function About() {
           <ChevronLeft aria-hidden="true" />
           Back
         </Link>
-        <span className="wordmark">{APP_NAME}</span>
+        <span className="wordmark">
+          <JarMark />
+          {APP_NAME}
+        </span>
       </header>
 
       <div className="prose" style={{ paddingTop: "1rem" }}>

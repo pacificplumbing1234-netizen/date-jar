@@ -814,7 +814,10 @@ export function Picker({ catalog, linking }: { catalog: Catalog; linking: boolea
             Back
           </button>
         ) : (
-          <span className="wordmark">{APP_NAME}</span>
+          <span className="wordmark">
+            <JarMark />
+            {APP_NAME}
+          </span>
         )}
         <div className="topbar-actions">
           <button type="button" className="icon-btn" aria-label="Settings" onClick={() => setSheet("settings")}>

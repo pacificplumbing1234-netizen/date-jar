@@ -3,6 +3,7 @@
 import { useSyncExternalStore } from "react";
 import type { Catalog } from "@/lib/schema";
 import { APP_NAME } from "@/lib/site";
+import { JarMark } from "./JarMark";
 import { Picker } from "./Picker";
 import { TabBar } from "./TabBar";
 
@@ -23,7 +24,10 @@ export function App({ catalog, linking }: { catalog: Catalog; linking: boolean }
   return (
     <main className="shell" data-tabs="true">
       <header className="topbar">
-        <span className="wordmark">{APP_NAME}</span>
+        <span className="wordmark">
+          <JarMark />
+          {APP_NAME}
+        </span>
       </header>
       <div className="weather" aria-hidden="true">
         <span>&nbsp;</span>
