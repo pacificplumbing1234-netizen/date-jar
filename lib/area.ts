@@ -48,5 +48,28 @@ export function chooseArea(id: string): void {
   }
 }
 
+/**
+ * The link sent to someone for one area (Settings, "Send Date Jar to someone"). It always names
+ * the area, the front door's included, so it opens there whatever the phone chose before, and an
+ * app added to the home screen from it opens there too (its manifest starts at that page).
+ */
+export function shareUrl(origin: string, id: string): string {
+  return `${origin.replace(/\/$/, "")}/${id}`;
+}
+
+/**
+ * A phone that has never used the app takes the area of the page it was first opened on, so a
+ * link sent for a city keeps opening there when the bare address is typed later. A phone already
+ * in use (it has settings or dates saved) keeps the area it has.
+ */
+export function adoptArea(id: string, store: Pick<Storage, "getItem" | "setItem"> | null = typeof window === "undefined" ? null : window.localStorage): void {
+  try {
+    if (!store || store.getItem(KEY) || store.getItem("datejar:settings") || store.getItem("datejar:dates")) return;
+    store.setItem(KEY, id);
+  } catch {
+    // storage blocked: nothing to remember
+  }
+}
+
 /** The mark an app on the home screen opens with, so a plain link to another area is never sent elsewhere. */
 export const APP_MARK = "app";

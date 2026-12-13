@@ -3,7 +3,7 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 import { areaIds, defaultArea, listAreas } from "./areas";
-import { areaHref, inBox } from "./area";
+import { adoptArea, areaHref, inBox, shareUrl } from "./area";
 import { loadCatalog } from "./catalog";
 import { clearsBar, DEFAULT_FOOD_BAR, dueForCheck, foodBar, isFoodPlace, judge, openedDaysAgo, sameName, type Reading } from "./quality";
 import { OPEN_BAR, readiness } from "./readiness";
@@ -75,6 +75,28 @@ test("an id is only kept when the two names are the same place", () => {
   assert.equal(sameName("The Copper Kettle Tea Room", "Copper Kettle"), true);
   assert.equal(sameName("Blue Door Noodles", "Blue Door Hardware"), false);
   assert.equal(sameName("Harbor Pizza", "Sunrise Donuts"), false);
+});
+
+test("a link sent for a city opens there, and a new phone keeps that city", () => {
+  assert.equal(shareUrl("https://example.org", "livermore"), "https://example.org/livermore");
+  assert.equal(shareUrl("https://example.org/", "eastbay"), "https://example.org/eastbay");
+  const store = (saved: Record<string, string>) => {
+    const m = new Map(Object.entries(saved));
+    return { getItem: (k: string) => m.get(k) ?? null, setItem: (k: string, v: string) => void m.set(k, v), m };
+  };
+  // A phone that has never used the app takes the area of the page it was opened on.
+  const fresh = store({});
+  adoptArea("livermore", fresh);
+  assert.equal(fresh.m.get("datejar:area"), "livermore");
+  // A phone already in use keeps its own, whatever link it opens.
+  const inUse: Record<string, string>[] = [{ "datejar:settings": "{}" }, { "datejar:dates": "[]" }, { "datejar:area": "eastbay" }];
+  for (const used of inUse) {
+    const s = store(used);
+    adoptArea("livermore", s);
+    assert.notEqual(s.m.get("datejar:area"), "livermore");
+  }
+  // No storage at all (private browsing, the server): nothing happens.
+  assert.doesNotThrow(() => adoptArea("livermore", null));
 });
 
 test("every area loads, one is at the front door, and each keeps to its own box", () => {

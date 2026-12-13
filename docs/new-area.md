@@ -161,7 +161,7 @@ Then look at `/<id>` at phone size: the home question, three or four draws, What
 
 Set `"status": "open"` in `area.json` and push. The daily run, the feed checks and the rating checks take it in from the next run with no other change.
 
-Hand it over as a link: `https://<site>/<id>`. On an iPhone: open it in Safari, Share, Add to Home Screen. The app added from that link opens in that town. Settings shows an Area choice once more than one area is open, for anyone who moves.
+Hand it over as a link: in Settings, "Send Date Jar to someone", pick the area, send. Or by hand: `https://<site>/<id>`. On an iPhone: open it in Safari, Share, Add to Home Screen. The app added from that link opens in that town. Settings shows an Area choice once more than one area is open, for anyone who moves.
 
 ## The food bar
 

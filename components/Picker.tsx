@@ -7,7 +7,7 @@ import { isEvening, listReasons, planStops, planTitle } from "@/lib/format";
 import { isPlan, MAX_PHOTOS, type Ritual, type SavedIdea } from "@/lib/jar/doc";
 import { ritualText, useJar, type JarState } from "@/lib/jar/useJar";
 import { usePhotos } from "@/lib/photos/usePhotos";
-import { APP_MARK, chooseArea, chosenArea, inBox } from "@/lib/area";
+import { adoptArea, APP_MARK, chooseArea, chosenArea, inBox } from "@/lib/area";
 import { APP_NAME } from "@/lib/site";
 import { CUISINE_FAMILIES, type Catalog, type CuisineFamily } from "@/lib/schema";
 import { currentPosition } from "@/lib/geocode-home";
@@ -128,6 +128,8 @@ export function Picker({ catalog, linking }: { catalog: Catalog; linking: boolea
   // An app on the home screen always opens at the address it was added from. When this phone has
   // since chosen another area in Settings, go there. A plain link to an area is left alone.
   useEffect(() => {
+    // A phone opening the app for the first time keeps the area of the link it was sent.
+    adoptArea(area.id);
     const chosen = chosenArea();
     if (!chosen || chosen === area.id) return;
     const launched = window.location.pathname === "/" || new URLSearchParams(window.location.search).has(APP_MARK);
