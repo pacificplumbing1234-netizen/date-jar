@@ -408,5 +408,58 @@
       "location": null
     },
     "fetchedAt": "2026-12-12T21:59:03.774Z"
+  },
+  {
+    "id": "15adc654b017",
+    "title": "Modified Hours: BAMPFA Closed",
+    "url": "https://bampfa.org/event/modified-hours-bampfa-closed-3",
+    "sourceId": "bampfa",
+    "sourceName": "BAMPFA",
+    "rssCategories": [],
+    "publishedAt": null,
+    "description": "BAMPFA will be closed Wednesday, December 23, 2026 through Sunday, January 3, 2027. We look forward to seeing you in the new year!",
+    "event": {
+      "date": "2026-12-25",
+      "startMin": null,
+      "endMin": null,
+      "location": "BAMPFA"
+    },
+    "fetchedAt": "2026-12-13T04:24:46.145Z"
+  },
+  {
+    "id": "c17b6e9da4fe",
+    "title": "Modified Hours: BAMPFA Closed",
+    "url": "https://bampfa.org/event/modified-hours-bampfa-closed-3",
+    "sourceId": "bampfa",
+    "sourceName": "BAMPFA",
+    "rssCategories": [],
+    "publishedAt": null,
+    "description": "BAMPFA will be closed Wednesday, December 23, 2026 through Sunday, January 3, 2027. We look forward to seeing you in the new year!",
+    "event": {
+      "date": "2026-12-26",
+      "startMin": null,
+      "endMin": null,
+      "location": "BAMPFA"
+    },
+    "fetchedAt": "2026-12-13T04:24:46.145Z"
+  },
+  {
+    "id": "b39098be9b8f",
+    "title": "Panel Discussion – Mercury 20 at 20",
+    "url": "https://oaklandartmurmur.org/event/panel-discussion-mercury-20-at-20/",
+    "sourceId": "oakland-art-murmur",
+    "sourceName": "Oakland Art Murmur",
+    "rssCategories": [
+      "Artists Talk"
+    ],
+    "publishedAt": null,
+    "description": "From left to right, details of works by the following artists: Brewster, Guskin, Teisl, Reyes, Tabancay, Alvarado, Ratcliff, Lisch, Biagini, Alaverdi, Perillo, Weiss, McLennan, Rosenberg For twenty years, Mercury Twenty Gallery has been a vital part of Oakland’s arts community. Founded on Grand Avenue in 2006 and relocating to 25th Street in 2009, the gallery has sustained a thriving artist-run business with a commitment to artistic independence. Mercury Twenty has built an extensive network of artists—21 current members and more than 60 alumni—who together have shaped Oakland’s creative la...",
+    "event": {
+      "date": "2027-01-02",
+      "startMin": 840,
+      "endMin": 960,
+      "location": "Mercury 20 Gallery, 475 25th Street, Oakland, CA, 94612, United States"
+    },
+    "fetchedAt": "2026-12-13T04:24:46.145Z"
   }
 ]

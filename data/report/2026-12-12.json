@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-12",
+  "startedAt": "2026-12-13T04:24:51.703Z",
+  "dry": false,
+  "model": "claude-haiku-5-5",
+  "tag": {
+    "input": 14,
+    "batches": 1,
+    "failedBatches": 0,
+    "skipped": 0,
+    "tagged": 14,
+    "kept": 6
+  },
+  "pages": {
+    "asked": 8,
+    "times": 5,
+    "prices": 2,
+    "places": 6,
+    "matched": 0,
+    "again": 2,
+    "off": 0,
+    "notAllowed": 0,
+    "failed": 0,
+    "waiting": 0
+  },
+  "counts": {
+    "inbox": 22,
+    "undated": 0,
+    "past": 0,
+    "tooFar": 0,
+    "hidden": 0,
+    "confirmedRules": 0,
+    "listings": 22
+  },
+  "newEvents": [
+    "8 [festival] SF's 20th Annual City-Wide Kwanzaa Celebration (san-francisco)",
+    "8 [street-fair] Patchwork Show Makers Market & Community Festival (oakland)",
+    "7 [roller-skating] Saturdays in the Zone: BCZ Community Skate! (oakland)",
+    "7 [talk-lecture] Special Guest Gallery Chat: Generations of Memory with Melyssa Minamoto and Joyce Yokomizo (oakland-chinatown)",
+    "7 [comedy-show] The (Not So) Late Show (oakland)",
+    "7 [talk-lecture] Panel Discussion - Mercury 20 at 20 (oakland)"
+  ],
+  "rejected": [
+    "0 Calli: The Art of Xicanx Peoples: Long-running exhibit, not a dated event",
+    "0 Holidays Breads + Freshly Baked Gifts: Bakery menu promotion, not an event",
+    "0 Lake Chalet: After Dark Happy Hour: Recurring restaurant happy hour promotion",
+    "0 Oakland SantaCon Bar Crawl 2026: Promotional bar crawl listing, details cut off",
+    "0 Skip the Small Talk Night at Fluid510: Meet-new-people mixer, not a date for two",
+    "0 Sleigh the Town: Shopping promotion for downtown businesses",
+    "0 The Banksy Exhibit: Long-running exhibit, listed day after day",
+    "0 Modified Hours: BAMPFA Closed: Museum closure notice, not an event"
+  ],
+  "confirmedRules": [],
+  "unknownZones": [],
+  "totals": {
+    "events": 54,
+    "next14Days": 46
+  },
+  "usage": {
+    "calls": 1,
+    "inputTokens": 3190,
+    "outputTokens": 9604,
+    "cacheReadTokens": 0,
+    "cacheWriteTokens": 3557,
+    "estimatedCostUsd": 0.0056
+  },
+  "warnings": [],
+  "finishedAt": "2026-12-13T04:25:37.141Z"
+}
