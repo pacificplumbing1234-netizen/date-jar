@@ -6,9 +6,20 @@
     "refused": 4,
     "dead": []
   },
+  "factCheck": {
+    "checked": "2026-12-13",
+    "entries": 51,
+    "claims": 204,
+    "confirmed": 194,
+    "wrong": 5,
+    "notStated": 5,
+    "wrongEntries": 5,
+    "closed": [],
+    "errorUpper95": 0.1952
+  },
   "audit": {
     "checked": "2026-12-13",
-    "gatesPassed": 5,
+    "gatesPassed": 6,
     "gates": 8,
     "findings": 5
   }

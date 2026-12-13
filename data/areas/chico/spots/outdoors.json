@@ -511,51 +511,41 @@
     "status": "active",
     "hours": {
       "week": [
+        [],
+        [],
         [
           [
-            "05:30",
-            "21:00"
+            "07:30",
+            "19:00"
           ]
         ],
         [
           [
-            "05:30",
-            "21:00"
+            "07:30",
+            "19:00"
           ]
         ],
         [
           [
-            "05:30",
-            "21:00"
+            "07:30",
+            "19:00"
           ]
         ],
         [
           [
-            "05:30",
-            "21:00"
+            "07:30",
+            "19:00"
           ]
         ],
         [
           [
-            "05:30",
-            "21:00"
-          ]
-        ],
-        [
-          [
-            "05:30",
-            "21:00"
-          ]
-        ],
-        [
-          [
-            "05:30",
-            "21:00"
+            "07:30",
+            "19:00"
           ]
         ]
       ],
       "until": "2027-03-31",
-      "note": "Main Upper Park gate hours for October to March (it closes at 11 pm April to September). The road past Horseshoe Lake (Lot E) is shut to cars Sundays, Mondays and in wet weather.",
+      "note": "Hours for driving to Lot K: the gate at Horseshoe Lake (Lot E) opens 7:30 am to 7 pm October to March, and is shut Sundays, Mondays and in wet weather.",
       "source": "https://chicoca.gov/Our-Community/Parks-Recreation-and-Experience-the-Outdoors/Park-Trails/Trail-Gate--Facility-Status-and-Hours/index.html"
     },
     "lat": 39.77883,
@@ -2106,52 +2096,48 @@
     "status": "active",
     "hours": {
       "week": [
+        [],
+        [],
         [
           [
-            "05:30",
-            "21:00"
+            "07:30",
+            "19:00"
           ]
         ],
         [
           [
-            "05:30",
-            "21:00"
+            "07:30",
+            "19:00"
           ]
         ],
         [
           [
-            "05:30",
-            "21:00"
+            "07:30",
+            "19:00"
           ]
         ],
         [
           [
-            "05:30",
-            "21:00"
+            "07:30",
+            "19:00"
           ]
         ],
         [
           [
-            "05:30",
-            "21:00"
-          ]
-        ],
-        [
-          [
-            "05:30",
-            "21:00"
-          ]
-        ],
-        [
-          [
-            "05:30",
-            "21:00"
+            "07:30",
+            "19:00"
           ]
         ]
       ],
       "until": "2027-03-31",
-      "note": "Main Upper Park gate hours for October to March (it closes at 11 pm April to September). The road past Horseshoe Lake (Lot E) is shut to cars Sundays, Mondays and in wet weather. The city status page (updated December 7, 2026) shows the Diversion Dam gate at Lot L closed.",
-      "source": "https://chicoca.gov/Our-Community/Parks-Recreation-and-Experience-the-Outdoors/Park-Trails/Trail-Gate--Facility-Status-and-Hours/index.html"
+      "note": "Cars cannot reach Lot N now: the Diversion Dam gate at Lot L is closed (city status page, December 7, 2026). Read the status page again in spring.",
+      "source": "https://chicoca.gov/Our-Community/Parks-Recreation-and-Experience-the-Outdoors/Park-Trails/Trail-Gate--Facility-Status-and-Hours/index.html",
+      "closed": [
+        {
+          "from": "2026-12-13",
+          "to": "2027-03-31"
+        }
+      ]
     },
     "lat": 39.78312,
     "lng": -121.74353
