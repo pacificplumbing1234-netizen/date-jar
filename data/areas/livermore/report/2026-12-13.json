@@ -1,7 +1,7 @@
 {
   "date": "2026-12-13",
   "area": "livermore",
-  "startedAt": "2026-12-13T20:17:19.675Z",
+  "startedAt": "2026-12-13T21:13:50.974Z",
   "dry": false,
   "model": "claude-haiku-5-5",
   "pages": {
@@ -34,15 +34,15 @@
     "next14Days": 18
   },
   "usage": {
-    "calls": 1,
-    "inputTokens": 2914,
-    "outputTokens": 7822,
-    "cacheReadTokens": 3593,
+    "calls": 0,
+    "inputTokens": 0,
+    "outputTokens": 0,
+    "cacheReadTokens": 0,
     "cacheWriteTokens": 0,
-    "estimatedCostUsd": 0.0042
+    "estimatedCostUsd": 0
   },
   "warnings": [
     "only 18 date-worthy events in the next 14 days (target 25). If this lasts three days, add sources before loosening the bar."
   ],
-  "finishedAt": "2026-12-13T20:17:52.995Z"
+  "finishedAt": "2026-12-13T21:13:51.061Z"
 }

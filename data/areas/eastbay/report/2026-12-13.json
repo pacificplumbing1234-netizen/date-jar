@@ -1,7 +1,7 @@
 {
   "date": "2026-12-13",
   "area": "eastbay",
-  "startedAt": "2026-12-13T20:17:19.675Z",
+  "startedAt": "2026-12-13T21:13:50.974Z",
   "dry": false,
   "model": "claude-haiku-5-5",
   "pages": {
@@ -30,17 +30,17 @@
   "confirmedRules": [],
   "unknownZones": [],
   "totals": {
-    "events": 54,
-    "next14Days": 46
+    "events": 53,
+    "next14Days": 45
   },
   "usage": {
-    "calls": 1,
-    "inputTokens": 2914,
-    "outputTokens": 7822,
-    "cacheReadTokens": 3593,
+    "calls": 0,
+    "inputTokens": 0,
+    "outputTokens": 0,
+    "cacheReadTokens": 0,
     "cacheWriteTokens": 0,
-    "estimatedCostUsd": 0.0042
+    "estimatedCostUsd": 0
   },
   "warnings": [],
-  "finishedAt": "2026-12-13T20:17:52.956Z"
+  "finishedAt": "2026-12-13T21:13:51.036Z"
 }

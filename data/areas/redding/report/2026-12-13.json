@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-13",
+  "area": "redding",
+  "startedAt": "2026-12-13T21:13:50.974Z",
+  "dry": false,
+  "model": "claude-haiku-5-5",
+  "tag": {
+    "input": 26,
+    "batches": 2,
+    "failedBatches": 0,
+    "skipped": 0,
+    "tagged": 26,
+    "kept": 8
+  },
+  "pages": {
+    "asked": 6,
+    "times": 0,
+    "prices": 0,
+    "places": 4,
+    "matched": 2,
+    "again": 0,
+    "off": 0,
+    "notAllowed": 0,
+    "failed": 0,
+    "waiting": 0
+  },
+  "counts": {
+    "inbox": 48,
+    "undated": 8,
+    "past": 0,
+    "tooFar": 0,
+    "hidden": 0,
+    "confirmedRules": 1,
+    "listings": 39
+  },
+  "newEvents": [
+    "7 [holiday-market-lights] Christmas Lights Neighborhood Contest (rd-shasta-lake-city)",
+    "6 [live-music] Community Ukulele Club Meetup (rd-shasta-lake-city)",
+    "6 [holiday-market-lights] Grange Craft Market (rd-redding)",
+    "7 [game-cafe] RAGE: Redding Area Gaming Enthusiasts Meetup (rd-redding)",
+    "6 [farmers-market] Redding Certified Farmer's Market (rd-redding)",
+    "7 [game-cafe] Community Board Game Night (rd-redding)",
+    "7 [holiday-market-lights] Holiday Makers Market at Fall River Brewery (rd-redding)",
+    "6 [seasonal] Cookie Swap at Baileys Book Nook (rd-redding)"
+  ],
+  "rejected": [
+    "4 Anderson Walking Club: Family-oriented recurring walk",
+    "4 Magic the Gathering LFG Night: Store promotion, card pod",
+    "3 NorCal OUTReach Project Potluck: Unclear group potluck",
+    "2 Yoga Class: Multi-date yoga class series",
+    "2 Movie Screening - The Best Christmas Pageant Ever: Kids-only church movie",
+    "2 Saturday \"Farmers Market\" River Park: Outside Shasta County",
+    "2 Prescription Pets: Unclear library program",
+    "2 Queerokee: Too little detail",
+    "1 Housing Authority Special Meeting: Government board meeting",
+    "1 City Council Meeting: Council meeting",
+    "1 Ally Group: Support group, no details",
+    "0 Conversations of Hope: Support group",
+    "0 NAMI Shasta County's Family Support Group: Support group",
+    "0 NorCal OUTReach Young Adults Youth Group: Youth group, not for couples",
+    "0 Caregiver Support Group: Caregiver support group",
+    "0 NorCal OUTReach Youth Group: Youth group, not for couples",
+    "0 Mother to Mother Group: Support group for mothers",
+    "0 Family Holiday Potluck with La Leche League: Family-only potluck"
+  ],
+  "confirmedRules": [
+    "poetry-open-mic-shasta-arts 2026-12-16"
+  ],
+  "unknownZones": [],
+  "totals": {
+    "events": 8,
+    "next14Days": 7
+  },
+  "usage": {
+    "calls": 2,
+    "inputTokens": 5124,
+    "outputTokens": 10617,
+    "cacheReadTokens": 0,
+    "cacheWriteTokens": 7188,
+    "estimatedCostUsd": 0.0067
+  },
+  "warnings": [
+    "only 7 date-worthy events in the next 14 days (target 25). If this lasts three days, add sources before loosening the bar."
+  ],
+  "finishedAt": "2026-12-13T21:14:38.411Z"
+}

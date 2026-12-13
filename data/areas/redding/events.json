@@ -1,4 +1,287 @@
 {
-  "generatedAt": null,
-  "events": []
+  "generatedAt": "2026-12-13T21:13:50.974Z",
+  "events": [
+    {
+      "id": "ev-fda85f779d",
+      "kind": "holiday-market-lights",
+      "title": "Holiday Makers Market at Fall River Brewery",
+      "occurrences": [
+        {
+          "start": "2026-12-13T08:00:00.000Z"
+        }
+      ],
+      "venue": "Fall River Brewing Co. Brewery",
+      "address": "4001 Eastside Road, Redding",
+      "city": "Redding",
+      "neighborhood": null,
+      "zone": "rd-downtown-redding",
+      "lat": 40.55836,
+      "lng": -122.38666,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "either",
+      "vibes": [
+        "cozy",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "A holiday makers market at Fall River Brewing Company on December 13.",
+      "url": "https://visitredding.com/events-in-redding-ca/holiday-makers-market-at-fall-river-brewery/",
+      "source": "visitredding",
+      "sponsored": false,
+      "firstSeen": "2026-12-13"
+    },
+    {
+      "id": "ev-a371c1580a",
+      "kind": "seasonal",
+      "title": "Cookie Swap at Baileys Book Nook",
+      "occurrences": [
+        {
+          "start": "2026-12-13T08:00:00.000Z"
+        }
+      ],
+      "venue": "Baileys Book Nook",
+      "city": "Redding",
+      "neighborhood": null,
+      "zone": "rd-redding",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "cozy",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "A December cookie swap at a Redding bookstore, where you trade homemade cookies and browse the shelves.",
+      "url": "https://visitredding.com/events-in-redding-ca/cookie-swap-at-baileys-book-nook/",
+      "source": "visitredding",
+      "sponsored": false,
+      "firstSeen": "2026-12-13"
+    },
+    {
+      "id": "ev-6a819af730",
+      "kind": "holiday-market-lights",
+      "title": "Grange Craft Market",
+      "occurrences": [
+        {
+          "start": "2026-12-13T19:00:00.000Z",
+          "end": "2026-12-14T00:00:00.000Z"
+        }
+      ],
+      "venue": "8085 Airport",
+      "address": "8085 Airport Road, Redding",
+      "city": "Redding",
+      "neighborhood": null,
+      "zone": "rd-redding",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "either",
+      "vibes": [
+        "cozy",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "A holiday craft market in Redding on December 13 with handmade goods.",
+      "url": "https://shastascout.org/event/grange-craft-market/2026-12-13/",
+      "source": "shastascout",
+      "sponsored": false,
+      "firstSeen": "2026-12-13"
+    },
+    {
+      "id": "ev-bdae5331c7",
+      "kind": "holiday-market-lights",
+      "title": "Christmas Lights Neighborhood Contest",
+      "occurrences": [
+        {
+          "start": "2026-12-15T08:00:00.000Z"
+        }
+      ],
+      "venue": null,
+      "city": "Shasta Lake",
+      "neighborhood": null,
+      "zone": "rd-shasta-lake-city",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "outside",
+      "vibes": [
+        "cozy",
+        "romantic"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "A neighborhood Christmas lights contest in Shasta Lake, seen best after dark.",
+      "url": "https://www.cityofshastalake.gov/Calendar.aspx?EID=2964",
+      "source": "cityofshastalake",
+      "sponsored": false,
+      "firstSeen": "2026-12-13"
+    },
+    {
+      "id": "ev-0878c6823a",
+      "kind": "game-cafe",
+      "title": "RAGE: Redding Area Gaming Enthusiasts Meetup",
+      "occurrences": [
+        {
+          "start": "2026-12-19T01:30:00.000Z",
+          "end": "2026-12-19T03:00:00.000Z"
+        }
+      ],
+      "venue": "Fratelli's Pizza",
+      "address": "1774 California Street, Redding",
+      "city": "Redding",
+      "neighborhood": null,
+      "zone": "rd-redding",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "A monthly board game evening at Fratelli's Pizza with open tables and good food.",
+      "url": "https://shastascout.org/event/rage-redding-area-gaming-enthusiasts-meetup/2026-12-18/",
+      "source": "shastascout",
+      "sponsored": false,
+      "firstSeen": "2026-12-13"
+    },
+    {
+      "id": "ev-d2542d6cd2",
+      "kind": "farmers-market",
+      "title": "Redding Certified Farmer's Market",
+      "occurrences": [
+        {
+          "start": "2026-12-19T15:30:00.000Z",
+          "end": "2026-12-19T20:00:00.000Z"
+        },
+        {
+          "start": "2026-12-26T15:30:00.000Z",
+          "end": "2026-12-26T20:00:00.000Z"
+        }
+      ],
+      "venue": "Redding City Hall",
+      "address": "777 Cypress Street, Redding",
+      "city": "Redding",
+      "neighborhood": null,
+      "zone": "rd-redding",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "either",
+      "vibes": [
+        "chill",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "A certified farmers market at Redding City Hall on Saturdays in late December.",
+      "url": "https://shastascout.org/event/redding-certified-farmers-market/2026-12-19/",
+      "source": "shastascout",
+      "sponsored": false,
+      "firstSeen": "2026-12-13"
+    },
+    {
+      "id": "ev-9ab1e89323",
+      "kind": "game-cafe",
+      "title": "Community Board Game Night",
+      "occurrences": [
+        {
+          "start": "2026-12-23T01:30:00.000Z",
+          "end": "2026-12-23T05:00:00.000Z"
+        }
+      ],
+      "venue": "Redding Public Market",
+      "address": "1551 Market St, Redding",
+      "city": "Redding",
+      "neighborhood": null,
+      "zone": "rd-redding",
+      "lat": 40.5843,
+      "lng": -122.3905,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "A relaxed monthly game night at the Redding Public Market with borrowable games and snacks.",
+      "url": "https://shastascout.org/event/community-board-game-night/2026-12-22/",
+      "source": "shastascout",
+      "sponsored": false,
+      "firstSeen": "2026-12-13"
+    },
+    {
+      "id": "ev-76301dca93",
+      "kind": "live-music",
+      "title": "Community Ukulele Club Meetup",
+      "occurrences": [
+        {
+          "start": "2026-12-27T22:00:00.000Z",
+          "end": "2026-12-27T23:30:00.000Z"
+        }
+      ],
+      "venue": null,
+      "city": "Shasta Lake",
+      "neighborhood": null,
+      "zone": "rd-shasta-lake-city",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "chill"
+      ],
+      "minutes": 90,
+      "dateScore": 6,
+      "summary": "A monthly ukulele meetup in Shasta Lake where ukuleles can be borrowed on site.",
+      "url": "https://www.cityofshastalake.gov/Calendar.aspx?EID=2118",
+      "source": "cityofshastalake",
+      "sponsored": false,
+      "firstSeen": "2026-12-13"
+    }
+  ]
 }

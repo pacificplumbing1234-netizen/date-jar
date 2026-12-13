@@ -8,6 +8,8 @@
     "city": "Redding",
     "neighborhood": null,
     "geocodeQuery": "1644 Magnolia Avenue, Redding, California",
+    "lat": 40.58032,
+    "lng": -122.40124,
     "cost": {
       "free": false,
       "minPerPerson": 12,
@@ -41,9 +43,7 @@
     "dailyEnd": null,
     "daysOfWeek": [
       5
-    ],
-    "lat": 40.58032,
-    "lng": -122.40124
+    ]
   },
   {
     "id": "redding-garden-of-lights",
@@ -54,6 +54,8 @@
     "city": "Redding",
     "neighborhood": "Turtle Bay",
     "geocodeQuery": "844 Sundial Bridge Drive, Redding, California",
+    "lat": 40.59115,
+    "lng": -122.37665,
     "cost": {
       "free": false,
       "minPerPerson": 25,
@@ -87,9 +89,7 @@
     },
     "dailyStart": null,
     "dailyEnd": "21:00",
-    "daysOfWeek": null,
-    "lat": 40.59115,
-    "lng": -122.37665
+    "daysOfWeek": null
   },
   {
     "id": "new-years-eve-garden-of-lights",
@@ -100,6 +100,8 @@
     "city": "Redding",
     "neighborhood": "Turtle Bay",
     "geocodeQuery": "844 Sundial Bridge Drive, Redding, California",
+    "lat": 40.59115,
+    "lng": -122.37665,
     "cost": {
       "free": false,
       "minPerPerson": 35,
@@ -131,9 +133,7 @@
     },
     "dailyStart": "18:00",
     "dailyEnd": "22:00",
-    "daysOfWeek": null,
-    "lat": 40.59115,
-    "lng": -122.37665
+    "daysOfWeek": null
   },
   {
     "id": "turtle-bay-chocolate-after-dark",
@@ -144,6 +144,8 @@
     "city": "Redding",
     "neighborhood": "Turtle Bay",
     "geocodeQuery": "844 Sundial Bridge Drive, Redding, California",
+    "lat": 40.59115,
+    "lng": -122.37665,
     "cost": {
       "free": false,
       "minPerPerson": 50,
@@ -175,9 +177,7 @@
     },
     "dailyStart": "18:00",
     "dailyEnd": "21:00",
-    "daysOfWeek": null,
-    "lat": 40.59115,
-    "lng": -122.37665
+    "daysOfWeek": null
   },
   {
     "id": "turtle-bay-brews-by-the-bridge",
@@ -188,6 +188,8 @@
     "city": "Redding",
     "neighborhood": "Turtle Bay",
     "geocodeQuery": "844 Sundial Bridge Drive, Redding, California",
+    "lat": 40.59115,
+    "lng": -122.37665,
     "cost": {
       "free": false,
       "minPerPerson": 30,
@@ -215,9 +217,7 @@
     "nextDates": null,
     "dailyStart": null,
     "dailyEnd": null,
-    "daysOfWeek": null,
-    "lat": 40.59115,
-    "lng": -122.37665
+    "daysOfWeek": null
   },
   {
     "id": "turtle-bay-oktoberfest",
@@ -228,6 +228,8 @@
     "city": "Redding",
     "neighborhood": "Turtle Bay",
     "geocodeQuery": "844 Sundial Bridge Drive, Redding, California",
+    "lat": 40.59115,
+    "lng": -122.37665,
     "cost": {
       "free": false,
       "minPerPerson": 25,
@@ -255,9 +257,7 @@
     "nextDates": null,
     "dailyStart": null,
     "dailyEnd": null,
-    "daysOfWeek": null,
-    "lat": 40.59115,
-    "lng": -122.37665
+    "daysOfWeek": null
   },
   {
     "id": "sundial-film-festival",
@@ -268,6 +268,8 @@
     "city": "Redding",
     "neighborhood": "Downtown",
     "geocodeQuery": "Cascade Theatre, Redding, California",
+    "lat": 40.58199,
+    "lng": -122.38947,
     "cost": {
       "free": null,
       "minPerPerson": null,
@@ -300,9 +302,7 @@
     },
     "dailyStart": null,
     "dailyEnd": null,
-    "daysOfWeek": null,
-    "lat": 40.58199,
-    "lng": -122.38947
+    "daysOfWeek": null
   },
   {
     "id": "kool-april-nites",
@@ -313,6 +313,8 @@
     "city": "Redding",
     "neighborhood": null,
     "geocodeQuery": "Redding Civic Auditorium, Redding, California",
+    "lat": 40.58958,
+    "lng": -122.38013,
     "cost": {
       "free": null,
       "minPerPerson": null,
@@ -343,9 +345,7 @@
     },
     "dailyStart": null,
     "dailyEnd": null,
-    "daysOfWeek": null,
-    "lat": 40.58958,
-    "lng": -122.38013
+    "daysOfWeek": null
   },
   {
     "id": "redding-rodeo",
@@ -356,6 +356,8 @@
     "city": "Redding",
     "neighborhood": null,
     "geocodeQuery": "715 Auditorium Drive, Redding, California",
+    "lat": 40.58988,
+    "lng": -122.38277,
     "cost": {
       "free": false,
       "minPerPerson": null,
@@ -387,9 +389,7 @@
     },
     "dailyStart": null,
     "dailyEnd": null,
-    "daysOfWeek": null,
-    "lat": 40.58988,
-    "lng": -122.38277
+    "daysOfWeek": null
   },
   {
     "id": "shasta-district-fair",
@@ -400,6 +400,8 @@
     "city": "Anderson",
     "neighborhood": null,
     "geocodeQuery": "1890 Briggs Street, Anderson, California",
+    "lat": 40.453,
+    "lng": -122.30867,
     "cost": {
       "free": null,
       "minPerPerson": null,
@@ -427,9 +429,7 @@
     "nextDates": null,
     "dailyStart": null,
     "dailyEnd": null,
-    "daysOfWeek": null,
-    "lat": 40.453,
-    "lng": -122.30867
+    "daysOfWeek": null
   },
   {
     "id": "taste-of-redding",
@@ -440,6 +440,8 @@
     "city": "Redding",
     "neighborhood": null,
     "geocodeQuery": "777 Cypress Avenue, Redding, California",
+    "lat": 40.57314,
+    "lng": -122.38167,
     "cost": {
       "free": false,
       "minPerPerson": null,
@@ -470,9 +472,7 @@
     },
     "dailyStart": "12:00",
     "dailyEnd": "16:00",
-    "daysOfWeek": null,
-    "lat": 40.57314,
-    "lng": -122.38167
+    "daysOfWeek": null
   },
   {
     "id": "redding-roots-revival",
@@ -483,6 +483,8 @@
     "city": "Redding",
     "neighborhood": "Downtown",
     "geocodeQuery": "Market Street & Placer Street, Redding, California",
+    "lat": 40.57466,
+    "lng": -122.41522,
     "cost": {
       "free": null,
       "minPerPerson": null,
@@ -513,9 +515,7 @@
     },
     "dailyStart": null,
     "dailyEnd": null,
-    "daysOfWeek": null,
-    "lat": 40.57466,
-    "lng": -122.41522
+    "daysOfWeek": null
   },
   {
     "id": "burns-night-supper-redding",
@@ -526,6 +526,8 @@
     "city": "Redding",
     "neighborhood": null,
     "geocodeQuery": "2100 Redding Rancheria Road, Redding, California",
+    "lat": 40.507,
+    "lng": -122.38268,
     "cost": {
       "free": false,
       "minPerPerson": 60,
@@ -557,9 +559,7 @@
     },
     "dailyStart": "16:00",
     "dailyEnd": null,
-    "daysOfWeek": null,
-    "lat": 40.507,
-    "lng": -122.38268
+    "daysOfWeek": null
   },
   {
     "id": "shasta-celtic-fair",
@@ -570,6 +570,8 @@
     "city": "Redding",
     "neighborhood": null,
     "geocodeQuery": "Caldwell Park, Redding, California",
+    "lat": 40.59437,
+    "lng": -122.39471,
     "cost": {
       "free": null,
       "minPerPerson": null,
@@ -601,9 +603,7 @@
     },
     "dailyStart": "11:00",
     "dailyEnd": "18:00",
-    "daysOfWeek": null,
-    "lat": 40.59437,
-    "lng": -122.39471
+    "daysOfWeek": null
   },
   {
     "id": "oasis-golf-course-of-lights",
@@ -614,6 +614,8 @@
     "city": "Shasta Lake",
     "neighborhood": null,
     "geocodeQuery": "3330 Cascade Boulevard, Shasta Lake, California",
+    "lat": 40.66062,
+    "lng": -122.35709,
     "cost": {
       "free": false,
       "minPerPerson": 12,
@@ -647,9 +649,7 @@
     },
     "dailyStart": null,
     "dailyEnd": null,
-    "daysOfWeek": null,
-    "lat": 40.66062,
-    "lng": -122.35709
+    "daysOfWeek": null
   },
   {
     "id": "redding-lighted-christmas-parade",
@@ -660,6 +660,8 @@
     "city": "Redding",
     "neighborhood": "Downtown",
     "geocodeQuery": "Market Street & Placer Street, Redding, California",
+    "lat": 40.57466,
+    "lng": -122.41522,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -688,8 +690,6 @@
     "nextDates": null,
     "dailyStart": null,
     "dailyEnd": null,
-    "daysOfWeek": null,
-    "lat": 40.57466,
-    "lng": -122.41522
+    "daysOfWeek": null
   }
 ]

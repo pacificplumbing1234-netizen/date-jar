@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T20:17:19.675Z",
+  "generatedAt": "2026-12-13T21:13:50.974Z",
   "events": [
     {
       "id": "ev-c5048532cd",
@@ -36,42 +36,6 @@
       "source": "visit-oakland",
       "sponsored": false,
       "firstSeen": "2026-12-13"
-    },
-    {
-      "id": "hand-bpw-2026-12-13",
-      "kind": "guided-walk",
-      "title": "From the Rose Garden to Vollmer Peak",
-      "occurrences": [
-        {
-          "start": "2026-12-13T16:30:00.000Z",
-          "end": "2026-12-13T21:00:00.000Z"
-        }
-      ],
-      "venue": "Berkeley Rose Garden",
-      "address": "1201 Euclid Ave, Berkeley",
-      "city": "Berkeley",
-      "neighborhood": null,
-      "zone": "uc-berkeley",
-      "lat": 37.88594,
-      "lng": -122.26287,
-      "cost": {
-        "free": true,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "outside",
-      "vibes": [
-        "active",
-        "adventurous"
-      ],
-      "minutes": 270,
-      "dateScore": 7,
-      "summary": "A strenuous 8 mile guided hike from the Rose Garden up to Vollmer Peak in Tilden and back, free.",
-      "url": "https://www.berkeleypaths.org/upcoming-events/2026/12/13/rose-garden-to-vollmer-peak",
-      "source": "berkeley-path-wanderers",
-      "firstSeen": "2026-12-11"
     },
     {
       "id": "ev-5acc1b7284",
