@@ -12,6 +12,7 @@ on:
 
 permissions:
   contents: write
+  issues: write # city requests are passed on as comments on one issue
 
 concurrency:
   group: data-writes
@@ -56,4 +57,14 @@ jobs:
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add data
           git diff --cached --quiet || (git commit -m "events: $(TZ=America/Los_Angeles date +%F)" && git pull --rebase && git push)
+
+      # Cities people asked for on the home screen, posted to the "City requests" issue so GitHub
+      # emails the owner. Without the DATABASE_URL secret it says so and does nothing.
+      - name: City requests
+        if: github.event_name != 'workflow_dispatch' || inputs.publish
+        run: npm run city:requests -- --post
+        env:
+          DATABASE_URL: ${{ secrets.DATABASE_URL }}
+          GITHUB_TOKEN: ${{ github.token }}
+
       # Milestone 6: one tiny authenticated read here keeps the free Supabase project awake.

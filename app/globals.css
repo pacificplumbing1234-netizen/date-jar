@@ -3173,6 +3173,38 @@ button.quiet-line svg {
   fill: currentColor;
 }
 
+/* "Around <city>" opens the city sheet. It stays as quiet as the line it was; the chevron
+   says it opens, as on What's on's reach, and a press answers at once. */
+button.city-line {
+  width: auto;
+  margin-inline: auto;
+  border-radius: var(--radius-field);
+  transition: color 140ms ease, transform 160ms var(--ease-out);
+}
+
+button.city-line svg {
+  margin: 0;
+  color: currentColor;
+  fill: none;
+}
+
+button.city-line svg:last-child {
+  width: var(--icon-xs);
+  height: var(--icon-xs);
+  stroke-width: var(--icon-xs-w);
+  margin-left: -0.1rem;
+}
+
+button.city-line:active {
+  color: var(--color-paper-dim);
+  transform: scale(0.97);
+}
+
+/* The city sheet's list sits right under its line of words. */
+.city-list {
+  margin-top: 0.5rem;
+}
+
 /* A section's first row needs no rule above it: the heading is the divider. */
 .section-title + .date-item {
   border-top: 0;

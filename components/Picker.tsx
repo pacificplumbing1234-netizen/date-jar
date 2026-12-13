@@ -1,6 +1,6 @@
 "use client";
 
-import { Check, ChevronLeft, Heart, MapPin, Hourglass, ImagePlus, Info, Send, Settings as SettingsIcon, TriangleAlert } from "lucide-react";
+import { Check, ChevronDown, ChevronLeft, Heart, MapPin, Hourglass, ImagePlus, Info, Send, Settings as SettingsIcon, TriangleAlert } from "lucide-react";
 import { type CSSProperties, type PointerEvent, useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { toast } from "sonner";
 import { isEvening, listReasons, planStops, planTitle } from "@/lib/format";
@@ -37,6 +37,7 @@ import { NoteForm } from "./NoteForm";
 import type { ViewerItem } from "./PhotoViewer";
 import { AddPhotos } from "./Photos";
 import { BigCard, MiniCard } from "./ResultCard";
+import { CitySheet } from "./CitySheet";
 import { SettingsSheet } from "./SettingsSheet";
 import { Stops } from "./Stops";
 import { TabBar, type Tab } from "./TabBar";
@@ -155,7 +156,7 @@ export function Picker({ catalog, linking }: { catalog: Catalog; linking: boolea
     saveReach(next);
   }, []);
   const shell = useRef<HTMLElement | null>(null);
-  const [sheet, setSheet] = useState<"filters" | "settings" | null>(null);
+  const [sheet, setSheet] = useState<"filters" | "settings" | "city" | null>(null);
   const [detail, setDetail] = useState<Scored | null>(null);
   const [detailOpen, setDetailOpen] = useState(false);
   const timer = useRef<ReturnType<typeof setTimeout> | null>(null);
@@ -1083,11 +1084,13 @@ export function Picker({ catalog, linking }: { catalog: Catalog; linking: boolea
               <div className="quiet-line">Jar night is {ritualText(ritual).replace(/s at /, " at ")}</div>
             ) : !lead ? (
               // Where the ideas come from, so a phone opened from a sent link sees its city at once. A home
-              // address is optional (Settings): the city's own square stands in until one is set.
-              <div className="quiet-line">
+              // address is optional (Settings): the city's own square stands in until one is set. A tap opens
+              // the city sheet: another city, or ask for one that is not in yet.
+              <button type="button" className="quiet-line city-line" aria-haspopup="dialog" onClick={() => setSheet("city")}>
                 <MapPin aria-hidden="true" />
                 <span>Around {said(area).name}</span>
-              </div>
+                <ChevronDown aria-hidden="true" />
+              </button>
             ) : (
               <div className="quiet-line" aria-hidden="true" />
             )}
@@ -1213,6 +1216,16 @@ export function Picker({ catalog, linking }: { catalog: Catalog; linking: boolea
         onThree={() => void run("three")}
         startLabel={area.start.label}
         homeSet={Boolean(home)}
+      />
+      <CitySheet
+        open={sheet === "city"}
+        onOpenChange={(open) => setSheet(open ? "city" : null)}
+        current={area.id}
+        areas={catalog.areas}
+        onPick={(next) => {
+          chooseArea(next.id);
+          window.location.assign(next.href);
+        }}
       />
       <SettingsSheet
         open={sheet === "settings"}
