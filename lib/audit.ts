@@ -13,7 +13,7 @@
 //  - the measurements that live in quality.json: the last link check and the last fact check.
 import { inBox } from "./area";
 import { isFoodPlace, sameName } from "./quality";
-import { estimateDrive, kmBetween, type DrivePace } from "./picker/geo";
+import { estimateDrive, kmBetween, paceFor, type DrivePace } from "./picker/geo";
 import { openSpans } from "./picker/hours";
 import { addDays, daysBetween, fallbackSun, weekdayOf } from "./picker/time";
 import type { Annual, Area, DatedEvent, Dropped, Kind, QualityFile, Recurring, Spot } from "./schema";
@@ -151,7 +151,7 @@ export function auditArea(input: AuditInput): Audit {
   const outdoors = active.filter((s) => s.kinds.some((k) => group(k) === "outdoors"));
   const hikes = active.filter((s) => s.kinds.some((k) => k === "hike-short" || k === "hike-big"));
   const views = active.filter((s) => s.kinds.some((k) => k === "sunset-spot" || k === "sunrise-spot"));
-  const pace: DrivePace | undefined = area.drive;
+  const pace: DrivePace = paceFor(area);
   const minutesTo = (p: { lat: number; lng: number }) => estimateDrive(area.start, p, pace).minutes;
   const near = (p: { lat?: number | null; lng?: number | null }) => typeof p.lat === "number" && typeof p.lng === "number" && minutesTo({ lat: p.lat, lng: p.lng }) <= 32;
   const findings: Finding[] = [];

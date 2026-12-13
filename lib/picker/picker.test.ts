@@ -35,7 +35,7 @@ import {
 import { defaultSettings } from "../storage";
 import { AGENDA_DAYS, AGENDA_TYPES, agendaCounts, agendaFor, agendaPool, agendaTypeOf, agendaWithin, narrowAgenda, USUAL_REACH, widerReach } from "./agenda";
 import { annualRunsOn, buildCandidates, placeLabel, recurringOccursOn, windowsFor } from "./candidates";
-import { CITY_PACE, estimateDrive, PLACEHOLDER_START, regionOf } from "./geo";
+import { CITY_PACE, estimateDrive, paceFor, PLACEHOLDER_START, regionOf } from "./geo";
 import { clockMin, openSpans } from "./hours";
 import { buildIcs, calendarStart } from "./links";
 import { addSlots, pairingsFor, sameVenue } from "./pair";
@@ -1000,6 +1000,20 @@ test("What's on keeps to a reach: half an hour's drive unless it is widened", ()
   assert.equal(widerReach(near, "30"), null);
   assert.equal(widerReach(pool, "30"), hour.length > near.length ? "60" : "any");
   assert.equal(widerReach(pool, "any"), null);
+});
+
+test("the bridge is only added in an area with the bay rule", () => {
+  // Whiskeytown and the Petaluma hills fall in the rough "marin" box, which runs north without end.
+  const redding = { lat: 40.5738, lng: -122.3853 };
+  const whiskeytown = { lat: 40.6265, lng: -122.6692 };
+  const pace = paceFor({ drive: { minutesPerKm: 1, plusMinutes: 5 } });
+  const there = estimateDrive(redding, whiskeytown, pace);
+  assert.equal(there.crossesBay, false);
+  assert.equal(there.minutes, Math.round(there.km + 5));
+  // Around the bay it still counts: Oakland to San Francisco crosses the water.
+  const bay = paceFor({ rules: "bay" });
+  assert.equal(estimateDrive(PLACEHOLDER_START, { lat: 37.788, lng: -122.4075 }, bay).crossesBay, true);
+  assert.equal(bay.minutesPerKm, CITY_PACE.minutesPerKm);
 });
 
 test("an area may state its own pace for drive estimates", () => {

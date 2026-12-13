@@ -13,7 +13,7 @@ import { CUISINE_FAMILIES, type Catalog, type CuisineFamily } from "@/lib/schema
 import { currentPosition } from "@/lib/geocode-home";
 import { AGENDA_REACHES, agendaPool, USUAL_REACH, type AgendaPick, type AgendaReach } from "@/lib/picker/agenda";
 import { windowsFor } from "@/lib/picker/candidates";
-import { roundForWeather, type Point } from "@/lib/picker/geo";
+import { paceFor, roundForWeather, type Point } from "@/lib/picker/geo";
 import { mapsRouteUrl, mapsUrl } from "@/lib/picker/links";
 import { addSlots, type AddSlot, type Pairing } from "@/lib/picker/pair";
 import { defaultFilters, drawSurprise, runPicker, topThree } from "@/lib/picker/pick";
@@ -247,8 +247,8 @@ export function Picker({ catalog, linking }: { catalog: Catalog; linking: boolea
   const wxState = weather?.key !== wxKey ? "loading" : weather.failed ? "error" : "ready";
 
   const makeEnv = useCallback(
-    (at: Date, from: Point): Env => ({ now: at, start: from, forecast, history: plans, nevers, saved: savedIds, settings, rng: Math.random, pace: area.drive }),
-    [area.drive, forecast, plans, nevers, savedIds, settings],
+    (at: Date, from: Point): Env => ({ now: at, start: from, forecast, history: plans, nevers, saved: savedIds, settings, rng: Math.random, pace: paceFor(area) }),
+    [area, forecast, plans, nevers, savedIds, settings],
   );
 
   // What the weather strip describes: the first day and stretch the filters point at.

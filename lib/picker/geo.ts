@@ -27,9 +27,10 @@ export function kmBetween(a: Point, b: Point): number {
 /**
  * Which side of San Francisco Bay a point is on. Rough boxes, good enough for tolls.
  * This is the one piece of local geography the code knows (an area asks for it with
- * "rules": "bay"). The boxes are fixed places on the map, so a point anywhere else
- * in the state comes out "eastbay", meaning only "not across that water": no toll,
- * no bridge, no parking charge is ever added in another town.
+ * "rules": "bay"). The boxes are rough: the Marin one runs north without end, so
+ * Petaluma or Whiskeytown come out "marin". That is why a crossing only counts in an
+ * area with the bay rule (`bay` on its pace, see below): no toll, no bridge, no parking
+ * charge is ever added in another town.
  */
 export function regionOf(p: Point): Region {
   // San Francisco proper (Treasure Island included).
@@ -56,15 +57,23 @@ const BRIDGE_MINUTES = 15;
 export interface DrivePace {
   minutesPerKm: number;
   plusMinutes: number;
+  /** The area has the bay rule: a drive across the water adds the bridge. Off everywhere else. */
+  bay?: boolean;
 }
-/** City streets, as in Oakland and Berkeley. An area with freeways between its towns states its own (`drive` in area.json). */
-export const CITY_PACE: DrivePace = { minutesPerKm: 1.6, plusMinutes: 5 };
+/** City streets, as in Oakland and Berkeley, around the bay. An area with freeways between its towns states its own (`drive` in area.json). */
+export const CITY_PACE: DrivePace = { minutesPerKm: 1.6, plusMinutes: 5, bay: true };
+
+/** The pace an area drives at: its own, or city streets, with the bridge only where it has the bay rule. */
+export const paceFor = (area: { drive?: { minutesPerKm: number; plusMinutes: number } | null; rules?: string | null }): DrivePace => ({
+  ...(area.drive ?? CITY_PACE),
+  bay: area.rules === "bay",
+});
 
 export function estimateDrive(from: Point, to: Point, pace: DrivePace = CITY_PACE): Drive {
   const km = kmBetween(from, to);
   const a = regionOf(from);
   const b = regionOf(to);
-  const crossesBay = (a === "eastbay") !== (b === "eastbay");
+  const crossesBay = Boolean(pace.bay) && (a === "eastbay") !== (b === "eastbay");
   const minutes = Math.round(km * pace.minutesPerKm + pace.plusMinutes + (crossesBay ? BRIDGE_MINUTES : 0));
   return { km, minutes, crossesBay, from: a, to: b };
 }
