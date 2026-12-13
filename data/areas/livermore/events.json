@@ -1,6 +1,41 @@
 {
-  "generatedAt": "2026-12-13T17:46:11.928Z",
+  "generatedAt": "2026-12-13T18:37:11.182Z",
   "events": [
+    {
+      "id": "ev-eb8ace913a",
+      "kind": "wine-cider-tasting",
+      "title": "Smoking Bishop",
+      "occurrences": [
+        {
+          "start": "2026-12-13T21:00:00.000Z",
+          "end": "2026-12-13T23:00:00.000Z"
+        }
+      ],
+      "venue": "Sidewinder Spirits Company",
+      "address": "2405 Research Dr, Livermore",
+      "city": "Livermore",
+      "neighborhood": null,
+      "zone": "tv-livermore-wine-country",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "cozy",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "A Dickens-inspired warm punch demo at a distillery, tasting along with the staff.",
+      "url": "https://occasiowinery.com/event/smoking-bishop-2/",
+      "source": "occasiowinery",
+      "sponsored": false,
+      "firstSeen": "2026-12-13"
+    },
     {
       "id": "ev-40f0529a34",
       "kind": "brunch",
@@ -106,6 +141,41 @@
       "summary": "Evening side-by-side tasting of three estate wines, each poured still and sparkling, with a holiday spread.",
       "url": "https://darciekent.wine/event/two-ways-to-taste-a-still-and-sparkling-holiday-tasting/",
       "source": "darcie-kent-estate",
+      "sponsored": false,
+      "firstSeen": "2026-12-13"
+    },
+    {
+      "id": "ev-b5563d7b27",
+      "kind": "live-music",
+      "title": "Arroyo Live - Classic Rock Tunes and more",
+      "occurrences": [
+        {
+          "start": "2026-12-18T02:00:00.000Z",
+          "end": "2026-12-18T04:30:00.000Z"
+        }
+      ],
+      "venue": "Arroyo Cellars Winery",
+      "address": "2270 Research Dr, Livermore",
+      "city": "Livermore",
+      "neighborhood": null,
+      "zone": "tv-livermore-wine-country",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": true,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "romantic"
+      ],
+      "minutes": 150,
+      "dateScore": 7,
+      "summary": "Classic rock trio plays a short winery set on December 17 for a limited crowd.",
+      "url": "https://www.arroyocellars.com/event/arroyo-live-classic-rock-tunes-and-more/",
+      "source": "arroyocellars",
       "sponsored": false,
       "firstSeen": "2026-12-13"
     },
@@ -217,6 +287,43 @@
       "summary": "Drop-in chess games at the library, with boards provided, open to all ages and levels.",
       "url": "https://ccclib.bibliocommons.com/events/68bf2a554d5cf93f10282874",
       "source": "san-ramon-library-events",
+      "sponsored": false,
+      "firstSeen": "2026-12-13"
+    },
+    {
+      "id": "ev-d4b8892366",
+      "kind": "seasonal",
+      "title": "Moo-y Christmas!",
+      "occurrences": [
+        {
+          "start": "2026-12-19T19:00:00.000Z",
+          "end": "2026-12-20T00:00:00.000Z"
+        }
+      ],
+      "venue": "Charles R Vineyards",
+      "address": "8195 Crane Ridge Road, Livermore",
+      "city": "Livermore",
+      "neighborhood": null,
+      "zone": "tv-del-valle",
+      "lat": 37.6235,
+      "lng": -121.6583,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": true,
+      "setting": "either",
+      "vibes": [
+        "social",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "A holiday visit with cows at a vineyard, with tickets bought ahead; wine is extra.",
+      "url": "https://charlesrwinery.com/event/moo-y-christmas/",
+      "source": "charlesrwinery",
       "sponsored": false,
       "firstSeen": "2026-12-13"
     },
@@ -364,6 +471,41 @@
       "firstSeen": "2026-12-13"
     },
     {
+      "id": "ev-b341c74965",
+      "kind": "dinner-out",
+      "title": "Cabernet Franc Feast",
+      "occurrences": [
+        {
+          "start": "2026-12-22T20:00:00.000Z",
+          "end": "2026-12-23T01:00:00.000Z"
+        }
+      ],
+      "venue": "Locanda Wine Bar",
+      "address": "2293 First Street, Livermore",
+      "city": "Livermore",
+      "neighborhood": null,
+      "zone": "tv-livermore-wine-country",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "romantic",
+        "cozy"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "A five-course Cabernet Franc dinner with local wines paired to each dish.",
+      "url": "https://www.arroyocellars.com/event/cabernet-franc-feast/",
+      "source": "arroyocellars",
+      "sponsored": false,
+      "firstSeen": "2026-12-13"
+    },
+    {
       "id": "ev-7d8de4f5ca",
       "kind": "dinner-out",
       "title": "Cabernet Franc Feast at Locanda Wine Bar",
@@ -394,6 +536,41 @@
       "summary": "Five-course Italian dinner with four Livermore wineries pouring Cabernet Franc pairings.",
       "url": "https://cudaridgewines.com/event/cabernet-franc-feast-at-locanda-wine-bar/",
       "source": "cuda-ridge-wines",
+      "sponsored": false,
+      "firstSeen": "2026-12-13"
+    },
+    {
+      "id": "ev-9d99dbed86",
+      "kind": "live-music",
+      "title": "Pacific Chamber Orchestra Dreams & Magic",
+      "occurrences": [
+        {
+          "start": "2026-12-27T23:00:00.000Z"
+        }
+      ],
+      "venue": "Bankhead Theater",
+      "city": "Livermore",
+      "neighborhood": null,
+      "zone": "tv-livermore",
+      "lat": 37.68338,
+      "lng": -121.76831,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "romantic",
+        "cozy"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "Pacific Chamber Orchestra performs a Dreams and Magic program at Bankhead Theater on December 27.",
+      "url": "https://livermorearts.org/events/pco-dreams-magic/",
+      "source": "bankhead-theater",
       "sponsored": false,
       "firstSeen": "2026-12-13"
     },
@@ -480,6 +657,146 @@
       "summary": "New Year's Eve party with dueling pianos, dancing, food, wine and a midnight balloon drop.",
       "url": "https://cudaridgewines.com/event/new-years-eve-party-2026/",
       "source": "cuda-ridge-wines",
+      "sponsored": false,
+      "firstSeen": "2026-12-13"
+    },
+    {
+      "id": "ev-0a58a822c1",
+      "kind": "live-music",
+      "title": "Del Valle Fine Arts Akropolis Reed Quintet",
+      "occurrences": [
+        {
+          "start": "2027-02-06T22:00:00.000Z"
+        }
+      ],
+      "venue": "Bankhead Theater",
+      "city": "Livermore",
+      "neighborhood": null,
+      "zone": "tv-livermore",
+      "lat": 37.68338,
+      "lng": -121.76831,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "cozy",
+        "romantic"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "A reed quintet plays a chamber concert at Bankhead Theater in February.",
+      "url": "https://livermorearts.org/events/dvfa-akropolis-reed-quintet/",
+      "source": "bankhead-theater",
+      "sponsored": false,
+      "firstSeen": "2026-12-13"
+    },
+    {
+      "id": "ev-208388bcc9",
+      "kind": "live-music",
+      "title": "Motown Mania! Motown's Greatest Hits Live starring Pete Peterkin's Solid Gold Soul Review",
+      "occurrences": [
+        {
+          "start": "2027-02-07T23:00:00.000Z"
+        }
+      ],
+      "venue": "Bankhead Theater",
+      "city": "Livermore",
+      "neighborhood": null,
+      "zone": "tv-livermore",
+      "lat": 37.68338,
+      "lng": -121.76831,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "romantic"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "A soul review performs Motown hits live at the Bankhead Theater in February.",
+      "url": "https://livermorearts.org/events/motown-mania-2027/",
+      "source": "bankhead-theater",
+      "sponsored": false,
+      "firstSeen": "2026-12-13"
+    },
+    {
+      "id": "ev-d6ab7dbd76",
+      "kind": "live-music",
+      "title": "Livermore-Amador Symphony American in Paris",
+      "occurrences": [
+        {
+          "start": "2027-02-14T03:30:00.000Z"
+        }
+      ],
+      "venue": "Bankhead Theater",
+      "city": "Livermore",
+      "neighborhood": null,
+      "zone": "tv-livermore",
+      "lat": 37.68338,
+      "lng": -121.76831,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "romantic",
+        "cozy"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "Livermore-Amador Symphony plays An American in Paris at Bankhead Theater in February.",
+      "url": "https://livermorearts.org/events/las-american-in-paris/",
+      "source": "bankhead-theater",
+      "sponsored": false,
+      "firstSeen": "2026-12-13"
+    },
+    {
+      "id": "ev-3e36ec4655",
+      "kind": "talk-lecture",
+      "title": "The Queen's Cartoonists",
+      "occurrences": [
+        {
+          "start": "2027-03-06T04:00:00.000Z"
+        }
+      ],
+      "venue": "Bankhead Theater",
+      "city": "Livermore",
+      "neighborhood": null,
+      "zone": "tv-livermore",
+      "lat": 37.68338,
+      "lng": -121.76831,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "cozy",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "A Bankhead Theater program about the Queen's cartoonists, with few details listed.",
+      "url": "https://livermorearts.org/events/the-queens-cartoonists/",
+      "source": "bankhead-theater",
       "sponsored": false,
       "firstSeen": "2026-12-13"
     }

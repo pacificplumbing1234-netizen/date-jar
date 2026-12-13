@@ -1,87 +1,62 @@
 {
   "date": "2026-12-13",
   "area": "eastbay",
-  "startedAt": "2026-12-13T17:46:11.928Z",
+  "startedAt": "2026-12-13T18:37:11.182Z",
   "dry": false,
   "model": "claude-haiku-5-5",
   "tag": {
-    "input": 29,
-    "batches": 2,
+    "input": 6,
+    "batches": 1,
     "failedBatches": 0,
     "skipped": 0,
-    "tagged": 29,
-    "kept": 13
+    "tagged": 6,
+    "kept": 2
   },
   "pages": {
-    "asked": 15,
-    "times": 10,
-    "prices": 8,
-    "places": 13,
-    "matched": 0,
-    "again": 2,
-    "off": 1,
+    "asked": 0,
+    "times": 0,
+    "prices": 0,
+    "places": 0,
+    "matched": 2,
+    "again": 0,
+    "off": 0,
     "notAllowed": 0,
     "failed": 0,
     "waiting": 0
   },
   "counts": {
-    "inbox": 31,
-    "undated": 0,
+    "inbox": 18,
+    "undated": 7,
     "past": 0,
     "tooFar": 0,
     "hidden": 0,
-    "confirmedRules": 1,
-    "listings": 30
+    "confirmedRules": 0,
+    "listings": 11
   },
   "newEvents": [
-    "7 [cheap-eats-crawl] Jolly Jack London! Holiday Bar Crawl (oakland)",
-    "7 [talk-lecture] Human Flourishing: What Does It Actually Take to Thrive? (oakland)",
-    "6 [game-cafe] Trivia Night (oakland)",
-    "6 [dinner-out] FORGE FESTIVITIES: HOLIDAY MOVIE MONDAYS (oakland)",
-    "8 [live-music] Low-volume intimate piano performances at Bar Shiru's Monday Happy Hour (oakland)",
-    "6 [cooking-class] A Flower.Crown Workshop - Bloom & Adorn (oakland)",
-    "7 [holiday-market-lights] Asian Women's Art and Craft Show (oakland)",
-    "7 [holiday-market-lights] BackYard Bazaar - Nido's BackYard Holiday Market! (oakland)",
-    "7 [live-music] Candlelight: Tribute to Dolly Parton (oakland)",
-    "7 [live-music] Candlelight: Tribute to Michael Jackson (montclair)",
-    "9 [art-walk] East Bay Open Studios (oakland)",
-    "7 [live-music] Let Us Break Bread Together (oakland)",
-    "7 [live-music] Make the Yuletide Gay (oakland)"
+    "6 [seasonal] Winter Weeks (uc-berkeley)",
+    "7 [seasonal] New Year's Eve Confetti Launch (uc-berkeley)"
   ],
   "rejected": [
-    "4 Wednesday Locals Night Out: Mostly restaurant promotion, weak filler",
-    "4 A Grand Evening of Well-Being, Oakland, Dec 15: Wellness organization promotion, not a date",
-    "4 Bardo Vintage Holiday Pop-Up Shop: Shop sale, mostly business promotion",
-    "4 Calli: The Art of Xicanx Peoples: Long-running exhibit, not a one-off night",
-    "3 Valentino Mr. Que Rico: Takeout taco promo, not a night out",
-    "3 Free Holiday Family Fun Day!: Family fun day, aimed at kids",
-    "3 Holidays Breads + Freshly Baked Gifts: Bakery promotion and gift orders",
-    "3 Oakland Coffee Market: Shopping market, mostly sales for coffee companies",
-    "3 The Banksy Exhibit: Long-running exhibit listed for weeks",
-    "2 WinterFest: Frosty Science: Family science event, aimed at kids",
-    "2 JUSTtouch and Burgeoning Scholars: a no-cost community healing intensive at Canticle Farm: Multi-week healing program, not a one-off date",
-    "1 Teen Crafternoons @ Main Library TeenZone: Teen-only program, plainly for children",
-    "1 Lake Merritt Insitute - Lake Merritt Clean-Up: Volunteer work shift",
-    "1 Cameron Stanford House - Docent Program: Volunteer docent program, not a date",
-    "1 Trash Falcons: Volunteer work shift, not a date",
-    "1 Modified Hours: BAMPFA Closed: Regular hours notice, closure not an event"
+    "2 Open 12pm-7pm (Fairy Winterland): Regular park hours for a kids park",
+    "2 Open 10am-4pm: Regular park hours for a kids park",
+    "2 Member Winter Sunprint Making: Members-only event",
+    "1 Closed: Closed, with no event"
   ],
-  "confirmedRules": [
-    "jack-london-square-farmers-market 2026-12-13"
-  ],
+  "confirmedRules": [],
   "unknownZones": [],
   "totals": {
-    "events": 52,
-    "next14Days": 45
+    "events": 54,
+    "next14Days": 46
   },
   "usage": {
-    "calls": 2,
-    "inputTokens": 5921,
-    "outputTokens": 16849,
+    "calls": 1,
+    "inputTokens": 931,
+    "outputTokens": 2522,
     "cacheReadTokens": 0,
-    "cacheWriteTokens": 7204,
-    "estimatedCostUsd": 0.0099
+    "cacheWriteTokens": 3602,
+    "estimatedCostUsd": 0.0018
   },
   "warnings": [],
-  "finishedAt": "2026-12-13T17:47:28.843Z"
+  "finishedAt": "2026-12-13T18:37:22.313Z"
 }
