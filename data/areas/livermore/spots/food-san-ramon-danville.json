@@ -1,0 +1,2390 @@
+[
+  {
+    "id": "esin-restaurant-danville",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Esin Restaurant & Bar",
+    "city": "Danville",
+    "address": "750 Camino Ramon",
+    "geocodeQuery": "750 Camino Ramon, Danville, California",
+    "cuisine": "Farm to table American with Mediterranean dishes",
+    "cuisineFamily": "american",
+    "costForTwo": [
+      39,
+      109
+    ],
+    "setting": "inside",
+    "vibes": [
+      "romantic",
+      "cozy"
+    ],
+    "minutes": 90,
+    "bookingNeeded": false,
+    "tips": "Prime rib is served Sunday nights only, while it lasts.",
+    "url": "https://www.esinrestaurant.com",
+    "sourceUrl": "https://www.theinfatuation.com/san-francisco/guides/best-restaurants-in-danville",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.80997,
+    "lng": -121.99072
+  },
+  {
+    "id": "bridges-restaurant-danville",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Bridges Restaurant & Bar",
+    "city": "Danville",
+    "neighborhood": "Downtown",
+    "address": "44 Church Street",
+    "geocodeQuery": "44 Church Street, Danville, California",
+    "cuisine": "American with Asian accents (wasabi salmon, curry prawns, prime steak)",
+    "cuisineFamily": "american",
+    "costForTwo": [
+      38,
+      98
+    ],
+    "setting": "either",
+    "vibes": [
+      "romantic",
+      "social"
+    ],
+    "minutes": 90,
+    "bookingNeeded": false,
+    "tips": "Reserve ahead and ask for the open patio, ringed with greenery.",
+    "url": "https://www.bridgesdanville.com",
+    "sourceUrl": "https://danville.ca.gov/1066/Eat-in-Danville",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "14:00"
+          ],
+          [
+            "17:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "14:00"
+          ],
+          [
+            "17:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "14:00"
+          ],
+          [
+            "17:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "14:00"
+          ],
+          [
+            "17:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "14:00"
+          ],
+          [
+            "17:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "14:00"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "14:00"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ]
+      ],
+      "note": "Brunch on weekends, lunch on weekdays. Happy hour starts at 4 pm Monday to Friday."
+    },
+    "lat": 37.82119,
+    "lng": -121.99793
+  },
+  {
+    "id": "rancho-cantina-danville",
+    "kinds": [
+      "new-restaurant",
+      "dinner-out"
+    ],
+    "name": "Rancho Cantina",
+    "city": "Danville",
+    "neighborhood": "Downtown",
+    "address": "501 Hartz Ave",
+    "geocodeQuery": "501 Hartz Ave, Danville, California",
+    "cuisine": "Ranch-to-table Mexican from a wood-fired grill",
+    "opened": "2026-08",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "cozy"
+    ],
+    "minutes": 90,
+    "bookingNeeded": false,
+    "tips": "Happy hour runs 3 to 5 pm, Sunday to Thursday, all through the restaurant.",
+    "url": "https://www.ranchocantina.com",
+    "sourceUrl": "https://www.diablomag.com/blog/diablo-dish/diablo-dish-rancho-cantina-opens-in-danville/article_8ec1a80b-b459-4c99-b980-634925556001.html",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "10:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "22:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.82036,
+    "lng": -121.99824
+  },
+  {
+    "id": "taverna-sorrentina-danville",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Taverna Sorrentina",
+    "city": "Danville",
+    "neighborhood": "Downtown",
+    "address": "100 Railroad Ave",
+    "geocodeQuery": "100 Railroad Ave, Danville, California",
+    "cuisine": "Italian, traditional Sorrento flavors with a modern flare",
+    "cuisineFamily": "pizza-italian",
+    "costForTwo": [
+      54,
+      124
+    ],
+    "setting": "inside",
+    "vibes": [
+      "romantic",
+      "social"
+    ],
+    "minutes": 90,
+    "bookingNeeded": false,
+    "tips": "Cacio e pepe and the bone-in steak are finished tableside.",
+    "url": "https://www.tavernasorrentina.com",
+    "sourceUrl": "https://www.diablomag.com/food-drink/food-news/restaurant-review-italian-flash-at-taverna-sorrentina/article_73e303ce-699f-4376-8613-6a34fa3bdebd.html",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:30",
+            "14:30"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "14:30"
+          ],
+          [
+            "17:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "14:30"
+          ],
+          [
+            "17:00",
+            "22:00"
+          ]
+        ]
+      ],
+      "note": "The dinner menu is served until 15 minutes before closing."
+    },
+    "lat": 37.82276,
+    "lng": -122.00193
+  },
+  {
+    "id": "incontro-ristorante-danville",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Incontro Ristorante",
+    "city": "Danville",
+    "neighborhood": "Downtown",
+    "address": "455 Hartz Ave",
+    "geocodeQuery": "455 Hartz Ave, Danville, California",
+    "cuisine": "Family-style Italian with a modern twist",
+    "cuisineFamily": "pizza-italian",
+    "costForTwo": [
+      52,
+      76
+    ],
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "romantic"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "closedDays": [
+      1
+    ],
+    "bookingNeeded": false,
+    "tips": "The Chef's Taste of Italy puts four pastas on one plate for $38.",
+    "url": "https://www.incontrodanville.com",
+    "sourceUrl": "https://danville.ca.gov/1066/Eat-in-Danville",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "10:00",
+            "14:00"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "22:00"
+          ]
+        ]
+      ],
+      "note": "Sunday brunch 10 am to 2 pm. The site's footer also lists a Saturday brunch, noon to 3 pm, that its hours block does not."
+    },
+    "lat": 37.82072,
+    "lng": -121.99885
+  },
+  {
+    "id": "albis-danville",
+    "kinds": [
+      "new-restaurant",
+      "dinner-out"
+    ],
+    "name": "Albi's",
+    "city": "Danville",
+    "neighborhood": "Downtown",
+    "address": "455 Hartz Ave",
+    "geocodeQuery": "455 Hartz Ave, Danville, California",
+    "cuisine": "Middle Eastern beer garden",
+    "cuisineFamily": "mediterranean",
+    "opened": "2026-04-24",
+    "costForTwo": null,
+    "setting": "outside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 75,
+    "closedDays": [
+      1,
+      2
+    ],
+    "bookingNeeded": false,
+    "tips": "The beer garden sits just behind Incontro Ristorante, open Wednesday to Sunday.",
+    "url": "https://www.incontrodanville.com",
+    "sourceUrl": "https://patch.com/california/danville/new-danville-restaurant-michelin-starred-chef-blends-lebanese-food-beer-garden",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:30",
+            "20:00"
+          ]
+        ],
+        [],
+        [],
+        [
+          [
+            "11:30",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "20:00"
+          ]
+        ]
+      ],
+      "note": "Hours as posted on the site of Incontro, the family's restaurant at the same address."
+    },
+    "lat": 37.82072,
+    "lng": -121.99885
+  },
+  {
+    "id": "peasant-and-the-pear-danville",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "The Peasant & The Pear",
+    "city": "Danville",
+    "neighborhood": "Downtown",
+    "address": "111 W. Prospect Avenue",
+    "geocodeQuery": "111 W Prospect Ave, Danville, California",
+    "cuisine": "Classic peasant cuisine with a modern flare",
+    "cuisineFamily": "american",
+    "costForTwo": [
+      52,
+      104
+    ],
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "romantic"
+    ],
+    "minutes": 90,
+    "bookingNeeded": false,
+    "tips": "Books tables for up to six online; Sunday brunch runs 10 am to 1 pm.",
+    "url": "https://www.rodneyworth.com/peasant-and-the-pear/",
+    "sourceUrl": "https://danville.ca.gov/1066/Eat-in-Danville",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "10:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.8212,
+    "lng": -122.00025
+  },
+  {
+    "id": "blossom-and-root-kitchen-danville",
+    "kinds": [
+      "brunch",
+      "dinner-out"
+    ],
+    "name": "Blossom & Root Kitchen",
+    "city": "Danville",
+    "neighborhood": "Downtown",
+    "address": "411 Hartz Ave",
+    "geocodeQuery": "411 Hartz Ave, Danville, California",
+    "cuisine": "Plant-based, dairy-free comfort food",
+    "cuisineFamily": "american",
+    "costForTwo": [
+      36,
+      48
+    ],
+    "setting": "either",
+    "vibes": [
+      "chill",
+      "cozy"
+    ],
+    "minutes": 75,
+    "bestTime": "morning",
+    "closedDays": [
+      1,
+      2
+    ],
+    "bookingNeeded": false,
+    "tips": "Breakfast runs 9 am to 2 pm; reservations recommended and the patios welcome dogs.",
+    "url": "https://www.blossomandrootkitchen.com",
+    "sourceUrl": "https://www.diablomag.com/food-drink/2026-best-of-the-east-bay-food-drink/article_df51f783-ac42-4611-99c7-6dd3dc81937a.html",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "09:00",
+            "18:30"
+          ]
+        ],
+        [],
+        [],
+        [
+          [
+            "09:00",
+            "19:30"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "19:30"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "20:00"
+          ]
+        ]
+      ],
+      "note": "Closing times are the last seating.",
+      "source": "https://blossomandrootkitchen.com/danville-ca-danville-alamo-blackhawk-san-ramon-dublin-pleasanton-walnut-creek-lafayette-orinda-concord-tri-valley-east-bay-area-blossom-and-root-kitchen-hours-and-location"
+    },
+    "lat": 37.82118,
+    "lng": -121.99949
+  },
+  {
+    "id": "cielito-cocina-mexicana-danville",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Cielito Cocina Mexicana",
+    "city": "Danville",
+    "neighborhood": "Downtown",
+    "address": "445 Railroad Avenue",
+    "geocodeQuery": "445 Railroad Ave, Danville, California",
+    "cuisine": "Regional Mexican from Oaxaca, Puebla and Veracruz",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "social",
+      "romantic"
+    ],
+    "minutes": 90,
+    "bookingNeeded": false,
+    "tips": "Open straight through from lunch to dinner; ask for the patio.",
+    "url": "https://www.cielitodanville.com",
+    "sourceUrl": "https://www.theinfatuation.com/san-francisco/guides/best-restaurants-in-danville",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.81859,
+    "lng": -121.99688
+  },
+  {
+    "id": "danville-harvest",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Danville Harvest",
+    "city": "Danville",
+    "neighborhood": "Downtown",
+    "address": "500 Hartz Avenue",
+    "geocodeQuery": "500 Hartz Ave, Danville, California",
+    "cuisine": "Seasonal, locally sourced American",
+    "cuisineFamily": "american",
+    "costForTwo": [
+      44,
+      84
+    ],
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "social"
+    ],
+    "minutes": 90,
+    "bookingNeeded": false,
+    "tips": "Sunday fried chicken supper starts at 5 pm, $25 a person.",
+    "url": "https://www.danvilleharvest.com",
+    "sourceUrl": "https://visittrivalley.com/danville/",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "10:00",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "20:30"
+          ]
+        ]
+      ],
+      "note": "Weekend brunch 10 am to 3 pm. Dinner runs later on weekends; the site gives no closing time."
+    },
+    "lat": 37.82072,
+    "lng": -121.99789
+  },
+  {
+    "id": "donhao-danville",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Donhao",
+    "city": "Danville",
+    "neighborhood": "Danville Livery",
+    "address": "416 Sycamore Valley Rd",
+    "geocodeQuery": "416 Sycamore Valley Rd W, Danville, California",
+    "cuisine": "Chinese family recipes with modern techniques",
+    "cuisineFamily": "chinese",
+    "costForTwo": [
+      34,
+      64
+    ],
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "romantic"
+    ],
+    "minutes": 90,
+    "closedDays": [
+      1
+    ],
+    "bookingNeeded": false,
+    "tips": "Lunch bentos run $22 to $26 with soup, salad and an egg roll.",
+    "url": "https://www.donhaodanville.com",
+    "sourceUrl": "https://www.theinfatuation.com/san-francisco/guides/best-restaurants-in-danville",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:30",
+            "14:30"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [],
+        [
+          [
+            "11:30",
+            "14:30"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "14:30"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "14:30"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "14:30"
+          ],
+          [
+            "17:00",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "14:30"
+          ],
+          [
+            "17:00",
+            "21:30"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.81205,
+    "lng": -121.9973
+  },
+  {
+    "id": "tides-danville",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Tides",
+    "city": "Danville",
+    "neighborhood": "Downtown",
+    "address": "312 Railroad Ave, Suite A",
+    "geocodeQuery": "312 Railroad Ave, Danville, California",
+    "cuisine": "Modern oceanic inspired seafood",
+    "cuisineFamily": "american",
+    "costForTwo": [
+      48,
+      152
+    ],
+    "setting": "either",
+    "vibes": [
+      "romantic",
+      "social"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "closedDays": [
+      1
+    ],
+    "bookingNeeded": false,
+    "tips": "Happy hour from 4 pm is on the patio and at the bar only.",
+    "url": "https://www.tidesdanville.com",
+    "sourceUrl": "https://www.theinfatuation.com/san-francisco/guides/best-restaurants-in-danville",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "16:00",
+            "20:30"
+          ]
+        ],
+        [],
+        [
+          [
+            "16:00",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "21:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.82012,
+    "lng": -121.99846
+  },
+  {
+    "id": "kaias-island-kitchen-danville",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Kaia's Island Kitchen and Tiki Bar",
+    "city": "Danville",
+    "neighborhood": "Downtown",
+    "address": "480 Hartz Avenue",
+    "geocodeQuery": "480 Hartz Ave, Danville, California",
+    "cuisine": "Hawaiian comfort food and tiki drinks",
+    "costForTwo": [
+      38,
+      62
+    ],
+    "setting": "either",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 90,
+    "bookingNeeded": false,
+    "tips": "Friday and Saturday, tables are held for walk-ins from 6 to 8 pm.",
+    "url": "https://www.kaiasdanville.com",
+    "sourceUrl": "https://danville.ca.gov/1066/Eat-in-Danville",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:30",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "22:00"
+          ]
+        ]
+      ],
+      "note": "The kitchen closes 30 minutes before the bar."
+    },
+    "lat": 37.82094,
+    "lng": -121.99839
+  },
+  {
+    "id": "forbes-mill-steakhouse-danville",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Forbes Mill Steakhouse",
+    "city": "Danville",
+    "address": "200 Sycamore Valley Road",
+    "geocodeQuery": "200 Sycamore Valley Rd W, Danville, California",
+    "cuisine": "Steakhouse, Certified Angus Beef Prime",
+    "cuisineFamily": "american",
+    "costForTwo": [
+      56,
+      220
+    ],
+    "setting": "either",
+    "vibes": [
+      "romantic"
+    ],
+    "minutes": 100,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Reservations recommended; steaks are aged at least 28 days. Patio seating too.",
+    "url": "https://forbesmilldanville.com/location/forbes-mill-danville/",
+    "sourceUrl": "https://www.diablomag.com/food-drink/2026-best-of-the-east-bay-food-drink/article_df51f783-ac42-4611-99c7-6dd3dc81937a.html",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "16:00",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "21:30"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.8117,
+    "lng": -121.99686
+  },
+  {
+    "id": "sushi-tamahime-danville",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Sushi Tamahime",
+    "city": "Danville",
+    "neighborhood": "Downtown",
+    "address": "301 Hartz Ave., Suite 106",
+    "geocodeQuery": "301 Hartz Ave, Danville, California",
+    "cuisine": "Kanazawa sushi",
+    "cuisineFamily": "japanese",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "romantic",
+      "cozy"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Only 16 seats, eight at the counter; book online. Last call 8:30 pm.",
+    "url": "https://www.sushi-tamahime.com",
+    "sourceUrl": "https://bradgothberg.com/blog/downtown-danvilles-restaurant-boom-keeps-coming-from-the-same-kitchens",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ]
+      ],
+      "note": "The site lists Monday to Saturday only and says nothing about Sunday."
+    },
+    "lat": 37.8224,
+    "lng": -122.00092
+  },
+  {
+    "id": "sideboard-danville",
+    "kinds": [
+      "brunch"
+    ],
+    "name": "Sideboard Neighborhood Kitchen and Coffee Bar",
+    "city": "Danville",
+    "neighborhood": "Downtown",
+    "address": "90 Railroad Avenue",
+    "geocodeQuery": "90 Railroad Ave, Danville, California",
+    "cuisine": "Rustic comfort food from scratch and a coffee bar",
+    "cuisineFamily": "american",
+    "costForTwo": [
+      28,
+      49
+    ],
+    "setting": "inside",
+    "vibes": [
+      "chill",
+      "cozy"
+    ],
+    "minutes": 75,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "tips": "Benedicts, beignets and chilaquiles are weekend-only specials.",
+    "url": "https://www.sideboard.co/danville",
+    "sourceUrl": "https://danville.ca.gov/1066/Eat-in-Danville",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "08:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "20:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.82306,
+    "lng": -122.0024
+  },
+  {
+    "id": "maison-benoit-danville",
+    "kinds": [
+      "dessert-crawl",
+      "brunch"
+    ],
+    "name": "Maison Benoit",
+    "city": "Danville",
+    "neighborhood": "Downtown",
+    "address": "402 Railroad Ave",
+    "geocodeQuery": "402 Railroad Ave, Danville, California",
+    "cuisine": "Authentic French bakery: breads, croissants, pastries, savory plates",
+    "cuisineFamily": "bakery-dessert",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "minutes": 45,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "tips": "Closes early on Thursdays, at 1 pm; seating inside and out.",
+    "url": "https://www.maisonbenoit.us/location-and-hours",
+    "sourceUrl": "https://danville.ca.gov/1066/Eat-in-Danville",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "07:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "13:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "16:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.81945,
+    "lng": -121.99742
+  },
+  {
+    "id": "lotties-creamery-danville",
+    "kinds": [
+      "dessert-crawl"
+    ],
+    "name": "Lottie's Creamery",
+    "city": "Danville",
+    "neighborhood": "Downtown",
+    "address": "145 E Prospect Ave.",
+    "geocodeQuery": "145 E Prospect Ave, Danville, California",
+    "cuisine": "Handcrafted artisan ice cream",
+    "cuisineFamily": "bakery-dessert",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "chill",
+      "cozy"
+    ],
+    "minutes": 30,
+    "bookingNeeded": false,
+    "tips": "Open noon to 10 pm every day, so it works after dinner.",
+    "url": "https://www.lottiescreamery.com/scoopshops",
+    "sourceUrl": "https://www.diablomag.com/food-drink/2026-best-of-the-east-bay-food-drink/article_df51f783-ac42-4611-99c7-6dd3dc81937a.html",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "12:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "22:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.82198,
+    "lng": -121.99903
+  },
+  {
+    "id": "danville-chocolates",
+    "kinds": [
+      "dessert-crawl"
+    ],
+    "name": "Danville Chocolates",
+    "city": "Danville",
+    "neighborhood": "Downtown",
+    "address": "175 E. Prospect Avenue",
+    "geocodeQuery": "175 E Prospect Ave, Danville, California",
+    "cuisine": "Hometown chocolate shop",
+    "cuisineFamily": "bakery-dessert",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "minutes": 20,
+    "bookingNeeded": false,
+    "tips": "Stays open until 8 pm on Fridays and Saturdays.",
+    "url": "https://www.danvillechocolates.com",
+    "sourceUrl": "https://visittrivalley.com/danville/",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "20:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.82239,
+    "lng": -121.99867
+  },
+  {
+    "id": "hazy-barbecue-danville",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Hazy Barbecue",
+    "city": "Danville",
+    "neighborhood": "Downtown",
+    "address": "200 Hartz Ave",
+    "geocodeQuery": "200 Hartz Ave, Danville, California",
+    "cuisine": "Barbecue",
+    "cuisineFamily": "american",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 75,
+    "bookingNeeded": false,
+    "tips": "On Friday and Saturday the kitchen closes at 8:30 pm.",
+    "url": "https://www.hazybarbecue.com",
+    "sourceUrl": "https://patch.com/california/danville/20-danville-businesses-named-best-east-bay",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.8233,
+    "lng": -122.00089
+  },
+  {
+    "id": "domenicos-delicatessen-danville",
+    "kinds": [
+      "cheap-eats-crawl"
+    ],
+    "name": "Domenico's Delicatessen",
+    "city": "Danville",
+    "neighborhood": "Downtown",
+    "address": "682 Hartz Ave",
+    "geocodeQuery": "682 Hartz Ave, Danville, California",
+    "cuisine": "Italian-inspired deli sandwiches and salads",
+    "cuisineFamily": "american",
+    "costForTwo": [
+      24,
+      28
+    ],
+    "setting": "either",
+    "vibes": [
+      "chill"
+    ],
+    "minutes": 45,
+    "bookingNeeded": false,
+    "tips": "Over 60 rotating salads besides sandwiches; indoor and outdoor tables. Closes 5 pm.",
+    "url": "https://www.domenicosdeli.com",
+    "sourceUrl": "https://patch.com/california/danville/20-danville-businesses-named-best-east-bay",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "17:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.81989,
+    "lng": -121.99654
+  },
+  {
+    "id": "revel-kitchen-and-bar-danville",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Revel Kitchen & Bar",
+    "city": "Danville",
+    "neighborhood": "Downtown",
+    "address": "331 Hartz Avenue",
+    "geocodeQuery": "331 Hartz Ave, Danville, California",
+    "cuisine": "Upscale tavern serving farm to table cuisine",
+    "cuisineFamily": "american",
+    "costForTwo": [
+      39,
+      79
+    ],
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "cozy"
+    ],
+    "minutes": 90,
+    "bookingNeeded": false,
+    "tips": "Nightly specials: Sunday fish fry, Monday fried chicken, Tuesday paella.",
+    "url": "https://www.revelkitchenandbar.com",
+    "sourceUrl": "https://www.theinfatuation.com/san-francisco/guides/best-restaurants-in-danville",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:30"
+          ]
+        ]
+      ],
+      "note": "Happy hour 3 to 5 pm, Sunday to Thursday."
+    },
+    "lat": 37.82202,
+    "lng": -122.00065
+  },
+  {
+    "id": "courtyard-restaurant-alamo",
+    "kinds": [
+      "brunch",
+      "dinner-out"
+    ],
+    "name": "The Courtyard Restaurant",
+    "city": "Alamo",
+    "address": "3195 Danville Blvd",
+    "geocodeQuery": "3195 Danville Blvd, Alamo, California",
+    "cuisine": "Locally sourced, scratch made American cafe fare",
+    "cuisineFamily": "american",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "chill",
+      "cozy"
+    ],
+    "minutes": 75,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "tips": "Dinner starts at 4 pm daily; weekend brunch runs 8 am to 3 pm.",
+    "url": "https://www.courtyardrestaurantalamo.com/menu",
+    "sourceUrl": "https://www.diablomag.com/food-drink/food-news/critics-review-the-courtyard-restaurant-alamo/article_b4dcf2ae-fb2b-4840-b305-1950f4c957d0.html",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "08:00",
+            "15:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "15:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "15:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "15:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "15:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "15:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "15:00"
+          ]
+        ]
+      ],
+      "note": "Daytime hours only. Dinner also starts at 4 pm daily, but the site gives no closing time."
+    },
+    "lat": 37.8496,
+    "lng": -122.03295
+  },
+  {
+    "id": "slanted-door-san-ramon",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "The Slanted Door",
+    "city": "San Ramon",
+    "neighborhood": "City Center Bishop Ranch",
+    "address": "6000 Bollinger Canyon Rd",
+    "geocodeQuery": "6000 Bollinger Canyon Rd, San Ramon, California",
+    "cuisine": "Modern Vietnamese",
+    "cuisineFamily": "vietnamese",
+    "costForTwo": [
+      60,
+      124
+    ],
+    "setting": "either",
+    "vibes": [
+      "romantic",
+      "social"
+    ],
+    "minutes": 90,
+    "closedDays": [
+      1
+    ],
+    "bookingNeeded": false,
+    "tips": "Weekend brunch runs 11:30 am to 3 pm; happy hour is 3 to 5.",
+    "url": "https://www.slanteddoor.com/sanramon",
+    "sourceUrl": "https://www.pleasantonweekly.com/blogs/tri-valley-foodist/2025/08/12/dining-at-city-center-bishop-ranch/",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:30",
+            "20:00"
+          ]
+        ],
+        [],
+        [
+          [
+            "11:30",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "20:30"
+          ]
+        ]
+      ],
+      "note": "Lunch until 3 pm, dinner from 5 pm. The shopping center's directory lists a 7:30 pm Sunday close."
+    },
+    "lat": 37.76294,
+    "lng": -121.95981
+  },
+  {
+    "id": "meyhouse-san-ramon",
+    "kinds": [
+      "new-restaurant",
+      "dinner-out"
+    ],
+    "name": "Meyhouse",
+    "city": "San Ramon",
+    "neighborhood": "City Center Bishop Ranch",
+    "address": "6000 Bollinger Canyon Rd",
+    "geocodeQuery": "6000 Bollinger Canyon Rd, San Ramon, California",
+    "cuisine": "Turkish meyhane: meze, seafood and grilled dishes",
+    "cuisineFamily": "mediterranean",
+    "opened": "2026-04-30",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "romantic",
+      "social"
+    ],
+    "minutes": 100,
+    "bookingNeeded": false,
+    "tips": "Happy hour runs 4 to 6 pm daily, at this location only.",
+    "url": "https://www.meyhouserestaurant.com/sanramon",
+    "sourceUrl": "https://www.diablomag.com/food-drink/food-news/review-turkish-cuisine-shines-at-meyhouse-in-san-ramon/article_4b720ce2-ac69-436b-b913-226b3b7f0418.html",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:45",
+            "14:30"
+          ],
+          [
+            "17:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:45",
+            "14:00"
+          ],
+          [
+            "17:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:45",
+            "14:00"
+          ],
+          [
+            "17:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:45",
+            "14:00"
+          ],
+          [
+            "17:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:45",
+            "14:00"
+          ],
+          [
+            "17:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:45",
+            "14:00"
+          ],
+          [
+            "17:00",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "11:45",
+            "14:30"
+          ],
+          [
+            "17:00",
+            "21:30"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.76294,
+    "lng": -121.95981
+  },
+  {
+    "id": "khaki-san-ramon",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "KHAKI",
+    "city": "San Ramon",
+    "neighborhood": "City Center Bishop Ranch",
+    "address": "6000 Bollinger Canyon Rd, 2nd Floor, Unit 2601",
+    "geocodeQuery": "6000 Bollinger Canyon Rd, San Ramon, California",
+    "cuisine": "Modern Indian, regional dishes with a full bar",
+    "costForTwo": [
+      44,
+      72
+    ],
+    "setting": "inside",
+    "vibes": [
+      "romantic",
+      "adventurous"
+    ],
+    "minutes": 90,
+    "bookingNeeded": false,
+    "tips": "On the second floor; the lamb shank biryani for two is $46.",
+    "url": "https://www.wearekhaki.com/",
+    "sourceUrl": "https://www.diablomag.com/food-drink/2026-best-of-the-east-bay-food-drink/article_df51f783-ac42-4611-99c7-6dd3dc81937a.html",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:30",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "14:30"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "14:30"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "14:30"
+          ],
+          [
+            "17:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "22:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.76294,
+    "lng": -121.95981
+  },
+  {
+    "id": "gio-gelati-san-ramon",
+    "kinds": [
+      "dessert-crawl"
+    ],
+    "name": "GIO Gelati",
+    "city": "San Ramon",
+    "neighborhood": "City Center Bishop Ranch",
+    "address": "6000 Bollinger Canyon Rd, Ste 1510",
+    "geocodeQuery": "6000 Bollinger Canyon Rd, San Ramon, California",
+    "cuisine": "Italian gelato made with Californian ingredients",
+    "cuisineFamily": "bakery-dessert",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "chill",
+      "romantic"
+    ],
+    "minutes": 30,
+    "closedDays": [
+      1,
+      2
+    ],
+    "bookingNeeded": false,
+    "tips": "Closed Monday and Tuesday; the case includes dairy-free and vegan flavors.",
+    "url": "https://www.giogelati.com/s/store-locator",
+    "sourceUrl": "https://citycenterbishopranch.com/directory/gio-gelati/",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "12:00",
+            "21:00"
+          ]
+        ],
+        [],
+        [],
+        [
+          [
+            "12:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "22:00"
+          ]
+        ]
+      ],
+      "note": "From the shop's own store page. The shopping center's directory also lists Tuesday as open."
+    },
+    "lat": 37.76294,
+    "lng": -121.95981
+  },
+  {
+    "id": "ramen-hiroshi-san-ramon",
+    "kinds": [
+      "cheap-eats-crawl"
+    ],
+    "name": "Ramen Hiroshi",
+    "city": "San Ramon",
+    "neighborhood": "City Center Bishop Ranch",
+    "address": "6000 Bollinger Canyon Rd #2501",
+    "geocodeQuery": "6000 Bollinger Canyon Rd, San Ramon, California",
+    "cuisine": "Ramen made from scratch: tonkotsu, shoyu, shio, tantanmen, yuzu",
+    "cuisineFamily": "japanese",
+    "costForTwo": [
+      34,
+      38
+    ],
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "minutes": 60,
+    "bookingNeeded": false,
+    "tips": "Yakitori is served Friday to Sunday evenings only, from 5 pm.",
+    "url": "https://ramenhiroshi.com/",
+    "sourceUrl": "https://www.pleasantonweekly.com/blogs/tri-valley-foodist/2025/08/12/dining-at-city-center-bishop-ranch/",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:30",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "14:30"
+          ],
+          [
+            "17:00",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "14:30"
+          ],
+          [
+            "17:00",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "14:30"
+          ],
+          [
+            "17:00",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "14:30"
+          ],
+          [
+            "17:00",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "14:30"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.76294,
+    "lng": -121.95981
+  },
+  {
+    "id": "pairfield-pizza-and-pints-san-ramon",
+    "kinds": [
+      "cheap-eats-crawl"
+    ],
+    "name": "Pairfield Pizza & Pints",
+    "city": "San Ramon",
+    "neighborhood": "Diablo Plaza",
+    "address": "2408 Twin Creeks Drive",
+    "geocodeQuery": "2408 Twin Creeks Dr, San Ramon, California",
+    "cuisine": "Artisan pizza paired with local craft beer",
+    "cuisineFamily": "pizza-italian",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 75,
+    "closedDays": [
+      2
+    ],
+    "bookingNeeded": false,
+    "tips": "Each pizza is built for a beer style; $7 local drafts 3 to 5 pm.",
+    "url": "https://www.pairfieldpizza.com",
+    "sourceUrl": "https://www.pleasantonweekly.com/blogs/2024/08/18/food-and-beer-pair-up-at-pairfield-pizza-pints/",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.77498,
+    "lng": -121.98001
+  },
+  {
+    "id": "shish-grill-san-ramon",
+    "kinds": [
+      "cheap-eats-crawl"
+    ],
+    "name": "The Shish Grill",
+    "city": "San Ramon",
+    "neighborhood": "Market Place",
+    "address": "1061 Market Place, A1",
+    "geocodeQuery": "1061 Market Pl, San Ramon, California",
+    "cuisine": "Authentic Lebanese",
+    "cuisineFamily": "mediterranean",
+    "costForTwo": [
+      48,
+      56
+    ],
+    "setting": "either",
+    "vibes": [
+      "chill",
+      "cozy"
+    ],
+    "minutes": 60,
+    "closedDays": [
+      0
+    ],
+    "bookingNeeded": false,
+    "tips": "Lamb shanks are Fridays only; mansaf is Mondays and Tuesdays only.",
+    "url": "https://www.theshishgrill.com/",
+    "sourceUrl": "https://new.patch.com/california/sanramon/3-san-ramon-businesses-named-best-east-bay-east-bay-times",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [],
+        [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.76274,
+    "lng": -121.95262
+  }
+]

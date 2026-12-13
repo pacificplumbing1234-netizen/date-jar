@@ -1,1 +1,1132 @@
-[]
+[
+  {
+    "id": "kristi-yamaguchi-holiday-ice-rink-san-ramon",
+    "kind": "seasonal",
+    "name": "Kristi Yamaguchi Holiday Ice Rink",
+    "venue": "City Center Bishop Ranch",
+    "address": "6000 Bollinger Canyon Road",
+    "city": "San Ramon",
+    "neighborhood": "Bishop Ranch",
+    "geocodeQuery": "6000 Bollinger Canyon Road, San Ramon, California",
+    "cost": {
+      "free": false,
+      "minPerPerson": 16,
+      "maxPerPerson": 23,
+      "note": "$23 general admission with skate rental; $16 on select weekday sessions in non-holiday weeks through Dec 17"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "active",
+      "romantic"
+    ],
+    "minutes": 90,
+    "exceptions": [
+      "2026-11-17",
+      "2026-11-26",
+      "2026-12-25"
+    ],
+    "lastConfirmed": "2026-12-13",
+    "confirmPattern": "holiday ice rink city center",
+    "summary": "Holiday ice rink at City Center Bishop Ranch, sold in 90 minute sessions.",
+    "note": "Tickets are sold by session on the rink's ticket page, and advance tickets are highly recommended. Sessions start 1, 3, 5 and 7 PM, plus 11 AM Friday to Sunday and 9 PM Friday and Saturday. Mon to Thu 1 to 8:30 PM, Fri and Sat 11 AM to 10:30 PM, Sun 11 AM to 8:30 PM. From 11 AM daily Dec 21 to Jan 3. Closed Thanksgiving and Christmas. Hours can change.",
+    "url": "https://bishopranch.ticketspice.com/city-center-ice-rink-2026",
+    "sourceUrl": "https://citycenterbishopranch.com/event-all/kristi-yamaguchi-holiday-ice-rink-opening-ceremony/",
+    "status": "active",
+    "usualMonths": [
+      11,
+      12,
+      1
+    ],
+    "usualTiming": "Early November to the first days of January",
+    "nextDates": {
+      "start": "2026-11-06",
+      "end": "2027-01-03"
+    },
+    "dailyStart": "13:00",
+    "dailyEnd": "20:30",
+    "daysOfWeek": null,
+    "lat": 37.76269,
+    "lng": -121.95899
+  },
+  {
+    "id": "deacon-daves-christmas-display-livermore",
+    "kind": "holiday-market-lights",
+    "name": "Deacon Dave's Christmas Display (Casa del Pomba)",
+    "venue": "Casa del Pomba",
+    "address": "352 Hillcrest Ave",
+    "city": "Livermore",
+    "neighborhood": null,
+    "geocodeQuery": "352 Hillcrest Avenue, Livermore, California",
+    "cost": {
+      "free": true,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Page says entry to the display is free"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "romantic",
+      "cozy"
+    ],
+    "minutes": 45,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-13",
+    "confirmPattern": "deacon dave christmas display",
+    "summary": "A Livermore home's big Christmas light display, in its 43rd year, free to enter.",
+    "note": "Friday and Saturday 6 to 10 PM, Sunday to Thursday 6 to 9 PM; Dec 26 to Jan 1 it closes at 9 PM. The page gives no closing date in words: the end here is the last day of that Dec 26 to Jan 1 line. Open subject to weather, no public restrooms, no smoking.",
+    "url": "https://casadelpomba.com/",
+    "sourceUrl": "https://casadelpomba.com/",
+    "status": "active",
+    "usualMonths": [
+      11,
+      12,
+      1
+    ],
+    "usualTiming": "Saturday after Thanksgiving to New Year's Day",
+    "nextDates": {
+      "start": "2026-11-28",
+      "end": "2027-01-01"
+    },
+    "dailyStart": "18:00",
+    "dailyEnd": "21:00",
+    "daysOfWeek": null,
+    "lat": 37.68447,
+    "lng": -121.74801
+  },
+  {
+    "id": "ravenswood-victorian-yuletide-livermore",
+    "kind": "seasonal",
+    "name": "Ravenswood Victorian Yuletide",
+    "venue": "Ravenswood Historic Site",
+    "address": "2647 Arroyo Road",
+    "city": "Livermore",
+    "neighborhood": "Livermore wine country",
+    "geocodeQuery": "2647 Arroyo Road, Livermore, California",
+    "cost": {
+      "free": true,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Page calls it a free community event"
+    },
+    "rsvpRequired": false,
+    "setting": "either",
+    "vibes": [
+      "cozy",
+      "romantic"
+    ],
+    "minutes": 90,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-13",
+    "confirmPattern": "ravenswood victorian yuletide",
+    "summary": "Holiday open house at the Victorian estate with live music, house tours, desserts and a gift shop.",
+    "note": "One afternoon only: Sunday, December 13, 2026, noon to 4 PM. The street address is from the district's Ravenswood page, not the event page.",
+    "url": "https://www.larpd.org/2026-12-13-ravenswood-victorian-yuletide",
+    "sourceUrl": "https://www.larpd.org/ravenswood-historic-site",
+    "status": "active",
+    "usualMonths": [
+      12
+    ],
+    "usualTiming": "A Sunday afternoon in mid December",
+    "nextDates": {
+      "start": "2026-12-13",
+      "end": null
+    },
+    "dailyStart": "12:00",
+    "dailyEnd": "16:00",
+    "daysOfWeek": null,
+    "lat": 37.65279,
+    "lng": -121.77028
+  },
+  {
+    "id": "forest-home-farms-victorian-christmas-tours-san-ramon",
+    "kind": "seasonal",
+    "name": "Victorian Christmas Tours at Forest Home Farms",
+    "venue": "Forest Home Farms Historic Park",
+    "address": "19953 San Ramon Valley Boulevard",
+    "city": "San Ramon",
+    "neighborhood": null,
+    "geocodeQuery": "19953 San Ramon Valley Boulevard, San Ramon, California",
+    "cost": {
+      "free": false,
+      "minPerPerson": 12,
+      "maxPerPerson": 15,
+      "note": "$12 San Ramon residents, $15 non-residents, all ages"
+    },
+    "rsvpRequired": true,
+    "setting": "either",
+    "vibes": [
+      "cozy",
+      "romantic"
+    ],
+    "minutes": 75,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-13",
+    "confirmPattern": "victorian christmas tours",
+    "summary": "Guided holiday tour of the Victorian Glass House with carols, nutcracker nibbles and mulled cider.",
+    "note": "Saturday, December 19, 2026, tours at 10:00, 10:30, 11:00, 11:30 AM and noon; registration required. Marked new this year on the city's page, so a 2027 return is not certain. The address is from the park's own city page.",
+    "url": "https://sanramon.ca.gov/our_city/departments_and_divisions/parks_community_services/forest_home_farms_historic_park/events/",
+    "sourceUrl": "https://sanramon.ca.gov/our_city/departments_and_divisions/parks_community_services/forest_home_farms_historic_park/events/",
+    "status": "active",
+    "usualMonths": [
+      12
+    ],
+    "usualTiming": "A Saturday morning before Christmas",
+    "nextDates": {
+      "start": "2026-12-19",
+      "end": null
+    },
+    "dailyStart": "10:00",
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 37.73489,
+    "lng": -121.95065
+  },
+  {
+    "id": "livermore-downtown-wine-and-chocolate-stroll",
+    "kind": "festival",
+    "name": "Livermore Downtown Wine & Chocolate Stroll",
+    "venue": "Downtown Livermore",
+    "address": null,
+    "city": "Livermore",
+    "neighborhood": "Downtown",
+    "geocodeQuery": "First Street, Livermore, California",
+    "cost": {
+      "free": false,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Ticketed; the page shows no price"
+    },
+    "rsvpRequired": true,
+    "setting": "either",
+    "vibes": [
+      "romantic",
+      "social"
+    ],
+    "minutes": 150,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-13",
+    "confirmPattern": "wine chocolate stroll livermore",
+    "summary": "Valentine's weekend stroll through 18 or more downtown shops pouring Livermore Valley wines with chocolate.",
+    "note": "2nd annual, Saturday, February 13, 2027, 1 to 4 PM. Participating shops and wineries not posted yet; the page gives no check-in point or age limit.",
+    "url": "https://www.livermoredowntown.com/events/wine-and-chocolate-stroll",
+    "sourceUrl": "https://www.livermoredowntown.com/events/ldi-events",
+    "status": "active",
+    "usualMonths": [
+      2
+    ],
+    "usualTiming": "The Saturday before Valentine's Day",
+    "nextDates": {
+      "start": "2027-02-13",
+      "end": null
+    },
+    "dailyStart": "13:00",
+    "dailyEnd": "16:00",
+    "daysOfWeek": null,
+    "lat": 37.67956,
+    "lng": -121.77553
+  },
+  {
+    "id": "taste-tri-valley-restaurant-week",
+    "kind": "festival",
+    "name": "Taste Tri-Valley Restaurant Week",
+    "venue": "Participating restaurants, wineries and breweries in Pleasanton, Livermore, Dublin and Danville",
+    "address": null,
+    "city": "Livermore",
+    "neighborhood": "Tri-Valley wide",
+    "geocodeQuery": "First Street, Livermore, California",
+    "cost": {
+      "free": false,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "The mobile pass is free for diners; you pay for what you order and some signature events are ticketed"
+    },
+    "rsvpRequired": false,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "romantic"
+    ],
+    "minutes": 90,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-13",
+    "confirmPattern": "taste tri-valley restaurant week",
+    "summary": "Ten days of special menus and deals at restaurants, wineries and breweries across the Tri-Valley.",
+    "note": "No single venue: the map point is only a stand-in, and the list of places is announced before the event. February 19 to 28, 2027.",
+    "url": "https://visittrivalley.com/restaurantweek",
+    "sourceUrl": "https://visittrivalley.com/restaurantweek",
+    "status": "active",
+    "usualMonths": [
+      2
+    ],
+    "usualTiming": "Ten days in late February",
+    "nextDates": {
+      "start": "2027-02-19",
+      "end": "2027-02-28"
+    },
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 37.67956,
+    "lng": -121.77553
+  },
+  {
+    "id": "dublin-st-patricks-day-celebration",
+    "kind": "festival",
+    "name": "Dublin St. Patrick's Day Celebration",
+    "venue": "Dublin Civic Center",
+    "address": "100 Civic Plaza",
+    "city": "Dublin",
+    "neighborhood": null,
+    "geocodeQuery": "100 Civic Plaza, Dublin, California",
+    "cost": {
+      "free": null,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "The page does not state admission"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "social",
+      "adventurous"
+    ],
+    "minutes": 180,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-13",
+    "confirmPattern": "dublin st. patrick's day",
+    "summary": "The city of Dublin's two day St. Patrick's weekend festival at the Civic Center.",
+    "note": "43rd annual, Saturday and Sunday, March 13 and 14, 2027. Hours, admission and the parade are not posted yet. The street address is the Civic Center office address on the page.",
+    "url": "https://www.dublin.ca.gov/293/St-Patricks-Day-Celebration",
+    "sourceUrl": "https://www.dublin.ca.gov/293/St-Patricks-Day-Celebration",
+    "status": "active",
+    "usualMonths": [
+      3
+    ],
+    "usualTiming": "The weekend before St. Patrick's Day",
+    "nextDates": {
+      "start": "2027-03-13",
+      "end": "2027-03-14"
+    },
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 37.70412,
+    "lng": -121.91806
+  },
+  {
+    "id": "goodguys-all-american-get-together-pleasanton",
+    "kind": "festival",
+    "name": "Goodguys All American Get-Together",
+    "venue": "Alameda County Fairgrounds",
+    "address": "4501 Pleasanton Ave",
+    "city": "Pleasanton",
+    "neighborhood": null,
+    "geocodeQuery": "Alameda County Fairgrounds, Pleasanton, California",
+    "cost": {
+      "free": false,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Spectator tickets sold online; the page shows no price"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "social",
+      "adventurous"
+    ],
+    "minutes": 180,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-13",
+    "confirmPattern": "goodguys all american get-together",
+    "summary": "Two day Goodguys car show at the Alameda County Fairgrounds in early spring.",
+    "note": "43rd edition, March 20 and 21, 2027. Saturday 8 AM to 5 PM, Sunday 8 AM to 4 PM.",
+    "url": "https://www.good-guys.com/aagt",
+    "sourceUrl": "https://www.good-guys.com/events/2027-events",
+    "status": "active",
+    "usualMonths": [
+      3
+    ],
+    "usualTiming": "A weekend in late March",
+    "nextDates": {
+      "start": "2027-03-20",
+      "end": "2027-03-21"
+    },
+    "dailyStart": "08:00",
+    "dailyEnd": "16:00",
+    "daysOfWeek": null,
+    "lat": 37.66199,
+    "lng": -121.88855
+  },
+  {
+    "id": "livermore-downtown-street-fest",
+    "kind": "street-fair",
+    "name": "Livermore Downtown Street Fest",
+    "venue": "Downtown Livermore",
+    "address": null,
+    "city": "Livermore",
+    "neighborhood": "Downtown",
+    "geocodeQuery": "First Street, Livermore, California",
+    "cost": {
+      "free": null,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "No admission price on the page; drink tokens are $10 each for one glass of beer or wine"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "social",
+      "adventurous"
+    ],
+    "minutes": 180,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-13",
+    "confirmPattern": "livermore downtown street fest",
+    "summary": "Two day downtown street festival with live music stages and local wine and beer.",
+    "note": "May 15 and 16, 2027. Hours on the page (still partly showing 2026 details): Saturday 10 AM to 6 PM, Sunday 10 AM to 5 PM; pouring ends an hour earlier. Pouring areas at Stockmen's Park and Bankhead Plaza.",
+    "url": "https://www.livermoredowntown.com/events/downtown-street-fest",
+    "sourceUrl": "https://www.livermoredowntown.com/events/ldi-events",
+    "status": "active",
+    "usualMonths": [
+      5
+    ],
+    "usualTiming": "A weekend in mid May",
+    "nextDates": {
+      "start": "2027-05-15",
+      "end": "2027-05-16"
+    },
+    "dailyStart": "10:00",
+    "dailyEnd": "17:00",
+    "daysOfWeek": null,
+    "lat": 37.67956,
+    "lng": -121.77553
+  },
+  {
+    "id": "alameda-county-fair-pleasanton",
+    "kind": "festival",
+    "name": "Alameda County Fair",
+    "venue": "Alameda County Fairgrounds",
+    "address": "2005 Valley Avenue (Gate 8 parking)",
+    "city": "Pleasanton",
+    "neighborhood": null,
+    "geocodeQuery": "Alameda County Fairgrounds, Pleasanton, California",
+    "cost": {
+      "free": false,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Ticketed; the page links to tickets and deals but shows no prices yet"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "social",
+      "adventurous"
+    ],
+    "minutes": 240,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-13",
+    "confirmPattern": "alameda county fair",
+    "summary": "The Alameda County Fair at the Pleasanton fairgrounds, three and a half weeks in early summer.",
+    "note": "Sweet Summertime 2027, June 18 to July 11. The page does not list hours or closed days yet: check its calendar before picking a day.",
+    "url": "https://annual.alamedacountyfair.com/",
+    "sourceUrl": "https://annual.alamedacountyfair.com/",
+    "status": "active",
+    "usualMonths": [
+      6,
+      7
+    ],
+    "usualTiming": "Mid June to early July",
+    "nextDates": {
+      "start": "2027-06-18",
+      "end": "2027-07-11"
+    },
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 37.66199,
+    "lng": -121.88855
+  },
+  {
+    "id": "goodguys-west-coast-nationals-pleasanton",
+    "kind": "festival",
+    "name": "Goodguys West Coast Nationals",
+    "venue": "Alameda County Fairgrounds",
+    "address": "4501 Pleasanton Ave",
+    "city": "Pleasanton",
+    "neighborhood": null,
+    "geocodeQuery": "Alameda County Fairgrounds, Pleasanton, California",
+    "cost": {
+      "free": false,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Spectator tickets sold online; the page shows no price"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "social",
+      "adventurous"
+    ],
+    "minutes": 180,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-13",
+    "confirmPattern": "goodguys west coast nationals",
+    "summary": "Three day Goodguys car show at the Alameda County Fairgrounds in late summer.",
+    "note": "40th edition, August 27 to 29, 2027. Friday and Saturday 8 AM to 5 PM, Sunday 8 AM to 3 PM.",
+    "url": "https://www.good-guys.com/wcn",
+    "sourceUrl": "https://www.good-guys.com/events/2027-events",
+    "status": "active",
+    "usualMonths": [
+      8
+    ],
+    "usualTiming": "A late August weekend, Friday to Sunday",
+    "nextDates": {
+      "start": "2027-08-27",
+      "end": "2027-08-29"
+    },
+    "dailyStart": "08:00",
+    "dailyEnd": "15:00",
+    "daysOfWeek": null,
+    "lat": 37.66199,
+    "lng": -121.88855
+  },
+  {
+    "id": "scottish-highland-gathering-and-games-pleasanton",
+    "kind": "festival",
+    "name": "Scottish Highland Gathering & Games",
+    "venue": "Alameda County Fairgrounds",
+    "address": null,
+    "city": "Pleasanton",
+    "neighborhood": null,
+    "geocodeQuery": "Alameda County Fairgrounds, Pleasanton, California",
+    "cost": {
+      "free": false,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Early bird tickets on sale; the page shows no price"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "social",
+      "adventurous"
+    ],
+    "minutes": 240,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-13",
+    "confirmPattern": "scottish highland gathering games",
+    "summary": "The 161st Scottish Highland Gathering and Games, over Labor Day weekend at the fairgrounds.",
+    "note": "161st annual, September 4 and 5, 2027. Hours (8 AM to 6 PM both days) are from the fairgrounds' own listing; the organizer's page gives none.",
+    "url": "https://thescottishgames.com/",
+    "sourceUrl": "https://alamedacountyfair.com/events/161st-scottish-highland-gathering-games/",
+    "status": "active",
+    "usualMonths": [
+      9
+    ],
+    "usualTiming": "Labor Day weekend, Saturday and Sunday",
+    "nextDates": {
+      "start": "2027-09-04",
+      "end": "2027-09-05"
+    },
+    "dailyStart": "08:00",
+    "dailyEnd": "18:00",
+    "daysOfWeek": null,
+    "lat": 37.66199,
+    "lng": -121.88855
+  },
+  {
+    "id": "livermore-bites-and-vines-taste-of-downtown",
+    "kind": "festival",
+    "name": "Bites & Vines: Taste of Downtown",
+    "venue": "Downtown Livermore",
+    "address": null,
+    "city": "Livermore",
+    "neighborhood": "Downtown",
+    "geocodeQuery": "First Street, Livermore, California",
+    "cost": {
+      "free": false,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Ticketed; the page shows no price"
+    },
+    "rsvpRequired": true,
+    "setting": "either",
+    "vibes": [
+      "social",
+      "romantic"
+    ],
+    "minutes": 150,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-13",
+    "confirmPattern": "bites vines taste of downtown",
+    "summary": "Evening tasting stroll through downtown restaurants and shops with local wineries and breweries pouring.",
+    "note": "Livermore Downtown lists September 16, 2027. The event page still shows the first edition (Thursday, September 17, 2026, 4 to 9 PM), so the 2027 hours are not confirmed.",
+    "url": "https://www.livermoredowntown.com/events/bitesandvines",
+    "sourceUrl": "https://www.livermoredowntown.com/events/ldi-events",
+    "status": "active",
+    "usualMonths": [
+      9
+    ],
+    "usualTiming": "A Thursday evening in mid September",
+    "nextDates": {
+      "start": "2027-09-16",
+      "end": null
+    },
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 37.67956,
+    "lng": -121.77553
+  },
+  {
+    "id": "dublin-splatter-festival",
+    "kind": "festival",
+    "name": "Splatter",
+    "venue": "Emerald Glen Park",
+    "address": null,
+    "city": "Dublin",
+    "neighborhood": null,
+    "geocodeQuery": "Emerald Glen Park, Dublin, California",
+    "cost": {
+      "free": null,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "The page does not state admission"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "social",
+      "adventurous"
+    ],
+    "minutes": 180,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-13",
+    "confirmPattern": "splatter dublin",
+    "summary": "Dublin's end of summer festival of art, world crafts, food, wine and an evening concert.",
+    "note": "Page says next year's festival will be held on September 18, 2027. Hours are not posted yet.",
+    "url": "https://www.dublin.ca.gov/1145/Splatter",
+    "sourceUrl": "https://www.dublin.ca.gov/1145/Splatter",
+    "status": "active",
+    "usualMonths": [
+      9
+    ],
+    "usualTiming": "A Saturday in mid September",
+    "nextDates": {
+      "start": "2027-09-18",
+      "end": null
+    },
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 37.71052,
+    "lng": -121.87621
+  },
+  {
+    "id": "taste-livermore-valley-wine-experience",
+    "kind": "festival",
+    "name": "Taste: The Livermore Valley Wine Experience",
+    "venue": "Livermore Valley wine country (opening night at Concannon Vineyard Event Center)",
+    "address": null,
+    "city": "Livermore",
+    "neighborhood": "Livermore wine country",
+    "geocodeQuery": "4590 Tesla Road, Alameda County, California",
+    "cost": {
+      "free": null,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Save the date only; no ticket prices yet"
+    },
+    "rsvpRequired": false,
+    "setting": "either",
+    "vibes": [
+      "romantic",
+      "social"
+    ],
+    "minutes": 180,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-13",
+    "confirmPattern": "taste livermore valley wine experience",
+    "summary": "Four days of food and wine events, opening with a pairing competition of twenty wineries and chefs.",
+    "note": "October 14 to 17, 2027. Thursday's Taste Our Terroir opener is at Concannon Vineyard Event Center; the weekend events and their places are still to come. Each event is separate, so check the page for which day to book.",
+    "url": "https://www.lvwine.org/event/15559/taste-the-livermore-valley-wine-experience",
+    "sourceUrl": "https://www.lvwine.org/events/",
+    "status": "active",
+    "usualMonths": [
+      10
+    ],
+    "usualTiming": "Thursday to Sunday in mid October",
+    "nextDates": {
+      "start": "2027-10-14",
+      "end": "2027-10-17"
+    },
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 37.66709,
+    "lng": -121.73979
+  },
+  {
+    "id": "goodguys-autumn-get-together-pleasanton",
+    "kind": "festival",
+    "name": "Goodguys Autumn Get-Together",
+    "venue": "Alameda County Fairgrounds",
+    "address": "4501 Pleasanton Ave",
+    "city": "Pleasanton",
+    "neighborhood": null,
+    "geocodeQuery": "Alameda County Fairgrounds, Pleasanton, California",
+    "cost": {
+      "free": false,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Spectator tickets sold online; the page shows no price"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "social",
+      "adventurous"
+    ],
+    "minutes": 180,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-13",
+    "confirmPattern": "goodguys autumn get-together",
+    "summary": "Two day Goodguys car show at the Alameda County Fairgrounds in the fall.",
+    "note": "37th edition, November 13 and 14, 2027, 8 AM to 4 PM. The page prints Saturday's close as both 4 PM and 5 PM.",
+    "url": "https://www.good-guys.com/agt",
+    "sourceUrl": "https://www.good-guys.com/events/2027-events",
+    "status": "active",
+    "usualMonths": [
+      11
+    ],
+    "usualTiming": "A weekend in mid November",
+    "nextDates": {
+      "start": "2027-11-13",
+      "end": "2027-11-14"
+    },
+    "dailyStart": "08:00",
+    "dailyEnd": "16:00",
+    "daysOfWeek": null,
+    "lat": 37.66199,
+    "lng": -121.88855
+  },
+  {
+    "id": "livermore-holiday-sights-and-sounds-parade",
+    "kind": "holiday-market-lights",
+    "name": "Holiday Sights & Sounds Parade & Tree Lighting",
+    "venue": "First Street, Downtown Livermore",
+    "address": null,
+    "city": "Livermore",
+    "neighborhood": "Downtown",
+    "geocodeQuery": "First Street, Livermore, California",
+    "cost": {
+      "free": null,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "The page states no cost"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "cozy",
+      "social"
+    ],
+    "minutes": 90,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-13",
+    "confirmPattern": "holiday sights sounds parade",
+    "summary": "Evening holiday parade down First Street, followed straight away by the downtown tree lighting.",
+    "note": "Livermore Downtown lists December 4, 2027. The event page still shows 2026 (Saturday, December 5, parade at 6:00 PM), so the 2027 time is not confirmed.",
+    "url": "https://www.livermoredowntown.com/events/sights-and-sounds-parade",
+    "sourceUrl": "https://www.livermoredowntown.com/events/ldi-events",
+    "status": "active",
+    "usualMonths": [
+      12
+    ],
+    "usualTiming": "The first Saturday evening of December",
+    "nextDates": {
+      "start": "2027-12-04",
+      "end": null
+    },
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 37.67956,
+    "lng": -121.77553
+  },
+  {
+    "id": "mushroom-madness-sycamore-grove-livermore",
+    "kind": "guided-walk",
+    "name": "Mushroom Madness",
+    "venue": "Sycamore Grove Park",
+    "address": "5035 Arroyo Rd",
+    "city": "Livermore",
+    "neighborhood": null,
+    "geocodeQuery": "5035 Arroyo Road, Livermore, California",
+    "cost": {
+      "free": true,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Listed as free"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "adventurous",
+      "active"
+    ],
+    "minutes": 120,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-13",
+    "confirmPattern": "mushroom madness",
+    "summary": "Rangers and the Bay Area Mycological Society lead a rain or shine mushroom hunt through Sycamore Grove Park.",
+    "note": "Sunday, January 17, 2027, 1 to 3 PM, all ages. The page lists the meeting place as SGP-RSPA with a map link to 5035 Arroyo Rd, and has a register link without saying it is required. Photos only: mushrooms may not be taken from the park.",
+    "url": "https://www.larpd.org/2027-01-17-mushroom-madness",
+    "sourceUrl": "https://www.larpd.org/ranger-programs-and-events",
+    "status": "active",
+    "usualMonths": [
+      1
+    ],
+    "usualTiming": "A Sunday afternoon in January",
+    "nextDates": {
+      "start": "2027-01-17",
+      "end": null
+    },
+    "dailyStart": "13:00",
+    "dailyEnd": "15:00",
+    "daysOfWeek": null,
+    "lat": 37.66705,
+    "lng": -121.76815
+  },
+  {
+    "id": "niles-canyon-train-of-lights-sunol",
+    "kind": "holiday-market-lights",
+    "name": "Train of Lights (Niles Canyon Railway)",
+    "venue": "Sunol Station",
+    "address": "6 Kilkare Road",
+    "city": "Sunol",
+    "neighborhood": null,
+    "geocodeQuery": "6 Kilkare Road, Sunol, California",
+    "cost": {
+      "free": false,
+      "minPerPerson": 40,
+      "maxPerPerson": 70,
+      "note": "$40 general seating, $70 first class dome or parlor, ages 3 and up"
+    },
+    "rsvpRequired": true,
+    "setting": "either",
+    "vibes": [
+      "romantic",
+      "cozy"
+    ],
+    "minutes": 120,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-13",
+    "confirmPattern": "train of lights",
+    "summary": "Niles Canyon Railway's holiday Train of Lights, an evening ride between Sunol and Niles.",
+    "note": "Not offered now: the page says all 2026 tickets (November 20 to December 30) are sold out. Evening departure from Sunol is 7:30 PM; a 4:30 PM train leaves from Niles Station in Fremont. Tickets usually sell out well ahead. Set dates when the 2027 season is posted.",
+    "url": "https://www.ncry.org/ride/train-of-lights/",
+    "sourceUrl": "https://www.ncry.org/ride/train-of-lights/",
+    "status": "active",
+    "usualMonths": [
+      11,
+      12
+    ],
+    "usualTiming": "Weekends and select weeknights from late November through December",
+    "nextDates": null,
+    "dailyStart": "19:30",
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 37.5941,
+    "lng": -121.88899
+  },
+  {
+    "id": "livermore-valley-holidays-in-the-vineyards",
+    "kind": "holiday-market-lights",
+    "name": "Holidays in the Vineyards",
+    "venue": "Livermore Valley wineries",
+    "address": null,
+    "city": "Livermore",
+    "neighborhood": "Livermore wine country",
+    "geocodeQuery": "Tesla Road, Alameda County, California",
+    "cost": {
+      "free": true,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Admission is free; tasting fees may apply and vary by winery"
+    },
+    "rsvpRequired": false,
+    "setting": "either",
+    "vibes": [
+      "romantic",
+      "cozy"
+    ],
+    "minutes": 150,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-13",
+    "confirmPattern": "holidays in the vineyards",
+    "summary": "Livermore Valley wineries decorate their tasting rooms for a weekend of holiday wines, crafts and music.",
+    "note": "The 2026 edition was December 5 and 6, noon to 4:30 PM. 2027 is not posted. Many wineries take part, so the map point is only the wine country's main road.",
+    "url": "https://www.lvwine.org/events/2026/12/December.html",
+    "sourceUrl": "https://www.lvwine.org/events/",
+    "status": "active",
+    "usualMonths": [
+      12
+    ],
+    "usualTiming": "The first weekend of December",
+    "nextDates": null,
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 37.6651,
+    "lng": -121.72593
+  },
+  {
+    "id": "pleasanton-hometown-holiday-celebration",
+    "kind": "holiday-market-lights",
+    "name": "Hometown Holiday Celebration",
+    "venue": "Main Street, Downtown Pleasanton",
+    "address": null,
+    "city": "Pleasanton",
+    "neighborhood": "Downtown",
+    "geocodeQuery": "Main Street, Pleasanton, California",
+    "cost": {
+      "free": null,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "The page lists no cost for spectators"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "cozy",
+      "social"
+    ],
+    "minutes": 120,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-13",
+    "confirmPattern": "hometown holiday celebration",
+    "summary": "Pleasanton's holiday parade down Main Street, then the tree lighting in front of the Museum on Main.",
+    "note": "The page gives Saturday, December 5, 2026 (first Saturday of December), parade at 5:00 PM for about an hour, tree lighting after. 2027 is not posted.",
+    "url": "https://www.cityofpleasantonca.gov/your-community/arts-theaters-events/hometown-holiday-celebration/",
+    "sourceUrl": "https://www.cityofpleasantonca.gov/your-community/arts-theaters-events/hometown-holiday-celebration/",
+    "status": "active",
+    "usualMonths": [
+      12
+    ],
+    "usualTiming": "The first Saturday of December",
+    "nextDates": null,
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 37.65912,
+    "lng": -121.87663
+  },
+  {
+    "id": "danville-fourth-of-july-parade",
+    "kind": "festival",
+    "name": "Kiwanis Danville Fourth of July Parade",
+    "venue": "Hartz Avenue, Downtown Danville",
+    "address": null,
+    "city": "Danville",
+    "neighborhood": "Downtown",
+    "geocodeQuery": "Hartz Avenue, Danville, California",
+    "cost": {
+      "free": null,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "The page lists no cost for spectators"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 150,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-13",
+    "confirmPattern": "danville parade july",
+    "summary": "Fourth of July morning parade along Hartz Avenue and San Ramon Valley Boulevard in Danville.",
+    "note": "The page still shows 2026: Saturday, July 4, 9 AM to noon, starting at San Ramon Valley High School and ending at Town and Country Drive. 2027 is not posted.",
+    "url": "https://www.srvkiwanis.org/parade",
+    "sourceUrl": "https://www.srvkiwanis.org/parade",
+    "status": "active",
+    "usualMonths": [
+      7
+    ],
+    "usualTiming": "The morning of July 4",
+    "nextDates": null,
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 37.82376,
+    "lng": -122.00206
+  },
+  {
+    "id": "san-ramon-art-and-wind-festival",
+    "kind": "festival",
+    "name": "Art and Wind Festival",
+    "venue": "Central Park",
+    "address": "12501 Alcosta Boulevard",
+    "city": "San Ramon",
+    "neighborhood": null,
+    "geocodeQuery": "Central Park, 12501 Alcosta Boulevard, San Ramon, California",
+    "cost": {
+      "free": null,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "The page does not state admission"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 180,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-13",
+    "confirmPattern": "art wind festival",
+    "summary": "San Ramon's Art and Wind Festival in Central Park over Memorial Day weekend.",
+    "note": "The page still shows 2026: Sunday and Monday, May 24 and 25, 11 AM to 6 PM both days. 2027 is not posted.",
+    "url": "https://sanramon.ca.gov/our_city/departments_and_divisions/parks_community_services/events/art_and_wind_festival",
+    "sourceUrl": "https://sanramon.ca.gov/our_city/departments_and_divisions/parks_community_services/events/art_and_wind_festival",
+    "status": "active",
+    "usualMonths": [
+      5
+    ],
+    "usualTiming": "Sunday and Monday of Memorial Day weekend",
+    "nextDates": null,
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 37.7664,
+    "lng": -121.95356
+  },
+  {
+    "id": "pleasanton-downtown-wine-stroll",
+    "kind": "festival",
+    "name": "Pleasanton Wine Stroll",
+    "venue": "Downtown Pleasanton",
+    "address": null,
+    "city": "Pleasanton",
+    "neighborhood": "Downtown",
+    "geocodeQuery": "Main Street, Pleasanton, California",
+    "cost": {
+      "free": null,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "The page shows no ticket price"
+    },
+    "rsvpRequired": true,
+    "setting": "either",
+    "vibes": [
+      "romantic",
+      "social"
+    ],
+    "minutes": 150,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-13",
+    "confirmPattern": "wine stroll pleasanton",
+    "summary": "Evening wine stroll through downtown Pleasanton host shops, with Livermore wineries pouring.",
+    "note": "The page is a recap of the last one: Saturday, May 2 (2026), 5 to 8 PM. No 2027 date yet.",
+    "url": "https://www.pleasantondowntown.net/summer-wine-stroll",
+    "sourceUrl": "https://www.pleasantondowntown.net/summer-wine-stroll",
+    "status": "active",
+    "usualMonths": [
+      5
+    ],
+    "usualTiming": "A Saturday evening in early May",
+    "nextDates": null,
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 37.65912,
+    "lng": -121.87663
+  },
+  {
+    "id": "pleasanton-st-patricks-day-brew-crawl",
+    "kind": "festival",
+    "name": "St. Patrick's Day Brew Crawl",
+    "venue": "Downtown Pleasanton",
+    "address": null,
+    "city": "Pleasanton",
+    "neighborhood": "Downtown",
+    "geocodeQuery": "Main Street, Pleasanton, California",
+    "cost": {
+      "free": null,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "The page shows no ticket price"
+    },
+    "rsvpRequired": true,
+    "setting": "either",
+    "vibes": [
+      "social",
+      "adventurous"
+    ],
+    "minutes": 150,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-13",
+    "confirmPattern": "brew crawl pleasanton",
+    "summary": "Evening beer tasting crawl through 15 or more downtown Pleasanton shops with brewery partners.",
+    "note": "The page is a recap of the last one: Saturday, March 14, 2026, 5 to 8 PM. No 2027 date yet.",
+    "url": "https://www.pleasantondowntown.net/saint-patricks-day-brew-crawl",
+    "sourceUrl": "https://www.pleasantondowntown.net/saint-patricks-day-brew-crawl",
+    "status": "active",
+    "usualMonths": [
+      3
+    ],
+    "usualTiming": "A Saturday evening near St. Patrick's Day",
+    "nextDates": null,
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 37.65912,
+    "lng": -121.87663
+  },
+  {
+    "id": "pleasanton-ghost-walk",
+    "kind": "guided-walk",
+    "name": "Museum on Main Ghost Walk",
+    "venue": "Museum on Main",
+    "address": "603 Main Street",
+    "city": "Pleasanton",
+    "neighborhood": "Downtown",
+    "geocodeQuery": "603 Main Street, Pleasanton, California",
+    "cost": {
+      "free": false,
+      "minPerPerson": 20,
+      "maxPerPerson": 25,
+      "note": "$25 general, $20 for kids 12 and younger (2026 prices)"
+    },
+    "rsvpRequired": true,
+    "setting": "outside",
+    "vibes": [
+      "adventurous",
+      "cozy"
+    ],
+    "minutes": 120,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-13",
+    "confirmPattern": "ghost walk pleasanton",
+    "summary": "Two hour guided evening walk past the haunted spots of Pleasanton's Main Street.",
+    "note": "The page still shows 2026: October 9, 10, 16 and 17, tours leaving the museum every 30 minutes from 6 to 8 PM, timed tickets, sells out. 2027 is not posted.",
+    "url": "https://www.museumonmain.org/ghost-walk",
+    "sourceUrl": "https://www.museumonmain.org/ghost-walk",
+    "status": "active",
+    "usualMonths": [
+      10
+    ],
+    "usualTiming": "Two weekends in mid October, Friday and Saturday evenings",
+    "nextDates": null,
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 37.6618,
+    "lng": -121.87564
+  }
+]

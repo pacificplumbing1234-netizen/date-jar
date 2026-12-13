@@ -98,5 +98,107 @@
       "zone": "tv-danville"
     },
     "notes": "The town's own calendar. Mostly meetings, which triage drops, with town events among them."
+  },
+  {
+    "id": "three-steves-winery",
+    "name": "3 Steves Winery",
+    "url": "https://3steveswinery.com/events-food/?ical=1",
+    "homepage": "https://3steveswinery.com/events-food/",
+    "use": "events",
+    "originality": 3,
+    "enabled": true,
+    "format": "ics",
+    "dates": "event",
+    "place": {
+      "venue": "3 Steves Winery",
+      "city": "Livermore",
+      "zone": "tv-livermore-wine-country"
+    },
+    "notes": "The winery's own events calendar: music, dinners, tastings. It also lists weekly deals and holiday hours, which triage drops."
+  },
+  {
+    "id": "darcie-kent-estate",
+    "name": "Darcie Kent Estate Winery",
+    "url": "https://darciekent.wine/events/?ical=1",
+    "homepage": "https://darciekent.wine/events/",
+    "use": "events",
+    "originality": 3,
+    "enabled": true,
+    "format": "ics",
+    "dates": "event",
+    "place": {
+      "venue": "Darcie Kent Estate Winery",
+      "city": "Livermore",
+      "zone": "tv-livermore-wine-country"
+    },
+    "notes": "The winery's own events calendar: music, dinners, tastings. It also lists weekly deals and holiday hours, which triage drops."
+  },
+  {
+    "id": "retzlaff-vineyards",
+    "name": "Retzlaff Vineyards",
+    "url": "https://retzlaffvineyards.com/events/?ical=1",
+    "homepage": "https://retzlaffvineyards.com/events",
+    "use": "events",
+    "originality": 3,
+    "enabled": true,
+    "format": "ics",
+    "dates": "event",
+    "place": {
+      "venue": "Retzlaff Vineyards",
+      "city": "Livermore",
+      "zone": "tv-livermore-wine-country"
+    },
+    "notes": "The winery's own events calendar: music, dinners, tastings. It also lists weekly deals and holiday hours, which triage drops."
+  },
+  {
+    "id": "cuda-ridge-wines",
+    "name": "Cuda Ridge Wines",
+    "url": "https://cudaridgewines.com/events/?ical=1",
+    "homepage": "https://cudaridgewines.com/events",
+    "use": "events",
+    "originality": 3,
+    "enabled": true,
+    "format": "ics",
+    "dates": "event",
+    "place": {
+      "venue": "Cuda Ridge Wines",
+      "city": "Livermore",
+      "zone": "tv-livermore-wine-country"
+    },
+    "notes": "The winery's own events calendar: music, dinners, tastings. It also lists weekly deals and holiday hours, which triage drops."
+  },
+  {
+    "id": "concannon-vineyard",
+    "name": "Concannon Vineyard",
+    "url": "https://concannon.wine/events/?ical=1",
+    "homepage": "https://concannon.wine/events/",
+    "use": "events",
+    "originality": 3,
+    "enabled": true,
+    "format": "ics",
+    "dates": "event",
+    "place": {
+      "venue": "Concannon Vineyard",
+      "city": "Livermore",
+      "zone": "tv-livermore-wine-country"
+    },
+    "notes": "The winery's own events calendar: music, dinners, tastings. It also lists weekly deals and holiday hours, which triage drops."
+  },
+  {
+    "id": "del-valle-winery",
+    "name": "Del Valle Winery",
+    "url": "https://delvallewinery.com/events/?ical=1",
+    "homepage": "https://delvallewinery.com/events",
+    "use": "events",
+    "originality": 3,
+    "enabled": true,
+    "format": "ics",
+    "dates": "event",
+    "place": {
+      "venue": "Del Valle Winery",
+      "city": "Livermore",
+      "zone": "tv-livermore-wine-country"
+    },
+    "notes": "The winery's own events calendar: music, dinners, tastings. It also lists weekly deals and holiday hours, which triage drops."
   }
 ]

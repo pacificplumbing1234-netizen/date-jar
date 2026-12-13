@@ -1,1 +1,829 @@
-[]
+[
+  {
+    "id": "livermore-sunday-farmers-market",
+    "kind": "farmers-market",
+    "name": "Livermore Sunday Farmers Market",
+    "venue": "Downtown Livermore",
+    "address": "206 South J Street",
+    "city": "Livermore",
+    "neighborhood": "Downtown",
+    "geocodeQuery": "206 South J Street, Livermore, California",
+    "cost": {
+      "free": true,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Open street market; the page lists no entry fee"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 75,
+    "exceptions": [
+      "2026-11-29",
+      "2026-12-27",
+      "2027-01-03"
+    ],
+    "lastConfirmed": "2026-12-13",
+    "confirmPattern": "livermore farmers market",
+    "summary": "Sunday morning farmers market in downtown Livermore, year round, rain or shine.",
+    "note": "Page lists holiday closures on Sunday Nov 29 and Dec 27, 2026 and Jan 3, 2027.",
+    "url": "https://www.livermorefarmersmarket.org/visit",
+    "sourceUrl": "https://www.livermorefarmersmarket.org/visit",
+    "status": "active",
+    "pattern": {
+      "type": "weekly",
+      "weekday": 0
+    },
+    "startTime": "09:00",
+    "endTime": "13:00",
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null,
+    "lat": 37.68078,
+    "lng": -121.76827
+  },
+  {
+    "id": "livermore-thursday-farmers-market",
+    "kind": "farmers-market",
+    "name": "Livermore Thursday Farmers Market",
+    "venue": "Carnegie Park",
+    "address": "2155 3rd St",
+    "city": "Livermore",
+    "neighborhood": "Downtown",
+    "geocodeQuery": "Carnegie Park, Livermore, California",
+    "cost": {
+      "free": true,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Open park market; the page lists no entry fee"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 75,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-13",
+    "confirmPattern": "livermore thursday farmers market",
+    "summary": "Seasonal Thursday evening farmers market in Carnegie Park, downtown Livermore.",
+    "note": "The market's page says closed for the season, returning 2027, with no opening day. Livermore Downtown lists Thursdays, May to Sept. 2027. Months off here follow that line; set active once the exact days are posted.",
+    "url": "https://www.livermorefarmersmarket.org/visit",
+    "sourceUrl": "https://www.livermoredowntown.com/events/ldi-events",
+    "status": "paused",
+    "pattern": {
+      "type": "weekly",
+      "weekday": 4
+    },
+    "startTime": "16:00",
+    "endTime": "20:00",
+    "monthsOff": [
+      1,
+      2,
+      3,
+      4,
+      10,
+      11,
+      12
+    ],
+    "seasonStart": null,
+    "seasonEnd": null,
+    "lat": 37.67963,
+    "lng": -121.76856
+  },
+  {
+    "id": "pleasanton-saturday-farmers-market",
+    "kind": "farmers-market",
+    "name": "Pleasanton Farmers' Market",
+    "venue": null,
+    "address": "46 W Angela St",
+    "city": "Pleasanton",
+    "neighborhood": null,
+    "geocodeQuery": "46 West Angela Street, Pleasanton, California",
+    "cost": {
+      "free": true,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Open street market; the page lists no entry fee"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 75,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-13",
+    "confirmPattern": "pleasanton farmers market",
+    "summary": "Saturday morning farmers market on West Angela Street in Pleasanton, year round.",
+    "note": "The page gives no holiday closures; check it in Thanksgiving and Christmas weeks.",
+    "url": "https://www.pcfma.org/pleasanton",
+    "sourceUrl": "https://www.pcfma.org/pleasanton",
+    "status": "active",
+    "pattern": {
+      "type": "weekly",
+      "weekday": 6
+    },
+    "startTime": "09:00",
+    "endTime": "13:00",
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null,
+    "lat": 37.65927,
+    "lng": -121.87575
+  },
+  {
+    "id": "danville-saturday-farmers-market",
+    "kind": "farmers-market",
+    "name": "Danville Farmers' Market",
+    "venue": null,
+    "address": "205 Railroad Ave",
+    "city": "Danville",
+    "neighborhood": null,
+    "geocodeQuery": "205 Railroad Avenue, Danville, California",
+    "cost": {
+      "free": true,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Open street market; the page lists no entry fee"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 75,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-13",
+    "confirmPattern": "danville farmers market",
+    "summary": "Saturday morning farmers market on Railroad Avenue in Danville, year round.",
+    "note": "The page gives no holiday closures; check it in Thanksgiving and Christmas weeks.",
+    "url": "https://www.pcfma.org/danville",
+    "sourceUrl": "https://www.pcfma.org/danville",
+    "status": "active",
+    "pattern": {
+      "type": "weekly",
+      "weekday": 6
+    },
+    "startTime": "09:00",
+    "endTime": "13:00",
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null,
+    "lat": 37.82079,
+    "lng": -122.00049
+  },
+  {
+    "id": "san-ramon-saturday-farmers-market",
+    "kind": "farmers-market",
+    "name": "San Ramon Farmers Market",
+    "venue": "City Center Bishop Ranch",
+    "address": "6000 Bollinger Canyon Rd",
+    "city": "San Ramon",
+    "neighborhood": "Bishop Ranch",
+    "geocodeQuery": "6000 Bollinger Canyon Road, San Ramon, California",
+    "cost": {
+      "free": true,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Open market; the page lists no entry fee"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 75,
+    "exceptions": [
+      "2026-11-28",
+      "2026-12-26",
+      "2027-01-02"
+    ],
+    "lastConfirmed": "2026-12-13",
+    "confirmPattern": "san ramon farmers market",
+    "summary": "Saturday morning farmers market at City Center Bishop Ranch with street food, year round, rain or shine.",
+    "note": "Page lists holiday closures on Saturday Nov 28 and Dec 26, 2026 and Jan 2, 2027.",
+    "url": "https://www.sanramonfarmersmarket.org/visitus",
+    "sourceUrl": "https://www.sanramonfarmersmarket.org/visitus",
+    "status": "active",
+    "pattern": {
+      "type": "weekly",
+      "weekday": 6
+    },
+    "startTime": "09:00",
+    "endTime": "13:00",
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null,
+    "lat": 37.76269,
+    "lng": -121.95899
+  },
+  {
+    "id": "dublin-thursday-farmers-market",
+    "kind": "farmers-market",
+    "name": "Dublin Farmers' Market",
+    "venue": null,
+    "address": "4201 Central Pkwy",
+    "city": "Dublin",
+    "neighborhood": null,
+    "geocodeQuery": "4201 Central Parkway, Dublin, California",
+    "cost": {
+      "free": true,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Open park market; the page lists no entry fee"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 75,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-13",
+    "confirmPattern": "dublin farmers market",
+    "summary": "Thursday evening farmers market on Central Parkway in Dublin, spring through early fall.",
+    "note": "Page gives the 2027 season as April 1 to September 23, Thursdays 4 to 8 PM.",
+    "url": "https://www.pcfma.org/dublin",
+    "sourceUrl": "https://www.pcfma.org/dublin",
+    "status": "active",
+    "pattern": {
+      "type": "weekly",
+      "weekday": 4
+    },
+    "startTime": "16:00",
+    "endTime": "20:00",
+    "monthsOff": [],
+    "seasonStart": "04-01",
+    "seasonEnd": "09-23",
+    "lat": 37.71024,
+    "lng": -121.87543
+  },
+  {
+    "id": "duarte-garage-open-house-livermore",
+    "kind": "free-museum-day",
+    "name": "Duarte Garage and Lincoln Highway Museum Open House",
+    "venue": "Duarte Garage",
+    "address": "North L St and Pine St",
+    "city": "Livermore",
+    "neighborhood": null,
+    "geocodeQuery": "Duarte Garage, Livermore, California",
+    "cost": {
+      "free": true,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Page lists the open house as free"
+    },
+    "rsvpRequired": false,
+    "setting": "inside",
+    "vibes": [
+      "chill",
+      "cozy"
+    ],
+    "minutes": 60,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-13",
+    "confirmPattern": "duarte garage open house",
+    "summary": "Old Lincoln Highway garage opens monthly with vintage fire trucks, a machine shop and a car of the month.",
+    "note": "Third Sunday of the month, no December open house. Next listed: January 17, 2027. Free parking on Pine Street.",
+    "url": "https://www.lhg.org/",
+    "sourceUrl": "https://www.lhg.org/",
+    "status": "active",
+    "pattern": {
+      "type": "nth-weekday",
+      "nth": 3,
+      "weekday": 0
+    },
+    "startTime": "10:00",
+    "endTime": "14:00",
+    "monthsOff": [
+      12
+    ],
+    "seasonStart": null,
+    "seasonEnd": null,
+    "lat": 37.69088,
+    "lng": -121.77564
+  },
+  {
+    "id": "hagemann-ranch-open-house-livermore",
+    "kind": "free-museum-day",
+    "name": "Hagemann Ranch Open House",
+    "venue": "Hagemann Ranch",
+    "address": "455 Olivina Avenue",
+    "city": "Livermore",
+    "neighborhood": null,
+    "geocodeQuery": "455 Olivina Avenue, Livermore, California",
+    "cost": {
+      "free": true,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Page lists the open house as free"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "chill",
+      "cozy"
+    ],
+    "minutes": 75,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-13",
+    "confirmPattern": "hagemann ranch open house",
+    "summary": "Historic Livermore ranch opens on the last Sunday afternoon of the month, with farm animals to visit.",
+    "note": "Last Sunday of the month, no December open house. Next listed: January 31, 2027. The page also says 2027 is to be announced beside the ranch schedule. Unpaved grounds; free street parking.",
+    "url": "https://www.lhg.org/",
+    "sourceUrl": "https://www.lhg.org/",
+    "status": "active",
+    "pattern": {
+      "type": "nth-weekday",
+      "nth": -1,
+      "weekday": 0
+    },
+    "startTime": "13:00",
+    "endTime": "17:00",
+    "monthsOff": [
+      12
+    ],
+    "seasonStart": null,
+    "seasonEnd": null,
+    "lat": 37.6823,
+    "lng": -121.79729
+  },
+  {
+    "id": "ravenswood-docent-tours-second-sunday-livermore",
+    "kind": "guided-walk",
+    "name": "Ravenswood Historic Site Docent Tours (2nd Sunday)",
+    "venue": "Ravenswood Historic Site",
+    "address": "2647 Arroyo Road",
+    "city": "Livermore",
+    "neighborhood": "Livermore wine country",
+    "geocodeQuery": "2647 Arroyo Road, Livermore, California",
+    "cost": {
+      "free": null,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "The page gives no price for the tours"
+    },
+    "rsvpRequired": false,
+    "setting": "either",
+    "vibes": [
+      "romantic",
+      "chill"
+    ],
+    "minutes": 60,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-13",
+    "confirmPattern": "ravenswood docent tours",
+    "summary": "Docent-led tours of the Ravenswood historic house on Arroyo Road, two Sunday afternoons a month.",
+    "note": "Page says open for tours on the 2nd and 4th Sunday of each month, noon to 4 PM. On December 13, 2026 the Victorian Yuletide open house takes this slot.",
+    "url": "https://www.larpd.org/ravenswood-historic-site",
+    "sourceUrl": "https://www.larpd.org/ravenswood-historic-site",
+    "status": "active",
+    "pattern": {
+      "type": "nth-weekday",
+      "nth": 2,
+      "weekday": 0
+    },
+    "startTime": "12:00",
+    "endTime": "16:00",
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null,
+    "lat": 37.65279,
+    "lng": -121.77028
+  },
+  {
+    "id": "ravenswood-docent-tours-fourth-sunday-livermore",
+    "kind": "guided-walk",
+    "name": "Ravenswood Historic Site Docent Tours (4th Sunday)",
+    "venue": "Ravenswood Historic Site",
+    "address": "2647 Arroyo Road",
+    "city": "Livermore",
+    "neighborhood": "Livermore wine country",
+    "geocodeQuery": "2647 Arroyo Road, Livermore, California",
+    "cost": {
+      "free": null,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "The page gives no price for the tours"
+    },
+    "rsvpRequired": false,
+    "setting": "either",
+    "vibes": [
+      "romantic",
+      "chill"
+    ],
+    "minutes": 60,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-13",
+    "confirmPattern": "ravenswood docent tours",
+    "summary": "Docent-led tours of the Ravenswood historic house on Arroyo Road, two Sunday afternoons a month.",
+    "note": "Page says open for tours on the 2nd and 4th Sunday of each month, noon to 4 PM. Its dated tour list ran through November 22, 2026, so confirm December 27 before going.",
+    "url": "https://www.larpd.org/ravenswood-historic-site",
+    "sourceUrl": "https://www.larpd.org/ravenswood-historic-site",
+    "status": "active",
+    "pattern": {
+      "type": "nth-weekday",
+      "nth": 4,
+      "weekday": 0
+    },
+    "startTime": "12:00",
+    "endTime": "16:00",
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null,
+    "lat": 37.65279,
+    "lng": -121.77028
+  },
+  {
+    "id": "livermore-valley-wine-wednesday",
+    "kind": "seasonal",
+    "name": "Livermore Valley Wine Wednesday",
+    "venue": "Winery of the Week (a different Livermore Valley winery each Wednesday)",
+    "address": null,
+    "city": "Livermore",
+    "neighborhood": "Livermore wine country",
+    "geocodeQuery": "Tesla Road, Alameda County, California",
+    "cost": {
+      "free": null,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "The page gives no price"
+    },
+    "rsvpRequired": false,
+    "setting": "either",
+    "vibes": [
+      "romantic",
+      "social"
+    ],
+    "minutes": 75,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-13",
+    "confirmPattern": "wine wednesday",
+    "summary": "One Livermore Valley winery stays open Wednesday evening as the Winery of the Week.",
+    "note": "The winery changes every week and the page does not name them ahead: open the listing to see which one. The map point is only the wine country's main road. Page lists dates November 25 to December 30, 2026.",
+    "url": "https://www.lvwine.org/event/13862/wine-wednesday",
+    "sourceUrl": "https://www.lvwine.org/events/",
+    "status": "active",
+    "pattern": {
+      "type": "weekly",
+      "weekday": 3
+    },
+    "startTime": "17:00",
+    "endTime": "20:00",
+    "monthsOff": [],
+    "seasonStart": "11-25",
+    "seasonEnd": "12-30",
+    "lat": 37.6651,
+    "lng": -121.72593
+  },
+  {
+    "id": "wood-family-vineyards-fun-friday-music-livermore",
+    "kind": "live-music-free",
+    "name": "Fun Friday Music at Wood Family Vineyards",
+    "venue": "Wood Family Vineyards",
+    "address": "2407 Research Drive",
+    "city": "Livermore",
+    "neighborhood": null,
+    "geocodeQuery": "2407 Research Drive, Livermore, California",
+    "cost": {
+      "free": true,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "The winegrowers association listing for Dec 18, 2026 says free, with a card to hold the reservation and a no-show fee; wine is extra"
+    },
+    "rsvpRequired": false,
+    "setting": "either",
+    "vibes": [
+      "social",
+      "romantic"
+    ],
+    "minutes": 90,
+    "exceptions": [
+      "2026-12-25"
+    ],
+    "lastConfirmed": "2026-12-13",
+    "confirmPattern": "fun fridays music wood family",
+    "summary": "Live music at the winery every Friday evening, when it stays open until 8.",
+    "note": "The winery's hours list Fridays noon to 8 PM with Fun Friday Music 5 to 8 PM, reservations recommended. The association calendar lists the winery closed on Christmas Day (Friday, Dec 25, 2026); nothing is posted yet for Friday, January 1, 2027.",
+    "url": "https://woodfamilyvineyards.com/events/",
+    "sourceUrl": "https://www.lvwine.org/events/",
+    "status": "active",
+    "pattern": {
+      "type": "weekly",
+      "weekday": 5
+    },
+    "startTime": "17:00",
+    "endTime": "20:00",
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null,
+    "lat": 37.67517,
+    "lng": -121.7201
+  },
+  {
+    "id": "wood-family-vineyards-wednesday-acoustic-music-livermore",
+    "kind": "live-music-free",
+    "name": "Wednesday Acoustic Music at Wood Family Vineyards",
+    "venue": "Wood Family Vineyards",
+    "address": "2407 Research Drive",
+    "city": "Livermore",
+    "neighborhood": null,
+    "geocodeQuery": "2407 Research Drive, Livermore, California",
+    "cost": {
+      "free": null,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "The page gives no cover charge or price"
+    },
+    "rsvpRequired": false,
+    "setting": "either",
+    "vibes": [
+      "chill",
+      "romantic"
+    ],
+    "minutes": 75,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-13",
+    "confirmPattern": "acoustic music wood family",
+    "summary": "Acoustic music at the winery on Wednesday afternoons into early evening.",
+    "note": "The winery's hours list Wednesdays noon to 7 PM with Acoustic Music 4 to 7 PM, reservations recommended. The association calendar lists Acoustic Wednesday on Dec 16, 23 and 30, 2026.",
+    "url": "https://woodfamilyvineyards.com/events/",
+    "sourceUrl": "https://www.lvwine.org/events/2026/12/December.html",
+    "status": "active",
+    "pattern": {
+      "type": "weekly",
+      "weekday": 3
+    },
+    "startTime": "16:00",
+    "endTime": "19:00",
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null,
+    "lat": 37.67517,
+    "lng": -121.7201
+  },
+  {
+    "id": "tri-valley-stargazers-monthly-meeting-livermore",
+    "kind": "talk-lecture",
+    "name": "Tri-Valley Stargazers Monthly Meeting",
+    "venue": "Unitarian Universalist Church",
+    "address": "1893 North Vasco Road",
+    "city": "Livermore",
+    "neighborhood": null,
+    "geocodeQuery": "1893 North Vasco Road, Livermore, California",
+    "cost": {
+      "free": null,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "The page says meetings are open to the public and names no fee"
+    },
+    "rsvpRequired": false,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "minutes": 120,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-13",
+    "confirmPattern": "tri-valley stargazers meeting",
+    "summary": "The astronomy club's monthly evening with club news and a talk by an invited speaker.",
+    "note": "Third Friday of every month, most start 7:30 PM (doors 7:00). December is a potluck instead of a talk, and one summer meeting is a barbecue. The home page still showed the November 20, 2026 meeting when checked.",
+    "url": "https://www.trivalleystargazers.org/about.shtml",
+    "sourceUrl": "https://www.trivalleystargazers.org/about.shtml",
+    "status": "active",
+    "pattern": {
+      "type": "nth-weekday",
+      "nth": 3,
+      "weekday": 5
+    },
+    "startTime": "19:30",
+    "endTime": null,
+    "monthsOff": [
+      12
+    ],
+    "seasonStart": null,
+    "seasonEnd": null,
+    "lat": 37.72033,
+    "lng": -121.72366
+  },
+  {
+    "id": "pleasanton-concerts-in-the-park",
+    "kind": "live-music-free",
+    "name": "Concert in the Park",
+    "venue": "Lions Wayside Park",
+    "address": null,
+    "city": "Pleasanton",
+    "neighborhood": "Downtown",
+    "geocodeQuery": "Lions Wayside Park, Pleasanton, California",
+    "cost": {
+      "free": null,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "The page does not state a price"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 90,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-13",
+    "confirmPattern": "concert in the park pleasanton",
+    "summary": "Friday evening summer concerts at the bandstand in Lions Wayside Park, downtown Pleasanton.",
+    "note": "The page gives the 2026 season as Friday June 5 to Friday August 28 and is taking band applications for 2027. No 2027 dates and no start time on the page. Season bounds here are 2026's.",
+    "url": "https://www.pleasantondowntown.net/concert-in-the-park",
+    "sourceUrl": "https://www.pleasantondowntown.net/concert-in-the-park",
+    "status": "paused",
+    "pattern": {
+      "type": "weekly",
+      "weekday": 5
+    },
+    "startTime": null,
+    "endTime": null,
+    "monthsOff": [],
+    "seasonStart": "06-05",
+    "seasonEnd": "08-28",
+    "lat": 37.66031,
+    "lng": -121.87365
+  },
+  {
+    "id": "livermore-tuesday-tunes",
+    "kind": "live-music-free",
+    "name": "Tuesday Tunes",
+    "venue": "Bankhead Plaza",
+    "address": "2400 First St",
+    "city": "Livermore",
+    "neighborhood": "Downtown",
+    "geocodeQuery": "Bankhead Theater, 2400 First Street, Livermore, California",
+    "cost": {
+      "free": true,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Organizer's page says bring a chair, it's free"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 90,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-13",
+    "confirmPattern": "tuesday tunes",
+    "summary": "Free weekly summer concerts on the plaza in front of the Bankhead Theater.",
+    "note": "2026 schedule ran weekly from early June to August 25 at 6:45 PM (the page prints the first date as June 3, a Wednesday in 2026). 2027 is not announced. Season bounds here are 2026's. No alcohol in public places.",
+    "url": "https://lcac.org/tuesday-tunes-2026/",
+    "sourceUrl": "https://www.livermoredowntown.com/do/tuesday-tunes-2",
+    "status": "paused",
+    "pattern": {
+      "type": "weekly",
+      "weekday": 2
+    },
+    "startTime": "18:45",
+    "endTime": null,
+    "monthsOff": [],
+    "seasonStart": "06-02",
+    "seasonEnd": "08-25",
+    "lat": 37.68338,
+    "lng": -121.76831
+  },
+  {
+    "id": "san-ramon-summer-concerts",
+    "kind": "live-music-free",
+    "name": "San Ramon Summer Concerts",
+    "venue": "Central Park Amphitheater",
+    "address": "12501 Alcosta Blvd",
+    "city": "San Ramon",
+    "neighborhood": null,
+    "geocodeQuery": "Central Park, 12501 Alcosta Boulevard, San Ramon, California",
+    "cost": {
+      "free": true,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Page says free admission to the concerts"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 120,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-13",
+    "confirmPattern": "san ramon summer concert",
+    "summary": "Free Sunday evening concerts at the Central Park Amphitheater in July.",
+    "note": "2026 ran Sundays July 12 to August 2 at 5:30 PM, plus a July 4 concert. 2027 is not announced. Season bounds here are 2026's.",
+    "url": "https://sanramon.ca.gov/our_city/departments_and_divisions/parks_community_services/events/summer_concerts",
+    "sourceUrl": "https://sanramon.ca.gov/our_city/departments_and_divisions/parks_community_services/events/summer_concerts",
+    "status": "paused",
+    "pattern": {
+      "type": "weekly",
+      "weekday": 0
+    },
+    "startTime": "17:30",
+    "endTime": null,
+    "monthsOff": [],
+    "seasonStart": "07-12",
+    "seasonEnd": "08-02",
+    "lat": 37.7664,
+    "lng": -121.95356
+  },
+  {
+    "id": "danville-music-in-the-park",
+    "kind": "live-music-free",
+    "name": "Music in the Park",
+    "venue": "Danville Town Green",
+    "address": null,
+    "city": "Danville",
+    "neighborhood": "Downtown",
+    "geocodeQuery": "Danville Community Center, Danville, California",
+    "cost": {
+      "free": null,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "The page does not state a price"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 120,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-13",
+    "confirmPattern": "music in the park danville",
+    "summary": "Summer Saturday evening concerts on the Town Green beside the Danville library.",
+    "note": "Not weekly: the page lists select Saturdays (June 13, June 27, July 11, July 25, no year shown; these match 2026), all starting 6 PM. 2027 is not announced. Fix the pattern to the posted dates before setting active.",
+    "url": "https://www.danville.ca.gov/1111/Town-Green-Pavilion",
+    "sourceUrl": "https://www.danville.ca.gov/1111/Town-Green-Pavilion",
+    "status": "paused",
+    "pattern": {
+      "type": "weekly",
+      "weekday": 6
+    },
+    "startTime": "18:00",
+    "endTime": null,
+    "monthsOff": [],
+    "seasonStart": "06-13",
+    "seasonEnd": "07-25",
+    "lat": 37.82058,
+    "lng": -121.99595
+  },
+  {
+    "id": "danville-moonlight-movies",
+    "kind": "outdoor-movie",
+    "name": "Moonlight Movies",
+    "venue": "Danville Town Green",
+    "address": null,
+    "city": "Danville",
+    "neighborhood": "Downtown",
+    "geocodeQuery": "Danville Community Center, Danville, California",
+    "cost": {
+      "free": null,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "The page does not state a price"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "minutes": 180,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-13",
+    "confirmPattern": "moonlight movies danville",
+    "summary": "Outdoor movies on the Town Green on summer Friday nights, with lawn games before dark.",
+    "note": "Not weekly: the page lists select Fridays (June 19, July 3, July 17, July 31, no year shown; these match 2026). Arrive 6:30 PM, movie at 8:00 PM or when light permits. 2027 is not announced. Fix the pattern to the posted dates before setting active.",
+    "url": "https://www.danville.ca.gov/1111/Town-Green-Pavilion",
+    "sourceUrl": "https://www.danville.ca.gov/1111/Town-Green-Pavilion",
+    "status": "paused",
+    "pattern": {
+      "type": "weekly",
+      "weekday": 5
+    },
+    "startTime": "18:30",
+    "endTime": null,
+    "monthsOff": [],
+    "seasonStart": "06-19",
+    "seasonEnd": "07-31",
+    "lat": 37.82058,
+    "lng": -121.99595
+  }
+]

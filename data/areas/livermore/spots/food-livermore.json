@@ -1,0 +1,2124 @@
+[
+  {
+    "id": "range-life-livermore",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Range Life",
+    "city": "Livermore",
+    "neighborhood": "Downtown",
+    "address": "2160 Railroad Ave",
+    "geocodeQuery": "2160 Railroad Ave, Livermore, California",
+    "cuisine": "Elevated California-style cuisine",
+    "cuisineFamily": "american",
+    "costForTwo": [
+      52,
+      96
+    ],
+    "setting": "either",
+    "vibes": [
+      "romantic",
+      "cozy"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "closedDays": [
+      2
+    ],
+    "bookingNeeded": false,
+    "tips": "Reservations are recommended; the patio is uncovered, with a heater at each table.",
+    "url": "https://www.rangelifelivermore.com",
+    "sourceUrl": "https://guide.michelin.com/us/en/california/livermore/restaurant/range-life",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "16:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "21:00"
+          ]
+        ],
+        [],
+        [
+          [
+            "16:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "21:00"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-24",
+          "to": "2026-12-26"
+        },
+        {
+          "from": "2027-01-01",
+          "to": "2027-01-01"
+        }
+      ],
+      "note": "December 23 and December 31 are prix fixe menus only.",
+      "source": "https://www.rangelifelivermore.com/reservations"
+    },
+    "lat": 37.6835,
+    "lng": -121.7701
+  },
+  {
+    "id": "wingen-bakery-livermore",
+    "kinds": [
+      "dinner-out",
+      "brunch",
+      "dessert-crawl"
+    ],
+    "name": "Wingen Bakery",
+    "city": "Livermore",
+    "neighborhood": "Downtown",
+    "address": "50 S Livermore Ave",
+    "geocodeQuery": "50 South Livermore Avenue, Livermore, California",
+    "cuisine": "All day cafe, sourdough bread and naturally leavened pizza",
+    "cuisineFamily": "bakery-dessert",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "minutes": 75,
+    "bookingNeeded": false,
+    "tips": "Dinner is pizza and small plates, Wednesday to Saturday; reserve or walk in.",
+    "url": "https://www.wingenbakery.com",
+    "sourceUrl": "https://www.livermoredowntown.com/explore/eats-drinks-and-treats",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "08:00",
+            "14:30"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "14:30"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "14:30"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "14:30"
+          ],
+          [
+            "16:30",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "14:30"
+          ],
+          [
+            "16:30",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "14:30"
+          ],
+          [
+            "16:30",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "14:30"
+          ],
+          [
+            "16:30",
+            "21:30"
+          ]
+        ]
+      ],
+      "note": "Cafe and coffee shop by day. Dinner is Wednesday to Saturday only."
+    },
+    "lat": 37.68252,
+    "lng": -121.76861
+  },
+  {
+    "id": "uncle-yus-at-the-vineyard-livermore",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Uncle Yu's at the Vineyard",
+    "city": "Livermore",
+    "neighborhood": "Downtown",
+    "address": "39 S Livermore Ave #125",
+    "geocodeQuery": "39 South Livermore Avenue, Livermore, California",
+    "cuisine": "Asian cuisine with a twist",
+    "cuisineFamily": "chinese",
+    "costForTwo": [
+      42,
+      138
+    ],
+    "setting": "either",
+    "vibes": [
+      "romantic",
+      "cozy"
+    ],
+    "minutes": 90,
+    "bookingNeeded": false,
+    "tips": "Ask for the outdoor patio; last seating is half an hour before closing.",
+    "url": "https://www.uncleyusvineyard.com",
+    "sourceUrl": "https://visittrivalley.com/restaurants-dining/uncle-yus-vineyard/",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ]
+      ],
+      "note": "Last seating is 30 minutes before closing."
+    },
+    "lat": 37.68284,
+    "lng": -121.769
+  },
+  {
+    "id": "le-nocturne-livermore",
+    "kinds": [
+      "new-restaurant",
+      "dinner-out"
+    ],
+    "name": "Le Nocturne",
+    "city": "Livermore",
+    "neighborhood": "Downtown",
+    "address": "2470 First St #100",
+    "geocodeQuery": "2470 First Street, Livermore, California",
+    "cuisine": "Elevated French cuisine",
+    "cuisineFamily": "french",
+    "opened": "2026-07",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "romantic",
+      "social"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "closedDays": [
+      1,
+      2,
+      3
+    ],
+    "bookingNeeded": false,
+    "tips": "Next to the Bankhead Theater; late DJ sessions are 21 and over.",
+    "url": "https://lenocturnebar.com/",
+    "sourceUrl": "https://www.diablomag.com/food-drink/diablos-best-new-restaurants-in-the-east-bay-2026/article_8be36ff6-da59-4f1c-bd86-aaadc8535d94.html",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [],
+        [],
+        [],
+        [
+          [
+            "18:00",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "01:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "01:00"
+          ]
+        ]
+      ],
+      "note": "Posted on the site as summer 2026 hours, so check before a winter visit.",
+      "source": "https://lenocturnebar.com/hours%2Fcontact"
+    },
+    "lat": 37.68317,
+    "lng": -121.76749
+  },
+  {
+    "id": "azotea-livermore",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Azotea Cocina & Cocktail Club",
+    "city": "Livermore",
+    "neighborhood": "Downtown",
+    "address": "2470 First Street, 3rd Floor",
+    "geocodeQuery": "2470 First Street, Livermore, California",
+    "cuisine": "Modern California comfort food with Latin flavors",
+    "cuisineFamily": "american",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "social",
+      "romantic"
+    ],
+    "minutes": 90,
+    "bestTime": "sunset",
+    "closedDays": [
+      1
+    ],
+    "bookingNeeded": false,
+    "tips": "Enter through the lobby beside Zachary's and take the elevator to the third floor.",
+    "url": "https://www.azotealivermore.com/",
+    "sourceUrl": "https://www.livermoredowntown.com/explore/eats-drinks-and-treats",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [],
+        [
+          [
+            "16:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "01:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "01:00"
+          ]
+        ]
+      ],
+      "note": "21 and over after 10:30 PM. DJs late on Friday and Saturday.",
+      "source": "https://www.azotealivermore.com/location-hours"
+    },
+    "lat": 37.68317,
+    "lng": -121.76749
+  },
+  {
+    "id": "demitris-taverna-livermore",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Demitri's Taverna",
+    "city": "Livermore",
+    "neighborhood": "Downtown",
+    "address": "2235 First St",
+    "geocodeQuery": "2235 First St, Livermore, California",
+    "cuisine": "Authentic Greek cuisine from family recipes",
+    "cuisineFamily": "mediterranean",
+    "costForTwo": [
+      26,
+      98
+    ],
+    "setting": "either",
+    "vibes": [
+      "social",
+      "cozy"
+    ],
+    "minutes": 90,
+    "closedDays": [
+      1
+    ],
+    "bookingNeeded": false,
+    "tips": "Pitas start at $13; the Taverna lamb chops are the splurge at $49.",
+    "url": "https://demitristavernalivermore.com/",
+    "sourceUrl": "https://www.livermoredowntown.com/explore/eats-drinks-and-treats",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:30",
+            "20:00"
+          ]
+        ],
+        [],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "22:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.68154,
+    "lng": -121.76834
+  },
+  {
+    "id": "strizzis-livermore",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Strizzi's",
+    "city": "Livermore",
+    "neighborhood": "Downtown",
+    "address": "2205 First St",
+    "geocodeQuery": "2205 First St, Livermore, California",
+    "cuisine": "Authentic Italian",
+    "cuisineFamily": "pizza-italian",
+    "costForTwo": [
+      44,
+      84
+    ],
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "romantic"
+    ],
+    "minutes": 90,
+    "bookingNeeded": false,
+    "tips": "The restaurant recommends reserving ahead; pastas start at $22.",
+    "url": "https://www.strizzis.com",
+    "sourceUrl": "https://www.livermoredowntown.com/explore/eats-drinks-and-treats",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:30",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ]
+      ],
+      "note": "Lunch until 3 PM, then the dinner menu."
+    },
+    "lat": 37.68153,
+    "lng": -121.76856
+  },
+  {
+    "id": "l-campo-livermore",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "L Campo",
+    "city": "Livermore",
+    "neighborhood": "Downtown",
+    "address": "2059 First Street",
+    "geocodeQuery": "2059 First Street, Livermore, California",
+    "cuisine": "Spanish farm-to-table tapas and paella",
+    "costForTwo": [
+      44,
+      59
+    ],
+    "setting": "inside",
+    "vibes": [
+      "romantic",
+      "social"
+    ],
+    "minutes": 90,
+    "bookingNeeded": false,
+    "tips": "Paellas are made for two; happy hour runs 3 to 6 PM at the bar.",
+    "url": "https://www.lcampo.com/",
+    "sourceUrl": "https://www.livermorevine.com/blogs/tri-valley-foodist/2026/04/02/a-taste-of-spanish-cuisine-at-l-campo/",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "12:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "22:30"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "22:30"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.68097,
+    "lng": -121.77028
+  },
+  {
+    "id": "posada-livermore",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Posada",
+    "city": "Livermore",
+    "neighborhood": "Murrieta Blvd",
+    "address": "988 Murrieta Blvd",
+    "geocodeQuery": "988 Murrieta Blvd, Livermore, California",
+    "cuisine": "Elevated Southwestern cuisine",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "romantic",
+      "cozy"
+    ],
+    "minutes": 90,
+    "bookingNeeded": false,
+    "tips": "Reserve on Resy; Paella Mondays come with live music at 5 PM.",
+    "url": "https://www.posadarestaurant.com",
+    "sourceUrl": "https://visittrivalley.com/restaurants-dining/posada-restaurant/",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "12:00",
+            "20:00"
+          ]
+        ],
+        [],
+        [],
+        [
+          [
+            "11:30",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "21:30"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-25",
+          "to": "2026-12-25"
+        }
+      ],
+      "until": "2027-01-02",
+      "note": "Monday paella dinners have no posted times. Closed January 3 to 7, 2027, then new hours: dinner daily, lunch Friday to Sunday."
+    },
+    "lat": 37.67625,
+    "lng": -121.78475
+  },
+  {
+    "id": "terra-mia-livermore",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Terra Mia",
+    "city": "Livermore",
+    "neighborhood": "East Avenue",
+    "address": "4040 East Ave",
+    "geocodeQuery": "4040 East Ave, Livermore, California",
+    "cuisine": "Genuine Italian food",
+    "cuisineFamily": "pizza-italian",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "romantic",
+      "cozy"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "There is an outdoor patio; happy hour runs 3 to 6 PM, Tuesday to Sunday.",
+    "url": "https://www.terramialivermore.com",
+    "sourceUrl": "https://visittrivalley.com/restaurants-dining/terra-mia/",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "15:00",
+            "21:00"
+          ]
+        ],
+        [],
+        [
+          [
+            "15:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "15:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "15:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "15:00",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "15:00",
+            "21:30"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-25",
+          "to": "2026-12-25"
+        },
+        {
+          "from": "2027-01-01",
+          "to": "2027-01-01"
+        }
+      ],
+      "note": "The top of the site shows different hours (daily, 2 to 8:30 PM), so call ahead."
+    },
+    "lat": 37.68074,
+    "lng": -121.74759
+  },
+  {
+    "id": "sansar-indian-cuisine-livermore",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Sansar Indian Cuisine",
+    "city": "Livermore",
+    "neighborhood": "Downtown",
+    "address": "2220 First St",
+    "geocodeQuery": "2220 First St, Livermore, California",
+    "cuisine": "Authentic Indian",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "cozy",
+      "social"
+    ],
+    "minutes": 90,
+    "bookingNeeded": false,
+    "tips": "The Livermore room has open-sky outdoor dining; call for hours, the site lists none.",
+    "url": "https://www.sansarindiancuisine.com",
+    "sourceUrl": "https://www.livermoredowntown.com/explore/eats-drinks-and-treats",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "lat": 37.68182,
+    "lng": -121.76898
+  },
+  {
+    "id": "casa-orozco-livermore",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Casa Orozco",
+    "city": "Livermore",
+    "neighborhood": "Downtown",
+    "address": "325 South L St",
+    "geocodeQuery": "325 South L Street, Livermore, California",
+    "cuisine": "Authentic Mexican cuisine",
+    "costForTwo": [
+      26,
+      60
+    ],
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 75,
+    "bookingNeeded": false,
+    "tips": "Tables can be booked online; burritos start near $13, fajitas reach $30.",
+    "url": "https://www.casaorozco.com",
+    "sourceUrl": "https://www.livermoredowntown.com/explore/eats-drinks-and-treats",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:30"
+          ]
+        ]
+      ],
+      "source": "https://casaorozco.com/locations"
+    },
+    "lat": 37.67905,
+    "lng": -121.77085
+  },
+  {
+    "id": "brunos-italian-cuisine-livermore",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Bruno's Italian Cuisine",
+    "city": "Livermore",
+    "neighborhood": "Downtown",
+    "address": "2133 1st St",
+    "geocodeQuery": "2133 First Street, Livermore, California",
+    "cuisine": "Traditional Italian",
+    "cuisineFamily": "pizza-italian",
+    "costForTwo": [
+      48,
+      75
+    ],
+    "setting": "inside",
+    "vibes": [
+      "romantic",
+      "cozy"
+    ],
+    "minutes": 90,
+    "bookingNeeded": false,
+    "tips": "Closed from 2 to 3 PM on weekdays; pasta mains run $24 to $37.50.",
+    "url": "https://www.brunositaliancuisine.com",
+    "sourceUrl": "https://visittrivalley.com/restaurants-dining/brunos-italian-cuisine/",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "14:00"
+          ],
+          [
+            "15:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "14:00"
+          ],
+          [
+            "15:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "14:00"
+          ],
+          [
+            "15:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "14:00"
+          ],
+          [
+            "15:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "14:00"
+          ],
+          [
+            "15:00",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:30"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.68115,
+    "lng": -121.76951
+  },
+  {
+    "id": "cured-fish-bar-livermore",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Cured: Fish Bar",
+    "city": "Livermore",
+    "neighborhood": "Downtown",
+    "address": "136 Maple St",
+    "geocodeQuery": "136 Maple St, Livermore, California",
+    "cuisine": "Raw bar bites, oysters and crudos",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "romantic",
+      "adventurous"
+    ],
+    "minutes": 75,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Book through Resy; Tuesday is happy hour all night, 4 to 8 PM.",
+    "url": "https://www.curedfishbar.com",
+    "sourceUrl": "https://www.livermoredowntown.com/explore/eats-drinks-and-treats",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [],
+        [],
+        [
+          [
+            "16:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "21:00"
+          ]
+        ]
+      ],
+      "note": "Sunday and Monday are not listed on the site."
+    },
+    "lat": 37.68355,
+    "lng": -121.76586
+  },
+  {
+    "id": "the-bourbon-pear-livermore",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "The Bourbon Pear",
+    "city": "Livermore",
+    "neighborhood": "Downtown",
+    "address": "2062 1st Street",
+    "geocodeQuery": "2062 First Street, Livermore, California",
+    "cuisine": "Salads, sandwiches and Southern-style entrees",
+    "cuisineFamily": "american",
+    "costForTwo": [
+      48,
+      76
+    ],
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "social"
+    ],
+    "minutes": 90,
+    "bookingNeeded": false,
+    "tips": "Southern entrees run $24 to $38; Sunday brunch is 10 AM to 1 PM.",
+    "url": "https://www.rodneyworth.com/location/the-bourbon-pear/",
+    "sourceUrl": "https://www.pleasantonweekly.com/blogs/tri-valley-foodist/2025/11/30/the-bourbon-pear-curates-a-fruitful-menu/",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "10:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.68139,
+    "lng": -121.77038
+  },
+  {
+    "id": "el-charro-livermore",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "El Charro",
+    "city": "Livermore",
+    "neighborhood": "Downtown",
+    "address": "186 Maple Street",
+    "geocodeQuery": "186 Maple Street, Livermore, California",
+    "cuisine": "Authentic Mexican cuisine and award-winning enchiladas",
+    "costForTwo": [
+      40,
+      70
+    ],
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 75,
+    "bookingNeeded": false,
+    "tips": "The enchiladas are the house specialty; the restaurant recommends reserving ahead.",
+    "url": "http://www.elcharrolivermore.com",
+    "sourceUrl": "https://www.livermoredowntown.com/explore/eats-drinks-and-treats",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        [],
+        [
+          [
+            "11:30",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ]
+      ],
+      "note": "Monday is not listed on the site."
+    },
+    "lat": 37.68351,
+    "lng": -121.76592
+  },
+  {
+    "id": "maple-street-eatery-livermore",
+    "kinds": [
+      "dinner-out",
+      "brunch"
+    ],
+    "name": "Maple Street Eatery & Drinkery",
+    "city": "Livermore",
+    "neighborhood": "Downtown",
+    "address": "112 Maple Street",
+    "geocodeQuery": "112 Maple Street, Livermore, California",
+    "cuisine": "American eatery with hand crafted cocktails",
+    "cuisineFamily": "american",
+    "costForTwo": [
+      32,
+      90
+    ],
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 90,
+    "bookingNeeded": false,
+    "tips": "Weekend brunch starts at 10 AM; the restaurant recommends reserving ahead.",
+    "url": "https://maplestreeteatery.com/",
+    "sourceUrl": "https://www.livermoredowntown.com/explore/eats-drinks-and-treats",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "10:00",
+            "20:00"
+          ]
+        ],
+        [],
+        [],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "22:00"
+          ]
+        ]
+      ],
+      "note": "The kitchen closes at 9 PM on Friday and Saturday. Monday and Tuesday are not listed."
+    },
+    "lat": 37.68245,
+    "lng": -121.76486
+  },
+  {
+    "id": "roppongi-sushi-livermore",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Roppongi Sushi",
+    "city": "Livermore",
+    "neighborhood": "Downtown",
+    "address": "2206 1st St",
+    "geocodeQuery": "2206 First Street, Livermore, California",
+    "cuisine": "Sushi",
+    "cuisineFamily": "japanese",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "minutes": 75,
+    "closedDays": [
+      1
+    ],
+    "bookingNeeded": false,
+    "tips": "Closed Mondays, and between lunch and dinner Tuesday to Friday.",
+    "url": "https://www.roppongisushilivermore.com",
+    "sourceUrl": "https://www.livermoredowntown.com/explore/eats-drinks-and-treats",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "12:00",
+            "20:30"
+          ]
+        ],
+        [],
+        [
+          [
+            "11:30",
+            "14:00"
+          ],
+          [
+            "16:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "14:00"
+          ],
+          [
+            "16:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "14:00"
+          ],
+          [
+            "16:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "14:00"
+          ],
+          [
+            "16:30",
+            "21:45"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "21:45"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.68181,
+    "lng": -121.76907
+  },
+  {
+    "id": "first-street-alehouse-livermore",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "First Street Alehouse",
+    "city": "Livermore",
+    "neighborhood": "Downtown",
+    "address": "2106 First St",
+    "geocodeQuery": "2106 First St, Livermore, California",
+    "cuisine": "Burgers, salads and pub fare",
+    "cuisineFamily": "american",
+    "costForTwo": [
+      32,
+      48
+    ],
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 75,
+    "bookingNeeded": false,
+    "tips": "A casual pub for burgers; open until 11 PM Thursday to Saturday.",
+    "url": "https://www.firststreetalehouse.com",
+    "sourceUrl": "https://www.livermoredowntown.com/explore/eats-drinks-and-treats",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "23:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.68158,
+    "lng": -121.77007
+  },
+  {
+    "id": "sons-of-liberty-alehouse-livermore",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Sons of Liberty Alehouse",
+    "city": "Livermore",
+    "neighborhood": "Downtown",
+    "address": "2327 1st Street",
+    "geocodeQuery": "2327 First Street, Livermore, California",
+    "cuisine": "Sophisticated comfort fare",
+    "cuisineFamily": "american",
+    "costForTwo": [
+      36,
+      72
+    ],
+    "setting": "either",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 90,
+    "bookingNeeded": false,
+    "tips": "Indoor and patio dining; happy hour is weekdays, 2:30 to 5 PM.",
+    "url": "https://www.sonsoflibertyalehouse.com",
+    "sourceUrl": "https://www.pleasantonweekly.com/blogs/tri-valley-foodist/2025/09/16/honeycomb-cocktail-lounge-and-sons-of-liberty-speak-to-fun-times/",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "lat": 37.68231,
+    "lng": -121.76757
+  },
+  {
+    "id": "elevation-lvk-livermore",
+    "kinds": [
+      "dinner-out",
+      "brunch"
+    ],
+    "name": "Elevation LVK Kitchen & Bar",
+    "city": "Livermore",
+    "neighborhood": "Livermore Airport",
+    "address": "682 Terminal Circle",
+    "geocodeQuery": "682 Terminal Circle, Livermore, California",
+    "cuisine": "Seasonal American kitchen and bar",
+    "cuisineFamily": "american",
+    "costForTwo": [
+      58,
+      104
+    ],
+    "setting": "either",
+    "vibes": [
+      "chill",
+      "romantic"
+    ],
+    "minutes": 90,
+    "bookingNeeded": false,
+    "tips": "At the Livermore Airport terminal; the dinner menu starts at 4 PM.",
+    "url": "https://elevationlvk.com/",
+    "sourceUrl": "https://visittrivalley.com/restaurants-dining/elevation-lvk-kitchen-bar/",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "10:00",
+            "15:00"
+          ]
+        ],
+        [],
+        [],
+        [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "21:00"
+          ]
+        ]
+      ],
+      "note": "Monday and Tuesday are not listed on the site.",
+      "source": "https://elevationlvk.com/contact-us/"
+    },
+    "lat": 37.696,
+    "lng": -121.81982
+  },
+  {
+    "id": "lemongrass-thai-livermore",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Lemongrass Thai Restaurant",
+    "city": "Livermore",
+    "neighborhood": "Downtown",
+    "address": "2216 First Street",
+    "geocodeQuery": "2216 First Street, Livermore, California",
+    "cuisine": "Thai family recipes, wok-fired noodles and curries",
+    "cuisineFamily": "lao-thai",
+    "costForTwo": [
+      38,
+      70
+    ],
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "minutes": 75,
+    "bookingNeeded": false,
+    "tips": "Two generations of family recipes; tables can be booked on the site.",
+    "url": "https://www.lemongrasslivermore.com",
+    "sourceUrl": "https://www.livermoredowntown.com/explore/eats-drinks-and-treats",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "lat": 37.68182,
+    "lng": -121.76898
+  },
+  {
+    "id": "calafia-kitchen-livermore",
+    "kinds": [
+      "brunch"
+    ],
+    "name": "Calafia Kitchen",
+    "city": "Livermore",
+    "neighborhood": "North Vasco Road",
+    "address": "1502 N Vasco Rd",
+    "geocodeQuery": "1502 North Vasco Road, Livermore, California",
+    "cuisine": "Californian fusion with Latin flavors",
+    "cuisineFamily": "american",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "chill",
+      "social"
+    ],
+    "minutes": 75,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "tips": "Breakfast and lunch run 8 AM to 3 PM; happy hour is 1 to 3.",
+    "url": "https://www.eatcalafia.com/",
+    "sourceUrl": "https://visittrivalley.com/restaurants-dining/calafia-kitchen/",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "08:00",
+            "15:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "15:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "15:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "15:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "15:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "15:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "15:00"
+          ]
+        ]
+      ],
+      "note": "One part of the site says Monday to Saturday until 8 PM; the menus all run 8 AM to 3 PM."
+    },
+    "lat": 37.71811,
+    "lng": -121.72466
+  },
+  {
+    "id": "monicas-livermore",
+    "kinds": [
+      "brunch"
+    ],
+    "name": "Monica's Livermore",
+    "city": "Livermore",
+    "neighborhood": "Downtown",
+    "address": "2074 Second Street",
+    "geocodeQuery": "2074 Second Street, Livermore, California",
+    "cuisine": "Handcrafted breakfast and lunch comfort food and baked goods",
+    "cuisineFamily": "american",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "social"
+    ],
+    "minutes": 75,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "tips": "No reservations; everyone in the party must be present to be seated.",
+    "url": "https://www.monicaslivermore.com",
+    "sourceUrl": "https://www.livermoredowntown.com/explore/eats-drinks-and-treats",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "08:00",
+            "15:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "15:00"
+          ]
+        ]
+      ],
+      "source": "https://www.monicaslivermore.com/location/monicas/"
+    },
+    "lat": 37.68067,
+    "lng": -121.77005
+  },
+  {
+    "id": "mornings-on-first-livermore",
+    "kinds": [
+      "brunch"
+    ],
+    "name": "Mornings on First",
+    "city": "Livermore",
+    "neighborhood": "Downtown",
+    "address": "2086 First St",
+    "geocodeQuery": "2086 First St, Livermore, California",
+    "cuisine": "Real-food breakfast and lunch",
+    "cuisineFamily": "american",
+    "costForTwo": [
+      22,
+      40
+    ],
+    "setting": "either",
+    "vibes": [
+      "chill",
+      "cozy"
+    ],
+    "minutes": 60,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "tips": "Opens at 6 AM with outdoor seating; call ahead to save a seat.",
+    "url": "https://morningsonfirst.com",
+    "sourceUrl": "https://www.livermoredowntown.com/explore/eats-drinks-and-treats",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "06:00",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "06:00",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "06:00",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "06:00",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "06:00",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "06:00",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "06:00",
+            "14:00"
+          ]
+        ]
+      ],
+      "note": "The site also says 6 AM to 3 PM in one place."
+    },
+    "lat": 37.68144,
+    "lng": -121.77016
+  },
+  {
+    "id": "primrose-bakery-livermore",
+    "kinds": [
+      "dessert-crawl"
+    ],
+    "name": "Primrose Bakery",
+    "city": "Livermore",
+    "neighborhood": "Downtown",
+    "address": "154 South J Street",
+    "geocodeQuery": "154 South J Street, Livermore, California",
+    "cuisine": "European bakery, cakes and pastries",
+    "cuisineFamily": "bakery-dessert",
+    "costForTwo": [
+      13,
+      18
+    ],
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "minutes": 30,
+    "bookingNeeded": false,
+    "tips": "Open late enough for dessert after dinner: 9:30 PM, or 10 on Friday and Saturday.",
+    "url": "https://www.primrosebakery.com",
+    "sourceUrl": "https://www.livermoredowntown.com/explore/eats-drinks-and-treats",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "08:00",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "22:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.68128,
+    "lng": -121.7684
+  },
+  {
+    "id": "meadowlark-dairy-livermore",
+    "kinds": [
+      "dessert-crawl"
+    ],
+    "name": "Meadowlark Dairy",
+    "city": "Livermore",
+    "neighborhood": "Downtown",
+    "address": "2287 Second Street",
+    "geocodeQuery": "2287 Second Street, Livermore, California",
+    "cuisine": "Soft serve made in-house",
+    "cuisineFamily": "bakery-dessert",
+    "costForTwo": null,
+    "setting": "outside",
+    "vibes": [
+      "chill",
+      "social"
+    ],
+    "minutes": 30,
+    "bookingNeeded": false,
+    "tips": "A walk-up window with outdoor seating, open every day.",
+    "url": "https://www.meadowlarkdairy.com/",
+    "sourceUrl": "https://www.livermoredowntown.com/explore/eats-drinks-and-treats",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "08:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "21:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.6811,
+    "lng": -121.76748
+  },
+  {
+    "id": "kokolo-donburi-livermore",
+    "kinds": [
+      "cheap-eats-crawl"
+    ],
+    "name": "Kokolo Donburi",
+    "city": "Livermore",
+    "neighborhood": "Downtown",
+    "address": "2495 First St",
+    "geocodeQuery": "2495 First St, Livermore, California",
+    "cuisine": "Japanese rice bowls (donburi)",
+    "cuisineFamily": "japanese",
+    "costForTwo": [
+      30,
+      38
+    ],
+    "setting": "inside",
+    "vibes": [
+      "chill",
+      "cozy"
+    ],
+    "minutes": 45,
+    "bookingNeeded": false,
+    "tips": "Rice bowls run $15 to $19, from oyako don to wagyu beef curry.",
+    "url": "https://kokolodonburilivemore.com/",
+    "sourceUrl": "https://www.livermoredowntown.com/explore/eats-drinks-and-treats",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "lat": 37.68336,
+    "lng": -121.76661
+  },
+  {
+    "id": "tequilas-taqueria-livermore-ave",
+    "kinds": [
+      "cheap-eats-crawl",
+      "takeout-park-picnic"
+    ],
+    "name": "Tequila's Taqueria",
+    "city": "Livermore",
+    "neighborhood": "Downtown",
+    "address": "160 S Livermore Ave",
+    "geocodeQuery": "160 South Livermore Avenue, Livermore, California",
+    "cuisine": "Authentic Mexican food",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "chill"
+    ],
+    "minutes": 45,
+    "bookingNeeded": false,
+    "tips": "Take tacos a few blocks to Carnegie Park on Third Street.",
+    "url": "https://tequilastaqueria.net/locations/livermore-avenue/",
+    "sourceUrl": "https://www.livermoredowntown.com/explore/eats-drinks-and-treats",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "09:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "21:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.68189,
+    "lng": -121.76777
+  },
+  {
+    "id": "the-cheese-parlor-livermore",
+    "kinds": [
+      "takeout-park-picnic"
+    ],
+    "name": "The Cheese Parlor",
+    "city": "Livermore",
+    "neighborhood": "Downtown",
+    "address": "158 Maple St",
+    "geocodeQuery": "158 Maple St, Livermore, California",
+    "cuisine": "Cheese shop with sandos and custom boards",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "chill",
+      "cozy"
+    ],
+    "minutes": 45,
+    "closedDays": [
+      1
+    ],
+    "bookingNeeded": false,
+    "tips": "Pick up sandos or a custom board for a picnic at Carnegie Park.",
+    "url": "https://www.thecheeseparlor.com",
+    "sourceUrl": "https://www.livermoredowntown.com/explore/eats-drinks-and-treats",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ],
+        [],
+        [
+          [
+            "11:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "19:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.68038,
+    "lng": -121.76163
+  }
+]

@@ -1,1 +1,1229 @@
-[]
+[
+  {
+    "id": "bankhead-theater-livermore",
+    "kinds": [
+      "theater",
+      "live-music"
+    ],
+    "name": "Bankhead Theater",
+    "city": "Livermore",
+    "neighborhood": "Downtown",
+    "address": "2400 First Street",
+    "geocodeQuery": "2400 First Street, Livermore, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "romantic",
+      "social"
+    ],
+    "minutes": 150,
+    "bestTime": "night",
+    "noFixedHours": true,
+    "bookingNeeded": true,
+    "tips": "Free parking in the Livermore Valley Center garage; box office opens two hours before shows.",
+    "url": "https://livermorearts.org/",
+    "sourceUrl": "https://visittrivalley.com/travel-guides-and-resources/indoor-activities-to-do-in-the-tri-valley/",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "lat": 37.68338,
+    "lng": -121.76831
+  },
+  {
+    "id": "firehouse-arts-center-pleasanton",
+    "kinds": [
+      "theater",
+      "live-music"
+    ],
+    "name": "Firehouse Arts Center",
+    "city": "Pleasanton",
+    "neighborhood": "Downtown",
+    "address": "4444 Railroad Ave",
+    "geocodeQuery": "4444 Railroad Avenue, Pleasanton, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "social"
+    ],
+    "minutes": 150,
+    "bestTime": "night",
+    "noFixedHours": true,
+    "bookingNeeded": true,
+    "tips": "Free Harrington Gallery inside: Wednesday to Friday 10 to 5, Saturday 10 to 3.",
+    "url": "https://www.firehousearts.org/",
+    "sourceUrl": "https://www.firehousearts.org/",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "lat": 37.66092,
+    "lng": -121.87364
+  },
+  {
+    "id": "village-theatre-danville",
+    "kinds": [
+      "theater"
+    ],
+    "name": "Village Theatre",
+    "city": "Danville",
+    "address": "233 Front Street",
+    "geocodeQuery": "233 Front Street, Danville, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "social"
+    ],
+    "minutes": 150,
+    "bestTime": "night",
+    "noFixedHours": true,
+    "bookingNeeded": true,
+    "tips": "Buy from the town box office only; it does not sell through third-party sites.",
+    "url": "https://danville.ca.gov/226",
+    "sourceUrl": "https://danville.ca.gov/226",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "lat": 37.82118,
+    "lng": -121.99751
+  },
+  {
+    "id": "dougherty-valley-performing-arts-center",
+    "kinds": [
+      "theater"
+    ],
+    "name": "Dougherty Valley Performing Arts Center",
+    "city": "San Ramon",
+    "neighborhood": "Dougherty Valley",
+    "address": "10550 Albion Rd",
+    "geocodeQuery": "10550 Albion Road, San Ramon, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social"
+    ],
+    "minutes": 150,
+    "bestTime": "night",
+    "noFixedHours": true,
+    "bookingNeeded": true,
+    "tips": "A 600-seat city theater; shows are on the San Ramon Performing Arts calendar.",
+    "url": "https://sanramon.ca.gov/our_city/departments_and_divisions/parks_community_services/arts_culture/san_ramon_performing_arts/venues/",
+    "sourceUrl": "https://sanramon.ca.gov/our_city/departments_and_divisions/parks_community_services/arts_culture/san_ramon_performing_arts/venues/",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "lat": 37.76942,
+    "lng": -121.90372
+  },
+  {
+    "id": "front-row-theater-san-ramon",
+    "kinds": [
+      "theater"
+    ],
+    "name": "Front Row Theater",
+    "city": "San Ramon",
+    "neighborhood": "Dougherty Station",
+    "address": "17011 Bollinger Canyon Rd",
+    "geocodeQuery": "17011 Bollinger Canyon Road, San Ramon, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "social"
+    ],
+    "minutes": 120,
+    "bestTime": "night",
+    "noFixedHours": true,
+    "bookingNeeded": true,
+    "tips": "A 90-seat room inside the Dougherty Station Community Center; check the city calendar.",
+    "url": "https://sanramon.ca.gov/our_city/departments_and_divisions/parks_community_services/arts_culture/san_ramon_performing_arts/venues/",
+    "sourceUrl": "https://sanramon.ca.gov/our_city/departments_and_divisions/parks_community_services/arts_culture/san_ramon_performing_arts/venues/",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "lat": 37.7534,
+    "lng": -121.91019
+  },
+  {
+    "id": "vine-cinema-alehouse-livermore",
+    "kinds": [
+      "theater"
+    ],
+    "name": "Vine Cinema & Alehouse",
+    "city": "Livermore",
+    "neighborhood": "Downtown",
+    "address": "1722 First Street",
+    "geocodeQuery": "1722 First Street, Livermore, California",
+    "costForTwo": [
+      19,
+      26
+    ],
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "minutes": 150,
+    "bestTime": "night",
+    "noFixedHours": true,
+    "bookingNeeded": false,
+    "tips": "Food, beer and wine come to your couch or table; Classics Nights are $9.50.",
+    "url": "https://www.vinecinema.com/about-us/",
+    "sourceUrl": "https://visittrivalley.com/travel-guides-and-resources/indoor-activities-to-do-in-the-tri-valley/",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "lat": 37.68022,
+    "lng": -121.77476
+  },
+  {
+    "id": "livermore-valley-opera",
+    "kinds": [
+      "theater"
+    ],
+    "name": "Livermore Valley Opera (Bankhead Theater)",
+    "city": "Livermore",
+    "neighborhood": "Downtown",
+    "address": "2400 First Street",
+    "geocodeQuery": "2400 First Street, Livermore, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "romantic"
+    ],
+    "minutes": 180,
+    "noFixedHours": true,
+    "bookingNeeded": true,
+    "tips": "Fully staged operas at the Bankhead Theater; the season is on the company's site.",
+    "url": "https://www.livermorevalleyopera.com/la-fanciulla-del-west/",
+    "sourceUrl": "https://livermorearts.org/",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "lat": 37.68338,
+    "lng": -121.76831
+  },
+  {
+    "id": "almost-famous-wine-lounge-livermore",
+    "kinds": [
+      "live-music"
+    ],
+    "name": "Almost Famous Wine Lounge",
+    "city": "Livermore",
+    "neighborhood": "Vasco Row",
+    "address": "2271 S Vasco Rd, Ste D",
+    "geocodeQuery": "2271 South Vasco Road, Livermore, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "romantic"
+    ],
+    "minutes": 150,
+    "bestTime": "night",
+    "noFixedHours": true,
+    "bookingNeeded": true,
+    "tips": "A stage room for just under 200; shows start at 7:30pm and can sell out.",
+    "url": "https://www.almostfamous.wine/",
+    "sourceUrl": "https://livermorelivemusic.com/",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "lat": 37.67606,
+    "lng": -121.71943
+  },
+  {
+    "id": "blackhawk-museum-danville",
+    "kinds": [
+      "tourists-at-home"
+    ],
+    "name": "Blackhawk Museum",
+    "city": "Danville",
+    "neighborhood": "Blackhawk Plaza",
+    "address": "3700 Blackhawk Plaza Circle",
+    "geocodeQuery": "3700 Blackhawk Plaza Circle, Danville, California",
+    "costForTwo": [
+      40,
+      40
+    ],
+    "setting": "inside",
+    "vibes": [
+      "adventurous",
+      "chill"
+    ],
+    "minutes": 120,
+    "closedDays": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "hours": {
+      "week": [
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [],
+        [],
+        [],
+        [],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ]
+      ]
+    },
+    "bookingNeeded": false,
+    "tips": "Five galleries, from automobiles to the Old West; tickets are sold at the door.",
+    "url": "https://blackhawkmuseum.org/admission/",
+    "sourceUrl": "https://visittrivalley.com/travel-guides-and-resources/indoor-activities-to-do-in-the-tri-valley/",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "lat": 37.80136,
+    "lng": -121.91717
+  },
+  {
+    "id": "museum-on-main-pleasanton",
+    "kinds": [
+      "tourists-at-home"
+    ],
+    "name": "Museum on Main",
+    "city": "Pleasanton",
+    "neighborhood": "Downtown",
+    "address": "603 Main Street",
+    "geocodeQuery": "603 Main Street, Pleasanton, California",
+    "costForTwo": "free",
+    "setting": "inside",
+    "vibes": [
+      "chill"
+    ],
+    "minutes": 60,
+    "closedDays": [
+      0,
+      1
+    ],
+    "hours": {
+      "week": [
+        [],
+        [],
+        [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-24",
+          "to": "2026-12-25"
+        },
+        {
+          "from": "2026-12-31",
+          "to": "2027-01-01"
+        }
+      ],
+      "note": "Closed major holidays."
+    },
+    "bookingNeeded": false,
+    "tips": "Free local history museum on Main Street; donations welcome.",
+    "url": "https://www.museumonmain.org/hours-and-directions/",
+    "sourceUrl": "https://visittrivalley.com/travel-guides-and-resources/indoor-activities-to-do-in-the-tri-valley/",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "lat": 37.6618,
+    "lng": -121.87564
+  },
+  {
+    "id": "niles-canyon-railway-sunol",
+    "kinds": [
+      "steam-train-carousel",
+      "tourists-at-home"
+    ],
+    "name": "Niles Canyon Railway (Sunol Depot)",
+    "city": "Sunol",
+    "address": "6 Kilkare Road",
+    "geocodeQuery": "6 Kilkare Road, Sunol, California",
+    "costForTwo": [
+      50,
+      60
+    ],
+    "setting": "either",
+    "vibes": [
+      "romantic",
+      "adventurous"
+    ],
+    "minutes": 110,
+    "bestTime": "morning",
+    "seasons": [
+      "spring",
+      "summer",
+      "fall"
+    ],
+    "noFixedHours": true,
+    "bookingNeeded": true,
+    "tips": "2026 schedule: second and third weekends, March to October, 10:30am and 1pm from Sunol.",
+    "url": "https://www.ncry.org/ride/2026-train-rides/",
+    "sourceUrl": "https://www.ncry.org/",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "lat": 37.5941,
+    "lng": -121.88899
+  },
+  {
+    "id": "eugene-oneill-tao-house-danville",
+    "kinds": [
+      "tourists-at-home"
+    ],
+    "name": "Eugene O'Neill National Historic Site (Tao House)",
+    "city": "Danville",
+    "address": "205 Railroad Avenue",
+    "geocodeQuery": "205 Railroad Avenue, Danville, California",
+    "costForTwo": "free",
+    "setting": "either",
+    "vibes": [
+      "adventurous",
+      "romantic"
+    ],
+    "minutes": 120,
+    "bestTime": "morning",
+    "closedDays": [
+      1,
+      2
+    ],
+    "noFixedHours": true,
+    "bookingNeeded": true,
+    "tips": "Reserve ahead; the free shuttle leaves 205 Railroad Avenue Wednesday to Sunday, 10am and 2pm.",
+    "url": "https://www.nps.gov/euon/planyourvisit/hours.htm",
+    "sourceUrl": "https://www.nps.gov/euon/planyourvisit/index.htm",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "lat": 37.82079,
+    "lng": -122.00049
+  },
+  {
+    "id": "livermore-history-center-carnegie",
+    "kinds": [
+      "tourists-at-home"
+    ],
+    "name": "Livermore Heritage Guild History Center (Carnegie Building)",
+    "city": "Livermore",
+    "address": "2155 Third Street",
+    "geocodeQuery": "2155 Third Street, Livermore, California",
+    "costForTwo": "free",
+    "setting": "inside",
+    "vibes": [
+      "chill"
+    ],
+    "minutes": 45,
+    "closedDays": [
+      1,
+      2,
+      3
+    ],
+    "hours": {
+      "week": [
+        [],
+        [],
+        [],
+        [],
+        [
+          [
+            "11:30",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "16:00"
+          ]
+        ]
+      ],
+      "note": "Also open the first two Sundays of the month, 10am to 2pm."
+    },
+    "bookingNeeded": false,
+    "tips": "Free local history rooms in the old Carnegie library; no restroom inside.",
+    "url": "https://lhg.org/",
+    "sourceUrl": "https://lhg.org/",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "lat": 37.67966,
+    "lng": -121.76858
+  },
+  {
+    "id": "llnl-discovery-center-livermore",
+    "kinds": [
+      "tourists-at-home"
+    ],
+    "name": "Discovery Center at Lawrence Livermore National Laboratory",
+    "city": "Livermore",
+    "address": "East Gate Drive and Greenville Road",
+    "geocodeQuery": "Greenville Road, Alameda County, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "adventurous"
+    ],
+    "minutes": 60,
+    "closedDays": [
+      0,
+      6
+    ],
+    "hours": {
+      "week": [
+        [],
+        [
+          [
+            "12:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "16:00"
+          ]
+        ],
+        []
+      ],
+      "note": "Last check-in is 3:45pm. Closed major holidays, and hours can change."
+    },
+    "bookingNeeded": false,
+    "tips": "Adults need a REAL ID or passport; step inside the laser target chamber replica.",
+    "url": "https://www.llnl.gov/community/discovery-center",
+    "sourceUrl": "https://visittrivalley.com/what-to-do/the-discovery-center-at-lawrence-livermore-national-laboratory/",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "lat": 37.70056,
+    "lng": -121.69688
+  },
+  {
+    "id": "centennial-light-livermore",
+    "kinds": [
+      "tourists-at-home"
+    ],
+    "name": "Centennial Light (Fire Station 6)",
+    "city": "Livermore",
+    "address": "4550 East Ave",
+    "geocodeQuery": "4550 East Avenue, Livermore, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "adventurous",
+      "chill"
+    ],
+    "minutes": 20,
+    "hours": {
+      "week": [
+        [
+          [
+            "10:00",
+            "11:30"
+          ],
+          [
+            "15:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "11:30"
+          ],
+          [
+            "15:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "11:30"
+          ],
+          [
+            "15:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "11:30"
+          ],
+          [
+            "15:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "11:30"
+          ],
+          [
+            "15:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "11:30"
+          ],
+          [
+            "15:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "11:30"
+          ],
+          [
+            "15:00",
+            "17:00"
+          ]
+        ]
+      ],
+      "note": "A working fire station: visits only when the crew is in. If nobody answers, they are out on a call."
+    },
+    "bookingNeeded": false,
+    "tips": "Ring the bell left of the bay doors; the bulb also shows through the window.",
+    "url": "https://www.centennialbulb.org/visit-hints.htm",
+    "sourceUrl": "https://www.centennialbulb.org/",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "lat": 37.68022,
+    "lng": -121.7395
+  },
+  {
+    "id": "dublin-heritage-park-museums",
+    "kinds": [
+      "tourists-at-home"
+    ],
+    "name": "Dublin Heritage Park and Museums",
+    "city": "Dublin",
+    "address": "6600 Donlon Way",
+    "geocodeQuery": "6600 Donlon Way, Dublin, California",
+    "costForTwo": "free",
+    "setting": "either",
+    "vibes": [
+      "chill"
+    ],
+    "minutes": 60,
+    "hours": {
+      "week": [
+        [],
+        [],
+        [
+          [
+            "16:00",
+            "20:00"
+          ]
+        ],
+        [],
+        [],
+        [],
+        [
+          [
+            "10:00",
+            "14:00"
+          ]
+        ]
+      ],
+      "note": "Museum hours. The city's two pages disagree on Thursday and Sunday, so check first. The grounds are open in daylight."
+    },
+    "bookingNeeded": false,
+    "tips": "An 1856 schoolhouse, an 1859 church and the pioneer cemetery on ten acres.",
+    "url": "https://dublin.ca.gov/269/Dublin-Heritage-Park-and-Museums",
+    "sourceUrl": "https://dublin.ca.gov/Facilities/Facility/Details/Dublin-Heritage-Park-amp-Museums-25",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "lat": 37.6996,
+    "lng": -121.93779
+  },
+  {
+    "id": "forest-home-farms-san-ramon",
+    "kinds": [
+      "tourists-at-home"
+    ],
+    "name": "Forest Home Farms Historic Park",
+    "city": "San Ramon",
+    "address": "19953 San Ramon Valley Blvd",
+    "geocodeQuery": "19953 San Ramon Valley Boulevard, San Ramon, California",
+    "costForTwo": null,
+    "setting": "outside",
+    "vibes": [
+      "chill",
+      "romantic"
+    ],
+    "minutes": 75,
+    "closedDays": [
+      0,
+      1
+    ],
+    "hours": {
+      "week": [
+        [],
+        [],
+        [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ]
+      ],
+      "note": "On San Ramon Historic Foundation event days the gates open at 11am and there is a fee."
+    },
+    "bookingNeeded": false,
+    "tips": "Free Glass House tours Saturdays at noon and 1pm; call to confirm docents.",
+    "url": "https://sanramon.ca.gov/farm",
+    "sourceUrl": "https://sanramon.ca.gov/glasshouse",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "lat": 37.73489,
+    "lng": -121.95065
+  },
+  {
+    "id": "tri-valley-ice-livermore",
+    "kinds": [
+      "roller-skating"
+    ],
+    "name": "Tri Valley Ice",
+    "city": "Livermore",
+    "address": "6611 Preston Ave, Suite D",
+    "geocodeQuery": "6611 Preston Avenue, Livermore, California",
+    "costForTwo": [
+      28,
+      38
+    ],
+    "setting": "inside",
+    "vibes": [
+      "active",
+      "romantic"
+    ],
+    "minutes": 120,
+    "hours": {
+      "week": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [
+          [
+            "16:15",
+            "18:15"
+          ]
+        ]
+      ],
+      "note": "The public skate session only, as posted for fall. Sessions change by season: check the rink's monthly schedule."
+    },
+    "bookingNeeded": false,
+    "tips": "Public skate is $14 a session, skates $5 more; sign the waiver first.",
+    "url": "https://www.trivalleyice.com/page/public-skate-1",
+    "sourceUrl": "https://visittrivalley.com/travel-guides-and-resources/indoor-activities-to-do-in-the-tri-valley/",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "lat": 37.70904,
+    "lng": -121.71417
+  },
+  {
+    "id": "granada-bowl-livermore",
+    "kinds": [
+      "bowling-arcade"
+    ],
+    "name": "Granada Bowl",
+    "city": "Livermore",
+    "geocodeQuery": "Granada Bowl, Livermore, California",
+    "costForTwo": [
+      53,
+      80
+    ],
+    "setting": "inside",
+    "vibes": [
+      "active",
+      "social"
+    ],
+    "minutes": 90,
+    "hours": {
+      "week": [
+        [
+          [
+            "12:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "23:30"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "23:30"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-24",
+          "to": "2026-12-25"
+        }
+      ],
+      "note": "Leagues bowl Monday to Friday at 6:30pm, so open lanes can be scarce then."
+    },
+    "bookingNeeded": false,
+    "tips": "A lane is rented by the hour, shoes included; the lounge has an adult arcade.",
+    "url": "https://www.granadabowl.com/Hours-and-Pricing",
+    "sourceUrl": "https://www.granadabowl.com/",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "lat": 37.68215,
+    "lng": -121.77628
+  },
+  {
+    "id": "earl-anthonys-dublin-bowl",
+    "kinds": [
+      "bowling-arcade"
+    ],
+    "name": "Earl Anthony's Dublin Bowl",
+    "city": "Dublin",
+    "address": "6750 Regional St",
+    "geocodeQuery": "6750 Regional Street, Dublin, California",
+    "costForTwo": [
+      34,
+      46
+    ],
+    "setting": "inside",
+    "vibes": [
+      "active",
+      "social"
+    ],
+    "minutes": 90,
+    "hours": {
+      "week": [
+        [
+          [
+            "09:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "23:30"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "23:30"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "24:00"
+          ]
+        ]
+      ]
+    },
+    "bookingNeeded": false,
+    "tips": "Friday Night Lights from 9pm adds lights, music and videos at $9 a game.",
+    "url": "https://www.earlanthonysdublinbowl.com/",
+    "sourceUrl": "https://www.earlanthonysdublinbowl.com/",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "lat": 37.70082,
+    "lng": -121.93362
+  },
+  {
+    "id": "limitless-escape-games-livermore",
+    "kinds": [
+      "game-cafe"
+    ],
+    "name": "Limitless Escape Games",
+    "city": "Livermore",
+    "address": "51 Wright Brothers Avenue, Suite C",
+    "geocodeQuery": "51 Wright Brothers Avenue, Livermore, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "adventurous",
+      "social"
+    ],
+    "minutes": 90,
+    "hours": {
+      "week": [
+        [
+          [
+            "10:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "14:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "14:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "14:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "14:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "14:30",
+            "22:30"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "22:30"
+          ]
+        ]
+      ],
+      "note": "Games run by booked time slot within these hours."
+    },
+    "bookingNeeded": true,
+    "tips": "Rooms seat up to 10 and may be shared; arrive 15 minutes early.",
+    "url": "https://limitlessescapegames.com/faqs/",
+    "sourceUrl": "https://visittrivalley.com/travel-guides-and-resources/indoor-activities-to-do-in-the-tri-valley/",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "lat": 37.69001,
+    "lng": -121.80522
+  },
+  {
+    "id": "towne-center-books-pleasanton",
+    "kinds": [
+      "bookstore-cafe"
+    ],
+    "name": "Towne Center Books",
+    "city": "Pleasanton",
+    "neighborhood": "Downtown",
+    "address": "555 Main Street",
+    "geocodeQuery": "555 Main Street, Pleasanton, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "minutes": 45,
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "21:00"
+          ]
+        ]
+      ]
+    },
+    "bookingNeeded": false,
+    "tips": "Open until 9pm Friday and Saturday; Inklings Coffee and Tea is at 530 Main.",
+    "url": "https://www.townecenterbooks.com/contact-hours",
+    "sourceUrl": "https://www.townecenterbooks.com/",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "lat": 37.66125,
+    "lng": -121.87572
+  },
+  {
+    "id": "towne-center-books-livermore",
+    "kinds": [
+      "bookstore-cafe"
+    ],
+    "name": "Towne Center Books (Livermore)",
+    "city": "Livermore",
+    "address": "2375 Railroad Ave, Unit 100",
+    "geocodeQuery": "2375 Railroad Avenue, Livermore, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "minutes": 45,
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ]
+      ]
+    },
+    "bookingNeeded": false,
+    "tips": "The Livermore branch of Pleasanton's indie bookshop; open until 8pm Friday and Saturday.",
+    "url": "https://www.townecenterbooks.com/contact-hours",
+    "sourceUrl": "https://www.townecenterbooks.com/",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "lat": 37.68404,
+    "lng": -121.76796
+  },
+  {
+    "id": "rakestraw-books-danville",
+    "kinds": [
+      "bookstore-cafe"
+    ],
+    "name": "Rakestraw Books",
+    "city": "Danville",
+    "address": "3 Railroad Ave",
+    "geocodeQuery": "3 Railroad Avenue, Danville, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "minutes": 45,
+    "bookingNeeded": false,
+    "tips": "Danville's bookshop since 1973, with author evenings in the store; check the events page.",
+    "url": "https://www.rakestrawbooks.com/events",
+    "sourceUrl": "https://www.rakestrawbooks.com/",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "lat": 37.82389,
+    "lng": -122.00389
+  },
+  {
+    "id": "pans-on-fire-pleasanton",
+    "kinds": [
+      "cooking-class"
+    ],
+    "name": "Pans on Fire",
+    "city": "Pleasanton",
+    "address": "3059 Hopyard Rd JK",
+    "geocodeQuery": "3059 Hopyard Road, Pleasanton, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "cozy"
+    ],
+    "minutes": 150,
+    "noFixedHours": true,
+    "bookingNeeded": true,
+    "tips": "Classes range from Spanish tapas and Italian to French macarons; sign up on the calendar.",
+    "url": "https://www.pansonfire.com/cooking-classes",
+    "sourceUrl": "https://visittrivalley.com/travel-guides-and-resources/indoor-activities-to-do-in-the-tri-valley/",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "lat": 37.67747,
+    "lng": -121.89629
+  }
+]

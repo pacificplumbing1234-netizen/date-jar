@@ -1,1 +1,2916 @@
-[]
+[
+  {
+    "id": "brushy-peak-loop",
+    "kinds": [
+      "hike-big"
+    ],
+    "name": "Brushy Peak Loop and West Side Loop (Brushy Peak Regional Preserve)",
+    "city": "Livermore",
+    "address": "Laughlin Ranch Staging Area, 3837 Laughlin Road",
+    "geocodeQuery": "Brushy Peak Regional Preserve, Alameda County, California",
+    "lat": 37.74717,
+    "lng": -121.70891,
+    "costForTwo": "free",
+    "setting": "outside",
+    "vibes": [
+      "active",
+      "adventurous"
+    ],
+    "minutes": 150,
+    "bestTime": "morning",
+    "seasons": [
+      "fall",
+      "winter",
+      "spring"
+    ],
+    "bookingNeeded": false,
+    "tips": "Little shade and no drinking water; dogs stay on leash the whole way.",
+    "trail": {
+      "route": "Brushy Peak Loop Trail and West Side Loop Trail",
+      "miles": 4.6,
+      "climbFt": 948,
+      "shape": "loop"
+    },
+    "view": "Livermore Valley, Mount Diablo and the surrounding rangelands",
+    "url": "https://www.ebparks.org/parks/brushy-peak",
+    "sourceUrl": "https://www.ebparks.org/sites/default/files/TC-2026-Guidebook-web.pdf",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ]
+      ],
+      "until": "2027-01-31",
+      "note": "Gate hours through January. The gate stays open later from February."
+    }
+  },
+  {
+    "id": "del-valle-oak-hills-loop",
+    "kinds": [
+      "hike-short"
+    ],
+    "name": "Oak Hills Loop from the Visitor Center (Del Valle Regional Park)",
+    "city": "Livermore",
+    "address": "Del Valle Visitor Center, 7000 Del Valle Road",
+    "geocodeQuery": "Del Valle Regional Park, Alameda County, California",
+    "lat": 37.58427,
+    "lng": -121.68895,
+    "costForTwo": [
+      5,
+      10
+    ],
+    "setting": "outside",
+    "vibes": [
+      "chill",
+      "active"
+    ],
+    "minutes": 45,
+    "bestTime": "morning",
+    "seasons": [
+      "fall",
+      "winter",
+      "spring"
+    ],
+    "bookingNeeded": false,
+    "tips": "Watch for the resident bald eagles, most often seen January through April.",
+    "trail": {
+      "route": "West Shore Trail, Sailor Camp Trail and Oak Hills Trail",
+      "miles": 1,
+      "climbFt": 164,
+      "shape": "loop"
+    },
+    "url": "https://www.ebparks.org/parks/del-valle",
+    "sourceUrl": "https://www.ebparks.org/sites/default/files/TC-2026-Guidebook-web.pdf",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "07:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "18:00"
+          ]
+        ]
+      ],
+      "until": "2027-02-28",
+      "note": "Gate hours for November to February."
+    }
+  },
+  {
+    "id": "del-valle-east-shore-heron-bay",
+    "kinds": [
+      "hike-big"
+    ],
+    "name": "East Shore and Heron Bay Trails from Arroyo Road (Del Valle Regional Park)",
+    "city": "Livermore",
+    "address": "Arroyo Road Staging Area, end of Arroyo Road",
+    "geocodeQuery": "Arroyo Road Staging Area, Livermore, California",
+    "lat": 37.6197,
+    "lng": -121.75292,
+    "costForTwo": "free",
+    "setting": "outside",
+    "vibes": [
+      "active",
+      "adventurous"
+    ],
+    "minutes": 150,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "tips": "No parking fee at this gate. Benches under a lone tree mark the high point.",
+    "trail": {
+      "route": "East Shore Trail and Heron Bay Trail",
+      "miles": 4.59,
+      "climbFt": 988
+    },
+    "view": "Lake Del Valle, its shoreline and the rolling hills around it",
+    "url": "https://www.ebparks.org/parks/del-valle",
+    "sourceUrl": "https://www.ebparks.org/sites/default/files/TC-2025-Guidebook-web.pdf",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "07:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "18:00"
+          ]
+        ]
+      ],
+      "until": "2027-02-28",
+      "note": "The park's posted gate hours for November to February. Check the sign at the Arroyo Road gate."
+    }
+  },
+  {
+    "id": "lake-del-valle-picnic-grounds",
+    "kinds": [
+      "picnic",
+      "sunset-spot",
+      "shoreline-walk"
+    ],
+    "name": "Lake Del Valle beaches and picnic grounds (Del Valle Regional Park)",
+    "city": "Livermore",
+    "address": "7000 Del Valle Road",
+    "geocodeQuery": "Del Valle Regional Park, Alameda County, California",
+    "costForTwo": [
+      5,
+      10
+    ],
+    "setting": "outside",
+    "vibes": [
+      "chill",
+      "romantic"
+    ],
+    "minutes": 120,
+    "bestTime": "sunset",
+    "bookingNeeded": false,
+    "tips": "Tables and barbecues sit by the parking lots; paved paths follow both shores.",
+    "view": "A five-mile lake in a valley framed by oak-covered hills",
+    "url": "https://www.ebparks.org/parks/del-valle",
+    "sourceUrl": "https://www.ebparks.org/parks/del-valle",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "07:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "18:00"
+          ]
+        ]
+      ],
+      "until": "2027-02-28",
+      "note": "Gate hours for November to February."
+    },
+    "lat": 37.59648,
+    "lng": -121.7062
+  },
+  {
+    "id": "lake-del-valle-marina-boat-rentals",
+    "kinds": [
+      "paddle"
+    ],
+    "name": "Lake Del Valle Marina boat rentals",
+    "city": "Livermore",
+    "address": "East Beach marina, Del Valle Regional Park, 7000 Del Valle Road",
+    "geocodeQuery": "Del Valle Regional Park, Alameda County, California",
+    "costForTwo": [
+      75,
+      175
+    ],
+    "setting": "outside",
+    "vibes": [
+      "adventurous",
+      "chill"
+    ],
+    "minutes": 150,
+    "bestTime": "morning",
+    "closedDays": [
+      1,
+      2
+    ],
+    "bookingNeeded": false,
+    "tips": "No reservations: boats are first come, first served, with a two-hour minimum.",
+    "url": "https://rockymountainrec.com/lake-facilities/listing/del-valle-lake",
+    "sourceUrl": "https://www.ebparks.org/parks/del-valle",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "sunrise",
+            "13:45"
+          ]
+        ],
+        [],
+        [],
+        [
+          [
+            "sunrise",
+            "13:45"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "13:45"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "13:45"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "13:45"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-25",
+          "to": "2026-12-25"
+        }
+      ],
+      "until": "2027-02-28",
+      "note": "Winter: last boats go out at 1:45pm and are due back by 4pm. The marina's 2026 notice says no rentals Monday and Tuesday."
+    },
+    "lat": 37.59648,
+    "lng": -121.7062
+  },
+  {
+    "id": "lake-del-valle-kayak-rentals",
+    "kinds": [
+      "paddle"
+    ],
+    "name": "Outback Adventures kayak rentals at Lake Del Valle",
+    "city": "Livermore",
+    "address": "East Beach, Del Valle Regional Park, 7000 Del Valle Road",
+    "geocodeQuery": "Del Valle Regional Park, Alameda County, California",
+    "costForTwo": [
+      40,
+      50
+    ],
+    "setting": "outside",
+    "vibes": [
+      "active",
+      "adventurous"
+    ],
+    "minutes": 90,
+    "seasons": [
+      "summer"
+    ],
+    "bookingNeeded": false,
+    "tips": "Open weekends from late May through September; first come, first served.",
+    "url": "https://www.outbackadventures.com/rentals/kayaking/del_valle/",
+    "sourceUrl": "https://www.ebparks.org/parks/del-valle",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "lat": 37.59648,
+    "lng": -121.7062
+  },
+  {
+    "id": "las-trampas-ridge-chamise-loop",
+    "kinds": [
+      "hike-short"
+    ],
+    "name": "Bollinger Creek, Las Trampas Ridge and Chamise Loop (Las Trampas Wilderness Regional Preserve)",
+    "city": "San Ramon",
+    "address": "Bollinger Staging Area, 18012 Bollinger Canyon Road",
+    "geocodeQuery": "Las Trampas Regional Wilderness, Contra Costa County, California",
+    "lat": 37.81595,
+    "lng": -122.04966,
+    "costForTwo": "free",
+    "setting": "outside",
+    "vibes": [
+      "active",
+      "adventurous"
+    ],
+    "minutes": 110,
+    "bestTime": "morning",
+    "seasons": [
+      "fall",
+      "winter",
+      "spring"
+    ],
+    "bookingNeeded": false,
+    "tips": "Poison oak lines the ridge. Mostly exposed, with no water or restrooms on the trail.",
+    "trail": {
+      "route": "Bollinger Creek Loop Trail, Las Trampas Ridge Trail and Chamise Trail",
+      "miles": 3.2,
+      "climbFt": 755,
+      "shape": "loop"
+    },
+    "view": "San Ramon and Amador valleys, Mount Diablo and the Carquinez Strait",
+    "url": "https://www.ebparks.org/parks/las-trampas",
+    "sourceUrl": "https://www.ebparks.org/sites/default/files/TC-2026-Guidebook-web.pdf",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "08:00",
+            "17:30"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "17:30"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "17:30"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "17:30"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "17:30"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "17:30"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "17:30"
+          ]
+        ]
+      ],
+      "until": "2027-02-13",
+      "note": "Winter gate hours."
+    }
+  },
+  {
+    "id": "las-trampas-rocky-ridge-view-trail",
+    "kinds": [
+      "hike-short"
+    ],
+    "name": "Rocky Ridge View Trail (Las Trampas Wilderness Regional Preserve)",
+    "city": "San Ramon",
+    "address": "Bollinger Staging Area, 18012 Bollinger Canyon Road",
+    "geocodeQuery": "Las Trampas Regional Wilderness, Contra Costa County, California",
+    "lat": 37.81595,
+    "lng": -122.04966,
+    "costForTwo": "free",
+    "setting": "outside",
+    "vibes": [
+      "active",
+      "adventurous"
+    ],
+    "minutes": 120,
+    "bookingNeeded": false,
+    "tips": "A paved road climbs from the main lot to near the 2,024-foot summit.",
+    "trail": {
+      "route": "Rocky Ridge View Trail"
+    },
+    "view": "Wind-sculpted rock outcrops and commanding views from the ridge",
+    "url": "https://www.ebparks.org/parks/las-trampas",
+    "sourceUrl": "https://www.ebparks.org/parks/las-trampas",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "08:00",
+            "17:30"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "17:30"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "17:30"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "17:30"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "17:30"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "17:30"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "17:30"
+          ]
+        ]
+      ],
+      "until": "2027-02-13",
+      "note": "Winter gate hours."
+    }
+  },
+  {
+    "id": "vargas-plateau-viewpoint",
+    "kinds": [
+      "hike-short"
+    ],
+    "name": "Golden Eagle and Upper Ranch Trails to the Viewpoint (Vargas Plateau Regional Park)",
+    "city": "Fremont",
+    "address": "Vargas Plateau Staging Area, 2536 Morrison Canyon Road",
+    "geocodeQuery": "Vargas Plateau Regional Park, Alameda County, California",
+    "lat": 37.57496,
+    "lng": -121.93268,
+    "costForTwo": "free",
+    "setting": "outside",
+    "vibes": [
+      "active",
+      "chill"
+    ],
+    "minutes": 115,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "tips": "Drive in from the Vargas Road exit of I-680; the lot is small. Full sun.",
+    "trail": {
+      "route": "Golden Eagle Trail and Upper Ranch Trail to the Viewpoint",
+      "miles": 3.9,
+      "climbFt": 541
+    },
+    "view": "Niles Canyon, the cities below and San Francisco Bay beyond",
+    "url": "https://www.ebparks.org/parks/vargas-plateau",
+    "sourceUrl": "https://www.ebparks.org/sites/default/files/TC-2026-Guidebook-web.pdf",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ]
+      ],
+      "until": "2027-03-07",
+      "note": "Winter gate hours."
+    }
+  },
+  {
+    "id": "ohlone-wilderness-sunol-to-mission-peak",
+    "kinds": [
+      "hike-big"
+    ],
+    "name": "Ohlone Wilderness Trail from Sunol to Mission Peak",
+    "city": "Sunol",
+    "address": "Sunol Visitor Center, 1895 Geary Road",
+    "geocodeQuery": "Sunol Regional Wilderness, Alameda County, California",
+    "lat": 37.51542,
+    "lng": -121.83286,
+    "costForTwo": [
+      0,
+      5
+    ],
+    "setting": "outside",
+    "vibes": [
+      "adventurous",
+      "active"
+    ],
+    "minutes": 360,
+    "bestTime": "morning",
+    "seasons": [
+      "fall",
+      "winter",
+      "spring"
+    ],
+    "bookingNeeded": false,
+    "tips": "No trail permit needed since January 2026. Steep, little shade, no water.",
+    "trail": {
+      "route": "Ohlone Wilderness Trail, Laurel Loop Trail, Eagle Trail and Peak Trail",
+      "miles": 10.6,
+      "climbFt": 2287,
+      "shape": "out-and-back"
+    },
+    "view": "From the summit: south San Francisco Bay, San Jose and Mount Diablo",
+    "url": "https://www.ebparks.org/parks/ohlone",
+    "sourceUrl": "https://www.ebparks.org/sites/default/files/TC-2026-Guidebook-web.pdf",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ]
+      ],
+      "until": "2027-01-31",
+      "note": "Winter hours. Start early: the gate is locked at night."
+    }
+  },
+  {
+    "id": "pleasanton-ridge-castleridge-loop",
+    "kinds": [
+      "hike-big"
+    ],
+    "name": "Courdet, Ridgeline, Bay Leaf and Shady Creek Loop from Castleridge (Pleasanton Ridge Regional Park)",
+    "city": "Pleasanton",
+    "address": "Castleridge Trailhead (on-street parking)",
+    "geocodeQuery": "Castleridge Trailhead, Pleasanton, California",
+    "lat": 37.66008,
+    "lng": -121.91162,
+    "costForTwo": "free",
+    "setting": "outside",
+    "vibes": [
+      "active",
+      "adventurous"
+    ],
+    "minutes": 210,
+    "bestTime": "morning",
+    "seasons": [
+      "fall",
+      "winter",
+      "spring"
+    ],
+    "bookingNeeded": false,
+    "tips": "Climbs nearly 1,000 feet in the first two miles; park on the street.",
+    "trail": {
+      "route": "Courdet Trail, Ridgeline Trail, Schuhart Trail, Bay Leaf Trail and Shady Creek Trail",
+      "miles": 6.5,
+      "climbFt": 1424,
+      "shape": "loop"
+    },
+    "view": "East over Pleasanton and the distant hills from the ridgeline",
+    "url": "https://www.ebparks.org/parks/pleasanton-ridge",
+    "sourceUrl": "https://www.ebparks.org/sites/default/files/TC-2026-Guidebook-web.pdf",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ]
+      ],
+      "until": "2027-02-28",
+      "note": "Gate hours for November to February."
+    }
+  },
+  {
+    "id": "pleasanton-ridge-sunol-peak",
+    "kinds": [
+      "hike-big"
+    ],
+    "name": "Sunol Peak and Niles Canyon Overlook from Tyler Ranch (Pleasanton Ridge Regional Park)",
+    "city": "Sunol",
+    "address": "Tyler Ranch Staging Area, 12565 Foothill Road",
+    "geocodeQuery": "Tyler Ranch Staging Area, Sunol, California",
+    "lat": 37.59486,
+    "lng": -121.89557,
+    "costForTwo": "free",
+    "setting": "outside",
+    "vibes": [
+      "adventurous",
+      "active"
+    ],
+    "minutes": 270,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "tips": "Uphill all the way to the park's 2,191-foot high point; the ridge is exposed.",
+    "trail": {
+      "route": "Tyler Ranch Trail, Sunol Ridge Trail, Woodside Spring Trail and Niles Canyon Overlook Trail",
+      "miles": 7.8,
+      "climbFt": 2016,
+      "shape": "out-and-back"
+    },
+    "view": "Mount Diablo, Mission Peak, San Antonio Reservoir and Niles Canyon",
+    "url": "https://www.ebparks.org/parks/pleasanton-ridge",
+    "sourceUrl": "https://www.ebparks.org/sites/default/files/TC-2024-Guidebook.pdf",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ]
+      ],
+      "until": "2027-02-28",
+      "note": "Gate hours for November to February."
+    }
+  },
+  {
+    "id": "shadow-cliffs-arroyo-loop",
+    "kinds": [
+      "hike-short",
+      "shoreline-walk"
+    ],
+    "name": "Arroyo Trails Loop from the Interpretive Pavilion (Shadow Cliffs Regional Recreation Area)",
+    "city": "Pleasanton",
+    "address": "2500 Stanley Boulevard",
+    "geocodeQuery": "Shadow Cliffs Regional Recreation Area, Pleasanton, California",
+    "lat": 37.66945,
+    "lng": -121.84161,
+    "costForTwo": [
+      5,
+      5
+    ],
+    "setting": "outside",
+    "vibes": [
+      "chill"
+    ],
+    "minutes": 60,
+    "bookingNeeded": false,
+    "tips": "The paved Lake Trail is closed by terrain damage; this loop circles the back ponds.",
+    "trail": {
+      "route": "South Arroyo Trail, North Arroyo Trail and Levee Trail",
+      "miles": 1.92,
+      "climbFt": 98,
+      "shape": "loop"
+    },
+    "url": "https://www.ebparks.org/parks/shadow-cliffs",
+    "sourceUrl": "https://www.ebparks.org/sites/default/files/TC-2025-Guidebook-web.pdf",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "07:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "17:00"
+          ]
+        ]
+      ],
+      "until": "2027-02-28",
+      "note": "Winter hours, November to February."
+    }
+  },
+  {
+    "id": "shadow-cliffs-boat-rentals",
+    "kinds": [
+      "paddle"
+    ],
+    "name": "Board Bros boat rentals at Shadow Cliffs",
+    "city": "Pleasanton",
+    "address": "Shadow Cliffs marina (third parking lot from the entrance), 2500 Stanley Boulevard",
+    "geocodeQuery": "Shadow Cliffs Regional Recreation Area, Pleasanton, California",
+    "costForTwo": [
+      40,
+      50
+    ],
+    "setting": "outside",
+    "vibes": [
+      "chill",
+      "romantic"
+    ],
+    "minutes": 75,
+    "seasons": [
+      "summer"
+    ],
+    "closedDays": [
+      1
+    ],
+    "bookingNeeded": false,
+    "tips": "Closed for winter. Pedal boats, kayaks and rowboats by the hour; cards only.",
+    "url": "https://www.boardbrosconcessions.com/rental-fleet-price",
+    "sourceUrl": "https://www.ebparks.org/parks/shadow-cliffs",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "10:00",
+            "19:00"
+          ]
+        ],
+        [],
+        [
+          [
+            "12:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "19:00"
+          ]
+        ]
+      ],
+      "note": "Hours the park lists for the rental season. It closed for the 2026 summer season and gives no 2027 opening date yet.",
+      "source": "https://www.ebparks.org/parks/shadow-cliffs"
+    },
+    "lat": 37.66988,
+    "lng": -121.84356
+  },
+  {
+    "id": "sycamore-valley-harvest-haymaker",
+    "kinds": [
+      "hike-short",
+      "sunrise-spot",
+      "sunset-spot"
+    ],
+    "name": "Harvest and Haymaker Trails from Northview Court (Sycamore Valley Regional Open Space Preserve)",
+    "city": "Danville",
+    "address": "Northview Court walk-in entrance",
+    "geocodeQuery": "Northview Court, Danville, California",
+    "lat": 37.79502,
+    "lng": -121.93183,
+    "costForTwo": "free",
+    "setting": "outside",
+    "vibes": [
+      "active",
+      "chill"
+    ],
+    "minutes": 115,
+    "bookingNeeded": false,
+    "tips": "Park in the court. Steep, open grassland; turn around at the bridge.",
+    "trail": {
+      "route": "Harvest Trail and Haymaker Trail",
+      "miles": 3.9,
+      "climbFt": 816,
+      "shape": "out-and-back"
+    },
+    "view": "Grassland ridges and the valleys south of Mount Diablo",
+    "url": "https://www.ebparks.org/parks/sycamore-valley",
+    "sourceUrl": "https://www.ebparks.org/sites/default/files/TC-2025-Guidebook-web.pdf",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "05:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "05:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "05:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "05:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "05:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "05:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "05:00",
+            "22:00"
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "id": "morgan-territory-volvon-prairie-falcon-loop",
+    "kinds": [
+      "hike-big"
+    ],
+    "name": "Highland Ridge, Volvon and Prairie Falcon Loop (Morgan Territory Regional Preserve)",
+    "city": "Livermore",
+    "address": "Morgan Territory Road Staging Area, 9401 Morgan Territory Road",
+    "geocodeQuery": "Morgan Territory Regional Preserve, Contra Costa County, California",
+    "lat": 37.8187,
+    "lng": -121.79584,
+    "costForTwo": "free",
+    "setting": "outside",
+    "vibes": [
+      "adventurous",
+      "active"
+    ],
+    "minutes": 330,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "tips": "The road in is narrow and curvy. Spring brings more than 90 wildflower species.",
+    "trail": {
+      "route": "Clyma Trail, Highland Ridge Trail, Raven Trail, Fox Trail, Volvon Trail, Prairie Falcon Trail and Condor Trail",
+      "miles": 10,
+      "climbFt": 2047,
+      "shape": "loop"
+    },
+    "view": "Mount Diablo to the west and the Sierra Nevada to the east",
+    "url": "https://www.ebparks.org/parks/morgan-territory",
+    "sourceUrl": "https://www.ebparks.org/sites/default/files/TC-2025-Guidebook-web.pdf",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ]
+      ],
+      "until": "2027-01-31",
+      "note": "Gate hours through January. The gate stays open later from February."
+    }
+  },
+  {
+    "id": "sunol-cerro-este-flag-hill-loop",
+    "kinds": [
+      "hike-big"
+    ],
+    "name": "Canyon View, Cerro Este and Flag Hill Loop (Sunol Wilderness Regional Preserve)",
+    "city": "Sunol",
+    "address": "Sunol Visitor Center, 1895 Geary Road",
+    "geocodeQuery": "Sunol Regional Wilderness, Alameda County, California",
+    "lat": 37.51542,
+    "lng": -121.83286,
+    "costForTwo": [
+      0,
+      5
+    ],
+    "setting": "outside",
+    "vibes": [
+      "adventurous",
+      "active"
+    ],
+    "minutes": 225,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "tips": "No drinking water in the park. Parking is $5 on weekends and holidays.",
+    "trail": {
+      "route": "Canyon View Trail, McCorkle Trail, Cerro Este Road, Cave Rocks Road, Eagle View Trail, Vista Grande Road and Flag Hill Trail",
+      "miles": 6.7,
+      "climbFt": 1713,
+      "shape": "loop"
+    },
+    "view": "Calaveras Reservoir, Alameda Creek far below and the south bay",
+    "url": "https://www.ebparks.org/parks/sunol",
+    "sourceUrl": "https://www.ebparks.org/sites/default/files/TC-2025-Guidebook-web.pdf",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ]
+      ],
+      "until": "2027-03-07",
+      "note": "Winter gate hours. The gate is locked at night."
+    }
+  },
+  {
+    "id": "sunol-little-yosemite",
+    "kinds": [
+      "hike-short"
+    ],
+    "name": "Canyon View Trail to Little Yosemite, the Alameda Creek Overlook (Sunol Wilderness Regional Preserve)",
+    "city": "Sunol",
+    "address": "Sunol Visitor Center, 1895 Geary Road",
+    "geocodeQuery": "Sunol Regional Wilderness, Alameda County, California",
+    "lat": 37.51542,
+    "lng": -121.83286,
+    "costForTwo": [
+      0,
+      5
+    ],
+    "setting": "outside",
+    "vibes": [
+      "chill",
+      "active"
+    ],
+    "minutes": 110,
+    "bookingNeeded": false,
+    "tips": "About two miles each way on a gentle rise. No swimming or wading.",
+    "trail": {
+      "route": "Canyon View Trail to the Alameda Creek Overlook",
+      "miles": 4,
+      "shape": "out-and-back"
+    },
+    "view": "A rocky gorge on Alameda Creek",
+    "url": "https://www.ebparks.org/parks/sunol",
+    "sourceUrl": "https://www.ebparks.org/parks/sunol",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ]
+      ],
+      "until": "2027-03-07",
+      "note": "Winter gate hours. The gate is locked at night."
+    }
+  },
+  {
+    "id": "sunol-flag-hill-trail",
+    "kinds": [
+      "hike-short"
+    ],
+    "name": "Flag Hill Trail (Sunol Wilderness Regional Preserve)",
+    "city": "Sunol",
+    "address": "Sunol Visitor Center, 1895 Geary Road",
+    "geocodeQuery": "Sunol Regional Wilderness, Alameda County, California",
+    "lat": 37.51542,
+    "lng": -121.83286,
+    "costForTwo": [
+      0,
+      5
+    ],
+    "setting": "outside",
+    "vibes": [
+      "active",
+      "adventurous"
+    ],
+    "minutes": 90,
+    "bookingNeeded": false,
+    "tips": "Steep switchbacks for 1.26 miles each way; look for fossils in the sandstone.",
+    "trail": {
+      "route": "Flag Hill Trail",
+      "miles": 2.5,
+      "shape": "out-and-back"
+    },
+    "view": "The park, the Alameda Creek watershed and Calaveras Reservoir",
+    "url": "https://www.ebparks.org/parks/sunol",
+    "sourceUrl": "https://www.ebparks.org/parks/sunol",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ]
+      ],
+      "until": "2027-03-07",
+      "note": "Winter gate hours. The gate is locked at night."
+    }
+  },
+  {
+    "id": "sunol-maguire-peaks-loop",
+    "kinds": [
+      "hike-short"
+    ],
+    "name": "Maguire Peaks Loop from Welch Creek Road (Sunol Wilderness Regional Preserve)",
+    "city": "Sunol",
+    "address": "Maguire Peaks Trailhead, Welch Creek Road (0.72 mile marker)",
+    "geocodeQuery": "Welch Creek Road, Alameda County, California",
+    "costForTwo": [
+      0,
+      5
+    ],
+    "setting": "outside",
+    "vibes": [
+      "adventurous",
+      "active"
+    ],
+    "minutes": 120,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "tips": "Get a Welch Creek Road parking permit at the Geary Road kiosk first.",
+    "trail": {
+      "route": "Maguire Peaks Loop Trail",
+      "miles": 3.9,
+      "shape": "loop"
+    },
+    "view": "San Antonio Reservoir and Mount Diablo",
+    "url": "https://www.ebparks.org/parks/sunol",
+    "sourceUrl": "https://www.ebparks.org/parks/sunol",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ]
+      ],
+      "until": "2027-03-07",
+      "note": "Winter gate hours. The gate is locked at night."
+    },
+    "lat": 37.5211,
+    "lng": -121.77187
+  },
+  {
+    "id": "dublin-hills-donlon-loop",
+    "kinds": [
+      "hike-big"
+    ],
+    "name": "Calaveras Ridge Trail and Donlon Loop (Dublin Hills Regional Park)",
+    "city": "Dublin",
+    "address": "Donlon Point Staging Area, Dublin Boulevard near Marshall Canyon Drive",
+    "geocodeQuery": "Dublin Hills Regional Park, Dublin, California",
+    "lat": 37.70004,
+    "lng": -121.9748,
+    "costForTwo": "free",
+    "setting": "outside",
+    "vibes": [
+      "active",
+      "chill"
+    ],
+    "minutes": 140,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "tips": "The gate closes at 4:30pm in winter. A shady creek canyon breaks up the grassland.",
+    "trail": {
+      "route": "Calaveras Ridge Regional Trail, Martin Canyon Creek Trail and Donlon Loop Trail",
+      "miles": 4.3,
+      "climbFt": 955,
+      "shape": "loop"
+    },
+    "view": "Grassy hills and valleys, with the San Francisco skyline in the distance",
+    "url": "https://www.ebparks.org/parks/dublin-hills",
+    "sourceUrl": "https://www.ebparks.org/sites/default/files/TC-2024-Guidebook.pdf",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "08:00",
+            "16:30"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "16:30"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "16:30"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "16:30"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "16:30"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "16:30"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "16:30"
+          ]
+        ]
+      ],
+      "until": "2027-02-28",
+      "note": "Gate hours for November to February."
+    }
+  },
+  {
+    "id": "mission-peak-from-ohlone-college",
+    "kinds": [
+      "hike-big",
+      "sunset-spot"
+    ],
+    "name": "Mission Peak by the Peak Trail from Ohlone College (Mission Peak Regional Preserve)",
+    "city": "Fremont",
+    "address": "Ohlone College, 43600 Mission Boulevard (Lots E, G and H or the parking structure)",
+    "geocodeQuery": "Ohlone College, Fremont, California",
+    "costForTwo": [
+      4,
+      4
+    ],
+    "setting": "outside",
+    "vibes": [
+      "adventurous",
+      "active"
+    ],
+    "minutes": 300,
+    "bookingNeeded": false,
+    "tips": "Three-plus miles up, about five hours round trip; $4 parking; carry two liters.",
+    "trail": {
+      "route": "Peak Trail from Ohlone College",
+      "shape": "out-and-back"
+    },
+    "view": "South San Francisco Bay, San Jose to Mount Tamalpais, and Mount Diablo",
+    "url": "https://www.ebparks.org/parks/mission-peak",
+    "sourceUrl": "https://www.ebparks.org/parks/mission-peak",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "06:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "06:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "06:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "06:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "06:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "06:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "06:00",
+            "22:00"
+          ]
+        ]
+      ],
+      "note": "This entrance is open year-round. The hours are enforced with citations."
+    },
+    "lat": 37.53355,
+    "lng": -121.90633
+  },
+  {
+    "id": "mission-peak-from-stanford-avenue",
+    "kinds": [
+      "hike-big"
+    ],
+    "name": "Mission Peak from Stanford Avenue (Mission Peak Regional Preserve)",
+    "city": "Fremont",
+    "address": "Stanford Avenue Staging Area, 1997 Stanford Avenue",
+    "geocodeQuery": "Stanford Avenue Staging Area",
+    "costForTwo": null,
+    "setting": "outside",
+    "vibes": [
+      "adventurous",
+      "active"
+    ],
+    "minutes": 300,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "tips": "The lot fills on weekends; neighborhood streets are permit-only on weekends and holidays.",
+    "trail": {
+      "route": "Hidden Valley Trail to the summit",
+      "shape": "out-and-back"
+    },
+    "view": "South San Francisco Bay, San Jose to Mount Tamalpais, and Mount Diablo",
+    "url": "https://www.ebparks.org/parks/mission-peak",
+    "sourceUrl": "https://www.ebparks.org/parks/mission-peak",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "06:30",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "06:30",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "06:30",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "06:30",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "06:30",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "06:30",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "06:30",
+            "20:00"
+          ]
+        ]
+      ],
+      "until": "2027-03-31",
+      "note": "Open to 9pm from April 1. The hours are enforced with citations of $300 or more."
+    },
+    "lat": 37.50432,
+    "lng": -121.90859
+  },
+  {
+    "id": "augustin-bernal-blue-oak-knoll",
+    "kinds": [
+      "hike-big"
+    ],
+    "name": "Valley View Trail to Blue Oak Knoll (Augustin Bernal Community Park)",
+    "city": "Pleasanton",
+    "address": "Golden Eagle Staging Area, 8200 Golden Eagle Way",
+    "geocodeQuery": "Augustin Bernal Park, Pleasanton, California",
+    "costForTwo": null,
+    "setting": "outside",
+    "vibes": [
+      "active",
+      "adventurous"
+    ],
+    "minutes": 130,
+    "bestTime": "morning",
+    "bookingNeeded": true,
+    "tips": "Behind a guarded gate: Pleasanton residents show ID, others buy a weekly pass online.",
+    "trail": {
+      "route": "Valley View Trail to Blue Oak Knoll",
+      "miles": 4.3,
+      "climbFt": 750,
+      "shape": "out-and-back"
+    },
+    "view": "The Livermore-Amador Valley through oak branches, with Mount Diablo behind",
+    "url": "https://www.cityofpleasantonca.gov/your-community/parks-trails/",
+    "sourceUrl": "https://www.cityofpleasantonca.gov/assets/our-government/public-works/engineering/landscape-ordinance/AugustinBernalMap.pdf",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "07:30",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "07:30",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "07:30",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "07:30",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "07:30",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "07:30",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "07:30",
+            "17:00"
+          ]
+        ]
+      ],
+      "until": "2027-03-31",
+      "note": "October to March hours. The park opens earlier and closes later from April."
+    },
+    "lat": 37.63808,
+    "lng": -121.91106
+  },
+  {
+    "id": "callippe-preserve-trail",
+    "kinds": [
+      "hike-short"
+    ],
+    "name": "Callippe Preserve Trail",
+    "city": "Pleasanton",
+    "address": "Callippe Preserve Golf Course parking lot, Clubhouse Drive",
+    "geocodeQuery": "Callippe Preserve Golf Course, Pleasanton, California",
+    "costForTwo": null,
+    "setting": "outside",
+    "vibes": [
+      "chill",
+      "active"
+    ],
+    "minutes": 100,
+    "bookingNeeded": false,
+    "tips": "Park at the golf course; the trailhead is behind the 18th green. No bikes.",
+    "trail": {
+      "route": "Callippe Preserve Trail",
+      "miles": 3.75,
+      "shape": "loop"
+    },
+    "view": "The golf course and the Tri-Valley beyond",
+    "url": "https://www.cityofpleasantonca.gov/your-community/parks-trails/",
+    "sourceUrl": "https://www.cityofpleasantonca.gov/assets/our-government/public-works/engineering/landscape-ordinance/Callippe-Preserve-Trail-Brochure-and-Map.pdf",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "sunrise",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "sunset"
+          ]
+        ]
+      ],
+      "note": "Open during daylight hours.",
+      "source": "https://www.cityofpleasantonca.gov/assets/our-government/public-works/engineering/landscape-ordinance/Callippe-Preserve-Trail-Brochure-and-Map.pdf"
+    },
+    "lat": 37.63002,
+    "lng": -121.86412
+  },
+  {
+    "id": "marilyn-murphy-kane-trail",
+    "kinds": [
+      "shoreline-walk"
+    ],
+    "name": "Marilyn Murphy Kane Trail",
+    "city": "Pleasanton",
+    "address": "Staging area at 3200 West Lagoon Road",
+    "geocodeQuery": "West Lagoon Road, Pleasanton, California",
+    "costForTwo": null,
+    "setting": "outside",
+    "vibes": [
+      "chill",
+      "romantic"
+    ],
+    "minutes": 70,
+    "bookingNeeded": false,
+    "tips": "Open grassland beside the Arroyo de la Laguna, with benches at the view sites.",
+    "trail": {
+      "route": "Marilyn Murphy Kane Trail",
+      "miles": 2.8,
+      "shape": "out-and-back"
+    },
+    "view": "Ohlone Wilderness to the south, Mount Diablo north, Pleasanton Ridge west",
+    "url": "https://www.cityofpleasantonca.gov/your-community/parks-trails/",
+    "sourceUrl": "https://www.cityofpleasantonca.gov/assets/our-government/public-works/engineering/landscape-ordinance/Marilyn-Murphy-Kane-Trail-Brochure-and-Map.pdf",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "sunrise",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "sunset"
+          ]
+        ]
+      ],
+      "note": "Open during daylight hours.",
+      "source": "https://www.cityofpleasantonca.gov/assets/our-government/public-works/engineering/landscape-ordinance/Marilyn-Murphy-Kane-Trail-Brochure-and-Map.pdf"
+    },
+    "lat": 37.65479,
+    "lng": -121.90208
+  },
+  {
+    "id": "tassajara-ridge-trail-san-ramon",
+    "kinds": [
+      "hike-short",
+      "sunset-spot"
+    ],
+    "name": "Tassajara Ridge Trail from the Tassajara Ridge Staging Area",
+    "city": "San Ramon",
+    "address": "Tassajara Ridge Staging Area, Windemere Parkway",
+    "geocodeQuery": "Tassajara Ridge Staging Area, San Ramon, California",
+    "costForTwo": null,
+    "setting": "outside",
+    "vibes": [
+      "active",
+      "romantic"
+    ],
+    "minutes": 100,
+    "bestTime": "sunset",
+    "bookingNeeded": false,
+    "tips": "The staging area itself has 360-degree views, restrooms and water; cattle graze the trail.",
+    "trail": {
+      "route": "Tassajara Ridge Trail",
+      "miles": 3.53
+    },
+    "view": "San Ramon, Dublin and Danville, with Mount Diablo on clear days",
+    "url": "https://www.sanramon.ca.gov/our_city/departments_and_divisions/parks_community_services/trails_open_space/tassajara_ridge_trail",
+    "sourceUrl": "https://www.sanramon.ca.gov/our_city/departments_and_divisions/parks_community_services/trails_open_space/trail_map_information/",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "sunrise-30",
+            "sunset+30"
+          ]
+        ],
+        [
+          [
+            "sunrise-30",
+            "sunset+30"
+          ]
+        ],
+        [
+          [
+            "sunrise-30",
+            "sunset+30"
+          ]
+        ],
+        [
+          [
+            "sunrise-30",
+            "sunset+30"
+          ]
+        ],
+        [
+          [
+            "sunrise-30",
+            "sunset+30"
+          ]
+        ],
+        [
+          [
+            "sunrise-30",
+            "sunset+30"
+          ]
+        ],
+        [
+          [
+            "sunrise-30",
+            "sunset+30"
+          ]
+        ]
+      ],
+      "note": "The city says its parks are open dawn until dusk.",
+      "source": "https://www.sanramon.ca.gov/our_city/departments_and_divisions/parks_community_services/parks_facilities/parks"
+    },
+    "lat": 37.74325,
+    "lng": -121.88401
+  },
+  {
+    "id": "summit-view-trail-san-ramon",
+    "kinds": [
+      "sunset-spot",
+      "sunrise-spot",
+      "picnic"
+    ],
+    "name": "Summit View Trail (Old Ranch Park)",
+    "city": "San Ramon",
+    "address": "Old Ranch Park, 1000 Vista Monte Drive",
+    "geocodeQuery": "Old Ranch Park, San Ramon, California",
+    "costForTwo": null,
+    "setting": "outside",
+    "vibes": [
+      "romantic",
+      "chill"
+    ],
+    "minutes": 45,
+    "bestTime": "sunset",
+    "bookingNeeded": false,
+    "tips": "A steep switchback from Old Ranch Park, then a flat 0.4-mile loop with benches.",
+    "trail": {
+      "route": "Summit View Trail",
+      "miles": 0.4,
+      "shape": "loop"
+    },
+    "view": "The valley in every direction from a hilltop loop",
+    "url": "https://www.sanramon.ca.gov/our_city/departments_and_divisions/parks_community_services/trails_open_space/trail_map_information/",
+    "sourceUrl": "https://www.sanramon.ca.gov/our_city/departments_and_divisions/parks_community_services/trails_open_space/trail_map_information/",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "sunrise-30",
+            "sunset+30"
+          ]
+        ],
+        [
+          [
+            "sunrise-30",
+            "sunset+30"
+          ]
+        ],
+        [
+          [
+            "sunrise-30",
+            "sunset+30"
+          ]
+        ],
+        [
+          [
+            "sunrise-30",
+            "sunset+30"
+          ]
+        ],
+        [
+          [
+            "sunrise-30",
+            "sunset+30"
+          ]
+        ],
+        [
+          [
+            "sunrise-30",
+            "sunset+30"
+          ]
+        ],
+        [
+          [
+            "sunrise-30",
+            "sunset+30"
+          ]
+        ]
+      ],
+      "note": "The city says its parks are open dawn until dusk.",
+      "source": "https://www.sanramon.ca.gov/our_city/departments_and_divisions/parks_community_services/parks_facilities/parks"
+    },
+    "lat": 37.73508,
+    "lng": -121.91957
+  },
+  {
+    "id": "bishop-ranch-regional-preserve",
+    "kinds": [
+      "hike-short",
+      "sunset-spot",
+      "picnic"
+    ],
+    "name": "Bishop Ranch Regional Preserve from Morgan Drive",
+    "city": "San Ramon",
+    "address": "Trailhead on Morgan Drive (street parking)",
+    "geocodeQuery": "Bishop Ranch Regional Open Space Preserve, San Ramon, California",
+    "costForTwo": "free",
+    "setting": "outside",
+    "vibes": [
+      "chill",
+      "active"
+    ],
+    "minutes": 75,
+    "bookingNeeded": false,
+    "tips": "Park on Morgan Drive. Steep trails, no restrooms or water; bring a blanket.",
+    "trail": {
+      "route": "Grey Fox, Red Tail Hawk and Stream View trails"
+    },
+    "view": "Green rolling hills from a ridge above the San Ramon Valley",
+    "url": "https://www.ebparks.org/parks/bishop-ranch",
+    "sourceUrl": "https://www.ebparks.org/parks/bishop-ranch",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "05:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "05:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "05:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "05:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "05:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "05:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "05:00",
+            "22:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.75196,
+    "lng": -121.97621
+  },
+  {
+    "id": "dougherty-hills-open-space-dublin",
+    "kinds": [
+      "sunset-spot",
+      "hike-short"
+    ],
+    "name": "Dougherty Hills Open Space ridge trail",
+    "city": "Dublin",
+    "address": "Trailhead north of Amador Valley Boulevard, east of Stagecoach Road",
+    "geocodeQuery": "Dougherty Hills Open Space, Dublin, California",
+    "costForTwo": null,
+    "setting": "outside",
+    "vibes": [
+      "chill",
+      "romantic"
+    ],
+    "minutes": 60,
+    "bestTime": "sunset",
+    "bookingNeeded": false,
+    "tips": "From the trailhead the path follows the ridge top north; dogs stay leashed.",
+    "view": "Mount Diablo and the Tri-Valley",
+    "url": "https://www.dublin.ca.gov/1458/Parks-Open-Spaces",
+    "sourceUrl": "https://www.dublin.ca.gov/1458/Parks-Open-Spaces",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "sunrise",
+            "sunset+60"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "sunset+60"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "sunset+60"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "sunset+60"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "sunset+60"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "sunset+60"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "sunset+60"
+          ]
+        ]
+      ],
+      "note": "City parks are open sunrise until one hour after sunset.",
+      "source": "https://dublin.ca.gov/321"
+    },
+    "lat": 37.72352,
+    "lng": -121.91664
+  },
+  {
+    "id": "martin-canyon-creek-trail-dublin",
+    "kinds": [
+      "hike-short",
+      "shoreline-walk"
+    ],
+    "name": "Martin Canyon Creek Trail",
+    "city": "Dublin",
+    "address": "Trailhead at Silvergate Drive and Bay Laurel Drive",
+    "geocodeQuery": "Bay Laurel Drive, Dublin, California",
+    "costForTwo": null,
+    "setting": "outside",
+    "vibes": [
+      "chill",
+      "romantic"
+    ],
+    "minutes": 50,
+    "bookingNeeded": false,
+    "tips": "Large oaks and bay trees shade the creek and the trail.",
+    "trail": {
+      "route": "Martin Canyon Creek Trail",
+      "miles": 1.8,
+      "shape": "out-and-back"
+    },
+    "view": "The Tri-Valley and the canyons to the west",
+    "url": "https://www.dublin.ca.gov/1458/Parks-Open-Spaces",
+    "sourceUrl": "https://www.dublin.ca.gov/1458/Parks-Open-Spaces",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "sunrise",
+            "sunset+60"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "sunset+60"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "sunset+60"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "sunset+60"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "sunset+60"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "sunset+60"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "sunset+60"
+          ]
+        ]
+      ],
+      "note": "City parks are open sunrise until one hour after sunset.",
+      "source": "https://dublin.ca.gov/321"
+    },
+    "lat": 37.70451,
+    "lng": -121.94669
+  },
+  {
+    "id": "sycamore-grove-park-paved-trail",
+    "kinds": [
+      "hike-short",
+      "bike-ride",
+      "picnic"
+    ],
+    "name": "Sycamore Grove Park paved trail, Wetmore Road to Arroyo Road",
+    "city": "Livermore",
+    "address": "Wetmore Road Entrance, 1051 Wetmore Road",
+    "geocodeQuery": "Wetmore Road, Livermore, California",
+    "costForTwo": [
+      5,
+      5
+    ],
+    "setting": "outside",
+    "vibes": [
+      "chill",
+      "active"
+    ],
+    "minutes": 120,
+    "bookingNeeded": false,
+    "tips": "Paved, eight feet wide and 2.5 miles end to end; picnic tables at both entrances.",
+    "trail": {
+      "route": "Paved trail through the park",
+      "miles": 5,
+      "shape": "out-and-back"
+    },
+    "url": "https://www.larpd.org/sycamore-grove-park",
+    "sourceUrl": "https://www.larpd.org/sycamore-grove-faq",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "07:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "sunset"
+          ]
+        ]
+      ],
+      "note": "Closing is at about sunset; the day's time is posted at the entrances."
+    },
+    "lat": 37.6452,
+    "lng": -121.78163
+  },
+  {
+    "id": "sycamore-grove-patterson-ranch-trail",
+    "kinds": [
+      "hike-short"
+    ],
+    "name": "Patterson Ranch Trail (Sycamore Grove Park)",
+    "city": "Livermore",
+    "address": "Arroyo Road Entrance, 5049 Arroyo Road",
+    "geocodeQuery": "Sycamore Grove Park, Livermore, California",
+    "costForTwo": [
+      5,
+      5
+    ],
+    "setting": "outside",
+    "vibes": [
+      "active",
+      "adventurous"
+    ],
+    "minutes": 105,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "tips": "Hikers only, through a cattle gate; the climb to the view is about a mile.",
+    "trail": {
+      "route": "Patterson Ranch Trail"
+    },
+    "view": "The Tri-Valley, Brushy Peak, Mount Diablo, Lake Del Valle and Cresta Blanca",
+    "url": "https://www.larpd.org/patterson-ranch-trail",
+    "sourceUrl": "https://www.larpd.org/sycamore-grove-park",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "07:00",
+            "sunset-60"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "sunset-60"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "sunset-60"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "sunset-60"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "sunset-60"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "sunset-60"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "sunset-60"
+          ]
+        ]
+      ],
+      "note": "The trail closes one hour before the park does.",
+      "source": "https://www.larpd.org/sycamore-grove-park"
+    },
+    "lat": 37.63308,
+    "lng": -121.76841
+  },
+  {
+    "id": "rock-city-mount-diablo",
+    "kinds": [
+      "hike-short",
+      "picnic"
+    ],
+    "name": "Rock City: Sentinel Rock and the Wind Caves (Mount Diablo State Park)",
+    "city": "Danville",
+    "address": "South Gate Entrance, 2675 Mt. Diablo Scenic Boulevard",
+    "geocodeQuery": "Rock City, Contra Costa County, California",
+    "costForTwo": [
+      10,
+      10
+    ],
+    "setting": "outside",
+    "vibes": [
+      "adventurous",
+      "chill"
+    ],
+    "minutes": 90,
+    "bookingNeeded": false,
+    "tips": "About a mile past the South Gate kiosk. No dogs on the trails.",
+    "trail": {
+      "route": "Rock City: Sentinel Rock, the Wind Caves and the Trail Through Time"
+    },
+    "view": "Sandstone caves and tunnels, and wide views from Sentinel Rock",
+    "url": "https://www.parks.ca.gov/?page_id=517",
+    "sourceUrl": "https://www.parks.ca.gov/pages/517/files/MountDiabloFinalWebLayout2018.pdf",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ]
+      ],
+      "note": "Be back in your car by sunset: the gates are locked then."
+    },
+    "lat": 37.85024,
+    "lng": -121.93407
+  },
+  {
+    "id": "iron-horse-trail-dublin-to-danville",
+    "kinds": [
+      "bike-ride"
+    ],
+    "name": "Iron Horse Regional Trail, Dublin/Pleasanton BART to downtown Danville",
+    "city": "Dublin",
+    "address": "Dublin/Pleasanton BART station",
+    "geocodeQuery": "Dublin/Pleasanton Station, Dublin, California",
+    "costForTwo": "free",
+    "setting": "outside",
+    "vibes": [
+      "active",
+      "chill"
+    ],
+    "minutes": 150,
+    "bookingNeeded": false,
+    "tips": "Paved and nearly level; about 10 miles each way, so turn back anywhere.",
+    "trail": {
+      "route": "Iron Horse Regional Trail",
+      "miles": 20.8,
+      "shape": "out-and-back"
+    },
+    "url": "https://www.ebparks.org/trails/interpark/iron-horse",
+    "sourceUrl": "https://www.ebparks.org/sites/default/files/TC-2024-Guidebook.pdf",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "05:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "05:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "05:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "05:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "05:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "05:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "05:00",
+            "22:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.70343,
+    "lng": -121.86474
+  },
+  {
+    "id": "oak-hill-park-danville",
+    "kinds": [
+      "picnic",
+      "shoreline-walk",
+      "sunset-spot"
+    ],
+    "name": "Oak Hill Park",
+    "city": "Danville",
+    "address": "3005 Stone Valley Road",
+    "geocodeQuery": "Oak Hill Park, Danville, California",
+    "costForTwo": null,
+    "setting": "outside",
+    "vibes": [
+      "chill",
+      "romantic"
+    ],
+    "minutes": 60,
+    "bestTime": "sunset",
+    "bookingNeeded": false,
+    "tips": "Level paths and lawns circle the small lake; a hill trail climbs above it.",
+    "view": "Mount Diablo rising behind a small lake with ducks and geese",
+    "url": "https://danville.ca.gov/619",
+    "sourceUrl": "https://danville.ca.gov/259",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "sunrise-30",
+            "sunset+30"
+          ]
+        ],
+        [
+          [
+            "sunrise-30",
+            "sunset+30"
+          ]
+        ],
+        [
+          [
+            "sunrise-30",
+            "sunset+30"
+          ]
+        ],
+        [
+          [
+            "sunrise-30",
+            "sunset+30"
+          ]
+        ],
+        [
+          [
+            "sunrise-30",
+            "sunset+30"
+          ]
+        ],
+        [
+          [
+            "sunrise-30",
+            "sunset+30"
+          ]
+        ],
+        [
+          [
+            "sunrise-30",
+            "sunset+30"
+          ]
+        ]
+      ],
+      "note": "The town says its parks are open dawn until dusk."
+    },
+    "lat": 37.84142,
+    "lng": -121.98555
+  },
+  {
+    "id": "osage-station-park-rose-garden",
+    "kinds": [
+      "botanical-garden",
+      "picnic"
+    ],
+    "name": "Osage Station Park memorial rose garden",
+    "city": "Danville",
+    "address": "816 Brookside Drive",
+    "geocodeQuery": "Osage Station Park, Danville, California",
+    "costForTwo": null,
+    "setting": "outside",
+    "vibes": [
+      "chill",
+      "romantic"
+    ],
+    "minutes": 45,
+    "bookingNeeded": false,
+    "tips": "A path loops the park; twenty picnic tables sit near the play area.",
+    "url": "https://danville.ca.gov/Facilities/Facility/Details/Osage-Station-Park-5",
+    "sourceUrl": "https://danville.ca.gov/259",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "lat": 37.80328,
+    "lng": -121.97912
+  },
+  {
+    "id": "alviso-adobe-community-park-pleasanton",
+    "kinds": [
+      "picnic"
+    ],
+    "name": "Alviso Adobe Community Park",
+    "city": "Pleasanton",
+    "address": "3465 Old Foothill Road",
+    "geocodeQuery": "Alviso Adobe Community Park, Pleasanton, California",
+    "costForTwo": null,
+    "setting": "outside",
+    "vibes": [
+      "chill",
+      "romantic"
+    ],
+    "minutes": 60,
+    "bookingNeeded": false,
+    "tips": "Picnic tables at the north end and behind the Milking Barn; self-guided history walk.",
+    "view": "Mount Diablo and the Amador Valley from the picnic tables",
+    "url": "https://www.cityofpleasantonca.gov/your-community/recreation/alviso-adobe/",
+    "sourceUrl": "https://www.cityofpleasantonca.gov/your-community/parks-trails/",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "lat": 37.66115,
+    "lng": -121.91311
+  }
+]

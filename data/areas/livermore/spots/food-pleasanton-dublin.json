@@ -1,0 +1,2178 @@
+[
+  {
+    "id": "oyo-pleasanton",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Oyo",
+    "city": "Pleasanton",
+    "neighborhood": "Downtown",
+    "address": "680 Main Street",
+    "geocodeQuery": "680 Main St, Pleasanton, California",
+    "cuisine": "Guyanese and South American",
+    "costForTwo": [
+      46,
+      90
+    ],
+    "setting": "either",
+    "vibes": [
+      "social",
+      "romantic"
+    ],
+    "minutes": 90,
+    "bookingNeeded": false,
+    "tips": "Book ahead, as the site suggests; try the oxtail stew or pepper pot.",
+    "url": "https://www.oyopleasanton.com/",
+    "sourceUrl": "https://www.pleasantondowntown.net/brunch-trail-guide",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:30",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "14:30"
+          ],
+          [
+            "17:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "14:30"
+          ],
+          [
+            "17:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "14:30"
+          ],
+          [
+            "17:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "14:30"
+          ],
+          [
+            "17:00",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:30"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.66265,
+    "lng": -121.87458
+  },
+  {
+    "id": "nonnis-bistro-pleasanton",
+    "kinds": [
+      "dinner-out",
+      "brunch"
+    ],
+    "name": "Nonni's Bistro",
+    "city": "Pleasanton",
+    "neighborhood": "Downtown",
+    "address": "425 Main Street",
+    "geocodeQuery": "425 Main St, Pleasanton, California",
+    "cuisine": "Scandinavian bistro",
+    "costForTwo": [
+      44,
+      98
+    ],
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "romantic"
+    ],
+    "minutes": 90,
+    "bookingNeeded": false,
+    "tips": "Weekend brunch runs 8 to 3; brunch reservations only for six or more.",
+    "url": "https://www.nonnisbistro.net/",
+    "sourceUrl": "https://www.pleasantondowntown.net/brunch-trail-guide",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "lat": 37.65994,
+    "lng": -121.87642
+  },
+  {
+    "id": "baci-bistro-pleasanton",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Baci Bistro & Bar",
+    "city": "Pleasanton",
+    "neighborhood": "Downtown",
+    "address": "500 Main Street",
+    "geocodeQuery": "500 Main St, Pleasanton, California",
+    "cuisine": "Italian with fresh seafood, hand-cut steaks and housemade pasta",
+    "cuisineFamily": "pizza-italian",
+    "costForTwo": [
+      60,
+      80
+    ],
+    "setting": "inside",
+    "vibes": [
+      "romantic",
+      "cozy"
+    ],
+    "minutes": 90,
+    "bookingNeeded": false,
+    "tips": "Parties of four or fewer just walk in; weekend brunch 10:30 to 2:30.",
+    "url": "https://www.bacibistroandbar.com/",
+    "sourceUrl": "https://www.pleasantondowntown.net/brunch-trail-guide",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "10:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "15:00"
+          ],
+          [
+            "16:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "15:00"
+          ],
+          [
+            "16:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "15:00"
+          ],
+          [
+            "16:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "15:00"
+          ],
+          [
+            "16:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "10:30",
+            "22:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.66056,
+    "lng": -121.8756
+  },
+  {
+    "id": "lokanta-pleasanton",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Lokanta Mediterranean Grill & Bar",
+    "city": "Pleasanton",
+    "neighborhood": "Downtown",
+    "address": "443 Main Street",
+    "geocodeQuery": "443 Main St, Pleasanton, California",
+    "cuisine": "Mediterranean grill",
+    "cuisineFamily": "mediterranean",
+    "costForTwo": [
+      48,
+      78
+    ],
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "romantic"
+    ],
+    "minutes": 90,
+    "bookingNeeded": false,
+    "tips": "Weekend brunch from 10; kebab plates run $24 to $28.",
+    "url": "https://eatlokanta.com/",
+    "sourceUrl": "https://www.pleasantondowntown.net/brunch-trail-guide",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "10:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "22:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.66017,
+    "lng": -121.87631
+  },
+  {
+    "id": "blue-agave-club-pleasanton",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Blue Agave Club",
+    "city": "Pleasanton",
+    "neighborhood": "Downtown",
+    "address": "625 Main Street",
+    "geocodeQuery": "625 Main St, Pleasanton, California",
+    "cuisine": "Alta cocina Mexicana (high-end Mexican)",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "romantic",
+      "social"
+    ],
+    "minutes": 90,
+    "closedDays": [
+      0,
+      1
+    ],
+    "bookingNeeded": false,
+    "tips": "Dinner ends at 8 on weeknights; closed Sunday and Monday.",
+    "url": "https://www.blueagaveclub.com/",
+    "sourceUrl": "https://visittrivalley.com/restaurants-dining/blue-agave-club/",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [],
+        [],
+        [
+          [
+            "11:45",
+            "14:00"
+          ],
+          [
+            "17:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:45",
+            "14:00"
+          ],
+          [
+            "17:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:45",
+            "14:00"
+          ],
+          [
+            "17:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:45",
+            "14:00"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:45",
+            "14:00"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.66198,
+    "lng": -121.87558
+  },
+  {
+    "id": "sidetrack-bar-grill-pleasanton",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "SideTrack Bar + Grill",
+    "city": "Pleasanton",
+    "neighborhood": "Downtown",
+    "address": "30 W. Angela St.",
+    "geocodeQuery": "30 W Angela St, Pleasanton, California",
+    "cuisine": "Burgers, sandwiches, salads and a weekly smoke menu",
+    "cuisineFamily": "american",
+    "costForTwo": [
+      30,
+      62
+    ],
+    "setting": "either",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 75,
+    "closedDays": [
+      2
+    ],
+    "bookingNeeded": false,
+    "tips": "Two covered, heated patios; limited breakfast menu on weekends from 10 to noon.",
+    "url": "https://www.sidetrackeats.com/",
+    "sourceUrl": "https://www.pleasantondowntown.net/brunch-trail-guide",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "10:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        [],
+        [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "21:00"
+          ]
+        ]
+      ],
+      "note": "Closes at 6 pm on December 21 for a staff party.",
+      "source": "https://www.sidetrackeats.com/hours"
+    },
+    "lat": 37.6591,
+    "lng": -121.87561
+  },
+  {
+    "id": "haps-original-pleasanton",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Hap's Original",
+    "city": "Pleasanton",
+    "neighborhood": "Downtown",
+    "address": "122 West Neal Street",
+    "geocodeQuery": "122 W Neal St, Pleasanton, California",
+    "cuisine": "Classic New York style steak and seafood house",
+    "cuisineFamily": "american",
+    "costForTwo": [
+      68,
+      152
+    ],
+    "setting": "inside",
+    "vibes": [
+      "romantic",
+      "cozy"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Dinner only, from 5 pm. Prime rib is the house signature.",
+    "url": "https://www.hapsoriginal.com/",
+    "sourceUrl": "https://visittrivalley.com/restaurants-dining/haps-original/",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "22:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.66004,
+    "lng": -121.8753
+  },
+  {
+    "id": "meadowlark-dairy-pleasanton",
+    "kinds": [
+      "dessert-crawl"
+    ],
+    "name": "Meadowlark Dairy",
+    "city": "Pleasanton",
+    "neighborhood": "Downtown",
+    "address": "57 W. Neal Street",
+    "geocodeQuery": "57 W Neal St, Pleasanton, California",
+    "cuisine": "Soft serve cones, slushies and Diablos",
+    "cuisineFamily": "bakery-dessert",
+    "costForTwo": [
+      8,
+      8
+    ],
+    "setting": "outside",
+    "vibes": [
+      "chill"
+    ],
+    "minutes": 30,
+    "bookingNeeded": false,
+    "tips": "Drive through or walk up; a $4 token covers any size Frosty.",
+    "url": "https://www.meadowlarkdairy.com/",
+    "sourceUrl": "https://visittrivalley.com/ice-cream-trail/",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "08:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "21:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.66032,
+    "lng": -121.87457
+  },
+  {
+    "id": "primrose-bakery-pleasanton",
+    "kinds": [
+      "dessert-crawl"
+    ],
+    "name": "Primrose Bakery",
+    "city": "Pleasanton",
+    "neighborhood": "Downtown",
+    "address": "350 Main Street, Suite D",
+    "geocodeQuery": "350 Main St, Pleasanton, California",
+    "cuisine": "Cakes, dessert pastries, pies and cookies",
+    "cuisineFamily": "bakery-dessert",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "minutes": 30,
+    "bookingNeeded": false,
+    "tips": "Open until 9:30 most nights, 10 on Friday and Saturday: good after dinner.",
+    "url": "https://www.primrosebakery.com/",
+    "sourceUrl": "https://visittrivalley.com/restaurants-dining/primrose-bakery/",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "08:00",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "22:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.6593,
+    "lng": -121.87616
+  },
+  {
+    "id": "strizzis-pleasanton",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Strizzi's",
+    "city": "Pleasanton",
+    "neighborhood": "Downtown",
+    "address": "649 Main St",
+    "geocodeQuery": "649 Main St, Pleasanton, California",
+    "cuisine": "Italian pastas, seafood and steaks",
+    "cuisineFamily": "pizza-italian",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "romantic"
+    ],
+    "minutes": 90,
+    "bookingNeeded": false,
+    "tips": "The restaurant recommends reserving ahead; you can request a specific table.",
+    "url": "https://www.strizzis.com/",
+    "sourceUrl": "https://www.pleasantonweekly.com/?p=622149",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:30",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.66225,
+    "lng": -121.87487
+  },
+  {
+    "id": "gay-nineties-pizza-pleasanton",
+    "kinds": [
+      "dinner-out",
+      "takeout-park-picnic"
+    ],
+    "name": "Gay Nineties Pizza",
+    "city": "Pleasanton",
+    "neighborhood": "Downtown",
+    "address": "288 Main St",
+    "geocodeQuery": "288 Main St, Pleasanton, California",
+    "cuisine": "Sourdough specialty pizzas",
+    "cuisineFamily": "pizza-italian",
+    "costForTwo": [
+      26,
+      45
+    ],
+    "setting": "either",
+    "vibes": [
+      "chill",
+      "social"
+    ],
+    "minutes": 75,
+    "bookingNeeded": false,
+    "tips": "Order a sourdough pizza to go and eat at Lions Wayside Park on First Street.",
+    "url": "https://www.gayninetiespizza.com/",
+    "sourceUrl": "https://www.pleasantonweekly.com/?p=622149",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.65844,
+    "lng": -121.87676
+  },
+  {
+    "id": "bravazo-pleasanton",
+    "kinds": [
+      "dinner-out",
+      "brunch"
+    ],
+    "name": "Bravazo",
+    "city": "Pleasanton",
+    "neighborhood": "Downtown",
+    "address": "428 Main St",
+    "geocodeQuery": "428 Main St, Pleasanton, California",
+    "cuisine": "Authentic Peruvian",
+    "costForTwo": [
+      52,
+      84
+    ],
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "adventurous"
+    ],
+    "minutes": 90,
+    "closedDays": [
+      1,
+      2
+    ],
+    "bookingNeeded": false,
+    "tips": "Closed Monday and Tuesday; weekends open at 8:30 for breakfast.",
+    "url": "https://www.trybravazo.com/restaurant",
+    "sourceUrl": "https://www.pleasantonweekly.com/food/2025/09/09/a-taste-of-peru-new-bravazo-restaurant-opens-on-main-street/",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "08:30",
+            "15:00"
+          ],
+          [
+            "17:00",
+            "20:30"
+          ]
+        ],
+        [],
+        [],
+        [
+          [
+            "11:00",
+            "15:00"
+          ],
+          [
+            "17:00",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "15:00"
+          ],
+          [
+            "17:00",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "15:00"
+          ],
+          [
+            "17:00",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "08:30",
+            "15:00"
+          ],
+          [
+            "17:00",
+            "20:30"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.65985,
+    "lng": -121.87634
+  },
+  {
+    "id": "brava-garden-eatery-pleasanton",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Brava Garden Eatery",
+    "city": "Pleasanton",
+    "neighborhood": "Downtown",
+    "address": "724 Main Street",
+    "geocodeQuery": "724 Main St, Pleasanton, California",
+    "cuisine": "Argentinian roots, Italian heritage",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "romantic",
+      "chill"
+    ],
+    "minutes": 90,
+    "bookingNeeded": false,
+    "tips": "Ask for the patio; house-made pastas and Argentinian steak lead the dinner menu.",
+    "url": "https://www.bravagardeneatery.com/",
+    "sourceUrl": "https://www.danvillesanramon.com/blogs/tri-valley-foodist/2026/02/20/a-taste-of-south-america-on-main-street-pleasanton/",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "lat": 37.66325,
+    "lng": -121.87432
+  },
+  {
+    "id": "almare-gelato-pleasanton",
+    "kinds": [
+      "dessert-crawl"
+    ],
+    "name": "Almare Gelato Italiano",
+    "city": "Pleasanton",
+    "neighborhood": "Downtown",
+    "address": "349 Main Street",
+    "geocodeQuery": "349 Main St, Pleasanton, California",
+    "cuisine": "Gelato and sorbets made by hand",
+    "cuisineFamily": "bakery-dessert",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "chill",
+      "romantic"
+    ],
+    "minutes": 30,
+    "closedDays": [
+      1
+    ],
+    "bookingNeeded": false,
+    "tips": "Closed Monday. Opens at 1 on weekdays, noon Friday through Sunday.",
+    "url": "https://www.almaregelato.com/",
+    "sourceUrl": "https://visittrivalley.com/ice-cream-trail/",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "12:00",
+            "21:00"
+          ]
+        ],
+        [],
+        [
+          [
+            "13:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "13:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "13:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "21:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.65939,
+    "lng": -121.87681
+  },
+  {
+    "id": "de-la-torres-trattoria-pleasanton",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "De La Torre's Trattoria",
+    "city": "Pleasanton",
+    "address": "6025 West Las Positas Blvd",
+    "geocodeQuery": "6025 W Las Positas Blvd, Pleasanton, California",
+    "cuisine": "Italian trattoria",
+    "cuisineFamily": "pizza-italian",
+    "costForTwo": [
+      43,
+      68
+    ],
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "romantic"
+    ],
+    "minutes": 90,
+    "closedDays": [
+      0
+    ],
+    "bookingNeeded": false,
+    "tips": "Closed Sunday. Away from downtown, on West Las Positas Boulevard.",
+    "url": "https://www.delatorres.net/",
+    "sourceUrl": "https://www.pleasantonweekly.com/?p=622149",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [],
+        [
+          [
+            "11:30",
+            "14:00"
+          ],
+          [
+            "17:00",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "14:00"
+          ],
+          [
+            "17:00",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "14:00"
+          ],
+          [
+            "17:00",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "14:00"
+          ],
+          [
+            "17:00",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "14:00"
+          ],
+          [
+            "17:00",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:30"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.68254,
+    "lng": -121.90544
+  },
+  {
+    "id": "much-ado-about-pizza-pleasanton",
+    "kinds": [
+      "cheap-eats-crawl"
+    ],
+    "name": "Much Ado About Pizza",
+    "city": "Pleasanton",
+    "neighborhood": "Mission Plaza",
+    "address": "1991 Santa Rita Rd., Suite E",
+    "geocodeQuery": "1991 Santa Rita Rd, Pleasanton, California",
+    "cuisine": "Sourdough crust pizza",
+    "cuisineFamily": "pizza-italian",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "chill"
+    ],
+    "minutes": 45,
+    "closedDays": [
+      1
+    ],
+    "bookingNeeded": false,
+    "tips": "Carry-out only. Order before 4 pm; dinner-hour waits run long.",
+    "url": "https://www.muchadoaboutpizzaca.com/",
+    "sourceUrl": "https://www.cityofpleasantonca.gov/your-community/visit-pleasanton/business-spotlight-much-ado-about-pizza/",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "15:00",
+            "20:00"
+          ]
+        ],
+        [],
+        [
+          [
+            "15:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "15:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "15:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "15:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "15:00",
+            "20:00"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-19",
+          "to": "2026-12-19"
+        },
+        {
+          "from": "2026-12-24",
+          "to": "2026-12-25"
+        }
+      ]
+    },
+    "lat": 37.67872,
+    "lng": -121.8755
+  },
+  {
+    "id": "union-jack-pleasanton",
+    "kinds": [
+      "dinner-out",
+      "new-restaurant"
+    ],
+    "name": "Union Jack Lounge & Kitchen",
+    "city": "Pleasanton",
+    "neighborhood": "Downtown",
+    "address": "706 Main St.",
+    "geocodeQuery": "706 Main St, Pleasanton, California",
+    "cuisine": "English pub with pints, cocktails and hearty classics",
+    "costForTwo": [
+      28,
+      44
+    ],
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "cozy"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "closedDays": [
+      2
+    ],
+    "bookingNeeded": false,
+    "opened": "2026-05",
+    "tips": "Sunday roast ($45) is served after 4 pm, walk-ins only.",
+    "url": "https://www.unionjackpleasanton.com/",
+    "sourceUrl": "https://www.pleasantonweekly.com/business/2026/05/12/british-style-pub-opens-its-doors-in-downtown-pleasanton/",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "12:00",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [],
+        [
+          [
+            "16:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "23:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.66295,
+    "lng": -121.87439
+  },
+  {
+    "id": "naschmarkt-pleasanton",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Naschmarkt",
+    "city": "Pleasanton",
+    "neighborhood": "Downtown",
+    "address": "310 Main St",
+    "geocodeQuery": "310 Main St, Pleasanton, California",
+    "cuisine": "Austrian: Wiener schnitzel, Hungarian beef goulash, Sacher torte",
+    "costForTwo": [
+      60,
+      104
+    ],
+    "setting": "inside",
+    "vibes": [
+      "romantic",
+      "cozy"
+    ],
+    "minutes": 90,
+    "bookingNeeded": false,
+    "tips": "Wiener schnitzel comes as pork ($36) or veal ($45).",
+    "url": "https://naschmarktrestaurants.com/contact-us/",
+    "sourceUrl": "https://www.pleasantonweekly.com/blogs/tri-valley-foodist/2025/06/03/taste-the-flavors-of-austria-at-naschmarkt/",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:30"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.65899,
+    "lng": -121.87644
+  },
+  {
+    "id": "the-duchess-pleasanton",
+    "kinds": [
+      "brunch",
+      "dinner-out"
+    ],
+    "name": "The Duchess",
+    "city": "Pleasanton",
+    "neighborhood": "Downtown",
+    "address": "377 St Mary St",
+    "geocodeQuery": "377 St Mary St, Pleasanton, California",
+    "cuisine": "European fusion",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "romantic",
+      "chill"
+    ],
+    "minutes": 90,
+    "bookingNeeded": false,
+    "tips": "Open 7 am to 8 pm daily; call to reserve a table.",
+    "url": "https://duchesspleasanton.com/",
+    "sourceUrl": "https://www.pleasantonweekly.com/blogs/tri-valley-foodist/2024/11/10/dining-on-the-duchess-patio-in-downtown-pleasanton/",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "07:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "20:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.6629,
+    "lng": -121.87583
+  },
+  {
+    "id": "burma-burma-dublin",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Burma! Burma!",
+    "city": "Dublin",
+    "address": "7294 San Ramon Rd",
+    "geocodeQuery": "7294 San Ramon Rd, Dublin, California",
+    "cuisine": "Burmese: tea leaf salad, coconut noodle soup, curries",
+    "costForTwo": [
+      32,
+      52
+    ],
+    "setting": "either",
+    "vibes": [
+      "social",
+      "adventurous"
+    ],
+    "minutes": 90,
+    "bookingNeeded": false,
+    "tips": "Dog-friendly patio. Start with the tea leaf salad.",
+    "url": "https://www.burmaburma.com",
+    "sourceUrl": "https://visittrivalley.com/blog/what-to-do-in-dublin-ca/",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "14:30"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "14:30"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "14:30"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "14:30"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "14:30"
+          ],
+          [
+            "17:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "22:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.705,
+    "lng": -121.93795
+  },
+  {
+    "id": "88-baobao-dublin",
+    "kinds": [
+      "cheap-eats-crawl"
+    ],
+    "name": "88 BaoBao",
+    "city": "Dublin",
+    "address": "3880 Fallon Rd",
+    "geocodeQuery": "3880 Fallon Rd, Dublin, California",
+    "cuisine": "Chinese bao buns and dumplings",
+    "cuisineFamily": "chinese",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "chill"
+    ],
+    "minutes": 45,
+    "bookingNeeded": false,
+    "tips": "Open 11 to 9 every day; bao buns and dumplings are the specialty.",
+    "url": "https://www.88baobaodublin.com/",
+    "sourceUrl": "https://www.88baobaodublin.com/",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.70526,
+    "lng": -121.85122
+  },
+  {
+    "id": "casa-orozco-dublin",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Casa Orozco",
+    "city": "Dublin",
+    "address": "7995 Amador Valley Boulevard",
+    "geocodeQuery": "7995 Amador Valley Blvd, Dublin, California",
+    "cuisine": "Authentic Mexican",
+    "costForTwo": [
+      26,
+      60
+    ],
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 90,
+    "bookingNeeded": false,
+    "tips": "Reserve on the site; fajitas and carnitas are house specialties.",
+    "url": "https://www.casaorozco.com/",
+    "sourceUrl": "https://visittrivalley.com/blog/what-to-do-in-dublin-ca/",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:30"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.70601,
+    "lng": -121.93622
+  },
+  {
+    "id": "koi-palace-dublin",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Koi Palace",
+    "city": "Dublin",
+    "neighborhood": "Ulferts Center",
+    "address": "4288 Dublin Blvd, Ste 213",
+    "geocodeQuery": "4288 Dublin Blvd, Dublin, California",
+    "cuisine": "Dim sum, seafood, tea house",
+    "cuisineFamily": "chinese",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "adventurous"
+    ],
+    "minutes": 75,
+    "bookingNeeded": false,
+    "tips": "In Ulferts Center. A minimum 18% service charge is added when dining in.",
+    "url": "https://www.koipalace.com/dublin-ca",
+    "sourceUrl": "https://visittrivalley.com/blog/what-to-do-in-dublin-ca/",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "10:00",
+            "15:00"
+          ],
+          [
+            "17:00",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "14:30"
+          ],
+          [
+            "17:00",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "14:30"
+          ],
+          [
+            "17:00",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "14:30"
+          ],
+          [
+            "17:00",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "14:30"
+          ],
+          [
+            "17:00",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "14:30"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "15:00"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.70485,
+    "lng": -121.87619
+  },
+  {
+    "id": "amakara-dublin",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Amakara",
+    "city": "Dublin",
+    "neighborhood": "Downtown Dublin",
+    "address": "7568 Dublin Blvd.",
+    "geocodeQuery": "7568 Dublin Blvd, Dublin, California",
+    "cuisine": "Japanese with a full sushi bar",
+    "cuisineFamily": "japanese",
+    "costForTwo": [
+      37,
+      92
+    ],
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "romantic"
+    ],
+    "minutes": 90,
+    "bookingNeeded": false,
+    "tips": "Happy hour Monday to Thursday, 2 to 6; full sushi bar and cocktails.",
+    "url": "https://www.eatamakara.com/",
+    "sourceUrl": "https://visittrivalley.com/blog/what-to-do-in-dublin-ca/",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.70425,
+    "lng": -121.9287
+  },
+  {
+    "id": "bodrum-dublin",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Bodrum Mezze & Cocktails",
+    "city": "Dublin",
+    "address": "4640 Tassajara Road, Suite B",
+    "geocodeQuery": "4640 Tassajara Rd, Dublin, California",
+    "cuisine": "Cooking from the west coast of Turkey on the Aegean Sea",
+    "cuisineFamily": "mediterranean",
+    "costForTwo": [
+      46,
+      76
+    ],
+    "setting": "inside",
+    "vibes": [
+      "romantic",
+      "social"
+    ],
+    "minutes": 90,
+    "bookingNeeded": false,
+    "tips": "Share a few mezze ($7 to $18) before the grilled whole sea bass.",
+    "url": "https://www.bodrumdublin.com/",
+    "sourceUrl": "https://www.pleasantonweekly.com/blogs/tri-valley-foodist/2025/12/23/tri-valley-2025-food-and-drink-reflections/",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "10:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "22:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.70799,
+    "lng": -121.87315
+  },
+  {
+    "id": "hana-japan-dublin",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Hana Japan",
+    "city": "Dublin",
+    "address": "7298 San Ramon Rd",
+    "geocodeQuery": "7298 San Ramon Rd, Dublin, California",
+    "cuisine": "Teppanyaki grill with a chef at your hibachi table",
+    "cuisineFamily": "japanese",
+    "costForTwo": [
+      56,
+      102
+    ],
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "adventurous"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Reservations are highly recommended; each dinner comes with soup, salad, vegetables and rice.",
+    "url": "https://www.hanajapan.com/",
+    "sourceUrl": "https://www.hanajapan.com/",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "16:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "21:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.70504,
+    "lng": -121.93754
+  },
+  {
+    "id": "mirchi-cafe-dublin",
+    "kinds": [
+      "cheap-eats-crawl"
+    ],
+    "name": "Mirchi Cafe",
+    "city": "Dublin",
+    "address": "7083 Village Pkwy",
+    "geocodeQuery": "7083 Village Pkwy, Dublin, California",
+    "cuisine": "Halal burgers, kebabs and pizzas with South Asian flavors",
+    "costForTwo": [
+      24,
+      44
+    ],
+    "setting": "inside",
+    "vibes": [
+      "chill",
+      "adventurous"
+    ],
+    "minutes": 45,
+    "closedDays": [
+      1
+    ],
+    "bookingNeeded": false,
+    "tips": "Closed Monday. All-halal menu of burgers, kebabs and desi-style noodles.",
+    "url": "https://www.mirchicafe.com/",
+    "sourceUrl": "https://www.mirchicafe.com/",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:30",
+            "21:30"
+          ]
+        ],
+        [],
+        [
+          [
+            "11:30",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "22:15"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "22:15"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.70919,
+    "lng": -121.92572
+  },
+  {
+    "id": "sodam-dublin",
+    "kinds": [
+      "cheap-eats-crawl"
+    ],
+    "name": "Sodam",
+    "city": "Dublin",
+    "address": "7992 Amador Valley Blvd",
+    "geocodeQuery": "7992 Amador Valley Blvd, Dublin, California",
+    "cuisine": "Korean, dine-in and takeout",
+    "cuisineFamily": "korean",
+    "costForTwo": [
+      19,
+      28
+    ],
+    "setting": "inside",
+    "vibes": [
+      "chill"
+    ],
+    "minutes": 45,
+    "closedDays": [
+      0
+    ],
+    "bookingNeeded": false,
+    "tips": "Closes at 7 pm (6 on Saturday); beef kimbap and tteokbokki are $9.50.",
+    "url": "https://sodamdublin.com/",
+    "sourceUrl": "https://sodamdublin.com/",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [],
+        [
+          [
+            "09:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "18:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.70517,
+    "lng": -121.93595
+  },
+  {
+    "id": "mimis-chocolates-dublin",
+    "kinds": [
+      "dessert-crawl"
+    ],
+    "name": "Mimi's Chocolates",
+    "city": "Dublin",
+    "address": "6601 Dublin Blvd, Ste N",
+    "geocodeQuery": "6601 Dublin Blvd, Dublin, California",
+    "cuisine": "Handmade chocolates, confections, caramel apples and ice cream",
+    "cuisineFamily": "bakery-dessert",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "chill",
+      "cozy"
+    ],
+    "minutes": 30,
+    "bookingNeeded": false,
+    "tips": "Check the site for the day's hours before you go.",
+    "url": "https://mimischocolates.com/",
+    "sourceUrl": "https://visittrivalley.com/blog/what-to-do-in-dublin-ca/",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "lat": 37.70465,
+    "lng": -121.9118
+  }
+]
