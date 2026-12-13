@@ -8,6 +8,8 @@
     "city": "San Ramon",
     "neighborhood": "Bishop Ranch",
     "geocodeQuery": "6000 Bollinger Canyon Road, San Ramon, California",
+    "lat": 37.76269,
+    "lng": -121.95899,
     "cost": {
       "free": false,
       "minPerPerson": 16,
@@ -45,9 +47,7 @@
     },
     "dailyStart": "13:00",
     "dailyEnd": "20:30",
-    "daysOfWeek": null,
-    "lat": 37.76269,
-    "lng": -121.95899
+    "daysOfWeek": null
   },
   {
     "id": "deacon-daves-christmas-display-livermore",
@@ -58,6 +58,8 @@
     "city": "Livermore",
     "neighborhood": null,
     "geocodeQuery": "352 Hillcrest Avenue, Livermore, California",
+    "lat": 37.68447,
+    "lng": -121.74801,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -91,9 +93,7 @@
     },
     "dailyStart": "18:00",
     "dailyEnd": "21:00",
-    "daysOfWeek": null,
-    "lat": 37.68447,
-    "lng": -121.74801
+    "daysOfWeek": null
   },
   {
     "id": "ravenswood-victorian-yuletide-livermore",
@@ -104,6 +104,8 @@
     "city": "Livermore",
     "neighborhood": "Livermore wine country",
     "geocodeQuery": "2647 Arroyo Road, Livermore, California",
+    "lat": 37.65279,
+    "lng": -121.77028,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -135,9 +137,7 @@
     },
     "dailyStart": "12:00",
     "dailyEnd": "16:00",
-    "daysOfWeek": null,
-    "lat": 37.65279,
-    "lng": -121.77028
+    "daysOfWeek": null
   },
   {
     "id": "forest-home-farms-victorian-christmas-tours-san-ramon",
@@ -148,6 +148,8 @@
     "city": "San Ramon",
     "neighborhood": null,
     "geocodeQuery": "19953 San Ramon Valley Boulevard, San Ramon, California",
+    "lat": 37.73489,
+    "lng": -121.95065,
     "cost": {
       "free": false,
       "minPerPerson": 12,
@@ -179,9 +181,7 @@
     },
     "dailyStart": "10:00",
     "dailyEnd": null,
-    "daysOfWeek": null,
-    "lat": 37.73489,
-    "lng": -121.95065
+    "daysOfWeek": null
   },
   {
     "id": "livermore-downtown-wine-and-chocolate-stroll",
@@ -192,6 +192,8 @@
     "city": "Livermore",
     "neighborhood": "Downtown",
     "geocodeQuery": "First Street, Livermore, California",
+    "lat": 37.67956,
+    "lng": -121.77553,
     "cost": {
       "free": false,
       "minPerPerson": null,
@@ -223,9 +225,7 @@
     },
     "dailyStart": "13:00",
     "dailyEnd": "16:00",
-    "daysOfWeek": null,
-    "lat": 37.67956,
-    "lng": -121.77553
+    "daysOfWeek": null
   },
   {
     "id": "taste-tri-valley-restaurant-week",
@@ -236,6 +236,8 @@
     "city": "Livermore",
     "neighborhood": "Tri-Valley wide",
     "geocodeQuery": "First Street, Livermore, California",
+    "lat": 37.67956,
+    "lng": -121.77553,
     "cost": {
       "free": false,
       "minPerPerson": null,
@@ -267,9 +269,7 @@
     },
     "dailyStart": null,
     "dailyEnd": null,
-    "daysOfWeek": null,
-    "lat": 37.67956,
-    "lng": -121.77553
+    "daysOfWeek": null
   },
   {
     "id": "dublin-st-patricks-day-celebration",
@@ -280,6 +280,8 @@
     "city": "Dublin",
     "neighborhood": null,
     "geocodeQuery": "100 Civic Plaza, Dublin, California",
+    "lat": 37.70412,
+    "lng": -121.91806,
     "cost": {
       "free": null,
       "minPerPerson": null,
@@ -311,9 +313,7 @@
     },
     "dailyStart": null,
     "dailyEnd": null,
-    "daysOfWeek": null,
-    "lat": 37.70412,
-    "lng": -121.91806
+    "daysOfWeek": null
   },
   {
     "id": "goodguys-all-american-get-together-pleasanton",
@@ -324,6 +324,8 @@
     "city": "Pleasanton",
     "neighborhood": null,
     "geocodeQuery": "Alameda County Fairgrounds, Pleasanton, California",
+    "lat": 37.66199,
+    "lng": -121.88855,
     "cost": {
       "free": false,
       "minPerPerson": null,
@@ -355,9 +357,7 @@
     },
     "dailyStart": "08:00",
     "dailyEnd": "16:00",
-    "daysOfWeek": null,
-    "lat": 37.66199,
-    "lng": -121.88855
+    "daysOfWeek": null
   },
   {
     "id": "livermore-downtown-street-fest",
@@ -368,6 +368,8 @@
     "city": "Livermore",
     "neighborhood": "Downtown",
     "geocodeQuery": "First Street, Livermore, California",
+    "lat": 37.67956,
+    "lng": -121.77553,
     "cost": {
       "free": null,
       "minPerPerson": null,
@@ -399,9 +401,7 @@
     },
     "dailyStart": "10:00",
     "dailyEnd": "17:00",
-    "daysOfWeek": null,
-    "lat": 37.67956,
-    "lng": -121.77553
+    "daysOfWeek": null
   },
   {
     "id": "alameda-county-fair-pleasanton",
@@ -412,6 +412,8 @@
     "city": "Pleasanton",
     "neighborhood": null,
     "geocodeQuery": "Alameda County Fairgrounds, Pleasanton, California",
+    "lat": 37.66199,
+    "lng": -121.88855,
     "cost": {
       "free": false,
       "minPerPerson": null,
@@ -444,9 +446,7 @@
     },
     "dailyStart": null,
     "dailyEnd": null,
-    "daysOfWeek": null,
-    "lat": 37.66199,
-    "lng": -121.88855
+    "daysOfWeek": null
   },
   {
     "id": "goodguys-west-coast-nationals-pleasanton",
@@ -457,6 +457,8 @@
     "city": "Pleasanton",
     "neighborhood": null,
     "geocodeQuery": "Alameda County Fairgrounds, Pleasanton, California",
+    "lat": 37.66199,
+    "lng": -121.88855,
     "cost": {
       "free": false,
       "minPerPerson": null,
@@ -488,9 +490,7 @@
     },
     "dailyStart": "08:00",
     "dailyEnd": "15:00",
-    "daysOfWeek": null,
-    "lat": 37.66199,
-    "lng": -121.88855
+    "daysOfWeek": null
   },
   {
     "id": "scottish-highland-gathering-and-games-pleasanton",
@@ -501,6 +501,8 @@
     "city": "Pleasanton",
     "neighborhood": null,
     "geocodeQuery": "Alameda County Fairgrounds, Pleasanton, California",
+    "lat": 37.66199,
+    "lng": -121.88855,
     "cost": {
       "free": false,
       "minPerPerson": null,
@@ -532,9 +534,7 @@
     },
     "dailyStart": "08:00",
     "dailyEnd": "18:00",
-    "daysOfWeek": null,
-    "lat": 37.66199,
-    "lng": -121.88855
+    "daysOfWeek": null
   },
   {
     "id": "livermore-bites-and-vines-taste-of-downtown",
@@ -545,6 +545,8 @@
     "city": "Livermore",
     "neighborhood": "Downtown",
     "geocodeQuery": "First Street, Livermore, California",
+    "lat": 37.67956,
+    "lng": -121.77553,
     "cost": {
       "free": false,
       "minPerPerson": null,
@@ -576,9 +578,7 @@
     },
     "dailyStart": null,
     "dailyEnd": null,
-    "daysOfWeek": null,
-    "lat": 37.67956,
-    "lng": -121.77553
+    "daysOfWeek": null
   },
   {
     "id": "dublin-splatter-festival",
@@ -589,6 +589,8 @@
     "city": "Dublin",
     "neighborhood": null,
     "geocodeQuery": "Emerald Glen Park, Dublin, California",
+    "lat": 37.71052,
+    "lng": -121.87621,
     "cost": {
       "free": null,
       "minPerPerson": null,
@@ -620,9 +622,7 @@
     },
     "dailyStart": null,
     "dailyEnd": null,
-    "daysOfWeek": null,
-    "lat": 37.71052,
-    "lng": -121.87621
+    "daysOfWeek": null
   },
   {
     "id": "taste-livermore-valley-wine-experience",
@@ -633,6 +633,8 @@
     "city": "Livermore",
     "neighborhood": "Livermore wine country",
     "geocodeQuery": "4590 Tesla Road, Alameda County, California",
+    "lat": 37.66709,
+    "lng": -121.73979,
     "cost": {
       "free": null,
       "minPerPerson": null,
@@ -664,9 +666,7 @@
     },
     "dailyStart": null,
     "dailyEnd": null,
-    "daysOfWeek": null,
-    "lat": 37.66709,
-    "lng": -121.73979
+    "daysOfWeek": null
   },
   {
     "id": "goodguys-autumn-get-together-pleasanton",
@@ -677,6 +677,8 @@
     "city": "Pleasanton",
     "neighborhood": null,
     "geocodeQuery": "Alameda County Fairgrounds, Pleasanton, California",
+    "lat": 37.66199,
+    "lng": -121.88855,
     "cost": {
       "free": false,
       "minPerPerson": null,
@@ -708,9 +710,7 @@
     },
     "dailyStart": "08:00",
     "dailyEnd": "16:00",
-    "daysOfWeek": null,
-    "lat": 37.66199,
-    "lng": -121.88855
+    "daysOfWeek": null
   },
   {
     "id": "livermore-holiday-sights-and-sounds-parade",
@@ -721,6 +721,8 @@
     "city": "Livermore",
     "neighborhood": "Downtown",
     "geocodeQuery": "First Street, Livermore, California",
+    "lat": 37.67956,
+    "lng": -121.77553,
     "cost": {
       "free": null,
       "minPerPerson": null,
@@ -752,9 +754,7 @@
     },
     "dailyStart": null,
     "dailyEnd": null,
-    "daysOfWeek": null,
-    "lat": 37.67956,
-    "lng": -121.77553
+    "daysOfWeek": null
   },
   {
     "id": "mushroom-madness-sycamore-grove-livermore",
@@ -765,6 +765,8 @@
     "city": "Livermore",
     "neighborhood": null,
     "geocodeQuery": "5035 Arroyo Road, Livermore, California",
+    "lat": 37.66705,
+    "lng": -121.76815,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -796,9 +798,7 @@
     },
     "dailyStart": "13:00",
     "dailyEnd": "15:00",
-    "daysOfWeek": null,
-    "lat": 37.66705,
-    "lng": -121.76815
+    "daysOfWeek": null
   },
   {
     "id": "niles-canyon-train-of-lights-sunol",
@@ -809,6 +809,8 @@
     "city": "Sunol",
     "neighborhood": null,
     "geocodeQuery": "6 Kilkare Road, Sunol, California",
+    "lat": 37.5941,
+    "lng": -121.88899,
     "cost": {
       "free": false,
       "minPerPerson": 40,
@@ -838,9 +840,7 @@
     "nextDates": null,
     "dailyStart": "19:30",
     "dailyEnd": null,
-    "daysOfWeek": null,
-    "lat": 37.5941,
-    "lng": -121.88899
+    "daysOfWeek": null
   },
   {
     "id": "livermore-valley-holidays-in-the-vineyards",
@@ -851,6 +851,8 @@
     "city": "Livermore",
     "neighborhood": "Livermore wine country",
     "geocodeQuery": "Tesla Road, Alameda County, California",
+    "lat": 37.6651,
+    "lng": -121.72593,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -879,9 +881,7 @@
     "nextDates": null,
     "dailyStart": null,
     "dailyEnd": null,
-    "daysOfWeek": null,
-    "lat": 37.6651,
-    "lng": -121.72593
+    "daysOfWeek": null
   },
   {
     "id": "pleasanton-hometown-holiday-celebration",
@@ -892,6 +892,8 @@
     "city": "Pleasanton",
     "neighborhood": "Downtown",
     "geocodeQuery": "Main Street, Pleasanton, California",
+    "lat": 37.65912,
+    "lng": -121.87663,
     "cost": {
       "free": null,
       "minPerPerson": null,
@@ -920,9 +922,7 @@
     "nextDates": null,
     "dailyStart": null,
     "dailyEnd": null,
-    "daysOfWeek": null,
-    "lat": 37.65912,
-    "lng": -121.87663
+    "daysOfWeek": null
   },
   {
     "id": "danville-fourth-of-july-parade",
@@ -933,6 +933,8 @@
     "city": "Danville",
     "neighborhood": "Downtown",
     "geocodeQuery": "Hartz Avenue, Danville, California",
+    "lat": 37.82376,
+    "lng": -122.00206,
     "cost": {
       "free": null,
       "minPerPerson": null,
@@ -961,9 +963,7 @@
     "nextDates": null,
     "dailyStart": null,
     "dailyEnd": null,
-    "daysOfWeek": null,
-    "lat": 37.82376,
-    "lng": -122.00206
+    "daysOfWeek": null
   },
   {
     "id": "san-ramon-art-and-wind-festival",
@@ -974,6 +974,8 @@
     "city": "San Ramon",
     "neighborhood": null,
     "geocodeQuery": "Central Park, 12501 Alcosta Boulevard, San Ramon, California",
+    "lat": 37.7664,
+    "lng": -121.95356,
     "cost": {
       "free": null,
       "minPerPerson": null,
@@ -1002,9 +1004,7 @@
     "nextDates": null,
     "dailyStart": null,
     "dailyEnd": null,
-    "daysOfWeek": null,
-    "lat": 37.7664,
-    "lng": -121.95356
+    "daysOfWeek": null
   },
   {
     "id": "pleasanton-downtown-wine-stroll",
@@ -1015,6 +1015,8 @@
     "city": "Pleasanton",
     "neighborhood": "Downtown",
     "geocodeQuery": "Main Street, Pleasanton, California",
+    "lat": 37.65912,
+    "lng": -121.87663,
     "cost": {
       "free": null,
       "minPerPerson": null,
@@ -1043,9 +1045,7 @@
     "nextDates": null,
     "dailyStart": null,
     "dailyEnd": null,
-    "daysOfWeek": null,
-    "lat": 37.65912,
-    "lng": -121.87663
+    "daysOfWeek": null
   },
   {
     "id": "pleasanton-st-patricks-day-brew-crawl",
@@ -1056,6 +1056,8 @@
     "city": "Pleasanton",
     "neighborhood": "Downtown",
     "geocodeQuery": "Main Street, Pleasanton, California",
+    "lat": 37.65912,
+    "lng": -121.87663,
     "cost": {
       "free": null,
       "minPerPerson": null,
@@ -1084,9 +1086,7 @@
     "nextDates": null,
     "dailyStart": null,
     "dailyEnd": null,
-    "daysOfWeek": null,
-    "lat": 37.65912,
-    "lng": -121.87663
+    "daysOfWeek": null
   },
   {
     "id": "pleasanton-ghost-walk",
@@ -1097,6 +1097,8 @@
     "city": "Pleasanton",
     "neighborhood": "Downtown",
     "geocodeQuery": "603 Main Street, Pleasanton, California",
+    "lat": 37.6618,
+    "lng": -121.87564,
     "cost": {
       "free": false,
       "minPerPerson": 20,
@@ -1125,8 +1127,6 @@
     "nextDates": null,
     "dailyStart": null,
     "dailyEnd": null,
-    "daysOfWeek": null,
-    "lat": 37.6618,
-    "lng": -121.87564
+    "daysOfWeek": null
   }
 ]

@@ -1,168 +1,170 @@
 {
-  "generatedAt": "2026-12-13T04:24:51.703Z",
+  "generatedAt": "2026-12-13T17:46:11.928Z",
   "events": [
     {
-      "id": "ev-c28637d3ae",
-      "kind": "street-fair",
-      "title": "Patchwork Show Makers Market & Community Festival",
+      "id": "ev-2566592aa9",
+      "kind": "cooking-class",
+      "title": "A Flower.Crown Workshop - Bloom & Adorn",
       "occurrences": [
         {
-          "start": "2026-12-12T19:00:00.000Z",
-          "end": "2026-12-13T01:00:00.000Z"
+          "start": "2026-12-13T22:00:00.000Z",
+          "end": "2026-12-13T23:30:00.000Z"
         }
       ],
-      "venue": "Jack London Square",
-      "address": "Broadway and Embarcadero, Oakland",
+      "venue": "Mannequin Madness",
       "city": "Oakland",
       "neighborhood": null,
-      "zone": "jack-london-square",
-      "lat": 37.7954334,
-      "lng": -122.2766899,
+      "zone": "oakland",
+      "lat": 37.8043514,
+      "lng": -122.2711639,
       "cost": {
-        "free": true,
-        "minPerPerson": null,
-        "maxPerPerson": null,
+        "free": false,
+        "minPerPerson": 40,
+        "maxPerPerson": 60,
         "note": null
       },
       "rsvpRequired": false,
-      "setting": "outside",
+      "setting": "inside",
       "vibes": [
         "social",
         "chill"
       ],
-      "minutes": null,
-      "dateScore": 8,
-      "summary": "A free outdoor makers market by the Oakland waterfront with food and crafts.",
-      "url": "https://www.visitoakland.com/event/patchwork-show-makers-market-%26-community-festival/36217/",
+      "minutes": 90,
+      "dateScore": 6,
+      "summary": "Make a flower crown or fascinator in 90 minutes using a glue gun and faux flowers.",
+      "url": "https://www.visitoakland.com/event/a-flower-crown-workshop-bloom-%26-adorn/33587/",
       "source": "visit-oakland",
       "sponsored": false,
-      "firstSeen": "2026-12-12"
+      "firstSeen": "2026-12-13"
     },
     {
-      "id": "ev-62cfb5bcac",
-      "kind": "roller-skating",
-      "title": "Saturdays in the Zone: BCZ Community Skate!",
+      "id": "ev-088c428bcc",
+      "kind": "holiday-market-lights",
+      "title": "Asian Women's Art and Craft Show",
       "occurrences": [
         {
-          "start": "2026-12-12T23:00:00.000Z",
-          "end": "2026-12-13T02:00:00.000Z"
+          "start": "2026-12-13T20:00:00.000Z",
+          "end": "2026-12-14T01:00:00.000Z"
         }
       ],
-      "venue": "Liberation Park",
-      "address": "7701 Foothill Boulevard, Oakland",
+      "venue": "310 8th St Oakland CA",
+      "address": "307 Marlow Dr, Oakland",
       "city": "Oakland",
       "neighborhood": null,
       "zone": "san-leandro",
-      "lat": 37.7413764,
-      "lng": -122.1459219,
+      "lat": 37.733687,
+      "lng": -122.1358506,
       "cost": {
         "free": true,
-        "minPerPerson": null,
-        "maxPerPerson": null,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "either",
+      "vibes": [
+        "chill",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "A one-day show of handmade art, jewelry, ceramics and stained glass by Asian women makers.",
+      "url": "https://www.visitoakland.com/event/asian-womens-art-and-craft-show/36143/",
+      "source": "visit-oakland",
+      "sponsored": false,
+      "firstSeen": "2026-12-13"
+    },
+    {
+      "id": "ev-3d9922acc1",
+      "kind": "live-music",
+      "title": "Candlelight: Tribute to Dolly Parton",
+      "occurrences": [
+        {
+          "start": "2026-12-14T01:30:00.000Z",
+          "end": "2026-12-14T02:45:00.000Z"
+        }
+      ],
+      "venue": "Chabot Space & Science Center",
+      "address": "Skyline Blvd, Oakland",
+      "city": "Oakland",
+      "neighborhood": null,
+      "zone": "laurel",
+      "lat": 37.8127698,
+      "lng": -122.1757097,
+      "cost": {
+        "free": false,
+        "minPerPerson": 36,
+        "maxPerPerson": 36,
         "note": null
       },
       "rsvpRequired": true,
-      "setting": "outside",
+      "setting": "either",
       "vibes": [
-        "active",
+        "romantic",
         "social"
       ],
       "minutes": null,
       "dateScore": 7,
-      "summary": "Free public community skate session at Liberation Park, held on Saturdays.",
-      "url": "https://www.visitoakland.com/event/saturdays-in-the-zone%3a-bcz-community-skate!/34051/",
+      "summary": "Candlelit concert of Dolly Parton songs at a striking location; tickets required.",
+      "url": "https://www.visitoakland.com/event/candlelight%3a-tribute-to-dolly-parton/36055/",
       "source": "visit-oakland",
       "sponsored": false,
-      "firstSeen": "2026-12-12"
+      "firstSeen": "2026-12-13"
     },
     {
-      "id": "ev-9f2b996131",
-      "kind": "talk-lecture",
-      "title": "Special Guest Gallery Chat: Generations of Memory with Melyssa Minamoto and Joyce Yokomizo",
+      "id": "ev-194bd214ad",
+      "kind": "live-music",
+      "title": "Candlelight: Tribute to Michael Jackson",
       "occurrences": [
         {
-          "start": "2026-12-12T21:00:00.000Z",
-          "end": "2026-12-12T22:00:00.000Z"
+          "start": "2026-12-14T03:45:00.000Z",
+          "end": "2026-12-14T05:00:00.000Z"
         }
       ],
-      "venue": "Oakland Museum of California",
-      "address": "1000 Oak St., Oakland",
+      "venue": "Chabot Space and Science Center",
+      "address": "Skyline Blvd, Oakland",
       "city": "Oakland",
       "neighborhood": null,
-      "zone": "oakland-chinatown",
-      "lat": 37.7987194,
-      "lng": -122.2636163,
+      "zone": "laurel",
+      "lat": 37.8127698,
+      "lng": -122.1757097,
       "cost": {
         "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
+        "minPerPerson": 36,
+        "maxPerPerson": 36,
         "note": null
       },
-      "rsvpRequired": false,
-      "setting": "inside",
+      "rsvpRequired": true,
+      "setting": "either",
       "vibes": [
-        "chill",
-        "cozy"
-      ],
-      "minutes": null,
-      "dateScore": 7,
-      "summary": "Artists Melyssa Minamoto and Joyce Yokomizo give an in-gallery talk on family memory and incarceration.",
-      "url": "https://www.visitoakland.com/event/special-guest-gallery-chat%3a-generations-of-memory-with-melyssa-minamoto-and-joyce-yokomizo/36195/",
-      "source": "visit-oakland",
-      "sponsored": false,
-      "firstSeen": "2026-12-12"
-    },
-    {
-      "id": "ev-bc5d6dcbc6",
-      "kind": "comedy-show",
-      "title": "The (Not So) Late Show",
-      "occurrences": [
-        {
-          "start": "2026-12-13T05:00:00.000Z"
-        }
-      ],
-      "venue": "Quinn's Lighthouse",
-      "address": "1951 Embarcadero, Oakland",
-      "city": "Oakland",
-      "neighborhood": null,
-      "zone": "alameda",
-      "lat": 37.7813531,
-      "lng": -122.2437818,
-      "cost": {
-        "free": false,
-        "minPerPerson": 25,
-        "maxPerPerson": 25,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
+        "romantic",
         "social"
       ],
-      "minutes": null,
+      "minutes": 60,
       "dateScore": 7,
-      "summary": "Standup comedy night with real comedians on one stage, a local award winner.",
-      "url": "https://www.visitoakland.com/event/the-(not-so)-late-show/36245/",
+      "summary": "A 60-minute candlelit tribute to Michael Jackson at Chabot Space and Science Center.",
+      "url": "https://www.visitoakland.com/event/candlelight%3a-tribute-to-michael-jackson/36054/",
       "source": "visit-oakland",
       "sponsored": false,
-      "firstSeen": "2026-12-12"
+      "firstSeen": "2026-12-13"
     },
     {
-      "id": "ev-12706af665",
-      "kind": "shoreline-walk",
-      "title": "East Bay Front Runners & Walkers",
+      "id": "ev-5acc1b7284",
+      "kind": "art-walk",
+      "title": "East Bay Open Studios",
       "occurrences": [
         {
-          "start": "2026-12-12T17:00:00.000Z"
+          "start": "2026-12-13T19:00:00.000Z",
+          "end": "2026-12-14T01:00:00.000Z"
         }
       ],
-      "venue": "Lake Merritt",
-      "address": "1418 Lakeside Dr., Oakland",
+      "venue": "Oakland Art Murmur",
+      "address": "490 Lake Park PO Box 10112, Oakland",
       "city": "Oakland",
       "neighborhood": null,
-      "zone": "lake-merritt",
-      "lat": 37.8014134,
-      "lng": -122.2621763,
+      "zone": "grand-lake",
+      "lat": 37.8109338,
+      "lng": -122.2471761,
       "cost": {
         "free": true,
         "minPerPerson": null,
@@ -170,285 +172,36 @@
         "note": null
       },
       "rsvpRequired": false,
-      "setting": "outside",
-      "vibes": [
-        "active",
-        "social"
-      ],
-      "minutes": null,
-      "dateScore": 7,
-      "summary": "A free walk or run around Lake Merritt, with lake and skyline views.",
-      "url": "https://www.visitoakland.com/event/east-bay-front-runners-%26-walkers/32533/",
-      "source": "visit-oakland",
-      "sponsored": false,
-      "firstSeen": "2026-12-11"
-    },
-    {
-      "id": "ev-363052a523",
-      "kind": "live-music",
-      "title": "2026 Christmas at the Cathedral",
-      "occurrences": [
-        {
-          "start": "2026-12-13T02:00:00.000Z"
-        }
-      ],
-      "venue": "Beebe Memorial Cathedral",
-      "address": "3900 Telegraph Avenue, Oakland",
-      "city": "Oakland",
-      "neighborhood": null,
-      "zone": "temescal",
-      "lat": 37.8280953,
-      "lng": -122.2645025,
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "romantic",
-        "cozy"
-      ],
-      "minutes": null,
-      "dateScore": 7,
-      "summary": "A holiday concert at the historic Beebe Memorial Cathedral in Oakland.",
-      "url": "https://www.visitoakland.com/event/2026-christmas-at-the-cathedral/36227/",
-      "source": "visit-oakland",
-      "sponsored": false,
-      "firstSeen": "2026-12-11"
-    },
-    {
-      "id": "ev-8c6551228b",
-      "kind": "live-music",
-      "title": "Olivia Rodrigo: The Unraveled Tour",
-      "occurrences": [
-        {
-          "start": "2026-12-13T03:00:00.000Z"
-        }
-      ],
-      "venue": "Oakland Arena",
-      "address": "7000 Coliseum Way, Oakland",
-      "city": "Oakland",
-      "neighborhood": null,
-      "zone": "east-oakland",
-      "lat": 37.7499858,
-      "lng": -122.2034574,
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social"
-      ],
-      "minutes": null,
-      "dateScore": 7,
-      "summary": "Olivia Rodrigo tours Oakland Arena with two nights of live pop.",
-      "url": "https://www.visitoakland.com/event/olivia-rodrigo%3a-the-unraveled-tour/36228/",
-      "source": "visit-oakland",
-      "sponsored": false,
-      "firstSeen": "2026-12-11"
-    },
-    {
-      "id": "ev-e1e4ee494f",
-      "kind": "comedy-show",
-      "title": "Comedy Machine",
-      "occurrences": [
-        {
-          "start": "2026-12-13T03:00:00.000Z"
-        }
-      ],
-      "venue": "Quinn's Lighthouse",
-      "address": "1951 Embarcadero, Oakland",
-      "city": "Oakland",
-      "neighborhood": null,
-      "zone": "alameda",
-      "lat": 37.7813531,
-      "lng": -122.2437818,
-      "cost": {
-        "free": false,
-        "minPerPerson": 25,
-        "maxPerPerson": 25,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "chill"
-      ],
-      "minutes": null,
-      "dateScore": 8,
-      "summary": "A standup comedy night with real comedians, an award-winning local comedy night.",
-      "url": "https://www.visitoakland.com/event/comedy-machine/36246/",
-      "source": "visit-oakland",
-      "sponsored": false,
-      "firstSeen": "2026-12-11"
-    },
-    {
-      "id": "ev-d9df17c45b",
-      "kind": "live-music",
-      "title": "UC Berkeley Symphony Orchestra",
-      "occurrences": [
-        {
-          "start": "2026-12-13T03:30:00.000Z",
-          "end": "2026-12-13T04:30:00.000Z"
-        }
-      ],
-      "venue": "Hertz Concert Hall",
-      "city": "Berkeley",
-      "neighborhood": null,
-      "zone": "uc-berkeley",
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "romantic",
-        "cozy"
-      ],
-      "minutes": null,
-      "dateScore": 8,
-      "summary": "UC Berkeley Symphony Orchestra performs Mahler's First Symphony, with works by Nicolai and Negron.",
-      "url": "https://events.berkeley.edu/live/events/326567-uc-berkeley-symphony-orchestra",
-      "source": "ucb-arts",
-      "sponsored": false,
-      "firstSeen": "2026-12-11"
-    },
-    {
-      "id": "ev-d91420d280",
-      "kind": "comedy-show",
-      "title": "Oakland Improv - All Out Comedy Presents: Challenge Tonight!",
-      "occurrences": [
-        {
-          "start": "2026-12-13T03:30:00.000Z",
-          "end": "2026-12-13T05:00:00.000Z"
-        }
-      ],
-      "venue": "All Out Comedy Theater",
-      "address": "2550 Telegraph Ave., Oakland",
-      "city": "Oakland",
-      "neighborhood": null,
-      "zone": "uptown-oakland",
-      "lat": 37.8152215,
-      "lng": -122.2679707,
-      "cost": {
-        "free": false,
-        "minPerPerson": 12,
-        "maxPerPerson": 12,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "chill"
-      ],
-      "minutes": null,
-      "dateScore": 7,
-      "summary": "A fast improv show from the main stage players using audience suggestions.",
-      "url": "https://www.visitoakland.com/event/oakland-improv-all-out-comedy-presents%3a-challenge-tonight!/32382/",
-      "source": "visit-oakland",
-      "sponsored": false,
-      "firstSeen": "2026-12-11"
-    },
-    {
-      "id": "ev-1f16a41398",
-      "kind": "live-music",
-      "title": "Concert Series: Melford, Davis, Goldberg",
-      "occurrences": [
-        {
-          "start": "2026-12-13T03:30:00.000Z",
-          "end": "2026-12-13T04:30:00.000Z"
-        }
-      ],
-      "venue": "CNMAT (1750 Arch St)",
-      "city": "Berkeley",
-      "neighborhood": null,
-      "zone": "uc-berkeley",
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
+      "setting": "either",
       "vibes": [
         "adventurous",
-        "romantic"
+        "chill"
       ],
       "minutes": null,
-      "dateScore": 8,
-      "summary": "A trio of Myra Melford, Ben Davis and Ben Goldberg plays improvised music at CNMAT.",
-      "url": "https://events.berkeley.edu/live/events/329014-concert-series-melford-davis-goldberg",
-      "source": "ucb-arts",
-      "sponsored": false,
-      "firstSeen": "2026-12-11"
-    },
-    {
-      "id": "ev-2c7161566b",
-      "kind": "live-music",
-      "title": "AfterGlow Chorus: Ring Dem Bells | Holiday Concert in Oakland",
-      "occurrences": [
-        {
-          "start": "2026-12-13T04:00:00.000Z",
-          "end": "2026-12-13T05:30:00.000Z"
-        }
-      ],
-      "venue": "St. Paul's Episcopal Chuirch",
-      "address": "114 Montecito Avenue, Oakland",
-      "city": "Oakland",
-      "neighborhood": null,
-      "zone": "lake-merritt",
-      "lat": 37.8110746,
-      "lng": -122.2601823,
-      "cost": {
-        "free": false,
-        "minPerPerson": 25,
-        "maxPerPerson": 40,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "cozy",
-        "romantic"
-      ],
-      "minutes": null,
-      "dateScore": 7,
-      "summary": "A holiday concert by AfterGlow Chorus mixing classical, carols, spirituals, jazz and soul.",
-      "url": "https://www.visitoakland.com/event/afterglow-chorus%3a-ring-dem-bells-%7c-holiday-concert-in-oakland/36272/",
+      "dateScore": 9,
+      "summary": "Two free weekends of self-guided studio visits with over 180 East Bay artists.",
+      "url": "https://www.visitoakland.com/event/east-bay-open-studios/36133/",
       "source": "visit-oakland",
       "sponsored": false,
-      "firstSeen": "2026-12-11"
+      "firstSeen": "2026-12-13"
     },
     {
-      "id": "ev-113945cb96",
-      "kind": "comedy-show",
-      "title": "All Out Comedy Soft Opening Shows",
+      "id": "ev-25ff9531e6",
+      "kind": "live-music",
+      "title": "Let Us Break Bread Together",
       "occurrences": [
         {
-          "start": "2026-12-13T04:00:00.000Z",
-          "end": "2026-12-13T05:30:00.000Z"
+          "start": "2026-12-14T00:00:00.000Z",
+          "end": "2026-12-14T02:00:00.000Z"
         }
       ],
-      "venue": "All Out Comedy Theater",
-      "address": "2550 Telegraph Avenue, Oakland",
+      "venue": "Oakland Symphony",
+      "address": "1440 Broadway, Ste.#405, Oakland",
       "city": "Oakland",
       "neighborhood": null,
-      "zone": "uptown-oakland",
-      "lat": 37.8152215,
-      "lng": -122.2679707,
+      "zone": "oakland",
+      "lat": 37.8047234,
+      "lng": -122.2705351,
       "cost": {
         "free": false,
         "minPerPerson": null,
@@ -456,55 +209,54 @@
         "note": null
       },
       "rsvpRequired": false,
-      "setting": "inside",
+      "setting": "either",
       "vibes": [
         "social",
-        "chill"
+        "romantic"
       ],
       "minutes": null,
       "dateScore": 7,
-      "summary": "Fast improv shows from the main stage cast, built on audience suggestions.",
-      "url": "https://www.visitoakland.com/event/all-out-comedy-soft-opening-shows/29734/",
+      "summary": "Oakland Symphony holiday party with Kedrick Armstrong, the orchestra and guest musicians.",
+      "url": "https://www.visitoakland.com/event/let-us-break-bread-together/36169/",
       "source": "visit-oakland",
       "sponsored": false,
-      "firstSeen": "2026-12-11"
+      "firstSeen": "2026-12-13"
     },
     {
-      "id": "ev-10931b933b",
-      "kind": "comedy-show",
-      "title": "Critical Hit Comedy",
+      "id": "ev-c5048532cd",
+      "kind": "live-music",
+      "title": "Make the Yuletide Gay",
       "occurrences": [
         {
-          "start": "2026-12-13T04:00:00.000Z",
-          "end": "2026-12-13T06:00:00.000Z"
+          "start": "2026-12-13T08:00:00.000Z"
         }
       ],
-      "venue": null,
-      "address": "4920 Telegraph Avenue Suite B, Oakland",
+      "venue": "Valley Center for Performing Arts",
+      "address": "3500 Mountain Blvd., Oakland",
       "city": "Oakland",
       "neighborhood": null,
-      "zone": "temescal",
-      "lat": 37.8361963,
-      "lng": -122.2622427,
+      "zone": "laurel",
+      "lat": 37.8021738,
+      "lng": -122.1867523,
       "cost": {
         "free": false,
-        "minPerPerson": 12,
-        "maxPerPerson": 15,
+        "minPerPerson": null,
+        "maxPerPerson": null,
         "note": null
       },
       "rsvpRequired": false,
-      "setting": "inside",
+      "setting": "either",
       "vibes": [
-        "social",
-        "chill"
+        "romantic",
+        "cozy"
       ],
       "minutes": null,
-      "dateScore": 8,
-      "summary": "A Saturday night standup show with new comics each week and touring headliners.",
-      "url": "https://www.visitoakland.com/event/critical-hit-comedy/32331/",
+      "dateScore": 7,
+      "summary": "Oakland Gay Men's Chorus holiday show with mistletoe, romance and festive tunes.",
+      "url": "https://www.visitoakland.com/event/make-the-yuletide-gay/36087/",
       "source": "visit-oakland",
       "sponsored": false,
-      "firstSeen": "2026-12-11"
+      "firstSeen": "2026-12-13"
     },
     {
       "id": "hand-bpw-2026-12-13",
@@ -541,6 +293,43 @@
       "url": "https://www.berkeleypaths.org/upcoming-events/2026/12/13/rose-garden-to-vollmer-peak",
       "source": "berkeley-path-wanderers",
       "firstSeen": "2026-12-11"
+    },
+    {
+      "id": "ev-1b806c0c53",
+      "kind": "holiday-market-lights",
+      "title": "BackYard Bazaar - Nido's BackYard Holiday Market!",
+      "occurrences": [
+        {
+          "start": "2026-12-13T20:00:00.000Z",
+          "end": "2026-12-14T00:00:00.000Z"
+        }
+      ],
+      "venue": "Nido's BackYard",
+      "address": "104 Oak St, Oakland",
+      "city": "Oakland",
+      "neighborhood": null,
+      "zone": "jack-london-square",
+      "lat": 37.7917626,
+      "lng": -122.2678021,
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "either",
+      "vibes": [
+        "social",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "Sunday holiday market with over 30 local makers celebrating art made in Oakland.",
+      "url": "https://www.visitoakland.com/event/backyard-bazaar-nidos-backyard-holiday-market!/36236/",
+      "source": "visit-oakland",
+      "sponsored": false,
+      "firstSeen": "2026-12-13"
     },
     {
       "id": "ev-b6e7e16996",
@@ -757,6 +546,43 @@
       "firstSeen": "2026-12-11"
     },
     {
+      "id": "ev-3994c53b8a",
+      "kind": "dinner-out",
+      "title": "FORGE FESTIVITIES: HOLIDAY MOVIE MONDAYS",
+      "occurrences": [
+        {
+          "start": "2026-12-15T01:00:00.000Z",
+          "end": "2026-12-15T04:00:00.000Z"
+        }
+      ],
+      "venue": "Forge",
+      "address": "5900 COLLEGE AVENUE, Oakland",
+      "city": "Oakland",
+      "neighborhood": null,
+      "zone": "rockridge",
+      "lat": 37.8472926,
+      "lng": -122.2518899,
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "cozy",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "Dinner, drinks and a holiday movie every Monday at Forge through late December.",
+      "url": "https://www.visitoakland.com/event/forge-festivities%3a-holiday-movie-mondays/36206/",
+      "source": "visit-oakland",
+      "sponsored": false,
+      "firstSeen": "2026-12-13"
+    },
+    {
       "id": "ev-e17e2ce0e1",
       "kind": "bowling-arcade",
       "title": "Point Richmond Table Tennis",
@@ -800,6 +626,43 @@
       "firstSeen": "2026-12-11"
     },
     {
+      "id": "ev-b8a3a449d1",
+      "kind": "live-music",
+      "title": "Low-volume intimate piano performances at Bar Shiru's Monday Happy Hour",
+      "occurrences": [
+        {
+          "start": "2026-12-15T01:00:00.000Z",
+          "end": "2026-12-15T03:00:00.000Z"
+        }
+      ],
+      "venue": "Bar Shiru",
+      "address": "1611 Telegraph Ave #100, Oakland",
+      "city": "Oakland",
+      "neighborhood": null,
+      "zone": "oakland",
+      "lat": 37.8063737,
+      "lng": -122.2706835,
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "romantic",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "Quiet piano played on a vintage Fender Rhodes during Bar Shiru's Monday happy hour.",
+      "url": "https://www.visitoakland.com/event/low-volume-intimate-piano-performances-at-bar-shirus-monday-happy-hour/32470/",
+      "source": "visit-oakland",
+      "sponsored": false,
+      "firstSeen": "2026-12-13"
+    },
+    {
       "id": "ev-21d770831e",
       "kind": "botanical-garden",
       "title": "Winter Wellness: Yoga, Evening Stroll & Tea Ceremony",
@@ -835,6 +698,43 @@
       "source": "ruth-bancroft-garden",
       "sponsored": false,
       "firstSeen": "2026-12-11"
+    },
+    {
+      "id": "ev-61abf42170",
+      "kind": "game-cafe",
+      "title": "Trivia Night",
+      "occurrences": [
+        {
+          "start": "2026-12-16T03:00:00.000Z",
+          "end": "2026-12-16T05:00:00.000Z"
+        }
+      ],
+      "venue": "Drake's Dealership",
+      "address": "2325 Broadway, Oakland",
+      "city": "Oakland",
+      "neighborhood": null,
+      "zone": "uptown-oakland",
+      "lat": 37.8129915,
+      "lng": -122.2661605,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "Weekly Tuesday trivia hosted by King Trivia at Drake's Dealership.",
+      "url": "https://www.visitoakland.com/event/trivia-night/33060/",
+      "source": "visit-oakland",
+      "sponsored": false,
+      "firstSeen": "2026-12-13"
     },
     {
       "id": "ev-d2c256751f",
@@ -880,41 +780,41 @@
       "firstSeen": "2026-12-11"
     },
     {
-      "id": "ev-6ef87b8615",
-      "kind": "botanical-garden",
-      "title": "Winter Wellness: Sound Bath, Evening Stroll, & Tea Ceremony",
+      "id": "ev-f1359d2807",
+      "kind": "talk-lecture",
+      "title": "Human Flourishing: What Does It Actually Take to Thrive?",
       "occurrences": [
         {
-          "start": "2026-12-16T02:00:00.000Z",
-          "end": "2026-12-16T04:00:00.000Z"
+          "start": "2026-12-17T02:00:00.000Z",
+          "end": "2026-12-17T05:00:00.000Z"
         }
       ],
-      "venue": "The Ruth Bancroft Garden",
-      "address": "1552 Bancroft Road, Walnut Creek",
-      "city": "Walnut Creek",
-      "neighborhood": null,
-      "zone": "walnut-creek",
-      "lat": 37.923495,
-      "lng": -122.036327,
+      "venue": "Scottish Rite Center",
+      "address": "1547 Lakeside Dr, Oakland",
+      "city": "Oakland",
+      "neighborhood": "Lake Merritt",
+      "zone": "lake-merritt",
+      "lat": 37.8028865,
+      "lng": -122.2623535,
       "cost": {
-        "free": false,
-        "minPerPerson": 70,
-        "maxPerPerson": 85,
-        "note": "Few tickets were left when last checked."
+        "free": true,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
       },
       "rsvpRequired": true,
-      "setting": "outside",
+      "setting": "either",
       "vibes": [
-        "chill",
-        "romantic"
+        "social",
+        "chill"
       ],
       "minutes": null,
       "dateScore": 7,
-      "summary": "Sound bath, glowing garden stroll and tea ceremony on a winter evening.",
-      "url": "https://www.ruthbancroftgarden.org/event/sound-bath-12-15/",
-      "source": "ruth-bancroft-garden",
+      "summary": "A free evening on Lake Merritt asking what it takes for people to thrive.",
+      "url": "https://www.visitoakland.com/event/human-flourishing%3a-what-does-it-actually-take-to-thrive%3f/36268/",
+      "source": "visit-oakland",
       "sponsored": false,
-      "firstSeen": "2026-12-11"
+      "firstSeen": "2026-12-13"
     },
     {
       "id": "ev-4084ee9d1c",
@@ -1023,6 +923,42 @@
       "source": "bampfa",
       "sponsored": false,
       "firstSeen": "2026-12-11"
+    },
+    {
+      "id": "ev-ef42af959e",
+      "kind": "cheap-eats-crawl",
+      "title": "Jolly Jack London! Holiday Bar Crawl",
+      "occurrences": [
+        {
+          "start": "2026-12-18T01:00:00.000Z"
+        }
+      ],
+      "venue": "333 Broadway",
+      "address": "333 Broadway, Oakland, CA 94607, Oakland",
+      "city": "Oakland",
+      "neighborhood": "Jack London",
+      "zone": "jack-london-square",
+      "lat": 37.7973435,
+      "lng": -122.2760238,
+      "cost": {
+        "free": false,
+        "minPerPerson": 10,
+        "maxPerPerson": 10,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "either",
+      "vibes": [
+        "social",
+        "adventurous"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "A holiday-themed food and drink crawl through Jack London's bars, breweries and restaurants.",
+      "url": "https://www.visitoakland.com/event/jolly-jack-london!-holiday-bar-crawl/36233/",
+      "source": "visit-oakland",
+      "sponsored": false,
+      "firstSeen": "2026-12-13"
     },
     {
       "id": "ev-75d359f951",

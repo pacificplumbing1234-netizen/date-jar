@@ -8,6 +8,8 @@
     "city": "Livermore",
     "neighborhood": "Downtown",
     "geocodeQuery": "206 South J Street, Livermore, California",
+    "lat": 37.68078,
+    "lng": -121.76827,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -41,9 +43,7 @@
     "endTime": "13:00",
     "monthsOff": [],
     "seasonStart": null,
-    "seasonEnd": null,
-    "lat": 37.68078,
-    "lng": -121.76827
+    "seasonEnd": null
   },
   {
     "id": "livermore-thursday-farmers-market",
@@ -54,6 +54,8 @@
     "city": "Livermore",
     "neighborhood": "Downtown",
     "geocodeQuery": "Carnegie Park, Livermore, California",
+    "lat": 37.67963,
+    "lng": -121.76856,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -91,9 +93,7 @@
       12
     ],
     "seasonStart": null,
-    "seasonEnd": null,
-    "lat": 37.67963,
-    "lng": -121.76856
+    "seasonEnd": null
   },
   {
     "id": "pleasanton-saturday-farmers-market",
@@ -104,6 +104,8 @@
     "city": "Pleasanton",
     "neighborhood": null,
     "geocodeQuery": "46 West Angela Street, Pleasanton, California",
+    "lat": 37.65927,
+    "lng": -121.87575,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -133,9 +135,7 @@
     "endTime": "13:00",
     "monthsOff": [],
     "seasonStart": null,
-    "seasonEnd": null,
-    "lat": 37.65927,
-    "lng": -121.87575
+    "seasonEnd": null
   },
   {
     "id": "danville-saturday-farmers-market",
@@ -146,6 +146,8 @@
     "city": "Danville",
     "neighborhood": null,
     "geocodeQuery": "205 Railroad Avenue, Danville, California",
+    "lat": 37.82079,
+    "lng": -122.00049,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -175,9 +177,7 @@
     "endTime": "13:00",
     "monthsOff": [],
     "seasonStart": null,
-    "seasonEnd": null,
-    "lat": 37.82079,
-    "lng": -122.00049
+    "seasonEnd": null
   },
   {
     "id": "san-ramon-saturday-farmers-market",
@@ -188,6 +188,8 @@
     "city": "San Ramon",
     "neighborhood": "Bishop Ranch",
     "geocodeQuery": "6000 Bollinger Canyon Road, San Ramon, California",
+    "lat": 37.76269,
+    "lng": -121.95899,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -221,9 +223,7 @@
     "endTime": "13:00",
     "monthsOff": [],
     "seasonStart": null,
-    "seasonEnd": null,
-    "lat": 37.76269,
-    "lng": -121.95899
+    "seasonEnd": null
   },
   {
     "id": "dublin-thursday-farmers-market",
@@ -234,6 +234,8 @@
     "city": "Dublin",
     "neighborhood": null,
     "geocodeQuery": "4201 Central Parkway, Dublin, California",
+    "lat": 37.71024,
+    "lng": -121.87543,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -263,9 +265,7 @@
     "endTime": "20:00",
     "monthsOff": [],
     "seasonStart": "04-01",
-    "seasonEnd": "09-23",
-    "lat": 37.71024,
-    "lng": -121.87543
+    "seasonEnd": "09-23"
   },
   {
     "id": "duarte-garage-open-house-livermore",
@@ -276,6 +276,8 @@
     "city": "Livermore",
     "neighborhood": null,
     "geocodeQuery": "Duarte Garage, Livermore, California",
+    "lat": 37.69088,
+    "lng": -121.77564,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -308,9 +310,7 @@
       12
     ],
     "seasonStart": null,
-    "seasonEnd": null,
-    "lat": 37.69088,
-    "lng": -121.77564
+    "seasonEnd": null
   },
   {
     "id": "hagemann-ranch-open-house-livermore",
@@ -321,6 +321,8 @@
     "city": "Livermore",
     "neighborhood": null,
     "geocodeQuery": "455 Olivina Avenue, Livermore, California",
+    "lat": 37.6823,
+    "lng": -121.79729,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -353,9 +355,7 @@
       12
     ],
     "seasonStart": null,
-    "seasonEnd": null,
-    "lat": 37.6823,
-    "lng": -121.79729
+    "seasonEnd": null
   },
   {
     "id": "ravenswood-docent-tours-second-sunday-livermore",
@@ -366,6 +366,8 @@
     "city": "Livermore",
     "neighborhood": "Livermore wine country",
     "geocodeQuery": "2647 Arroyo Road, Livermore, California",
+    "lat": 37.65279,
+    "lng": -121.77028,
     "cost": {
       "free": null,
       "minPerPerson": null,
@@ -396,9 +398,7 @@
     "endTime": "16:00",
     "monthsOff": [],
     "seasonStart": null,
-    "seasonEnd": null,
-    "lat": 37.65279,
-    "lng": -121.77028
+    "seasonEnd": null
   },
   {
     "id": "ravenswood-docent-tours-fourth-sunday-livermore",
@@ -409,6 +409,8 @@
     "city": "Livermore",
     "neighborhood": "Livermore wine country",
     "geocodeQuery": "2647 Arroyo Road, Livermore, California",
+    "lat": 37.65279,
+    "lng": -121.77028,
     "cost": {
       "free": null,
       "minPerPerson": null,
@@ -439,9 +441,7 @@
     "endTime": "16:00",
     "monthsOff": [],
     "seasonStart": null,
-    "seasonEnd": null,
-    "lat": 37.65279,
-    "lng": -121.77028
+    "seasonEnd": null
   },
   {
     "id": "livermore-valley-wine-wednesday",
@@ -452,6 +452,8 @@
     "city": "Livermore",
     "neighborhood": "Livermore wine country",
     "geocodeQuery": "Tesla Road, Alameda County, California",
+    "lat": 37.6651,
+    "lng": -121.72593,
     "cost": {
       "free": null,
       "minPerPerson": null,
@@ -481,9 +483,7 @@
     "endTime": "20:00",
     "monthsOff": [],
     "seasonStart": "11-25",
-    "seasonEnd": "12-30",
-    "lat": 37.6651,
-    "lng": -121.72593
+    "seasonEnd": "12-30"
   },
   {
     "id": "wood-family-vineyards-fun-friday-music-livermore",
@@ -494,6 +494,8 @@
     "city": "Livermore",
     "neighborhood": null,
     "geocodeQuery": "2407 Research Drive, Livermore, California",
+    "lat": 37.67517,
+    "lng": -121.7201,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -525,9 +527,7 @@
     "endTime": "20:00",
     "monthsOff": [],
     "seasonStart": null,
-    "seasonEnd": null,
-    "lat": 37.67517,
-    "lng": -121.7201
+    "seasonEnd": null
   },
   {
     "id": "wood-family-vineyards-wednesday-acoustic-music-livermore",
@@ -538,6 +538,8 @@
     "city": "Livermore",
     "neighborhood": null,
     "geocodeQuery": "2407 Research Drive, Livermore, California",
+    "lat": 37.67517,
+    "lng": -121.7201,
     "cost": {
       "free": null,
       "minPerPerson": null,
@@ -567,9 +569,7 @@
     "endTime": "19:00",
     "monthsOff": [],
     "seasonStart": null,
-    "seasonEnd": null,
-    "lat": 37.67517,
-    "lng": -121.7201
+    "seasonEnd": null
   },
   {
     "id": "tri-valley-stargazers-monthly-meeting-livermore",
@@ -580,6 +580,8 @@
     "city": "Livermore",
     "neighborhood": null,
     "geocodeQuery": "1893 North Vasco Road, Livermore, California",
+    "lat": 37.72033,
+    "lng": -121.72366,
     "cost": {
       "free": null,
       "minPerPerson": null,
@@ -612,9 +614,7 @@
       12
     ],
     "seasonStart": null,
-    "seasonEnd": null,
-    "lat": 37.72033,
-    "lng": -121.72366
+    "seasonEnd": null
   },
   {
     "id": "pleasanton-concerts-in-the-park",
@@ -625,6 +625,8 @@
     "city": "Pleasanton",
     "neighborhood": "Downtown",
     "geocodeQuery": "Lions Wayside Park, Pleasanton, California",
+    "lat": 37.66031,
+    "lng": -121.87365,
     "cost": {
       "free": null,
       "minPerPerson": null,
@@ -654,9 +656,7 @@
     "endTime": null,
     "monthsOff": [],
     "seasonStart": "06-05",
-    "seasonEnd": "08-28",
-    "lat": 37.66031,
-    "lng": -121.87365
+    "seasonEnd": "08-28"
   },
   {
     "id": "livermore-tuesday-tunes",
@@ -667,6 +667,8 @@
     "city": "Livermore",
     "neighborhood": "Downtown",
     "geocodeQuery": "Bankhead Theater, 2400 First Street, Livermore, California",
+    "lat": 37.68338,
+    "lng": -121.76831,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -696,9 +698,7 @@
     "endTime": null,
     "monthsOff": [],
     "seasonStart": "06-02",
-    "seasonEnd": "08-25",
-    "lat": 37.68338,
-    "lng": -121.76831
+    "seasonEnd": "08-25"
   },
   {
     "id": "san-ramon-summer-concerts",
@@ -709,6 +709,8 @@
     "city": "San Ramon",
     "neighborhood": null,
     "geocodeQuery": "Central Park, 12501 Alcosta Boulevard, San Ramon, California",
+    "lat": 37.7664,
+    "lng": -121.95356,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -738,9 +740,7 @@
     "endTime": null,
     "monthsOff": [],
     "seasonStart": "07-12",
-    "seasonEnd": "08-02",
-    "lat": 37.7664,
-    "lng": -121.95356
+    "seasonEnd": "08-02"
   },
   {
     "id": "danville-music-in-the-park",
@@ -751,6 +751,8 @@
     "city": "Danville",
     "neighborhood": "Downtown",
     "geocodeQuery": "Danville Community Center, Danville, California",
+    "lat": 37.82058,
+    "lng": -121.99595,
     "cost": {
       "free": null,
       "minPerPerson": null,
@@ -780,9 +782,7 @@
     "endTime": null,
     "monthsOff": [],
     "seasonStart": "06-13",
-    "seasonEnd": "07-25",
-    "lat": 37.82058,
-    "lng": -121.99595
+    "seasonEnd": "07-25"
   },
   {
     "id": "danville-moonlight-movies",
@@ -793,6 +793,8 @@
     "city": "Danville",
     "neighborhood": "Downtown",
     "geocodeQuery": "Danville Community Center, Danville, California",
+    "lat": 37.82058,
+    "lng": -121.99595,
     "cost": {
       "free": null,
       "minPerPerson": null,
@@ -822,8 +824,6 @@
     "endTime": null,
     "monthsOff": [],
     "seasonStart": "06-19",
-    "seasonEnd": "07-31",
-    "lat": 37.82058,
-    "lng": -121.99595
+    "seasonEnd": "07-31"
   }
 ]

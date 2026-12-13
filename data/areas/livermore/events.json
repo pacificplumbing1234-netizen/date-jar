@@ -1,4 +1,487 @@
 {
-  "generatedAt": null,
-  "events": []
+  "generatedAt": "2026-12-13T17:46:11.928Z",
+  "events": [
+    {
+      "id": "ev-40f0529a34",
+      "kind": "brunch",
+      "title": "Holiday Brunch",
+      "occurrences": [
+        {
+          "start": "2026-12-15T18:00:00.000Z",
+          "end": "2026-12-15T20:00:00.000Z"
+        }
+      ],
+      "venue": null,
+      "city": "Danville",
+      "neighborhood": null,
+      "zone": "tv-danville",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "cozy",
+        "social"
+      ],
+      "minutes": 120,
+      "dateScore": 6,
+      "summary": "A holiday brunch from 10 am to noon at an address in downtown Danville.",
+      "url": "https://www.danville.ca.gov/Calendar.aspx?EID=4068",
+      "source": "danville-town",
+      "sponsored": false,
+      "firstSeen": "2026-12-13"
+    },
+    {
+      "id": "ev-762ed23fe3",
+      "kind": "theater",
+      "title": "Movie Screening: Daddy's Home",
+      "occurrences": [
+        {
+          "start": "2026-12-18T01:00:00.000Z",
+          "end": "2026-12-18T02:45:00.000Z"
+        }
+      ],
+      "venue": "Dublin Library",
+      "address": "200 Civic Plaza, Dublin",
+      "city": "Dublin",
+      "neighborhood": null,
+      "zone": "tv-dublin",
+      "lat": 37.70287,
+      "lng": -121.91889,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": true,
+      "setting": "inside",
+      "vibes": [
+        "cozy",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "Library screening of the PG-13 comedy Daddy's Home for teens and adults.",
+      "url": "https://aclibrary.bibliocommons.com/events/6ae928bc377296003a508e36",
+      "source": "dublin-library",
+      "sponsored": false,
+      "firstSeen": "2026-12-13"
+    },
+    {
+      "id": "ev-3e71d3689d",
+      "kind": "wine-cider-tasting",
+      "title": "Two Ways to Toast! A Still and Sparkling Holiday Tasting",
+      "occurrences": [
+        {
+          "start": "2026-12-18T02:00:00.000Z",
+          "end": "2026-12-18T04:00:00.000Z"
+        }
+      ],
+      "venue": "Darcie Kent Estate Winery",
+      "address": "7000 Tesla Road, Livermore",
+      "city": "Livermore",
+      "neighborhood": null,
+      "zone": "tv-livermore-wine-country",
+      "lat": 37.6655,
+      "lng": -121.70619,
+      "cost": {
+        "free": false,
+        "minPerPerson": 50,
+        "maxPerPerson": 60,
+        "note": null
+      },
+      "rsvpRequired": true,
+      "setting": "inside",
+      "vibes": [
+        "romantic",
+        "cozy"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "Evening side-by-side tasting of three estate wines, each poured still and sparkling, with a holiday spread.",
+      "url": "https://darciekent.wine/event/two-ways-to-taste-a-still-and-sparkling-holiday-tasting/",
+      "source": "darcie-kent-estate",
+      "sponsored": false,
+      "firstSeen": "2026-12-13"
+    },
+    {
+      "id": "ev-317dc63d7c",
+      "kind": "outdoor-movie",
+      "title": "Dive-In Movie: Grinch",
+      "occurrences": [
+        {
+          "start": "2026-12-19T02:30:00.000Z",
+          "end": "2026-12-19T05:30:00.000Z"
+        }
+      ],
+      "venue": "4201 Central Parkway",
+      "city": "Dublin",
+      "neighborhood": null,
+      "zone": "tv-dublin",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "outside",
+      "vibes": [
+        "chill",
+        "social"
+      ],
+      "minutes": 180,
+      "dateScore": 6,
+      "summary": "Outdoor dive-in screening of Grinch, with the film shown under the open sky.",
+      "url": "https://dublin.ca.gov/m/calendar/event/detail/8058",
+      "source": "dublin-city",
+      "sponsored": false,
+      "firstSeen": "2026-12-13"
+    },
+    {
+      "id": "ev-be0cca387f",
+      "kind": "live-music",
+      "title": "Summer Night City - The ABBA Tribute",
+      "occurrences": [
+        {
+          "start": "2026-12-19T03:30:00.000Z"
+        }
+      ],
+      "venue": "Firehouse Arts Center",
+      "address": "4444 Railroad Ave., Pleasanton",
+      "city": "Pleasanton",
+      "neighborhood": null,
+      "zone": "tv-pleasanton",
+      "lat": 37.66092,
+      "lng": -121.87364,
+      "cost": {
+        "free": false,
+        "minPerPerson": 45,
+        "maxPerPerson": 52,
+        "note": null
+      },
+      "rsvpRequired": true,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "romantic"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "ABBA tribute show with costumes, harmonies and hits from the disco era.",
+      "url": "https://www.firehousearts.org/calendar-event/summer-night-city/",
+      "source": "firehouse-arts",
+      "sponsored": false,
+      "firstSeen": "2026-12-13"
+    },
+    {
+      "id": "ev-1126e7d8a6",
+      "kind": "game-cafe",
+      "title": "Chess Hour",
+      "occurrences": [
+        {
+          "start": "2026-12-19T19:00:00.000Z",
+          "end": "2026-12-19T20:00:00.000Z"
+        },
+        {
+          "start": "2026-12-26T19:00:00.000Z",
+          "end": "2026-12-26T20:00:00.000Z"
+        }
+      ],
+      "venue": "San Ramon Library",
+      "address": "100 Montgomery Street, San Ramon",
+      "city": "San Ramon",
+      "neighborhood": null,
+      "zone": "tv-san-ramon",
+      "lat": 37.76437,
+      "lng": -121.95329,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": true,
+      "setting": "inside",
+      "vibes": [
+        "chill",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "Drop-in chess games at the library, with boards provided, open to all ages and levels.",
+      "url": "https://ccclib.bibliocommons.com/events/68bf2a554d5cf93f10282874",
+      "source": "san-ramon-library-events",
+      "sponsored": false,
+      "firstSeen": "2026-12-13"
+    },
+    {
+      "id": "ev-699d30dbac",
+      "kind": "theater",
+      "title": "Golden Follies Holiday Performance at the Dublin Senior Center",
+      "occurrences": [
+        {
+          "start": "2026-12-19T21:00:00.000Z",
+          "end": "2026-12-20T00:00:00.000Z"
+        }
+      ],
+      "venue": "Dublin Senior Center",
+      "city": "Dublin",
+      "neighborhood": null,
+      "zone": "tv-dublin",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "cozy"
+      ],
+      "minutes": 180,
+      "dateScore": 6,
+      "summary": "Afternoon holiday show by the Golden Follies at the Dublin Senior Center.",
+      "url": "https://dublin.ca.gov/m/calendar/event/detail/8038",
+      "source": "dublin-city",
+      "sponsored": false,
+      "firstSeen": "2026-12-13"
+    },
+    {
+      "id": "ev-83f39bc660",
+      "kind": "live-music",
+      "title": "Mitch Polzak is Coming to Town a Christmas Concert for Culinary Angels",
+      "occurrences": [
+        {
+          "start": "2026-12-20T02:00:00.000Z",
+          "end": "2026-12-20T05:30:00.000Z"
+        }
+      ],
+      "venue": "3 Steves Winery",
+      "address": "5700 Greenville Rd, Livermore",
+      "city": "Livermore",
+      "neighborhood": null,
+      "zone": "tv-livermore-wine-country",
+      "lat": 37.65019,
+      "lng": -121.6965,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": true,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "active"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "Rockabilly Christmas show with twangy guitar and honky-tonk swing at a winery.",
+      "url": "https://3steveswinery.com/event/mitch-polzak-is-coming-to-town-a-christmas-concert/",
+      "source": "three-steves-winery",
+      "sponsored": false,
+      "firstSeen": "2026-12-13"
+    },
+    {
+      "id": "ev-bcdd97ccc9",
+      "kind": "live-music",
+      "title": "Phil of Genesis - A Musical Tribute to Phil Collins & Genesis",
+      "occurrences": [
+        {
+          "start": "2026-12-20T03:30:00.000Z"
+        }
+      ],
+      "venue": "Firehouse Arts Center",
+      "address": "4444 Railroad Ave., Pleasanton",
+      "city": "Pleasanton",
+      "neighborhood": null,
+      "zone": "tv-pleasanton",
+      "lat": 37.66092,
+      "lng": -121.87364,
+      "cost": {
+        "free": false,
+        "minPerPerson": 29,
+        "maxPerPerson": 38,
+        "note": null
+      },
+      "rsvpRequired": true,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "Tribute band playing Phil Collins and Genesis hits for a singalong crowd.",
+      "url": "https://www.firehousearts.org/calendar-event/phil-of-genesis/",
+      "source": "firehouse-arts",
+      "sponsored": false,
+      "firstSeen": "2026-12-13"
+    },
+    {
+      "id": "ev-c32fedc91d",
+      "kind": "seasonal",
+      "title": "Winter Craft Festival",
+      "occurrences": [
+        {
+          "start": "2026-12-21T23:00:00.000Z",
+          "end": "2026-12-22T01:00:00.000Z"
+        }
+      ],
+      "venue": "Dublin Library",
+      "address": "200 Civic Plaza, Dublin",
+      "city": "Dublin",
+      "neighborhood": null,
+      "zone": "tv-dublin",
+      "lat": 37.70287,
+      "lng": -121.91889,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": true,
+      "setting": "inside",
+      "vibes": [
+        "cozy",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "Library craft festival for last minute holiday gifts, with wrapping and goody bags.",
+      "url": "https://aclibrary.bibliocommons.com/events/6ae92872901b02002cc6fe43",
+      "source": "dublin-library",
+      "sponsored": false,
+      "firstSeen": "2026-12-13"
+    },
+    {
+      "id": "ev-7d8de4f5ca",
+      "kind": "dinner-out",
+      "title": "Cabernet Franc Feast at Locanda Wine Bar",
+      "occurrences": [
+        {
+          "start": "2026-12-23T02:00:00.000Z",
+          "end": "2026-12-23T05:30:00.000Z"
+        }
+      ],
+      "venue": "Locanda Wine Bar",
+      "city": "Livermore",
+      "neighborhood": "Downtown Livermore",
+      "zone": "tv-livermore-wine-country",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "romantic",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "Five-course Italian dinner with four Livermore wineries pouring Cabernet Franc pairings.",
+      "url": "https://cudaridgewines.com/event/cabernet-franc-feast-at-locanda-wine-bar/",
+      "source": "cuda-ridge-wines",
+      "sponsored": false,
+      "firstSeen": "2026-12-13"
+    },
+    {
+      "id": "ev-7e32d1f612",
+      "kind": "bowling-arcade",
+      "title": "The Great Holiday Escape: Teen & Adult Escape Room",
+      "occurrences": [
+        {
+          "start": "2026-12-29T18:00:00.000Z",
+          "end": "2026-12-29T19:00:00.000Z"
+        },
+        {
+          "start": "2026-12-29T20:00:00.000Z",
+          "end": "2026-12-29T21:00:00.000Z"
+        },
+        {
+          "start": "2026-12-29T22:00:00.000Z",
+          "end": "2026-12-29T23:00:00.000Z"
+        },
+        {
+          "start": "2026-12-30T00:00:00.000Z",
+          "end": "2026-12-30T01:00:00.000Z"
+        },
+        {
+          "start": "2026-12-30T02:00:00.000Z",
+          "end": "2026-12-30T03:00:00.000Z"
+        }
+      ],
+      "venue": "Dublin Library",
+      "address": "200 Civic Plaza, Dublin",
+      "city": "Dublin",
+      "neighborhood": null,
+      "zone": "tv-dublin",
+      "lat": 37.70287,
+      "lng": -121.91889,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": true,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "adventurous"
+      ],
+      "minutes": 60,
+      "dateScore": 7,
+      "summary": "Solve puzzles to stop the Wet Bandits in a one-hour teen and adult escape room.",
+      "url": "https://aclibrary.bibliocommons.com/events/6af25877fb96d55bb889e9f8",
+      "source": "dublin-library",
+      "sponsored": false,
+      "firstSeen": "2026-12-13"
+    },
+    {
+      "id": "ev-d989227531",
+      "kind": "live-music",
+      "title": "New Year's Eve Party: Battle of the Decades",
+      "occurrences": [
+        {
+          "start": "2027-01-01T04:00:00.000Z"
+        }
+      ],
+      "venue": "Barrel Room at Concannon",
+      "city": "Livermore",
+      "neighborhood": null,
+      "zone": "tv-livermore-wine-country",
+      "cost": {
+        "free": false,
+        "minPerPerson": 125,
+        "maxPerPerson": 125,
+        "note": null
+      },
+      "rsvpRequired": true,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "active"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "New Year's Eve party with dueling pianos, dancing, food, wine and a midnight balloon drop.",
+      "url": "https://cudaridgewines.com/event/new-years-eve-party-2026/",
+      "source": "cuda-ridge-wines",
+      "sponsored": false,
+      "firstSeen": "2026-12-13"
+    }
+  ]
 }
