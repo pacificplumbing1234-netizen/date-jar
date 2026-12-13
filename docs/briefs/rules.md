@@ -6,7 +6,7 @@ Quality matters more than count. A wrong fact sends two people to a closed door,
 
 Repository root (your working directory for commands): `{{REPO}}`
 
-Write only the file your assignment names. Do not edit any other file in the repository except `data/areas/{{AREA_ID}}/dropped.json` (see "What you leave out"), do not run git, and do not run `npm run geocode`, `npm run validate`, the pipeline or a build: other researchers are writing other files at the same time. Scratch files go in `{{SCRATCH}}`.
+Write only the file your assignment names, plus your list of what you left out (below). Do not edit any other file in the repository, do not run git, and do not run `npm run geocode`, `npm run validate`, the pipeline or a build: other researchers are writing other files at the same time. Scratch files go in `{{SCRATCH}}`.
 
 **Write as you go.** Keep your entries in a small build script in your scratch folder and rewrite the output file after every five or so entries, so that nothing is lost if you are stopped. (A researcher in the last city hit a usage limit near the end; its work survived only because of this.)
 
@@ -39,7 +39,7 @@ Write only the file your assignment names. Do not edit any other file in the rep
 
 ## What you leave out
 
-Append one line per candidate you weighed and did not write to `data/areas/{{AREA_ID}}/dropped.json` (a JSON array; read it first and keep what is there, and do not repeat a name already in it):
+Write one line per candidate you weighed and did not write to `{{SCRATCH}}/dropped.json` (a JSON array; other researchers write their own, and all of them are merged into the area's `dropped.json` afterwards). Skip names already listed under "Already in the catalog, or already left out":
 
 ```json
 { "name": "Example Bistro", "city": "Livermore", "reason": "closed", "note": "Its own site says it closed in October.", "checked": "{{TODAY}}" }

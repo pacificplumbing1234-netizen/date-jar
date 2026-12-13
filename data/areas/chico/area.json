@@ -1,0 +1,35 @@
+{
+  "id": "chico",
+  "name": "Chico",
+  "covers": "Chico, Paradise, Oroville and the towns around them",
+  "wideName": "Butte County",
+  "status": "draft",
+  "timeZone": "America/Los_Angeles",
+  "start": {
+    "label": "downtown Chico",
+    "lat": 39.7283,
+    "lng": -121.8389
+  },
+  "box": {
+    "south": 39.1,
+    "west": -122.66,
+    "north": 40.36,
+    "east": -121.02
+  },
+  "neighbors": [],
+  "nameSaid": "Chico",
+  "wideSaid": "Butte County",
+  "drive": {
+    "minutesPerKm": 1,
+    "plusMinutes": 5
+  },
+  "press": [
+    "chicoer.com",
+    "newsreview.com",
+    "orovillemr.com",
+    "paradisepost.com",
+    "actionnewsnow.com",
+    "kcra.com",
+    "sfchronicle.com"
+  ]
+}

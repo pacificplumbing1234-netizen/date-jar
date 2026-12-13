@@ -1,0 +1,196 @@
+[
+  {
+    "id": "pt-petaluma",
+    "name": "Petaluma",
+    "aliases": [
+      "petaluma"
+    ],
+    "wide": true,
+    "geocodeQuery": "Petaluma, California",
+    "lat": 38.23258,
+    "lng": -122.63647
+  },
+  {
+    "id": "pt-downtown-petaluma",
+    "name": "Downtown Petaluma",
+    "aliases": [
+      "downtown petaluma",
+      "historic downtown petaluma"
+    ],
+    "geocodeQuery": "Walnut Park, Petaluma, California",
+    "lat": 38.23194,
+    "lng": -122.63654
+  },
+  {
+    "id": "pt-east-petaluma",
+    "name": "East Petaluma",
+    "aliases": [
+      "east petaluma",
+      "east side petaluma"
+    ],
+    "geocodeQuery": "Lucchesi Park, Petaluma, California",
+    "lat": 38.25341,
+    "lng": -122.62919
+  },
+  {
+    "id": "pt-penngrove",
+    "name": "Penngrove",
+    "aliases": [
+      "penngrove"
+    ],
+    "geocodeQuery": "Penngrove, California",
+    "lat": 38.29758,
+    "lng": -122.67566
+  },
+  {
+    "id": "pt-cotati",
+    "name": "Cotati",
+    "aliases": [
+      "cotati"
+    ],
+    "geocodeQuery": "Cotati, California",
+    "lat": 38.32668,
+    "lng": -122.70684
+  },
+  {
+    "id": "pt-rohnert-park",
+    "name": "Rohnert Park",
+    "aliases": [
+      "rohnert park",
+      "sonoma state"
+    ],
+    "wide": true,
+    "geocodeQuery": "Rohnert Park, California",
+    "lat": 38.33964,
+    "lng": -122.7011
+  },
+  {
+    "id": "pt-santa-rosa",
+    "name": "Santa Rosa",
+    "aliases": [
+      "santa rosa"
+    ],
+    "wide": true,
+    "geocodeQuery": "Santa Rosa, California",
+    "lat": 38.44049,
+    "lng": -122.7141
+  },
+  {
+    "id": "pt-railroad-square",
+    "name": "Railroad Square, Santa Rosa",
+    "aliases": [
+      "railroad square",
+      "downtown santa rosa",
+      "old courthouse square"
+    ],
+    "geocodeQuery": "Railroad Square, Santa Rosa, California",
+    "lat": 38.43738,
+    "lng": -122.72023
+  },
+  {
+    "id": "pt-sonoma",
+    "name": "Sonoma",
+    "aliases": [
+      "sonoma"
+    ],
+    "wide": true,
+    "geocodeQuery": "Sonoma, California",
+    "lat": 38.51108,
+    "lng": -122.84734
+  },
+  {
+    "id": "pt-sonoma-plaza",
+    "name": "Sonoma Plaza",
+    "aliases": [
+      "sonoma plaza",
+      "the plaza in sonoma"
+    ],
+    "geocodeQuery": "Sonoma Plaza, Sonoma, California",
+    "lat": 38.29281,
+    "lng": -122.4577
+  },
+  {
+    "id": "pt-glen-ellen",
+    "name": "Glen Ellen",
+    "aliases": [
+      "glen ellen"
+    ],
+    "geocodeQuery": "Glen Ellen, California",
+    "lat": 38.35553,
+    "lng": -122.53907
+  },
+  {
+    "id": "pt-kenwood",
+    "name": "Kenwood",
+    "aliases": [
+      "kenwood"
+    ],
+    "geocodeQuery": "Kenwood, California",
+    "lat": 38.41356,
+    "lng": -122.53475
+  },
+  {
+    "id": "pt-sebastopol",
+    "name": "Sebastopol",
+    "aliases": [
+      "sebastopol"
+    ],
+    "geocodeQuery": "Sebastopol, California",
+    "lat": 38.4021,
+    "lng": -122.82422
+  },
+  {
+    "id": "pt-novato",
+    "name": "Novato",
+    "aliases": [
+      "novato"
+    ],
+    "wide": true,
+    "geocodeQuery": "Novato, California",
+    "lat": 38.1062,
+    "lng": -122.56812
+  },
+  {
+    "id": "pt-point-reyes",
+    "name": "Point Reyes Station",
+    "aliases": [
+      "point reyes station",
+      "point reyes"
+    ],
+    "geocodeQuery": "Point Reyes Station, California",
+    "lat": 38.08751,
+    "lng": -122.81449
+  },
+  {
+    "id": "pt-bodega-bay",
+    "name": "Bodega Bay",
+    "aliases": [
+      "bodega bay",
+      "bodega"
+    ],
+    "geocodeQuery": "Bodega Bay, California",
+    "lat": 38.32165,
+    "lng": -123.02884
+  },
+  {
+    "id": "pt-tomales",
+    "name": "Tomales and Valley Ford",
+    "aliases": [
+      "tomales",
+      "valley ford"
+    ],
+    "geocodeQuery": "Tomales, California",
+    "lat": 38.24681,
+    "lng": -122.9063
+  },
+  {
+    "id": "pt-healdsburg",
+    "name": "Healdsburg",
+    "aliases": [
+      "healdsburg"
+    ],
+    "geocodeQuery": "Healdsburg, California",
+    "lat": 38.61068,
+    "lng": -122.87014
+  }
+]

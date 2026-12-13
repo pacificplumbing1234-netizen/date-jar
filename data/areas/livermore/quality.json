@@ -9,14 +9,12 @@
   "factCheck": {
     "checked": "2026-12-13",
     "entries": 51,
-    "claims": 218,
-    "confirmed": 199,
+    "claims": 234,
+    "confirmed": 201,
     "wrong": 7,
-    "notStated": 12,
+    "notStated": 26,
     "wrongEntries": 7,
-    "closed": [
-      "shadow-cliffs-boat-rentals"
-    ],
+    "closed": [],
     "errorUpper95": 0.2424
   },
   "audit": {

@@ -1,0 +1,177 @@
+[
+  {
+    "id": "ch-chico",
+    "name": "Chico",
+    "aliases": [
+      "chico"
+    ],
+    "wide": true,
+    "geocodeQuery": "Chico, California",
+    "lat": 39.72849,
+    "lng": -121.83748
+  },
+  {
+    "id": "ch-downtown-chico",
+    "name": "Downtown Chico",
+    "aliases": [
+      "downtown chico"
+    ],
+    "geocodeQuery": "City Plaza, Chico, California",
+    "lat": 39.72831,
+    "lng": -121.83888
+  },
+  {
+    "id": "ch-chico-state",
+    "name": "Chico State",
+    "aliases": [
+      "chico state",
+      "csu chico",
+      "csuchico",
+      "california state university, chico"
+    ],
+    "geocodeQuery": "California State University Chico, Chico, California",
+    "lat": 39.7295,
+    "lng": -121.84811
+  },
+  {
+    "id": "ch-lower-bidwell",
+    "name": "Lower Bidwell Park",
+    "aliases": [
+      "lower bidwell",
+      "bidwell park",
+      "one mile"
+    ],
+    "geocodeQuery": "Lower Bidwell Park, Chico, California",
+    "lat": 39.7455,
+    "lng": -121.81142
+  },
+  {
+    "id": "ch-upper-bidwell",
+    "name": "Upper Bidwell Park",
+    "aliases": [
+      "upper bidwell",
+      "horseshoe lake",
+      "monkey face"
+    ],
+    "geocodeQuery": "Upper Bidwell Park, Chico, California",
+    "lat": 39.78584,
+    "lng": -121.74149
+  },
+  {
+    "id": "ch-north-chico",
+    "name": "North Chico",
+    "aliases": [
+      "north chico"
+    ],
+    "geocodeQuery": "North Valley Plaza, Chico, California",
+    "lat": 39.75975,
+    "lng": -121.84645
+  },
+  {
+    "id": "ch-durham",
+    "name": "Durham",
+    "aliases": [
+      "durham"
+    ],
+    "geocodeQuery": "Durham, California",
+    "lat": 39.62508,
+    "lng": -121.80329
+  },
+  {
+    "id": "ch-paradise",
+    "name": "Paradise",
+    "aliases": [
+      "paradise"
+    ],
+    "wide": true,
+    "geocodeQuery": "Paradise, California",
+    "lat": 39.75961,
+    "lng": -121.62192
+  },
+  {
+    "id": "ch-magalia",
+    "name": "Magalia",
+    "aliases": [
+      "magalia"
+    ],
+    "geocodeQuery": "Magalia, California",
+    "lat": 39.82199,
+    "lng": -121.60999
+  },
+  {
+    "id": "ch-butte-creek",
+    "name": "Butte Creek Canyon",
+    "aliases": [
+      "butte creek canyon",
+      "honey run"
+    ],
+    "geocodeQuery": "Honey Run Road, Butte County, California",
+    "lat": 39.74746,
+    "lng": -121.65293
+  },
+  {
+    "id": "ch-oroville",
+    "name": "Oroville",
+    "aliases": [
+      "oroville"
+    ],
+    "wide": true,
+    "geocodeQuery": "Oroville, California",
+    "lat": 39.51378,
+    "lng": -121.55636
+  },
+  {
+    "id": "ch-downtown-oroville",
+    "name": "Downtown Oroville",
+    "aliases": [
+      "downtown oroville"
+    ],
+    "geocodeQuery": "Montgomery Street, Oroville, California",
+    "lat": 39.51619,
+    "lng": -121.54927
+  },
+  {
+    "id": "ch-lake-oroville",
+    "name": "Lake Oroville",
+    "aliases": [
+      "lake oroville",
+      "oroville dam",
+      "loafer creek",
+      "bidwell canyon"
+    ],
+    "geocodeQuery": "Lake Oroville, Butte County, California",
+    "lat": 39.62324,
+    "lng": -121.4906
+  },
+  {
+    "id": "ch-table-mountain",
+    "name": "North Table Mountain",
+    "aliases": [
+      "north table mountain",
+      "table mountain"
+    ],
+    "geocodeQuery": "North Table Mountain Ecological Reserve, Butte County, California",
+    "lat": 39.59053,
+    "lng": -121.57299
+  },
+  {
+    "id": "ch-orland",
+    "name": "Orland",
+    "aliases": [
+      "orland"
+    ],
+    "geocodeQuery": "Orland, California",
+    "lat": 39.747,
+    "lng": -122.19646
+  },
+  {
+    "id": "ch-gridley",
+    "name": "Gridley",
+    "aliases": [
+      "gridley"
+    ],
+    "geocodeQuery": "Gridley, California",
+    "lat": 39.36378,
+    "lng": -121.69358
+  }
+]

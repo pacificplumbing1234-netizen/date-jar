@@ -1,0 +1,99 @@
+[
+  {
+    "id": "mystic-theatre",
+    "name": "Mystic Theatre",
+    "aliases": [
+      "mystic theatre",
+      "mystic theater"
+    ],
+    "zone": "pt-downtown-petaluma",
+    "geocodeQuery": "Mystic Theatre, Petaluma Boulevard North, Petaluma, California",
+    "lat": 38.23336,
+    "lng": -122.64009
+  },
+  {
+    "id": "cinnabar-theater",
+    "name": "Cinnabar Theater",
+    "aliases": [
+      "cinnabar theater",
+      "cinnabar theatre"
+    ],
+    "zone": "pt-petaluma",
+    "geocodeQuery": "Cinnabar Theater, Petaluma Boulevard North, Petaluma, California",
+    "lat": 38.25908,
+    "lng": -122.66054
+  },
+  {
+    "id": "petaluma-historical-library-museum",
+    "name": "Petaluma Historical Library and Museum",
+    "aliases": [
+      "petaluma historical library",
+      "petaluma museum"
+    ],
+    "zone": "pt-downtown-petaluma",
+    "geocodeQuery": "Petaluma Historical Library and Museum, Petaluma, California",
+    "lat": 38.23258,
+    "lng": -122.64002
+  },
+  {
+    "id": "luther-burbank-center",
+    "name": "Luther Burbank Center for the Arts",
+    "aliases": [
+      "luther burbank center",
+      "lbc"
+    ],
+    "zone": "pt-santa-rosa",
+    "geocodeQuery": "Luther Burbank Center for the Arts, Santa Rosa, California",
+    "lat": 38.49304,
+    "lng": -122.74931
+  },
+  {
+    "id": "sonoma-county-fairgrounds",
+    "name": "Sonoma County Fairgrounds",
+    "aliases": [
+      "sonoma county fairgrounds",
+      "sonoma county fair"
+    ],
+    "zone": "pt-santa-rosa",
+    "geocodeQuery": "Sonoma County Fairgrounds, Santa Rosa, California",
+    "lat": 38.42963,
+    "lng": -122.70221
+  },
+  {
+    "id": "petaluma-fairgrounds",
+    "name": "Petaluma Fairgrounds",
+    "aliases": [
+      "petaluma fairgrounds",
+      "sonoma-marin fairgrounds",
+      "sonoma-marin fair"
+    ],
+    "zone": "pt-petaluma",
+    "geocodeQuery": "Sonoma-Marin Fairgrounds, Petaluma, California",
+    "lat": 38.24217,
+    "lng": -122.63029
+  },
+  {
+    "id": "green-music-center",
+    "name": "Green Music Center",
+    "aliases": [
+      "green music center",
+      "weill hall"
+    ],
+    "zone": "pt-rohnert-park",
+    "geocodeQuery": "Green Music Center, Rohnert Park, California",
+    "lat": 38.344,
+    "lng": -122.66991
+  },
+  {
+    "id": "sebastiani-theatre",
+    "name": "Sebastiani Theatre",
+    "aliases": [
+      "sebastiani theatre",
+      "sebastiani theater"
+    ],
+    "zone": "pt-sonoma-plaza",
+    "geocodeQuery": "Sebastiani Theatre, Sonoma, California",
+    "lat": 38.29227,
+    "lng": -122.45648
+  }
+]

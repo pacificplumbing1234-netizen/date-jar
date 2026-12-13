@@ -1,0 +1,34 @@
+{
+  "id": "redding",
+  "name": "Redding",
+  "covers": "Redding, Anderson, Shasta Lake and the country around them",
+  "wideName": "Shasta County",
+  "status": "draft",
+  "timeZone": "America/Los_Angeles",
+  "start": {
+    "label": "central Redding",
+    "lat": 40.5738,
+    "lng": -122.3853
+  },
+  "box": {
+    "south": 39.85,
+    "west": -123.33,
+    "north": 41.29,
+    "east": -121.44
+  },
+  "neighbors": [],
+  "nameSaid": "Redding",
+  "wideSaid": "Shasta County",
+  "drive": {
+    "minutesPerKm": 1,
+    "plusMinutes": 5
+  },
+  "press": [
+    "redding.com",
+    "anewscafe.com",
+    "krcrtv.com",
+    "actionnewsnow.com",
+    "shastascout.org",
+    "sfchronicle.com"
+  ]
+}

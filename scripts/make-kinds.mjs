@@ -40,7 +40,7 @@ const rows = [
   ["talk-lecture", "Talk or lecture", "culture", ["cozy", "adventurous"], "inside", [A, E], 90, [0, 30], "events", "Learn something odd together, then argue about it."],
   ["outdoor-movie", "Outdoor movie", "culture", ["romantic", "chill"], "outside", [E, N], 150, [0, 20], "events", "A film under the sky. Bring a blanket."],
   ["bookstore-cafe", "Bookstore and a cafe", "culture", ["cozy", "chill"], "inside", [M, D, A, E], 90, [10, 40], "spots", "Browse the shelves, pick a book for each other, then coffee."],
-  ["game-cafe", "Board game cafe", "culture", ["cozy", "social"], "inside", [D, A, E, N], 120, [16, 50], "spots", "Pick a game off the shelf and settle in with snacks."],
+  ["game-cafe", "Games night out", "culture", ["cozy", "social"], "inside", [D, A, E, N], 120, [16, 50], "spots", "A board game cafe or an escape room: play something together."],
   // active
   ["dance", "Dancing", "active", ["active", "social", "romantic"], "inside", [E, N], 120, [0, 40], "spots", "A drop-in class or a social dance night."],
   ["climbing-gym", "Climbing gym", "active", ["active", "adventurous"], "inside", [D, A, E], 120, [50, 90], "spots", "Day passes and rental shoes at a climbing gym."],

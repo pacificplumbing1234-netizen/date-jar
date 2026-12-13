@@ -1,0 +1,49 @@
+[
+  {
+    "id": "cascade-theatre",
+    "name": "Cascade Theatre",
+    "aliases": [
+      "cascade theatre",
+      "cascade theater"
+    ],
+    "zone": "rd-downtown-redding",
+    "geocodeQuery": "Cascade Theatre, Redding, California",
+    "lat": 40.58199,
+    "lng": -122.38947
+  },
+  {
+    "id": "turtle-bay-exploration-park",
+    "name": "Turtle Bay Exploration Park",
+    "aliases": [
+      "turtle bay exploration park"
+    ],
+    "zone": "rd-turtle-bay",
+    "geocodeQuery": "Turtle Bay Exploration Park, Redding, California",
+    "lat": 40.58878,
+    "lng": -122.37548
+  },
+  {
+    "id": "redding-civic-auditorium",
+    "name": "Redding Civic Auditorium",
+    "aliases": [
+      "civic auditorium",
+      "redding civic"
+    ],
+    "zone": "rd-turtle-bay",
+    "geocodeQuery": "Redding Civic Auditorium, Redding, California",
+    "lat": 40.58958,
+    "lng": -122.38013
+  },
+  {
+    "id": "shasta-district-fairgrounds",
+    "name": "Shasta District Fairgrounds",
+    "aliases": [
+      "shasta district fair",
+      "anderson fairgrounds"
+    ],
+    "zone": "rd-anderson",
+    "geocodeQuery": "Shasta District Fairgrounds, Anderson, California",
+    "lat": 40.45376,
+    "lng": -122.30892
+  }
+]

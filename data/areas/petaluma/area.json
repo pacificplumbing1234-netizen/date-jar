@@ -1,0 +1,36 @@
+{
+  "id": "petaluma",
+  "name": "Petaluma",
+  "covers": "Petaluma, Sonoma, Santa Rosa and the towns around them",
+  "wideName": "Sonoma County",
+  "status": "draft",
+  "timeZone": "America/Los_Angeles",
+  "start": {
+    "label": "downtown Petaluma",
+    "lat": 38.2319,
+    "lng": -122.6365
+  },
+  "box": {
+    "south": 37.69,
+    "west": -123.32,
+    "north": 38.77,
+    "east": -121.95
+  },
+  "neighbors": [],
+  "nameSaid": "Petaluma",
+  "wideSaid": "Sonoma County",
+  "drive": {
+    "minutesPerKm": 1,
+    "plusMinutes": 5
+  },
+  "press": [
+    "petaluma360.com",
+    "pressdemocrat.com",
+    "sonomamag.com",
+    "northbaybohemian.com",
+    "bohemian.com",
+    "marinij.com",
+    "sfgate.com",
+    "sonomanews.com"
+  ]
+}

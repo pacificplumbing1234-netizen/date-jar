@@ -1,5 +1,5 @@
 <!-- slice: calendar | title: Things on a calendar | file: recurring.json and annual.json -->
-**Things on a calendar in {{AREA}}**, from organizers' own pages, plus a search for more event feeds. You write `data/areas/{{AREA_ID}}/recurring.json` and `data/areas/{{AREA_ID}}/annual.json` (the shapes are below; they differ from the spot shape above, so ignore that section), and add places you weighed and left out to `dropped.json` as above.
+**Things on a calendar in {{AREA}}**, from organizers' own pages, plus a search for more event feeds. You write `data/areas/{{AREA_ID}}/recurring.json` and `data/areas/{{AREA_ID}}/annual.json` (the shapes are below; they differ from the spot shape above, so ignore that section), and list what you weighed and left out as above.
 
 **1. recurring.json: what repeats on a pattern** (target at least {{TARGET}}). Farmers markets, weekly or monthly music nights at a public venue or a winery, art walks, public stargazing nights, ranger and naturalist walks on a fixed schedule, free museum days and monthly open houses, summer concert series and outdoor movies (paused until next season's days are posted). Exact days and hours as the organizer's page states them.
 

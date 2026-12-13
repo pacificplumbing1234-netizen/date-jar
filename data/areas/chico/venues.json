@@ -1,0 +1,85 @@
+[
+  {
+    "id": "laxson-auditorium",
+    "name": "Laxson Auditorium",
+    "aliases": [
+      "laxson auditorium",
+      "laxson"
+    ],
+    "zone": "ch-chico-state",
+    "geocodeQuery": "Laxson Auditorium, Chico, California",
+    "lat": 39.72992,
+    "lng": -121.8437
+  },
+  {
+    "id": "sierra-nevada-big-room",
+    "name": "Sierra Nevada Big Room",
+    "aliases": [
+      "big room",
+      "sierra nevada brewing"
+    ],
+    "zone": "ch-chico",
+    "geocodeQuery": "Sierra Nevada Brewing Company, Chico, California",
+    "lat": 39.72259,
+    "lng": -121.81535
+  },
+  {
+    "id": "senator-theatre-chico",
+    "name": "Senator Theatre",
+    "aliases": [
+      "senator theatre",
+      "senator theater"
+    ],
+    "zone": "ch-downtown-chico",
+    "geocodeQuery": "Senator Theatre, Chico, California",
+    "lat": 39.72818,
+    "lng": -121.83749
+  },
+  {
+    "id": "el-rey-theater-chico",
+    "name": "El Rey Theater",
+    "aliases": [
+      "el rey theater",
+      "el rey theatre"
+    ],
+    "zone": "ch-downtown-chico",
+    "geocodeQuery": "El Rey Theater, Chico, California",
+    "lat": 39.72955,
+    "lng": -121.84208
+  },
+  {
+    "id": "gateway-science-museum",
+    "name": "Gateway Science Museum",
+    "aliases": [
+      "gateway science museum"
+    ],
+    "zone": "ch-chico-state",
+    "geocodeQuery": "Gateway Science Museum, Chico, California",
+    "lat": 39.73365,
+    "lng": -121.84374
+  },
+  {
+    "id": "silver-dollar-fairgrounds",
+    "name": "Silver Dollar Fairgrounds",
+    "aliases": [
+      "silver dollar fairgrounds",
+      "silver dollar fair"
+    ],
+    "zone": "ch-chico",
+    "geocodeQuery": "Silver Dollar Fairgrounds, Chico, California",
+    "lat": 39.71772,
+    "lng": -121.81166
+  },
+  {
+    "id": "state-theatre-oroville",
+    "name": "State Theatre",
+    "aliases": [
+      "state theatre",
+      "state theater oroville"
+    ],
+    "zone": "ch-downtown-oroville",
+    "geocodeQuery": "State Theatre, Oroville, California",
+    "lat": 39.51269,
+    "lng": -121.55443
+  }
+]

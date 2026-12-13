@@ -1,0 +1,1489 @@
+[
+  {
+    "id": "session-climbing-santa-rosa",
+    "kinds": [
+      "climbing-gym"
+    ],
+    "name": "Session Climbing",
+    "city": "Santa Rosa",
+    "address": "965 South A Street",
+    "geocodeQuery": "965 South A Street, Santa Rosa, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "active",
+      "social"
+    ],
+    "minutes": 120,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Bouldering and roped walls, open until 10 pm on weeknights.",
+    "url": "https://sessionclimbing.com/",
+    "sourceUrl": "https://www.northbaybusinessjournal.com/article/article/santa-rosas-sessions-climbing-gym-named-best-north-bay-recreation-project/",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "07:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "06:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "06:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "06:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "06:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "06:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "20:00"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-25",
+          "to": "2026-12-25"
+        },
+        {
+          "from": "2027-01-01",
+          "to": "2027-01-01"
+        }
+      ],
+      "note": "Closes early on Christmas Eve (4 pm) and New Year's Eve (6 pm)."
+    }
+  },
+  {
+    "id": "mystic-theatre-petaluma",
+    "kinds": [
+      "live-music"
+    ],
+    "name": "Mystic Theatre",
+    "city": "Petaluma",
+    "neighborhood": "Downtown",
+    "address": "23 Petaluma Blvd. No.",
+    "geocodeQuery": "23 Petaluma Boulevard North, Petaluma, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "romantic"
+    ],
+    "minutes": 180,
+    "bestTime": "night",
+    "noFixedHours": true,
+    "bookingNeeded": true,
+    "tips": "No parking of its own; the Keller Street and Theatre District garages are free.",
+    "url": "https://www.mystictheatre.com/",
+    "sourceUrl": "https://www.visitpetaluma.com/live-music-scene/",
+    "lastVerified": "2026-12-13",
+    "status": "active"
+  },
+  {
+    "id": "phoenix-theater-petaluma",
+    "kinds": [
+      "live-music"
+    ],
+    "name": "The Phoenix Theater",
+    "city": "Petaluma",
+    "neighborhood": "Downtown",
+    "address": "201 Washington St.",
+    "geocodeQuery": "201 Washington Street, Petaluma, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "adventurous"
+    ],
+    "minutes": 150,
+    "bestTime": "night",
+    "noFixedHours": true,
+    "bookingNeeded": false,
+    "tips": "Built in 1904 as an opera house; now local bands and touring acts.",
+    "url": "https://www.thephoenixtheater.com/about",
+    "sourceUrl": "https://www.visitpetaluma.com/live-music-scene/",
+    "lastVerified": "2026-12-13",
+    "status": "active"
+  },
+  {
+    "id": "wonderstump-petaluma",
+    "kinds": [
+      "tourists-at-home"
+    ],
+    "name": "WonderStump",
+    "city": "Petaluma",
+    "neighborhood": "Downtown",
+    "address": "301 Petaluma Boulevard North",
+    "geocodeQuery": "301 Petaluma Boulevard North, Petaluma, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "adventurous",
+      "social"
+    ],
+    "minutes": 90,
+    "closedDays": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "bookingNeeded": false,
+    "tips": "Walk-in immersive art rooms with interactive sculptures; check the calendar for music nights.",
+    "url": "https://wonderstump.art/",
+    "sourceUrl": "https://www.visitpetaluma.com/live-music-scene/",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [],
+        [],
+        [],
+        [],
+        [
+          [
+            "14:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "14:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "14:00",
+            "20:00"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-24",
+          "to": "2026-12-26"
+        },
+        {
+          "from": "2026-12-31",
+          "to": "2027-01-01"
+        }
+      ],
+      "note": "Hours vary on event days; also open Dec 21 to 23 at hours the site does not give."
+    }
+  },
+  {
+    "id": "petaluma-historical-library-museum",
+    "kinds": [
+      "tourists-at-home"
+    ],
+    "name": "Petaluma Historical Library & Museum",
+    "city": "Petaluma",
+    "neighborhood": "Downtown",
+    "address": "20 4th St",
+    "geocodeQuery": "20 4th Street, Petaluma, California",
+    "costForTwo": "free",
+    "setting": "inside",
+    "vibes": [
+      "chill",
+      "cozy"
+    ],
+    "minutes": 60,
+    "closedDays": [
+      1,
+      2,
+      3
+    ],
+    "bookingNeeded": false,
+    "tips": "Free admission; its History Spots map of Petaluma makes a good walk after.",
+    "url": "https://www.petalumamuseum.com/",
+    "sourceUrl": "https://www.visitpetaluma.com/arts-entertainment-lovers/",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ],
+        [],
+        [],
+        [],
+        [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "id": "mercury-theater-petaluma",
+    "kinds": [
+      "theater"
+    ],
+    "name": "Mercury Theater",
+    "city": "Petaluma",
+    "address": "3333 Petaluma Boulevard N",
+    "geocodeQuery": "3333 Petaluma Boulevard North, Petaluma, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "social"
+    ],
+    "minutes": 150,
+    "bestTime": "night",
+    "noFixedHours": true,
+    "bookingNeeded": true,
+    "tips": "Small local company in the red former Cinnabar Theater building north of town.",
+    "url": "https://www.mercurytheater.org/",
+    "sourceUrl": "https://www.visitpetaluma.com/arts-entertainment-lovers/",
+    "lastVerified": "2026-12-13",
+    "status": "active"
+  },
+  {
+    "id": "cinnabar-theater-rohnert-park",
+    "kinds": [
+      "theater"
+    ],
+    "name": "Cinnabar Theater",
+    "city": "Rohnert Park",
+    "neighborhood": "Sonoma State University",
+    "address": "Warren Theater, Ives Hall, 1801 East Cotati Ave",
+    "geocodeQuery": "1801 East Cotati Avenue, Rohnert Park, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "romantic"
+    ],
+    "minutes": 150,
+    "bestTime": "night",
+    "noFixedHours": true,
+    "bookingNeeded": true,
+    "tips": "Petaluma's longtime company now plays its main stage at Sonoma State's Warren Theater.",
+    "url": "https://www.cinnabartheater.org/",
+    "sourceUrl": "https://www.visitpetaluma.com/arts-entertainment-lovers/",
+    "lastVerified": "2026-12-13",
+    "status": "active"
+  },
+  {
+    "id": "charles-m-schulz-museum-santa-rosa",
+    "kinds": [
+      "tourists-at-home"
+    ],
+    "name": "Charles M. Schulz Museum & Research Center",
+    "city": "Santa Rosa",
+    "address": "2301 Hardies Lane",
+    "geocodeQuery": "2301 Hardies Lane, Santa Rosa, California",
+    "costForTwo": [
+      30,
+      30
+    ],
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "minutes": 90,
+    "closedDays": [
+      2
+    ],
+    "bookingNeeded": false,
+    "tips": "Tickets are sold only at the door, never online; closed Tuesdays.",
+    "url": "https://schulzmuseum.org/visit/",
+    "sourceUrl": "https://schulzmuseum.org/visit/",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ],
+        [],
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-24",
+          "to": "2026-12-25"
+        },
+        {
+          "from": "2027-01-01",
+          "to": "2027-01-01"
+        }
+      ]
+    }
+  },
+  {
+    "id": "snoopys-home-ice-santa-rosa",
+    "kinds": [
+      "roller-skating"
+    ],
+    "name": "Snoopy's Home Ice",
+    "city": "Santa Rosa",
+    "address": "1667 West Steele Lane",
+    "geocodeQuery": "1667 West Steele Lane, Santa Rosa, California",
+    "costForTwo": [
+      20,
+      40
+    ],
+    "setting": "inside",
+    "vibes": [
+      "active",
+      "social"
+    ],
+    "minutes": 90,
+    "noFixedHours": true,
+    "bookingNeeded": false,
+    "tips": "Public sessions run 90 minutes; admission is sold at the door 30 minutes before.",
+    "url": "https://www.snoopyshomeice.com/public-sessions",
+    "sourceUrl": "https://www.snoopyshomeice.com/",
+    "lastVerified": "2026-12-13",
+    "status": "active"
+  },
+  {
+    "id": "luther-burbank-center-santa-rosa",
+    "kinds": [
+      "theater",
+      "live-music"
+    ],
+    "name": "Luther Burbank Center for the Arts",
+    "city": "Santa Rosa",
+    "address": "50 Mark West Springs Road",
+    "geocodeQuery": "50 Mark West Springs Road, Santa Rosa, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social"
+    ],
+    "minutes": 150,
+    "bestTime": "night",
+    "noFixedHours": true,
+    "bookingNeeded": true,
+    "tips": "The county's big touring house; the box office opens two hours before each show.",
+    "url": "https://lutherburbankcenter.org/",
+    "sourceUrl": "https://lutherburbankcenter.org/",
+    "lastVerified": "2026-12-13",
+    "status": "active"
+  },
+  {
+    "id": "6th-street-playhouse-santa-rosa",
+    "kinds": [
+      "theater"
+    ],
+    "name": "6th Street Playhouse",
+    "city": "Santa Rosa",
+    "neighborhood": "Railroad Square",
+    "address": "52 W 6th Street",
+    "geocodeQuery": "52 West 6th Street, Santa Rosa, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "social"
+    ],
+    "minutes": 150,
+    "bestTime": "night",
+    "noFixedHours": true,
+    "bookingNeeded": true,
+    "tips": "A full season of plays and musicals; A Night with Janis Joplin opens January 15.",
+    "url": "https://www.6thstreetplayhouse.com/",
+    "sourceUrl": "https://www.6thstreetplayhouse.com/",
+    "lastVerified": "2026-12-13",
+    "status": "active"
+  },
+  {
+    "id": "sebastiani-theatre-sonoma",
+    "kinds": [
+      "theater"
+    ],
+    "name": "Sebastiani Theatre",
+    "city": "Sonoma",
+    "neighborhood": "Sonoma Plaza",
+    "address": "476 1st St East",
+    "geocodeQuery": "476 1st Street East, Sonoma, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "romantic",
+      "cozy"
+    ],
+    "minutes": 150,
+    "bestTime": "night",
+    "noFixedHours": true,
+    "bookingNeeded": true,
+    "tips": "Historic theater on the Sonoma Plaza; film club screenings plus live comedy and music.",
+    "url": "https://www.sebastianitheatre.org/",
+    "sourceUrl": "https://www.sebastianitheatre.org/",
+    "lastVerified": "2026-12-13",
+    "status": "active"
+  },
+  {
+    "id": "readers-books-sonoma",
+    "kinds": [
+      "bookstore-cafe"
+    ],
+    "name": "Readers' Books",
+    "city": "Sonoma",
+    "neighborhood": "Sonoma Plaza",
+    "address": "130 E. Napa St.",
+    "geocodeQuery": "130 East Napa Street, Sonoma, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "minutes": 45,
+    "bookingNeeded": false,
+    "tips": "Independent bookstore for 35 years; open until 7 pm Monday to Saturday.",
+    "url": "https://www.readersbooks.com/",
+    "sourceUrl": "https://www.readersbooks.com/",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "19:00"
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "id": "traintown-railroad-sonoma",
+    "kinds": [
+      "steam-train-carousel"
+    ],
+    "name": "TrainTown Railroad",
+    "city": "Sonoma",
+    "address": "20264 Broadway",
+    "geocodeQuery": "20264 Broadway, Sonoma, California",
+    "costForTwo": [
+      19.5,
+      19.5
+    ],
+    "setting": "outside",
+    "vibes": [
+      "chill",
+      "social"
+    ],
+    "minutes": 60,
+    "bestTime": "morning",
+    "closedDays": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "bookingNeeded": false,
+    "tips": "Free to enter and park; the train trip is $9.75 a ticket.",
+    "url": "https://www.traintown.com/",
+    "sourceUrl": "https://www.traintown.com/",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ]
+      ],
+      "note": "Weekends only through the holiday season, weather permitting."
+    }
+  },
+  {
+    "id": "green-music-center-rohnert-park",
+    "kinds": [
+      "live-music"
+    ],
+    "name": "Green Music Center",
+    "city": "Rohnert Park",
+    "neighborhood": "Sonoma State University",
+    "address": "1801 East Cotati Avenue",
+    "geocodeQuery": "1801 East Cotati Avenue, Rohnert Park, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "romantic",
+      "chill"
+    ],
+    "minutes": 150,
+    "bestTime": "night",
+    "noFixedHours": true,
+    "bookingNeeded": true,
+    "tips": "Sonoma State's performance hall; chamber music, jazz and world music each season.",
+    "url": "https://gmc.sonoma.edu/",
+    "sourceUrl": "https://gmc.sonoma.edu/",
+    "lastVerified": "2026-12-13",
+    "status": "active"
+  },
+  {
+    "id": "rialto-cinemas-sebastopol",
+    "kinds": [
+      "theater"
+    ],
+    "name": "Rialto Cinemas Sebastopol",
+    "city": "Sebastopol",
+    "address": "6868 McKinley Street",
+    "geocodeQuery": "6868 McKinley Street, Sebastopol, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "minutes": 150,
+    "bestTime": "night",
+    "noFixedHours": true,
+    "bookingNeeded": false,
+    "tips": "New films plus Big Screen Classics and Met Opera and National Theatre Live broadcasts.",
+    "url": "https://www.rialtocinemas.com/sebastopol",
+    "sourceUrl": "https://www.rialtocinemas.com/",
+    "lastVerified": "2026-12-13",
+    "status": "active"
+  },
+  {
+    "id": "spreckels-performing-arts-center-rohnert-park",
+    "kinds": [
+      "theater"
+    ],
+    "name": "Spreckels Performing Arts Center",
+    "city": "Rohnert Park",
+    "address": "5409 Snyder Ln",
+    "geocodeQuery": "5409 Snyder Lane, Rohnert Park, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "cozy"
+    ],
+    "minutes": 150,
+    "bestTime": "night",
+    "noFixedHours": true,
+    "bookingNeeded": true,
+    "tips": "On select shows the first 50 tickets are Pick Your Price, from $10.",
+    "url": "https://www.spreckelsonline.com/",
+    "sourceUrl": "https://www.spreckelsonline.com/",
+    "lastVerified": "2026-12-13",
+    "status": "active"
+  },
+  {
+    "id": "cal-skate-rohnert-park",
+    "kinds": [
+      "roller-skating"
+    ],
+    "name": "Cal Skate",
+    "city": "Rohnert Park",
+    "address": "6100 Commerce Blvd",
+    "geocodeQuery": "6100 Commerce Boulevard, Rohnert Park, California",
+    "costForTwo": [
+      32,
+      44
+    ],
+    "setting": "inside",
+    "vibes": [
+      "active",
+      "social"
+    ],
+    "minutes": 150,
+    "bestTime": "night",
+    "closedDays": [
+      1,
+      3,
+      4,
+      5,
+      6
+    ],
+    "bookingNeeded": false,
+    "tips": "Adult skate nights are 18 and over with guest DJs; rentals $6.",
+    "url": "https://www.calskate.com/adults",
+    "sourceUrl": "https://www.calskate.com/",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "19:00",
+            "21:30"
+          ]
+        ],
+        [],
+        [
+          [
+            "19:00",
+            "21:30"
+          ]
+        ],
+        [],
+        [],
+        [],
+        []
+      ],
+      "closed": [
+        {
+          "from": "2026-12-25",
+          "to": "2026-12-25"
+        }
+      ],
+      "note": "These are the 18 and over adult nights; all-ages sessions are on the rink's schedule."
+    }
+  },
+  {
+    "id": "poppy-bank-epicenter-santa-rosa",
+    "kinds": [
+      "bowling-arcade",
+      "game-cafe"
+    ],
+    "name": "Poppy Bank Epicenter",
+    "city": "Santa Rosa",
+    "address": "3215 Coffey Lane",
+    "geocodeQuery": "3215 Coffey Lane, Santa Rosa, California",
+    "costForTwo": [
+      50,
+      100
+    ],
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "active"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Bowling is $50 an hour with free shoes; escape rooms run $100 for two.",
+    "url": "https://visitepicenter.com/about-us/hours",
+    "sourceUrl": "https://visitepicenter.com/",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "09:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "24:00"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-25",
+          "to": "2026-12-25"
+        }
+      ],
+      "note": "Bowling hours. Closes 4 pm Christmas Eve; New Year's Eve closes 2:30 pm, then a ticketed party only."
+    }
+  },
+  {
+    "id": "hopmonk-tavern-sebastopol",
+    "kinds": [
+      "live-music"
+    ],
+    "name": "HopMonk Tavern Sebastopol",
+    "city": "Sebastopol",
+    "address": "230 Petaluma Ave",
+    "geocodeQuery": "230 Petaluma Avenue, Sebastopol, California",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 150,
+    "bestTime": "night",
+    "noFixedHours": true,
+    "bookingNeeded": false,
+    "tips": "Shows play in the Abbey, the tavern's music room, beside an outdoor beer garden.",
+    "url": "https://www.hopmonk.com/sebastopol",
+    "sourceUrl": "https://www.hopmonk.com/",
+    "lastVerified": "2026-12-13",
+    "status": "active"
+  },
+  {
+    "id": "sonoma-state-historic-park-mission",
+    "kinds": [
+      "tourists-at-home"
+    ],
+    "name": "Mission San Francisco Solano (Sonoma State Historic Park)",
+    "city": "Sonoma",
+    "neighborhood": "Sonoma Plaza",
+    "address": "114 E. Spain Street",
+    "geocodeQuery": "114 East Spain Street, Sonoma, California",
+    "costForTwo": [
+      6,
+      6
+    ],
+    "setting": "either",
+    "vibes": [
+      "chill",
+      "cozy"
+    ],
+    "minutes": 75,
+    "bookingNeeded": false,
+    "tips": "The park also takes in the Sonoma Barracks and General Vallejo's Home nearby.",
+    "url": "https://www.parks.ca.gov/?page_id=479",
+    "sourceUrl": "https://www.parks.ca.gov/?page_id=479",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-25",
+          "to": "2026-12-25"
+        },
+        {
+          "from": "2027-01-01",
+          "to": "2027-01-01"
+        }
+      ]
+    }
+  },
+  {
+    "id": "petaluma-adobe-state-historic-park",
+    "kinds": [
+      "tourists-at-home"
+    ],
+    "name": "Petaluma Adobe State Historic Park",
+    "city": "Petaluma",
+    "address": "3325 Adobe Road",
+    "geocodeQuery": "3325 Adobe Road, Petaluma, California",
+    "costForTwo": [
+      6,
+      6
+    ],
+    "setting": "either",
+    "vibes": [
+      "chill"
+    ],
+    "minutes": 75,
+    "bookingNeeded": false,
+    "tips": "Free parking in the lower lot; the adobe building itself closes at 4:30.",
+    "url": "https://www.parks.ca.gov/?page_id=474",
+    "sourceUrl": "https://www.parks.ca.gov/?page_id=474",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-25",
+          "to": "2026-12-25"
+        },
+        {
+          "from": "2027-01-01",
+          "to": "2027-01-01"
+        }
+      ],
+      "note": "The adobe building closes at 4:30 pm."
+    }
+  },
+  {
+    "id": "sonoma-valley-museum-of-art",
+    "kinds": [
+      "tourists-at-home"
+    ],
+    "name": "Sonoma Valley Museum of Art",
+    "city": "Sonoma",
+    "neighborhood": "Sonoma Plaza",
+    "address": "551 Broadway",
+    "geocodeQuery": "551 Broadway, Sonoma, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "chill",
+      "cozy"
+    ],
+    "minutes": 60,
+    "closedDays": [
+      1,
+      2
+    ],
+    "bookingNeeded": false,
+    "tips": "The Real-Life Art History of M. Louise Stanley is on view through January 24.",
+    "url": "https://svma.org/",
+    "sourceUrl": "https://svma.org/",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ],
+        [],
+        [],
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ]
+      ],
+      "note": "Closed on major holidays and during installs; the site does not list which days."
+    }
+  },
+  {
+    "id": "museum-of-sonoma-county-santa-rosa",
+    "kinds": [
+      "tourists-at-home"
+    ],
+    "name": "Museum of Sonoma County",
+    "city": "Santa Rosa",
+    "neighborhood": "Downtown",
+    "address": "425 Seventh Street",
+    "geocodeQuery": "425 7th Street, Santa Rosa, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "chill"
+    ],
+    "minutes": 60,
+    "closedDays": [
+      1,
+      2
+    ],
+    "bookingNeeded": false,
+    "tips": "A standing Christo and Jeanne-Claude collection, plus the Person Garden outside.",
+    "url": "https://museumsc.org/",
+    "sourceUrl": "https://museumsc.org/",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ],
+        [],
+        [],
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "id": "safari-west-santa-rosa",
+    "kinds": [
+      "tourists-at-home"
+    ],
+    "name": "Safari West",
+    "city": "Santa Rosa",
+    "address": "3115 Porter Creek Road",
+    "geocodeQuery": "3115 Porter Creek Road, Sonoma County, California",
+    "costForTwo": [
+      220,
+      240
+    ],
+    "setting": "outside",
+    "vibes": [
+      "adventurous"
+    ],
+    "minutes": 180,
+    "bestTime": "morning",
+    "noFixedHours": true,
+    "bookingNeeded": false,
+    "tips": "Winter safaris leave at set times; January and February run Friday to Sunday only.",
+    "url": "https://safariwest.org/prices/",
+    "sourceUrl": "https://safariwest.org/",
+    "lastVerified": "2026-12-13",
+    "status": "active"
+  },
+  {
+    "id": "many-rivers-books-and-tea-sebastopol",
+    "kinds": [
+      "bookstore-cafe"
+    ],
+    "name": "Many Rivers Books & Tea",
+    "city": "Sebastopol",
+    "neighborhood": "Downtown",
+    "address": "130 S. Main Street, Suite 101",
+    "geocodeQuery": "130 South Main Street, Sebastopol, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "minutes": 45,
+    "bookingNeeded": false,
+    "tips": "Books and tea since 2002; Thursday nights bring book launches and talks.",
+    "url": "https://www.manyriversbooks.com/",
+    "sourceUrl": "https://www.sonomamag.com/best-sonoma-county-bookstores-because-reading-is-good-for-you",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "12:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "18:00"
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "id": "code-zone-escape-room-petaluma",
+    "kinds": [
+      "game-cafe"
+    ],
+    "name": "Code Zone",
+    "city": "Petaluma",
+    "neighborhood": "Downtown",
+    "address": "100 Petaluma Blvd North, Suite #203",
+    "geocodeQuery": "100 Petaluma Boulevard North, Petaluma, California",
+    "costForTwo": [
+      105,
+      105
+    ],
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "adventurous"
+    ],
+    "minutes": 75,
+    "closedDays": [
+      2
+    ],
+    "noFixedHours": true,
+    "bookingNeeded": true,
+    "tips": "$105 covers up to three; the pirate room is the hardest, rated 8 of 10.",
+    "url": "https://www.codezonepetaluma.com/our-escape-rooms",
+    "sourceUrl": "https://www.petaluma360.com/entertainment/10557700-181/new-escape-room-attraction-opens",
+    "lastVerified": "2026-12-13",
+    "status": "active"
+  },
+  {
+    "id": "scandia-family-fun-center-rohnert-park",
+    "kinds": [
+      "bowling-arcade"
+    ],
+    "name": "Scandia Family Fun Center",
+    "city": "Rohnert Park",
+    "address": "5301 Redwood Dr",
+    "geocodeQuery": "5301 Redwood Drive, Rohnert Park, California",
+    "costForTwo": [
+      30,
+      60
+    ],
+    "setting": "either",
+    "vibes": [
+      "social",
+      "active"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "After 7 pm the Night Owl deal adds mini golf under the lights for $5.",
+    "url": "https://scandiafunland.com/pricing",
+    "sourceUrl": "https://www.sonomacounty.com/things-to-do/family-friendly/family-fun-activities-rohnert-park/",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "10:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "22:00"
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "id": "the-lost-church-santa-rosa",
+    "kinds": [
+      "live-music",
+      "comedy-show"
+    ],
+    "name": "The Lost Church",
+    "city": "Santa Rosa",
+    "neighborhood": "Downtown",
+    "address": "545 Mendocino Ave",
+    "geocodeQuery": "545 Mendocino Avenue, Santa Rosa, California",
+    "costForTwo": [
+      30,
+      50
+    ],
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "social"
+    ],
+    "minutes": 150,
+    "bestTime": "night",
+    "noFixedHours": true,
+    "bookingNeeded": true,
+    "tips": "A 75-seat room with a wine and beer bar; enter from the garage path.",
+    "url": "https://www.thelostchurch.org/santa-rosa/",
+    "sourceUrl": "https://www.thelostchurch.org/",
+    "lastVerified": "2026-12-13",
+    "status": "active"
+  },
+  {
+    "id": "raven-performing-arts-theater-healdsburg",
+    "kinds": [
+      "theater"
+    ],
+    "name": "Raven Performing Arts Theater",
+    "city": "Healdsburg",
+    "neighborhood": "Downtown",
+    "address": "115 North Street",
+    "geocodeQuery": "115 North Street, Healdsburg, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "social"
+    ],
+    "minutes": 150,
+    "bestTime": "night",
+    "noFixedHours": true,
+    "bookingNeeded": true,
+    "tips": "Raven Players plays, plus concerts, comedy and Healdsburg Jazz shows.",
+    "url": "https://www.raventheater.org/",
+    "sourceUrl": "https://www.raventheater.org/",
+    "lastVerified": "2026-12-13",
+    "status": "active"
+  },
+  {
+    "id": "the-rewind-arcade-sebastopol",
+    "kinds": [
+      "bowling-arcade"
+    ],
+    "name": "The Rewind Arcade",
+    "city": "Sebastopol",
+    "neighborhood": "The Barlow",
+    "address": "6780 Depot Street, Suite 140",
+    "geocodeQuery": "6780 Depot Street, Sebastopol, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "30-plus pinball machines and 20 self-pour taps; 21 and over after 9 pm.",
+    "url": "https://www.therewindarcade.com/",
+    "sourceUrl": "https://www.sebastopoltimes.com/p/the-rewind-arcade-proves-time-travel",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "12:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "15:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "15:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "15:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "15:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "15:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "24:00"
+          ]
+        ]
+      ],
+      "note": "The site calls these its new fall hours and lists no holiday hours."
+    }
+  }
+]

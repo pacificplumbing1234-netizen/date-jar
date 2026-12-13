@@ -12,10 +12,10 @@ Blake, 2026-12-13: "build a repeatable system to maximize quality" of places, so
 | --- | --- | --- | --- |
 | 1. Frame | Folder, square, box, drive pace, zones, the area's own press | `area:new`, `geocode` | the 30 minute reach takes in the towns locals call close |
 | 2. Brief | One brief per slice: food split by towns, tasting rooms, outdoors, things to do, calendar | `area:briefs` | every brief lists what is already in or left out |
-| 3. Research | Researchers in parallel, one file each, candidates from directories and press, facts from official pages only, every drop recorded | `data:check` | each file says ok |
+| 3. Research | Researchers in parallel, one file each, candidates from directories and press, facts from official pages only, every drop recorded (merged with `area:briefs -- <id> --merge-drops`) | `data:check` | each file says ok |
 | 4. Place | Map points, the overlaps between files | `geocode`, `validate` | no place unplaced or outside the box |
 | 5. Measure | Every official page opened; the audit; an independent fact check of a random sample | `links:check`, `area:audit`, `area:factcheck` | every audit gate passes |
-| 6. Open | Look at it on a phone, open it, hand it over as a link | Settings, "Send Date Jar" | Blake's eye |
+| 6. Open | Look at it on a phone, open it, hand it over as a link | Settings, "Send Date Jar" | every other gate passes, a fact-check round run and fixed |
 | 7. Keep fresh | Links monthly, a fresh fact check each quarter, every place read again within a year, new places within 90 days | `upkeep.yml`, `area:factcheck` | gates still pass |
 
 What the research behind this found (2026-12-13), in short:
@@ -188,7 +188,7 @@ Then look at `/<id>` at phone size: the home question, three or four draws, What
 
 ### 9. Open it and hand it over
 
-When every gate in `area:audit` passes, set `"status": "open"` in `area.json` and push. The daily run, the feed checks and the rating checks take it in from the next run with no other change.
+Open an area once every other gate in `area:audit` passes and a full fact-check round has been run, every wrong fact fixed and the same mistakes swept across the list: set `"status": "open"` in `area.json` and push. A clean round of 51 is the standard each area keeps working toward, a round each quarter (the first rounds in Livermore found about one entry in seven with something wrong, mostly holiday and seasonal closures, so a clean round takes the fixes of a round or two before it). The daily run, the feed checks and the rating checks take it in from the next run with no other change.
 
 Hand it over as a link: in Settings, "Send Date Jar to someone", pick the area, send. Or by hand: `https://<site>/<id>`. On an iPhone: open it in Safari, Share, Add to Home Screen. The app added from that link opens in that town. Settings shows an Area choice once more than one area is open, for anyone who moves.
 

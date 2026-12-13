@@ -24,7 +24,30 @@ const opt = (name: string) => {
   return at >= 0 ? args[at + 1] : undefined;
 };
 const SLICES = ["food", "tasting", "outdoors", "culture", "calendar"];
+// npm run area:briefs -- <area> --merge-drops : every researcher's list of what it left out, into the area's dropped.json.
+if (id && process.argv.includes("--merge-drops")) {
+  const root0 = path.join(path.dirname(DATA_DIR), ".cache", "research", id);
+  const file = path.join(DATA_DIR, "areas", id, "dropped.json");
+  const have = fs.existsSync(file) ? (JSON.parse(fs.readFileSync(file, "utf8")) as { name: string; city: string }[]) : [];
+  const key = (d: { name: string; city: string }) => `${d.name.toLowerCase()}|${d.city.toLowerCase()}`;
+  const seen = new Set(have.map(key));
+  let added = 0;
+  for (const dir of fs.existsSync(root0) ? fs.readdirSync(root0) : []) {
+    const f = path.join(root0, dir, "dropped.json");
+    if (!fs.existsSync(f)) continue;
+    for (const d of JSON.parse(fs.readFileSync(f, "utf8")) as { name: string; city: string }[]) {
+      if (seen.has(key(d))) continue;
+      seen.add(key(d));
+      have.push(d);
+      added++;
+    }
+  }
+  fs.writeFileSync(file, JSON.stringify(have, null, 2) + "\n");
+  console.log(`[briefs] ${added} left-out place(s) merged into data/areas/${id}/dropped.json (${have.length} in all)`);
+  process.exit(0);
+}
 if (!id || !slice || !SLICES.includes(slice)) {
+  if (process.argv.includes("--merge-drops")) process.exit(0);
   console.error(`npm run area:briefs -- <area> <${SLICES.join(" | ")}> [--part "Town, Town"] [--target N] [--index "url, url"]`);
   process.exit(1);
 }
@@ -40,7 +63,8 @@ const template = fs.readFileSync(path.join(root, "docs", "briefs", `${slice}.md`
 const header = /<!-- slice: \w+ \| title: (.+?) \| file: (.+?) -->/.exec(template);
 if (!header) throw new Error(`docs/briefs/${slice}.md has no header line`);
 const part = opt("part") ?? "";
-const partId = part.toLowerCase().split(/[,\s]+/).filter(Boolean).join("-");
+// --slug names the file when the towns make too long a name: food-north.json.
+const partId = opt("slug") ?? part.toLowerCase().split(/[,\s]+/).filter(Boolean).join("-");
 const fill = (s: string) =>
   s
     .replaceAll("{{PART}}", part)

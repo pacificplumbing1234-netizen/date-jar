@@ -1,0 +1,188 @@
+[
+  {
+    "id": "rd-redding",
+    "name": "Redding",
+    "aliases": [
+      "redding"
+    ],
+    "wide": true,
+    "geocodeQuery": "Redding, California",
+    "lat": 40.58636,
+    "lng": -122.39168
+  },
+  {
+    "id": "rd-downtown-redding",
+    "name": "Downtown Redding",
+    "aliases": [
+      "downtown redding"
+    ],
+    "geocodeQuery": "Market Street, Redding, California",
+    "lat": 40.5767,
+    "lng": -122.38742
+  },
+  {
+    "id": "rd-turtle-bay",
+    "name": "Turtle Bay and the Sundial Bridge",
+    "aliases": [
+      "turtle bay",
+      "sundial bridge"
+    ],
+    "geocodeQuery": "Sundial Bridge, Redding, California",
+    "lat": 40.59237,
+    "lng": -122.37755
+  },
+  {
+    "id": "rd-north-redding",
+    "name": "North Redding",
+    "aliases": [
+      "north redding"
+    ],
+    "geocodeQuery": "Lake Boulevard, Redding, California",
+    "lat": 40.61901,
+    "lng": -122.39707
+  },
+  {
+    "id": "rd-east-redding",
+    "name": "East Redding",
+    "aliases": [
+      "east redding"
+    ],
+    "geocodeQuery": "Churn Creek Road, Redding, California",
+    "lat": 40.53712,
+    "lng": -122.34606
+  },
+  {
+    "id": "rd-shasta-lake-city",
+    "name": "Shasta Lake (city)",
+    "aliases": [
+      "city of shasta lake",
+      "shasta lake city",
+      "central valley"
+    ],
+    "wide": true,
+    "geocodeQuery": "Shasta Lake, California",
+    "lat": 40.67996,
+    "lng": -122.36265
+  },
+  {
+    "id": "rd-shasta-dam",
+    "name": "Shasta Dam",
+    "aliases": [
+      "shasta dam"
+    ],
+    "geocodeQuery": "Shasta Dam, Shasta County, California",
+    "lat": 40.71803,
+    "lng": -122.41936
+  },
+  {
+    "id": "rd-lake-shasta",
+    "name": "Lake Shasta",
+    "aliases": [
+      "lake shasta",
+      "shasta lake",
+      "bridge bay",
+      "lakehead"
+    ],
+    "geocodeQuery": "Bridge Bay, Shasta County, California",
+    "lat": 40.75668,
+    "lng": -122.32125
+  },
+  {
+    "id": "rd-whiskeytown",
+    "name": "Whiskeytown",
+    "aliases": [
+      "whiskeytown",
+      "whiskeytown lake",
+      "brandy creek"
+    ],
+    "geocodeQuery": "Whiskeytown Lake, Shasta County, California",
+    "lat": 40.62579,
+    "lng": -122.56378
+  },
+  {
+    "id": "rd-old-shasta",
+    "name": "Old Shasta",
+    "aliases": [
+      "old shasta",
+      "shasta state historic park"
+    ],
+    "geocodeQuery": "Shasta State Historic Park, Shasta County, California",
+    "lat": 40.60104,
+    "lng": -122.4935
+  },
+  {
+    "id": "rd-anderson",
+    "name": "Anderson",
+    "aliases": [
+      "anderson"
+    ],
+    "wide": true,
+    "geocodeQuery": "Anderson, California",
+    "lat": 40.44793,
+    "lng": -122.29825
+  },
+  {
+    "id": "rd-cottonwood",
+    "name": "Cottonwood",
+    "aliases": [
+      "cottonwood"
+    ],
+    "geocodeQuery": "Cottonwood, California",
+    "lat": 40.38844,
+    "lng": -122.31091
+  },
+  {
+    "id": "rd-palo-cedro",
+    "name": "Palo Cedro",
+    "aliases": [
+      "palo cedro"
+    ],
+    "geocodeQuery": "Palo Cedro, California",
+    "lat": 40.55818,
+    "lng": -122.23384
+  },
+  {
+    "id": "rd-shingletown",
+    "name": "Shingletown",
+    "aliases": [
+      "shingletown"
+    ],
+    "geocodeQuery": "Shingletown, California",
+    "lat": 40.50238,
+    "lng": -121.87333
+  },
+  {
+    "id": "rd-lassen",
+    "name": "Lassen Volcanic National Park",
+    "aliases": [
+      "lassen",
+      "lassen volcanic"
+    ],
+    "geocodeQuery": "Manzanita Lake, Shasta County, California",
+    "lat": 40.53423,
+    "lng": -121.56772
+  },
+  {
+    "id": "rd-burney",
+    "name": "Burney",
+    "aliases": [
+      "burney",
+      "burney falls"
+    ],
+    "geocodeQuery": "Burney, California",
+    "lat": 40.88841,
+    "lng": -121.67278
+  },
+  {
+    "id": "rd-castle-crags",
+    "name": "Castle Crags",
+    "aliases": [
+      "castle crags",
+      "castella",
+      "dunsmuir"
+    ],
+    "geocodeQuery": "Castle Crags State Park, California",
+    "lat": 41.16493,
+    "lng": -122.3107
+  }
+]
