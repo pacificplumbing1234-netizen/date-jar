@@ -1,1 +1,695 @@
-[]
+[
+  {
+    "id": "schreder-planetarium-holiday-shows",
+    "kind": "stargazing",
+    "name": "Schreder Planetarium Holiday Shows (A Christmas Star, Oasis in Space)",
+    "venue": "Schreder Planetarium",
+    "address": "1644 Magnolia Ave",
+    "city": "Redding",
+    "neighborhood": null,
+    "geocodeQuery": "1644 Magnolia Avenue, Redding, California",
+    "cost": {
+      "free": false,
+      "minPerPerson": 12,
+      "maxPerPerson": 12,
+      "note": "$12 a person, tickets online only"
+    },
+    "rsvpRequired": true,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "romantic"
+    ],
+    "minutes": 75,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-13",
+    "confirmPattern": "schreder planetarium",
+    "summary": "Friday evening holiday shows under the dome at Redding's Schreder Planetarium: A Christmas Star and Oasis in Space.",
+    "note": "Programs start at 7pm and the door is locked once the show begins; tickets are sold online only and often sell out. Bring photo ID.",
+    "url": "https://www.shastacoe.org/programs-services/planetarium/public-evening-programs",
+    "sourceUrl": "https://visitredding.com/events-in-redding-ca/schreder-planetarium-public-evening-program/",
+    "status": "active",
+    "usualMonths": [
+      12
+    ],
+    "usualTiming": "Fridays in December",
+    "nextDates": {
+      "start": "2026-12-04",
+      "end": "2026-12-18"
+    },
+    "dailyStart": "19:00",
+    "dailyEnd": null,
+    "daysOfWeek": [
+      5
+    ],
+    "lat": 40.58032,
+    "lng": -122.40124
+  },
+  {
+    "id": "redding-garden-of-lights",
+    "kind": "holiday-market-lights",
+    "name": "Redding Garden of Lights (Turtle Bay)",
+    "venue": "McConnell Arboretum and Botanical Gardens, Turtle Bay",
+    "address": "844 Sundial Bridge Drive",
+    "city": "Redding",
+    "neighborhood": "Turtle Bay",
+    "geocodeQuery": "844 Sundial Bridge Drive, Redding, California",
+    "cost": {
+      "free": false,
+      "minPerPerson": 25,
+      "maxPerPerson": 35,
+      "note": "Adult tickets $25 to $35 depending on the night; flex tickets $30 to $32"
+    },
+    "rsvpRequired": true,
+    "setting": "outside",
+    "vibes": [
+      "romantic",
+      "cozy"
+    ],
+    "minutes": 120,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-13",
+    "confirmPattern": "garden of lights",
+    "summary": "Over 2 million lights across 10 acres of Turtle Bay's gardens, reached by walking across the Sundial Bridge.",
+    "note": "Open select nights only, not every night: the ticket calendar shows which, with timed arrivals. It closes at 9pm. Fire pits for s'mores, a Christkindl market and holiday food and drinks. No refunds or rain checks.",
+    "url": "https://turtlebay.ticketapp.org/portal/product/58",
+    "sourceUrl": "https://visitredding.com/events-in-redding-ca/redding-garden-of-lights-2026/",
+    "status": "active",
+    "usualMonths": [
+      11,
+      12,
+      1
+    ],
+    "usualTiming": "Select nights from late November to early January",
+    "nextDates": {
+      "start": "2026-11-20",
+      "end": "2027-01-03"
+    },
+    "dailyStart": null,
+    "dailyEnd": "21:00",
+    "daysOfWeek": null,
+    "lat": 40.59115,
+    "lng": -122.37665
+  },
+  {
+    "id": "new-years-eve-garden-of-lights",
+    "kind": "holiday-market-lights",
+    "name": "New Year's Eve at the Garden of Lights",
+    "venue": "McConnell Arboretum and Botanical Gardens, Turtle Bay",
+    "address": "844 Sundial Bridge Drive",
+    "city": "Redding",
+    "neighborhood": "Turtle Bay",
+    "geocodeQuery": "844 Sundial Bridge Drive, Redding, California",
+    "cost": {
+      "free": false,
+      "minPerPerson": 35,
+      "maxPerPerson": 35,
+      "note": "$35 adults (16 and up); members $5 off"
+    },
+    "rsvpRequired": true,
+    "setting": "outside",
+    "vibes": [
+      "romantic",
+      "social"
+    ],
+    "minutes": 180,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-13",
+    "confirmPattern": "new year's eve garden of lights",
+    "summary": "An early New Year's Eve among the garden lights, with live music and a 9pm New York countdown.",
+    "note": "Thursday, December 31, 6 to 10pm. Food trucks sell food and drinks. No refunds, rain checks or exchanges for weather.",
+    "url": "https://www.turtlebay.org/nye",
+    "sourceUrl": "https://turtlebay.ticketapp.org/portal/pages/garden_of_lights",
+    "status": "active",
+    "usualMonths": [
+      12
+    ],
+    "usualTiming": "December 31",
+    "nextDates": {
+      "start": "2026-12-31",
+      "end": null
+    },
+    "dailyStart": "18:00",
+    "dailyEnd": "22:00",
+    "daysOfWeek": null,
+    "lat": 40.59115,
+    "lng": -122.37665
+  },
+  {
+    "id": "turtle-bay-chocolate-after-dark",
+    "kind": "festival",
+    "name": "Chocolate After Dark (Turtle Bay Museum)",
+    "venue": "Turtle Bay Museum",
+    "address": "844 Sundial Bridge Drive",
+    "city": "Redding",
+    "neighborhood": "Turtle Bay",
+    "geocodeQuery": "844 Sundial Bridge Drive, Redding, California",
+    "cost": {
+      "free": false,
+      "minPerPerson": 50,
+      "maxPerPerson": 50,
+      "note": "$50 a person for one night ($45 for members)"
+    },
+    "rsvpRequired": true,
+    "setting": "inside",
+    "vibes": [
+      "romantic",
+      "social"
+    ],
+    "minutes": 150,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-13",
+    "confirmPattern": "chocolate after dark",
+    "summary": "A 21 and over evening of handmade chocolates and local wines in the Turtle Bay museum.",
+    "note": "Friday, February 5 and Saturday, February 6, 2027, 6 to 9pm; tickets are for one night. Proceeds support Turtle Bay.",
+    "url": "https://www.turtlebay.org/chocolate",
+    "sourceUrl": "https://www.turtlebay.org/",
+    "status": "active",
+    "usualMonths": [
+      2
+    ],
+    "usualTiming": "A Friday and Saturday in early February",
+    "nextDates": {
+      "start": "2027-02-05",
+      "end": "2027-02-06"
+    },
+    "dailyStart": "18:00",
+    "dailyEnd": "21:00",
+    "daysOfWeek": null,
+    "lat": 40.59115,
+    "lng": -122.37665
+  },
+  {
+    "id": "turtle-bay-brews-by-the-bridge",
+    "kind": "festival",
+    "name": "Brews by the Bridge (Turtle Bay)",
+    "venue": "Sundial Bridge at Turtle Bay",
+    "address": "844 Sundial Bridge Drive",
+    "city": "Redding",
+    "neighborhood": "Turtle Bay",
+    "geocodeQuery": "844 Sundial Bridge Drive, Redding, California",
+    "cost": {
+      "free": false,
+      "minPerPerson": 30,
+      "maxPerPerson": 35,
+      "note": "2026: $30 presale, $35 at the door, first beer included"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "social"
+    ],
+    "minutes": 180,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-13",
+    "confirmPattern": "brews by the bridge",
+    "summary": "Turtle Bay's 21 and over summer beer evening by the Sundial Bridge, with live music and food.",
+    "note": "The 2026 edition was Saturday, August 29, 5 to 9pm. Waiting for the 2027 date.",
+    "url": "https://www.turtlebay.org/brews",
+    "sourceUrl": "https://www.turtlebay.org/",
+    "status": "active",
+    "usualMonths": [
+      8
+    ],
+    "usualTiming": "A Saturday evening in late August",
+    "nextDates": null,
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 40.59115,
+    "lng": -122.37665
+  },
+  {
+    "id": "turtle-bay-oktoberfest",
+    "kind": "festival",
+    "name": "Oktoberfest at Turtle Bay",
+    "venue": "Paul Bunyan's Forest Camp, Turtle Bay",
+    "address": "844 Sundial Bridge Drive",
+    "city": "Redding",
+    "neighborhood": "Turtle Bay",
+    "geocodeQuery": "844 Sundial Bridge Drive, Redding, California",
+    "cost": {
+      "free": false,
+      "minPerPerson": 25,
+      "maxPerPerson": 25,
+      "note": "2026: $25 adults at the door, first beer or root beer included"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "social"
+    ],
+    "minutes": 150,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-13",
+    "confirmPattern": "oktoberfest turtle bay",
+    "summary": "An outdoor fall evening of seasonal beer, food and live music in Turtle Bay's Forest Camp.",
+    "note": "The 2026 edition was Saturday, October 10, 5 to 8pm. Waiting for the 2027 date.",
+    "url": "https://www.turtlebay.org/oktoberfest",
+    "sourceUrl": "https://www.turtlebay.org/",
+    "status": "active",
+    "usualMonths": [
+      10
+    ],
+    "usualTiming": "A Saturday evening in October",
+    "nextDates": null,
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 40.59115,
+    "lng": -122.37665
+  },
+  {
+    "id": "sundial-film-festival",
+    "kind": "festival",
+    "name": "Sundial Film Festival",
+    "venue": "Cascade Theatre",
+    "address": null,
+    "city": "Redding",
+    "neighborhood": "Downtown",
+    "geocodeQuery": "Cascade Theatre, Redding, California",
+    "cost": {
+      "free": null,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Tickets go on sale in mid December through the Cascade Theatre"
+    },
+    "rsvpRequired": true,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "social"
+    ],
+    "minutes": 180,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-13",
+    "confirmPattern": "sundial film festival",
+    "summary": "Redding's 18th annual film festival, a weekend of screenings at the Cascade Theatre downtown.",
+    "note": "February 26 and 27, 2027. The schedule and prices are not posted yet.",
+    "url": "https://sundialfilmfestival.com/",
+    "sourceUrl": "https://visitredding.com/events-in-redding-ca/2027-sundial-film-festival/",
+    "status": "active",
+    "usualMonths": [
+      2,
+      3
+    ],
+    "usualTiming": "A weekend in late February or March",
+    "nextDates": {
+      "start": "2027-02-26",
+      "end": "2027-02-27"
+    },
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 40.58199,
+    "lng": -122.38947
+  },
+  {
+    "id": "kool-april-nites",
+    "kind": "festival",
+    "name": "Kool April Nites",
+    "venue": "Redding Civic Auditorium and around town",
+    "address": null,
+    "city": "Redding",
+    "neighborhood": null,
+    "geocodeQuery": "Redding Civic Auditorium, Redding, California",
+    "cost": {
+      "free": null,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Spectators get into the kickoff show free; some events sell wristbands or tickets"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "social"
+    ],
+    "minutes": 180,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-13",
+    "confirmPattern": "kool april nites",
+    "summary": "Redding's classic car week: show and shines, a Friday night cruise and a Saturday Big Show of 2,000 plus cars.",
+    "note": "April 16 to 25, 2027. The Kool Cruise is the Friday evening and the Big Show is the Saturday at the Civic Auditorium; the 2027 schedule is not posted yet.",
+    "url": "https://koolaprilnites.com/",
+    "sourceUrl": "https://visitredding.com/events-in-redding-ca/kool-april-nites-2026/",
+    "status": "active",
+    "usualMonths": [
+      4
+    ],
+    "usualTiming": "Ten days in mid to late April",
+    "nextDates": {
+      "start": "2027-04-16",
+      "end": "2027-04-25"
+    },
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 40.58958,
+    "lng": -122.38013
+  },
+  {
+    "id": "redding-rodeo",
+    "kind": "festival",
+    "name": "Redding Rodeo",
+    "venue": "Redding Rodeo Grounds",
+    "address": "715 Auditorium Drive",
+    "city": "Redding",
+    "neighborhood": null,
+    "geocodeQuery": "715 Auditorium Drive, Redding, California",
+    "cost": {
+      "free": false,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Ticketed; prices are not posted yet"
+    },
+    "rsvpRequired": true,
+    "setting": "outside",
+    "vibes": [
+      "social",
+      "adventurous"
+    ],
+    "minutes": 180,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-13",
+    "confirmPattern": "redding rodeo",
+    "summary": "The 79th Redding Rodeo, four nights of rodeo in mid May at the Redding Rodeo Grounds.",
+    "note": "May 12 to 15, 2027 (Wednesday to Saturday). The site's guide, still written for 2025, says each night was a full PRCA rodeo starting at 7pm (gates at 5), with a ticketed Cantina Party after the Friday and Saturday shows and free parking; check for 2027.",
+    "url": "https://www.reddingrodeo.com/",
+    "sourceUrl": "https://visitredding.com/events-in-redding-ca/redding-rodeo-2026/",
+    "status": "active",
+    "usualMonths": [
+      5
+    ],
+    "usualTiming": "Four nights in mid May",
+    "nextDates": {
+      "start": "2027-05-12",
+      "end": "2027-05-15"
+    },
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 40.58988,
+    "lng": -122.38277
+  },
+  {
+    "id": "shasta-district-fair",
+    "kind": "festival",
+    "name": "Shasta District Fair",
+    "venue": "Shasta District Fair and Event Center",
+    "address": "1890 Briggs St",
+    "city": "Anderson",
+    "neighborhood": null,
+    "geocodeQuery": "1890 Briggs Street, Anderson, California",
+    "cost": {
+      "free": null,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": null
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "social"
+    ],
+    "minutes": 180,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-13",
+    "confirmPattern": "shasta district fair",
+    "summary": "Shasta County's biggest event: five days of livestock, a carnival, crafts, food and live entertainment.",
+    "note": "The 2026 fair ran June 17 to 21. Waiting for the 2027 dates.",
+    "url": "https://www.shastadistrictfairandeventcenter.com/fair",
+    "sourceUrl": "https://www.shastadistrictfairandeventcenter.com/fair",
+    "status": "active",
+    "usualMonths": [
+      6
+    ],
+    "usualTiming": "Wednesday to Sunday in mid June",
+    "nextDates": null,
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 40.453,
+    "lng": -122.30867
+  },
+  {
+    "id": "taste-of-redding",
+    "kind": "festival",
+    "name": "Taste of Redding",
+    "venue": "Redding City Hall Sculpture Park",
+    "address": null,
+    "city": "Redding",
+    "neighborhood": null,
+    "geocodeQuery": "777 Cypress Avenue, Redding, California",
+    "cost": {
+      "free": false,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Ticketed through Eventbrite; it sells out each year"
+    },
+    "rsvpRequired": true,
+    "setting": "outside",
+    "vibes": [
+      "social"
+    ],
+    "minutes": 180,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-13",
+    "confirmPattern": "taste of redding",
+    "summary": "Local restaurants, wines and craft beers, with live music on three stages, at City Hall's sculpture park.",
+    "note": "The 20th Taste of Redding is Sunday, June 13, 2027, noon to 4pm. A Redding West Rotary fundraiser; buy early.",
+    "url": "https://tasteofredding.org/",
+    "sourceUrl": "https://visitredding.com/events-in-redding-ca/taste-of-redding-2026/",
+    "status": "active",
+    "usualMonths": [
+      6
+    ],
+    "usualTiming": "A Sunday afternoon in mid June",
+    "nextDates": {
+      "start": "2027-06-13",
+      "end": null
+    },
+    "dailyStart": "12:00",
+    "dailyEnd": "16:00",
+    "daysOfWeek": null,
+    "lat": 40.57314,
+    "lng": -122.38167
+  },
+  {
+    "id": "redding-roots-revival",
+    "kind": "live-music",
+    "name": "Redding Roots Revival",
+    "venue": "Stages around Downtown Redding",
+    "address": null,
+    "city": "Redding",
+    "neighborhood": "Downtown",
+    "geocodeQuery": "Market Street & Placer Street, Redding, California",
+    "cost": {
+      "free": null,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "2027 ticket details are not posted yet"
+    },
+    "rsvpRequired": false,
+    "setting": "either",
+    "vibes": [
+      "social"
+    ],
+    "minutes": 240,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-13",
+    "confirmPattern": "redding roots revival",
+    "summary": "Two days of Americana and roots music by regional and national acts on stages across downtown.",
+    "note": "September 10 and 11, 2027. The lineup is not announced yet.",
+    "url": "https://reddingrootsrevival.org/",
+    "sourceUrl": "https://visitredding.com/events-in-redding-ca/redding-roots-revival-music-festival-2026/",
+    "status": "active",
+    "usualMonths": [
+      9
+    ],
+    "usualTiming": "A Friday and Saturday in September",
+    "nextDates": {
+      "start": "2027-09-10",
+      "end": "2027-09-11"
+    },
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 40.57466,
+    "lng": -122.41522
+  },
+  {
+    "id": "burns-night-supper-redding",
+    "kind": "festival",
+    "name": "Burns Night Supper (Shasta Celtic Society)",
+    "venue": "Win-River Event Center",
+    "address": "2100 Redding Rancheria Dr.",
+    "city": "Redding",
+    "neighborhood": null,
+    "geocodeQuery": "2100 Redding Rancheria Road, Redding, California",
+    "cost": {
+      "free": false,
+      "minPerPerson": 60,
+      "maxPerPerson": 90,
+      "note": "$60 dinner only, $90 with the Scotch whisky tasting, a person"
+    },
+    "rsvpRequired": true,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "cozy"
+    ],
+    "minutes": 240,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-13",
+    "confirmPattern": "burns night",
+    "summary": "The Shasta Celtic Society's January supper honoring Robert Burns in high Scots style, with an optional whisky tasting.",
+    "note": "Saturday, January 23, 2027: whisky tasting at 4pm (21 and over), gathering at 5, dinner at 6. All sales final.",
+    "url": "https://shastacelts.org/product/burns-night-supper-dinner-whisky-tasting-2027/",
+    "sourceUrl": "https://visitredding.com/events-in-redding-ca/burns-night-dinner-2027/",
+    "status": "active",
+    "usualMonths": [
+      1
+    ],
+    "usualTiming": "A Saturday in late January",
+    "nextDates": {
+      "start": "2027-01-23",
+      "end": null
+    },
+    "dailyStart": "16:00",
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 40.507,
+    "lng": -122.38268
+  },
+  {
+    "id": "shasta-celtic-fair",
+    "kind": "festival",
+    "name": "Shasta Celtic Fair",
+    "venue": "Caldwell Park",
+    "address": "Quartz Hill Road",
+    "city": "Redding",
+    "neighborhood": null,
+    "geocodeQuery": "Caldwell Park, Redding, California",
+    "cost": {
+      "free": null,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": null
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "chill",
+      "social"
+    ],
+    "minutes": 120,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-13",
+    "confirmPattern": "celtic fair",
+    "summary": "Celtic folk art, crafts and music in Caldwell Park beside the Sacramento River Trail.",
+    "note": "The 4th annual fair is Saturday, June 12, 2027, 11am to 6pm.",
+    "url": "https://shastacelticartsandcraftsfair.com/",
+    "sourceUrl": "https://visitredding.com/events-in-redding-ca/4th-annual-shasta-celtic-fair/",
+    "status": "active",
+    "usualMonths": [
+      6
+    ],
+    "usualTiming": "A Saturday in June",
+    "nextDates": {
+      "start": "2027-06-12",
+      "end": null
+    },
+    "dailyStart": "11:00",
+    "dailyEnd": "18:00",
+    "daysOfWeek": null,
+    "lat": 40.59437,
+    "lng": -122.39471
+  },
+  {
+    "id": "oasis-golf-course-of-lights",
+    "kind": "holiday-market-lights",
+    "name": "Golf Course of Lights (Oasis Fun Center)",
+    "venue": "Oasis Fun Center",
+    "address": "3330 Cascade Blvd",
+    "city": "Shasta Lake",
+    "neighborhood": null,
+    "geocodeQuery": "3330 Cascade Boulevard, Shasta Lake, California",
+    "cost": {
+      "free": false,
+      "minPerPerson": 12,
+      "maxPerPerson": 14,
+      "note": "$12 a person booked online, $14 for walk-ins if tee times are free"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "social",
+      "romantic"
+    ],
+    "minutes": 75,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-13",
+    "confirmPattern": "golf course of lights",
+    "summary": "Two 18-hole mini golf courses lit up for the holidays, with glowing golf balls, fire pits and s'mores.",
+    "note": "November 27 to January 10. Winter hours: Monday to Thursday 2 to 8pm, Friday and Saturday noon to 10pm, Sunday noon to 8pm; Christmas Eve noon to 9pm and Christmas Day 5 to 9pm. Book a tee time online.",
+    "url": "https://www.oasisfuncenter.com/golf-course-of-lights",
+    "sourceUrl": "https://www.oasisfuncenter.com/",
+    "status": "active",
+    "usualMonths": [
+      11,
+      12,
+      1
+    ],
+    "usualTiming": "Late November to early January",
+    "nextDates": {
+      "start": "2026-11-27",
+      "end": "2027-01-10"
+    },
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 40.66062,
+    "lng": -122.35709
+  },
+  {
+    "id": "redding-lighted-christmas-parade",
+    "kind": "holiday-market-lights",
+    "name": "Redding Lighted Christmas Parade",
+    "venue": "Downtown Redding",
+    "address": null,
+    "city": "Redding",
+    "neighborhood": "Downtown",
+    "geocodeQuery": "Market Street & Placer Street, Redding, California",
+    "cost": {
+      "free": true,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Free to watch from the street"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "social",
+      "romantic"
+    ],
+    "minutes": 90,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-13",
+    "confirmPattern": "lighted christmas parade",
+    "summary": "Floats and marchers covered in lights roll through downtown Redding on an early December evening.",
+    "note": "The 2026 parade was Saturday, December 5 at 6pm. Hosted by the Active 20-30 Club of Redding; waiting for the 2027 date.",
+    "url": "https://www.reddingchristmasparade.com/",
+    "sourceUrl": "https://visitredding.com/events-in-redding-ca/",
+    "status": "active",
+    "usualMonths": [
+      12
+    ],
+    "usualTiming": "An early December Saturday evening",
+    "nextDates": null,
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 40.57466,
+    "lng": -122.41522
+  }
+]

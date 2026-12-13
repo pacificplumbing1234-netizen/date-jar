@@ -1,0 +1,2383 @@
+[
+  {
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "id": "jacks-grill-redding",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Jack's Grill",
+    "city": "Redding",
+    "neighborhood": "Downtown",
+    "address": "1743 California Street",
+    "geocodeQuery": "1743 California Street, Redding, California",
+    "cuisine": "Steaks, USDA Choice beef served exclusively",
+    "cuisineFamily": "american",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "social"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "No reservations taken; a downtown grill running since 1938.",
+    "url": "http://www.jacksgrillredding.com/",
+    "sourceUrl": "https://visitredding.com/eat-drink/local-eats/",
+    "closedDays": [
+      0
+    ],
+    "hours": {
+      "week": [
+        [],
+        [
+          [
+            "16:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "22:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 40.58146,
+    "lng": -122.39081
+  },
+  {
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "id": "cr-gibbs-american-grille-redding",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "C.R. Gibbs American Grille",
+    "city": "Redding",
+    "address": "2300 Hilltop Drive",
+    "geocodeQuery": "2300 Hilltop Drive, Redding, California",
+    "cuisine": "Casual-upscale American grill: steaks, seafood, comfort classics, craft cocktails",
+    "cuisineFamily": "american",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "No reservations taken; Sunday brunch runs 10 am to 2 pm.",
+    "url": "https://crgibbs.com/faq",
+    "sourceUrl": "https://visitredding.com/eat-drink/local-eats/",
+    "hours": {
+      "week": [
+        [
+          [
+            "10:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 40.5744,
+    "lng": -122.35954
+  },
+  {
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "id": "nellos-place-redding",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Nello's Place",
+    "city": "Redding",
+    "address": "3055 Bechelli Lane",
+    "geocodeQuery": "3055 Bechelli Lane, Redding, California",
+    "cuisine": "Small gourmet Italian restaurant",
+    "cuisineFamily": "pizza-italian",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "romantic",
+      "cozy"
+    ],
+    "minutes": 105,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Book online; Christmas Eve and New Year's Eve tables are by phone only.",
+    "url": "https://nellosrestaurant.net/",
+    "sourceUrl": "https://visitredding.com/eat-drink/local-eats/",
+    "closedDays": [
+      0,
+      1
+    ],
+    "hours": {
+      "week": [
+        [],
+        [],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-25",
+          "to": "2026-12-25"
+        },
+        {
+          "from": "2027-01-01",
+          "to": "2027-01-04"
+        }
+      ],
+      "note": "The site lists closures on Christmas Day, New Year's Day and January 2 to 4 without naming a year."
+    },
+    "lat": 40.56302,
+    "lng": -122.36203
+  },
+  {
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "id": "karlines-redding",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Karline's",
+    "city": "Redding",
+    "neighborhood": "Downtown",
+    "address": "1100 Center Street",
+    "geocodeQuery": "1100 Center Street, Redding, California",
+    "cuisine": "American restaurant and bar: steaks, pastas, seafood",
+    "cuisineFamily": "american",
+    "costForTwo": [
+      58,
+      116
+    ],
+    "setting": "inside",
+    "vibes": [
+      "romantic",
+      "cozy"
+    ],
+    "minutes": 100,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Come by 6 pm to catch happy hour (4 to 6 pm).",
+    "url": "https://karlinesrestaurant.com/",
+    "sourceUrl": "https://anewscafe.com/2016/11/08/redding/menu-please-girondas-blooms-under-new-ownership/",
+    "hours": {
+      "week": [
+        [],
+        [],
+        [
+          [
+            "16:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "21:00"
+          ]
+        ]
+      ],
+      "note": "The site shows two schedules; its Hours box lists Tuesday to Saturday 4 to 9 pm, its About text says open daily (to 10 pm Friday and Saturday)."
+    },
+    "lat": 40.58775,
+    "lng": -122.39552
+  },
+  {
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "id": "devine-redding",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "DeVINE",
+    "city": "Redding",
+    "address": "202 Hemsted Drive",
+    "geocodeQuery": "202 Hemsted Drive, Redding, California",
+    "cuisine": "Elevated cooking inspired by Italy's finest regions",
+    "cuisineFamily": "pizza-italian",
+    "costForTwo": [
+      48,
+      90
+    ],
+    "setting": "inside",
+    "vibes": [
+      "romantic"
+    ],
+    "minutes": 105,
+    "bestTime": "sunset",
+    "bookingNeeded": false,
+    "tips": "The dining room looks over the Sacramento River toward Mt. Shasta.",
+    "url": "https://devineredding.com/",
+    "sourceUrl": "https://visitredding.com/eat-drink/local-eats/",
+    "lat": 40.5732,
+    "lng": -122.36882
+  },
+  {
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "id": "vintage-public-house-redding",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Vintage Public House",
+    "city": "Redding",
+    "neighborhood": "Downtown",
+    "address": "1790 Market St",
+    "geocodeQuery": "1790 Market Street, Redding, California",
+    "cuisine": "Modern American fare",
+    "cuisineFamily": "american",
+    "costForTwo": [
+      50,
+      86
+    ],
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "cozy"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "No reservations; tables are first come, first served.",
+    "url": "https://www.vintageredding.com/",
+    "sourceUrl": "https://visitredding.com/eat-drink/local-eats/",
+    "closedDays": [
+      0
+    ],
+    "hours": {
+      "week": [
+        [],
+        [
+          [
+            "16:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "21:00"
+          ]
+        ]
+      ],
+      "note": "Friday and Saturday it is open from 4 pm until close; the site gives no closing time."
+    },
+    "lat": 40.58151,
+    "lng": -122.38991
+  },
+  {
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "id": "market-street-blade-and-barrel-redding",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Market Street Blade and Barrel",
+    "city": "Redding",
+    "neighborhood": "Downtown",
+    "address": "1777 Market St",
+    "geocodeQuery": "1777 Market Street, Redding, California",
+    "cuisine": "Classy American steakhouse: chops, seafood and a long bar",
+    "cuisineFamily": "american",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "romantic",
+      "social"
+    ],
+    "minutes": 100,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "The whiskey bar opens at 5 pm daily; reservations by phone.",
+    "url": "https://marketstreetbladeandbarrel.com/",
+    "sourceUrl": "https://visitredding.com/eat-drink/local-eats/",
+    "hours": {
+      "week": [
+        [
+          [
+            "13:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "13:30",
+            "22:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 40.5817,
+    "lng": -122.38946
+  },
+  {
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "id": "post-office-kitchen-and-spirits-redding",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Post Office Kitchen and Spirits",
+    "city": "Redding",
+    "neighborhood": "Downtown",
+    "address": "1636 Market Street",
+    "geocodeQuery": "1636 Market Street, Redding, California",
+    "cuisine": "Seasonal, locally sourced kitchen with a craft cocktail bar",
+    "cuisineFamily": "american",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Wednesday is pasta night and Thursday is prime rib.",
+    "url": "https://thepostofficekitchenandspirits.com/",
+    "sourceUrl": "https://visitredding.com/eat-drink/local-eats/",
+    "hours": {
+      "week": [
+        [
+          [
+            "09:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "22:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 40.58282,
+    "lng": -122.39081
+  },
+  {
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "id": "taroko-redding",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Taroko Asian Bar & Grill",
+    "city": "Redding",
+    "neighborhood": "Downtown",
+    "address": "1701 Pine Street",
+    "geocodeQuery": "1701 Pine Street, Redding, California",
+    "cuisine": "Asian fusion: Chinese, Japanese, Korean, Taiwanese and Southeast Asian",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "romantic"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Dim sum is served on weekends, and there is a full cocktail bar.",
+    "url": "https://www.tarokoredding.com/",
+    "sourceUrl": "https://visitredding.com/eat-drink/local-eats/",
+    "hours": {
+      "week": [
+        [
+          [
+            "12:00",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "22:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 40.58254,
+    "lng": -122.38837
+  },
+  {
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "id": "the-shack-redding",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "The Shack",
+    "city": "Redding",
+    "address": "1325 Eureka Way",
+    "geocodeQuery": "1325 Eureka Way, Redding, California",
+    "cuisine": "Classic American comfort food and cocktails",
+    "cuisineFamily": "american",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "cozy"
+    ],
+    "minutes": 75,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "A family-owned Redding spot since 1954; try the smash burger.",
+    "url": "https://shackredding.com/",
+    "sourceUrl": "https://visitredding.com/eat-drink/local-eats/",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ]
+      ],
+      "note": "The site shows two schedules; the home page says Friday and Saturday 11 am to 11 pm and Sunday from 11, the contact page says Friday and Saturday 9 am to 10 pm and Sunday from 9."
+    },
+    "lat": 40.58751,
+    "lng": -122.39168
+  },
+  {
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "id": "lucente-cucina-redding",
+    "kinds": [
+      "new-restaurant",
+      "dinner-out"
+    ],
+    "name": "Lucente Cucina",
+    "city": "Redding",
+    "address": "1900 Hilltop Drive",
+    "geocodeQuery": "1900 Hilltop Drive, Redding, California",
+    "cuisine": "Italian-inspired cooking; modern Mediterranean restaurant and wine bar",
+    "cuisineFamily": "pizza-italian",
+    "costForTwo": [
+      40,
+      86
+    ],
+    "setting": "inside",
+    "vibes": [
+      "romantic"
+    ],
+    "minutes": 100,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "opened": "2026-06-25",
+    "tips": "Open nightly from 5 pm; tables can be reserved through the site.",
+    "url": "https://www.lucentecucina.com/",
+    "sourceUrl": "https://krcrtv.com/news/local/new-italian-restaurant-welcomes-first-diners-after-ribbon-cutting-in-redding",
+    "hours": {
+      "week": [
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 40.57864,
+    "lng": -122.35916
+  },
+  {
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "id": "le-testimony-organic-bistro-redding",
+    "kinds": [
+      "brunch"
+    ],
+    "name": "Le Testimony Organic Bistro",
+    "city": "Redding",
+    "address": "3365 Placer Street",
+    "geocodeQuery": "3365 Placer Street, Redding, California",
+    "cuisine": "Organic crepes, omelettes, seasonal dishes and real fruit ice cream",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "chill",
+      "cozy"
+    ],
+    "minutes": 60,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "tips": "Order at the kiosk; dishes are made in small batches until they sell out.",
+    "url": "https://letestimonyorganicbistro.com/",
+    "sourceUrl": "https://visitredding.com/eat-drink/local-eats/",
+    "closedDays": [
+      0,
+      1,
+      6
+    ],
+    "hours": {
+      "week": [
+        [],
+        [],
+        [
+          [
+            "09:00",
+            "15:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "15:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "15:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "15:00"
+          ]
+        ],
+        []
+      ],
+      "note": "Last order at 2:45 pm, or earlier if the food runs out."
+    },
+    "lat": 40.57333,
+    "lng": -122.41569
+  },
+  {
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "id": "taqueria-los-gordos-downtown-redding",
+    "kinds": [
+      "cheap-eats-crawl"
+    ],
+    "name": "Taqueria Los Gordos",
+    "city": "Redding",
+    "neighborhood": "Downtown",
+    "address": "1400 Pine St",
+    "geocodeQuery": "1400 Pine Street, Redding, California",
+    "cuisine": "Mexican: tacos, burritos, breakfast plates and seafood",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "chill"
+    ],
+    "minutes": 45,
+    "bookingNeeded": false,
+    "tips": null,
+    "url": "https://losgordosdowntown.com/",
+    "sourceUrl": "https://visitredding.com/things-to-do-in-redding-ca/downtown/",
+    "hours": {
+      "week": [
+        [
+          [
+            "09:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "21:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 40.58547,
+    "lng": -122.3901
+  },
+  {
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "id": "fusion-lounge-redding",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Fusion Lounge",
+    "city": "Redding",
+    "neighborhood": "Downtown",
+    "address": "1545 Placer Street",
+    "geocodeQuery": "1545 Placer Street, Redding, California",
+    "cuisine": "American dishes with an Asian flair",
+    "cuisineFamily": "american",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social"
+    ],
+    "minutes": 75,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": null,
+    "url": "https://fusionredding.com/",
+    "sourceUrl": "https://anewscafe.com/2016/06/01/redding/menu-please-fusion-lounge-breaks-new-ground-with-original-cuisine/",
+    "hours": {
+      "week": [
+        [
+          [
+            "12:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "22:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 40.58183,
+    "lng": -122.39161
+  },
+  {
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "id": "mosaic-restaurant-redding",
+    "kinds": [
+      "dinner-out",
+      "brunch"
+    ],
+    "name": "Mosaic Restaurant",
+    "city": "Redding",
+    "neighborhood": "Sundial Bridge",
+    "address": "826 Sundial Bridge Dr",
+    "geocodeQuery": "826 Sundial Bridge Drive, Redding, California",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "romantic",
+      "chill"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Reserve through the site's OpenTable link; dinner starts at 5 pm daily.",
+    "url": "https://www.mosaicredding.com/",
+    "sourceUrl": "https://visitredding.com/eat-drink/local-eats/",
+    "hours": {
+      "week": [
+        [
+          [
+            "06:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "06:30",
+            "10:00"
+          ],
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "06:30",
+            "10:00"
+          ],
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "06:30",
+            "10:00"
+          ],
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "06:30",
+            "10:00"
+          ],
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "06:30",
+            "10:00"
+          ],
+          [
+            "11:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "06:30",
+            "22:00"
+          ]
+        ]
+      ],
+      "note": "Dinner from 5 pm daily; weekend brunch 10 am to 3 pm. Christmas Day (Dec 25) is a four-course prix fixe dinner, 1 to 6 pm, $80 a person, by phone reservation."
+    },
+    "lat": 40.58969,
+    "lng": -122.37684
+  },
+  {
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "id": "cinders-wood-fired-pizza-redding",
+    "kinds": [
+      "cheap-eats-crawl"
+    ],
+    "name": "Cinders Wood Fired Pizza",
+    "city": "Redding",
+    "neighborhood": "Downtown",
+    "address": "1415 Market St",
+    "geocodeQuery": "1415 Market Street, Redding, California",
+    "cuisine": "Neo-Neapolitan wood-fired pizza, 10 inch personal size",
+    "cuisineFamily": "pizza-italian",
+    "costForTwo": [
+      23,
+      32
+    ],
+    "setting": "inside",
+    "vibes": [
+      "chill",
+      "social"
+    ],
+    "minutes": 60,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Shares an address with Taste & See Creamery, so dessert is next door.",
+    "url": "https://www.cinderspizza.com/",
+    "sourceUrl": "https://visitredding.com/eat-drink/local-eats/",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "22:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "22:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "22:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "22:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "22:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "22:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "22:30"
+          ]
+        ]
+      ],
+      "source": "https://order.toasttab.com/online/locations/93af734d-e262-48aa-8af5-ab119e96d660/default",
+      "note": "Hours are from the online ordering page the site links; the site itself lists only happy hour (2 to 5 pm, Monday to Thursday)."
+    },
+    "lat": 40.58509,
+    "lng": -122.39069
+  },
+  {
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "id": "taste-and-see-creamery-downtown-redding",
+    "kinds": [
+      "dessert-crawl"
+    ],
+    "name": "Taste & See Creamery",
+    "city": "Redding",
+    "neighborhood": "Downtown",
+    "address": "1415 Market St",
+    "geocodeQuery": "1415 Market Street, Redding, California",
+    "cuisine": "Ice cream and coffee: house flavors, seasonal flavors and ice cream flights",
+    "cuisineFamily": "bakery-dessert",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "chill",
+      "social"
+    ],
+    "minutes": 30,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Order an ice cream flight to share several flavors.",
+    "url": "https://www.tasteandseecreamery.com/",
+    "sourceUrl": "https://visitredding.com/things-to-do-in-redding-ca/downtown/",
+    "lat": 40.58509,
+    "lng": -122.39069
+  },
+  {
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "id": "priya-indian-cuisine-redding",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Priya Indian Cuisine",
+    "city": "Redding",
+    "address": "2937 Churn Crk Rd",
+    "geocodeQuery": "2937 Churn Creek Road, Redding, California",
+    "cuisine": "Authentic Indian: curries, tandoori, biryani and South Indian specials",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "minutes": 75,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Open every night, with a South Indian section (dosas) on the menu.",
+    "url": "https://www.reddingpriya.com/priyaindiancuisine",
+    "sourceUrl": "https://visitredding.com/eat-drink/local-eats/",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "14:30"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "14:30"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "14:30"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "14:30"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "14:30"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "14:30"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "14:30"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 40.56549,
+    "lng": -122.35235
+  },
+  {
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "id": "deja-vu-redding",
+    "kinds": [
+      "brunch"
+    ],
+    "name": "Deja Vu",
+    "city": "Redding",
+    "neighborhood": "Downtown",
+    "address": "1177 Shasta Street",
+    "geocodeQuery": "1177 Shasta Street, Redding, California",
+    "cuisine": "Breakfast and lunch, family-owned since 1995",
+    "cuisineFamily": "american",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "minutes": 60,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "tips": "Open daily from 7 am; the coffee is from Equator.",
+    "url": "https://dejavu.cafe/",
+    "sourceUrl": "https://enjoymagazine.com/2024/02/a-feeling-of-familiarity/",
+    "hours": {
+      "week": [
+        [
+          [
+            "07:00",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "14:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 40.58698,
+    "lng": -122.38862
+  },
+  {
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "id": "damburger-redding",
+    "kinds": [
+      "cheap-eats-crawl"
+    ],
+    "name": "Damburger",
+    "city": "Redding",
+    "neighborhood": "Downtown",
+    "address": "1320 Placer St.",
+    "geocodeQuery": "1320 Placer Street, Redding, California",
+    "cuisine": "Hand-pressed burgers from freshly ground R&R Quality Meats beef",
+    "cuisineFamily": "american",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "chill"
+    ],
+    "minutes": 45,
+    "bookingNeeded": false,
+    "tips": "Patties are pressed to order from beef that is never frozen.",
+    "url": "https://www.damburger.net/",
+    "sourceUrl": "https://visitredding.com/things-to-do-in-redding-ca/downtown/",
+    "hours": {
+      "week": [
+        [],
+        [],
+        [
+          [
+            "10:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "20:00"
+          ]
+        ]
+      ],
+      "note": "The site lists hours for Tuesday to Saturday only."
+    },
+    "lat": 40.58278,
+    "lng": -122.38931
+  },
+  {
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "id": "chus-too-redding",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Chu's Too",
+    "city": "Redding",
+    "neighborhood": "Downtown",
+    "address": "1135 Pine St, Suite 101",
+    "geocodeQuery": "1135 Pine Street, Redding, California",
+    "cuisine": "Chinese and sushi: a fresh take on classic Asian flavors",
+    "cuisineFamily": "chinese",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "chill"
+    ],
+    "minutes": 60,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": null,
+    "url": "https://www.chustooredding.com/",
+    "sourceUrl": "https://visitredding.com/eat-drink/local-eats/",
+    "closedDays": [
+      0
+    ],
+    "hours": {
+      "week": [
+        [],
+        [
+          [
+            "11:00",
+            "15:00"
+          ],
+          [
+            "17:00",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "15:00"
+          ],
+          [
+            "17:00",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "15:00"
+          ],
+          [
+            "17:00",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "15:00"
+          ],
+          [
+            "17:00",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "15:00"
+          ],
+          [
+            "17:00",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "20:30"
+          ]
+        ]
+      ]
+    },
+    "lat": 40.58856,
+    "lng": -122.39024
+  },
+  {
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "id": "la-joie-bakery-redding",
+    "kinds": [
+      "dessert-crawl"
+    ],
+    "name": "La Joie Bakery",
+    "city": "Redding",
+    "neighborhood": "Downtown",
+    "address": "1551 Market Street suite 132",
+    "geocodeQuery": "1551 Market Street, Redding, California",
+    "cuisine": "Pastries, cakes, cupcakes and cheesecakes",
+    "cuisineFamily": "bakery-dessert",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "minutes": 30,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "tips": "Pastries change daily; it sits at Market and Yuba, beside the Redding Public Market.",
+    "url": "https://lajoiebakery.com/",
+    "sourceUrl": "https://visitredding.com/eat-drink/local-eats/",
+    "lat": 40.5843,
+    "lng": -122.3905,
+    "hours": {
+      "week": [
+        [
+          [
+            "07:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "21:00"
+          ]
+        ]
+      ],
+      "note": "The site labels these Summer Hours; check winter hours before going."
+    }
+  },
+  {
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "id": "paradisio-redding",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Paradisio",
+    "city": "Redding",
+    "neighborhood": "Downtown",
+    "address": "1270 Yuba St.",
+    "geocodeQuery": "1270 Yuba Street, Redding, California",
+    "cuisine": "Seasonal dishes made from scratch: duck confit, short rib, risotto, pastas",
+    "costForTwo": [
+      44,
+      96
+    ],
+    "setting": "inside",
+    "vibes": [
+      "romantic",
+      "cozy"
+    ],
+    "minutes": 105,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Book through the site's reservations page; closed Sunday and Monday.",
+    "url": "https://paradisioredding.com/",
+    "sourceUrl": "https://visitredding.com/date-ideas-redding/",
+    "closedDays": [
+      0,
+      1
+    ],
+    "hours": {
+      "week": [
+        [],
+        [],
+        [
+          [
+            "16:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "21:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 40.58396,
+    "lng": -122.38875
+  },
+  {
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "id": "peter-chus-skyroom-redding",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Peter Chu's Skyroom",
+    "city": "Redding",
+    "address": "6751 Woodrum Circle, Suite 210",
+    "geocodeQuery": "6751 Woodrum Circle, Redding, California",
+    "cuisine": "Chinese",
+    "cuisineFamily": "chinese",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "minutes": 75,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": null,
+    "url": "https://www.peterchusskyroom.com/",
+    "sourceUrl": "https://visitredding.com/date-ideas-redding/",
+    "closedDays": [
+      1
+    ],
+    "hours": {
+      "week": [
+        [
+          [
+            "12:00",
+            "14:30"
+          ],
+          [
+            "16:30",
+            "20:00"
+          ]
+        ],
+        [],
+        [
+          [
+            "11:00",
+            "14:00"
+          ],
+          [
+            "16:30",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "14:00"
+          ],
+          [
+            "16:30",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "14:00"
+          ],
+          [
+            "16:30",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "14:00"
+          ],
+          [
+            "16:30",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "14:00"
+          ],
+          [
+            "16:30",
+            "20:30"
+          ]
+        ]
+      ]
+    },
+    "lat": 40.50264,
+    "lng": -122.30155
+  },
+  {
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "id": "kobe-seafood-steakhouse-redding",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Kobe Seafood & Steakhouse",
+    "city": "Redding",
+    "neighborhood": "Downtown",
+    "address": "1300 Market St.",
+    "geocodeQuery": "1300 Market Street, Redding, California",
+    "cuisine": "Teppanyaki grill and sushi bar",
+    "cuisineFamily": "japanese",
+    "costForTwo": [
+      48,
+      146
+    ],
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "adventurous"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": true,
+    "tips": "Call ahead; the site says dine-in is by reservation. Teppanyaki starts at 5 pm.",
+    "url": "https://koberedding.net/",
+    "sourceUrl": "https://visitredding.com/date-ideas-redding/",
+    "hours": {
+      "week": [
+        [
+          [
+            "12:00",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "22:00"
+          ]
+        ]
+      ],
+      "note": "Teppanyaki tables serve lunch and then dinner from 5 pm; the sushi bar serves straight through."
+    },
+    "lat": 40.58604,
+    "lng": -122.39186
+  },
+  {
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "id": "lulus-redding",
+    "kinds": [
+      "brunch"
+    ],
+    "name": "Lulu's Eating & Drinking Establishment",
+    "city": "Redding",
+    "neighborhood": "Downtown",
+    "address": "2230 Pine Street",
+    "geocodeQuery": "2230 Pine Street, Redding, California",
+    "cuisine": "Diner with breakfast served all day and a full bar",
+    "cuisineFamily": "american",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 60,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "tips": "Breakfast is served all day, every day, from 6 am.",
+    "url": "http://lulusreddingrestaurant.com/",
+    "sourceUrl": "https://visitredding.com/redding-diners-and-dive-bars/",
+    "hours": {
+      "week": [
+        [
+          [
+            "06:00",
+            "15:00"
+          ]
+        ],
+        [
+          [
+            "06:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "06:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "06:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "06:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "06:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "06:00",
+            "21:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 40.57706,
+    "lng": -122.38678
+  },
+  {
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "id": "trendys-restaurant-redding",
+    "kinds": [
+      "brunch"
+    ],
+    "name": "Trendy's Restaurant",
+    "city": "Redding",
+    "address": "1730 Gold Street",
+    "geocodeQuery": "1730 Gold Street, Redding, California",
+    "cuisine": "Classic diner: American comfort classics with housemade and organic items",
+    "cuisineFamily": "american",
+    "costForTwo": [
+      23,
+      37
+    ],
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "minutes": 60,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "tips": "Breakfast and lunch only, 7 am to 2 pm, every day.",
+    "url": "http://trendysrestaurant.com/",
+    "sourceUrl": "https://anewscafe.com/2019/01/10/redding/franks-food-trail-northern-california/",
+    "hours": {
+      "week": [
+        [
+          [
+            "07:00",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "14:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 40.57907,
+    "lng": -122.39275
+  },
+  {
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "id": "kampai-sushi-redding",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Kampai Sushi",
+    "city": "Redding",
+    "address": "351 North Point Dr., Suite B",
+    "geocodeQuery": "351 Northpoint Drive, Redding, California",
+    "cuisine": "Traditional and non-traditional Japanese food with Asian fusion specials",
+    "cuisineFamily": "japanese",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "chill",
+      "social"
+    ],
+    "minutes": 75,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": null,
+    "url": "https://www.reddingkampaisushi.com/",
+    "sourceUrl": "https://stacker.com/stories/california/redding/highest-rated-sushi-restaurants-redding-area-diners",
+    "closedDays": [
+      0
+    ],
+    "hours": {
+      "week": [
+        [],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 40.61188,
+    "lng": -122.38115
+  },
+  {
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "id": "black-sheep-gastropub-redding",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "The Black Sheep Gastropub",
+    "city": "Redding",
+    "neighborhood": "Redding Sports Park",
+    "address": "20155 Old Viking Way",
+    "geocodeQuery": "Big League Dreams",
+    "cuisine": "Gastropub: burgers, tacos, fish and chips, wings, salads",
+    "cuisineFamily": "american",
+    "costForTwo": [
+      26,
+      36
+    ],
+    "setting": "either",
+    "vibes": [
+      "active",
+      "social"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Sand volleyball, cornhole and a batting cage on site, and no gate fee to dine.",
+    "url": "http://blacksheepredding.com/",
+    "sourceUrl": "https://www.aol.com/news/gastropub-restaurant-opening-former-big-110232582.html",
+    "hours": {
+      "week": [
+        [
+          [
+            "09:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "22:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 40.57625,
+    "lng": -122.30838
+  },
+  {
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "id": "pipeline-craft-taps-redding",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Pipeline Craft Taps and Kitchen",
+    "city": "Redding",
+    "neighborhood": "Downtown",
+    "address": "1318 California St.",
+    "geocodeQuery": "1318 California Street, Redding, California",
+    "cuisine": "Craft taps and kitchen: Prather Ranch burgers, ahi bowls, banh mi, salads",
+    "cuisineFamily": "american",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 75,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "The lamb burger is stuffed with feta and chimichurri.",
+    "url": "https://www.pipelinecrafttaps.com/",
+    "sourceUrl": "https://whatnow.com/?p=105617",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:30",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ]
+      ],
+      "note": "The site lists one schedule for its two locations (Mt. Shasta and Redding) without saying which it applies to."
+    },
+    "lat": 40.58569,
+    "lng": -122.39301
+  },
+  {
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "id": "redding-public-market",
+    "kinds": [
+      "cheap-eats-crawl"
+    ],
+    "name": "Redding Public Market",
+    "city": "Redding",
+    "neighborhood": "Downtown",
+    "address": "1551 Market Street",
+    "geocodeQuery": "1551 Market Street, Redding, California",
+    "cuisine": "Food hall: noodles, pizza by the slice, smash burgers, ice cream, wine and cocktail bars",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Graze stall to stall; Heads or Tails bills itself as Redding's first outdoor cocktail bar.",
+    "url": "https://reddingpublicmarket.com/visit",
+    "sourceUrl": "https://visitredding.com/eat-drink/",
+    "hours": {
+      "week": [
+        [
+          [
+            "08:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "22:00"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-25",
+          "to": "2026-12-25"
+        },
+        {
+          "from": "2027-01-01",
+          "to": "2027-01-01"
+        }
+      ],
+      "note": "The site shows two schedules; the header and footer say 8 am to 10 pm (9 pm Sunday), the Visit text says 7 am to 10 pm daily. Each stall keeps its own hours."
+    },
+    "lat": 40.5843,
+    "lng": -122.3905
+  },
+  {
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "id": "fresh-fire-grill-redding",
+    "kinds": [
+      "cheap-eats-crawl"
+    ],
+    "name": "Fresh Fire Grill",
+    "city": "Redding",
+    "address": "161 Lake Boulevard",
+    "geocodeQuery": "161 Lake Boulevard, Redding, California",
+    "cuisine": "Fire-grilled teriyaki and poke bowls, burgers and sandwiches",
+    "costForTwo": [
+      20,
+      34
+    ],
+    "setting": "inside",
+    "vibes": [
+      "chill"
+    ],
+    "minutes": 45,
+    "bookingNeeded": false,
+    "tips": "Build your own bowl; Tuesday is taco night.",
+    "url": "https://freshfiregrill.square.site/",
+    "sourceUrl": "https://visitredding.com/eat-drink/local-eats/",
+    "closedDays": [
+      0
+    ],
+    "hours": {
+      "week": [
+        [],
+        [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 40.61153,
+    "lng": -122.37899
+  }
+]

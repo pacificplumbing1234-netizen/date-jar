@@ -1,1 +1,2496 @@
-[]
+[
+  {
+    "id": "sundial-bridge-redding",
+    "kinds": [
+      "sunset-spot",
+      "shoreline-walk"
+    ],
+    "name": "Sundial Bridge",
+    "city": "Redding",
+    "neighborhood": "Turtle Bay",
+    "address": "844 Sundial Bridge Drive",
+    "geocodeQuery": "Sundial Bridge, Redding, Shasta County, California",
+    "costForTwo": "free",
+    "setting": "outside",
+    "vibes": [
+      "romantic",
+      "chill"
+    ],
+    "minutes": 45,
+    "bestTime": "sunset",
+    "bookingNeeded": false,
+    "tips": "Park in the Sundial Bridge lot; the translucent deck is made for night viewing.",
+    "view": "The Sacramento River under a translucent deck and 217-foot white pylon",
+    "url": "https://www.turtlebay.org/sundial-bridge",
+    "sourceUrl": "https://visitredding.com/get-outside/trails/walking-and-hiking-trails/",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "lat": 40.59237,
+    "lng": -122.37755
+  },
+  {
+    "id": "lema-ranch-trails-redding",
+    "kinds": [
+      "shoreline-walk"
+    ],
+    "name": "Lema Ranch Trails (McConnell Foundation)",
+    "city": "Redding",
+    "address": "603 Armando Avenue",
+    "geocodeQuery": "603 Armando Avenue, Redding, California",
+    "costForTwo": null,
+    "setting": "outside",
+    "vibes": [
+      "chill",
+      "romantic"
+    ],
+    "minutes": 75,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "tips": "Paved paths past five ponds; no dogs or bikes here, both welcome on Churn Creek.",
+    "trail": {
+      "route": "Lema Ranch Trails"
+    },
+    "url": "https://www.mcconnellfoundation.org/trails/",
+    "sourceUrl": "https://visitredding.com/get-outside/trails/walking-and-hiking-trails/",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "sunrise",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "sunset"
+          ]
+        ]
+      ],
+      "note": "Open dawn to dusk every day."
+    },
+    "lat": 40.60322,
+    "lng": -122.32879
+  },
+  {
+    "id": "sacramento-river-rail-trail-keswick",
+    "kinds": [
+      "bike-ride"
+    ],
+    "name": "Sacramento River Rail Trail (Keswick Dam to Shasta Dam)",
+    "city": "Redding",
+    "neighborhood": "Keswick Reservoir",
+    "address": "Keswick Dam Trailhead, Keswick Dam Road",
+    "geocodeQuery": "Keswick Dam Road, Shasta County, California",
+    "costForTwo": null,
+    "setting": "outside",
+    "vibes": [
+      "active",
+      "adventurous"
+    ],
+    "minutes": 180,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "tips": "Paved, 11 miles each way; the first 0.75 mile climbs at about 14 percent.",
+    "trail": {
+      "route": "Sacramento River Rail Trail",
+      "miles": 22,
+      "shape": "out-and-back"
+    },
+    "url": "https://www.blm.gov/visit/sacramento-river-rail-trail",
+    "sourceUrl": "https://www.cityofredding.gov/government/departments/parks_and_recreation/trails.php",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "lat": 40.61596,
+    "lng": -122.42982
+  },
+  {
+    "id": "swasey-mule-mountain-loop-redding",
+    "kinds": [
+      "hike-big"
+    ],
+    "name": "Mule Mountain Summit Loop from the Wintu Trailhead (Swasey Recreation Area)",
+    "city": "Redding",
+    "neighborhood": "Swasey Recreation Area",
+    "address": "Wintu Trailhead, Swasey Drive",
+    "geocodeQuery": "Swasey Recreation Area, Shasta County, California",
+    "lat": 40.55419,
+    "lng": -122.47567,
+    "costForTwo": "free",
+    "setting": "outside",
+    "vibes": [
+      "active",
+      "adventurous"
+    ],
+    "minutes": 180,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "tips": "Dirt single-track shared with mountain bikers; go counterclockwise and keep pets under control.",
+    "trail": {
+      "route": "Wintu Yemer, Escalator, Boheh Sas and Snail Trails to Mule Mountain Summit",
+      "shape": "loop",
+      "source": "https://www.blm.gov/sites/default/files/docs/2026-04/Swasey%20Mult%20Mountain%20Recreation%20Map%20-%202026_508_cfs.pdf"
+    },
+    "url": "https://www.blm.gov/visit/swasey-recreation-area",
+    "sourceUrl": "https://www.cityofredding.gov/government/departments/parks_and_recreation/trails.php",
+    "lastVerified": "2026-12-13",
+    "status": "active"
+  },
+  {
+    "id": "clear-creek-gorge-overlook-redding",
+    "kinds": [
+      "sunset-spot"
+    ],
+    "name": "Clear Creek Gorge Overlook (Clear Creek Greenway)",
+    "city": "Redding",
+    "neighborhood": "Clear Creek Greenway",
+    "address": "Clear Creek Gorge Overlook, Clear Creek Road",
+    "geocodeQuery": "Clear Creek Road, Shasta County, California",
+    "lat": 40.49444,
+    "lng": -122.47978,
+    "costForTwo": "free",
+    "setting": "outside",
+    "vibes": [
+      "chill",
+      "adventurous"
+    ],
+    "minutes": 45,
+    "bookingNeeded": false,
+    "tips": "Four miles out Clear Creek Road; salmon viewing is best October 1 to December 1.",
+    "view": "Down into Clear Creek gorge, where fall-run Chinook salmon spawn",
+    "url": "https://www.blm.gov/visit/clear-creek-greenway",
+    "sourceUrl": "https://www.cityofredding.gov/government/departments/parks_and_recreation/trails.php",
+    "lastVerified": "2026-12-13",
+    "status": "active"
+  },
+  {
+    "id": "whiskeytown-falls-james-k-carr-trail",
+    "kinds": [
+      "hike-big"
+    ],
+    "name": "Whiskeytown Falls via the James K. Carr Trail (Whiskeytown National Recreation Area)",
+    "city": "Whiskeytown",
+    "neighborhood": "Whiskeytown National Recreation Area",
+    "address": "James K. Carr Trailhead, Crystal Creek Road",
+    "geocodeQuery": "Whiskeytown Falls",
+    "costForTwo": [
+      25,
+      25
+    ],
+    "setting": "outside",
+    "vibes": [
+      "active",
+      "adventurous"
+    ],
+    "minutes": 150,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "tips": "Steep; the falls drop 220 feet in three tiers. Leashed dogs, no bikes.",
+    "trail": {
+      "route": "James K. Carr Trail to Whiskeytown Falls",
+      "miles": 3.4,
+      "shape": "out-and-back"
+    },
+    "url": "https://www.nps.gov/whis/planyourvisit/james-k-carr-trail-to-whiskeytown-falls.htm",
+    "sourceUrl": "https://visitredding.com/get-outside/trails/walking-and-hiking-trails/",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ]
+      ],
+      "source": "https://www.nps.gov/whis/planyourvisit/hours.htm",
+      "note": "The park is open 24 hours."
+    },
+    "lat": 40.62654,
+    "lng": -122.66919
+  },
+  {
+    "id": "crystal-creek-falls-whiskeytown",
+    "kinds": [
+      "hike-short",
+      "picnic"
+    ],
+    "name": "Crystal Creek Falls Trail (Whiskeytown National Recreation Area)",
+    "city": "Whiskeytown",
+    "neighborhood": "Whiskeytown National Recreation Area",
+    "address": "Crystal Creek Falls Trailhead, Crystal Creek Road",
+    "geocodeQuery": "Crystal Creek Falls",
+    "costForTwo": [
+      25,
+      25
+    ],
+    "setting": "outside",
+    "vibes": [
+      "chill",
+      "romantic"
+    ],
+    "minutes": 60,
+    "bookingNeeded": false,
+    "tips": "Flat paved path to the falls; picnic tables and grills sit just before them.",
+    "trail": {
+      "route": "Crystal Creek Falls Trail",
+      "miles": 1,
+      "shape": "out-and-back"
+    },
+    "url": "https://www.nps.gov/whis/planyourvisit/crystal-creel-falls.htm",
+    "sourceUrl": "https://visitredding.com/get-outside/trails/walking-and-hiking-trails/",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ]
+      ],
+      "source": "https://www.nps.gov/whis/planyourvisit/hours.htm",
+      "note": "The park is open 24 hours."
+    },
+    "lat": 40.64483,
+    "lng": -122.66686
+  },
+  {
+    "id": "boulder-creek-falls-mill-creek-road-whiskeytown",
+    "kinds": [
+      "hike-short"
+    ],
+    "name": "Boulder Creek Falls from Mill Creek Road (Whiskeytown National Recreation Area)",
+    "city": "Whiskeytown",
+    "neighborhood": "Whiskeytown National Recreation Area",
+    "address": "Boulder Creek Trailhead, top of Mill Creek Road",
+    "geocodeQuery": "Brandy Creek Beach",
+    "costForTwo": [
+      25,
+      25
+    ],
+    "setting": "outside",
+    "vibes": [
+      "active",
+      "adventurous"
+    ],
+    "minutes": 90,
+    "seasons": [
+      "spring",
+      "summer",
+      "fall"
+    ],
+    "bookingNeeded": false,
+    "tips": "Gravel Mill Creek Road may close after the first winter storms until late spring.",
+    "trail": {
+      "route": "Boulder Creek Trail from Mill Creek Road",
+      "miles": 2.2,
+      "climbFt": 150,
+      "shape": "out-and-back"
+    },
+    "url": "https://www.nps.gov/whis/planyourvisit/boulder-creek-falls.htm",
+    "sourceUrl": "https://www.nps.gov/whis/planyourvisit/waterfalls-of-whiskeytown.htm",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ]
+      ],
+      "source": "https://www.nps.gov/whis/planyourvisit/hours.htm",
+      "note": "The park is open 24 hours."
+    },
+    "lat": 40.61785,
+    "lng": -122.57061
+  },
+  {
+    "id": "oak-bottom-water-ditch-trail-whiskeytown",
+    "kinds": [
+      "shoreline-walk",
+      "hike-short"
+    ],
+    "name": "Oak Bottom Water Ditch Trail (Whiskeytown National Recreation Area)",
+    "city": "Whiskeytown",
+    "neighborhood": "Whiskeytown National Recreation Area",
+    "address": "Oak Bottom Water Ditch Trailhead, Oak Bottom turnoff from Highway 299",
+    "geocodeQuery": "Oak Bottom, Shasta County",
+    "costForTwo": [
+      25,
+      25
+    ],
+    "setting": "outside",
+    "vibes": [
+      "chill",
+      "active"
+    ],
+    "minutes": 120,
+    "bookingNeeded": false,
+    "tips": "Flat lakeshore path, 2.7 miles each way; turn back whenever you like. Leashed dogs.",
+    "view": "Whiskeytown Lake with Shasta Bally, often snow-capped in winter and spring",
+    "trail": {
+      "route": "Oak Bottom Water Ditch Trail",
+      "miles": 5.4,
+      "shape": "out-and-back"
+    },
+    "url": "https://www.nps.gov/whis/planyourvisit/oak-bottom-water-ditch.htm",
+    "sourceUrl": "https://visitredding.com/get-outside/trails/walking-and-hiking-trails/",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ]
+      ],
+      "source": "https://www.nps.gov/whis/planyourvisit/hours.htm",
+      "note": "The park is open 24 hours."
+    },
+    "lat": 40.64818,
+    "lng": -122.58989
+  },
+  {
+    "id": "camden-water-ditch-tower-house-whiskeytown",
+    "kinds": [
+      "hike-short",
+      "tourists-at-home"
+    ],
+    "name": "Camden Water Ditch Trail (Tower House Historic District, Whiskeytown)",
+    "city": "Whiskeytown",
+    "neighborhood": "Tower House Historic District",
+    "address": "Tower House Historic District parking lot, Highway 299",
+    "geocodeQuery": "El Dorado Mine",
+    "costForTwo": [
+      25,
+      25
+    ],
+    "setting": "outside",
+    "vibes": [
+      "chill",
+      "romantic"
+    ],
+    "minutes": 60,
+    "bookingNeeded": false,
+    "tips": "A Gold Rush loop past the Camden House and Levi Tower's picket-fenced grave.",
+    "trail": {
+      "route": "Camden Water Ditch Trail",
+      "miles": 1.1,
+      "shape": "loop"
+    },
+    "url": "https://www.nps.gov/whis/planyourvisit/west-side-trails.htm",
+    "sourceUrl": "https://visitredding.com/get-outside/trails/walking-and-hiking-trails/",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ]
+      ],
+      "source": "https://www.nps.gov/whis/planyourvisit/hours.htm",
+      "note": "The park is open 24 hours."
+    },
+    "lat": 40.65931,
+    "lng": -122.6378
+  },
+  {
+    "id": "davis-gulch-trail-whiskeytown",
+    "kinds": [
+      "hike-big",
+      "shoreline-walk"
+    ],
+    "name": "Davis Gulch Trail (Whiskeytown National Recreation Area)",
+    "city": "Whiskeytown",
+    "neighborhood": "Whiskeytown National Recreation Area",
+    "address": "Davis Gulch Trailhead, Kennedy Memorial Drive",
+    "geocodeQuery": "Whiskeytown Dam, Shasta County, California",
+    "costForTwo": [
+      25,
+      25
+    ],
+    "setting": "outside",
+    "vibes": [
+      "active",
+      "chill"
+    ],
+    "minutes": 150,
+    "bookingNeeded": false,
+    "tips": "Point to point: leave a second car at Brandy Creek Beach Lot B. Hikers only.",
+    "trail": {
+      "route": "Davis Gulch Trail",
+      "miles": 3.3,
+      "shape": "one-way"
+    },
+    "url": "https://www.nps.gov/whis/planyourvisit/east-side-trails.htm",
+    "sourceUrl": "https://visitredding.com/get-outside/trails/walking-and-hiking-trails/",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ]
+      ],
+      "source": "https://www.nps.gov/whis/planyourvisit/hours.htm",
+      "note": "The park is open 24 hours."
+    },
+    "lat": 40.59892,
+    "lng": -122.53925
+  },
+  {
+    "id": "mount-shasta-mine-loop-whiskeytown",
+    "kinds": [
+      "hike-short"
+    ],
+    "name": "Mount Shasta Mine Loop Trail (Whiskeytown National Recreation Area)",
+    "city": "Whiskeytown",
+    "neighborhood": "Whiskeytown National Recreation Area",
+    "address": "Mount Shasta Mine Loop parking area, Paige Bar Road",
+    "geocodeQuery": "Paige Bar Road, Shasta County, California",
+    "costForTwo": [
+      25,
+      25
+    ],
+    "setting": "outside",
+    "vibes": [
+      "active",
+      "adventurous"
+    ],
+    "minutes": 90,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "tips": "An old mine shaft, a cemetery, and creek pools and falls in winter and spring.",
+    "trail": {
+      "route": "Mount Shasta Mine Loop Trail",
+      "miles": 3.1,
+      "shape": "loop"
+    },
+    "url": "https://www.nps.gov/whis/planyourvisit/east-side-trails.htm",
+    "sourceUrl": "https://www.nps.gov/whis/planyourvisit/hiking-update.htm",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ]
+      ],
+      "source": "https://www.nps.gov/whis/planyourvisit/hours.htm",
+      "note": "The park is open 24 hours."
+    },
+    "lat": 40.58502,
+    "lng": -122.53754
+  },
+  {
+    "id": "shasta-divide-nature-trail-whiskeytown",
+    "kinds": [
+      "shoreline-walk"
+    ],
+    "name": "Shasta Divide Nature Trail (Whiskeytown Visitor Center)",
+    "city": "Whiskeytown",
+    "neighborhood": "Whiskeytown National Recreation Area",
+    "address": "Whiskeytown Visitor Center parking lot, Highway 299 at Kennedy Memorial Drive",
+    "geocodeQuery": "Kennedy Memorial Drive",
+    "costForTwo": [
+      25,
+      25
+    ],
+    "setting": "outside",
+    "vibes": [
+      "chill",
+      "romantic"
+    ],
+    "minutes": 40,
+    "bookingNeeded": false,
+    "tips": "The only park trail the 2018 Carr Fire missed; shaded, with benches, to the lake.",
+    "trail": {
+      "route": "Shasta Divide Nature Trail",
+      "miles": 0.5,
+      "shape": "loop"
+    },
+    "url": "https://www.nps.gov/whis/planyourvisit/east-side-trails.htm",
+    "sourceUrl": "https://www.nps.gov/whis/planyourvisit/hiking-update.htm",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ]
+      ],
+      "source": "https://www.nps.gov/whis/planyourvisit/hours.htm",
+      "note": "The park is open 24 hours."
+    },
+    "lat": 40.61202,
+    "lng": -122.57303
+  },
+  {
+    "id": "whiskeytown-lake-kayak-oak-bottom",
+    "kinds": [
+      "paddle"
+    ],
+    "name": "Kayak and Paddleboard Rentals, Oak Bottom Marina (Whiskeytown Lake)",
+    "city": "Whiskeytown",
+    "neighborhood": "Whiskeytown National Recreation Area",
+    "address": "Oak Bottom Marina",
+    "geocodeQuery": "Oak Bottom Marina, Whiskeytown, Shasta County, California",
+    "costForTwo": null,
+    "setting": "outside",
+    "vibes": [
+      "active",
+      "romantic"
+    ],
+    "minutes": 150,
+    "bestTime": "morning",
+    "seasons": [
+      "summer"
+    ],
+    "bookingNeeded": false,
+    "tips": "Two and four hour rentals are walk-in only; the stand is beside the swim beach.",
+    "url": "https://www.whiskeytownmarinas.com/boatrentalpricing.html",
+    "sourceUrl": "https://www.nps.gov/whis/planyourvisit/paddling.htm",
+    "lastVerified": "2026-12-13",
+    "status": "seasonal-closed",
+    "hours": {
+      "week": [
+        [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ]
+      ],
+      "note": "Rentals ran daily 8 am to 4 pm through October 31; the next season's start is not posted. A park entrance pass is also needed."
+    },
+    "lat": 40.6498,
+    "lng": -122.58679
+  },
+  {
+    "id": "manzanita-lake-loop-lassen",
+    "kinds": [
+      "shoreline-walk",
+      "sunset-spot",
+      "hike-short"
+    ],
+    "name": "Manzanita Lake Trail (Lassen Volcanic National Park)",
+    "city": "Manzanita Lake",
+    "neighborhood": "Lassen Volcanic National Park",
+    "address": "Manzanita Lake, a mile from the Northwest Entrance off Highway 44",
+    "geocodeQuery": "Manzanita Lake, Shasta County",
+    "costForTwo": [
+      10,
+      30
+    ],
+    "setting": "outside",
+    "vibes": [
+      "romantic",
+      "chill"
+    ],
+    "minutes": 75,
+    "bestTime": "sunset",
+    "bookingNeeded": false,
+    "tips": "No dogs on trails; park at the boat launch; snow can linger through April.",
+    "view": "Lassen Peak and Chaos Crags from the west shore, alpenglow at sunset",
+    "trail": {
+      "route": "Manzanita Lake Trail",
+      "miles": 1.7,
+      "shape": "loop"
+    },
+    "url": "https://www.nps.gov/thingstodo/walkmanzanitalake.htm",
+    "sourceUrl": "https://visitredding.com/get-outside/trails/walking-and-hiking-trails/",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ]
+      ],
+      "source": "https://www.nps.gov/lavo/planyourvisit/hours.htm",
+      "note": "The park is open 24 hours, every day."
+    },
+    "lat": 40.53423,
+    "lng": -121.56772
+  },
+  {
+    "id": "lassen-peak-trail",
+    "kinds": [
+      "hike-big"
+    ],
+    "name": "Lassen Peak Trail (Lassen Volcanic National Park)",
+    "city": "Mineral",
+    "neighborhood": "Lassen Volcanic National Park",
+    "address": "Lassen Peak Trailhead parking area, Lassen Volcanic National Park Highway",
+    "geocodeQuery": "Lassen Peak Trailhead",
+    "costForTwo": [
+      30,
+      30
+    ],
+    "setting": "outside",
+    "vibes": [
+      "adventurous",
+      "active"
+    ],
+    "minutes": 300,
+    "bestTime": "morning",
+    "seasons": [
+      "summer",
+      "fall"
+    ],
+    "bookingNeeded": false,
+    "tips": "Start early to beat afternoon storms and lightning; little shade after the first mile.",
+    "view": "A panorama from the first summit, with the crater beyond",
+    "trail": {
+      "route": "Lassen Peak Trail",
+      "miles": 5,
+      "climbFt": 1957,
+      "shape": "out-and-back"
+    },
+    "url": "https://www.nps.gov/thingstodo/hikelassenpeak.htm",
+    "sourceUrl": "https://www.nps.gov/lavo/planyourvisit/hiking_lassen_park.htm",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ]
+      ],
+      "source": "https://www.nps.gov/lavo/planyourvisit/hours.htm",
+      "note": "The park is open 24 hours, every day."
+    },
+    "lat": 40.47486,
+    "lng": -121.50571
+  },
+  {
+    "id": "bumpass-hell-trail-lassen",
+    "kinds": [
+      "hike-short"
+    ],
+    "name": "Bumpass Hell Trail (Lassen Volcanic National Park)",
+    "city": "Mineral",
+    "neighborhood": "Lassen Volcanic National Park",
+    "address": "Bumpass Hell parking area, Lassen Volcanic National Park Highway",
+    "geocodeQuery": "Bumpass Hell Trailhead",
+    "costForTwo": [
+      30,
+      30
+    ],
+    "setting": "outside",
+    "vibes": [
+      "adventurous",
+      "active"
+    ],
+    "minutes": 120,
+    "bestTime": "morning",
+    "seasons": [
+      "summer",
+      "fall"
+    ],
+    "bookingNeeded": false,
+    "tips": "Open roughly late July to October; stay on the boardwalk, the ground hides boiling water.",
+    "trail": {
+      "route": "Bumpass Hell Trail",
+      "miles": 3,
+      "shape": "out-and-back"
+    },
+    "url": "https://www.nps.gov/thingstodo/hikebumpasshell.htm",
+    "sourceUrl": "https://www.nps.gov/lavo/planyourvisit/hiking_lassen_park.htm",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ]
+      ],
+      "source": "https://www.nps.gov/lavo/planyourvisit/hours.htm",
+      "note": "The park is open 24 hours, every day."
+    },
+    "lat": 40.46606,
+    "lng": -121.51404
+  },
+  {
+    "id": "kings-creek-falls-lassen",
+    "kinds": [
+      "hike-short"
+    ],
+    "name": "Kings Creek Falls Trail (Lassen Volcanic National Park)",
+    "city": "Mineral",
+    "neighborhood": "Lassen Volcanic National Park",
+    "address": "Kings Creek Falls Trailhead, Lassen Volcanic National Park Highway",
+    "geocodeQuery": "Kings Creek Falls Trailhead",
+    "costForTwo": [
+      30,
+      30
+    ],
+    "setting": "outside",
+    "vibes": [
+      "active",
+      "romantic"
+    ],
+    "minutes": 120,
+    "bestTime": "morning",
+    "seasons": [
+      "summer",
+      "fall"
+    ],
+    "bookingNeeded": false,
+    "tips": "The Cascades stone staircase is uphill only; parking at the trailhead is very limited.",
+    "trail": {
+      "route": "Kings Creek Falls Trail",
+      "miles": 2.3,
+      "shape": "loop"
+    },
+    "url": "https://www.nps.gov/thingstodo/hikekingscreekfalls.htm",
+    "sourceUrl": "https://www.nps.gov/lavo/planyourvisit/hiking_lassen_park.htm",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ]
+      ],
+      "source": "https://www.nps.gov/lavo/planyourvisit/hours.htm",
+      "note": "The park is open 24 hours, every day."
+    },
+    "lat": 40.46052,
+    "lng": -121.45923
+  },
+  {
+    "id": "mill-creek-falls-lassen",
+    "kinds": [
+      "hike-big"
+    ],
+    "name": "Mill Creek Falls Trail (Lassen Volcanic National Park)",
+    "city": "Mineral",
+    "neighborhood": "Lassen Volcanic National Park",
+    "address": "Southwest parking area, by the Kohm Yah-mah-nee Visitor Center",
+    "geocodeQuery": "Kohm Yah-mah-nee Visitor Center",
+    "costForTwo": [
+      10,
+      30
+    ],
+    "setting": "outside",
+    "vibes": [
+      "active",
+      "adventurous"
+    ],
+    "minutes": 180,
+    "bestTime": "morning",
+    "seasons": [
+      "summer",
+      "fall"
+    ],
+    "bookingNeeded": false,
+    "tips": "The park's tallest waterfall, 75 feet; the trail crosses 2021 Dixie Fire burn.",
+    "trail": {
+      "route": "Mill Creek Falls Trail",
+      "miles": 3.8,
+      "shape": "out-and-back"
+    },
+    "url": "https://www.nps.gov/lavo/planyourvisit/hiking_mill_creek_falls.htm",
+    "sourceUrl": "https://www.nps.gov/lavo/planyourvisit/hiking_lassen_park.htm",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ]
+      ],
+      "source": "https://www.nps.gov/lavo/planyourvisit/hours.htm",
+      "note": "The park is open 24 hours, every day."
+    },
+    "lat": 40.43778,
+    "lng": -121.53383
+  },
+  {
+    "id": "castle-crags-crags-trail-castle-dome",
+    "kinds": [
+      "hike-big"
+    ],
+    "name": "Crags Trail to Castle Dome (Castle Crags State Park)",
+    "city": "Castella",
+    "neighborhood": "Castle Crags State Park",
+    "address": "20022 Castle Creek Road",
+    "geocodeQuery": "Castle Crags State Park, Shasta County, California",
+    "costForTwo": [
+      8,
+      8
+    ],
+    "setting": "outside",
+    "vibes": [
+      "adventurous",
+      "active"
+    ],
+    "minutes": 300,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "tips": "The last stretch is steep, rocky and has no shade; no dogs on this trail.",
+    "trail": {
+      "route": "Crags Trail to Castle Dome",
+      "miles": 5.4,
+      "climbFt": 2200,
+      "shape": "out-and-back",
+      "source": "https://www.parks.ca.gov/pages/454/files/CastleCragsSP_Infosheet_11x17_032926_FINAL.pdf"
+    },
+    "url": "https://www.parks.ca.gov/?page_id=454",
+    "sourceUrl": "https://www.parks.ca.gov/?page_id=454",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ]
+      ]
+    },
+    "lat": 41.16493,
+    "lng": -122.3107
+  },
+  {
+    "id": "castle-crags-vista-point",
+    "kinds": [
+      "sunset-spot"
+    ],
+    "name": "Vista Point Trail (Castle Crags State Park)",
+    "city": "Castella",
+    "neighborhood": "Castle Crags State Park",
+    "address": "Vista Point parking lot, Castle Crags State Park, 20022 Castle Creek Road",
+    "geocodeQuery": "Castle Crags State Park, Shasta County, California",
+    "costForTwo": [
+      8,
+      8
+    ],
+    "setting": "outside",
+    "vibes": [
+      "romantic",
+      "chill"
+    ],
+    "minutes": 40,
+    "bookingNeeded": false,
+    "tips": "A 0.2-mile accessible path from the lot; leashed dogs allowed here. Lot closes at sunset.",
+    "view": "Castle Crags, Mount Shasta and the Gray Rocks",
+    "trail": {
+      "route": "Vista Point Trail",
+      "miles": 0.4,
+      "climbFt": 60,
+      "shape": "out-and-back",
+      "source": "https://www.parks.ca.gov/pages/454/files/CastleCragsSP_Infosheet_11x17_032926_FINAL.pdf"
+    },
+    "url": "https://www.parks.ca.gov/?page_id=454",
+    "sourceUrl": "https://www.parks.ca.gov/?page_id=454",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ]
+      ]
+    },
+    "lat": 41.16493,
+    "lng": -122.3107
+  },
+  {
+    "id": "castle-crags-root-creek-trail",
+    "kinds": [
+      "hike-short"
+    ],
+    "name": "Root Creek Trail (Castle Crags State Park)",
+    "city": "Castella",
+    "neighborhood": "Castle Crags State Park",
+    "address": "Vista Point area, Castle Crags State Park, 20022 Castle Creek Road",
+    "geocodeQuery": "Castle Crags State Park, Shasta County, California",
+    "costForTwo": [
+      8,
+      8
+    ],
+    "setting": "outside",
+    "vibes": [
+      "chill",
+      "romantic"
+    ],
+    "minutes": 75,
+    "bookingNeeded": false,
+    "tips": "Easy, accessible and shaded; look for wild orchids in spring and early summer.",
+    "trail": {
+      "route": "Root Creek Trail",
+      "miles": 2.2,
+      "climbFt": 60,
+      "shape": "out-and-back",
+      "source": "https://www.parks.ca.gov/pages/454/files/CastleCragsSP_Infosheet_11x17_032926_FINAL.pdf"
+    },
+    "url": "https://www.parks.ca.gov/?page_id=454",
+    "sourceUrl": "https://www.parks.ca.gov/?page_id=454",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ]
+      ]
+    },
+    "lat": 41.16493,
+    "lng": -122.3107
+  },
+  {
+    "id": "castle-crags-river-trail",
+    "kinds": [
+      "shoreline-walk"
+    ],
+    "name": "River Trail (Castle Crags State Park)",
+    "city": "Castella",
+    "neighborhood": "Castle Crags State Park",
+    "address": "Riverside Road, Castle Crags State Park",
+    "geocodeQuery": "Castle Crags State Park, Shasta County, California",
+    "costForTwo": null,
+    "setting": "outside",
+    "vibes": [
+      "chill"
+    ],
+    "minutes": 90,
+    "bookingNeeded": false,
+    "tips": "Easy walk along the Sacramento River; look for Pacific yew. No dogs.",
+    "trail": {
+      "route": "River Trail",
+      "miles": 3,
+      "climbFt": 50,
+      "shape": "out-and-back",
+      "source": "https://www.parks.ca.gov/pages/454/files/CastleCragsSP_Infosheet_11x17_032926_FINAL.pdf"
+    },
+    "url": "https://www.parks.ca.gov/?page_id=454",
+    "sourceUrl": "https://www.parks.ca.gov/?page_id=454",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ]
+      ]
+    },
+    "lat": 41.16493,
+    "lng": -122.3107
+  },
+  {
+    "id": "burney-falls-loop-trail",
+    "kinds": [
+      "hike-short"
+    ],
+    "name": "Falls Loop Trail and Falls Overlook (McArthur-Burney Falls Memorial State Park)",
+    "city": "Burney",
+    "neighborhood": "McArthur-Burney Falls Memorial State Park",
+    "address": "24898 Highway 89",
+    "geocodeQuery": "McArthur-Burney Falls Memorial State Park, Shasta County, California",
+    "costForTwo": [
+      10,
+      10
+    ],
+    "setting": "outside",
+    "vibes": [
+      "romantic",
+      "adventurous"
+    ],
+    "minutes": 90,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "tips": "No dogs on trails; Friday to Sunday day-use reservations needed May 15 to September 27.",
+    "view": "The 129-foot falls on Burney Creek, often with rainbows in the mist",
+    "trail": {
+      "route": "Falls Loop Trail",
+      "source": "https://www.parks.ca.gov/pages/455/files/McArthurBurneyFallsMemorialSPFinalWebLayout120816.pdf"
+    },
+    "url": "https://www.parks.ca.gov/?page_id=455",
+    "sourceUrl": "https://www.parks.ca.gov/?page_id=455",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ]
+      ]
+    },
+    "lat": 41.01677,
+    "lng": -121.64126
+  },
+  {
+    "id": "burney-falls-headwaters-trail",
+    "kinds": [
+      "shoreline-walk"
+    ],
+    "name": "Headwaters Trail (McArthur-Burney Falls Memorial State Park)",
+    "city": "Burney",
+    "neighborhood": "McArthur-Burney Falls Memorial State Park",
+    "address": "Falls Overlook parking area, 24898 Highway 89",
+    "geocodeQuery": "McArthur-Burney Falls Memorial State Park, Shasta County, California",
+    "costForTwo": [
+      10,
+      10
+    ],
+    "setting": "outside",
+    "vibes": [
+      "chill"
+    ],
+    "minutes": 60,
+    "bookingNeeded": false,
+    "tips": "A mostly flat accessible path up Burney Creek above the falls; no dogs.",
+    "trail": {
+      "route": "Headwaters Trail",
+      "miles": 1.4,
+      "shape": "out-and-back",
+      "source": "https://www.parks.ca.gov/AccessibleFeatures/Details/455"
+    },
+    "url": "https://www.parks.ca.gov/?page_id=455",
+    "sourceUrl": "https://www.parks.ca.gov/AccessibleFeatures/Details/455",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ]
+      ]
+    },
+    "lat": 41.01677,
+    "lng": -121.64126
+  },
+  {
+    "id": "bailey-cove-trail-shasta-lake",
+    "kinds": [
+      "hike-short",
+      "shoreline-walk"
+    ],
+    "name": "Bailey Cove Trail (Shasta Lake)",
+    "city": "O'Brien",
+    "neighborhood": "Lake Shasta",
+    "address": "Bailey Cove Day Use Area, upper parking lot, off Shasta Caverns Road",
+    "geocodeQuery": "Bailey Cove, Shasta County",
+    "costForTwo": [
+      12,
+      12
+    ],
+    "setting": "outside",
+    "vibes": [
+      "active",
+      "chill"
+    ],
+    "minutes": 90,
+    "bestTime": "morning",
+    "seasons": [
+      "winter",
+      "spring",
+      "fall"
+    ],
+    "bookingNeeded": false,
+    "tips": "Steep drop-offs in places and no drinking water; the Forest Service suggests spring or fall.",
+    "trail": {
+      "route": "Bailey Cove Trail",
+      "miles": 3.1,
+      "shape": "loop"
+    },
+    "url": "https://www.fs.usda.gov/r05/shasta-trinity/recreation/trails/bailey-cove-trail",
+    "sourceUrl": "https://www.fs.usda.gov/sites/nfs/files/legacy-media/shasta-trinity/Shasta%20Lake%20Trails%20Guide%20ROG.pdf",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "lat": 40.79904,
+    "lng": -122.30584
+  },
+  {
+    "id": "waters-gulch-trail-packers-bay",
+    "kinds": [
+      "hike-short",
+      "shoreline-walk"
+    ],
+    "name": "Waters Gulch Trail (Packers Bay, Shasta Lake)",
+    "city": "O'Brien",
+    "neighborhood": "Lake Shasta",
+    "address": "Waters Gulch Trailhead, Packers Bay Road",
+    "geocodeQuery": "Packers Bay, Shasta County",
+    "costForTwo": "free",
+    "setting": "outside",
+    "vibes": [
+      "active",
+      "chill"
+    ],
+    "minutes": 90,
+    "bestTime": "morning",
+    "seasons": [
+      "winter",
+      "spring",
+      "fall"
+    ],
+    "bookingNeeded": false,
+    "tips": "Park at the free trailhead lot, not the paid boat ramp; a few steep switchbacks.",
+    "trail": {
+      "route": "Waters Gulch Trail",
+      "miles": 2.8,
+      "shape": "loop"
+    },
+    "url": "https://www.fs.usda.gov/r05/shasta-trinity/recreation/trails/packers-bay-trails",
+    "sourceUrl": "https://www.fs.usda.gov/sites/nfs/files/legacy-media/shasta-trinity/Shasta%20Lake%20Trails%20Guide%20ROG.pdf",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "lat": 40.76709,
+    "lng": -122.34334
+  },
+  {
+    "id": "packers-bay-overlook-trail",
+    "kinds": [
+      "sunset-spot",
+      "sunrise-spot"
+    ],
+    "name": "Overlook Trail (Packers Bay, Shasta Lake)",
+    "city": "O'Brien",
+    "neighborhood": "Lake Shasta",
+    "address": "Waters Gulch Trailhead, Packers Bay Road",
+    "geocodeQuery": "Packers Bay, Shasta County",
+    "costForTwo": "free",
+    "setting": "outside",
+    "vibes": [
+      "romantic",
+      "chill"
+    ],
+    "minutes": 40,
+    "bestTime": "sunset",
+    "bookingNeeded": false,
+    "tips": "A gentle 0.4-mile trail from the free Waters Gulch trailhead lot up a knoll.",
+    "view": "The Sacramento River Arm of Shasta Lake from a knoll",
+    "trail": {
+      "route": "Overlook Trail",
+      "shape": "out-and-back"
+    },
+    "url": "https://www.fs.usda.gov/r05/shasta-trinity/recreation/trails/packers-bay-trails",
+    "sourceUrl": "https://www.fs.usda.gov/sites/nfs/files/legacy-media/shasta-trinity/Shasta%20Lake%20Trails%20Guide%20ROG.pdf",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "lat": 40.76709,
+    "lng": -122.34334
+  },
+  {
+    "id": "clikapudi-trail-jones-valley",
+    "kinds": [
+      "hike-big",
+      "shoreline-walk"
+    ],
+    "name": "Clikapudi Trail (Jones Valley, Shasta Lake)",
+    "city": "Redding",
+    "neighborhood": "Jones Valley, Lake Shasta",
+    "address": "Clikapudi Trailhead, 50 yards east of Jones Valley Campground",
+    "geocodeQuery": "Jones Valley, Shasta County",
+    "costForTwo": "free",
+    "setting": "outside",
+    "vibes": [
+      "active",
+      "adventurous"
+    ],
+    "minutes": 210,
+    "bestTime": "morning",
+    "seasons": [
+      "winter",
+      "spring",
+      "fall"
+    ],
+    "bookingNeeded": false,
+    "tips": "Shared with bikes and horses: walkers yield to bikers, bikers to riders. No water.",
+    "trail": {
+      "route": "Clikapudi Trail from the Jones Valley Campground trailhead",
+      "miles": 8,
+      "shape": "loop"
+    },
+    "url": "https://www.fs.usda.gov/r05/shasta-trinity/recreation/trails/clikapudi-trail",
+    "sourceUrl": "https://www.fs.usda.gov/sites/nfs/files/legacy-media/shasta-trinity/Shasta%20Lake%20Trails%20Guide%20ROG.pdf",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "lat": 40.69746,
+    "lng": -122.23566
+  },
+  {
+    "id": "hirz-bay-trail-shasta-lake",
+    "kinds": [
+      "shoreline-walk",
+      "hike-short"
+    ],
+    "name": "Hirz Bay Trail (McCloud Arm, Shasta Lake)",
+    "city": "Lakehead",
+    "neighborhood": "Lake Shasta",
+    "address": "Dekkas Rock Day Use Area, Gilman Road",
+    "geocodeQuery": "Hirz Bay",
+    "costForTwo": "free",
+    "setting": "outside",
+    "vibes": [
+      "chill",
+      "romantic"
+    ],
+    "minutes": 90,
+    "bookingNeeded": false,
+    "tips": "Start at free Dekkas Rock; Hirz Bay campground has no day-use parking.",
+    "trail": {
+      "route": "Hirz Bay Trail",
+      "miles": 1.6,
+      "shape": "one-way",
+      "source": "https://www.fs.usda.gov/sites/nfs/files/legacy-media/shasta-trinity/Shasta%20Lake%20Trails%20Guide%20ROG.pdf"
+    },
+    "url": "https://www.fs.usda.gov/r05/shasta-trinity/recreation/trails/hirz-bay-trail",
+    "sourceUrl": "https://www.fs.usda.gov/sites/nfs/files/legacy-media/shasta-trinity/Shasta%20Lake%20Trails%20Guide%20ROG.pdf",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "lat": 40.86626,
+    "lng": -122.26723
+  },
+  {
+    "id": "mccloud-river-falls-trail",
+    "kinds": [
+      "hike-short",
+      "picnic"
+    ],
+    "name": "McCloud River Trail, Lower to Upper Falls",
+    "city": "McCloud",
+    "neighborhood": "Upper McCloud River",
+    "address": "Lower Falls Picnic Area, McCloud River Loop Road (40N44)",
+    "geocodeQuery": "Fowlers Camp",
+    "costForTwo": "free",
+    "setting": "outside",
+    "vibes": [
+      "romantic",
+      "active"
+    ],
+    "minutes": 150,
+    "bestTime": "morning",
+    "seasons": [
+      "spring",
+      "summer",
+      "fall"
+    ],
+    "bookingNeeded": false,
+    "tips": "Middle Falls is over 50 feet; after heavy snow, park near Highway 89 and walk.",
+    "trail": {
+      "route": "McCloud River Trail, Lower Falls to Upper Falls",
+      "miles": 3.6,
+      "shape": "out-and-back"
+    },
+    "url": "https://www.fs.usda.gov/r05/shasta-trinity/recreation/trails/mccloud-river-trail",
+    "sourceUrl": "https://www.fs.usda.gov/r05/shasta-trinity/recreation/lower-falls-picnic-area",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "sunrise",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "sunset"
+          ]
+        ]
+      ],
+      "source": "https://www.fs.usda.gov/r05/shasta-trinity/recreation/lower-falls-picnic-area",
+      "note": "Lower Falls Picnic Area hours. The McCloud River Loop Road is not maintained in winter."
+    },
+    "lat": 41.24422,
+    "lng": -122.02486
+  },
+  {
+    "id": "brandy-creek-beach-whiskeytown",
+    "kinds": [
+      "picnic"
+    ],
+    "name": "Brandy Creek Beach (Whiskeytown Lake)",
+    "city": "Whiskeytown",
+    "neighborhood": "Whiskeytown National Recreation Area",
+    "address": "Brandy Creek Beach, gravel lot by JFK Memorial Drive",
+    "geocodeQuery": "Brandy Creek Beach",
+    "costForTwo": [
+      25,
+      25
+    ],
+    "setting": "outside",
+    "vibes": [
+      "chill",
+      "romantic"
+    ],
+    "minutes": 120,
+    "bookingNeeded": false,
+    "tips": "No pets on the beach; in winter it is walk-in only and facilities close.",
+    "url": "https://www.nps.gov/whis/planyourvisit/picnic-and-beaches.htm",
+    "sourceUrl": "https://www.nps.gov/whis/planyourvisit/things2do.htm",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ]
+      ],
+      "source": "https://www.nps.gov/whis/planyourvisit/hours.htm",
+      "note": "The park is open 24 hours."
+    },
+    "lat": 40.61785,
+    "lng": -122.57061
+  },
+  {
+    "id": "castle-lake-shore-trail",
+    "kinds": [
+      "shoreline-walk"
+    ],
+    "name": "Castle Lake and the Castle Shore Trail",
+    "city": "Mount Shasta",
+    "neighborhood": "Castle Lake",
+    "address": "Castle Lake Day Use Area, Castle Lake Road",
+    "geocodeQuery": "Castle Lake, Siskiyou County, California",
+    "costForTwo": "free",
+    "setting": "outside",
+    "vibes": [
+      "romantic",
+      "chill"
+    ],
+    "minutes": 90,
+    "seasons": [
+      "summer",
+      "fall"
+    ],
+    "bookingNeeded": false,
+    "tips": "Free, day use only; the Castle Lake Trail climbs from the lot toward Heart Lake.",
+    "trail": {
+      "route": "Castle Shore Trail",
+      "source": "https://www.fs.usda.gov/r05/shasta-trinity/recreation/trails/castle-shore"
+    },
+    "url": "https://www.fs.usda.gov/r05/shasta-trinity/recreation/castle-lake",
+    "sourceUrl": "https://www.fs.usda.gov/r05/shasta-trinity/conditions",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "lat": 41.22768,
+    "lng": -122.3834
+  },
+  {
+    "id": "kings-creek-meadow-viewpoint-lassen",
+    "kinds": [
+      "sunset-spot"
+    ],
+    "name": "Kings Creek Meadow Viewpoint (Lassen Volcanic National Park)",
+    "city": "Mineral",
+    "neighborhood": "Lassen Volcanic National Park",
+    "address": "Turnouts by Kings Creek Upper Meadow, Lassen Volcanic National Park Highway",
+    "geocodeQuery": "Kings Creek Picnic Area",
+    "costForTwo": [
+      30,
+      30
+    ],
+    "setting": "outside",
+    "vibes": [
+      "romantic",
+      "chill"
+    ],
+    "minutes": 30,
+    "seasons": [
+      "summer",
+      "fall"
+    ],
+    "bookingNeeded": false,
+    "tips": "Drive-up highway turnouts beside the meadow, with an accessible restroom.",
+    "view": "Lassen Peak above Kings Creek Upper Meadow",
+    "url": "https://www.nps.gov/places/kings-creek-meadow-viewpoint.htm",
+    "sourceUrl": "https://www.nps.gov/lavo/planyourvisit/hiking_lassen_park.htm",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ]
+      ],
+      "source": "https://www.nps.gov/lavo/planyourvisit/hours.htm",
+      "note": "The park is open 24 hours, every day."
+    },
+    "lat": 40.45954,
+    "lng": -121.47419
+  },
+  {
+    "id": "brokeoff-mountain-trail-lassen",
+    "kinds": [
+      "hike-big"
+    ],
+    "name": "Brokeoff Mountain Trail (Lassen Volcanic National Park)",
+    "city": "Mineral",
+    "neighborhood": "Lassen Volcanic National Park",
+    "address": "Brokeoff Mountain parking lot, near the Southwest Entrance",
+    "geocodeQuery": "Brokeoff Mountain Trailhead",
+    "costForTwo": null,
+    "setting": "outside",
+    "vibes": [
+      "adventurous",
+      "active"
+    ],
+    "minutes": 360,
+    "bestTime": "morning",
+    "seasons": [
+      "summer",
+      "fall"
+    ],
+    "bookingNeeded": false,
+    "tips": "One of the park's toughest hikes; usually too snowy before mid-July.",
+    "view": "Lassen Peak, Chaos Crags and Mount Shasta from the summit",
+    "trail": {
+      "route": "Brokeoff Mountain Trail",
+      "miles": 7.4,
+      "shape": "out-and-back"
+    },
+    "url": "https://www.nps.gov/lavo/planyourvisit/hiking_brokeoff_mountain.htm",
+    "sourceUrl": "https://www.nps.gov/lavo/planyourvisit/southwest-area-trails.htm",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ]
+      ],
+      "source": "https://www.nps.gov/lavo/planyourvisit/hours.htm",
+      "note": "The park is open 24 hours, every day."
+    },
+    "lat": 40.43103,
+    "lng": -121.53605
+  },
+  {
+    "id": "castle-crags-indian-creek-nature-loop",
+    "kinds": [
+      "hike-short"
+    ],
+    "name": "Indian Creek Nature Loop (Castle Crags State Park)",
+    "city": "Castella",
+    "neighborhood": "Castle Crags State Park",
+    "address": "Near the main entrance, Castle Crags State Park, 20022 Castle Creek Road",
+    "geocodeQuery": "Castle Crags State Park, Shasta County, California",
+    "costForTwo": [
+      8,
+      8
+    ],
+    "setting": "outside",
+    "vibes": [
+      "chill",
+      "romantic"
+    ],
+    "minutes": 60,
+    "bookingNeeded": false,
+    "tips": "Shaded loop over wood and stone bridges; grab the interpretive guide at the entrance.",
+    "trail": {
+      "route": "Indian Creek Nature Loop",
+      "miles": 1.1,
+      "climbFt": 150,
+      "shape": "loop",
+      "source": "https://www.parks.ca.gov/pages/454/files/CastleCragsSP_Infosheet_11x17_032926_FINAL.pdf"
+    },
+    "url": "https://www.parks.ca.gov/?page_id=454",
+    "sourceUrl": "https://www.parks.ca.gov/?page_id=454",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ]
+      ]
+    },
+    "lat": 41.16493,
+    "lng": -122.3107
+  }
+]

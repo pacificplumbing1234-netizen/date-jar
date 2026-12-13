@@ -1,1 +1,48 @@
-[]
+[
+  {
+    "use": "events",
+    "originality": 3,
+    "enabled": true,
+    "id": "shastascout",
+    "name": "Shasta Scout community calendar",
+    "url": "https://shastascout.org/events/?ical=1",
+    "homepage": "https://shastascout.org/events/",
+    "format": "ics",
+    "dates": "event",
+    "place": {
+      "city": "Redding"
+    },
+    "notes": "Found by events:discover on 2026-12-13: the nonprofit newsroom's community calendar. 30 upcoming when found, mostly meetups and support groups; triage keeps the date-worthy few. Its robots.txt asks for a long crawl delay, which a fetch every two hours keeps."
+  },
+  {
+    "use": "events",
+    "originality": 3,
+    "enabled": true,
+    "id": "cityofshastalake",
+    "name": "City of Shasta Lake",
+    "url": "https://www.cityofshastalake.gov/RSSFeed.aspx?ModID=58&CID=All-calendar.xml",
+    "homepage": "https://www.cityofshastalake.gov/calendar.aspx",
+    "format": "rss",
+    "dates": "fields",
+    "place": {
+      "city": "Shasta Lake",
+      "zone": "rd-shasta-lake-city"
+    },
+    "notes": "Found by events:discover on 2026-12-13: the city's CivicPlus calendar, dates in its own fields. 8 upcoming when found, many of them notices."
+  },
+  {
+    "use": "events",
+    "originality": 3,
+    "enabled": true,
+    "id": "visitredding",
+    "name": "Visit Redding events",
+    "url": "https://visitredding.com/events-in-redding-ca/feed/",
+    "homepage": "https://visitredding.com/events-in-redding-ca/",
+    "format": "rss",
+    "dates": "page",
+    "place": {
+      "city": "Redding"
+    },
+    "notes": "The visitor bureau's events, names and links only; each event's page carries its dates in structured event data (found by the calendar researcher on 2026-12-13)."
+  }
+]

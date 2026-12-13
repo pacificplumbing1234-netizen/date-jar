@@ -1,1 +1,721 @@
-[]
+[
+  {
+    "id": "redding-city-hall-farmers-market-winter",
+    "kind": "farmers-market",
+    "name": "Redding Farmers Market at City Hall (winter hours)",
+    "venue": "Behind Redding City Hall",
+    "address": "777 Cypress Ave",
+    "city": "Redding",
+    "neighborhood": null,
+    "geocodeQuery": "777 Cypress Avenue, Redding, California",
+    "cost": {
+      "free": true,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Open public market; no entry fee"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 60,
+    "exceptions": [
+      "2026-12-26"
+    ],
+    "lastConfirmed": "2026-12-13",
+    "confirmPattern": "redding farmers market",
+    "summary": "Redding's year-round Saturday market behind City Hall: growers, local meats, baked goods and live music most weekends.",
+    "note": "Winter hours, 8:30am to noon, run November 7, 2026 to April 24, 2027. The market's site lists live music on January 2 but says nothing about December 26; check before going that day.",
+    "url": "https://www.reddingfarmersmarkets.com/",
+    "sourceUrl": "https://visitredding.com/events-in-redding-ca/saturday-redding-farmers-market/",
+    "status": "active",
+    "pattern": {
+      "type": "weekly",
+      "weekday": 6
+    },
+    "startTime": "08:30",
+    "endTime": "12:00",
+    "monthsOff": [],
+    "seasonStart": "11-07",
+    "seasonEnd": "04-24",
+    "lat": 40.57314,
+    "lng": -122.38167
+  },
+  {
+    "id": "redding-city-hall-farmers-market-summer",
+    "kind": "farmers-market",
+    "name": "Redding Farmers Market at City Hall",
+    "venue": "Behind Redding City Hall",
+    "address": "777 Cypress Ave",
+    "city": "Redding",
+    "neighborhood": null,
+    "geocodeQuery": "777 Cypress Avenue, Redding, California",
+    "cost": {
+      "free": true,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Open public market; no entry fee"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 60,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-13",
+    "confirmPattern": "redding farmers market",
+    "summary": "Redding's biggest farmers market, Saturday mornings behind City Hall, with live music most weekends.",
+    "note": "Regular hours are 7:30am to noon once winter hours end on April 24, 2027. The 2027 date for switching back to winter hours is not posted yet; in 2026 it was November 7.",
+    "url": "https://www.reddingfarmersmarkets.com/",
+    "sourceUrl": "https://visitredding.com/events-in-redding-ca/saturday-redding-farmers-market/",
+    "status": "active",
+    "pattern": {
+      "type": "weekly",
+      "weekday": 6
+    },
+    "startTime": "07:30",
+    "endTime": "12:00",
+    "monthsOff": [],
+    "seasonStart": "04-25",
+    "seasonEnd": "11-06",
+    "lat": 40.57314,
+    "lng": -122.38167
+  },
+  {
+    "id": "redding-sundial-farmers-market",
+    "kind": "farmers-market",
+    "name": "Sundial Farmers Market",
+    "venue": "Beside the Sundial Bridge",
+    "address": "844 Sundial Bridge Dr",
+    "city": "Redding",
+    "neighborhood": "Turtle Bay",
+    "geocodeQuery": "844 Sundial Bridge Drive, Redding, California",
+    "cost": {
+      "free": true,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Open public market; no entry fee"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "chill",
+      "romantic"
+    ],
+    "minutes": 75,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-13",
+    "confirmPattern": "sundial farmers market",
+    "summary": "A Sunday morning market on the Sacramento River beside the Sundial Bridge: produce, flowers, food and live music.",
+    "note": "The 2027 season is posted as May 9 to September 19, Sundays 9am to 1pm.",
+    "url": "https://www.reddingfarmersmarkets.com/",
+    "sourceUrl": "https://www.reddingfarmersmarkets.com/",
+    "status": "active",
+    "pattern": {
+      "type": "weekly",
+      "weekday": 0
+    },
+    "startTime": "09:00",
+    "endTime": "13:00",
+    "monthsOff": [],
+    "seasonStart": "05-09",
+    "seasonEnd": "09-19",
+    "lat": 40.59115,
+    "lng": -122.37665
+  },
+  {
+    "id": "fall-river-brewing-line-dancing-redding",
+    "kind": "dance",
+    "name": "Line and Swing Dancing at Fall River Brewing",
+    "venue": "Fall River Brewing Co. Brewery",
+    "address": "4001 Eastside Road",
+    "city": "Redding",
+    "neighborhood": null,
+    "geocodeQuery": "4001 Eastside Road, Redding, California",
+    "cost": {
+      "free": null,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "The brewery's page gives no price for the lessons"
+    },
+    "rsvpRequired": false,
+    "setting": "inside",
+    "vibes": [
+      "active",
+      "social"
+    ],
+    "minutes": 120,
+    "exceptions": [
+      "2026-12-24",
+      "2026-12-31"
+    ],
+    "lastConfirmed": "2026-12-13",
+    "confirmPattern": "line dancing",
+    "summary": "Thursday line dancing at the brewery: a lesson at 6, then open swing, two-step and line dancing at 7.",
+    "note": "Led by Freedom Swing; no partner or experience needed. Kids' lessons start at 5:30. The brewery is open 12 to 4 on Christmas Eve, and its calendar shows no line dancing on New Year's Eve. A food truck serves 4 to 8pm.",
+    "url": "https://www.fallriverbrewing.com/events",
+    "sourceUrl": "https://visitredding.com/events-in-redding-ca/thirsty-thursday-country-line-dancing/",
+    "status": "active",
+    "pattern": {
+      "type": "weekly",
+      "weekday": 4
+    },
+    "startTime": "18:00",
+    "endTime": "20:00",
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null,
+    "lat": 40.55836,
+    "lng": -122.38666
+  },
+  {
+    "id": "turtle-bay-discount-day",
+    "kind": "free-museum-day",
+    "name": "Turtle Bay Discount Day",
+    "venue": "Turtle Bay Exploration Park",
+    "address": "844 Sundial Bridge Drive",
+    "city": "Redding",
+    "neighborhood": "Turtle Bay",
+    "geocodeQuery": "844 Sundial Bridge Drive, Redding, California",
+    "cost": {
+      "free": false,
+      "minPerPerson": 10,
+      "maxPerPerson": 10,
+      "note": "General admission drops to $10 for adults on the first Thursday"
+    },
+    "rsvpRequired": false,
+    "setting": "either",
+    "vibes": [
+      "chill"
+    ],
+    "minutes": 150,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-13",
+    "confirmPattern": "discount day",
+    "summary": "On the first Thursday of each month, general admission to Turtle Bay drops to $10 for adults.",
+    "note": "A year-round program. The park's listed Thursday hours are 9am to 5pm.",
+    "url": "https://www.turtlebay.org/discount-day",
+    "sourceUrl": "https://www.turtlebay.org/",
+    "status": "active",
+    "pattern": {
+      "type": "nth-weekday",
+      "nth": 1,
+      "weekday": 4
+    },
+    "startTime": "09:00",
+    "endTime": "17:00",
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null,
+    "lat": 40.59115,
+    "lng": -122.37665
+  },
+  {
+    "id": "first-fridays-downtown-redding",
+    "kind": "art-walk",
+    "name": "First Fridays in Downtown Redding",
+    "venue": "Downtown Redding",
+    "address": null,
+    "city": "Redding",
+    "neighborhood": "Downtown",
+    "geocodeQuery": "Market Street & Placer Street, Redding, California",
+    "cost": {
+      "free": true,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Free to walk around; shops and pop-ups sell their own things"
+    },
+    "rsvpRequired": false,
+    "setting": "either",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 120,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-13",
+    "confirmPattern": "first friday",
+    "summary": "Downtown Redding's monthly evening of art, live music, pop-ups and shops open late.",
+    "note": "Viva Downtown's page gives no hours. January's first Friday is New Year's Day; check before going that night.",
+    "url": "https://www.vivadowntownredding.org/first-fridays",
+    "sourceUrl": "https://visitredding.com/events-in-redding-ca/first-fridays-in-downtown-redding/",
+    "status": "active",
+    "pattern": {
+      "type": "nth-weekday",
+      "nth": 1,
+      "weekday": 5
+    },
+    "startTime": null,
+    "endTime": null,
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null,
+    "lat": 40.57466,
+    "lng": -122.41522
+  },
+  {
+    "id": "shasta-unplugged-fall-river-shasta-lake",
+    "kind": "live-music-free",
+    "name": "Shasta Unplugged (Fall River Cascade Village Taphouse)",
+    "venue": "Fall River Brewing Co. Cascade Village Taphouse",
+    "address": "4617 Shasta Dam Blvd, Suite 100",
+    "city": "Shasta Lake",
+    "neighborhood": null,
+    "geocodeQuery": "4617 Shasta Dam Boulevard, Shasta Lake, California",
+    "cost": {
+      "free": true,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "No ticket or cover is mentioned; the set is played in the taproom"
+    },
+    "rsvpRequired": false,
+    "setting": "inside",
+    "vibes": [
+      "chill",
+      "cozy"
+    ],
+    "minutes": 120,
+    "exceptions": [
+      "2026-12-24"
+    ],
+    "lastConfirmed": "2026-12-13",
+    "confirmPattern": "shasta unplugged",
+    "summary": "A local acoustic act every Thursday evening in Fall River's Shasta Lake taproom.",
+    "note": "Every Thursday 6 to 8pm; the taphouse is open 3:30 to 8. Fall River's locations are open only 12 to 4 on Christmas Eve.",
+    "url": "https://www.fallriverbrewing.com/event/shasta-unplugged-12-17-2026",
+    "sourceUrl": "https://www.fallriverbrewing.com/events",
+    "status": "active",
+    "pattern": {
+      "type": "weekly",
+      "weekday": 4
+    },
+    "startTime": "18:00",
+    "endTime": "20:00",
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null,
+    "lat": 40.68082,
+    "lng": -122.36301
+  },
+  {
+    "id": "overtime-live-win-river-friday",
+    "kind": "live-music-free",
+    "name": "Overtime Live at Win-River (Fridays)",
+    "venue": "Overtime Lounge, Win-River Resort & Casino",
+    "address": "2100 Redding Rancheria Rd.",
+    "city": "Redding",
+    "neighborhood": null,
+    "geocodeQuery": "2100 Redding Rancheria Road, Redding, California",
+    "cost": {
+      "free": true,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "No cover fee; 21 and over"
+    },
+    "rsvpRequired": false,
+    "setting": "inside",
+    "vibes": [
+      "social"
+    ],
+    "minutes": 150,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-13",
+    "confirmPattern": "overtime live",
+    "summary": "Late-night DJs, video DJs and some live bands in the casino's Overtime Lounge, no cover, 21 and over.",
+    "note": "Fridays 9:30pm to 1:30am. December lists a DJ on Christmas night and New Year's Eve too.",
+    "url": "https://winriver.com/overtime-lounge-nightclub/",
+    "sourceUrl": "https://winriver.com/events/",
+    "status": "active",
+    "pattern": {
+      "type": "weekly",
+      "weekday": 5
+    },
+    "startTime": "21:30",
+    "endTime": "01:30",
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null,
+    "lat": 40.507,
+    "lng": -122.38268
+  },
+  {
+    "id": "overtime-live-win-river-saturday",
+    "kind": "live-music-free",
+    "name": "Overtime Live at Win-River (Saturdays)",
+    "venue": "Overtime Lounge, Win-River Resort & Casino",
+    "address": "2100 Redding Rancheria Rd.",
+    "city": "Redding",
+    "neighborhood": null,
+    "geocodeQuery": "2100 Redding Rancheria Road, Redding, California",
+    "cost": {
+      "free": true,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "No cover fee; 21 and over"
+    },
+    "rsvpRequired": false,
+    "setting": "inside",
+    "vibes": [
+      "social"
+    ],
+    "minutes": 150,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-13",
+    "confirmPattern": "overtime live",
+    "summary": "Late-night DJs, video DJs and some live bands in the casino's Overtime Lounge, no cover, 21 and over.",
+    "note": "Saturdays 9:30pm to 1:30am.",
+    "url": "https://winriver.com/overtime-lounge-nightclub/",
+    "sourceUrl": "https://winriver.com/events/",
+    "status": "active",
+    "pattern": {
+      "type": "weekly",
+      "weekday": 6
+    },
+    "startTime": "21:30",
+    "endTime": "01:30",
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null,
+    "lat": 40.507,
+    "lng": -122.38268
+  },
+  {
+    "id": "redding-social-dancers-2nd-sunday",
+    "kind": "dance",
+    "name": "Redding Social Dancers (2nd Sunday)",
+    "venue": "Shasta County Arts Council, Old City Hall",
+    "address": "1313 Market Street",
+    "city": "Redding",
+    "neighborhood": "Downtown",
+    "geocodeQuery": "1313 Market Street, Redding, California",
+    "cost": {
+      "free": false,
+      "minPerPerson": 7,
+      "maxPerPerson": 7,
+      "note": "$7 cash at the door"
+    },
+    "rsvpRequired": false,
+    "setting": "inside",
+    "vibes": [
+      "active",
+      "romantic"
+    ],
+    "minutes": 120,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-13",
+    "confirmPattern": "redding social dancers",
+    "summary": "A social dance open to all: swing, ballroom, Latin, line or freestyle, $7 at the door.",
+    "note": "Listed on the Arts Council's calendar for the 2nd and 4th Sundays; no time is posted. Bring your own water bottle.",
+    "url": "https://www.shastaartscouncil.org/calendar-classes",
+    "sourceUrl": "https://www.shastaartscouncil.org/",
+    "status": "active",
+    "pattern": {
+      "type": "nth-weekday",
+      "nth": 2,
+      "weekday": 0
+    },
+    "startTime": null,
+    "endTime": null,
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null,
+    "lat": 40.58621,
+    "lng": -122.3913
+  },
+  {
+    "id": "redding-social-dancers-4th-sunday",
+    "kind": "dance",
+    "name": "Redding Social Dancers (4th Sunday)",
+    "venue": "Shasta County Arts Council, Old City Hall",
+    "address": "1313 Market Street",
+    "city": "Redding",
+    "neighborhood": "Downtown",
+    "geocodeQuery": "1313 Market Street, Redding, California",
+    "cost": {
+      "free": false,
+      "minPerPerson": 7,
+      "maxPerPerson": 7,
+      "note": "$7 cash at the door"
+    },
+    "rsvpRequired": false,
+    "setting": "inside",
+    "vibes": [
+      "active",
+      "romantic"
+    ],
+    "minutes": 120,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-13",
+    "confirmPattern": "redding social dancers",
+    "summary": "A social dance open to all: swing, ballroom, Latin, line or freestyle, $7 at the door.",
+    "note": "Listed on the Arts Council's calendar for the 2nd and 4th Sundays; no time is posted. December's 4th Sunday is the 27th, two days after Christmas; check before going.",
+    "url": "https://www.shastaartscouncil.org/calendar-classes",
+    "sourceUrl": "https://www.shastaartscouncil.org/",
+    "status": "active",
+    "pattern": {
+      "type": "nth-weekday",
+      "nth": 4,
+      "weekday": 0
+    },
+    "startTime": null,
+    "endTime": null,
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null,
+    "lat": 40.58621,
+    "lng": -122.3913
+  },
+  {
+    "neighborhood": null,
+    "rsvpRequired": false,
+    "setting": "inside",
+    "minutes": 120,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-13",
+    "status": "active",
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null,
+    "venue": "Shasta Lanes",
+    "address": "11093 Black Marble Way",
+    "city": "Redding",
+    "geocodeQuery": "11093 Black Marble Way, Redding, California",
+    "url": "https://www.shastalanes.com/",
+    "sourceUrl": "https://www.shastalanes.com/",
+    "id": "shasta-lanes-monday-night-special",
+    "kind": "bowling-arcade",
+    "name": "Monday Night Special (Shasta Lanes)",
+    "cost": {
+      "free": false,
+      "minPerPerson": 3,
+      "maxPerPerson": null,
+      "note": "$3 a person and $3 shoes; the page does not say whether per game"
+    },
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "confirmPattern": "monday night special",
+    "summary": "Cut-price bowling every Monday night.",
+    "note": "Every Monday 8 to 11pm.",
+    "pattern": {
+      "type": "weekly",
+      "weekday": 1
+    },
+    "startTime": "20:00",
+    "endTime": "23:00",
+    "lat": 40.60991,
+    "lng": -122.36934
+  },
+  {
+    "neighborhood": null,
+    "rsvpRequired": false,
+    "setting": "inside",
+    "minutes": 120,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-13",
+    "status": "active",
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null,
+    "venue": "Country Bowl",
+    "address": "2615 Bechelli Lane",
+    "city": "Redding",
+    "geocodeQuery": "2615 Bechelli Lane, Redding, California",
+    "url": "https://www.countrybowl.com/",
+    "sourceUrl": "https://www.countrybowl.com/",
+    "id": "country-bowl-weeknight-vibes-monday",
+    "kind": "bowling-arcade",
+    "name": "Weeknight Vibes (Country Bowl)",
+    "cost": {
+      "free": false,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Lanes are $40 an hour for up to eight, shoes $4"
+    },
+    "vibes": [
+      "social"
+    ],
+    "confirmPattern": "weeknight vibes",
+    "summary": "Late bowling, 9 to 11pm.",
+    "note": "Monday to Thursday 9 to 11pm, under the name Weeknight Vibes; the page does not say what it adds.",
+    "pattern": {
+      "type": "weekly",
+      "weekday": 1
+    },
+    "startTime": "21:00",
+    "endTime": "23:00",
+    "lat": 40.56955,
+    "lng": -122.36228
+  },
+  {
+    "neighborhood": null,
+    "rsvpRequired": false,
+    "setting": "inside",
+    "minutes": 120,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-13",
+    "status": "active",
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null,
+    "venue": "Country Bowl",
+    "address": "2615 Bechelli Lane",
+    "city": "Redding",
+    "geocodeQuery": "2615 Bechelli Lane, Redding, California",
+    "url": "https://www.countrybowl.com/",
+    "sourceUrl": "https://www.countrybowl.com/",
+    "id": "country-bowl-weeknight-vibes-tuesday",
+    "kind": "bowling-arcade",
+    "name": "Weeknight Vibes (Country Bowl)",
+    "cost": {
+      "free": false,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Lanes are $40 an hour for up to eight, shoes $4"
+    },
+    "vibes": [
+      "social"
+    ],
+    "confirmPattern": "weeknight vibes",
+    "summary": "Late bowling, 9 to 11pm.",
+    "note": "Monday to Thursday 9 to 11pm, under the name Weeknight Vibes; the page does not say what it adds.",
+    "pattern": {
+      "type": "weekly",
+      "weekday": 2
+    },
+    "startTime": "21:00",
+    "endTime": "23:00",
+    "lat": 40.56955,
+    "lng": -122.36228
+  },
+  {
+    "neighborhood": null,
+    "rsvpRequired": false,
+    "setting": "inside",
+    "minutes": 120,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-13",
+    "status": "active",
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null,
+    "venue": "Country Bowl",
+    "address": "2615 Bechelli Lane",
+    "city": "Redding",
+    "geocodeQuery": "2615 Bechelli Lane, Redding, California",
+    "url": "https://www.countrybowl.com/",
+    "sourceUrl": "https://www.countrybowl.com/",
+    "id": "country-bowl-weeknight-vibes-wednesday",
+    "kind": "bowling-arcade",
+    "name": "Weeknight Vibes (Country Bowl)",
+    "cost": {
+      "free": false,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Lanes are $40 an hour for up to eight, shoes $4"
+    },
+    "vibes": [
+      "social"
+    ],
+    "confirmPattern": "weeknight vibes",
+    "summary": "Late bowling, 9 to 11pm.",
+    "note": "Monday to Thursday 9 to 11pm, under the name Weeknight Vibes; the page does not say what it adds.",
+    "pattern": {
+      "type": "weekly",
+      "weekday": 3
+    },
+    "startTime": "21:00",
+    "endTime": "23:00",
+    "lat": 40.56955,
+    "lng": -122.36228
+  },
+  {
+    "neighborhood": null,
+    "rsvpRequired": false,
+    "setting": "inside",
+    "minutes": 120,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-13",
+    "status": "active",
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null,
+    "venue": "Country Bowl",
+    "address": "2615 Bechelli Lane",
+    "city": "Redding",
+    "geocodeQuery": "2615 Bechelli Lane, Redding, California",
+    "url": "https://www.countrybowl.com/",
+    "sourceUrl": "https://www.countrybowl.com/",
+    "id": "country-bowl-black-light-sunday",
+    "kind": "bowling-arcade",
+    "name": "Black Lights N Strikes (Country Bowl)",
+    "cost": {
+      "free": false,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Lanes are $40 an hour for up to eight, shoes $4"
+    },
+    "vibes": [
+      "social"
+    ],
+    "confirmPattern": "black light",
+    "summary": "Black light bowling on Sunday night.",
+    "note": "Sunday 9 to 11pm (Friday and Saturday too, later).",
+    "pattern": {
+      "type": "weekly",
+      "weekday": 0
+    },
+    "startTime": "21:00",
+    "endTime": "23:00",
+    "lat": 40.56955,
+    "lng": -122.36228
+  },
+  {
+    "neighborhood": null,
+    "rsvpRequired": false,
+    "setting": "inside",
+    "minutes": 90,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-13",
+    "status": "active",
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null,
+    "id": "poetry-open-mic-shasta-arts",
+    "kind": "live-music-free",
+    "name": "Poetry Open Mic Night (Shasta Arts Council)",
+    "venue": "1504 Market Street, conference room",
+    "address": "1504 Market Street",
+    "city": "Redding",
+    "geocodeQuery": "1504 Market Street, Redding, California",
+    "cost": {
+      "free": null,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "No price posted"
+    },
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "confirmPattern": "open mic",
+    "summary": "Read your own poem, a favorite, or just listen.",
+    "note": "Third Wednesday of each month, 7 to 8:30pm. Small and low key.",
+    "url": "https://www.shastaartscouncil.org/wordsforall-1",
+    "sourceUrl": "https://www.shastaartscouncil.org/wordsforall-1",
+    "pattern": {
+      "type": "nth-weekday",
+      "nth": 3,
+      "weekday": 3
+    },
+    "startTime": "19:00",
+    "endTime": "20:30",
+    "lat": 40.58413,
+    "lng": -122.39108
+  }
+]

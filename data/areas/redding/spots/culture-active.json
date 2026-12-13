@@ -1,1 +1,1219 @@
-[]
+[
+  {
+    "id": "cascade-theatre-redding",
+    "kinds": [
+      "theater",
+      "live-music",
+      "comedy-show"
+    ],
+    "name": "Cascade Theatre",
+    "city": "Redding",
+    "neighborhood": "Downtown",
+    "address": "1731 Market Street",
+    "geocodeQuery": "1731 Market Street, Redding, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "romantic",
+      "social"
+    ],
+    "minutes": 150,
+    "bestTime": "night",
+    "noFixedHours": true,
+    "bookingNeeded": true,
+    "tips": "Redding's 1935 Art Deco movie palace downtown; concerts, comedy, ballet and touring shows.",
+    "url": "https://cascadetheatre.org/",
+    "sourceUrl": "https://visitredding.com/things-to-do-in-redding-ca/arts-and-culture/",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "lat": 40.58201,
+    "lng": -122.38972
+  },
+  {
+    "id": "riverfront-playhouse-redding",
+    "kinds": [
+      "theater"
+    ],
+    "name": "Riverfront Playhouse",
+    "city": "Redding",
+    "neighborhood": "Downtown",
+    "address": "1950 California St.",
+    "geocodeQuery": "1950 California Street, Redding, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "social"
+    ],
+    "minutes": 150,
+    "bestTime": "night",
+    "noFixedHours": true,
+    "bookingNeeded": false,
+    "tips": "Redding's all-volunteer community theatre since 1981, now in a downtown home.",
+    "url": "https://www.riverfrontplayhouse.org/",
+    "sourceUrl": "https://visitredding.com/things-to-do-in-redding-ca/arts-and-culture/",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "lat": 40.57992,
+    "lng": -122.39052
+  },
+  {
+    "id": "axiom-repertory-theatre-redding",
+    "kinds": [
+      "theater"
+    ],
+    "name": "Axiom Repertory Theatre",
+    "city": "Redding",
+    "address": "2613 Bechelli Lane",
+    "geocodeQuery": "2613 Bechelli Lane, Redding, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "social"
+    ],
+    "minutes": 150,
+    "bestTime": "night",
+    "noFixedHours": true,
+    "bookingNeeded": false,
+    "tips": "Nonprofit company with a full season of plays and musicals, plus concerts.",
+    "url": "https://www.axreptheatre.com/",
+    "sourceUrl": "https://visitredding.com/things-to-do-in-redding-ca/arts-and-culture/",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "lat": 40.56952,
+    "lng": -122.36187
+  },
+  {
+    "id": "turtle-bay-exploration-park-museum",
+    "kinds": [
+      "tourists-at-home"
+    ],
+    "name": "Turtle Bay Exploration Park",
+    "city": "Redding",
+    "neighborhood": "Turtle Bay",
+    "address": "844 Sundial Bridge Drive",
+    "geocodeQuery": "844 Sundial Bridge Drive, Redding, California",
+    "costForTwo": [
+      44,
+      44
+    ],
+    "setting": "either",
+    "vibes": [
+      "chill",
+      "social"
+    ],
+    "minutes": 150,
+    "bookingNeeded": false,
+    "tips": "Museum of the far north: 50 animal species and 35,000 artifacts by the Sundial Bridge.",
+    "url": "https://www.turtlebay.org/faq",
+    "sourceUrl": "https://visitredding.com/things-to-do-in-redding-ca/arts-and-culture/",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ],
+        [],
+        [],
+        [
+          [
+            "09:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ]
+      ],
+      "note": "The site shows two schedules; its banner says Wednesday to Sunday 9 to 4, closed Monday and Tuesday, while its listing says daily 9 to 5 (10 to 5 on weekends). The shorter hours are used here.",
+      "source": "https://www.turtlebay.org/visit"
+    },
+    "lat": 40.59115,
+    "lng": -122.37665
+  },
+  {
+    "id": "behrens-eaton-house-museum",
+    "kinds": [
+      "tourists-at-home"
+    ],
+    "name": "Behrens-Eaton House Museum",
+    "city": "Redding",
+    "address": "1520 West Street",
+    "geocodeQuery": "1520 West Street, Redding, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "minutes": 60,
+    "bookingNeeded": false,
+    "tips": "A judge's Victorian home kept as it was, with period clothing and a history library.",
+    "url": "https://www.eatonhousemuseum.org/",
+    "sourceUrl": "https://visitredding.com/things-to-do-in-redding-ca/arts-and-culture/",
+    "closedDays": [
+      0,
+      1,
+      4,
+      5
+    ],
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [],
+        [],
+        [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ],
+        [],
+        [],
+        [
+          [
+            "13:00",
+            "16:00"
+          ]
+        ]
+      ],
+      "note": "Tour hours. The museum says it is closed on holidays."
+    },
+    "lat": 40.58244,
+    "lng": -122.3972
+  },
+  {
+    "id": "shasta-state-historic-park",
+    "kinds": [
+      "tourists-at-home"
+    ],
+    "name": "Shasta State Historic Park (Courthouse Museum)",
+    "city": "Shasta",
+    "address": "Highway 299",
+    "geocodeQuery": "Shasta State Historic Park, Shasta County, California",
+    "lat": 40.59943,
+    "lng": -122.49236,
+    "costForTwo": [
+      6,
+      6
+    ],
+    "setting": "either",
+    "vibes": [
+      "chill",
+      "adventurous"
+    ],
+    "minutes": 90,
+    "bookingNeeded": false,
+    "tips": "Gold Rush town ruins and a courthouse museum restored to 1861, six miles west.",
+    "url": "https://www.parks.ca.gov/?page_id=456",
+    "sourceUrl": "https://visitredding.com/things-to-do-in-redding-ca/arts-and-culture/",
+    "closedDays": [
+      1,
+      2,
+      3
+    ],
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ],
+        [],
+        [],
+        [],
+        [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ]
+      ],
+      "note": "Hours of the Courthouse Museum and gift shop."
+    }
+  },
+  {
+    "id": "weaverville-joss-house",
+    "kinds": [
+      "tourists-at-home"
+    ],
+    "name": "Weaverville Joss House State Historic Park",
+    "city": "Weaverville",
+    "address": "Highway 299",
+    "geocodeQuery": "Weaverville Joss House State Historic Park, Trinity County, California",
+    "lat": 40.73174,
+    "lng": -122.9403,
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "chill",
+      "adventurous"
+    ],
+    "minutes": 90,
+    "bookingNeeded": false,
+    "tips": "California's oldest Chinese temple still in use (1874); guided tours at 11, 1 and 3.",
+    "url": "https://www.parks.ca.gov/?page_id=457",
+    "sourceUrl": "https://visitredding.com/things-to-do-in-redding-ca/arts-and-culture/",
+    "closedDays": [
+      1,
+      2,
+      3
+    ],
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ],
+        [],
+        [],
+        [],
+        [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ]
+      ],
+      "note": "The temple itself is seen on guided tours, Thursday to Sunday at 11, 1 and 3."
+    }
+  },
+  {
+    "id": "jake-jackson-museum-weaverville",
+    "kinds": [
+      "tourists-at-home"
+    ],
+    "name": "Jake Jackson Museum",
+    "city": "Weaverville",
+    "address": "780 Main Street",
+    "geocodeQuery": "780 Main Street, Weaverville, California",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "chill"
+    ],
+    "minutes": 60,
+    "bookingNeeded": false,
+    "tips": "Trinity County history: the old jail, a blacksmith shop and a working steam stamp mill.",
+    "url": "https://trinitymuseum.org/",
+    "sourceUrl": "https://www.parks.ca.gov/?page_id=457",
+    "closedDays": [
+      0,
+      1,
+      2
+    ],
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [],
+        [],
+        [],
+        [
+          [
+            "11:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "16:00"
+          ]
+        ]
+      ],
+      "note": "Fall hours, which began September 6, 2026."
+    },
+    "lat": 40.72964,
+    "lng": -122.93916
+  },
+  {
+    "id": "william-b-ide-adobe",
+    "kinds": [
+      "tourists-at-home"
+    ],
+    "name": "William B. Ide Adobe State Historic Park",
+    "city": "Red Bluff",
+    "address": "21659 Adobe Road",
+    "geocodeQuery": "21659 Adobe Road, Tehama County, California",
+    "lat": 40.19604,
+    "lng": -122.22678,
+    "costForTwo": [
+      6,
+      6
+    ],
+    "setting": "outside",
+    "vibes": [
+      "chill"
+    ],
+    "minutes": 75,
+    "bookingNeeded": false,
+    "tips": "An 1852 adobe homestead above the Sacramento River; tours run Friday to Sunday.",
+    "url": "https://www.parks.ca.gov/?page_id=458",
+    "sourceUrl": "https://visitredding.com/things-to-do-in-redding-ca/arts-and-culture/",
+    "closedDays": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ],
+        [],
+        [],
+        [],
+        [],
+        [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ]
+      ],
+      "note": "Visitor center and homestead tours. The grounds are open sunrise to sunset every day."
+    }
+  },
+  {
+    "id": "lake-shasta-caverns",
+    "kinds": [
+      "tourists-at-home"
+    ],
+    "name": "Lake Shasta Caverns",
+    "city": "Lakehead",
+    "address": "20359 Shasta Caverns Rd",
+    "geocodeQuery": "20359 Shasta Caverns Road, Shasta County, California",
+    "costForTwo": [
+      92,
+      92
+    ],
+    "setting": "either",
+    "vibes": [
+      "adventurous",
+      "social"
+    ],
+    "minutes": 150,
+    "bookingNeeded": false,
+    "tips": "Two-hour trip: catamaran across Shasta Lake, bus up the hill, guided cave tour.",
+    "url": "https://www.lakeshastacaverns.com/history/location-admission",
+    "sourceUrl": "https://visitredding.com/things-to-do-in-redding-ca/top-attractions/",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "08:00",
+            "16:30"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "16:30"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "16:30"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "16:30"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "16:30"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "16:30"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "16:30"
+          ]
+        ]
+      ],
+      "note": "Hours from the site's own listing; tour start times are not posted. Winter tours may be canceled for weather. Closed Thanksgiving and Christmas.",
+      "closed": [
+        {
+          "from": "2026-12-25",
+          "to": "2026-12-25"
+        }
+      ]
+    },
+    "lat": 40.80232,
+    "lng": -122.3152
+  },
+  {
+    "id": "shasta-dam-tour",
+    "kinds": [
+      "tourists-at-home"
+    ],
+    "name": "Shasta Dam Tour (Shasta Dam Visitor Center)",
+    "city": "Shasta Lake",
+    "geocodeQuery": "Shasta Dam, Shasta County, California",
+    "costForTwo": "free",
+    "setting": "either",
+    "vibes": [
+      "adventurous",
+      "chill"
+    ],
+    "minutes": 120,
+    "bookingNeeded": false,
+    "tips": "Free guided tour: across the top, 400 feet down by elevator, then the powerplant.",
+    "url": "https://www.usbr.gov/mp/ncao/dam-tours.html",
+    "sourceUrl": "https://visitredding.com/things-to-do-in-redding-ca/top-attractions/",
+    "closedDays": [
+      3,
+      4
+    ],
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ],
+        [],
+        [],
+        [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ]
+      ],
+      "note": "Visitor center hours. Tours run Friday to Tuesday, first come, 20 to a tour, with tickets handed out an hour ahead; tour times are given by phone."
+    },
+    "lat": 40.71803,
+    "lng": -122.41936
+  },
+  {
+    "id": "shasta-rock-club",
+    "kinds": [
+      "climbing-gym"
+    ],
+    "name": "Shasta Rock Club",
+    "city": "Redding",
+    "address": "2325 Athens Ave",
+    "geocodeQuery": "2325 Athens Avenue, Redding, California",
+    "costForTwo": [
+      36,
+      47
+    ],
+    "setting": "inside",
+    "vibes": [
+      "active",
+      "adventurous"
+    ],
+    "minutes": 120,
+    "bookingNeeded": false,
+    "tips": "No reservations needed, but sign the waiver first; day pass $18, shoes $5.50.",
+    "url": "https://www.shastarockclub.com/",
+    "sourceUrl": "https://visitredding.com/things-to-do-in-redding-ca/",
+    "closedDays": [
+      0
+    ],
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [],
+        [
+          [
+            "14:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "14:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "14:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "14:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "14:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ]
+      ],
+      "note": "Staffed hours for day passes; members have 24-hour access.",
+      "closed": [
+        {
+          "from": "2026-12-24",
+          "to": "2026-12-25"
+        },
+        {
+          "from": "2027-01-01",
+          "to": "2027-01-01"
+        }
+      ]
+    },
+    "lat": 40.57755,
+    "lng": -122.37556
+  },
+  {
+    "id": "viking-skate-country",
+    "kinds": [
+      "roller-skating"
+    ],
+    "name": "Viking Skate Country",
+    "city": "Redding",
+    "address": "735 Auditorium Drive",
+    "geocodeQuery": "735 Auditorium Drive, Redding, California",
+    "costForTwo": [
+      20,
+      20
+    ],
+    "setting": "inside",
+    "vibes": [
+      "active",
+      "social"
+    ],
+    "minutes": 120,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Thursday 7 to 9:30 is adult night, 18 and over, $10 with skates.",
+    "url": "https://www.vikingskatecountry.com/",
+    "sourceUrl": "https://visitredding.com/things-to-do-in-redding-ca/",
+    "closedDays": [
+      1,
+      2,
+      3
+    ],
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:30",
+            "13:30"
+          ],
+          [
+            "14:00",
+            "16:00"
+          ],
+          [
+            "19:00",
+            "21:00"
+          ]
+        ],
+        [],
+        [],
+        [],
+        [
+          [
+            "19:00",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "19:30",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "13:30"
+          ],
+          [
+            "14:00",
+            "16:00"
+          ],
+          [
+            "19:00",
+            "22:00"
+          ]
+        ]
+      ],
+      "note": "Public skating sessions. Thursday night is adults only (18 and over); Saturday night is teen night. Holiday session times are on the rink's calendar."
+    },
+    "lat": 40.58746,
+    "lng": -122.37976
+  },
+  {
+    "id": "country-bowl-redding",
+    "kinds": [
+      "bowling-arcade"
+    ],
+    "name": "Country Bowl",
+    "city": "Redding",
+    "address": "2615 Bechelli Lane",
+    "geocodeQuery": "2615 Bechelli Lane, Redding, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "active"
+    ],
+    "minutes": 120,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Black-light bowling late Friday and Saturday, unlimited games with shoes; full bar and cafe.",
+    "url": "https://www.countrybowl.com/bowling-redding",
+    "sourceUrl": "https://visitredding.com/indoor-activities-redding-ca/",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "17:00"
+          ],
+          [
+            "21:00",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "13:30",
+            "17:00"
+          ],
+          [
+            "21:00",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "13:30",
+            "17:00"
+          ],
+          [
+            "21:00",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "24:00"
+          ]
+        ]
+      ],
+      "note": "Open play hours for fall and winter, subject to change; lanes are limited Tuesday 6 to 9 pm and Thursday 6 to 9:30 pm (leagues)."
+    },
+    "lat": 40.56955,
+    "lng": -122.36228
+  },
+  {
+    "id": "shasta-lanes-redding",
+    "kinds": [
+      "bowling-arcade"
+    ],
+    "name": "Shasta Lanes",
+    "city": "Redding",
+    "address": "11093 Black Marble Way",
+    "geocodeQuery": "11093 Black Marble Way, Redding, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "active"
+    ],
+    "minutes": 120,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Rock N Bowl from 9 pm needs four bowlers; busy 5 to 9 Tuesday, Thursday.",
+    "url": "https://www.shastalanes.com/",
+    "sourceUrl": "https://visitredding.com/indoor-activities-redding-ca/",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "17:00"
+          ],
+          [
+            "21:00",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "17:00"
+          ],
+          [
+            "21:00",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "24:00"
+          ]
+        ]
+      ],
+      "note": "No open lanes Tuesday and Thursday 5 to 9 pm; Monday and Wednesday 5 to 9 are limited, so reserve a lane."
+    },
+    "lat": 40.60991,
+    "lng": -122.36934
+  },
+  {
+    "id": "timberlords-axe-throwing",
+    "kinds": [
+      "bowling-arcade"
+    ],
+    "name": "Timberlords Axe Throwing",
+    "city": "Redding",
+    "address": "3090 Bechelli Lane",
+    "geocodeQuery": "3090 Bechelli Lane, Redding, California",
+    "costForTwo": [
+      50,
+      60
+    ],
+    "setting": "inside",
+    "vibes": [
+      "active",
+      "social"
+    ],
+    "minutes": 75,
+    "noFixedHours": true,
+    "bookingNeeded": false,
+    "tips": "Book an hour online; an Axe Master teaches you. Closed-toe shoes, beer on tap.",
+    "url": "https://timberlords.com/f-a-qs/",
+    "sourceUrl": "https://visitredding.com/things-to-do-in-redding-ca/",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "lat": 40.56234,
+    "lng": -122.36274
+  },
+  {
+    "id": "oasis-fun-center",
+    "kinds": [
+      "bowling-arcade"
+    ],
+    "name": "Oasis Fun Center",
+    "city": "Shasta Lake",
+    "address": "3330 Cascade Blvd",
+    "geocodeQuery": "3330 Cascade Boulevard, Shasta Lake, California",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "active",
+      "social"
+    ],
+    "minutes": 120,
+    "bookingNeeded": false,
+    "tips": "Mini golf, go-karts, laser tag, an arcade and axe throwing in one fun park.",
+    "url": "https://www.oasisfuncenter.com/hours-contact",
+    "sourceUrl": "https://visitredding.com/things-to-do-in-redding-ca/",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "12:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "14:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "14:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "14:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "14:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "22:00"
+          ]
+        ]
+      ],
+      "until": "2027-03-15",
+      "note": "Winter hours, November 2 to March 15. Christmas Eve 12 to 9 pm; Christmas Day 5 to 9 pm."
+    },
+    "lat": 40.66062,
+    "lng": -122.35709
+  },
+  {
+    "id": "shop-around-the-corner-books",
+    "kinds": [
+      "bookstore-cafe"
+    ],
+    "name": "Shop Around the Corner Books",
+    "city": "Redding",
+    "neighborhood": "Downtown",
+    "address": "1244 California St.",
+    "geocodeQuery": "1244 California Street, Redding, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "minutes": 45,
+    "bookingNeeded": false,
+    "tips": "Small downtown shop of new books, bookish gifts and tea; it orders any title.",
+    "url": "https://www.shoparoundthecornerbooks.com/pages/about-us",
+    "sourceUrl": "https://www.shelf-awareness.com/theshelf/2026-04-14/shop_around_the_corner_books_redding_calif._relocating.html",
+    "closedDays": [
+      0,
+      1
+    ],
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [],
+        [],
+        [
+          [
+            "09:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 40.58657,
+    "lng": -122.39346
+  },
+  {
+    "id": "the-dip-redding",
+    "kinds": [
+      "live-music"
+    ],
+    "name": "The Dip",
+    "city": "Redding",
+    "neighborhood": "Downtown",
+    "address": "1730 California St.",
+    "geocodeQuery": "1730 California Street, Redding, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social"
+    ],
+    "minutes": 150,
+    "bestTime": "night",
+    "noFixedHours": true,
+    "bookingNeeded": false,
+    "tips": "A 21-and-over, 150-capacity music room downtown with its own sound engineer and craft beer.",
+    "url": "https://www.thedipredding.com/venue",
+    "sourceUrl": "https://visitredding.com/things-to-do-in-redding-ca/",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "lat": 40.58176,
+    "lng": -122.39163
+  },
+  {
+    "id": "win-river-resort-casino",
+    "kinds": [
+      "comedy-show",
+      "live-music"
+    ],
+    "name": "Win-River Resort & Casino",
+    "city": "Redding",
+    "address": "2100 Redding Rancheria Rd",
+    "geocodeQuery": "2100 Redding Rancheria Road, Redding, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social"
+    ],
+    "minutes": 150,
+    "bestTime": "night",
+    "noFixedHours": true,
+    "bookingNeeded": true,
+    "tips": "Ticketed comedians and concerts; the Overtime lounge has free bands and DJs on weekends, 21+.",
+    "url": "https://winriver.com/entertainment/",
+    "sourceUrl": "https://visitredding.com/things-to-do-in-redding-ca/",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "lat": 40.507,
+    "lng": -122.38268
+  },
+  {
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "id": "joystick-junction-anderson",
+    "kinds": [
+      "bowling-arcade"
+    ],
+    "name": "Joystick Junction",
+    "city": "Anderson",
+    "address": "2805 E Center St, Suite 2",
+    "geocodeQuery": "2805 East Center Street, Anderson, California",
+    "costForTwo": [
+      30,
+      30
+    ],
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "active"
+    ],
+    "minutes": 120,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Retro arcade and pinball: $15 each to play all day, no quarters.",
+    "url": "https://joystickjct.com/",
+    "sourceUrl": "https://joystickjct.com/",
+    "hours": {
+      "week": [
+        [
+          [
+            "13:00",
+            "21:00"
+          ]
+        ],
+        [],
+        [],
+        [],
+        [
+          [
+            "13:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "13:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "13:00",
+            "21:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 40.44879,
+    "lng": -122.29768
+  }
+]

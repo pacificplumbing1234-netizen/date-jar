@@ -1,0 +1,1410 @@
+[
+  {
+    "name": "Music Mondays at Mosaic",
+    "city": "Redding",
+    "reason": "unverifiable",
+    "note": "Only the visitor bureau lists it; Mosaic's own events page shows nothing.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Marilyn Miller Farmers Market (Tuesday)",
+    "city": "Redding",
+    "reason": "not-for-a-date",
+    "note": "A small Tuesday morning neighborhood market, June to September; the Saturday and Sunday markets are the better picks.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Freedom Festival (Redding Fourth of July)",
+    "city": "Redding",
+    "reason": "refused",
+    "note": "The City of Redding's site (robots.txt allows only named search engines) and the Civic Auditorium's site (robots.txt bars Claude) both refuse automated reading.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "First Fridays with First 5 Shasta (Turtle Bay)",
+    "city": "Redding",
+    "reason": "not-for-a-date",
+    "note": "Free entry for children 0 to 5 and their caregivers.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Museum After Hours (Turtle Bay, 21 and over)",
+    "city": "Redding",
+    "reason": "unverifiable",
+    "note": "Held a few times a year on no fixed pattern; the last was October 23 and no next date is posted.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Return of the Salmon Festival (Coleman National Fish Hatchery)",
+    "city": "Anderson",
+    "reason": "unverifiable",
+    "note": "The hatchery's events page answers 404; only the visitor bureau lists it.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Burney Farmers Market (Wednesday)",
+    "city": "Burney",
+    "reason": "not-for-a-date",
+    "note": "A small weekday afternoon market about an hour from Redding.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Midweek Mix Up (Cheesecakes Unlimited)",
+    "city": "Redding",
+    "reason": "unverifiable",
+    "note": "Wednesday live music listed by the visitor bureau and Facebook only; the cafe's own site does not mention it.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "SFF Movie Club (Sundial Film Festival)",
+    "city": "Redding",
+    "reason": "refused",
+    "note": "Its site's robots.txt bars Claude.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Miracle at the Sundial (Branch House holiday pop-up)",
+    "city": "Redding",
+    "reason": "chain",
+    "note": "A licensed pop-up of a worldwide holiday bar brand.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Friends of Whiskeytown events",
+    "city": "Whiskeytown",
+    "reason": "stale",
+    "note": "The newest event on its page is from 2024; the park's own calendar was last updated in 2022.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Redding Beer Week",
+    "city": "Redding",
+    "reason": "unverifiable",
+    "note": "The Redding Rodeo Association's page gives no dates.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Shasta Historical Society walking tours",
+    "city": "Redding",
+    "reason": "unverifiable",
+    "note": "Its home page mentions tours but its events page answers 404.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Thursday salsa at RAW (Hilltop Dr)",
+    "city": "Redding",
+    "reason": "no-official-site",
+    "note": "Seen only on third-party listings; no official page found.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Latin Nights at FOMO (Thursdays)",
+    "city": "Redding",
+    "reason": "no-official-site",
+    "note": "The visitor bureau's venue page has no link or listing; no official page found.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Free weekly concerts at The Park food truck hub",
+    "city": "Redding",
+    "reason": "no-official-site",
+    "note": "Seen only on third-party listings; no official page found.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Cascade Theatre",
+    "city": "Redding",
+    "reason": "refused",
+    "note": "The server closes every connection from automated clients, robots.txt included.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Shasta Public Libraries events",
+    "city": "Redding",
+    "reason": "refused",
+    "note": "shastalibraries.org robots.txt bars Claude.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "City of Anderson events",
+    "city": "Anderson",
+    "reason": "refused",
+    "note": "Its robots.txt disallows everything for all agents.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Redding Civic Auditorium",
+    "city": "Redding",
+    "reason": "refused",
+    "note": "Its site's robots.txt shuts out every script. The press reports its operator left in July 2026 and the city is choosing a new one, with few public shows meanwhile.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Redding Performing Arts Center (RPAC)",
+    "city": "Redding",
+    "reason": "no-address",
+    "note": "Mostly youth classes and student shows; its own pages give no street address.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Shasta Historical Society",
+    "city": "Redding",
+    "reason": "closed",
+    "note": "Its own page says the building at 1449 Market Street is closed for repairs.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Old City Hall Arts Center (Shasta County Arts Council)",
+    "city": "Redding",
+    "reason": "not-for-a-date",
+    "note": "A small community gallery with daytime hours; its dance nights are on set days, for the calendar.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Carter House Gallery (North Valley Art League)",
+    "city": "Redding",
+    "reason": "not-for-a-date",
+    "note": "A small member gallery in Caldwell Park, open Wednesday to Saturday 11 to 4; an add-on to a river walk, not a date.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Extreme Escape",
+    "city": "Redding",
+    "reason": "no-official-site",
+    "note": "Escape rooms on Butte Street; the only site found is a parked domain, so no hours, prices or rooms could be read.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Gold Mine Arcade",
+    "city": "Redding",
+    "reason": "not-for-a-date",
+    "note": "Prize and video arcade inside the Mt. Shasta Mall, aimed at families.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Bonus Round",
+    "city": "Redding",
+    "reason": "no-official-site",
+    "note": "Retro arcade and pinball bar at 1665 Pine Street, opened February 2026 (KRCR). No site of its own yet; worth adding once it has one.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Cal's Books Cooperative",
+    "city": "Redding",
+    "reason": "no-official-site",
+    "note": "Used and rare books on Westside Road; flooded in December 2025 and reopened in March 2026 as a worker cooperative (Shasta Scout), but it has no site of its own.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Schreder Planetarium",
+    "city": "Redding",
+    "reason": "not-for-a-date",
+    "note": "Public shows only on set evenings; a calendar item, not a place with walk-in hours.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "New Stages Theatre Co.",
+    "city": "Redding",
+    "reason": "unverifiable",
+    "note": "Member of the arts council's theatre coalition, but its site loads only by script and shows no venue or dates.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Sizzle's Kitchen (Chef Pam Buono classes)",
+    "city": "Redding",
+    "reason": "stale",
+    "note": "A monthly 6 to 9 pm cooking class at 1440 Placer Street, but the page still carries 2020 to 2021 notices; dates are on the chef's own site, for the calendar.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Rare Air Trampoline Park",
+    "city": "Redding",
+    "reason": "not-for-a-date",
+    "note": "A trampoline park aimed at children.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Charlew's Tap House",
+    "city": "Anderson",
+    "reason": "refused",
+    "note": "Its site answered 403 twice. The former Mary's Pizza Shack, now a family-owned pizza, pasta and grill house with a beer wall; also has a Redding location. Worth a person checking by hand.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Smash Bros",
+    "city": "Shasta Lake",
+    "reason": "refused",
+    "note": "A smash-burger counter in Cascade Village next to the Fall River taphouse, covered by the Record Searchlight at its opening. Its only site found is a Toast ordering page, which answered 403.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "El Delicioso Burrito",
+    "city": "Palo Cedro",
+    "reason": "refused",
+    "note": "Its site answered 403.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Bobalicious Tea Bar",
+    "city": "Anderson",
+    "reason": "refused",
+    "note": "Its robots.txt refuses all crawlers.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Becca's Cafe",
+    "city": "Anderson",
+    "reason": "no-official-site",
+    "note": "Facebook only. KRCR and Action News Now covered its 2024 move to 2830 Childress Dr, and A News Cafe reviewed it: a strong local breakfast pick, worth adding if it ever gets a site.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Norm's",
+    "city": "Palo Cedro",
+    "reason": "no-official-site",
+    "note": "The farm-to-table restaurant's domain, linked from the Palo Cedro chamber, no longer exists. KRCR reported in March 2025 that it was up for sale.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Ranch House",
+    "city": "Cottonwood",
+    "reason": "no-official-site",
+    "note": "At 20828 Front St, where Cottonwood Eatery closed in 2025. Action News Now reported its owner cooks with produce from his own farm: worth a person checking by hand.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Pioneer Hillside Pizza",
+    "city": "Shingletown",
+    "reason": "no-official-site",
+    "note": "A pizza parlor with a bar and beer garden on Highway 44 that has hosted live music; no site found.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Cedar Tree Restaurant",
+    "city": "Palo Cedro",
+    "reason": "no-official-site",
+    "note": "The Palo Cedro chamber links only to its Facebook page.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Beni's California Cuisine",
+    "city": "Anderson",
+    "reason": "no-official-site",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Peacock Chinese Restaurant",
+    "city": "Anderson",
+    "reason": "no-official-site",
+    "note": "An Anderson chamber member with no site; reviewed by A News Cafe.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Kenny's Kitchen",
+    "city": "Cottonwood",
+    "reason": "no-official-site",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "The Tailgate",
+    "city": "Cottonwood",
+    "reason": "no-official-site",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Macias El Michoacano",
+    "city": "Cottonwood",
+    "reason": "no-official-site",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Roger's Frosty",
+    "city": "Cottonwood",
+    "reason": "no-official-site",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Fork & Spoon",
+    "city": "Cottonwood",
+    "reason": "no-official-site",
+    "note": "The domain a directory gives for it does not resolve.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Eagle's Nest Pizza",
+    "city": "Cottonwood",
+    "reason": "no-official-site",
+    "note": "Its domain shows an empty GitHub Pages error.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Shingle Shack Cafe",
+    "city": "Shingletown",
+    "reason": "no-official-site",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Shingletown Scoops",
+    "city": "Shingletown",
+    "reason": "no-official-site",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Players Pizza",
+    "city": "Anderson",
+    "reason": "no-official-site",
+    "note": "The domain on its Anderson chamber listing does not resolve.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Humble Joe's",
+    "city": "Anderson",
+    "reason": "no-official-site",
+    "note": "The matching domain is a parked page.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Portside Fish & Chips",
+    "city": "Anderson",
+    "reason": "no-official-site",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Cafe Calico",
+    "city": "Anderson",
+    "reason": "no-official-site",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Chinatown Restaurant",
+    "city": "Anderson",
+    "reason": "no-official-site",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Bonney's Burgers",
+    "city": "Anderson",
+    "reason": "no-official-site",
+    "note": "Happy Valley burger stand; A News Cafe reviewed it in 2009.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "El ShasTaquero",
+    "city": "Anderson",
+    "reason": "no-official-site",
+    "note": "KRCR covered the Redding taco truck becoming an Anderson restaurant after the Carr Fire; no site found.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Jack's Donuts",
+    "city": "Anderson",
+    "reason": "no-official-site",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Ortega's Restaurant",
+    "city": "Palo Cedro",
+    "reason": "no-official-site",
+    "note": "The matching domain is for sale.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Papi's Taqueria",
+    "city": "Palo Cedro",
+    "reason": "no-official-site",
+    "note": "The matching domain is a parked page.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Piemonte Italian Bistro",
+    "city": "Palo Cedro",
+    "reason": "no-official-site",
+    "note": "Seen only in a directory listing at 9520 Deschutes Rd.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Julianita's Mexican Food",
+    "city": "Shasta Lake",
+    "reason": "no-official-site",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Granny's Grill",
+    "city": "Shasta Lake",
+    "reason": "no-official-site",
+    "note": "The Shasta Lake chamber links only to Facebook.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Farmhouse Bakery & Coffee",
+    "city": "Shasta Lake",
+    "reason": "no-official-site",
+    "note": "Instagram only.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Piemont Marketplace",
+    "city": "Shasta Lake",
+    "reason": "no-official-site",
+    "note": "The Italian deli KRCR reported moving from Mount Shasta; no site found.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Roadrunner Grill",
+    "city": "Shasta Lake",
+    "reason": "unverifiable",
+    "note": "Directories put three different names (Roadrunner Grill, Chrissy's Steakhouse & BBQ, Smokin Joe's BBQ 2.0) at 3256 Cascade Blvd; none has a site.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Little Wheels Restaurant",
+    "city": "Shingletown",
+    "reason": "stale",
+    "note": "Its site at 7255 Black Butte Rd has said 'under construction' since 2023 and gives no hours or menu.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Mister Taco",
+    "city": "Anderson",
+    "reason": "closed",
+    "note": "KRCR reported it closing after 15 years over a lease.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Palo Cedro Inn",
+    "city": "Palo Cedro",
+    "reason": "closed",
+    "note": "A directory marks it permanently closed; no site.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Cinders Wood Fired Pizza (Anderson)",
+    "city": "Anderson",
+    "reason": "unverifiable",
+    "note": "KRCR reported in 2025 that it would open at 2820 Freeman St, but its own site lists only the Redding location.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Taste & See Creamery (Anderson)",
+    "city": "Anderson",
+    "reason": "no-address",
+    "note": "Its site names an Anderson shop with a phone number but gives no street address or hours.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Fresh Fire Grill",
+    "city": "Palo Cedro",
+    "reason": "unverifiable",
+    "note": "Visit Redding lists it, but its own site now shows only 161 Lake Blvd, Redding; a Palo Cedro address survives only in the page code. Belongs to the Redding slice.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Bartels Giant Burger (Anderson)",
+    "city": "Anderson",
+    "reason": "chain",
+    "note": "Its own site lists four locations (Redding, Anderson, Corning, Red Bluff).",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Burrito Bandito (Anderson)",
+    "city": "Anderson",
+    "reason": "chain",
+    "note": "A directory lists seven locations.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Shasta Pizza Co. (Happy Valley)",
+    "city": "Anderson",
+    "reason": "chain",
+    "note": "A listing says four locations.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Subarama",
+    "city": "Anderson",
+    "reason": "chain",
+    "note": "Several Redding shops plus Anderson, Palo Cedro and Shasta Lake; its site answered 403.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Pizza Factory (Shasta Lake)",
+    "city": "Shasta Lake",
+    "reason": "chain",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Vittles Family Restaurant",
+    "city": "Anderson",
+    "reason": "not-for-a-date",
+    "note": "A family coffee shop (Koffee Korner since 1969), breakfast all day; its site gives 7 am to 9 pm daily and prime rib Friday and Saturday from 4 pm. Easy to add if the slice needs a weeknight diner.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Goodtimes Pizza & Things",
+    "city": "Palo Cedro",
+    "reason": "not-for-a-date",
+    "note": "A family pizza parlor with burgers and broasted chicken; its site gives 11 am to 9 pm daily at 22049 Old 44 Dr.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Rocking P BBQ",
+    "city": "Cottonwood",
+    "reason": "not-for-a-date",
+    "note": "BBQ catering with a posted event schedule, no walk-in place; the calendar researcher could look at its schedule.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Reed's Grill / Market",
+    "city": "Shingletown",
+    "reason": "not-for-a-date",
+    "note": "A grill counter inside a supermarket.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Farmers Marketplace",
+    "city": "Shasta Lake",
+    "reason": "not-for-a-date",
+    "note": "A grocery with a deli, sushi and sandwich counters.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "The Black Sheep Gastropub",
+    "city": "Redding",
+    "reason": "duplicate",
+    "note": "Inside Redding Sports Park at 20155 Old Viking Way, Redding (the former Big League Dreams), listed by the Shasta Lake chamber: belongs to the Redding slice.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Guadalajara",
+    "city": "Redding",
+    "reason": "refused",
+    "note": "Its site answered 403.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Janya's Thai Cuisine",
+    "city": "Redding",
+    "reason": "refused",
+    "note": "Its site answered 403.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Heavenly Donuts",
+    "city": "Redding",
+    "reason": "chain",
+    "note": "Its own site lists six locations in three states.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Bartel's Giant Burger",
+    "city": "Redding",
+    "reason": "chain",
+    "note": "Its own site lists four locations (Redding, Anderson, Corning, Red Bluff).",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "From the Hearth",
+    "city": "Redding",
+    "reason": "chain",
+    "note": "Its own site lists four cafes under the name (three in Redding, one in Red Bluff).",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Tortilla Flats",
+    "city": "Redding",
+    "reason": "no-address",
+    "note": "Its own site gives a phone and email but no street address.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Pasta Pronto",
+    "city": "Redding",
+    "reason": "refused",
+    "note": "Its site answered 403.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Dill's Deli",
+    "city": "Redding",
+    "reason": "refused",
+    "note": "Its site answered 403.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "RAW Sushi & Bar",
+    "city": "Redding",
+    "reason": "unverifiable",
+    "note": "Its site closed the connection without sending a page.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Branch House Riverfront Bistro",
+    "city": "Redding",
+    "reason": "not-for-a-date",
+    "note": "Its site now describes a seasonal holiday pop-up bar (Nov 24 to Jan 2), which is calendar material.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Sweetie's Cafe",
+    "city": "Redding",
+    "reason": "not-for-a-date",
+    "note": "A family breakfast and lunch cafe; Deja Vu, Trendy's and Lulu's cover breakfast better.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "1724 Downtown Bar & Grill",
+    "city": "Redding",
+    "reason": "not-for-a-date",
+    "note": "A sports bar with snacks only.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Sublime Cake Design",
+    "city": "Redding",
+    "reason": "stale",
+    "note": "Site copyright 2020; a custom cake studio with no stated walk-in counter.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Cask & Cleaver Charcuterie Co.",
+    "city": "Redding",
+    "reason": "no-address",
+    "note": "Its site gives no street address or hours.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Three Shastas Bar & Grill",
+    "city": "Redding",
+    "reason": "no-official-site",
+    "note": "Its domain is parked and for sale.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Champa Garden",
+    "city": "Redding",
+    "reason": "no-official-site",
+    "note": "No site of its own found.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Sweetspot",
+    "city": "Redding",
+    "reason": "no-official-site",
+    "note": "Only an Instagram page; listings disagree on its address.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Odell Craft Barbecue",
+    "city": "Redding",
+    "reason": "no-official-site",
+    "note": "No site of its own found; listings say it opens only one or two days a week.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "The Bantam Kitchen",
+    "city": "Redding",
+    "reason": "unverifiable",
+    "note": "Its own site does not load (certificate error).",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Honeymoon Southern Kitchen",
+    "city": "Redding",
+    "reason": "no-official-site",
+    "note": "Announced for the old Moonstone Bistro space; no site found and no opening confirmed.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Anthony's Mediterranean Cuisine",
+    "city": "Redding",
+    "reason": "no-official-site",
+    "note": "Facebook page only.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Thai Cafe",
+    "city": "Redding",
+    "reason": "no-official-site",
+    "note": "Facebook page only.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Thai Hut",
+    "city": "Redding",
+    "reason": "no-official-site",
+    "note": "Facebook page only.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Rose Garden",
+    "city": "Redding",
+    "reason": "no-official-site",
+    "note": "Facebook page only.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Cafeteria La Veracruzana",
+    "city": "Redding",
+    "reason": "no-official-site",
+    "note": "Facebook page only.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Hermanos",
+    "city": "Redding",
+    "reason": "no-official-site",
+    "note": "Facebook page only.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Cheesecakes Unlimited",
+    "city": "Redding",
+    "reason": "no-official-site",
+    "note": "Facebook page only.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Dude's Drive-Inn",
+    "city": "Redding",
+    "reason": "no-official-site",
+    "note": "Facebook page only.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Giff's Steakburger",
+    "city": "Redding",
+    "reason": "no-official-site",
+    "note": "Facebook page only.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Jose's Family Diner",
+    "city": "Redding",
+    "reason": "no-official-site",
+    "note": "Facebook page only.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "The Sandwichery",
+    "city": "Redding",
+    "reason": "not-for-a-date",
+    "note": "A weekday lunch counter (10 am to 2 pm).",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Seasons (Win-River Resort)",
+    "city": "Redding",
+    "reason": "not-for-a-date",
+    "note": "The casino's all-day restaurant.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Lim's Cafe",
+    "city": "Redding",
+    "reason": "closed",
+    "note": "Shasta Scout reported its closing.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Puerto Vallarta",
+    "city": "Redding",
+    "reason": "no-official-site",
+    "note": "Several Redding listings under the name, none with a site of its own.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Spice Garden",
+    "city": "Redding",
+    "reason": "no-official-site",
+    "note": "No site of its own found.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "The Lost Era Cafe",
+    "city": "Redding",
+    "reason": "no-official-site",
+    "note": "No site of its own found; the planned Lost Supper Club next door is unconfirmed.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Casa Rios Grill",
+    "city": "Redding",
+    "reason": "no-official-site",
+    "note": "No site of its own found.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "The Rustic Table Asian Kitchen",
+    "city": "Redding",
+    "reason": "no-official-site",
+    "note": "No site of its own found.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Caffe Pagato",
+    "city": "Redding",
+    "reason": "closed",
+    "note": "The Record Searchlight reported its Butte Street cafe closing April 30, 2026; it is a coffee shop in any case.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Gather Tea Bar Cafe",
+    "city": "Redding",
+    "reason": "no-official-site",
+    "note": "Only an ordering page; listings conflict on whether it is open.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Mulligan's Bar & Restaurant",
+    "city": "Redding",
+    "reason": "no-official-site",
+    "note": "No site of its own found.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Fratelli's Pizza Parlor",
+    "city": "Redding",
+    "reason": "no-official-site",
+    "note": "Only a Facebook page and a bare ordering page with no address or hours.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "32 Below",
+    "city": "Redding",
+    "reason": "duplicate",
+    "note": "Its downtown counter is a stall inside the Redding Public Market (listed); its own site gives no hours for the Caterpillar Road shop.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Pho Saigon",
+    "city": "Redding",
+    "reason": "no-official-site",
+    "note": "Only a directory listing names a site; listings disagree on whether it is open.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Thai House Restaurant",
+    "city": "Redding",
+    "reason": "no-official-site",
+    "note": "No site of its own found.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Yama Sushi",
+    "city": "Redding",
+    "reason": "no-official-site",
+    "note": "Its old domain now serves an unrelated page.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Mazatlan Grill",
+    "city": "Redding",
+    "reason": "no-official-site",
+    "note": "No site of its own found.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Airpark Cafe",
+    "city": "Redding",
+    "reason": "no-official-site",
+    "note": "No site of its own found.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Croffle Craze Cafe",
+    "city": "Redding",
+    "reason": "no-official-site",
+    "note": "No site of its own found.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Burrito Bandito",
+    "city": "Redding",
+    "reason": "chain",
+    "note": "Four or more locations under the name in Redding and Anderson.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Tea Bar & Fusion Cafe",
+    "city": "Redding",
+    "reason": "chain",
+    "note": "A boba and wrap chain with several locations; its site gives no address or hours.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Clearie's Restaurant and Lounge",
+    "city": "Redding",
+    "reason": "closed",
+    "note": "Its old address, 1325 Eureka Way, is now The Shack.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Gironda's",
+    "city": "Redding",
+    "reason": "closed",
+    "note": "Its old address and phone, 1100 Center Street, now belong to Karline's.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Buz's Crab",
+    "city": "Redding",
+    "reason": "unverifiable",
+    "note": "Its own site refused the connection; a local blog reported a closure years ago.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Cicada Cantina",
+    "city": "Redding",
+    "reason": "unverifiable",
+    "note": "Its own site does not load (certificate error), so nothing could be read.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Moonstone Bistro",
+    "city": "Redding",
+    "reason": "closed",
+    "note": "WhatNow reported it closed and its space is going to a new concept; its site is blank.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Tokyo Garden",
+    "city": "Redding",
+    "reason": "no-official-site",
+    "note": "Its old domain now serves unrelated gambling pages.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Eden Bakery",
+    "city": "Redding",
+    "reason": "no-official-site",
+    "note": "No site of its own found.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "When Pie Meets Bread",
+    "city": "Redding",
+    "reason": "no-official-site",
+    "note": "No site of its own found.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Wilda's Grill",
+    "city": "Redding",
+    "reason": "not-for-a-date",
+    "note": "A daytime counter spot that closes at 7 pm (6 pm Saturday).",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Market St. Pizza & Deli",
+    "city": "Redding",
+    "reason": "not-for-a-date",
+    "note": "A takeout and delivery pizza shop.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "McConnell Arboretum and Botanical Gardens",
+    "city": "Redding",
+    "reason": "unverifiable",
+    "note": "Its gardens page gives no hours or admission and says the gardens are closed for the Garden of Lights until 2027. The free river trails and the Sundial Bridge are written instead.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Nur Pon Open Space",
+    "city": "Redding",
+    "reason": "not-for-a-date",
+    "note": "A fenced off-leash dog area with a loop just under a mile. The city's own pages also give two addresses (2502 and 2650 Henderson Road).",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Turtle Bay East Trail",
+    "city": "Redding",
+    "reason": "unverifiable",
+    "note": "The city's park page lists walking trails with no length; only the visitor bureau gives one.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Mary Lake Park",
+    "city": "Redding",
+    "reason": "not-for-a-date",
+    "note": "Neighborhood park; the city page lists walking trails and nothing more.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Clover Creek Preserve",
+    "city": "Redding",
+    "reason": "not-for-a-date",
+    "note": "Neighborhood open space; the city page gives no trail details.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Chamise Peak Trail (Eastside Keswick Trails)",
+    "city": "Redding",
+    "reason": "unverifiable",
+    "note": "The BLM page promises a 360-degree summit view but neither it nor the two BLM maps give a trailhead or a distance.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Middle Creek Trail",
+    "city": "Redding",
+    "reason": "unverifiable",
+    "note": "BLM lists a paved 3-mile trail to Shasta State Historic Park but no trailhead or parking.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Sacramento River Bend Area (BLM)",
+    "city": "Red Bluff",
+    "reason": "unverifiable",
+    "note": "The BLM page was not found at the address tried and web search ran out before another could be found.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Clear Creek Vista Trail",
+    "city": "Whiskeytown",
+    "reason": "unverifiable",
+    "note": "The park's hiking page gives two different starting points for it.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Brandy Creek Falls Trail",
+    "city": "Whiskeytown",
+    "reason": "closed",
+    "note": "The park's hiking page says the Brandy Creek Falls Trail is closed; only the lower section is open.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Guardian Rock Vista and Guardian Rock Trail",
+    "city": "Whiskeytown",
+    "reason": "closed",
+    "note": "Both start at Horse Camp, which the park lists as closed.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Salt Creek Loop and Princess Ditch Trail",
+    "city": "Whiskeytown",
+    "reason": "closed",
+    "note": "Listed as closed on the park's trail pages.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Shasta Bally Road to the summit",
+    "city": "Whiskeytown",
+    "reason": "closed",
+    "note": "Closed to vehicles for the winter; on foot it is 5.5 miles one way with 4,400 feet of climbing.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Kanaka Peak Trail",
+    "city": "Whiskeytown",
+    "reason": "not-for-a-date",
+    "note": "Reopened in 2024, but the last mile of road needs four-wheel drive and the hike is 3.5 to 4.5 miles one way.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Boulder Creek Falls from South Shore Drive",
+    "city": "Whiskeytown",
+    "reason": "not-for-a-date",
+    "note": "The long way in: past a locked Reclamation gate and three stream fords. The Mill Creek Road route is written instead.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Buck Hollow Trail",
+    "city": "Whiskeytown",
+    "reason": "not-for-a-date",
+    "note": "The park recommends four-wheel drive for Mule Town Road to reach it.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Mill Creek Trail (Tower House to Crystal Creek Road)",
+    "city": "Whiskeytown",
+    "reason": "not-for-a-date",
+    "note": "6.5 miles one way with about 20 creek crossings and a locked gate.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Clear Creek Canal Trail",
+    "city": "Whiskeytown",
+    "reason": "not-for-a-date",
+    "note": "4.5 miles one way, mainly a bike and horse route.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Kennedy Memorial at Whiskeytown Dam",
+    "city": "Whiskeytown",
+    "reason": "unverifiable",
+    "note": "No park page about it could be opened.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Holiday Harbor kayak, paddleboard and patio boat rentals",
+    "city": "Lakehead",
+    "reason": "unverifiable",
+    "note": "Its pages give daily prices but no rental hours or season.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Silverthorn Resort small boat rentals",
+    "city": "Redding",
+    "reason": "unverifiable",
+    "note": "Its page gives daily prices but no hours or season.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Potem Falls",
+    "city": "Redding",
+    "reason": "unverifiable",
+    "note": "Two Forest Service documents disagree on its height (70 or 45 feet) and on how far up Fenders Ferry Road it is (9 or 18 miles).",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Dry Creek Trail (Shasta Lake)",
+    "city": "Shasta Lake",
+    "reason": "not-for-a-date",
+    "note": "A fishing-access trail; its dam-side trailhead can only be used when the lake is 15 feet or more down.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Fisherman's Point Trail",
+    "city": "Shasta Lake",
+    "reason": "not-for-a-date",
+    "note": "A half-mile fishing-access trail.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Sugarloaf Trail",
+    "city": "Lakehead",
+    "reason": "not-for-a-date",
+    "note": "Primitive and not maintained after the first mile.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Burney Creek Trail and PSEA Trail",
+    "city": "Burney",
+    "reason": "closed",
+    "note": "Closed from Rainbow Bridge north by storm erosion (park notice of January 1, 2026).",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Pit River Falls",
+    "city": "Burney",
+    "reason": "not-for-a-date",
+    "note": "A Forest Service flyer describes a steep scramble to the base, at your own risk.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Hatchet Creek Falls",
+    "city": "Montgomery Creek",
+    "reason": "unverifiable",
+    "note": "A Forest Service flyer says it is on private property and may be closed to the public.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Hedge Creek Falls",
+    "city": "Dunsmuir",
+    "reason": "unverifiable",
+    "note": "Only found in a 2022 Forest Service flyer; no page of its own was opened.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Hat Creek Rim Overlook",
+    "city": "Old Station",
+    "reason": "not-for-a-date",
+    "note": "Lassen National Forest gives its point as -121.409, east of the area's edge; open April to November.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Bunny Flat and Panther Meadows (Mount Shasta)",
+    "city": "Mount Shasta",
+    "reason": "not-for-a-date",
+    "note": "North of the area's edge, and the Everitt Memorial Highway is closed at Bunny Flat for winter.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Cinder Cone Trail (Lassen)",
+    "city": "Old Station",
+    "reason": "not-for-a-date",
+    "note": "At Butte Lake, east of the area's edge.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Volonte Park wetland trail",
+    "city": "Anderson",
+    "reason": "not-for-a-date",
+    "note": "A levee walk by the little league park, described by the city as a work in progress.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Moseley Family Cellars",
+    "city": "Redding",
+    "reason": "refused",
+    "note": "Its robots.txt disallows every page to all agents.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Dunsmuir Brewery Works",
+    "city": "Dunsmuir",
+    "reason": "refused",
+    "note": "403 behind a bot challenge, twice.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Anselmo Vineyards",
+    "city": "Shingletown",
+    "reason": "refused",
+    "note": "Its site (bar7h.com) answers 403.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Lavineyard Farms",
+    "city": "Whitmore",
+    "reason": "closed",
+    "note": "Listed by the visitor bureau as a winery, but its own site now offers only lavender products and workshops, no wine tasting.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "One Maple Winery",
+    "city": "Lewiston",
+    "reason": "closed",
+    "note": "Its own site says the tasting room is closed for the 2026 season. Worth a look in spring.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Dakaro Cellars",
+    "city": "Whitmore",
+    "reason": "no-official-site",
+    "note": "Only a Facebook page is linked by the visitor bureau and the regional association.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Indian Peak Vineyards",
+    "city": "Manton",
+    "reason": "no-official-site",
+    "note": "Its domain now redirects to an unrelated site.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Tuscan Ridge Estate Winery",
+    "city": "Red Bluff",
+    "reason": "no-official-site",
+    "note": "Its site answers 404 on every try; nothing official to read facts from.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Cedar Crest Brewing",
+    "city": "Redding",
+    "reason": "no-official-site",
+    "note": "cedarcrestbrewing.com does not resolve.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Wildcard Brewing Co.",
+    "city": "Redding",
+    "reason": "no-official-site",
+    "note": "Its domain shows a for-sale page.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Churn Creek Cellars",
+    "city": "Anderson",
+    "reason": "no-official-site",
+    "note": "Its domain is parked.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Tehama Oaks Vineyard and Winery",
+    "city": "Red Bluff",
+    "reason": "no-official-site",
+    "note": "No working site found; directory listings say tasting is by appointment.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Mount Tehama Winery",
+    "city": "Manton",
+    "reason": "unverifiable",
+    "note": "Its site gives an address but no tasting room or hours.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Old 44 Cellars",
+    "city": "Palo Cedro",
+    "reason": "not-for-a-date",
+    "note": "Open only by appointment on set event days (next: Jan 16 and Feb 13, 2027); for the calendar if anywhere.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Alpen Cellars",
+    "city": "Trinity Center",
+    "reason": "not-for-a-date",
+    "note": "Its own page says 80 miles and 2 hours from Redding; open daily only Memorial Day to Labor Day, otherwise by appointment.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Alehouse Pub",
+    "city": "Redding",
+    "reason": "stale",
+    "note": "A beer bar in an old brewpub building, not a brewery; its events list stops in May 2019.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Vintner's Cellar",
+    "city": "Redding",
+    "reason": "not-for-a-date",
+    "note": "A make-your-own-wine shop from a franchise, not a tasting room.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "New Clairvaux Vineyard (Vina winery)",
+    "city": "Vina",
+    "reason": "duplicate",
+    "note": "Already in the Chico area as new-clairvaux-vineyard-vina; its Redding tasting room is written here.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Fall River Brewing taphouses (Redding Public Market, Cypress Pointe)",
+    "city": "Redding",
+    "reason": "duplicate",
+    "note": "The brewery itself and its Shasta Lake taphouse are in; four rooms of one local brewery would crowd the jar.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Shasta Dam tour (outdoors copy)",
+    "city": "Shasta Lake",
+    "reason": "duplicate",
+    "note": "Kept once, as a thing to do.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Crystal Creek Water Ditch Trail",
+    "city": "Whiskeytown",
+    "reason": "duplicate",
+    "note": "Same trailhead as Crystal Creek Falls, which is kept.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Sacramento River Trail loop",
+    "city": "Redding",
+    "reason": "refused",
+    "note": "The city's robots.txt allows only named search engines. Worth a person adding by hand.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Lake Redding Park",
+    "city": "Redding",
+    "reason": "refused",
+    "note": "The city's robots.txt allows only named search engines. Worth a person adding by hand.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Anderson River Park river route",
+    "city": "Anderson",
+    "reason": "refused",
+    "note": "The city's robots.txt allows only named search engines. Worth a person adding by hand.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Anderson River Park, KC Grove",
+    "city": "Anderson",
+    "reason": "refused",
+    "note": "The city's robots.txt allows only named search engines. Worth a person adding by hand.",
+    "checked": "2026-12-13"
+  }
+]

@@ -1,0 +1,231 @@
+[
+  {
+    "id": "woodside-grill-anderson",
+    "kinds": [
+      "dinner-out",
+      "brunch"
+    ],
+    "name": "Woodside Grill",
+    "city": "Anderson",
+    "neighborhood": "Gaia Hotel",
+    "address": "4125 Riverside Pl",
+    "geocodeQuery": "4125 Riverside Place, Anderson, California",
+    "cuisine": "Globally inspired dishes, grilled steaks, American fare and fresh seafood",
+    "cuisineFamily": "american",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "chill",
+      "cozy"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Open every night, even Sunday to Tuesday; weekend brunch runs 10 to 2.",
+    "url": "https://www.gaiahotelspa.com/woodside-grill/",
+    "sourceUrl": "https://anewscafe.com/2011/11/07/redding/john-n-stewart-returns-to-woodside-grill/",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "06:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "06:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "06:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "06:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "06:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "06:30",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "06:30",
+            "22:00"
+          ]
+        ]
+      ],
+      "note": "Brunch Saturday and Sunday 10 am to 2 pm."
+    },
+    "lat": 40.47029,
+    "lng": -122.30557
+  },
+  {
+    "id": "joes-giant-orange-shasta-lake",
+    "kinds": [
+      "brunch"
+    ],
+    "name": "Joe's Giant Orange",
+    "city": "Shasta Lake",
+    "neighborhood": "Cascade Blvd",
+    "address": "3104 Cascade Blvd",
+    "geocodeQuery": "3104 Cascade Boulevard, Shasta Lake, California",
+    "cuisine": "American and Mexican comfort food, with fresh orange juice",
+    "cuisineFamily": "american",
+    "costForTwo": [
+      28,
+      32
+    ],
+    "setting": "inside",
+    "vibes": [
+      "chill",
+      "cozy"
+    ],
+    "minutes": 60,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "tips": "Get the fresh orange juice or an Orange Freeze; the giant orange dates to 1946.",
+    "url": "https://www.joesgiantorangecafe.com/",
+    "sourceUrl": "https://anewscafe.com/2014/01/06/redding/menuplease-joes-giant-orange-yesterdays-kitsch-becomes-todays-diner/",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "07:00",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "14:30"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "14:30"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "14:30"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "14:30"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "14:30"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "14:30"
+          ]
+        ]
+      ],
+      "note": "The site shows two Sunday closing times (2 pm and 2:30 pm); the earlier is used."
+    },
+    "lat": 40.65859,
+    "lng": -122.35841
+  },
+  {
+    "id": "old-mill-eatery-smokehouse-shasta-lake",
+    "kinds": [
+      "brunch"
+    ],
+    "name": "Old Mill Eatery & Smokehouse",
+    "city": "Shasta Lake",
+    "neighborhood": "Shasta Dam Blvd",
+    "address": "4132 Shasta Dam Blvd",
+    "geocodeQuery": "4132 Shasta Dam Boulevard, Shasta Lake, California",
+    "cuisine": "Classic comfort food, hearty breakfasts and award-winning BBQ",
+    "cuisineFamily": "american",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "minutes": 60,
+    "bestTime": "morning",
+    "closedDays": [
+      1
+    ],
+    "bookingNeeded": false,
+    "tips": "Breakfast is served all day, and Shasta Dam is about a mile away.",
+    "url": "https://omesmokehouse.com/",
+    "sourceUrl": "https://anewscafe.com/2016/10/04/redding/menu-please-old-mill-delivers-real-barbecue-in-shasta-lake/",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "08:00",
+            "15:00"
+          ]
+        ],
+        [],
+        [
+          [
+            "09:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "15:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 40.68084,
+    "lng": -122.37251
+  }
+]

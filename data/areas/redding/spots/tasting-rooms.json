@@ -1,0 +1,625 @@
+[
+  {
+    "id": "new-clairvaux-vineyard-redding",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "New Clairvaux Vineyard Redding Tasting Room",
+    "city": "Redding",
+    "neighborhood": "Downtown",
+    "address": "1551 Market Street #102",
+    "geocodeQuery": "1551 Market Street, Redding, California",
+    "cuisine": "Wines made with the Trappist monks of the Abbey of New Clairvaux",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": [
+      20,
+      20
+    ],
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "minutes": 60,
+    "bookingNeeded": false,
+    "tips": "Open until 7 pm every day, on Butte Street between Market and Pine.",
+    "url": "https://www.newclairvauxvineyard.com/visit/",
+    "sourceUrl": "https://enjoymagazine.com/2026/02/a-legacy-poured-forward/",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "13:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "13:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "13:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "13:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "13:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "13:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "13:00",
+            "19:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 40.5843,
+    "lng": -122.3905
+  },
+  {
+    "id": "woodys-brewing-company-redding",
+    "kinds": [
+      "wine-cider-tasting",
+      "dinner-out"
+    ],
+    "name": "Woody's Brewing Company",
+    "city": "Redding",
+    "neighborhood": "Downtown",
+    "address": "1257 Oregon Street",
+    "geocodeQuery": "1257 Oregon Street, Redding, California",
+    "cuisine": "Family-brewed beers with a full kitchen (sandwiches, salads, scratch soups)",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 90,
+    "closedDays": [
+      1
+    ],
+    "bookingNeeded": false,
+    "tips": "Open until 10 pm Friday and Saturday; reservations can be requested online.",
+    "url": "https://woodysbrewing.com/",
+    "sourceUrl": "https://enjoymagazine.com/2026/03/north-state-brews/",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        [],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 40.58601,
+    "lng": -122.39509
+  },
+  {
+    "id": "burnsini-vineyards-cottonwood",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "Burnsini Vineyards",
+    "city": "Cottonwood",
+    "address": "19535 Hammers Ln",
+    "geocodeQuery": "19535 Hammers Lane, Shasta County, California",
+    "cuisine": "Handcrafted wines sustainably produced onsite from grape to glass",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "chill",
+      "romantic"
+    ],
+    "minutes": 75,
+    "closedDays": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "bookingNeeded": false,
+    "tips": "Open until 7 pm on Fridays; drive slowly on the gravel road in.",
+    "url": "https://burnsini.com/",
+    "sourceUrl": "https://www.upstateca.com/wine-and-beer",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "12:00",
+            "17:00"
+          ]
+        ],
+        [],
+        [],
+        [],
+        [],
+        [
+          [
+            "15:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "17:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 40.35401,
+    "lng": -122.31189
+  },
+  {
+    "id": "matson-vineyards-redding",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "Matson Vineyards",
+    "city": "Redding",
+    "address": "10584 Arapaho Drive",
+    "geocodeQuery": "10584 Arapaho Drive, Redding, Shasta County, California",
+    "cuisine": "Handpicked grapes and boutique blends, from old vine Zinfandel to Cabernet",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "minutes": 75,
+    "closedDays": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "bookingNeeded": false,
+    "tips": "Open until 8 pm Fridays; dogs are welcome and there is a fire.",
+    "url": "https://www.matsonvineyards.com/",
+    "sourceUrl": "https://visitredding.com/eat-drink/wine-tasting/",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "12:00",
+            "17:00"
+          ]
+        ],
+        [],
+        [],
+        [],
+        [],
+        [
+          [
+            "16:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "17:00"
+          ]
+        ]
+      ],
+      "note": "Also open by appointment."
+    },
+    "lat": 40.59368,
+    "lng": -122.30011
+  },
+  {
+    "id": "final-draft-brewing-company-redding",
+    "kinds": [
+      "wine-cider-tasting",
+      "dinner-out"
+    ],
+    "name": "Final Draft Brewing Company",
+    "city": "Redding",
+    "neighborhood": "Downtown",
+    "address": "1600 California Street",
+    "geocodeQuery": "1600 California Street, Redding, California",
+    "cuisine": "34 rotating house beers plus local wines, with burgers, sandwiches and fish and chips",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "social"
+    ],
+    "minutes": 90,
+    "bookingNeeded": false,
+    "tips": "Open until 10 pm Friday and Saturday, with a pet-friendly outdoor patio.",
+    "url": "https://www.finaldraftbrewingcompany.com/about",
+    "sourceUrl": "https://enjoymagazine.com/2026/03/north-state-brews/",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 40.58227,
+    "lng": -122.39176
+  },
+  {
+    "id": "alger-vineyards-manton",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "Alger Vineyards",
+    "city": "Manton",
+    "address": "31636 Forward Road",
+    "geocodeQuery": "31636 Forward Road, Tehama County, California",
+    "cuisine": "Award-winning premium estate wines from the Manton Valley",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "romantic",
+      "chill"
+    ],
+    "minutes": 75,
+    "closedDays": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "bookingNeeded": false,
+    "tips": "Weekend afternoons only, at a mountain estate vineyard in the Manton Valley.",
+    "url": "https://www.alger-vineyards.com/",
+    "sourceUrl": "https://visitredding.com/eat-drink/wine-tasting/",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "12:00",
+            "17:00"
+          ]
+        ],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [
+          [
+            "12:00",
+            "17:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 40.43439,
+    "lng": -121.86338
+  },
+  {
+    "id": "trinity-county-brewing-weaverville",
+    "kinds": [
+      "wine-cider-tasting",
+      "dinner-out"
+    ],
+    "name": "Trinity County Brewing Company",
+    "city": "Weaverville",
+    "address": "301 Main Street",
+    "geocodeQuery": "301 Main Street, Weaverville, California",
+    "cuisine": "Award-winning craft beer and classic pub fare",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 90,
+    "closedDays": [
+      1,
+      2
+    ],
+    "bookingNeeded": false,
+    "tips": "Big patio and beer garden; leashed dogs welcome, with water bowls.",
+    "url": "https://trinitycountybrewing.com/upcoming-live-music-and-events",
+    "sourceUrl": "https://enjoymagazine.com/2026/03/north-state-brews/",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "19:00"
+          ]
+        ],
+        [],
+        [],
+        [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-24",
+          "to": "2026-12-29"
+        },
+        {
+          "from": "2027-01-01",
+          "to": "2027-01-01"
+        }
+      ],
+      "note": "Closes early, at 7 pm, on December 31."
+    },
+    "lat": 40.73504,
+    "lng": -122.94281
+  },
+  {
+    "id": "fall-river-brewing-brewery-redding",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "Fall River Brewing Co. Brewery",
+    "city": "Redding",
+    "address": "4001 Eastside Road",
+    "geocodeQuery": "4001 Eastside Road, Redding, California",
+    "cuisine": "Fall River beer brewed on site, current and seasonal releases",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 90,
+    "bookingNeeded": false,
+    "tips": "Open until 9 pm Friday and Saturday; local food trucks rotate through.",
+    "url": "https://www.fallriverbrewing.com/locations/brewery",
+    "sourceUrl": "https://enjoymagazine.com/2026/03/north-state-brews/",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "12:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "21:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 40.55836,
+    "lng": -122.38666
+  },
+  {
+    "id": "fall-river-taphouse-cascade-village-shasta-lake",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "Fall River Brewing Co. Taphouse at Cascade Village",
+    "city": "Shasta Lake",
+    "address": "4617 Shasta Dam Blvd., Suite 100",
+    "geocodeQuery": "4617 Shasta Dam Boulevard, Shasta Lake, California",
+    "cuisine": "Fall River favorites plus rotating seasonal and small-batch beers",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 75,
+    "bookingNeeded": false,
+    "tips": "Just up the road from Shasta Dam; burgers and barbecue are next door.",
+    "url": "https://www.fallriverbrewing.com/locations/shasta-lake",
+    "sourceUrl": "https://krcrtv.com/news/local/fall-river-brewing-opens-new-taphouse-in-city-of-shasta-lake-growths-beyond-shasta-county",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "12:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "15:30",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "15:30",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "15:30",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "15:30",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "15:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "21:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 40.68082,
+    "lng": -122.36301
+  }
+]
