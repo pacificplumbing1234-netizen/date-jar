@@ -18,7 +18,9 @@
     "ratings": "tsx scripts/ratings.ts",
     "food:find": "tsx scripts/find-food.ts",
     "area:check": "tsx scripts/area.ts check",
-    "area:new": "tsx scripts/area.ts new"
+    "area:new": "tsx scripts/area.ts new",
+    "data:check": "tsx scripts/check-file.ts",
+    "links:check": "tsx scripts/check-links.ts"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.19.0",

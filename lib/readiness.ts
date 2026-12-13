@@ -28,10 +28,23 @@ export const OPEN_BAR = {
   zones: 8,
 } as const;
 
+/**
+ * What a full area looks like, past the floors (Blake, 2026-12-13: at least 100 places to eat and
+ * drink where the town has them, and hikes and views researched in depth). Not blockers: a small
+ * town may not have 100 good places, and saying so is better than padding the list.
+ */
+export const AIM = {
+  food: 100,
+  /** hikes, each a named route from a named trailhead */
+  hikes: 18,
+  /** sunset and sunrise spots, each saying what is seen */
+  views: 8,
+} as const;
+
 export interface Readiness {
   id: string;
   status: "open" | "draft";
-  counts: { places: number; kinds: number; food: number; foodUnchecked: number; outdoors: number; rules: number; feeds: number; zones: number; events: number };
+  counts: { places: number; kinds: number; food: number; foodUnchecked: number; outdoors: number; hikes: number; hikesWithRoute: number; views: number; rules: number; feeds: number; zones: number; events: number };
   /** what is still short, in words; empty when the area can be opened */
   missing: string[];
   /** kinds of date with no place here yet (not a blocker: no town has every kind) */
@@ -61,6 +74,9 @@ export function readiness(id: string): Readiness {
     food: food.filter(clearsBar).length,
     foodUnchecked: food.filter((s) => !s.quality).length,
     outdoors: spots.filter((s) => s.kinds.some((k) => group(k) === "outdoors")).length,
+    hikes: spots.filter((s) => s.kinds.some((k) => k === "hike-short" || k === "hike-big")).length,
+    hikesWithRoute: spots.filter((s) => s.kinds.some((k) => k === "hike-short" || k === "hike-big") && s.trail).length,
+    views: spots.filter((s) => s.kinds.some((k) => k === "sunset-spot" || k === "sunrise-spot")).length,
     rules,
     feeds: load(areaFile(id, AREA_FILES.sources), z.array(SourceSchema), []).filter((s) => s.enabled && s.use === "events").length,
     zones: load(areaFile(id, AREA_FILES.places), z.array(PlaceSchema), []).length,

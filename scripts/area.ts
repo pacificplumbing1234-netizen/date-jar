@@ -11,7 +11,7 @@
  */
 import fs from "node:fs";
 import { AREA_FILES, areaDir, areaFile, areaIds } from "../lib/areas";
-import { OPEN_BAR, readiness } from "../lib/readiness";
+import { AIM, OPEN_BAR, readiness } from "../lib/readiness";
 import { AreaSchema } from "../lib/schema";
 import { USER_AGENT } from "../lib/site";
 
@@ -31,6 +31,11 @@ function check(only: string[]) {
     line("event feeds switched on", c.feeds, OPEN_BAR.feeds);
     line("zones", c.zones, OPEN_BAR.zones);
     line("dated events listed now", c.events);
+    const aim = (label: string, have: number, want: number) => console.log(`  ${have >= want ? "ok  " : "aim  "} ${label}: ${have} (aiming for ${want})`);
+    aim("places to eat or drink", c.food, AIM.food);
+    aim("hikes", c.hikes, AIM.hikes);
+    aim("views", c.views, AIM.views);
+    if (c.hikes > c.hikesWithRoute) console.log(`  note  ${c.hikes - c.hikesWithRoute} hike(s) do not name a route yet`);
     if (c.foodUnchecked > 0) console.log(`  note  ${c.foodUnchecked} food place(s) have not had a rating check yet (npm run ratings)`);
     if (r.emptyKinds.length) console.log(`  note  no place yet for: ${r.emptyKinds.join(", ")}`);
     console.log(r.missing.length === 0 ? `  ${r.status === "open" ? "Open, and full enough." : "Full enough to open: set \"status\": \"open\" in its area.json."}` : `  Not ready to open: ${r.missing.length} line(s) short.`);

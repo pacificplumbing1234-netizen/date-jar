@@ -1,16 +1,18 @@
 "use client";
 
-import { ChevronRight, CloudRain, Heart } from "lucide-react";
+import { ChevronDown, ChevronRight, CloudRain, Heart } from "lucide-react";
 import { useMemo, useRef } from "react";
 import { agendaDay, agendaLine, agendaTime, isFree, repeatWords } from "@/lib/format";
-import { AGENDA_TYPES, agendaCounts, agendaFor, narrowAgenda, type Agenda, type AgendaPick } from "@/lib/picker/agenda";
+import { AGENDA_TYPES, agendaCounts, agendaFor, agendaWithin, narrowAgenda, widerReach, type Agenda, type AgendaPick, type AgendaReach } from "@/lib/picker/agenda";
 import { daysBetween, formatClock, monthDay, weekdayName } from "@/lib/picker/time";
 import type { Scored } from "@/lib/picker/types";
 import { RAIN_LIKELY_PCT, windowWeather, type Forecast } from "@/lib/picker/weather";
-import { ChipGroup } from "./ChipGroup";
 import { groupVars } from "./KindChip";
+import { SubTabs } from "./SubTabs";
 
 export type AgendaSpan = "7" | "30";
+
+const REACH_WORDS: Record<AgendaReach, string> = { "30": "Within 30 min", "60": "Within 1 hour", any: "Anywhere" };
 
 /** "Today", "Tomorrow", then the weekday; the date rides along in a quieter voice. */
 function dayHead(ymd: string, today: string): { main: string; sub: string } {
@@ -61,6 +63,8 @@ export function AgendaView({
   onPick,
   onOpen,
   saved,
+  reach,
+  onReach,
 }: {
   /** every dated thing in the next 30 days (lib/picker/agenda.ts) */
   pool: Scored[];
@@ -74,9 +78,23 @@ export function AgendaView({
   onOpen: (c: Scored) => void;
   /** what the two of us saved for later, by id */
   saved: ReadonlySet<string>;
+  /** how far out the list looks: half an hour's drive unless it is widened */
+  reach: AgendaReach;
+  onReach: (reach: AgendaReach) => void;
 }) {
-  const week = useMemo(() => agendaFor(pool, today, 7), [pool, today]);
-  const month = useMemo(() => agendaFor(pool, today, 30), [pool, today]);
+  const near = useMemo(() => agendaWithin(pool, reach), [pool, reach]);
+  const week = useMemo(() => agendaFor(near, today, 7), [near, today]);
+  const month = useMemo(() => agendaFor(near, today, 30), [near, today]);
+  const days = span === "7" ? 7 : 30;
+  // What each reach would show in the days on screen, so the choice says what widening brings.
+  const reachCount = useMemo(() => {
+    const count = (r: AgendaReach) => agendaFor(agendaWithin(pool, r), today, days).count;
+    return { "30": count("30"), "60": count("60"), any: count("any") };
+  }, [pool, today, days]);
+  const further = useMemo(() => {
+    const last = pool.filter((c) => daysBetween(today, c.date) < days);
+    return widerReach(last, reach);
+  }, [pool, today, days, reach]);
   const whole: Agenda = span === "7" ? week : month;
   // The types on offer are the ones that have something in this stretch; the one picked stays even at zero.
   const counts = useMemo(() => agendaCounts(whole, saved), [whole, saved]);
@@ -97,17 +115,34 @@ export function AgendaView({
 
   return (
     <section className="page" aria-labelledby="agenda-title">
-      <h1 id="agenda-title" className="page-title">
-        What’s on
-      </h1>
+      {/* The top is three different things, each with a control of its own kind, so it never reads as
+          rows of bubbles: how far away is a quiet menu beside the title (set once, seldom changed), how far
+          ahead is a pair of sub-tabs, and only the types to narrow by are bubbles. */}
+      <div className="page-head">
+        <h1 id="agenda-title" className="page-title">
+          What’s on
+        </h1>
+        {/* The phone's own menu, under words of ours: the menu a person already knows, and nothing to build or break. */}
+        <label className="reach-menu">
+          <span aria-hidden="true">{REACH_WORDS[reach]}</span>
+          <ChevronDown aria-hidden="true" />
+          <select aria-label="How far away" value={reach} onChange={(e) => onReach(e.target.value as AgendaReach)}>
+            {(["30", "60", "any"] as const).map((r) => (
+              <option key={r} value={r}>
+                {REACH_WORDS[r]} ({reachCount[r]})
+              </option>
+            ))}
+          </select>
+        </label>
+      </div>
       <div className="page-switch">
-        <ChipGroup<AgendaSpan>
+        <SubTabs<AgendaSpan>
           label="How far ahead"
           value={span}
-          onChange={(v) => v && onSpan(v)}
-          options={[
-            { value: "7", label: "7 days", hint: String(week.count) },
-            { value: "30", label: "30 days", hint: String(month.count) },
+          onChange={onSpan}
+          tabs={[
+            { value: "7", label: "7 days", count: week.count },
+            { value: "30", label: "30 days", count: month.count },
           ]}
         />
       </div>
@@ -124,10 +159,20 @@ export function AgendaView({
         </div>
       )}
 
-      {whole.count === 0 && (
+      {whole.count === 0 && !further && (
         <div className="empty">
           <h2>Nothing listed yet</h2>
           <p>New listings arrive every morning.</p>
+        </div>
+      )}
+      {whole.count === 0 && further && (
+        <div className="empty">
+          <h2>Nothing within {reach === "30" ? "30 minutes" : "an hour"} in these days</h2>
+          <div className="mt-3">
+            <button type="button" className="btn btn-primary btn-small" onClick={() => onReach(further)}>
+              Look further
+            </button>
+          </div>
         </div>
       )}
       {whole.count > 0 && agenda.count === 0 && (

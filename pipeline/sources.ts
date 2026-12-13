@@ -29,8 +29,10 @@ export interface Source {
    * "title" (the default): the Funcheap title, "12/11/26: Name - FREE".
    * "pubdate": the feed dates each item with the day the event is on.
    * "event": the calendar entry itself (every ics source).
+   * "fields": the feed gives each item its event day, time and place in fields of its own, beside
+   *   the usual ones (library calendars on Bibliocommons, city calendars on CivicPlus).
    */
-  dates?: "title" | "pubdate" | "event";
+  dates?: "title" | "pubdate" | "event" | "fields";
   /** A one-place or one-town source: where its events are when the listing does not say. `zone` is an id in the area's places.json. */
   place?: { venue?: string; city?: string; zone?: string };
   /** Calendar categories to keep (any match). Empty or missing keeps everything. */

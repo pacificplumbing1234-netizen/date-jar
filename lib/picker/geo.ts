@@ -52,12 +52,20 @@ export interface Drive {
 
 const BRIDGE_MINUTES = 15;
 
-export function estimateDrive(from: Point, to: Point): Drive {
+/** How fast a straight-line km goes by car: minutes = km x minutesPerKm + plusMinutes. */
+export interface DrivePace {
+  minutesPerKm: number;
+  plusMinutes: number;
+}
+/** City streets, as in Oakland and Berkeley. An area with freeways between its towns states its own (`drive` in area.json). */
+export const CITY_PACE: DrivePace = { minutesPerKm: 1.6, plusMinutes: 5 };
+
+export function estimateDrive(from: Point, to: Point, pace: DrivePace = CITY_PACE): Drive {
   const km = kmBetween(from, to);
   const a = regionOf(from);
   const b = regionOf(to);
   const crossesBay = (a === "eastbay") !== (b === "eastbay");
-  const minutes = Math.round(km * 1.6 + 5 + (crossesBay ? BRIDGE_MINUTES : 0));
+  const minutes = Math.round(km * pace.minutesPerKm + pace.plusMinutes + (crossesBay ? BRIDGE_MINUTES : 0));
   return { km, minutes, crossesBay, from: a, to: b };
 }
 

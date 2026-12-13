@@ -1,0 +1,141 @@
+[
+  {
+    "id": "bankhead-theater",
+    "name": "Bankhead Theater",
+    "aliases": [
+      "bankhead theater",
+      "bankhead theatre",
+      "the bankhead"
+    ],
+    "geocodeQuery": "Bankhead Theater, First Street, Livermore, California",
+    "lat": 37.68338,
+    "lng": -121.76831,
+    "zone": "tv-downtown-livermore"
+  },
+  {
+    "id": "firehouse-arts-center",
+    "name": "Firehouse Arts Center",
+    "aliases": [
+      "firehouse arts center",
+      "firehouse theater"
+    ],
+    "geocodeQuery": "Firehouse Arts Center, Railroad Avenue, Pleasanton, California",
+    "lat": 37.66092,
+    "lng": -121.87364,
+    "zone": "tv-downtown-pleasanton"
+  },
+  {
+    "id": "alameda-county-fairgrounds",
+    "name": "Alameda County Fairgrounds",
+    "aliases": [
+      "alameda county fairgrounds",
+      "alameda county fair"
+    ],
+    "geocodeQuery": "Alameda County Fairgrounds, Pleasanton, California",
+    "lat": 37.66199,
+    "lng": -121.88855,
+    "zone": "tv-pleasanton"
+  },
+  {
+    "id": "dougherty-valley-performing-arts-center",
+    "name": "Dougherty Valley Performing Arts Center",
+    "aliases": [
+      "dougherty valley performing arts center"
+    ],
+    "geocodeQuery": "10550 Albion Road, San Ramon, California",
+    "zone": "tv-san-ramon",
+    "lat": 37.76942,
+    "lng": -121.90372
+  },
+  {
+    "id": "las-positas-college",
+    "name": "Las Positas College",
+    "aliases": [
+      "las positas college",
+      "barbara fracisco mertes center"
+    ],
+    "geocodeQuery": "Las Positas College, Livermore, California",
+    "lat": 37.71275,
+    "lng": -121.79717,
+    "zone": "tv-livermore"
+  },
+  {
+    "id": "blackhawk-museum",
+    "name": "Blackhawk Museum",
+    "aliases": [
+      "blackhawk museum"
+    ],
+    "geocodeQuery": "Blackhawk Museum, Danville, California",
+    "lat": 37.80136,
+    "lng": -121.91717,
+    "zone": "tv-blackhawk"
+  },
+  {
+    "id": "museum-on-main",
+    "name": "Museum on Main",
+    "aliases": [
+      "museum on main"
+    ],
+    "geocodeQuery": "Museum on Main, Main Street, Pleasanton, California",
+    "lat": 37.6618,
+    "lng": -121.87564,
+    "zone": "tv-downtown-pleasanton"
+  },
+  {
+    "id": "pleasanton-library",
+    "name": "Pleasanton Library",
+    "aliases": [
+      "pleasanton library",
+      "pleasanton public library"
+    ],
+    "geocodeQuery": "Pleasanton Public Library, Old Bernal Avenue, Pleasanton, California",
+    "lat": 37.6575,
+    "lng": -121.88065,
+    "zone": "tv-downtown-pleasanton"
+  },
+  {
+    "id": "dublin-library",
+    "name": "Dublin Library",
+    "aliases": [
+      "dublin library"
+    ],
+    "geocodeQuery": "Dublin Library, Civic Plaza, Dublin, California",
+    "lat": 37.70287,
+    "lng": -121.91889,
+    "zone": "tv-dublin"
+  },
+  {
+    "id": "san-ramon-library",
+    "name": "San Ramon Library",
+    "aliases": [
+      "san ramon library"
+    ],
+    "geocodeQuery": "San Ramon Library, Montgomery Street, San Ramon, California",
+    "lat": 37.76437,
+    "lng": -121.95329,
+    "zone": "tv-san-ramon"
+  },
+  {
+    "id": "wente-vineyards",
+    "name": "Wente Vineyards",
+    "aliases": [
+      "wente vineyards",
+      "wente"
+    ],
+    "geocodeQuery": "Wente Vineyards, Arroyo Road, Livermore, California",
+    "lat": 37.63053,
+    "lng": -121.75275,
+    "zone": "tv-livermore-wine-country"
+  },
+  {
+    "id": "village-theatre-danville",
+    "name": "Village Theatre and Art Gallery",
+    "aliases": [
+      "village theatre"
+    ],
+    "geocodeQuery": "Village Theatre, Front Street, Danville, California",
+    "lat": 37.82116,
+    "lng": -121.99707,
+    "zone": "tv-downtown-danville"
+  }
+]

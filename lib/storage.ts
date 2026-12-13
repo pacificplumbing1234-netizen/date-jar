@@ -144,6 +144,16 @@ export function saveRitual(ritual: Ritual | null): void {
   write(KEYS.ritual, ritual);
 }
 
+/** How far out What's on looks on this phone ("30", "60" or "any"). Anything else reads as not chosen. */
+export function loadReach(): string | null {
+  const r = read("datejar:reach");
+  return typeof r === "string" ? r : null;
+}
+
+export function saveReach(reach: string): void {
+  write("datejar:reach", reach);
+}
+
 /** True the first time it is asked about a thing on this phone, false ever after. For a hint that should be said once. */
 export function firstTime(what: string): boolean {
   const key = `datejar:once:${what}`;

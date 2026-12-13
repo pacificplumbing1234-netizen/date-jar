@@ -533,3 +533,50 @@ test("an event at a venue the catalog already has is placed at that venue", asyn
   const shared = await enrichEvents([classOne, classTwo], {}, new Date("2026-12-11T20:00:00Z"), () => {}, { places, known, read: never, gapMs: 0 });
   assert.deepEqual([shared.events[1].lat, shared.events[1].address, shared.counts.matched], [37.9235, "1552 Garden Road, Walnut Creek", 1]);
 });
+
+// Two made-up feeds in the shapes library and city calendars use: each item carries its event's
+// own day, hours and place in fields beside the usual ones.
+const LIBRARY_FEED = `<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:bc="http://bibliocommons.com/rss/1.0/modules/event/"><channel><title>Events</title>
+<item><title><![CDATA[An evening with a made-up author]]></title><description><![CDATA[<p>A reading and a talk.</p>]]></description>
+<link>https://example.org/events/aaa111</link>
+<bc:start_date>2026-12-18T02:30:00Z</bc:start_date><bc:start_date_local>2026-12-17T18:30</bc:start_date_local>
+<bc:end_date_local>2026-12-17T20:00</bc:end_date_local><bc:is_cancelled>false</bc:is_cancelled><bc:is_virtual>false</bc:is_virtual>
+<bc:location><bc:id>MKP</bc:id><bc:name>Makeup</bc:name><bc:number>200</bc:number><bc:street>Civic Plaza</bc:street><bc:city>Dublin</bc:city><bc:state>CA</bc:state><bc:location_details>Community Room</bc:location_details></bc:location></item>
+<item><title><![CDATA[A cancelled craft night]]></title><description><![CDATA[<p>Off.</p>]]></description><link>https://example.org/events/bbb222</link>
+<bc:start_date_local>2026-12-15T18:00</bc:start_date_local><bc:end_date_local>2026-12-15T19:00</bc:end_date_local><bc:is_cancelled>true</bc:is_cancelled><bc:is_virtual>false</bc:is_virtual></item>
+<item><title><![CDATA[A talk held online]]></title><description><![CDATA[<p>On a screen.</p>]]></description><link>https://example.org/events/ccc333</link>
+<bc:start_date_local>2026-12-14T18:00</bc:start_date_local><bc:end_date_local>2026-12-14T19:00</bc:end_date_local><bc:is_cancelled>false</bc:is_cancelled><bc:is_virtual>true</bc:is_virtual></item>
+<item><title><![CDATA[Film night]]></title><description><![CDATA[<p>A classic.</p>]]></description><link>https://example.org/events/ddd444</link>
+<bc:start_date_local>2026-12-14T19:00</bc:start_date_local><bc:end_date_local>2026-12-14T21:15</bc:end_date_local><bc:is_cancelled>false</bc:is_cancelled><bc:is_virtual>false</bc:is_virtual>
+<bc:location><bc:name>Makeup</bc:name><bc:number>200</bc:number><bc:street>Civic Plaza</bc:street><bc:city>Dublin</bc:city><bc:state>CA</bc:state></bc:location></item>
+</channel></rss>`;
+
+const CITY_FEED = `<?xml version="1.0"?>
+<rss version="2.0" xmlns:calendarEvent="https://example.org/m/calendar"><channel><title>Calendar</title><link>https://example.org/m/calendar</link>
+<item><title>Dive-in movie night</title><link>https://example.org/m/calendar/event/detail/8058</link><pubDate>Tue, 01 Dec 2026 09:10:42 -0800</pubDate>
+<description>&lt;strong&gt;Event date:&lt;/strong&gt; December 18, 2026 &lt;br&gt;&lt;strong&gt;Event Time: &lt;/strong&gt;06:30 PM - 09:30 PM&lt;br&gt;&lt;strong&gt;Location:&lt;/strong&gt; &lt;br&gt;4201 Central Parkway &lt;br&gt;Dublin, CA 94568</description>
+<calendarEvent:EventDates> December 18, 2026 </calendarEvent:EventDates><calendarEvent:EventTimes>06:30 PM - 09:30 PM</calendarEvent:EventTimes><calendarEvent:Location>4201 Central Parkway Dublin, CA 94568</calendarEvent:Location></item>
+<item><title>A meeting with no end time</title><link>https://example.org/m/calendar/event/detail/7887</link><pubDate>Thu, 10 Dec 2026 15:28:59 -0800</pubDate>
+<description>&lt;strong&gt;Event date:&lt;/strong&gt; December 15, 2026 &lt;br&gt;&lt;strong&gt;Event Time: &lt;/strong&gt;07:00 PM - 11:59 PM&lt;br&gt;&lt;strong&gt;Location:&lt;/strong&gt; &lt;br&gt;100 Civic Plaza&lt;br&gt;Dublin, CA 94568</description>
+<calendarEvent:EventDates> December 15, 2026 </calendarEvent:EventDates><calendarEvent:EventTimes>07:00 PM - 11:59 PM</calendarEvent:EventTimes></item>
+<item><title>A post with no event fields</title><link>https://example.org/news/1</link><pubDate>Thu, 10 Dec 2026 15:28:59 -0800</pubDate><description>News.</description></item>
+</channel></rss>`;
+
+test("a feed with event fields of its own gives the day, the hours and the place", async () => {
+  const fields: Source = { ...calendarSource, id: "test-fields", format: "rss", dates: "fields" };
+  const library = await parseFeed(LIBRARY_FEED, fields);
+  // Cancelled and online-only items are left out, and the soonest comes first.
+  assert.deepEqual(library.map((i) => i.title), ["Film night", "An evening with a made-up author"]);
+  assert.deepEqual(library[1].event, { date: "2026-12-17", startMin: 18 * 60 + 30, endMin: 20 * 60, location: "Makeup Library, 200 Civic Plaza, Dublin, CA" });
+  assert.equal(addressCity(library[1].event!.location!), "Dublin");
+
+  const city = await parseFeed(CITY_FEED, fields);
+  assert.deepEqual(city.map((i) => i.title), ["A meeting with no end time", "Dive-in movie night"]);
+  assert.deepEqual(city[1].event, { date: "2026-12-18", startMin: 18 * 60 + 30, endMin: 21 * 60 + 30, location: "4201 Central Parkway, Dublin, CA" });
+  // "11:59 PM" is how these calendars write "no end given".
+  assert.equal(city[0].event!.endMin, null);
+  assert.equal(addressCity(city[1].event!.location!), "Dublin");
+  // The same feed read the ordinary way carries no event at all.
+  assert.ok((await parseFeed(CITY_FEED, { ...fields, dates: "title" })).every((i) => !i.event));
+});

@@ -1,0 +1,102 @@
+[
+  {
+    "id": "firehouse-arts",
+    "name": "Firehouse Arts Center",
+    "url": "https://firehousearts.org/calendar-events/?ical=1",
+    "homepage": "https://firehousearts.org/calendar-events/",
+    "use": "events",
+    "originality": 3,
+    "enabled": true,
+    "format": "ics",
+    "dates": "event",
+    "place": {
+      "venue": "Firehouse Arts Center",
+      "city": "Pleasanton",
+      "zone": "tv-downtown-pleasanton"
+    },
+    "notes": "Pleasanton's theater and gallery: concerts, plays, comedy. Entries carry a start time and a link to the show's own page."
+  },
+  {
+    "id": "dublin-library",
+    "name": "Dublin Library",
+    "url": "https://gateway.bibliocommons.com/v2/libraries/aclibrary/rss/events?locations=DUB",
+    "homepage": "https://aclibrary.bibliocommons.com/v2/events",
+    "use": "events",
+    "originality": 3,
+    "enabled": true,
+    "format": "rss",
+    "dates": "fields",
+    "place": {
+      "venue": "Dublin Library",
+      "city": "Dublin",
+      "zone": "tv-dublin"
+    },
+    "notes": "The library's own events calendar. Each item carries its day, hours and branch. Many are for children; triage drops those."
+  },
+  {
+    "id": "pleasanton-library-events",
+    "name": "Pleasanton Library",
+    "url": "https://gateway.bibliocommons.com/v2/libraries/pleasantonlibrary/rss/events",
+    "homepage": "https://pleasantonlibrary.bibliocommons.com/v2/events",
+    "use": "events",
+    "originality": 3,
+    "enabled": true,
+    "format": "rss",
+    "dates": "fields",
+    "place": {
+      "venue": "Pleasanton Library",
+      "city": "Pleasanton",
+      "zone": "tv-downtown-pleasanton"
+    },
+    "notes": "The library's own events calendar. Each item carries its day, hours and branch. Many are for children; triage drops those."
+  },
+  {
+    "id": "san-ramon-library-events",
+    "name": "San Ramon Library",
+    "url": "https://gateway.bibliocommons.com/v2/libraries/ccclib/rss/events?locations=25",
+    "homepage": "https://ccclib.bibliocommons.com/v2/events",
+    "use": "events",
+    "originality": 3,
+    "enabled": true,
+    "format": "rss",
+    "dates": "fields",
+    "place": {
+      "venue": "San Ramon Library",
+      "city": "San Ramon",
+      "zone": "tv-san-ramon"
+    },
+    "notes": "The library's own events calendar. Each item carries its day, hours and branch. Many are for children; triage drops those."
+  },
+  {
+    "id": "dublin-city",
+    "name": "City of Dublin",
+    "url": "https://dublin.ca.gov/RSSFeed.aspx?ModID=58&CID=All-calendar.xml",
+    "homepage": "https://dublin.ca.gov/calendar.aspx",
+    "use": "events",
+    "originality": 3,
+    "enabled": true,
+    "format": "rss",
+    "dates": "fields",
+    "place": {
+      "city": "Dublin",
+      "zone": "tv-dublin"
+    },
+    "notes": "The city's own calendar. Mostly meetings, which triage drops, with a few recreation nights worth having."
+  },
+  {
+    "id": "danville-town",
+    "name": "Town of Danville",
+    "url": "https://www.danville.ca.gov/RSSFeed.aspx?ModID=58&CID=All-calendar.xml",
+    "homepage": "https://www.danville.ca.gov/calendar.aspx",
+    "use": "events",
+    "originality": 3,
+    "enabled": true,
+    "format": "rss",
+    "dates": "fields",
+    "place": {
+      "city": "Danville",
+      "zone": "tv-danville"
+    },
+    "notes": "The town's own calendar. Mostly meetings, which triage drops, with town events among them."
+  }
+]

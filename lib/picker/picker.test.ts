@@ -27,14 +27,15 @@ import {
   repeatWords,
   stackedCostText,
   stackedTitle,
+  trailLine,
   unconfirmedText,
   whenText,
   whereText,
 } from "../format";
 import { defaultSettings } from "../storage";
-import { AGENDA_DAYS, AGENDA_TYPES, agendaCounts, agendaFor, agendaPool, agendaTypeOf, narrowAgenda } from "./agenda";
+import { AGENDA_DAYS, AGENDA_TYPES, agendaCounts, agendaFor, agendaPool, agendaTypeOf, agendaWithin, narrowAgenda, USUAL_REACH, widerReach } from "./agenda";
 import { annualRunsOn, buildCandidates, placeLabel, recurringOccursOn, windowsFor } from "./candidates";
-import { estimateDrive, PLACEHOLDER_START, regionOf } from "./geo";
+import { CITY_PACE, estimateDrive, PLACEHOLDER_START, regionOf } from "./geo";
 import { clockMin, openSpans } from "./hours";
 import { buildIcs, calendarStart } from "./links";
 import { addSlots, pairingsFor, sameVenue } from "./pair";
@@ -974,4 +975,58 @@ test("saved for later knows the next day each can be done, and drops what is ove
   assert.equal(narrowed.count, 1);
   assert.ok([...narrowed.days.flatMap((d) => d.items), ...narrowed.repeats.map((r) => r.next)].every((c) => c.refId === event.refId));
   assert.equal(agendaCounts(month).saved, 0);
+});
+
+test("What's on keeps to a reach: half an hour's drive unless it is widened", () => {
+  const pool = agendaPool(catalog, env());
+  const near = agendaWithin(pool, "30");
+  const hour = agendaWithin(pool, "60");
+  const all = agendaWithin(pool, "any");
+  assert.equal(USUAL_REACH, "30");
+  assert.equal(all.length, pool.length);
+  assert.ok(near.length > 0 && near.length < all.length, "from downtown Oakland some things are near and some are not");
+  // Each reach holds everything the tighter one does.
+  const ids = (list: typeof pool) => new Set(list.map((c) => c.id));
+  for (const c of near) assert.ok(ids(hour).has(c.id));
+  for (const c of hour) assert.ok(ids(all).has(c.id));
+  // Estimates are rough, so two minutes over still counts, and nothing further does.
+  assert.ok(near.every((c) => c.driveMin !== null && c.driveMin <= 32));
+  assert.ok(hour.every((c) => c.driveMin !== null && c.driveMin <= 62));
+  // A thing whose place is not known cannot be promised to be near.
+  const nowhere = { ...pool[0], id: "made-up", refId: "made-up", driveMin: null };
+  assert.equal(agendaWithin([nowhere], "30").length, 0);
+  assert.equal(agendaWithin([nowhere], "any").length, 1);
+  // "Look further" is only offered when a wider reach would show something more.
+  assert.equal(widerReach(near, "30"), null);
+  assert.equal(widerReach(pool, "30"), hour.length > near.length ? "60" : "any");
+  assert.equal(widerReach(pool, "any"), null);
+});
+
+test("an area may state its own pace for drive estimates", () => {
+  const livermore = { lat: 37.682, lng: -121.768 };
+  const pleasanton = { lat: 37.6591, lng: -121.8766 };
+  const city = estimateDrive(livermore, pleasanton);
+  const valley = estimateDrive(livermore, pleasanton, { minutesPerKm: 0.85, plusMinutes: 7 });
+  assert.equal(city.minutes, Math.round(city.km * CITY_PACE.minutesPerKm + CITY_PACE.plusMinutes));
+  assert.ok(valley.minutes < city.minutes && valley.minutes >= 12 && valley.minutes <= 20, `a freeway valley is quicker per km (${valley.minutes} min)`);
+  // The pace reaches the cards through the picker's env.
+  const fast = buildCandidates(catalog, windowsFor(filters(), env()), env({ pace: { minutesPerKm: 0.8, plusMinutes: 5 } }));
+  const slow = buildCandidates(catalog, windowsFor(filters(), env()), env());
+  const sum = (list: typeof fast) => list.reduce((n, c) => n + (c.driveMin ?? 0), 0);
+  assert.ok(sum(fast) < sum(slow));
+});
+
+test("a hike says its route in one line, with only what the park states", () => {
+  assert.equal(trailLine({ route: "Ridge Loop", miles: 4.5, climbFt: 1200, shape: "loop" }), "Ridge Loop · 4.5 mile loop · 1,200 ft climb");
+  assert.equal(trailLine({ route: "Creek Trail to the falls", miles: 3, shape: "out-and-back" }), "Creek Trail to the falls · 3 miles out and back");
+  assert.equal(trailLine({ route: "Summit Trail", miles: 6 }), "Summit Trail · 6 miles");
+  assert.equal(trailLine({ route: "Lake Loop", shape: "loop" }), "Lake Loop · loop");
+  assert.equal(trailLine({ route: "Old Ranch Road" }), "Old Ranch Road");
+  assert.equal(trailLine(null), null);
+});
+
+test("a good dinner has a kind of its own, and it can be the meal of another date", () => {
+  const dinner = catalog.kinds.find((k) => k.id === "dinner-out");
+  assert.ok(dinner && dinner.group === "food" && dinner.source === "spots");
+  assert.equal(agendaTypeOf(dinner), "food");
 });

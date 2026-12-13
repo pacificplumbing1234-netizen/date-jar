@@ -164,6 +164,22 @@ export const SpotSchema = z.object({
     .string()
     .regex(/^\d{4}-\d{2}(-\d{2})?$/)
     .nullish(),
+  /**
+   * A hike's route, from the park's own page or trail map: which trail, how far, how much climbing.
+   * Any part the official source does not state is left out, never estimated.
+   */
+  trail: z
+    .object({
+      /** the route by the names on the park's map: "Brushy Peak Loop", "Canyon View Trail to Little Yosemite" */
+      route: text,
+      /** the whole outing, there and back */
+      miles: z.number().positive().nullish(),
+      climbFt: z.number().int().positive().nullish(),
+      shape: z.enum(["loop", "out-and-back", "one-way"]).nullish(),
+    })
+    .nullish(),
+  /** What is seen from a viewpoint or a summit, in our words, 12 words at most ("Mount Diablo and the whole valley floor"). */
+  view: text.nullish(),
   /** The place's id at Google Maps, which may be kept; found once by `npm run ratings`. */
   googlePlaceId: z.string().min(8).nullish(),
   /** A food place's last rating check. Missing means it has not been looked at yet. */
@@ -373,6 +389,12 @@ export const AreaSchema = z.object({
   rules: z.enum(AREA_RULES).nullish(),
   /** The local rail, named on a card when a place is easy by it ("BART"). */
   transit: text.nullish(),
+  /**
+   * How fast a straight-line km goes by car here, for the "about 20 min drive" on a card:
+   * minutes = km x minutesPerKm + plusMinutes. Left out, it is a city's pace (1.6 and 5). A valley
+   * joined by freeways is quicker per km. Fit it to a handful of drives a local would know.
+   */
+  drive: z.object({ minutesPerKm: z.number().min(0.5).max(3), plusMinutes: z.number().min(0).max(15) }).optional(),
   foodBar: FoodBarSchema.partial().optional(),
 });
 
@@ -387,7 +409,7 @@ export const SourceSchema = z.object({
   enabled: z.boolean(),
   notes: z.string().optional(),
   format: z.enum(["rss", "ics"]).optional(),
-  dates: z.enum(["title", "pubdate", "event"]).optional(),
+  dates: z.enum(["title", "pubdate", "event", "fields"]).optional(),
   place: z.object({ venue: z.string().optional(), city: z.string().optional(), zone: z.string().optional() }).optional(),
   keep: z.array(z.string()).optional(),
   drop: z.array(z.string()).optional(),

@@ -1,0 +1,164 @@
+[
+  {
+    "id": "tv-livermore",
+    "name": "Livermore",
+    "aliases": [
+      "livermore"
+    ],
+    "wide": true,
+    "geocodeQuery": "Livermore, California",
+    "lat": 37.68206,
+    "lng": -121.76805
+  },
+  {
+    "id": "tv-downtown-livermore",
+    "name": "Downtown Livermore",
+    "aliases": [
+      "downtown livermore"
+    ],
+    "geocodeQuery": "Livermorium Plaza, Livermore, California",
+    "lat": 37.68205,
+    "lng": -121.768
+  },
+  {
+    "id": "tv-livermore-wine-country",
+    "name": "Livermore wine country",
+    "aliases": [
+      "livermore wine country",
+      "livermore valley wine country",
+      "south livermore",
+      "tesla road",
+      "tesla rd"
+    ],
+    "geocodeQuery": "Tesla Road, Alameda County, California",
+    "lat": 37.6651,
+    "lng": -121.72593
+  },
+  {
+    "id": "tv-del-valle",
+    "name": "Del Valle",
+    "aliases": [
+      "del valle",
+      "lake del valle"
+    ],
+    "geocodeQuery": "Del Valle Regional Park, Alameda County, California",
+    "lat": 37.59648,
+    "lng": -121.7062
+  },
+  {
+    "id": "tv-pleasanton",
+    "name": "Pleasanton",
+    "aliases": [
+      "pleasanton"
+    ],
+    "wide": true,
+    "geocodeQuery": "Pleasanton, California",
+    "lat": 37.66243,
+    "lng": -121.87468
+  },
+  {
+    "id": "tv-downtown-pleasanton",
+    "name": "Downtown Pleasanton",
+    "aliases": [
+      "downtown pleasanton"
+    ],
+    "geocodeQuery": "Main Street, Pleasanton, California",
+    "lat": 37.65912,
+    "lng": -121.87663
+  },
+  {
+    "id": "tv-dublin",
+    "name": "Dublin",
+    "aliases": [
+      "dublin"
+    ],
+    "wide": true,
+    "geocodeQuery": "Dublin, California",
+    "lat": 37.70215,
+    "lng": -121.93579
+  },
+  {
+    "id": "tv-san-ramon",
+    "name": "San Ramon",
+    "aliases": [
+      "san ramon"
+    ],
+    "wide": true,
+    "geocodeQuery": "San Ramon, California",
+    "lat": 37.7648,
+    "lng": -121.95444
+  },
+  {
+    "id": "tv-bishop-ranch",
+    "name": "Bishop Ranch, San Ramon",
+    "aliases": [
+      "bishop ranch",
+      "city center bishop ranch"
+    ],
+    "geocodeQuery": "City Center Bishop Ranch, San Ramon, California",
+    "lat": 37.76306,
+    "lng": -121.95923
+  },
+  {
+    "id": "tv-danville",
+    "name": "Danville",
+    "aliases": [
+      "danville"
+    ],
+    "wide": true,
+    "geocodeQuery": "Danville, California",
+    "lat": 37.82259,
+    "lng": -122.00083
+  },
+  {
+    "id": "tv-downtown-danville",
+    "name": "Downtown Danville",
+    "aliases": [
+      "downtown danville"
+    ],
+    "geocodeQuery": "Hartz Avenue, Danville, California",
+    "lat": 37.82376,
+    "lng": -122.00206
+  },
+  {
+    "id": "tv-alamo",
+    "name": "Alamo",
+    "aliases": [
+      "alamo"
+    ],
+    "geocodeQuery": "Alamo, California",
+    "lat": 37.85514,
+    "lng": -122.00669
+  },
+  {
+    "id": "tv-blackhawk",
+    "name": "Blackhawk",
+    "aliases": [
+      "blackhawk"
+    ],
+    "geocodeQuery": "Blackhawk Plaza, Danville, California",
+    "lat": 37.79937,
+    "lng": -121.91707
+  },
+  {
+    "id": "tv-sunol",
+    "name": "Sunol",
+    "aliases": [
+      "sunol"
+    ],
+    "geocodeQuery": "Sunol, California",
+    "lat": 37.58315,
+    "lng": -121.89341
+  },
+  {
+    "id": "tv-tracy",
+    "name": "Tracy",
+    "aliases": [
+      "tracy"
+    ],
+    "wide": true,
+    "geocodeQuery": "Tracy, California",
+    "lat": 37.73855,
+    "lng": -121.42014
+  }
+]

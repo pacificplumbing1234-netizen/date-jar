@@ -13,6 +13,7 @@ import type {
   Spot,
   TimeOfDay,
 } from "../schema";
+import { trailLine } from "../format";
 import { estimateDrive, regionOf, type Drive, type Point } from "./geo";
 import { openSpans, type OpenSpan } from "./hours";
 import {
@@ -432,7 +433,7 @@ export function buildCandidates(catalog: Catalog, windows: DayWindow[], env: Env
       const spans = openSpans(spot.hours, w.ymd, weekday, sun);
       if (spans && spans.length === 0) continue;
       if (!allowed(spot)) continue;
-      const drive = estimateDrive(start, spot);
+      const drive = estimateDrive(start, spot, env.pace);
       for (const kindId of spot.kinds) {
         const kind = usable(spot.id, kindId);
         if (!kind) continue;
@@ -471,7 +472,8 @@ export function buildCandidates(catalog: Catalog, windows: DayWindow[], env: Env
           open: fit.open ? { from: fit.open[0], to: fit.open[1] } : null,
           hoursNote: fit.open ? (spot.hours?.note ?? null) : null,
           cuisineFamily: spot.cuisineFamily ?? null,
-          cuisine: spot.cuisine ?? null,
+          // The line under the name: what the food is, or for a hike its route and length, or what a lookout looks at.
+          cuisine: spot.cuisine ?? trailLine(spot.trail) ?? spot.view ?? null,
           summary: spot.cuisine ? `${spot.cuisine}.` : null,
           tips: spot.tips ?? null,
           // A venue is only as good as what is on that night.
@@ -545,7 +547,7 @@ export function buildCandidates(catalog: Catalog, windows: DayWindow[], env: Env
       if (!recurringOccursOn(rule, w.ymd) || !allowed(rule)) continue;
       const kind = usable(rule.id, rule.kind);
       if (!kind) continue;
-      const drive = estimateDrive(start, rule);
+      const drive = estimateDrive(start, rule, env.pace);
       const fit = fitDated(kind, rule, parseClock(rule.startTime), parseClock(rule.endTime), w, sun, earliestAt(drive));
       if (!fit) continue;
       const startMin = parseClock(rule.startTime);
@@ -605,7 +607,7 @@ export function buildCandidates(catalog: Catalog, windows: DayWindow[], env: Env
       if (!annualRunsOn(rule, w.ymd) || !allowed(rule)) continue;
       const kind = usable(rule.id, rule.kind);
       if (!kind) continue;
-      const drive = estimateDrive(start, rule);
+      const drive = estimateDrive(start, rule, env.pace);
       const fit = fitDated(kind, rule, parseClock(rule.dailyStart), parseClock(rule.dailyEnd), w, sun, earliestAt(drive));
       if (!fit) continue;
       const lastDay = rule.nextDates!.end ?? rule.nextDates!.start;
@@ -681,7 +683,7 @@ export function buildCandidates(catalog: Catalog, windows: DayWindow[], env: Env
         const exact = typeof ev.lat === "number" && typeof ev.lng === "number" ? { lat: ev.lat, lng: ev.lng } : null;
         const spot = exact ?? zone ?? null;
         if (spot && !allowed(spot)) continue;
-        const drive = spot ? estimateDrive(start, spot) : null;
+        const drive = spot ? estimateDrive(start, spot, env.pace) : null;
         const minutes = ev.minutes ?? kind.typicalMinutes;
         // A listing with only a date arrives as midnight: treat the time as unknown.
         const startMin = s.minutes === 0 && !occ.end ? null : s.minutes;

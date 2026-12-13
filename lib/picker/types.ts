@@ -218,6 +218,10 @@ export interface Env {
   saved?: string[];
   settings: Settings;
   rng: () => number;
+  /** the area's own pace for drive estimates (lib/picker/geo.ts). Left out, a city's. */
+  pace?: import("./geo").DrivePace;
+  /** how far out a dated thing may be and still be listed in What's on, in minutes of driving. Left out, any distance. */
+  reachMin?: number | null;
 }
 
 export interface PickResult {

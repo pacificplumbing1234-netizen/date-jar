@@ -13,6 +13,24 @@ import type { Candidate, DateEntry, Scored } from "./picker/types";
 
 const usd = (n: number) => `$${Math.round(n)}`;
 
+/** A hike in one line, from what its park states: "Brushy Peak Loop · 4.5 mile loop · 700 ft climb". */
+export function trailLine(trail: { route: string; miles?: number | null; climbFt?: number | null; shape?: "loop" | "out-and-back" | "one-way" | null } | null | undefined): string | null {
+  if (!trail) return null;
+  const far =
+    trail.miles == null
+      ? trail.shape === "loop"
+        ? "loop"
+        : null
+      : trail.shape === "loop"
+        ? `${trail.miles} mile loop`
+        : trail.shape === "out-and-back"
+          ? `${trail.miles} miles out and back`
+          : trail.shape === "one-way"
+            ? `${trail.miles} miles one way`
+            : `${trail.miles} miles`;
+  return [trail.route, far, trail.climbFt ? `${trail.climbFt.toLocaleString("en-US")} ft climb` : null].filter(Boolean).join(" · ");
+}
+
 export function rangeText(range: [number, number]): string {
   const lo = Math.round(range[0]);
   const hi = Math.round(range[1]);

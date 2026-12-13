@@ -295,6 +295,27 @@
     "blurb": "Try a place that just opened."
   },
   {
+    "id": "dinner-out",
+    "name": "Dinner out",
+    "group": "food",
+    "vibes": [
+      "romantic",
+      "cozy"
+    ],
+    "setting": "inside",
+    "timesOfDay": [
+      "midday",
+      "evening"
+    ],
+    "typicalMinutes": 90,
+    "typicalCostForTwo": [
+      50,
+      130
+    ],
+    "source": "spots",
+    "blurb": "A proper dinner somewhere worth dressing up a little for."
+  },
+  {
     "id": "brunch",
     "name": "Brunch",
     "group": "food",
@@ -422,7 +443,7 @@
   },
   {
     "id": "wine-cider-tasting",
-    "name": "Wine or cider tasting",
+    "name": "Tasting room",
     "group": "food",
     "vibes": [
       "romantic",
@@ -439,7 +460,7 @@
       70
     ],
     "source": "spots",
-    "blurb": "Share a tasting flight at an urban winery or cider house."
+    "blurb": "Share a tasting flight at a winery, cidery, brewery or distillery."
   },
   {
     "id": "free-museum-day",
@@ -925,6 +946,9 @@
     ],
     "source": "template",
     "blurb": "Ride BART to a stop neither of you has explored, get off, and wander.",
+    "areas": [
+      "eastbay"
+    ],
     "ideas": [
       "Rockridge",
       "North Berkeley",
@@ -942,9 +966,6 @@
       "Lafayette",
       "Walnut Creek",
       "Castro Valley"
-    ],
-    "areas": [
-      "eastbay"
     ]
   },
   {

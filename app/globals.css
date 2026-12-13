@@ -2389,8 +2389,124 @@ button:disabled {
   color: var(--color-paper-dim);
 }
 
+/* A page's title with one quiet control beside it, set on the title's own line. */
+.page-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
 .page-switch {
-  margin-top: 1.125rem;
+  margin-top: 0.625rem;
+}
+
+/* A page's own views: words on a hairline, a rule under the one showing. Bubbles are for choices
+   and filters, so a page does not open with rows of them. */
+.subtabs {
+  display: flex;
+  gap: 1.5rem;
+  border-bottom: 1px solid var(--color-line);
+}
+
+.subtab {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  min-height: 2.75rem;
+  font-size: var(--text-body);
+  font-weight: var(--weight-medium); /* the same showing or not, so the row never shifts */
+  color: var(--color-paper-faint);
+  transition:
+    color 160ms ease,
+    opacity 140ms ease;
+}
+
+.subtab::after {
+  content: "";
+  position: absolute;
+  inset-inline: 0;
+  bottom: -1px; /* on the hairline, not above it */
+  height: 2px;
+  border-radius: 999px;
+  background: var(--color-paper);
+  opacity: 0;
+  transform: scaleX(0.6);
+  transition:
+    opacity 160ms ease,
+    transform 200ms var(--ease-out);
+}
+
+.subtab[aria-selected="true"] {
+  color: var(--color-paper);
+}
+
+.subtab[aria-selected="true"]::after {
+  opacity: 1;
+  transform: none;
+}
+
+.subtab:active {
+  opacity: 0.7;
+}
+
+.subtab small {
+  font-size: var(--text-caption);
+  font-weight: var(--weight-body);
+  font-variant-numeric: tabular-nums;
+  opacity: 0.7;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .subtab::after {
+    transform: none;
+    transition: opacity 160ms ease;
+  }
+}
+
+/* How far away What's on looks: words and a chevron, with the phone's own menu laid over them. It
+   is set once and seldom changed, so it is the quietest thing at the top of the page. */
+.reach-menu {
+  position: relative;
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  min-height: 2.75rem;
+  font-size: var(--text-small);
+  font-weight: var(--weight-medium);
+  color: var(--color-paper-dim);
+  white-space: nowrap;
+  transition: opacity 140ms ease;
+}
+
+.reach-menu svg {
+  width: var(--icon-sm);
+  height: var(--icon-sm);
+  stroke-width: var(--icon-sm-w);
+  color: var(--color-paper-faint);
+}
+
+.reach-menu select {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  appearance: none;
+  font-size: var(--text-plus); /* 16, so an iPhone does not zoom in when it opens */
+  cursor: pointer;
+}
+
+.reach-menu:active {
+  opacity: 0.7;
+}
+
+.reach-menu:has(select:focus-visible) {
+  outline: 2px solid var(--color-paper);
+  outline-offset: 2px;
+  border-radius: var(--radius-field);
 }
 
 .page-foot {

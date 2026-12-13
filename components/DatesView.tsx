@@ -10,6 +10,7 @@ import { dayLabel, formatClock, monthDay, weekdayName } from "@/lib/picker/time"
 import type { DateEntry, Rating, Scored } from "@/lib/picker/types";
 import { RATING_LABELS } from "@/lib/storage";
 import { ChipGroup } from "./ChipGroup";
+import { SubTabs } from "./SubTabs";
 import { JarMark } from "./JarMark";
 import { NoteForm } from "./NoteForm";
 import { PhotoViewer, type ViewerItem } from "./PhotoViewer";
@@ -147,13 +148,13 @@ export function DatesView({
       {partner && <p className="page-sub">Shared with {who}.</p>}
       {photoCount > 0 && (
         <div className="page-switch">
-          <ChipGroup<"dates" | "photos">
+          <SubTabs<"dates" | "photos">
             label="Show"
             value={showing}
-            onChange={(v) => v && setView(v)}
-            options={[
+            onChange={setView}
+            tabs={[
               { value: "dates", label: "Dates" },
-              { value: "photos", label: "Photos", hint: String(photoCount) },
+              { value: "photos", label: "Photos", count: photoCount },
             ]}
           />
         </div>

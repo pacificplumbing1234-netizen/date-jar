@@ -11,7 +11,7 @@ import { APP_MARK, chooseArea, chosenArea, inBox } from "@/lib/area";
 import { APP_NAME } from "@/lib/site";
 import { CUISINE_FAMILIES, type Catalog, type CuisineFamily } from "@/lib/schema";
 import { currentPosition } from "@/lib/geocode-home";
-import { agendaPool, type AgendaPick } from "@/lib/picker/agenda";
+import { AGENDA_REACHES, agendaPool, USUAL_REACH, type AgendaPick, type AgendaReach } from "@/lib/picker/agenda";
 import { windowsFor } from "@/lib/picker/candidates";
 import { roundForWeather, type Point } from "@/lib/picker/geo";
 import { mapsRouteUrl, mapsUrl } from "@/lib/picker/links";
@@ -22,7 +22,7 @@ import { savedEnding, savedIsOver, savedViews } from "@/lib/picker/saved";
 import { dayLabel, formatClock, isoToPacific, monthDay, pacific, weekdayName } from "@/lib/picker/time";
 import type { DateEntry, Env, Filters, PickResult, Rating, Scored, Settings, StackChoice } from "@/lib/picker/types";
 import { fetchForecast, sunFor, windowWeather, type Forecast } from "@/lib/picker/weather";
-import { firstTime, loadDates, loadNevers, loadRitual, loadSaved, loadSettings, RATING_LABELS, saveDates, saveNevers, saveRitual, saveSaved, saveSettings } from "@/lib/storage";
+import { firstTime, loadDates, loadNevers, loadReach, loadRitual, loadSaved, loadSettings, saveReach, RATING_LABELS, saveDates, saveNevers, saveRitual, saveSaved, saveSettings } from "@/lib/storage";
 import { ActionBar } from "./ActionBar";
 import { StopSheet, type Adding } from "./SecondStop";
 import { AgendaView, type AgendaSpan } from "./AgendaView";
@@ -143,6 +143,15 @@ export function Picker({ catalog, linking }: { catalog: Catalog; linking: boolea
   const [tab, setTab] = useState<Tab>("jar");
   const [span, setSpan] = useState<AgendaSpan>("7");
   const [agendaPick, setAgendaPick] = useState<AgendaPick>("all");
+  // How far out What's on looks. It opens at half an hour's drive and remembers a wider choice on this phone.
+  const [reach, setReachState] = useState<AgendaReach>(() => {
+    const kept = loadReach();
+    return (AGENDA_REACHES as readonly string[]).includes(kept ?? "") ? (kept as AgendaReach) : USUAL_REACH;
+  });
+  const setReach = useCallback((next: AgendaReach) => {
+    setReachState(next);
+    saveReach(next);
+  }, []);
   const shell = useRef<HTMLElement | null>(null);
   const [sheet, setSheet] = useState<"filters" | "settings" | null>(null);
   const [detail, setDetail] = useState<Scored | null>(null);
@@ -236,8 +245,8 @@ export function Picker({ catalog, linking }: { catalog: Catalog; linking: boolea
   const wxState = weather?.key !== wxKey ? "loading" : weather.failed ? "error" : "ready";
 
   const makeEnv = useCallback(
-    (at: Date, from: Point): Env => ({ now: at, start: from, forecast, history: plans, nevers, saved: savedIds, settings, rng: Math.random }),
-    [forecast, plans, nevers, savedIds, settings],
+    (at: Date, from: Point): Env => ({ now: at, start: from, forecast, history: plans, nevers, saved: savedIds, settings, rng: Math.random, pace: area.drive }),
+    [area.drive, forecast, plans, nevers, savedIds, settings],
   );
 
   // What the weather strip describes: the first day and stretch the filters point at.
@@ -846,7 +855,7 @@ export function Picker({ catalog, linking }: { catalog: Catalog; linking: boolea
 
       {!result && tab === "on" && (
         <div className="view" data-leaving={viewLeaving}>
-          <AgendaView pool={pool} today={today} forecast={forecast} span={span} onSpan={setSpan} pick={agendaPick} onPick={setAgendaPick} onOpen={openDetail} saved={savedSet} />
+          <AgendaView pool={pool} today={today} forecast={forecast} span={span} onSpan={setSpan} pick={agendaPick} onPick={setAgendaPick} reach={reach} onReach={setReach} onOpen={openDetail} saved={savedSet} />
         </div>
       )}
 

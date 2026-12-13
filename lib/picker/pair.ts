@@ -98,6 +98,7 @@ const WANTS: Record<string, Want[]> = {
   "steam-train-carousel": THEN_EAT,
   "wine-cider-tasting": [{ role: "meal", order: "after" }],
   "new-restaurant": THEN_DESSERT,
+  "dinner-out": THEN_DESSERT,
   "cheap-eats-crawl": THEN_DESSERT,
   "food-truck-night": THEN_DESSERT,
 };
@@ -105,6 +106,7 @@ const WANTS: Record<string, Want[]> = {
 /** What a place of each kind can be for another date. */
 const ROLES: Record<string, FoodRole[]> = {
   "new-restaurant": ["meal"],
+  "dinner-out": ["meal"],
   brunch: ["meal"],
   "cheap-eats-crawl": ["meal", "pickup"],
   "food-truck-night": ["meal"],
@@ -195,10 +197,10 @@ export function pairingsFor(main: Scored, catalog: Catalog, env: Env, filters: F
       const km = kmBetween(here, spot);
       if (rough && km > NEAR_KM) continue;
       const gap: Pairing["gap"] = rough
-        ? { mode: "drive", minutes: estimateDrive(here, spot).minutes, about: true }
+        ? { mode: "drive", minutes: estimateDrive(here, spot, env.pace).minutes, about: true }
         : km <= WALK_KM
           ? { mode: "walk", minutes: Math.max(2, Math.round(km * WALK_MIN_PER_KM)) }
-          : { mode: "drive", minutes: estimateDrive(here, spot).minutes };
+          : { mode: "drive", minutes: estimateDrive(here, spot, env.pace).minutes };
       if (gap.mode === "drive" && gap.minutes > MAX_DRIVE_GAP) continue;
 
       const spans = openSpans(spot.hours, main.date, weekday, sun);
@@ -209,7 +211,7 @@ export function pairingsFor(main: Scored, catalog: Catalog, env: Env, filters: F
       // A venue with no listed start (shows vary by night) gets a normal dinner hour, not a guess worked back from one.
       if (want.order === "before" && !hasListedStart(main) && main.suggestedStart >= 17 * 60) at = Math.max(at, 17 * 60);
       // Food first means leaving earlier: there has to be time to get there.
-      if (want.order === "before" && main.date === now.ymd && at < now.minutes + estimateDrive(env.start, spot).minutes) continue;
+      if (want.order === "before" && main.date === now.ymd && at < now.minutes + estimateDrive(env.start, spot, env.pace).minutes) continue;
       const span = spans.find(([o, c]) => at >= o && at + NEEDS_OPEN[want.role] <= c);
       if (!span) continue;
 
@@ -318,7 +320,7 @@ export function activityPairingsFor(main: Scored, pool: Scored[], env: Env, filt
     const gap: Pairing["gap"] =
       !rough && km <= WALK_KM
         ? { mode: "walk", minutes: Math.max(2, Math.round(km * WALK_MIN_PER_KM)) }
-        : { mode: "drive", minutes: estimateDrive(here, there).minutes, ...(rough ? { about: true } : {}) };
+        : { mode: "drive", minutes: estimateDrive(here, there, env.pace).minutes, ...(rough ? { about: true } : {}) };
     if (gap.mode === "drive" && gap.minutes > MAX_ACTIVITY_GAP) continue;
 
     const stay = Math.min(c.minutes, 120);
@@ -356,7 +358,7 @@ export function activityPairingsFor(main: Scored, pool: Scored[], env: Env, filt
         before + stay <= to &&
         fitsPart(c.kind, before) &&
         seesSunset(before) &&
-        !(main.date === now.ymd && before < now.minutes + estimateDrive(env.start, there).minutes)
+        !(main.date === now.ymd && before < now.minutes + estimateDrive(env.start, there, env.pace).minutes)
       ) {
         order = "before";
         at = before;

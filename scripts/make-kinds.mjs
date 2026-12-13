@@ -20,13 +20,15 @@ const rows = [
   ["paddle", "Paddle", "outdoors", ["active", "adventurous"], "outside", [M, D, A], 90, [30, 80], "spots", "Rent a kayak, canoe or pedal boat and get on the water."],
   // food
   ["new-restaurant", "New restaurant", "food", ["adventurous", "romantic"], "inside", [D, E], 90, [50, 110], "spots", "Try a place that just opened."],
+  // A good restaurant that is not new (Blake, 2026-12-13: many more food options in every area).
+  ["dinner-out", "Dinner out", "food", ["romantic", "cozy"], "inside", [D, E], 90, [50, 130], "spots", "A proper dinner somewhere worth dressing up a little for."],
   ["brunch", "Brunch", "food", ["cozy", "chill"], "either", [M, D], 90, [35, 70], "spots", "A slow, late breakfast."],
   ["cheap-eats-crawl", "Cheap eats crawl", "food", ["adventurous", "social"], "either", [D, A, E], 120, [20, 45], "spots", "Share small, cheap bites at three or four stops."],
   ["dessert-crawl", "Dessert crawl", "food", ["cozy", "romantic"], "either", [A, E], 75, [12, 30], "spots", "Skip dinner out and go straight to the sweets."],
   ["food-truck-night", "Food truck night", "food", ["social", "chill"], "outside", [E], 90, [25, 50], "spots", "Eat your way around a ring of food trucks."],
   ["takeout-park-picnic", "Takeout and a park", "food", ["chill", "romantic"], "outside", [D, A], 90, [20, 45], "spots", "Pick up takeout and eat it in a park nearby."],
   ["cooking-class", "Cooking class", "food", ["social", "adventurous"], "inside", [A, E], 150, [120, 250], "spots", "Learn to make something new together."],
-  ["wine-cider-tasting", "Wine or cider tasting", "food", ["romantic", "social"], "either", [A, E], 90, [30, 70], "spots", "Share a tasting flight at an urban winery or cider house."],
+  ["wine-cider-tasting", "Tasting room", "food", ["romantic", "social"], "either", [A, E], 90, [30, 70], "spots", "Share a tasting flight at a winery, cidery, brewery or distillery."],
   // culture
   ["free-museum-day", "Free museum day", "culture", ["chill", "cozy"], "inside", [M, D, A], 120, [0, 0], "events", "A museum on the day it costs nothing."],
   ["art-walk", "Art walk", "culture", ["social", "adventurous"], "either", [A, E], 120, [0, 0], "events", "Gallery hop on a night when every door is open."],
@@ -53,7 +55,7 @@ const rows = [
   // micro-adventure
   ["ferry-ride", "Ferry ride", "micro-adventure", ["romantic", "adventurous"], "either", [M, D, A, E], 120, [20, 40], "spots", "Take the ferry across the bay just for the ride."],
   ["bart-explore", "BART to somewhere new", "micro-adventure", ["adventurous", "chill"], "either", [D, A, E], 180, [10, 50], "template", "Ride BART to a stop neither of you has explored, get off, and wander.",
-    { ideas: ["Rockridge", "North Berkeley", "Fruitvale", "Lake Merritt", "El Cerrito Plaza", "16th St Mission", "24th St Mission", "Glen Park", "Ashby", "MacArthur", "19th St Oakland", "Embarcadero", "Orinda", "Lafayette", "Walnut Creek", "Castro Valley"] }],
+    { areas: ["eastbay"], ideas: ["Rockridge", "North Berkeley", "Fruitvale", "Lake Merritt", "El Cerrito Plaza", "16th St Mission", "24th St Mission", "Glen Park", "Ashby", "MacArthur", "19th St Oakland", "Embarcadero", "Orinda", "Lafayette", "Walnut Creek", "Castro Valley"] }],
   ["tourists-at-home", "Tourists in our own city", "micro-adventure", ["adventurous", "chill"], "either", [M, D, A], 120, [0, 50], "spots", "Do the thing visitors do that you never have."],
   ["steam-train-carousel", "Steam train or carousel", "micro-adventure", ["romantic", "chill"], "outside", [D, A], 60, [8, 20], "spots", "Ride something small and old fashioned, just because."],
   // home

@@ -1,7 +1,9 @@
 // What's on: everything with a date in the days ahead, so nothing is missed
-// just because the jar did not draw it. No distance, budget or weather filter
-// here (each row says how far and the sheet says how much); only what the
-// picker never shows anyway: the never list, hidden items, things already over.
+// just because the jar did not draw it. No budget or weather filter here (the
+// sheet says how much); only what the picker never shows anyway: the never
+// list, hidden items, things already over. It keeps to a reach, about half an
+// hour's drive unless the two of them widen it (Blake, 2026-12-13: "a natural
+// radius of 30 mins drive, with option to increase it").
 import { isFree } from "../format";
 import type { Catalog } from "../schema";
 import { buildCandidates, wholeDays } from "./candidates";
@@ -62,6 +64,31 @@ export function agendaPool(catalog: Catalog, env: Env, span = AGENDA_DAYS): Scor
   });
 }
 
+/** How far out What's on looks: half an hour's drive, an hour, or anywhere. */
+export const AGENDA_REACHES = ["30", "60", "any"] as const;
+export type AgendaReach = (typeof AGENDA_REACHES)[number];
+export const REACH_MINUTES: Record<AgendaReach, number | null> = { "30": 30, "60": 60, any: null };
+/** The reach the list opens at. */
+export const USUAL_REACH: AgendaReach = "30";
+
+/**
+ * The pool kept to a reach. Drive times are rough, so two minutes over still counts (as the
+ * jar's own distance choice does). A thing whose place is not known is only listed under
+ * "anywhere": it cannot be promised to be near.
+ */
+export function agendaWithin(pool: Scored[], reach: AgendaReach): Scored[] {
+  const limit = REACH_MINUTES[reach];
+  return limit === null ? pool : pool.filter((c) => c.driveMin !== null && c.driveMin <= limit + 2);
+}
+
+/** The next reach out that would show more, or null when this one already shows everything. */
+export function widerReach(pool: Scored[], reach: AgendaReach): AgendaReach | null {
+  const count = (r: AgendaReach) => new Set(agendaWithin(pool, r).map((c) => c.refId)).size;
+  const here = count(reach);
+  for (const r of AGENDA_REACHES.slice(AGENDA_REACHES.indexOf(reach) + 1)) if (count(r) > here) return r;
+  return null;
+}
+
 /** The pool cut to the first `span` days and grouped: by day, with anything on several days listed once. */
 export function agendaFor(pool: Scored[], today: string, span: number): Agenda {
   const last = addDays(today, span - 1);
@@ -107,7 +134,7 @@ export const AGENDA_TYPES = [
   { id: "markets", label: "Markets & fairs", kinds: ["farmers-market", "street-fair", "festival", "food-truck-night"] },
   { id: "seasonal", label: "Seasonal", kinds: ["holiday-market-lights", "seasonal"] },
   { id: "active", label: "Dancing & games", kinds: ["dance", "bowling-arcade", "climbing-gym", "roller-skating", "game-cafe"] },
-  { id: "food", label: "Food", kinds: ["new-restaurant", "brunch", "cheap-eats-crawl", "dessert-crawl"] },
+  { id: "food", label: "Food", kinds: ["new-restaurant", "dinner-out", "brunch", "cheap-eats-crawl", "dessert-crawl"] },
 ] as const;
 
 export type AgendaTypeId = (typeof AGENDA_TYPES)[number]["id"];

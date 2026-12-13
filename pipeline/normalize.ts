@@ -41,6 +41,16 @@ type FeedItem = {
   mediaContent?: MediaNode[];
   mediaThumbnail?: MediaNode[];
   contentEncoded?: string;
+  // An event's own day, time and place, where the feed gives them fields of their own.
+  /** Bibliocommons (library calendars): "2026-12-13T13:00", the branch's own clock */
+  bcStart?: string;
+  bcEnd?: string;
+  bcCancelled?: string;
+  bcVirtual?: string;
+  bcLocation?: Record<string, string[] | undefined>;
+  /** CivicPlus (city calendars): " December 15, 2026 " and "07:00 PM - 09:00 PM" */
+  cpDates?: string;
+  cpTimes?: string;
 };
 
 const parser: Parser<object, FeedItem> = new Parser({
@@ -49,6 +59,13 @@ const parser: Parser<object, FeedItem> = new Parser({
       ["media:content", "mediaContent", { keepArray: true }],
       ["media:thumbnail", "mediaThumbnail", { keepArray: true }],
       ["content:encoded", "contentEncoded"],
+      ["bc:start_date_local", "bcStart"],
+      ["bc:end_date_local", "bcEnd"],
+      ["bc:is_cancelled", "bcCancelled"],
+      ["bc:is_virtual", "bcVirtual"],
+      ["bc:location", "bcLocation"],
+      ["calendarEvent:EventDates", "cpDates"],
+      ["calendarEvent:EventTimes", "cpTimes"],
     ],
   },
 });
@@ -201,6 +218,64 @@ function categoriesOf(item: FeedItem): string[] {
 const PACIFIC_DAY = new Intl.DateTimeFormat("en-CA", { timeZone: "America/Los_Angeles", year: "numeric", month: "2-digit", day: "2-digit" });
 const pacificDay = (d: Date) => PACIFIC_DAY.format(d);
 
+const MONTH_NAMES = ["january", "february", "march", "april", "may", "june", "july", "august", "september", "october", "november", "december"];
+const two = (n: number) => String(n).padStart(2, "0");
+
+/** "07:00 PM" as minutes after midnight. */
+function clockOf(text: string): number | null {
+  const m = /(\d{1,2}):(\d{2})\s*([AP])M/i.exec(text);
+  if (!m) return null;
+  const hour = Number(m[1]);
+  if (hour < 1 || hour > 12) return null;
+  return ((hour % 12) + (m[3].toUpperCase() === "P" ? 12 : 0)) * 60 + Number(m[2]);
+}
+
+/**
+ * The event's own day, time and place from a feed that gives them fields of their own. Null
+ * when the item has none, or says it is cancelled or online only. `skip` marks the second case.
+ */
+export function eventFromFields(item: FeedItem): { event: NonNullable<RawItem["event"]> } | { skip: true } | null {
+  // Library calendars (Bibliocommons): a local start and end, and the branch with its address.
+  const bc = /^(\d{4}-\d{2}-\d{2})T(\d{2}):(\d{2})/.exec(item.bcStart ?? "");
+  if (bc) {
+    if (item.bcCancelled === "true" || item.bcVirtual === "true") return { skip: true };
+    const end = /^(\d{4}-\d{2}-\d{2})T(\d{2}):(\d{2})/.exec(item.bcEnd ?? "");
+    const startMin = Number(bc[2]) * 60 + Number(bc[3]);
+    const endMin = end && end[1] === bc[1] ? Number(end[2]) * 60 + Number(end[3]) : null;
+    const loc = item.bcLocation;
+    const one = (key: string) => (loc?.[key]?.[0] ?? "").toString().trim();
+    const street = [one("bc:number"), one("bc:street")].filter(Boolean).join(" ");
+    // "Dublin" is the Dublin Library; a branch already called a library keeps its name. The state is said the short way, as addresses are.
+    const branch = /library/i.test(one("bc:name")) ? one("bc:name") : `${one("bc:name")} Library`;
+    const state = /^california$/i.test(one("bc:state")) ? "CA" : one("bc:state");
+    const place = loc && one("bc:name") ? [branch, street, one("bc:city"), state].filter(Boolean).join(", ") : null;
+    return { event: { date: bc[1], startMin, endMin: endMin !== null && endMin > startMin ? endMin : null, location: place } };
+  }
+  // City calendars (CivicPlus): the day in words, the hours as a range, the place in the description.
+  const cp = /([A-Za-z]+)\s+(\d{1,2}),\s*(\d{4})/.exec(item.cpDates ?? "");
+  if (cp) {
+    const month = MONTH_NAMES.indexOf(cp[1].toLowerCase());
+    if (month < 0) return null;
+    const [from, to] = (item.cpTimes ?? "").split(/\s+-\s+/);
+    const startMin = from ? clockOf(from) : null;
+    let endMin = to ? clockOf(to) : null;
+    // "11:59 PM" is how these calendars write "no end given".
+    if (endMin === 23 * 60 + 59 || (startMin !== null && endMin !== null && endMin <= startMin)) endMin = null;
+    const where = /Location:\s*(?:<\/strong>)?\s*([\s\S]*)$/i.exec(item.content ?? "")?.[1];
+    const location = where
+      ? where
+          .split(/<br\s*\/?>/i)
+          .map((part) => stripHtml(part))
+          .filter(Boolean)
+          .slice(0, 3)
+          .join(", ")
+          .replace(/\s+\d{5}(-\d{4})?$/, "") || null
+      : null;
+    return { event: { date: `${cp[3]}-${two(month + 1)}-${two(Number(cp[2]))}`, startMin: startMin === 0 ? null : startMin, endMin, location } };
+  }
+  return null;
+}
+
 export async function parseFeed(xml: string, source: Source): Promise<RawItem[]> {
   const feed = await parser.parseString(xml);
   const items: RawItem[] = [];
@@ -221,8 +296,16 @@ export async function parseFeed(xml: string, source: Source): Promise<RawItem[]>
     const date = dateRaw ? new Date(dateRaw) : null;
     const publishedAt = date && !Number.isNaN(date.getTime()) ? date.toISOString() : null;
     // A feed that dates each item with the day the event is on: that day is the event's date.
-    const eventDay = source.dates === "pubdate" && publishedAt ? pacificDay(new Date(publishedAt)) : null;
+    let eventDay = source.dates === "pubdate" && publishedAt ? pacificDay(new Date(publishedAt)) : null;
     if (source.dates === "pubdate" && !eventDay) continue;
+    // A feed with event fields of its own: the day, the hours and the place come from those.
+    let own: NonNullable<RawItem["event"]> | null = null;
+    if (source.dates === "fields") {
+      const got = eventFromFields(item);
+      if (!got || "skip" in got) continue;
+      own = got.event;
+      eventDay = own.date;
+    }
 
     items.push({
       // The same listing comes back each day it runs, so the day is part of its id.
@@ -235,10 +318,12 @@ export async function parseFeed(xml: string, source: Source): Promise<RawItem[]>
       publishedAt,
       description,
       imageUrl: pickImage(item, url),
-      ...(eventDay ? { event: { date: eventDay, startMin: null, endMin: null, location: null } } : {}),
+      ...(own ? { event: own } : eventDay ? { event: { date: eventDay, startMin: null, endMin: null, location: null } } : {}),
     });
   }
-  // Newest first, capped so one chatty feed cannot flood the run.
-  items.sort((a, b) => (b.publishedAt ?? "").localeCompare(a.publishedAt ?? ""));
+  // Newest first, capped so one chatty feed cannot flood the run. A feed that dates its own events is
+  // taken soonest first instead, so the cap keeps what is about to happen.
+  if (source.dates === "fields") items.sort((a, b) => (a.event?.date ?? "").localeCompare(b.event?.date ?? ""));
+  else items.sort((a, b) => (b.publishedAt ?? "").localeCompare(a.publishedAt ?? ""));
   return items.slice(0, source.maxItems ?? MAX_ITEMS_PER_FEED);
 }

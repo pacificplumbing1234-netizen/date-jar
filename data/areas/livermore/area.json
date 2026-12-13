@@ -1,0 +1,29 @@
+{
+  "id": "livermore",
+  "name": "Livermore",
+  "covers": "Livermore, Pleasanton, Dublin and the rest of the Tri-Valley",
+  "wideName": "Tri-Valley",
+  "wideSaid": "the Tri-Valley",
+  "status": "draft",
+  "timeZone": "America/Los_Angeles",
+  "start": {
+    "label": "downtown Livermore",
+    "lat": 37.682,
+    "lng": -121.768
+  },
+  "box": {
+    "south": 37.14,
+    "west": -122.45,
+    "north": 38.22,
+    "east": -121.08
+  },
+  "neighbors": [
+    "eastbay"
+  ],
+  "rules": "bay",
+  "transit": "BART",
+  "drive": {
+    "minutesPerKm": 0.85,
+    "plusMinutes": 7
+  }
+}

@@ -37,6 +37,11 @@ Ids (spots, rules, zones, venues, feeds, events) are unique across all areas: a 
 
 These are floors, picked so a couple going out once a week does not see the jar repeat within a couple of months. The East Bay opened with about 120 places. A kind with no place in a town is simply never drawn there; no town has every kind.
 
+Past the floors, what a full area looks like (Blake, 2026-12-13; `AIM` in `lib/readiness.ts`, printed by `area:check`):
+
+- **100 places to eat and drink**, where the town has that many good ones. A small town may not: say so instead of padding the list.
+- **18 hikes**, each a named route from a named trailhead, and **8 views**, each saying what is seen. Hikes and views get the deepest research of anything in an area (step 4).
+
 ## The recipe
 
 Work on a branch. Each step ends with `npm run validate`.
@@ -57,7 +62,8 @@ Then open `area.json` and set anything else that is local:
 - `neighbors`: areas whose places should also be offered here, as longer drives. Read "Not built yet" below before using it.
 - `transit`: the local rail by name, if places are tagged easy by it.
 - `foodBar`: only to ask for fewer reviews in a small town (see "The food bar").
-- `rules`: leave it out. The only value is `"bay"`, for San Francisco Bay's bridges and tolls.
+- `rules`: leave it out. The only value is `"bay"`, for San Francisco Bay's bridges and tolls (an area near enough to drive over them sets it too, as Livermore does).
+- `drive`: how fast a straight-line km goes by car here, for the "about 20 min drive" on a card: minutes = km x `minutesPerKm` + `plusMinutes`. Left out it is a city's pace (1.6 and 5). Towns joined by freeways are quicker per km: Livermore is 0.85 and 7. Fit it to six or eight drives a local would know (the next town over, the far edge of the area), and check that the 30 minute reach takes in the towns people really think of as close.
 
 ### 2. Zones
 
@@ -79,8 +85,8 @@ Addresses worth trying on a calendar page (all seen working in December 2026):
 
 - WordPress with The Events Calendar: `/events/?ical=1`. Full entries with times and venues.
 - The same sites' `/events/feed/` is usually titles and links with no date. Not usable: a listing without a date is dropped.
-- Bibliocommons libraries: `https://gateway.bibliocommons.com/v2/libraries/<library>/rss/events?locations=<branch>`.
-- CivicPlus city sites: `/RSSFeed.aspx?ModID=58&CID=All-calendar.xml`. Mostly meetings; use `keep` or `drop` on categories.
+- Bibliocommons libraries: `https://gateway.bibliocommons.com/v2/libraries/<library>/rss/events?locations=<branch>`, with `"dates": "fields"`: each item carries its own day, hours and branch.
+- CivicPlus city sites: `/RSSFeed.aspx?ModID=58&CID=All-calendar.xml`, also `"dates": "fields"`. Mostly meetings, which triage drops.
 - Trumba: `https://www.trumba.com/calendars/<name>.ics`. Localist and CampusGroups: `/events.ics`.
 
 Add each to `sources.json` (fields are explained in `pipeline/sources.ts`), with `place` set for a one-venue or one-town source, then:
@@ -93,13 +99,30 @@ npm run pipeline -- --dry
 
 The dry run shows what would be kept and which listings found no zone. Add zones and venues until few are "unknown".
 
-### 4. Places
+### 4. Hikes and views, in depth
+
+The part of an area people trust most, so it gets the most care. One entry is one outing two people can actually do: a named route from a named trailhead, or a named viewpoint. A big park gives several entries (a short loop, a long one, a sunset spot).
+
+For every hike, from the park agency's own page and its trail map (never a hiking site or a blog; if a route is found there, confirm each number on the park's own page):
+
+- `trail`: the route as the park's map names it, and the miles, the climb in feet and the shape (loop, out and back, one way) wherever the park states them. What it does not state is left out, never estimated. The card shows it under the name: "Ridge Loop · 4.5 mile loop · 1,200 ft climb".
+- `address`: the staging area or trailhead by name and road.
+- `hours`: gate hours, which change by season (`until` on a seasonal row), or sunrise to sunset when that is what the page says.
+- `costForTwo`: the parking or entry fee for one car.
+- `seasons` and `bestTime`: a waterfall's real months; summer left out of an exposed climb only when the park itself warns about heat.
+- `tips`: the one thing that matters most: no shade, a gate that locks, dogs, poison oak, cattle, a permit.
+
+For every view: `view` (what is seen, 12 words at most), how far it is from the car, and whether it is a sunset or a sunrise spot. A drive-up counts as much as a summit.
+
+Where a park gives no mileage for a route, say so in the hand-over notes rather than borrowing a number.
+
+### 5. Other places
 
 By hand, each from its own official page, the same way the East Bay was built (CLAUDE.md, house rules): a URL that was actually opened, hours only from the official page, a price only when the page gives one, `lastVerified` today. Expect to drop many candidates: on the first pass nearly half were closed, unbookable or without dates.
 
 Start from the visitor bureau's and the downtown association's own index pages (never a review site), and aim past the floors: outdoors first (parks, trails, viewpoints, water), then culture and things to do (theaters, museums, music rooms, bookstores, games, classes), then food.
 
-### 5. Food
+### 6. Food
 
 ```
 npm run food:find -- chico
@@ -115,16 +138,17 @@ records each place's Google id and our verdict. Both commands need the key (belo
 
 Leave chains out. Prefer places two people would dress up a little for, or that are a small adventure, over places that are merely good.
 
-### 6. Rules and venues
+### 7. Rules and venues
 
 - `recurring.json`: farmers markets, first Fridays, weekly music nights, monthly stargazing: anything on a pattern, with exact days and hours from the organizer's page.
 - `annual.json`: the season's fixtures, offered only while `nextDates` (from the official page) is set.
 - `venues.json`: the rooms listings name most. `geocodeQuery`, `aliases`, then `npm run geocode`.
 
-### 7. Check it
+### 8. Check it
 
 ```
 npm run geocode -- chico
+npm run links:check -- chico
 npm run validate
 npm run area:check -- chico
 npm test
@@ -133,7 +157,7 @@ npm run build
 
 Then look at `/<id>` at phone size: the home question, three or four draws, What's on, Settings (the home label says the square's `label`), About (the credits name the area's own feeds).
 
-### 8. Open it and hand it over
+### 9. Open it and hand it over
 
 Set `"status": "open"` in `area.json` and push. The daily run, the feed checks and the rating checks take it in from the next run with no other change.
 
@@ -173,7 +197,7 @@ What Google's terms say, as read on 2026-12-13: place ids may be kept indefinite
 Say so plainly when one of these would matter, and build it before promising the area.
 
 - **Pacific time only.** `timeZone` accepts only `America/Los_Angeles`, and the clock code (`lib/picker/time.ts`, the calendar files, the pipeline's dates) assumes it. An area in another zone needs that work first.
-- **What's on has no reach.** It lists every dated thing in the catalog. That is right for one area. Before two areas are joined with `neighbors`, give What's on a reach (about an hour's drive), or a Livermore phone will be shown every event in San Francisco.
+- **Joining areas both ways.** What's on keeps to a reach (30 minutes, an hour, anywhere), so an area can name a neighbor and get its places as longer drives without being flooded: Livermore names the East Bay. The East Bay does not name Livermore back yet. Do that when Livermore is open, and look at the East Bay's draws afterwards: a neighbor's places must stay the exception in the jar, not the rule.
 - **Feeds without dates.** Several organizers publish titles and links only. Reading each event's own page for its date would be a step past what Blake has allowed (an event's page may be read for what the feed left out, CLAUDE.md), so ask him before building it.
 - **Kinds tied to one town.** A kind can carry `areas` in `kinds.json` (the BART ride is East Bay only). A new town's own thing (a tram, a river tube run) is a new kind with its `areas` set.
 

@@ -111,10 +111,18 @@ async function geocodeArea(area: Area): Promise<string[]> {
     const items = readList<Located>(file);
     for (const it of items) {
       if (!has(it)) {
-        const { hit, used } = await locate(
+        let { hit, used } = await locate(
           [it.geocodeQuery, it.address && it.city ? `${it.address}, ${it.city}, California` : null, it.city ? `${it.venue ?? it.name}, ${it.city}, California` : null],
           area,
         );
+        if (!hit) {
+          // A rural road is often filed under its county, not the town in the mailing address ("Tesla
+          // Road, Livermore" is not found; the road alone is). The search is already held to the
+          // area's box, so the town can be dropped, as long as the answer is near that town.
+          const town = cityPoint(it.city);
+          const loose = await locate([it.address ? `${it.address}, California` : null, it.address ? `${it.address.replace(/^\d+\s+/, "")}, California` : null, `${it.venue ?? it.name}, California`], area);
+          if (loose.hit && (!town || !has(town) || km(town, loose.hit) <= 15)) ({ hit, used } = loose);
+        }
         if (!hit) {
           problems.push(`NOT FOUND ${shown(file)} ${it.id} ("${it.geocodeQuery}")`);
           continue;
