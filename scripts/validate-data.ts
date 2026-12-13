@@ -12,6 +12,8 @@ import { readiness } from "../lib/readiness";
 import {
   AnnualSchema,
   AreaSchema,
+  DroppedSchema,
+  QualityFileSchema,
   EventsFileSchema,
   HiddenSchema,
   KindSchema,
@@ -135,6 +137,10 @@ for (const id of ids) {
     if (!kindIds.has(e.kind)) problems.push(`${at}/events.json: ${e.id} uses unknown kind "${e.kind}"`);
     if (e.zone !== "unknown" && !placeIds.has(e.zone)) problems.push(`${at}/events.json: ${e.id} points at unknown zone "${e.zone}"`);
   }
+
+  // The ledger of places left out, and the last measurements (lib/schema.ts explains both).
+  load(areaFile(id, AREA_FILES.dropped), z.array(DroppedSchema), true);
+  load(areaFile(id, AREA_FILES.quality), QualityFileSchema, true);
 
   const sources = load(areaFile(id, AREA_FILES.sources), z.array(SourceSchema), true) ?? [];
   unique("feeds", at, sources.map((s) => s.id));

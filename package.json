@@ -20,7 +20,10 @@
     "area:check": "tsx scripts/area.ts check",
     "area:new": "tsx scripts/area.ts new",
     "data:check": "tsx scripts/check-file.ts",
-    "links:check": "tsx scripts/check-links.ts"
+    "links:check": "tsx scripts/check-links.ts",
+    "area:audit": "tsx scripts/audit-area.ts",
+    "area:factcheck": "tsx scripts/fact-check.ts",
+    "area:briefs": "tsx scripts/briefs.ts"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.19.0",

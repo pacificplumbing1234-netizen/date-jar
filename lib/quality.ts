@@ -106,7 +106,8 @@ export function sameName(ours: string, theirs: string): boolean {
   const a = plainName(ours);
   const b = plainName(theirs);
   if (!a || !b) return false;
-  if (a.includes(b) || b.includes(a)) return true;
+  // One inside the other as whole words: "Oyo" is not inside "Arroyo".
+  if (` ${a} `.includes(` ${b} `) || ` ${b} `.includes(` ${a} `)) return true;
   const wa = new Set(a.split(" "));
   const wb = new Set(b.split(" "));
   const shared = [...wa].filter((w) => wb.has(w)).length;

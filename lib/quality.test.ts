@@ -8,6 +8,8 @@ import { loadCatalog } from "./catalog";
 import { clearsBar, DEFAULT_FOOD_BAR, dueForCheck, foodBar, isFoodPlace, judge, openedDaysAgo, sameName, type Reading } from "./quality";
 import { OPEN_BAR, readiness } from "./readiness";
 import { defaultFilters, runPicker } from "./picker/pick";
+import { auditArea, exactUpper, GATES, sourceTier } from "./audit";
+import { readAreaData } from "./area-data";
 import { defaultSettings } from "./storage";
 
 const bar = DEFAULT_FOOD_BAR;
@@ -77,6 +79,7 @@ test("an id is only kept when the two names are the same place", () => {
   assert.equal(sameName("The Copper Kettle Tea Room", "Copper Kettle"), true);
   assert.equal(sameName("Blue Door Noodles", "Blue Door Hardware"), false);
   assert.equal(sameName("Harbor Pizza", "Sunrise Donuts"), false);
+  assert.equal(sameName("Oyo", "Shadow Cliffs Arroyo Loop"), false);
 });
 
 test("a link sent for a city opens there, and a new phone keeps that city", () => {
@@ -136,4 +139,36 @@ test("half an hour's drive is the default reach for every kind of idea, in every
       for (const x of pick.candidates) assert.ok(x.driveMin === null || x.driveMin <= 32, `${area.id} ${when}: ${x.title} is ${x.driveMin} min away`);
     }
   }
+});
+
+test("the fact check's bound: 51 entries with none wrong shows under about 6% wrong", () => {
+  assert.ok(Math.abs(exactUpper(0, 51) - (1 - Math.pow(0.05, 1 / 51))) < 1e-6);
+  assert.ok(exactUpper(0, 51) < GATES.factCheckErrorUpper);
+  assert.ok(exactUpper(1, 51) > GATES.factCheckErrorUpper, "one wrong in 51 is not enough to open");
+  assert.ok(exactUpper(0, 30) > GATES.factCheckErrorUpper, "30 is too few to say");
+  assert.ok(exactUpper(2, 101) < exactUpper(2, 60));
+  assert.equal(exactUpper(5, 5), 1);
+});
+
+test("a pick by the press counts; a directory listing does not", () => {
+  const at = (sourceUrl: string, url = "https://made-up-bistro.example") => ({ url, sourceUrl });
+  assert.equal(sourceTier(at("https://www.theinfatuation.com/sf/guides/x"), []), "press");
+  assert.equal(sourceTier(at("https://www.smalltownpaper.com/2026/food"), ["smalltownpaper.com"]), "press");
+  assert.equal(sourceTier(at("https://www.visittown.com/dining"), []), "directory");
+  assert.equal(sourceTier(at("https://townDowntown.org/eat".toLowerCase()), []), "directory");
+  assert.equal(sourceTier(at("https://www.cityoftown.ca.gov/parks"), []), "directory");
+  assert.equal(sourceTier(at("https://made-up-bistro.example/about"), []), "own site");
+  assert.equal(sourceTier(at("https://someblog.example/best"), []), "other");
+});
+
+test("the audit finds one place listed twice by name and distance, and nothing else", () => {
+  const base = readAreaData("livermore");
+  const one = base.spots.find((s) => s.kinds.includes("dinner-out") && typeof s.lat === "number")!;
+  const twin = { ...one, id: `${one.id}-again`, file: "made-up.json", lat: one.lat + 0.0005 };
+  const far = { ...one, id: `${one.id}-elsewhere`, file: "made-up.json", lat: one.lat + 0.05 };
+  const audit = (spots: typeof base.spots) => auditArea({ ...base, spots, today: "2026-12-13" });
+  const dupes = (a: ReturnType<typeof audit>) => a.findings.filter((f) => /same place as/.test(f.what));
+  assert.equal(dupes(audit(base.spots)).length, 0);
+  assert.equal(dupes(audit([...base.spots, twin])).length, 1, "60 m apart with the same name is one place");
+  assert.equal(dupes(audit([...base.spots, far])).length, 0, "5 km apart is a branch, not a duplicate");
 });

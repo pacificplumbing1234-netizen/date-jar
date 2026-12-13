@@ -8,11 +8,13 @@
  *
  * Polite by the same rules as the feeds: robots.txt first, one request a second to any one
  * site, our own User-Agent, and a refusal is recorded, never worked around. It reads the
- * first part of each page only, to see that the place's name is on it. Nothing is written.
+ * first part of each page only, to see that the place's name is on it. The result goes to the
+ * area's quality.json, where the audit reads it.
  */
 import fs from "node:fs";
 import pLimit from "p-limit";
 import { AREA_FILES, areaFile, readArea, shown, spotFiles } from "../lib/areas";
+import { pacificToday, recordQuality } from "../lib/area-data";
 import { fetchText } from "../pipeline/fetch";
 import { allowedByRobots } from "../pipeline/robots";
 
@@ -71,6 +73,12 @@ async function main() {
     if (verdict !== "ok") console.log(`[links] ${row.file} ${row.id}: ${verdict}  ${row.url}`);
   }
   console.log(`[links] ${Object.entries(tally).map(([k, n]) => `${n} ${k}`).join(", ")}`);
+  // The whole area was opened (not one file): keep the result beside its data, for the audit.
+  if (!only) {
+    const refused = results.filter((r) => /^refused|^robots/.test(r.verdict)).length;
+    const dead = results.filter((r) => r.verdict !== "ok" && !/^refused|^robots/.test(r.verdict)).map((r) => r.row.id);
+    recordQuality(id!, { links: { checked: pacificToday(), opened: results.length, ok: results.filter((r) => r.verdict === "ok").length, refused, dead } });
+  }
 }
 
 main().catch((err) => {

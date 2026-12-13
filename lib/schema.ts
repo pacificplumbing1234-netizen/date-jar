@@ -396,7 +396,73 @@ export const AreaSchema = z.object({
    */
   drive: z.object({ minutesPerKm: z.number().min(0.5).max(3), plusMinutes: z.number().min(0).max(15) }).optional(),
   foodBar: FoodBarSchema.partial().optional(),
+  /**
+   * The area's own independent press, by web host ("pleasantonweekly.com"): the papers and magazines
+   * whose picks count as an editorial signal here, beside the national guides (lib/audit.ts). A
+   * visitor bureau, a downtown association or a city page is a directory of members, not a pick.
+   */
+  press: z.array(z.string().regex(/^[a-z0-9.-]+\.[a-z]{2,}$/, "a bare web host")).optional(),
 });
+
+/**
+ * A place that was looked at for an area and left out, and why (`dropped.json` beside the area's
+ * other files). The next research pass reads it, so nobody spends time on a closed place twice, and
+ * the audit counts it: how many were weighed for every one kept says how hard the list was picked.
+ */
+export const DROP_REASONS = [
+  "closed", // the place, or its own site, says it has shut
+  "no-official-site", // only a social page, a booking platform or a directory
+  "refused", // its site refused us (403, 429, a bot wall, robots.txt): never worked around
+  "stale", // its site has not been updated in a year or more, or shows old dates
+  "no-address", // its own site gives no street address
+  "chain", // more than three places under one name
+  "not-for-a-date", // children's, trade only, members only, a weak fit
+  "duplicate", // already in the catalog under another name
+  "unverifiable", // facts disagree with each other and no official page settles them
+] as const;
+export const DroppedSchema = z.object({
+  name: text,
+  city: text,
+  reason: z.enum(DROP_REASONS),
+  /** in our words, short */
+  note: text.nullish(),
+  url: url.nullish(),
+  checked: ymd,
+});
+export type Dropped = z.infer<typeof DroppedSchema>;
+
+/**
+ * The last measured quality of an area (`quality.json`), written by the scripts that measure it:
+ * `npm run links:check` (every official page opened), `npm run area:factcheck` (a random sample
+ * checked fact by fact against the official pages by a second, independent pass) and
+ * `npm run area:audit` (completeness, coverage and the gates). Kept so the state of each area is
+ * visible in the repo, and so the audit can say how long ago each was measured.
+ */
+export const QualityFileSchema = z.object({
+  links: z
+    .object({ checked: ymd, opened: z.number().int(), ok: z.number().int(), refused: z.number().int(), dead: z.array(z.string()) })
+    .optional(),
+  factCheck: z
+    .object({
+      checked: ymd,
+      entries: z.number().int(),
+      claims: z.number().int(),
+      confirmed: z.number().int(),
+      wrong: z.number().int(),
+      notStated: z.number().int(),
+      /** entries with at least one wrong fact, or closed */
+      wrongEntries: z.number().int(),
+      /** places the second pass found closed */
+      closed: z.array(z.string()),
+      /** exact one-sided 95% upper bound on the share of entries that are wrong */
+      errorUpper95: z.number().min(0).max(1),
+    })
+    .optional(),
+  audit: z
+    .object({ checked: ymd, gatesPassed: z.number().int(), gates: z.number().int(), findings: z.number().int() })
+    .optional(),
+});
+export type QualityFile = z.infer<typeof QualityFileSchema>;
 
 /** An event feed (pipeline/sources.ts explains each field). Kept beside its area in `sources.json`. */
 export const SourceSchema = z.object({

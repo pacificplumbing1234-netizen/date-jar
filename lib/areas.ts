@@ -24,6 +24,8 @@ export const AREA_FILES = {
   places: "places.json",
   venues: "venues.json",
   spots: "spots",
+  dropped: "dropped.json",
+  quality: "quality.json",
 } as const;
 
 export function areaDir(id: string): string {

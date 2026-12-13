@@ -4,6 +4,28 @@ How Date Jar is taken to another town (Blake, 2026-12-13: "imagine I make one fo
 
 Read CLAUDE.md first. Every house rule there holds in every area: facts from the official page only, official feeds only, robots.txt before every fetch, nothing private in the repo, no em or en dashes.
 
+## The process at a glance
+
+Blake, 2026-12-13: "build a repeatable system to maximize quality" of places, sources and events in every city. Each stage has one tool and ends at a gate. The lessons of each city go back into the briefs (`docs/briefs/`), so the next one starts better.
+
+| Stage | What happens | Tool | Gate |
+| --- | --- | --- | --- |
+| 1. Frame | Folder, square, box, drive pace, zones, the area's own press | `area:new`, `geocode` | the 30 minute reach takes in the towns locals call close |
+| 2. Brief | One brief per slice: food split by towns, tasting rooms, outdoors, things to do, calendar | `area:briefs` | every brief lists what is already in or left out |
+| 3. Research | Researchers in parallel, one file each, candidates from directories and press, facts from official pages only, every drop recorded | `data:check` | each file says ok |
+| 4. Place | Map points, the overlaps between files | `geocode`, `validate` | no place unplaced or outside the box |
+| 5. Measure | Every official page opened; the audit; an independent fact check of a random sample | `links:check`, `area:audit`, `area:factcheck` | every audit gate passes |
+| 6. Open | Look at it on a phone, open it, hand it over as a link | Settings, "Send Date Jar" | Blake's eye |
+| 7. Keep fresh | Links monthly, a fresh fact check each quarter, every place read again within a year, new places within 90 days | `upkeep.yml`, `area:factcheck` | gates still pass |
+
+What the research behind this found (2026-12-13), in short:
+
+- **Independent picks over directories.** The visitor bureau, the downtown association and the wine association list their members; they are where to find candidates, not a sign that a place is good. The signal is independent press and guides with published standards (anonymous visits, no paid inclusion: Michelin, The Infatuation, Time Out), and, once the key exists, the rating bar. Each area lists its own papers in `press` (area.json). Livermore's first pass found 42 of its 127 places to eat and drink through the press and 77 only through directories: that is the next thing to raise.
+- **Measure accuracy, do not assume it.** Published checks of AI search tools found a quarter to over a half of their cited claims unsupported. So every area gets a second, independent pass over a random sample: 51 entries with none wrong shows, with 95% confidence, that under about 6% are wrong. A wrong entry means fixing it, looking for the same mistake across the list, and checking a fresh round.
+- **Facts go stale on a clock.** About one restaurant in six closes in its first year, and seven to nine in a hundred businesses close every year after. Hours change faster than anything else. Hence a link check every month, a fresh sample every quarter, every place read again within a year, and new openings within 90 days.
+- **Duplicates by name and distance.** Two entries are one place when the names agree and the points are within 150 m; a name alone confuses "Grand Lake Theater" with "Grand Lake Kitchen".
+- **Couples value novelty.** Doing something new together does more for a couple than the familiar, which is why the jar leans away from what you did recently, and why a town needs breadth of kinds, not just depth of restaurants.
+
 ## What an area is
 
 `data/areas/<id>/` holds everything about one area:
@@ -144,24 +166,36 @@ Leave chains out. Prefer places two people would dress up a little for, or that 
 - `annual.json`: the season's fixtures, offered only while `nextDates` (from the official page) is set.
 - `venues.json`: the rooms listings name most. `geocodeQuery`, `aliases`, then `npm run geocode`.
 
-### 8. Check it
+### 8. Measure it
 
 ```
 npm run geocode -- chico
-npm run links:check -- chico
 npm run validate
-npm run area:check -- chico
-npm test
-npm run build
+npm run links:check -- chico
+npm run area:audit -- chico
+npm run area:factcheck -- chico sample
 ```
+
+- `links:check` opens every official page once and records the result in the area's `quality.json`.
+- `area:audit` prints completeness, where the food was found (press, directory, own site), reach, price and cuisine spread, the week ahead evening by evening, the calendar, then the gates and what a person should look at (duplicates, a site that gives two sets of hours, hours about to run out, a page shared by two places, a calendar entry that is also a place).
+- `area:factcheck ... sample` draws 51 random entries across all files and writes a brief, `.cache/factcheck/<id>/brief.md`, for a checker who did not write them (an agent given only that brief, or a person). The checker writes its answers to the file the brief names; then `area:factcheck -- chico score` measures them and lists every wrong fact. Fix those, look for the same mistake elsewhere, and if any entry was wrong, run `sample --more 30` for a fresh round and score again.
+
+Then `npm test`, `npm run build`, and look at `/<id>` at phone size: the home screen says "Around <city>", three or four draws, What's on, Settings, About (the credits name the area's own feeds).
 
 Then look at `/<id>` at phone size: the home question, three or four draws, What's on, Settings (the home label says the square's `label`), About (the credits name the area's own feeds).
 
 ### 9. Open it and hand it over
 
-Set `"status": "open"` in `area.json` and push. The daily run, the feed checks and the rating checks take it in from the next run with no other change.
+When every gate in `area:audit` passes, set `"status": "open"` in `area.json` and push. The daily run, the feed checks and the rating checks take it in from the next run with no other change.
 
 Hand it over as a link: in Settings, "Send Date Jar to someone", pick the area, send. Or by hand: `https://<site>/<id>`. On an iPhone: open it in Safari, Share, Add to Home Screen. The app added from that link opens in that town. Settings shows an Area choice once more than one area is open, for anyone who moves.
+
+## Keeping an area fresh
+
+- **Every month** `upkeep.yml` opens every official page in every area and runs the audit, and commits each area's `quality.json`. A page that stopped answering is often a business that closed: read it, and if it has, set the place's `status` to `closed` and add it to `dropped.json`.
+- **Every quarter** draw a fresh fact-check sample for each area and have it checked. The share of wrong entries over time says how fast that city goes stale.
+- **Within a year** every place is read again from its own page (the audit lists any not read in 180 days); a new opening within 90 days, because new places close most often.
+- **Before each season** the calendar researcher reads the annual events whose usual months are coming, for next year's dates.
 
 ## The food bar
 
@@ -198,7 +232,8 @@ Say so plainly when one of these would matter, and build it before promising the
 
 - **Pacific time only.** `timeZone` accepts only `America/Los_Angeles`, and the clock code (`lib/picker/time.ts`, the calendar files, the pipeline's dates) assumes it. An area in another zone needs that work first.
 - **Joining areas both ways.** What's on keeps to a reach (30 minutes, an hour, anywhere), so an area can name a neighbor and get its places as longer drives without being flooded: Livermore names the East Bay. The East Bay does not name Livermore back yet. Do that when Livermore is open, and look at the East Bay's draws afterwards: a neighbor's places must stay the exception in the jar, not the rule.
-- **Feeds without dates.** Several organizers publish titles and links only. Reading each event's own page for its date would be a step past what Blake has allowed (an event's page may be read for what the feed left out, CLAUDE.md), so ask him before building it.
+- **Feeds without dates.** Several organizers publish titles and links only (the Bankhead in Livermore). Reading each event's own page for its date would be a step past what Blake has allowed (an event's page may be read for what the feed left out, CLAUDE.md), so ask him before building it.
+- **Quotes for each fact.** The guidance on AI research is to keep a short quote from the source beside every fact. The catalog is public, so quotes are kept out of it; the independent sample check stands in for them, and the checker's quotes stay in `.cache/factcheck/`.
 - **Kinds tied to one town.** A kind can carry `areas` in `kinds.json` (the BART ride is East Bay only). A new town's own thing (a tram, a river tube run) is a new kind with its `areas` set.
 
 ## Head start: what the feed check found (2026-12-13)
