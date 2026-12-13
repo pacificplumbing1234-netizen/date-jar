@@ -17,7 +17,8 @@ import type { DatedEvent } from "../lib/schema";
 import { applyFacts, enrichEvents, findKnown, knownPlaces, missing } from "./enrich";
 import { factsFromHtml, parsePriceText, parseTimeText, visibleText, type PageFacts } from "./pagefacts";
 
-const data = (f: string) => JSON.parse(fs.readFileSync(path.join(process.cwd(), "data", f), "utf8"));
+// Made-up listings are placed among the East Bay zones and venues, the first area the app had.
+const data = (f: string) => JSON.parse(fs.readFileSync(path.join(process.cwd(), "data", "areas", "eastbay", f), "utf8"));
 const places = z.array(PlaceSchema).parse(data("places.json"));
 const venues = z.array(VenueSchema).parse(data("venues.json"));
 
@@ -121,6 +122,7 @@ const CAL = [
 ].join("\r\n");
 
 const calendarSource: Source = {
+  area: "eastbay",
   id: "test-cal",
   name: "Test calendar",
   url: "https://example.org/events/?ical=1",
@@ -197,7 +199,8 @@ test("every source is well formed", () => {
     assert.ok(!ids.has(s.id), `${s.id} is listed twice`);
     ids.add(s.id);
     assert.match(s.url, /^https:\/\//, `${s.id} must be fetched over https`);
-    if (s.place?.zone) assert.ok(zones.has(s.place.zone), `${s.id}: ${s.place.zone} is not a zone in places.json`);
+    // A source's zone is checked against its own area by `npm run validate`.
+    if (s.place?.zone && s.area === "eastbay") assert.ok(zones.has(s.place.zone), `${s.id}: ${s.place.zone} is not a zone in places.json`);
     if (s.format === "ics") assert.equal(s.dates, "event", `${s.id}: a calendar dates its own events`);
     assert.ok(!/[\u2012-\u2015]/.test(`${s.name}${s.notes ?? ""}`), `${s.id} has a dash`);
   }

@@ -7,12 +7,13 @@ import { isEvening, listReasons, planStops, planTitle } from "@/lib/format";
 import { isPlan, MAX_PHOTOS, type Ritual, type SavedIdea } from "@/lib/jar/doc";
 import { ritualText, useJar, type JarState } from "@/lib/jar/useJar";
 import { usePhotos } from "@/lib/photos/usePhotos";
+import { APP_MARK, chooseArea, chosenArea, inBox } from "@/lib/area";
 import { APP_NAME } from "@/lib/site";
 import { CUISINE_FAMILIES, type Catalog, type CuisineFamily } from "@/lib/schema";
 import { currentPosition } from "@/lib/geocode-home";
 import { agendaPool, type AgendaPick } from "@/lib/picker/agenda";
 import { windowsFor } from "@/lib/picker/candidates";
-import { PLACEHOLDER_START, roundForWeather, type Point } from "@/lib/picker/geo";
+import { roundForWeather, type Point } from "@/lib/picker/geo";
 import { mapsRouteUrl, mapsUrl } from "@/lib/picker/links";
 import { addSlots, type AddSlot, type Pairing } from "@/lib/picker/pair";
 import { defaultFilters, drawSurprise, runPicker, topThree } from "@/lib/picker/pick";
@@ -120,6 +121,19 @@ export function Picker({ catalog, linking }: { catalog: Catalog; linking: boolea
   const [ritual, setRitualState] = useState<Ritual | null>(() => loadRitual());
   const [filters, setFilters] = useState<Filters>(() => defaultFilters(loadSettings(pacific(new Date()).ymd)));
   const [here, setHere] = useState<Point | null>(null);
+  // Everything local comes from the area this page was built for (data/areas/<id>/area.json).
+  const area = catalog.area;
+  // A home saved while in another area is not this area's home: the area's public square stands in.
+  const home = useMemo(() => (settings.home && inBox(area, settings.home) ? settings.home : null), [area, settings.home]);
+  // An app on the home screen always opens at the address it was added from. When this phone has
+  // since chosen another area in Settings, go there. A plain link to an area is left alone.
+  useEffect(() => {
+    const chosen = chosenArea();
+    if (!chosen || chosen === area.id) return;
+    const launched = window.location.pathname === "/" || new URLSearchParams(window.location.search).has(APP_MARK);
+    const to = catalog.areas.find((a) => a.id === chosen);
+    if (launched && to) window.location.replace(`${to.href}?${APP_MARK}=1`);
+  }, [area.id, catalog.areas]);
   const [weather, setWeather] = useState<{ key: string; forecast: Forecast | null; failed: boolean } | null>(null);
 
   const [result, setResult] = useState<Result | null>(null);
@@ -202,7 +216,7 @@ export function Picker({ catalog, linking }: { catalog: Catalog; linking: boolea
     };
   }, []);
 
-  const start: Point = filters.startFrom === "here" && here ? here : (settings.home ?? PLACEHOLDER_START);
+  const start: Point = filters.startFrom === "here" && here ? here : (home ?? area.start);
   const wxPoint = roundForWeather(start);
   const wxKey = `${wxPoint.lat},${wxPoint.lng}`;
 
@@ -263,8 +277,8 @@ export function Picker({ catalog, linking }: { catalog: Catalog; linking: boolea
       }
       toast("Could not get your location", { description: "Starting from home instead." });
     }
-    return settings.home ?? PLACEHOLDER_START;
-  }, [filters.startFrom, here, settings.home]);
+    return home ?? area.start;
+  }, [area.start, filters.startFrom, here, home]);
 
   const run = useCallback(
     async (mode: Mode, overrides?: { nevers?: string[]; dates?: DateEntry[]; enter?: Result["enter"] }) => {
@@ -1054,7 +1068,7 @@ export function Picker({ catalog, linking }: { catalog: Catalog; linking: boolea
                   {ending.next.type === "event" ? `${dayLabel(ending.next.date, today)}, ${ending.next.timely.lastChanceLabel!.charAt(0).toLowerCase()}${ending.next.timely.lastChanceLabel!.slice(1)}` : ending.next.timely.lastChanceLabel}
                 </span>
               </button>
-            ) : !lead && !settings.home ? (
+            ) : !lead && !home ? (
               <button type="button" className="quiet-line" onClick={() => setSheet("settings")}>
                 Set your home for better distances
               </button>
@@ -1183,12 +1197,20 @@ export function Picker({ catalog, linking }: { catalog: Catalog; linking: boolea
         today={today}
         onSurprise={() => void run("surprise")}
         onThree={() => void run("three")}
+        startLabel={area.start.label}
+        homeSet={Boolean(home)}
       />
       <SettingsSheet
         open={sheet === "settings"}
         onOpenChange={(open) => setSheet(open ? "settings" : null)}
         settings={settings}
         foodFamilies={foodFamilies}
+        area={area}
+        areas={catalog.areas}
+        onArea={(next) => {
+          chooseArea(next.id);
+          window.location.assign(next.href);
+        }}
         jar={jar}
         ritual={ritual}
         onRitual={(next) => jar.mutate({ t: "ritual", ritual: next })}
@@ -1217,6 +1239,7 @@ export function Picker({ catalog, linking }: { catalog: Catalog; linking: boolea
         askName={jar.asks ? who : null}
         saved={detail ? savedSet.has(detail.refId) : false}
         onSave={toggleSave}
+        transit={area.transit}
       />
       <TabBar tab={tab} onChange={goTab} datesDot={Boolean(toRate) || askedOfMe.length > 0} hidden={Boolean(result)} />
       {/* Says "Locked in" for screen readers, now that there is no toast. */}

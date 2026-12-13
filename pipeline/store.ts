@@ -4,7 +4,6 @@ import type { RawItem } from "./normalize";
 
 export const DATA_DIR = path.join(process.cwd(), "data");
 export const INBOX_DIR = path.join(DATA_DIR, "inbox");
-export const REPORT_DIR = path.join(DATA_DIR, "report");
 
 export function readJson<T>(file: string, fallback: T): T {
   try {

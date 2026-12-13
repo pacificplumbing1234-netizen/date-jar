@@ -1,5 +1,5 @@
 /**
- * npm run pipeline              the daily run: inbox to data/events.json
+ * npm run pipeline              the daily run: inbox to each area's events.json
  * npm run pipeline -- --dry     same, but write nothing (safe to repeat)
  *
  * load new inbox items
@@ -11,10 +11,12 @@
  *   -> locate (zone)
  *   -> prune past occurrences and anything in hidden.json
  *   -> read each new event's own page for a time or price the feed left out
- *   -> write data/events.json, data/seen.json, data/report/YYYY-MM-DD.json
+ *   -> write data/areas/<id>/events.json and report/YYYY-MM-DD.json for each area, and data/seen.json
  */
+import { said } from "../lib/area";
+import { AREA_FILES, areaFile, listAreas } from "../lib/areas";
 import { loadCatalog } from "../lib/catalog";
-import { describe as describePages, enrichEvents, knownPlaces, loadPages, PAGES_FILE } from "./enrich";
+import { describe as describePages, enrichEvents, knownPlaces, loadPages, PAGES_FILE, type PageLog } from "./enrich";
 import { createHash } from "node:crypto";
 import fs from "node:fs";
 import os from "node:os";
@@ -27,6 +29,7 @@ import {
   PlaceSchema,
   RecurringSchema,
   VenueSchema,
+  type Area,
   type DatedEvent,
 } from "../lib/schema";
 import { addDays, pacificToDate, parseClock } from "../lib/picker/time";
@@ -44,11 +47,11 @@ import {
   pruneInbox,
   pruneSeen,
   readJson,
-  REPORT_DIR,
   SEEN_FILE,
   writeJson,
   type InboxItem,
   type SeenEntry,
+  type SeenFile,
 } from "./store";
 import { tagListings, type TagInput } from "./tag";
 
@@ -64,15 +67,14 @@ const HORIZON_DAYS = 120;
 /** Two titles this alike are the same event listed twice. */
 const SAME_EVENT = 0.85;
 
-const warnings: string[] = [];
-const log = (msg: string) => console.log(`[pipeline] ${msg}`);
-const warn = (msg: string) => {
-  warnings.push(msg);
-  console.warn(`[pipeline] WARNING: ${msg}`);
-};
-
+/** A data file that has to be there. */
 function load<T extends z.ZodType>(file: string, schema: T): z.infer<T> {
-  return schema.parse(JSON.parse(fs.readFileSync(path.join(DATA_DIR, file), "utf8")));
+  return schema.parse(JSON.parse(fs.readFileSync(file, "utf8")));
+}
+
+/** An area's own file. A new area may not have it yet, which reads as empty. */
+function loadOr<T extends z.ZodType>(file: string, schema: T, fallback: z.infer<T>): z.infer<T> {
+  return fs.existsSync(file) ? load(file, schema) : fallback;
 }
 
 interface Listing {
@@ -100,26 +102,41 @@ function hasCredentials(): boolean {
   );
 }
 
-async function main() {
-  const now = new Date();
-  const today = pacificDate(now);
+/**
+ * One area's daily run: its feeds' new listings become its events. The inbox, the seen list and
+ * the log of pages read are one each for every area, so they are handed in and written once at the
+ * end. Returns the entries of the page log this area's events still need.
+ */
+async function runArea(area: Area, shared: { now: Date; today: string; seen: SeenFile; pages: PageLog; inbox: InboxItem[] }): Promise<PageLog> {
+  const { now, today, seen } = shared;
+  const warnings: string[] = [];
+  const log = (msg: string) => console.log(`[pipeline:${area.id}] ${msg}`);
+  const warn = (msg: string) => {
+    warnings.push(msg);
+    console.warn(`[pipeline:${area.id}] WARNING: ${msg}`);
+  };
   const horizon = addDays(today, HORIZON_DAYS);
-  const report: Record<string, unknown> = { date: today, startedAt: now.toISOString(), dry: DRY, model: MODEL };
+  const report: Record<string, unknown> = { date: today, area: area.id, startedAt: now.toISOString(), dry: DRY, model: MODEL };
+  const eventsFile = areaFile(area.id, AREA_FILES.events);
 
-  const kinds = load("kinds.json", z.array(KindSchema));
-  const places = load("places.json", z.array(PlaceSchema));
-  const venues = load("venues.json", z.array(VenueSchema));
-  const recurring = load("recurring.json", z.array(RecurringSchema));
-  const annual = load("annual.json", z.array(AnnualSchema));
+  const kinds = load(path.join(DATA_DIR, "kinds.json"), z.array(KindSchema)).filter((k) => !k.areas || k.areas.includes(area.id));
+  const places = loadOr(areaFile(area.id, AREA_FILES.places), z.array(PlaceSchema), []);
+  const venues = loadOr(areaFile(area.id, AREA_FILES.venues), z.array(VenueSchema), []);
+  const recurring = loadOr(areaFile(area.id, AREA_FILES.recurring), z.array(RecurringSchema), []);
+  const annual = loadOr(areaFile(area.id, AREA_FILES.annual), z.array(AnnualSchema), []);
   const hidden = loadHidden();
-  const seen = loadSeen();
-  const existing = readJson<{ events: DatedEvent[] }>(path.join(DATA_DIR, "events.json"), { events: [] }).events ?? [];
+  const existing = readJson<{ events: DatedEvent[] }>(eventsFile, { events: [] }).events ?? [];
   const mark = (id: string, r: SeenEntry["r"], t: string) => {
     seen.items[id] = { date: today, r, t: t.slice(0, 90) };
   };
 
-  // 1. New inbox items from event sources.
-  const inbox = loadInbox().filter((i) => sourceById(i.sourceId)?.use === "events" && !seen.items[i.id]);
+  // 1. New inbox items from this area's event sources.
+  const inbox = shared.inbox.filter((i) => {
+    const src = sourceById(i.sourceId);
+    return src?.area === area.id && src.use === "events" && !seen.items[i.id];
+  });
+  // An area with nothing listed and nothing new has nothing to do (a draft with no feeds yet).
+  if (inbox.length === 0 && existing.length === 0) return {};
   const counts = { inbox: inbox.length, undated: 0, past: 0, tooFar: 0, hidden: 0, confirmedRules: 0, listings: 0 };
 
   // 2. Parse in code, drop what has no usable date.
@@ -264,7 +281,7 @@ async function main() {
       };
     });
     try {
-      const { results, counts: tagCounts } = await tagListings(inputs, kinds, log);
+      const { results, counts: tagCounts } = await tagListings(inputs, kinds, log, { home: said(area).name, region: said(area).wide });
       report.tag = tagCounts;
       if (tagCounts.failedBatches > 0) warn(`${tagCounts.failedBatches} tag batch(es) were skipped and will be retried tomorrow`);
       for (const g of fresh) {
@@ -330,10 +347,11 @@ async function main() {
   // 8. What the feeds left out, from each event's own page (pipeline/enrich.ts): time, price, venue and
   // address, and whether it is still on. robots.txt first. If this step fails, the events still go out as they are.
   let listed = events;
-  let pageLog = loadPages();
+  // Until this area's events have been through the page reader, their entries in the log stand as they are.
+  let pageLog: PageLog = Object.fromEntries(events.flatMap((e) => (shared.pages[e.id] ? [[e.id, shared.pages[e.id]]] : [])));
   if (!DRY) {
     try {
-      const got = await enrichEvents(events, pageLog, now, log, { places, known: knownPlaces(loadCatalog().spots, venues) });
+      const got = await enrichEvents(events, shared.pages, now, log, { places, known: knownPlaces(loadCatalog(area.id).spots, venues), box: area.box });
       listed = got.events;
       pageLog = got.pages;
       Object.assign(report, { pages: got.counts });
@@ -346,7 +364,7 @@ async function main() {
 
   const in14 = pacificToDate(addDays(today, 14), 0).toISOString();
   const next14 = checked.events.filter((e) => e.occurrences.some((o) => o.start < in14)).length;
-  if (next14 < 25) warn(`only ${next14} date-worthy events in the next 14 days (target 25). If this lasts three days, add sources before loosening the bar.`);
+  if (area.status === "open" && next14 < 25) warn(`only ${next14} date-worthy events in the next 14 days (target 25). If this lasts three days, add sources before loosening the bar.`);
 
   const usage = getUsage();
   Object.assign(report, {
@@ -361,24 +379,55 @@ async function main() {
     finishedAt: new Date().toISOString(),
   });
   log(`inbox ${counts.inbox}: ${counts.undated} undated, ${counts.past} past, ${counts.confirmedRules} confirmed a rule, ${fresh.length} new event(s), ${kept.length} kept, ${rejected.length} rejected`);
-  log(`events.json: ${checked.events.length} events, ${next14} in the next 14 days. Model cost about $${usage.estimatedCostUsd}`);
+  log(`events.json: ${checked.events.length} events, ${next14} in the next 14 days. Model cost so far about ${usage.estimatedCostUsd}`);
   for (const e of kept) log(`kept ${e.dateScore} [${e.kind}] ${e.title} (${e.zone})`);
   for (const r of rejected.slice(0, 30)) log(`rejected ${r.score} ${r.title}: ${r.why}`);
 
   if (DRY) {
     log("dry run: nothing written");
-    return;
+    return pageLog;
   }
-  writeJson(path.join(DATA_DIR, "events.json"), checked);
-  writeJson(PAGES_FILE, pageLog);
-  writeJson(path.join(DATA_DIR, "recurring.json"), recurring);
-  writeJson(path.join(DATA_DIR, "annual.json"), annual);
-  writeJson(SEEN_FILE, pruneSeen(seen, today));
-  writeJson(path.join(REPORT_DIR, `${today}.json`), report);
-  const removed = pruneInbox(today);
-  if (removed > 0) log(`removed ${removed} old inbox file(s)`);
-  // Supabase keep-alive ping goes here at milestone 6 (PLAN.md section 5).
+  writeJson(eventsFile, checked);
+  if (fs.existsSync(areaFile(area.id, AREA_FILES.recurring))) writeJson(areaFile(area.id, AREA_FILES.recurring), recurring);
+  if (fs.existsSync(areaFile(area.id, AREA_FILES.annual))) writeJson(areaFile(area.id, AREA_FILES.annual), annual);
+  writeJson(areaFile(area.id, path.join("report", `${today}.json`)), report);
+  return pageLog;
 }
+
+async function main() {
+  const now = new Date();
+  const today = pacificDate(now);
+  const seen = loadSeen();
+  const pages = loadPages();
+  const inbox = loadInbox();
+  const keptPages: PageLog = {};
+  for (const area of listAreas()) {
+    // One area failing (a bad file, a feed gone strange) must not cost the others their run.
+    // Each area marks listings as seen on its own copy, kept only if its run finishes: a listing marked
+    // "kept" by a run that then failed to write its events would never be looked at again.
+    const marks: SeenFile = { items: { ...seen.items } };
+    try {
+      Object.assign(keptPages, await runArea(area, { now, today, seen: marks, pages, inbox }));
+      seen.items = marks.items;
+    } catch (err) {
+      failed.push(area.id);
+      console.error(`[pipeline:${area.id}] FAILED: ${describeError(err)}`);
+      // What its events had in the page log is kept, so nothing is asked for twice because of it.
+      for (const e of readJson<{ events: DatedEvent[] }>(areaFile(area.id, AREA_FILES.events), { events: [] }).events ?? []) {
+        if (pages[e.id]) keptPages[e.id] = pages[e.id];
+      }
+    }
+  }
+  if (!DRY) {
+    writeJson(PAGES_FILE, keptPages);
+    writeJson(SEEN_FILE, pruneSeen(seen, today));
+    const removed = pruneInbox(today);
+    if (removed > 0) console.log(`[pipeline] removed ${removed} old inbox file(s)`);
+  }
+  if (failed.length > 0) throw new Error(`${failed.length} area(s) failed: ${failed.join(", ")}`);
+}
+
+const failed: string[] = [];
 
 main().catch((err) => {
   console.error(`[pipeline] FAILED: ${describeError(err)}`);

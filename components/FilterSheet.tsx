@@ -20,6 +20,8 @@ export function FilterSheet({
   today,
   onSurprise,
   onThree,
+  startLabel,
+  homeSet,
 }: {
   open: boolean;
   onOpenChange: (open: boolean) => void;
@@ -30,6 +32,10 @@ export function FilterSheet({
   today: string;
   onSurprise: () => void;
   onThree: () => void;
+  /** the public square that stands in for home in this area ("downtown Oakland") */
+  startLabel: string;
+  /** a home point is set, and it is in this area */
+  homeSet: boolean;
 }) {
   const set = <K extends keyof Filters>(key: K, value: Filters[K]) => onChange({ ...filters, [key]: value });
   // How many of the tucked-away choices are set to something other than the usual.
@@ -198,8 +204,8 @@ export function FilterSheet({
                 { value: "here", label: "Where we are now" },
               ]}
             />
-            {filters.startFrom === "home" && !settings.home && (
-              <p className="field-help">Home is not set yet, so distances start from downtown Oakland. Set it in Settings.</p>
+            {filters.startFrom === "home" && !homeSet && (
+              <p className="field-help">Home is not set yet, so distances start from {startLabel}. Set it in Settings.</p>
             )}
           </div>
         </>

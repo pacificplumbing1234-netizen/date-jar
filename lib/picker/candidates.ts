@@ -337,11 +337,12 @@ function pickIdea(kind: Kind, history: DateEntry[], rng: () => number): string |
 }
 
 /** "Northbrae, Berkeley", but "North Berkeley" rather than "North Berkeley, Berkeley". */
-export function placeLabel(city: string | null | undefined, neighborhood: string | null | undefined): string {
+export function placeLabel(city: string | null | undefined, neighborhood: string | null | undefined, wide = ""): string {
   if (neighborhood && city && !new RegExp(`\\b${city.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}\\b`, "i").test(neighborhood)) {
     return `${neighborhood}, ${city}`;
   }
-  return neighborhood || city || "Bay Area";
+  // `wide` is the area's own name for the whole region, for a listing that names no town at all.
+  return neighborhood || city || wide;
 }
 
 function openedDaysAgo(opened: string | null | undefined, ymd: string): number | null {
@@ -351,18 +352,11 @@ function openedDaysAgo(opened: string | null | undefined, ymd: string): number |
   return Math.max(0, daysBetween(date, ymd));
 }
 
-/** Kinds where the place is a venue and the date depends on its calendar. */
-/**
- * Zones too big to say what is "nearby": whole cities and the widest districts. An event placed
- * only this roughly gets no add-on offered, because a dinner "nearby" could be miles from the venue.
- */
-export const WIDE_ZONES = new Set([
-  "oakland", "east-oakland", "west-oakland", "berkeley", "san-francisco", "alameda", "richmond", "san-leandro", "hayward",
-  "castro-valley", "walnut-creek", "concord", "pleasanton", "livermore", "fremont", "martinez", "vallejo", "san-rafael",
-  "daly-city", "south-san-francisco", "pacifica", "san-mateo", "redwood-city", "palo-alto", "mountain-view", "san-jose",
-  "sf-golden-gate-park", "sf-sunset", "sf-richmond-district", "sf-presidio", "sf-bayview", "half-moon-bay",
-]);
+// Zones too big to say what is "nearby" (whole cities and the widest districts) are marked
+// `wide` in each area's places.json. An event placed only that roughly gets no add-on offered,
+// because a dinner "nearby" could be miles from the venue.
 
+/** Kinds where the place is a venue and the date depends on its calendar. */
 const SCHEDULE_KINDS = new Set(["theater", "comedy-show", "dance", "live-music-free", "live-music"]);
 /** Kinds that run on a schedule of shows, sailings or classes, so opening hours are not the question. */
 const NO_HOURS_KINDS = new Set([...SCHEDULE_KINDS, "ferry-ride", "cooking-class"]);
@@ -707,12 +701,12 @@ export function buildCandidates(catalog: Catalog, windows: DayWindow[], env: Env
               ? ev.neighborhood
                 ? `${ev.venue}, ${placeLabel(ev.city, ev.neighborhood)}`
                 : placeLabel(ev.city, ev.venue)
-              : placeLabel(ev.city ?? zone?.name, ev.neighborhood),
+              : placeLabel(ev.city ?? zone?.name, ev.neighborhood, catalog.area.wideName),
             city: ev.city ?? null,
             point: spot ? { lat: spot.lat, lng: spot.lng } : null,
             address: ev.address ?? null,
             approximate: !exact,
-            near: !exact && Boolean(zone) && !WIDE_ZONES.has(ev.zone),
+            near: !exact && Boolean(zone) && !zone?.wide,
             region: drive?.to ?? null,
           },
           // A street address makes the map link land on the door. Without one, the venue and its town are searched.

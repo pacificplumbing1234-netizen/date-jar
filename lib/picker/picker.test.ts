@@ -33,7 +33,7 @@ import {
 } from "../format";
 import { defaultSettings } from "../storage";
 import { AGENDA_DAYS, AGENDA_TYPES, agendaCounts, agendaFor, agendaPool, agendaTypeOf, narrowAgenda } from "./agenda";
-import { annualRunsOn, buildCandidates, placeLabel, recurringOccursOn, WIDE_ZONES, windowsFor } from "./candidates";
+import { annualRunsOn, buildCandidates, placeLabel, recurringOccursOn, windowsFor } from "./candidates";
 import { estimateDrive, PLACEHOLDER_START, regionOf } from "./geo";
 import { clockMin, openSpans } from "./hours";
 import { buildIcs, calendarStart } from "./links";
@@ -846,7 +846,8 @@ test("a date can be stacked with food or with a second thing to do, and only hon
   for (const c of events.filter((x) => x.place?.approximate && !x.place.near)) {
     assert.deepEqual(addSlots(c, catalog, e, f, pick.candidates), [], `${c.title} is only known to its city`);
   }
-  assert.ok(WIDE_ZONES.has("oakland") && !WIDE_ZONES.has("downtown-berkeley"));
+  const zone = (id: string) => catalog.places.find((p) => p.id === id);
+  assert.ok(zone("oakland")?.wide && !zone("downtown-berkeley")?.wide);
 
   // The words: a second stop is named by its kind and says its own time.
   const main = pick.candidates.find((c) => addSlots(c, catalog, e, f, pick.candidates).some((s) => !s.food))!;

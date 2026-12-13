@@ -142,8 +142,8 @@ function offerPrices(offers: unknown): number[] {
 const ENTITIES: Record<string, string> = { amp: "&", nbsp: " ", quot: '"', apos: "'", lt: "<", gt: ">", "#36": "$", "#036": "$", "#39": "'", "#8217": "'", "#8211": "-", "#8212": "-" };
 const decode = (text: string) => text.replace(/&(#?\w+);/g, (whole, name: string) => ENTITIES[name.toLowerCase()] ?? whole);
 
-/** The Bay Area and a bit around it. A point outside is a mistake on the page, not a venue. */
-const inRange = (lat: number, lng: number) => lat > 36.8 && lat < 38.7 && lng > -123.3 && lng < -121.3;
+/** California, roughly. A point outside is a mistake on the page, not a venue. The event's own area is the tighter test (enrich.ts). */
+const inRange = (lat: number, lng: number) => lat > 32.3 && lat < 42.1 && lng > -124.6 && lng < -114.0;
 const num = (v: unknown) => (typeof v === "number" ? v : typeof v === "string" && /^-?\d+(\.\d+)?$/.test(v.trim()) ? Number(v) : NaN);
 /** A short piece of text from structured data, with any HTML entities a careless page left in it turned back into characters. */
 function words(v: unknown, max = 120): string | null {

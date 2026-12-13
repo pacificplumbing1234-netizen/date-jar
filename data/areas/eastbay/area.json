@@ -1,0 +1,25 @@
+{
+  "id": "eastbay",
+  "name": "East Bay",
+  "covers": "Oakland, Berkeley and around the bay",
+  "wideName": "Bay Area",
+  "nameSaid": "the East Bay",
+  "wideSaid": "the Bay Area",
+  "status": "open",
+  "default": true,
+  "timeZone": "America/Los_Angeles",
+  "start": {
+    "label": "downtown Oakland",
+    "lat": 37.8053,
+    "lng": -122.2725
+  },
+  "box": {
+    "south": 36.9,
+    "west": -123.2,
+    "north": 38.6,
+    "east": -121.4
+  },
+  "neighbors": [],
+  "rules": "bay",
+  "transit": "BART"
+}

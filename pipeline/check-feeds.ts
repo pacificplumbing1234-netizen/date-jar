@@ -1,6 +1,6 @@
 /**
  * npm run feeds:check
- * Fetches every source, records health in data/feeds-health.json, prints a table.
+ * Fetches every source of every area, records health in data/feeds-health.json, prints a table.
  * A feed is marked disabled when it fails twice in a row or has nothing newer
  * than 14 days. The pipeline skips disabled feeds; a later passing check
  * re-enables them automatically.
@@ -95,7 +95,7 @@ async function main() {
   const prevById = new Map((previous?.feeds ?? []).map((f) => [f.id, f]));
   const limit = pLimit(8);
   const feeds = await Promise.all(
-    // Sources switched off in sources.ts are not contacted at all.
+    // Sources switched off in their area's sources.json are not contacted at all.
     SOURCES.filter((s) => s.enabled).map((s) => limit(() => checkOne(s, prevById.get(s.id)))),
   );
 
@@ -105,6 +105,7 @@ async function main() {
   console.table(
     feeds.map((f) => ({
       source: f.id,
+      area: SOURCES.find((s) => s.id === f.id)?.area ?? "-",
       http: f.status || "-",
       ok: f.ok ? "yes" : "NO",
       items: f.itemCount,
@@ -121,7 +122,7 @@ async function main() {
   );
   const live = feeds.filter((f) => f.ok && !f.disabled).length;
   const off = SOURCES.length - feeds.length;
-  console.log(`${live} of ${feeds.length} feeds live (${off} switched off in sources.ts). Wrote data/feeds-health.json`);
+  console.log(`${live} of ${feeds.length} feeds live (${off} switched off in sources.json). Wrote data/feeds-health.json`);
 }
 
 main().catch((err) => {

@@ -1,0 +1,39 @@
+name: Food ratings
+
+# Holds every place to eat or drink to the bar in lib/quality.ts. A few places a day, so the
+# whole catalog is looked at about once a month and the run stays inside the free allowance of
+# Google's Places API. Without the GOOGLE_PLACES_API_KEY secret it does nothing at all.
+on:
+  schedule:
+    - cron: "43 13 * * *" # about 5:43am PST, after the daily events run
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: data-writes
+  cancel-in-progress: false
+
+jobs:
+  ratings:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run ratings
+        env:
+          GOOGLE_PLACES_API_KEY: ${{ secrets.GOOGLE_PLACES_API_KEY }}
+      # Never publish data that would fail the build.
+      - run: npm run validate
+      - name: Commit
+        run: |
+          git config user.name "date-jar-bot"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet || (git commit -m "food: rating checks $(TZ=America/Los_Angeles date +%F)" && git pull --rebase && git push)

@@ -5,6 +5,8 @@
     "aliases": [
       "oakland"
     ],
+    "wide": true,
+    "geocodeQuery": "Oakland, California",
     "lat": 37.80446,
     "lng": -122.27136
   },
@@ -14,6 +16,7 @@
     "aliases": [
       "downtown oakland"
     ],
+    "geocodeQuery": "Downtown Oakland, Oakland, California",
     "lat": 37.80363,
     "lng": -122.27152
   },
@@ -24,6 +27,7 @@
       "uptown oakland",
       "uptown"
     ],
+    "geocodeQuery": "Uptown, Oakland, California",
     "lat": 37.80928,
     "lng": -122.26995
   },
@@ -33,6 +37,7 @@
     "aliases": [
       "old oakland"
     ],
+    "geocodeQuery": "Old Oakland, Oakland, California",
     "lat": 37.80132,
     "lng": -122.27469
   },
@@ -43,6 +48,7 @@
       "oakland chinatown",
       "oakland's chinatown"
     ],
+    "geocodeQuery": "Chinatown, Oakland, California",
     "lat": 37.79993,
     "lng": -122.27024
   },
@@ -52,6 +58,7 @@
     "aliases": [
       "jack london"
     ],
+    "geocodeQuery": "Jack London Square, Oakland, California",
     "lat": 37.79579,
     "lng": -122.27469
   },
@@ -62,6 +69,7 @@
       "lake merritt",
       "lakeside park"
     ],
+    "geocodeQuery": "Lake Merritt, Oakland, California",
     "lat": 37.80462,
     "lng": -122.25625
   },
@@ -72,6 +80,7 @@
       "grand lake",
       "lakeshore"
     ],
+    "geocodeQuery": "Grand Lake Theatre, Oakland, California",
     "lat": 37.8116,
     "lng": -122.24734
   },
@@ -81,6 +90,7 @@
     "aliases": [
       "temescal"
     ],
+    "geocodeQuery": "Temescal, Oakland, California",
     "lat": 37.83599,
     "lng": -122.2626
   },
@@ -90,6 +100,7 @@
     "aliases": [
       "rockridge"
     ],
+    "geocodeQuery": "Rockridge, Oakland, California",
     "lat": 37.84476,
     "lng": -122.25126
   },
@@ -99,6 +110,7 @@
     "aliases": [
       "piedmont ave"
     ],
+    "geocodeQuery": "Piedmont Avenue, Oakland, California",
     "lat": 37.8277,
     "lng": -122.251
   },
@@ -108,6 +120,7 @@
     "aliases": [
       "fruitvale"
     ],
+    "geocodeQuery": "Fruitvale, Oakland, California",
     "lat": 37.77485,
     "lng": -122.2241
   },
@@ -117,6 +130,7 @@
     "aliases": [
       "dimond"
     ],
+    "geocodeQuery": "Dimond District, Oakland, California",
     "lat": 37.79978,
     "lng": -122.21458
   },
@@ -126,6 +140,7 @@
     "aliases": [
       "laurel district"
     ],
+    "geocodeQuery": "Laurel, Oakland, California",
     "lat": 37.79122,
     "lng": -122.19718
   },
@@ -135,6 +150,7 @@
     "aliases": [
       "montclair"
     ],
+    "geocodeQuery": "Montclair, Oakland, California",
     "lat": 37.82677,
     "lng": -122.20967
   },
@@ -144,6 +160,8 @@
     "aliases": [
       "west oakland"
     ],
+    "wide": true,
+    "geocodeQuery": "West Oakland, Oakland, California",
     "lat": 37.80489,
     "lng": -122.29518
   },
@@ -153,6 +171,8 @@
     "aliases": [
       "east oakland"
     ],
+    "wide": true,
+    "geocodeQuery": "East Oakland, Oakland, California",
     "lat": 37.77467,
     "lng": -122.21181
   },
@@ -162,6 +182,8 @@
     "aliases": [
       "berkeley"
     ],
+    "wide": true,
+    "geocodeQuery": "Berkeley, California",
     "lat": 37.87084,
     "lng": -122.27286
   },
@@ -171,6 +193,7 @@
     "aliases": [
       "downtown berkeley"
     ],
+    "geocodeQuery": "Downtown Berkeley, Berkeley, California",
     "lat": 37.8701,
     "lng": -122.26814
   },
@@ -181,6 +204,7 @@
       "north berkeley",
       "gourmet ghetto"
     ],
+    "geocodeQuery": "North Berkeley, Berkeley, California",
     "lat": 37.87397,
     "lng": -122.28344
   },
@@ -190,6 +214,7 @@
     "aliases": [
       "south berkeley"
     ],
+    "geocodeQuery": "South Berkeley, Berkeley, California",
     "lat": 37.85773,
     "lng": -122.27282
   },
@@ -199,6 +224,7 @@
     "aliases": [
       "west berkeley"
     ],
+    "geocodeQuery": "West Berkeley, Berkeley, California",
     "lat": 37.86895,
     "lng": -122.29683
   },
@@ -209,6 +235,7 @@
       "fourth street",
       "4th street berkeley"
     ],
+    "geocodeQuery": "Fourth Street, Berkeley, California",
     "lat": 37.86467,
     "lng": -122.29895
   },
@@ -218,6 +245,7 @@
     "aliases": [
       "elmwood"
     ],
+    "geocodeQuery": "Elmwood, Berkeley, California",
     "lat": 37.85778,
     "lng": -122.25387
   },
@@ -227,6 +255,7 @@
     "aliases": [
       "telegraph ave"
     ],
+    "geocodeQuery": "Telegraph Avenue, Berkeley, California",
     "lat": 37.8614,
     "lng": -122.25897
   },
@@ -237,6 +266,7 @@
       "uc berkeley",
       "cal campus"
     ],
+    "geocodeQuery": "Sather Tower, Berkeley, California",
     "lat": 37.87206,
     "lng": -122.25783
   },
@@ -246,6 +276,7 @@
     "aliases": [
       "berkeley marina"
     ],
+    "geocodeQuery": "Berkeley Marina, Berkeley, California",
     "lat": 37.86787,
     "lng": -122.31305
   },
@@ -255,6 +286,7 @@
     "aliases": [
       "solano ave"
     ],
+    "geocodeQuery": "Solano Avenue, Albany, California",
     "lat": 37.89025,
     "lng": -122.29915
   },
@@ -264,6 +296,7 @@
     "aliases": [
       "emeryville"
     ],
+    "geocodeQuery": "Emeryville, California",
     "lat": 37.83141,
     "lng": -122.28653
   },
@@ -273,6 +306,8 @@
     "aliases": [
       "alameda"
     ],
+    "wide": true,
+    "geocodeQuery": "Alameda City Hall, Alameda, California",
     "lat": 37.76646,
     "lng": -122.2435
   },
@@ -282,6 +317,7 @@
     "aliases": [
       "albany"
     ],
+    "geocodeQuery": "Albany, California",
     "lat": 37.88716,
     "lng": -122.29835
   },
@@ -291,6 +327,7 @@
     "aliases": [
       "el cerrito"
     ],
+    "geocodeQuery": "El Cerrito, California",
     "lat": 37.91541,
     "lng": -122.30141
   },
@@ -300,6 +337,8 @@
     "aliases": [
       "richmond"
     ],
+    "wide": true,
+    "geocodeQuery": "Richmond, California",
     "lat": 37.93576,
     "lng": -122.34775
   },
@@ -309,6 +348,7 @@
     "aliases": [
       "point richmond"
     ],
+    "geocodeQuery": "Point Richmond, Richmond, California",
     "lat": 37.92629,
     "lng": -122.38572
   },
@@ -318,6 +358,7 @@
     "aliases": [
       "piedmont"
     ],
+    "geocodeQuery": "Piedmont, California",
     "lat": 37.82437,
     "lng": -122.23163
   },
@@ -327,6 +368,8 @@
     "aliases": [
       "san leandro"
     ],
+    "wide": true,
+    "geocodeQuery": "San Leandro, California",
     "lat": 37.72493,
     "lng": -122.15608
   },
@@ -336,6 +379,8 @@
     "aliases": [
       "hayward"
     ],
+    "wide": true,
+    "geocodeQuery": "Hayward, California",
     "lat": 37.66882,
     "lng": -122.0808
   },
@@ -345,6 +390,8 @@
     "aliases": [
       "castro valley"
     ],
+    "wide": true,
+    "geocodeQuery": "Castro Valley, California",
     "lat": 37.71361,
     "lng": -122.07157
   },
@@ -354,6 +401,7 @@
     "aliases": [
       "orinda"
     ],
+    "geocodeQuery": "Orinda, California",
     "lat": 37.87715,
     "lng": -122.17969
   },
@@ -363,6 +411,7 @@
     "aliases": [
       "lafayette"
     ],
+    "geocodeQuery": "Lafayette, California",
     "lat": 37.88576,
     "lng": -122.11802
   },
@@ -372,6 +421,8 @@
     "aliases": [
       "walnut creek"
     ],
+    "wide": true,
+    "geocodeQuery": "Walnut Creek, California",
     "lat": 37.90207,
     "lng": -122.06187
   },
@@ -381,6 +432,8 @@
     "aliases": [
       "concord"
     ],
+    "wide": true,
+    "geocodeQuery": "Concord, California",
     "lat": 37.97685,
     "lng": -122.03356
   },
@@ -390,6 +443,8 @@
     "aliases": [
       "pleasanton"
     ],
+    "wide": true,
+    "geocodeQuery": "Pleasanton, California",
     "lat": 37.66243,
     "lng": -121.87468
   },
@@ -399,6 +454,8 @@
     "aliases": [
       "livermore"
     ],
+    "wide": true,
+    "geocodeQuery": "Livermore, California",
     "lat": 37.68206,
     "lng": -121.76805
   },
@@ -408,6 +465,8 @@
     "aliases": [
       "fremont"
     ],
+    "wide": true,
+    "geocodeQuery": "Fremont, California",
     "lat": 37.54827,
     "lng": -121.98857
   },
@@ -417,6 +476,8 @@
     "aliases": [
       "martinez"
     ],
+    "wide": true,
+    "geocodeQuery": "Martinez, California",
     "lat": 38.01389,
     "lng": -122.13387
   },
@@ -426,6 +487,8 @@
     "aliases": [
       "vallejo"
     ],
+    "wide": true,
+    "geocodeQuery": "Vallejo, California",
     "lat": 38.10409,
     "lng": -122.25664
   },
@@ -436,6 +499,8 @@
       "san francisco",
       "sf"
     ],
+    "wide": true,
+    "geocodeQuery": "San Francisco, California",
     "lat": 37.78794,
     "lng": -122.40752
   },
@@ -447,6 +512,7 @@
       "downtown san francisco",
       "downtown sf"
     ],
+    "geocodeQuery": "Union Square, San Francisco, California",
     "lat": 37.78794,
     "lng": -122.40752
   },
@@ -458,6 +524,7 @@
       "south of market",
       "yerba buena"
     ],
+    "geocodeQuery": "South of Market, San Francisco, California",
     "lat": 37.78089,
     "lng": -122.40095
   },
@@ -468,6 +535,7 @@
       "mission district",
       "the mission"
     ],
+    "geocodeQuery": "Mission District, San Francisco, California",
     "lat": 37.76786,
     "lng": -122.4006
   },
@@ -477,6 +545,7 @@
     "aliases": [
       "castro"
     ],
+    "geocodeQuery": "Castro District, San Francisco, California",
     "lat": 37.76086,
     "lng": -122.43496
   },
@@ -486,6 +555,7 @@
     "aliases": [
       "haight"
     ],
+    "geocodeQuery": "Haight-Ashbury, San Francisco, California",
     "lat": 37.77003,
     "lng": -122.44698
   },
@@ -495,6 +565,8 @@
     "aliases": [
       "golden gate park"
     ],
+    "wide": true,
+    "geocodeQuery": "Golden Gate Park, San Francisco, California",
     "lat": 37.76937,
     "lng": -122.48218
   },
@@ -506,6 +578,8 @@
       "inner richmond",
       "outer richmond"
     ],
+    "wide": true,
+    "geocodeQuery": "Richmond District, San Francisco, California",
     "lat": 37.78064,
     "lng": -122.4726
   },
@@ -517,6 +591,8 @@
       "inner sunset",
       "outer sunset"
     ],
+    "wide": true,
+    "geocodeQuery": "Sunset District, San Francisco, California",
     "lat": 37.75354,
     "lng": -122.49525
   },
@@ -526,6 +602,7 @@
     "aliases": [
       "north beach"
     ],
+    "geocodeQuery": "North Beach, San Francisco, California",
     "lat": 37.80117,
     "lng": -122.409
   },
@@ -536,6 +613,7 @@
       "sf chinatown",
       "san francisco chinatown"
     ],
+    "geocodeQuery": "Chinatown, San Francisco, California",
     "lat": 37.7943,
     "lng": -122.40638
   },
@@ -546,6 +624,7 @@
       "fisherman's wharf",
       "pier 39"
     ],
+    "geocodeQuery": "Fisherman's Wharf, San Francisco, California",
     "lat": 37.80813,
     "lng": -122.41659
   },
@@ -556,6 +635,7 @@
       "embarcadero",
       "ferry building"
     ],
+    "geocodeQuery": "Ferry Building, San Francisco, California",
     "lat": 37.79555,
     "lng": -122.39347
   },
@@ -566,6 +646,7 @@
       "marina district",
       "fort mason"
     ],
+    "geocodeQuery": "Marina District, San Francisco, California",
     "lat": 37.80298,
     "lng": -122.43747
   },
@@ -575,6 +656,8 @@
     "aliases": [
       "presidio"
     ],
+    "wide": true,
+    "geocodeQuery": "Presidio of San Francisco, California",
     "lat": 37.79879,
     "lng": -122.46458
   },
@@ -584,6 +667,7 @@
     "aliases": [
       "hayes valley"
     ],
+    "geocodeQuery": "Hayes Valley, San Francisco, California",
     "lat": 37.77669,
     "lng": -122.42294
   },
@@ -593,6 +677,7 @@
     "aliases": [
       "civic center"
     ],
+    "geocodeQuery": "Civic Center, San Francisco, California",
     "lat": 37.77959,
     "lng": -122.41679
   },
@@ -602,6 +687,7 @@
     "aliases": [
       "dogpatch"
     ],
+    "geocodeQuery": "Dogpatch, San Francisco, California",
     "lat": 37.7607,
     "lng": -122.3892
   },
@@ -611,6 +697,7 @@
     "aliases": [
       "potrero hill"
     ],
+    "geocodeQuery": "Potrero Hill, San Francisco, California",
     "lat": 37.75658,
     "lng": -122.39914
   },
@@ -620,6 +707,7 @@
     "aliases": [
       "japantown"
     ],
+    "geocodeQuery": "Japantown, San Francisco, California",
     "lat": 37.78558,
     "lng": -122.42981
   },
@@ -629,6 +717,7 @@
     "aliases": [
       "nob hill"
     ],
+    "geocodeQuery": "Nob Hill, San Francisco, California",
     "lat": 37.79448,
     "lng": -122.41559
   },
@@ -638,6 +727,8 @@
     "aliases": [
       "bayview"
     ],
+    "wide": true,
+    "geocodeQuery": "Bayview, San Francisco, California",
     "lat": 37.71529,
     "lng": -122.39348
   },
@@ -647,6 +738,7 @@
     "aliases": [
       "treasure island"
     ],
+    "geocodeQuery": "Treasure Island, San Francisco, California",
     "lat": 37.82381,
     "lng": -122.37041
   },
@@ -656,6 +748,7 @@
     "aliases": [
       "sausalito"
     ],
+    "geocodeQuery": "Sausalito, California",
     "lat": 37.85903,
     "lng": -122.48547
   },
@@ -665,6 +758,7 @@
     "aliases": [
       "mill valley"
     ],
+    "geocodeQuery": "Mill Valley, California",
     "lat": 37.90604,
     "lng": -122.54498
   },
@@ -674,6 +768,8 @@
     "aliases": [
       "san rafael"
     ],
+    "wide": true,
+    "geocodeQuery": "San Rafael, California",
     "lat": 37.97478,
     "lng": -122.53167
   },
@@ -683,6 +779,7 @@
     "aliases": [
       "tiburon"
     ],
+    "geocodeQuery": "Tiburon, California",
     "lat": 37.87753,
     "lng": -122.46081
   },
@@ -692,6 +789,8 @@
     "aliases": [
       "daly city"
     ],
+    "wide": true,
+    "geocodeQuery": "Daly City, California",
     "lat": 37.69048,
     "lng": -122.47267
   },
@@ -701,6 +800,8 @@
     "aliases": [
       "south san francisco"
     ],
+    "wide": true,
+    "geocodeQuery": "South San Francisco, California",
     "lat": 37.65354,
     "lng": -122.41687
   },
@@ -710,6 +811,8 @@
     "aliases": [
       "pacifica"
     ],
+    "wide": true,
+    "geocodeQuery": "Pacifica, California",
     "lat": 37.59804,
     "lng": -122.49952
   },
@@ -719,6 +822,8 @@
     "aliases": [
       "san mateo"
     ],
+    "wide": true,
+    "geocodeQuery": "San Mateo, California",
     "lat": 37.4969,
     "lng": -122.33306
   },
@@ -728,6 +833,8 @@
     "aliases": [
       "redwood city"
     ],
+    "wide": true,
+    "geocodeQuery": "Redwood City, California",
     "lat": 37.48632,
     "lng": -122.23252
   },
@@ -737,6 +844,8 @@
     "aliases": [
       "palo alto"
     ],
+    "wide": true,
+    "geocodeQuery": "Palo Alto, California",
     "lat": 37.44433,
     "lng": -122.15985
   },
@@ -746,6 +855,8 @@
     "aliases": [
       "mountain view"
     ],
+    "wide": true,
+    "geocodeQuery": "Mountain View, California",
     "lat": 37.38939,
     "lng": -122.08321
   },
@@ -755,6 +866,8 @@
     "aliases": [
       "half moon bay"
     ],
+    "wide": true,
+    "geocodeQuery": "Half Moon Bay, California",
     "lat": 37.46355,
     "lng": -122.42859
   },
@@ -764,6 +877,8 @@
     "aliases": [
       "san jose"
     ],
+    "wide": true,
+    "geocodeQuery": "San Jose, California",
     "lat": 37.33617,
     "lng": -121.89059
   }

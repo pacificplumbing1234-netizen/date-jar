@@ -83,7 +83,7 @@ export function PartnerSection({ jar }: { jar: Jar }) {
 
   async function send() {
     if (!code) return;
-    const text = `Join my ${APP_NAME}. Open the app, go to Settings, tap “I have a code” and type ${spaced(code.code)}. It works for ${code.hours} hours. ${window.location.origin}`;
+    const text = `Join my ${APP_NAME}. Open the app, go to Settings, tap “I have a code” and type ${spaced(code.code)}. It works for ${code.hours} hours. ${window.location.origin}${window.location.pathname === "/" ? "" : window.location.pathname}`;
     try {
       if (navigator.share) await navigator.share({ text });
       else {

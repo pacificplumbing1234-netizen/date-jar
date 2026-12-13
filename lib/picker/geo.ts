@@ -8,8 +8,9 @@ export interface Point {
 }
 
 /**
- * Stand-in start point until a home point is set on the phone: Frank H. Ogawa
- * Plaza in downtown Oakland, a public square. Never the real home (section 10).
+ * The East Bay's stand-in start point: Frank H. Ogawa Plaza in downtown Oakland, a
+ * public square. Never the real home (section 10). The app takes each area's own
+ * from its area.json (`start`); this copy is what tests and local runs use.
  */
 export const PLACEHOLDER_START: Point = { lat: 37.8053, lng: -122.2725 };
 
@@ -23,7 +24,13 @@ export function kmBetween(a: Point, b: Point): number {
   return 6371 * 2 * Math.asin(Math.min(1, Math.sqrt(h)));
 }
 
-/** Which side of the water a point is on. Rough boxes, good enough for tolls. */
+/**
+ * Which side of San Francisco Bay a point is on. Rough boxes, good enough for tolls.
+ * This is the one piece of local geography the code knows (an area asks for it with
+ * "rules": "bay"). The boxes are fixed places on the map, so a point anywhere else
+ * in the state comes out "eastbay", meaning only "not across that water": no toll,
+ * no bridge, no parking charge is ever added in another town.
+ */
 export function regionOf(p: Point): Region {
   // San Francisco proper (Treasure Island included).
   if (p.lat >= 37.7 && p.lat < 37.84 && p.lng <= -122.355) return "sf";

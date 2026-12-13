@@ -68,9 +68,10 @@ const usdRange = z
   .refine(([lo, hi]) => hi >= lo, "range must be [low, high]");
 const weekday = z.number().int().min(0).max(6);
 const month = z.number().int().min(1).max(12);
-// Rough box around the greater Bay Area: a coordinate outside it is a geocoding mistake.
-const lat = z.number().min(36.9).max(38.6);
-const lng = z.number().min(-123.2).max(-121.4);
+// California, roughly. The tighter check is each area's own box (`box` in its area.json,
+// tested by `npm run validate`): a point outside that is a geocoding mistake.
+const lat = z.number().min(32.3).max(42.1);
+const lng = z.number().min(-124.6).max(-114.0);
 
 export const VibeSchema = z.enum(VIBES);
 export const SettingSchema = z.enum(SETTINGS);
@@ -91,6 +92,8 @@ export const KindSchema = z.object({
   extraFoodForTwo: usdRange.optional(),
   /** Template kinds only: one is drawn so the idea is concrete ("Cook a new cuisine: Ethiopian"). */
   ideas: z.array(text).optional(),
+  /** Only offered in these areas (a ride on one city's rail line). Missing means everywhere. */
+  areas: z.array(id).optional(),
 });
 
 const CostForTwoSchema = z.union([usdRange, z.literal("free"), z.null()]);
@@ -116,6 +119,17 @@ export const HoursSchema = z.object({
   /** The page the hours were read from, when it is not `url`. */
   source: url.nullish(),
 });
+
+/**
+ * What the public rating said the last time it was looked at (lib/quality.ts, `npm run ratings`).
+ * Only the verdict and the day are kept: the rating itself belongs to the service it came from
+ * and is never written into this repo.
+ * pass = clears the area's bar. new = opened too recently to have enough reviews, and what it has is good.
+ * below = under the bar. few = too few reviews to say. closed = the service says it has shut.
+ * missing = the service does not know the place.
+ */
+export const QUALITY_VERDICTS = ["pass", "new", "below", "few", "closed", "missing"] as const;
+export const QualitySchema = z.object({ checked: ymd, verdict: z.enum(QUALITY_VERDICTS) });
 
 export const SpotSchema = z.object({
   id,
@@ -150,6 +164,10 @@ export const SpotSchema = z.object({
     .string()
     .regex(/^\d{4}-\d{2}(-\d{2})?$/)
     .nullish(),
+  /** The place's id at Google Maps, which may be kept; found once by `npm run ratings`. */
+  googlePlaceId: z.string().min(8).nullish(),
+  /** A food place's last rating check. Missing means it has not been looked at yet. */
+  quality: QualitySchema.nullish(),
   /** Our words, 15 words at most. */
   tips: text.nullish(),
   /** Official page that was actually opened. */
@@ -272,6 +290,7 @@ export const AnnualSchema = z.object({
   confirmedDates: z.array(ymd).optional(),
 });
 
+/** The sides of San Francisco Bay (lib/picker/geo.ts). Any point that is not across that water counts as "eastbay", wherever it is. */
 export const REGIONS = ["eastbay", "sf", "marin", "peninsula"] as const;
 
 /** Zone centroid: neighborhood-level precision is enough for distance bands. */
@@ -280,6 +299,10 @@ export const PlaceSchema = z.object({
   name: text,
   /** Lowercase strings that mean this place in a listing ("downtown berkeley", "(berkeley)"). */
   aliases: z.array(z.string().min(2)),
+  /** Too big to say what is "nearby" (a whole city): an event placed only this roughly is offered no second stop. */
+  wide: z.boolean().optional(),
+  /** Search string used once to find it on OpenStreetMap (scripts/geocode.ts). */
+  geocodeQuery: z.string().nullish(),
   lat,
   lng,
 });
@@ -289,8 +312,87 @@ export const VenueSchema = z.object({
   name: text,
   aliases: z.array(z.string().min(2)),
   zone: id,
+  geocodeQuery: z.string().nullish(),
   lat: lat.nullish(),
   lng: lng.nullish(),
+});
+
+/**
+ * The bar a food place has to clear (lib/quality.ts). An area states only what it changes:
+ * a small town has fewer reviewers, so it may ask for fewer reviews, never for a lower rating
+ * without Blake saying so.
+ */
+export const FoodBarSchema = z.object({
+  /** the public rating a place needs to get in */
+  minRating: z.number().min(3).max(5),
+  /** a place already in stays until it falls under this, so one bad month does not drop it */
+  keepRating: z.number().min(3).max(5),
+  /** fewer reviews than this and the average means little */
+  minReviews: z.number().int().min(1),
+  /** the same, for a place that opened in the last `newDays` */
+  minReviewsNew: z.number().int().min(1),
+  newDays: z.number().int().min(1),
+});
+export type FoodBar = z.infer<typeof FoodBarSchema>;
+
+/** Local geography the code knows by name. "bay": the bridges, their toll and San Francisco parking (lib/picker/geo.ts). */
+export const AREA_RULES = ["bay"] as const;
+/** Paths the site already uses, so no area can be called one of them. */
+export const RESERVED_AREA_IDS = ["about", "api", "icons", "catalog", "a", "area", "areas", "settings"] as const;
+
+/**
+ * One area the app covers: a town and what is in reach of it. Everything about a place that
+ * used to be written into the code lives here, in `data/areas/<id>/area.json`, beside that
+ * area's own places, rules, events, zones, venues and feeds. How to open one: docs/new-area.md.
+ */
+export const AreaSchema = z.object({
+  id: id.refine((v) => !(RESERVED_AREA_IDS as readonly string[]).includes(v), "that word is a page of the site"),
+  /** As Settings and the chooser say it: "East Bay". */
+  name: text,
+  /** One line under the name: the towns it takes in. */
+  covers: text,
+  /** What to call the whole region when a listing names no town ("Bay Area"). */
+  wideName: text,
+  /** The two names as they are said inside a sentence, when that differs: "the East Bay", "the Bay Area". A town's name ("Chico") needs neither. */
+  nameSaid: text.optional(),
+  wideSaid: text.optional(),
+  /** open: offered in the app. draft: being built, reachable by its own link and never offered. */
+  status: z.enum(["open", "draft"]),
+  /** The area served at the site's front door. Exactly one. */
+  default: z.boolean().optional(),
+  /** Pacific time only, until the clock code (lib/picker/time.ts) is taught another zone. */
+  timeZone: z.literal("America/Los_Angeles"),
+  /** A public square that stands in for home until one is set. Never anyone's home. */
+  start: z.object({ label: text, lat, lng }),
+  /** Every place in the area lies inside this box, and a typed home address is looked for inside it. */
+  box: z
+    .object({ south: lat, west: lng, north: lat, east: lng })
+    .refine((b) => b.north > b.south && b.east > b.west, "a box runs south to north and west to east"),
+  /** Areas near enough that their places are offered here too, as longer drives. */
+  neighbors: z.array(id),
+  rules: z.enum(AREA_RULES).nullish(),
+  /** The local rail, named on a card when a place is easy by it ("BART"). */
+  transit: text.nullish(),
+  foodBar: FoodBarSchema.partial().optional(),
+});
+
+/** An event feed (pipeline/sources.ts explains each field). Kept beside its area in `sources.json`. */
+export const SourceSchema = z.object({
+  id,
+  name: text,
+  url,
+  homepage: url,
+  use: z.enum(["events", "openings"]),
+  originality: z.union([z.literal(1), z.literal(2), z.literal(3)]),
+  enabled: z.boolean(),
+  notes: z.string().optional(),
+  format: z.enum(["rss", "ics"]).optional(),
+  dates: z.enum(["title", "pubdate", "event"]).optional(),
+  place: z.object({ venue: z.string().optional(), city: z.string().optional(), zone: z.string().optional() }).optional(),
+  keep: z.array(z.string()).optional(),
+  drop: z.array(z.string()).optional(),
+  maxItems: z.number().int().positive().optional(),
+  lookaheadDays: z.number().int().positive().optional(),
 });
 
 export const HiddenSchema = z.object({ ids: z.array(z.string()), urls: z.array(z.string()) });
@@ -310,9 +412,16 @@ export type Recurring = z.infer<typeof RecurringSchema>;
 export type Annual = z.infer<typeof AnnualSchema>;
 export type Place = z.infer<typeof PlaceSchema>;
 export type Venue = z.infer<typeof VenueSchema>;
+export type Area = z.infer<typeof AreaSchema>;
+export type Quality = z.infer<typeof QualitySchema>;
+
 
 /** Everything the picker needs, shipped to the phone as one object. */
 export interface Catalog {
+  /** The area this catalog is for. */
+  area: Area;
+  /** Every area the app offers (the open ones), for the chooser in Settings. */
+  areas: import("./area").AreaChoice[];
   kinds: Kind[];
   spots: Spot[];
   events: DatedEvent[];

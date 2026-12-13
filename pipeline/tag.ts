@@ -112,11 +112,13 @@ export async function tagListings(
   items: TagInput[],
   kinds: Kind[],
   log: (msg: string) => void,
+  /** where the couple lives and what counts as too far, said the way the area says it ("the East Bay", "the Bay Area") */
+  where: { home: string; region: string } = { home: "the East Bay", region: "the Bay Area" },
 ): Promise<{ results: Map<string, Tagged>; counts: TagCounts }> {
   // Events can be any kind that is not a home date.
   const eligible = kinds.filter((k) => k.source !== "template");
   const kindIds = eligible.map((k) => k.id) as [string, ...string[]];
-  const system = `${loadPrompt("tag")}\n\nKinds:\n${eligible.map((k) => `- ${k.id}: ${k.name}. ${k.blurb}`).join("\n")}`;
+  const system = `${loadPrompt("tag").replaceAll("{{home}}", where.home).replaceAll("{{region}}", where.region)}\n\nKinds:\n${eligible.map((k) => `- ${k.id}: ${k.name}. ${k.blurb}`).join("\n")}`;
   const schema = schemaFor(kindIds);
 
   const batches: TagInput[][] = [];

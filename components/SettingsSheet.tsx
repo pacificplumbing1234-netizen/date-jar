@@ -8,9 +8,10 @@ import { ChevronDown, LocateFixed } from "lucide-react";
 import Link from "next/link";
 import { useState } from "react";
 import { toast } from "sonner";
+import { inBox, said, type AreaChoice } from "@/lib/area";
 import { currentPosition, geocodeAddress } from "@/lib/geocode-home";
 import type { Settings } from "@/lib/picker/types";
-import { CUISINE_LABEL, type CuisineFamily } from "@/lib/schema";
+import { CUISINE_LABEL, type Area, type CuisineFamily } from "@/lib/schema";
 import { ChipGroup } from "./ChipGroup";
 import { Sheet } from "./Sheet";
 
@@ -70,6 +71,9 @@ export function SettingsSheet({
   jar,
   ritual,
   onRitual,
+  area,
+  areas,
+  onArea,
 }: {
   open: boolean;
   onOpenChange: (open: boolean) => void;
@@ -82,12 +86,19 @@ export function SettingsSheet({
   /** jar night: the evening the two of you pick the next date, or null when none is set */
   ritual: Ritual | null;
   onRitual: (ritual: Ritual | null) => void;
+  /** the area this page is for */
+  area: Area;
+  /** every area on offer. The choice is only shown when there is more than one. */
+  areas: AreaChoice[];
+  onArea: (next: AreaChoice) => void;
 }) {
   const [address, setAddress] = useState("");
   const [busy, setBusy] = useState(false);
   // The two food lists are set once and then left alone, so each stays folded to a line until it is tapped.
   const [food, setFood] = useState<"foodLove" | "foodSkip" | null>(null);
   const set = <K extends keyof Settings>(key: K, value: Settings[K]) => onChange({ ...settings, [key]: value });
+  // A home saved while in another area is kept, and simply not used here.
+  const homeHere = Boolean(settings.home && inBox(area, settings.home));
 
   /** Loving a kind of food un-skips it, and the other way round: it cannot be both. */
   const toggleFood = (list: "foodLove" | "foodSkip", family: CuisineFamily) => {
@@ -105,9 +116,9 @@ export function SettingsSheet({
     if (!q || busy) return;
     setBusy(true);
     try {
-      const hit = await geocodeAddress(q);
+      const hit = await geocodeAddress(q, area);
       if (!hit) {
-        toast("Could not find that address", { description: "Try adding the city." });
+        toast("Could not find that address", { description: areas.length > 1 ? `Try adding the city. It has to be in ${said(area).name}.` : "Try adding the city." });
         return;
       }
       set("home", hit.point);
@@ -129,6 +140,10 @@ export function SettingsSheet({
       toast("Could not get your location", { description: "Check that location is allowed for this site." });
       return;
     }
+    if (!inBox(area, point)) {
+      toast(`You are outside ${said(area).name} right now`, { description: "Type the address instead." });
+      return;
+    }
     set("home", point);
     toast("Start point saved from where you are now");
   }
@@ -142,9 +157,24 @@ export function SettingsSheet({
     >
       {jar.available && <PartnerSection jar={jar} />}
       <JarNightSection ritual={ritual} onChange={onRitual} partner={jar.partner?.name ?? null} />
+      {areas.length > 1 && (
+        <div className="field">
+          <div className="field-label">Area</div>
+          <ChipGroup
+            label="Area"
+            options={areas.map((a) => ({ value: a.id, label: a.name }))}
+            value={area.id}
+            onChange={(id) => {
+              const next = areas.find((a) => a.id === id);
+              if (next && next.id !== area.id) onArea(next);
+            }}
+          />
+          <p className="field-help">{area.covers}.</p>
+        </div>
+      )}
       <div className="field">
         <div className="field-label">
-          Home <em>{settings.home ? "set" : "not set, using downtown Oakland"}</em>
+          Home <em>{homeHere ? "set" : settings.home ? `set for another area, using ${area.start.label}` : `not set, using ${area.start.label}`}</em>
         </div>
         <form
           className="input-row"
@@ -272,6 +302,7 @@ export function SettingsSheet({
         </div>
       )}
 
+      {area.rules === "bay" && (
       <div className="field">
         <div className="field-label">Crossing the bay</div>
         <button
@@ -286,9 +317,10 @@ export function SettingsSheet({
         </button>
         <p className="field-help">A trip over the bridge counts the toll and parking in its cost.</p>
       </div>
+      )}
 
       <div className="mt-5 text-center">
-        <Link className="text-btn inline-flex items-center" href="/about">
+        <Link className="text-btn inline-flex items-center" href={area.default ? "/about" : `/${area.id}/about`}>
           How it works, sources and credits
         </Link>
       </div>

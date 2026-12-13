@@ -21,8 +21,9 @@
 import path from "node:path";
 import { kmBetween } from "../lib/picker/geo";
 import { addDays, daysBetween, isoToPacific, pacific, pacificToDate } from "../lib/picker/time";
+import { AREA_FILES, areaFile, inBox, listAreas } from "../lib/areas";
 import { loadCatalog } from "../lib/catalog";
-import { EventsFileSchema, type DatedEvent, type Place, type Spot, type Venue } from "../lib/schema";
+import { EventsFileSchema, type Area, type DatedEvent, type Place, type Spot, type Venue } from "../lib/schema";
 import { fetchText } from "./fetch";
 import { factsFromHtml, type PageFacts, type Span } from "./pagefacts";
 import { allowedByRobots } from "./robots";
@@ -217,9 +218,17 @@ export async function enrichEvents(
   pages: PageLog,
   now: Date,
   log: (msg: string) => void,
-  opts: { places?: Place[]; known?: KnownPlace[]; read?: typeof fetchText; allowed?: typeof allowedByRobots; gapMs?: number } = {},
+  opts: {
+    places?: Place[];
+    known?: KnownPlace[];
+    /** the area's box: a map point a page gives outside it is not believed */
+    box?: Area["box"];
+    read?: typeof fetchText;
+    allowed?: typeof allowedByRobots;
+    gapMs?: number;
+  } = {},
 ): Promise<{ events: DatedEvent[]; pages: PageLog; counts: EnrichCounts }> {
-  const { places = [], known = [], read = fetchText, allowed = allowedByRobots, gapMs = GAP_MS } = opts;
+  const { places = [], known = [], box, read = fetchText, allowed = allowedByRobots, gapMs = GAP_MS } = opts;
   const today = pacific(now).ymd;
   const counts: EnrichCounts = { asked: 0, times: 0, prices: 0, places: 0, matched: 0, again: 0, off: 0, notAllowed: 0, failed: 0, waiting: 0 };
   const out: PageLog = {};
@@ -287,7 +296,12 @@ export async function enrichEvents(
       keep();
       continue;
     }
-    const got = applyFacts(e, factsFromHtml(res.text), places);
+    const facts = factsFromHtml(res.text);
+    // A point in another part of the state is a mistake on the page (or a head office), not this event's venue.
+    if (box && facts.place && facts.place.lat !== null && facts.place.lng !== null && !inBox({ box }, { lat: facts.place.lat, lng: facts.place.lng })) {
+      facts.place = { ...facts.place, lat: null, lng: null };
+    }
+    const got = applyFacts(e, facts, places);
     if (got.off) {
       counts.off++;
       log(`taken off the list, the page says it is ${OFF_WORDS[got.off]}: ${e.title}`);
@@ -340,17 +354,26 @@ export function describe(c: EnrichCounts): string {
 // ---- run on its own -----------------------------------------------------------------------
 
 async function main() {
-  const file = path.join(DATA_DIR, "events.json");
-  const current = readJson<{ generatedAt?: string; events: DatedEvent[] }>(file, { events: [] });
-  const places = readJson<Place[]>(path.join(DATA_DIR, "places.json"), []);
-  const venues = readJson<Venue[]>(path.join(DATA_DIR, "venues.json"), []);
-  const log = (msg: string) => console.log(`[enrich] ${msg}`);
-  const known = knownPlaces(loadCatalog().spots, venues);
-  const { events, pages, counts } = await enrichEvents(current.events ?? [], loadPages(), new Date(), log, { places, known });
-  log(describe(counts));
-  if (process.argv.includes("--dry")) return log("dry run: nothing written");
-  writeJson(file, EventsFileSchema.parse({ generatedAt: current.generatedAt ?? new Date().toISOString(), events }));
-  writeJson(PAGES_FILE, pages);
+  const pages = loadPages();
+  // The log is one file for every area. Each area's pass hands back only the entries of events it
+  // still lists, so the file is put together again from those.
+  const kept: PageLog = {};
+  const dry = process.argv.includes("--dry");
+  for (const area of listAreas()) {
+    const file = areaFile(area.id, AREA_FILES.events);
+    const current = readJson<{ generatedAt?: string; events: DatedEvent[] }>(file, { events: [] });
+    if (!current.events?.length) continue;
+    const places = readJson<Place[]>(areaFile(area.id, AREA_FILES.places), []);
+    const venues = readJson<Venue[]>(areaFile(area.id, AREA_FILES.venues), []);
+    const log = (msg: string) => console.log(`[enrich:${area.id}] ${msg}`);
+    const known = knownPlaces(loadCatalog(area.id).spots, venues);
+    const got = await enrichEvents(current.events, pages, new Date(), log, { places, known, box: area.box });
+    log(describe(got.counts));
+    Object.assign(kept, got.pages);
+    if (dry) log("dry run: nothing written");
+    else writeJson(file, EventsFileSchema.parse({ generatedAt: current.generatedAt ?? new Date().toISOString(), events: got.events }));
+  }
+  if (!dry) writeJson(PAGES_FILE, kept);
 }
 
 if (/enrich\.ts$/.test(process.argv[1] ?? "")) {

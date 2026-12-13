@@ -8,13 +8,17 @@
     "start": "next start",
     "lint": "eslint",
     "typecheck": "tsc --noEmit",
-    "test": "tsx --test lib/picker/picker.test.ts pipeline/pipeline.test.ts lib/jar/jar.test.ts",
+    "test": "tsx --test lib/picker/picker.test.ts pipeline/pipeline.test.ts lib/jar/jar.test.ts lib/quality.test.ts",
     "validate": "tsx scripts/validate-data.ts",
     "geocode": "tsx scripts/geocode.ts",
     "collect": "tsx pipeline/collect.ts",
     "pipeline": "tsx pipeline/run.ts",
     "feeds:check": "tsx pipeline/check-feeds.ts",
-    "enrich": "tsx pipeline/enrich.ts"
+    "enrich": "tsx pipeline/enrich.ts",
+    "ratings": "tsx scripts/ratings.ts",
+    "food:find": "tsx scripts/find-food.ts",
+    "area:check": "tsx scripts/area.ts check",
+    "area:new": "tsx scripts/area.ts new"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.19.0",

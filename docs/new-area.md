@@ -1,0 +1,188 @@
+# Opening a new area
+
+How Date Jar is taken to another town (Blake, 2026-12-13: "imagine I make one for Livermore for my mom, or Chico for my friends"). It is one app and one site. A town is a folder of data and a link, never a copy of the code.
+
+Read CLAUDE.md first. Every house rule there holds in every area: facts from the official page only, official feeds only, robots.txt before every fetch, nothing private in the repo, no em or en dashes.
+
+## What an area is
+
+`data/areas/<id>/` holds everything about one area:
+
+| File | What it is |
+| --- | --- |
+| `area.json` | Its name, the towns it covers, a public square that stands in for home, the box every place must lie in, `status` (`draft` or `open`), and anything local the app needs to say (`AreaSchema` in `lib/schema.ts`) |
+| `spots/*.json` | Evergreen places, each read from its own official page |
+| `recurring.json`, `annual.json` | Hand-made rules for things on a calendar |
+| `places.json` | Zones: the town, its neighborhoods, the towns around it. A feed event is placed in one |
+| `venues.json` | Well-known venues, so a listing that names one is placed exactly |
+| `sources.json` | Its event feeds |
+| `events.json`, `report/` | Written by the daily run. Never by hand, except events whose id starts with `hand-` |
+
+Shared by every area: `data/kinds.json` (the kinds of date), `data/hidden.json`, and the pipeline's own files (`inbox/`, `seen.json`, `pages.json`, `geocache.json`, `feeds-health.json`).
+
+The site builds one page per area at `/<id>` (the default area is also the front door, `/`). A draft has its page too, so it can be looked at on a phone before anyone is sent it. It is only offered in Settings once it is open.
+
+Ids (spots, rules, zones, venues, feeds, events) are unique across all areas: a saved date names a place by id alone. Start a new area's ids with the town when a name could repeat (`chico-farmers-market`, `downtown-chico`).
+
+## The bar for opening
+
+`npm run area:check -- <id>` prints it. `npm run validate` refuses `"status": "open"` until every line is met (`OPEN_BAR` in `lib/readiness.ts`):
+
+- 40 places, across 15 kinds of date
+- 10 places to eat or drink that clear the rating bar
+- 8 places outdoors
+- 6 repeating or seasonal events
+- 3 event feeds switched on
+- 8 zones
+
+These are floors, picked so a couple going out once a week does not see the jar repeat within a couple of months. The East Bay opened with about 120 places. A kind with no place in a town is simply never drawn there; no town has every kind.
+
+## The recipe
+
+Work on a branch. Each step ends with `npm run validate`.
+
+### 1. Make the folder
+
+```
+npm run area:new -- chico --name "Chico" --covers "Chico, Paradise and Oroville" --wide "Butte County" --square "City Plaza, Chico, California" --label "downtown Chico" --reach 60
+```
+
+- `--square` is a public place (a plaza, a town hall). It stands in for home until someone sets theirs, so it must never be a private address. It is looked up once on OpenStreetMap; check the answer it prints.
+- `--label` is how the app says it: "Home not set, using downtown Chico".
+- `--wide` is what to call the whole region when a listing names no town.
+- `--reach` draws the area's box that many km around the square. Every place must lie inside it, and a typed home address is only looked for inside it. About an hour's drive is right: 60 for a valley town, less where water or mountains cut the drive short.
+
+Then open `area.json` and set anything else that is local:
+
+- `neighbors`: areas whose places should also be offered here, as longer drives. Read "Not built yet" below before using it.
+- `transit`: the local rail by name, if places are tagged easy by it.
+- `foodBar`: only to ask for fewer reviews in a small town (see "The food bar").
+- `rules`: leave it out. The only value is `"bay"`, for San Francisco Bay's bridges and tolls.
+
+### 2. Zones
+
+Fill `places.json`: the town itself, each neighborhood a listing might name, and the towns within reach. For each: `id`, `name`, `aliases` (lowercase words that mean it in a listing), `geocodeQuery`, and `wide: true` on anything too big to say what is "nearby" (a whole town). Then:
+
+```
+npm run geocode -- chico
+```
+
+It fills the map points, inside the area's box, one request a second, cached. Read its "To review" list.
+
+### 3. Event feeds
+
+Only official machine-readable feeds from the organizers themselves: RSS, Atom or iCalendar. Read robots.txt first and never work around a refusal.
+
+Where to look, in the order that has paid off: the performing arts center, the college or university calendar, the visitor bureau, the city and the park district, the library, the downtown association, museums and gardens, the winery or brewery association, farmers markets, bookstores and music venues.
+
+Addresses worth trying on a calendar page (all seen working in December 2026):
+
+- WordPress with The Events Calendar: `/events/?ical=1`. Full entries with times and venues.
+- The same sites' `/events/feed/` is usually titles and links with no date. Not usable: a listing without a date is dropped.
+- Bibliocommons libraries: `https://gateway.bibliocommons.com/v2/libraries/<library>/rss/events?locations=<branch>`.
+- CivicPlus city sites: `/RSSFeed.aspx?ModID=58&CID=All-calendar.xml`. Mostly meetings; use `keep` or `drop` on categories.
+- Trumba: `https://www.trumba.com/calendars/<name>.ics`. Localist and CampusGroups: `/events.ics`.
+
+Add each to `sources.json` (fields are explained in `pipeline/sources.ts`), with `place` set for a one-venue or one-town source, then:
+
+```
+npm run feeds:check
+npm run collect -- --all
+npm run pipeline -- --dry
+```
+
+The dry run shows what would be kept and which listings found no zone. Add zones and venues until few are "unknown".
+
+### 4. Places
+
+By hand, each from its own official page, the same way the East Bay was built (CLAUDE.md, house rules): a URL that was actually opened, hours only from the official page, a price only when the page gives one, `lastVerified` today. Expect to drop many candidates: on the first pass nearly half were closed, unbookable or without dates.
+
+Start from the visitor bureau's and the downtown association's own index pages (never a review site), and aim past the floors: outdoors first (parks, trails, viewpoints, water), then culture and things to do (theaters, museums, music rooms, bookstores, games, classes), then food.
+
+### 5. Food
+
+```
+npm run food:find -- chico
+```
+
+writes a working list to `.cache/` (git-ignored) of places that clear the rating bar, are trading and have their own website. It is a list of leads, not data. For each one worth a date: open its own website, write the spot from that page (cuisine in its own words, one `cuisineFamily`, hours, price, booking), and when done delete the list. Then:
+
+```
+npm run ratings -- chico
+```
+
+records each place's Google id and our verdict. Both commands need the key (below). Without it, food can still be added by hand from official pages; it shows as "not checked yet" and stays in the jar until a check says otherwise.
+
+Leave chains out. Prefer places two people would dress up a little for, or that are a small adventure, over places that are merely good.
+
+### 6. Rules and venues
+
+- `recurring.json`: farmers markets, first Fridays, weekly music nights, monthly stargazing: anything on a pattern, with exact days and hours from the organizer's page.
+- `annual.json`: the season's fixtures, offered only while `nextDates` (from the official page) is set.
+- `venues.json`: the rooms listings name most. `geocodeQuery`, `aliases`, then `npm run geocode`.
+
+### 7. Check it
+
+```
+npm run geocode -- chico
+npm run validate
+npm run area:check -- chico
+npm test
+npm run build
+```
+
+Then look at `/<id>` at phone size: the home question, three or four draws, What's on, Settings (the home label says the square's `label`), About (the credits name the area's own feeds).
+
+### 8. Open it and hand it over
+
+Set `"status": "open"` in `area.json` and push. The daily run, the feed checks and the rating checks take it in from the next run with no other change.
+
+Hand it over as a link: `https://<site>/<id>`. On an iPhone: open it in Safari, Share, Add to Home Screen. The app added from that link opens in that town. Settings shows an Area choice once more than one area is open, for anyone who moves.
+
+## The food bar
+
+Every place to eat or drink (any kind in the food group) is held to one bar, the same in every area (`lib/quality.ts`):
+
+- at least 4.3 on Google Maps
+- from at least 50 reviews (under that an average is mostly noise)
+- a place open under six months needs 20, and is held to 50 once it is old enough
+- a place already in is only dropped under 4.2, so one that sits on the line does not come and go
+- a place Google marks closed is taken out
+
+`npm run ratings` asks Google's Places API for each place about once a month, 25 places a run, and writes only the place's Google id and our verdict with the day (`quality` on the spot). The rating and the review count are never written to a file, a log or a commit: Google's terms allow keeping a place id and nothing else. A place under the bar stays in its file and is left out of the jar when the site is built, so the next check can bring it back.
+
+A place that has never been checked stays in. The bar must never empty the jar because a check has not run.
+
+An area may lower `minReviews` in its `area.json` (`"foodBar": { "minReviews": 30 }`) where a town is small enough that good places have few reviews. It does not lower the rating without Blake saying so.
+
+## The rating key
+
+The checks need a Google Maps Platform key, which only Blake can make (it needs his Google account and a billing account). Until it exists nothing is asked and nothing changes.
+
+1. In Google Cloud Console: make a project, set up billing, and switch on "Places API (New)".
+2. Make an API key and restrict it to Places API (New).
+3. Under the API's quotas, set the requests per day to 30. That is a hard stop: Google gives 1,000 rating lookups a month free, and 30 a day cannot pass it.
+4. Add the key in GitHub: the repository's Settings, Secrets and variables, Actions, New repository secret, named `GOOGLE_PLACES_API_KEY`. For a local run, the same name in `.env.local`.
+
+Never paste the key into a file that is committed, a message or a log.
+
+What Google's terms say, as read on 2026-12-13: place ids may be kept indefinitely; ratings may not be stored; reading ratings off Google's pages with a script is not allowed, which is why this goes through the API. The terms do not say either way whether our own yes or no, worked out from a rating, may be kept. That is a small grey area, and whether to make the key knowing it is Blake's call. Until he does, the scripts stay unused and food is chosen by hand as before.
+
+## Not built yet
+
+Say so plainly when one of these would matter, and build it before promising the area.
+
+- **Pacific time only.** `timeZone` accepts only `America/Los_Angeles`, and the clock code (`lib/picker/time.ts`, the calendar files, the pipeline's dates) assumes it. An area in another zone needs that work first.
+- **What's on has no reach.** It lists every dated thing in the catalog. That is right for one area. Before two areas are joined with `neighbors`, give What's on a reach (about an hour's drive), or a Livermore phone will be shown every event in San Francisco.
+- **Feeds without dates.** Several organizers publish titles and links only. Reading each event's own page for its date would be a step past what Blake has allowed (an event's page may be read for what the feed left out, CLAUDE.md), so ask him before building it.
+- **Kinds tied to one town.** A kind can carry `areas` in `kinds.json` (the BART ride is East Bay only). A new town's own thing (a tram, a river tube run) is a new kind with its `areas` set.
+
+## Head start: what the feed check found (2026-12-13)
+
+A dry run, robots.txt obeyed, nothing added yet. Check each again before use.
+
+**Livermore and the Tri-Valley.** Usable now: Firehouse Arts Center, Pleasanton (`firehousearts.org/calendar-events/?ical=1`); the Dublin, Pleasanton and San Ramon libraries (Bibliocommons); City of Dublin and Town of Danville (CivicPlus, mostly meetings). Titles without dates: Livermore Arts and the Bankhead, Wente, Blackhawk Museum, the fairgrounds, Visit Tri-Valley. No feed found: Livermore Downtown, Pleasanton Downtown, the wine association, LARPD. Refused: the City of Livermore's site. So Livermore's own nights out (the Bankhead, the wineries, downtown) will mostly come in as hand-made rules.
+
+**Chico and Butte County.** Usable now: Chico Performances at Laxson (`chicoperformances.com/events/?ical=1`), Chico State's CatsConnect (`catsconnect.csuchico.edu/events.ics`, a week ahead only), Butte College, North State Symphony. No feed found: Butte365 (the county's calendar), Downtown Chico, the park district, the farmers market, the community theaters. Refused: Sierra Nevada Brewing's events, the Chico State main calendar. Paradise and Oroville have almost nothing published as a feed.
+
+Index pages to start places from: `visittrivalley.com/activities-and-things-to-do/`, `lvwine.org/wineries.php`, `livermoredowntown.com/explore/eats-drinks-and-treats`; `explorebuttecounty.com/taste/restaurants`, `explorebuttecounty.com/stories/top-20-things-to-do-chico`, `downtownchico.com/things-to-do.htm`.

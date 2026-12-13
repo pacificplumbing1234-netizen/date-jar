@@ -2,8 +2,7 @@
 // browser with a single request to OpenStreetMap's Nominatim. Only the point is
 // kept (on this phone); the address itself is never stored.
 import type { Point } from "./picker/geo";
-
-const VIEWBOX = "-123.2,38.6,-121.4,36.9"; // greater Bay Area
+import type { Area } from "./schema";
 
 interface NominatimRow {
   lat: string;
@@ -11,14 +10,15 @@ interface NominatimRow {
   address?: Record<string, string>;
 }
 
-export async function geocodeAddress(query: string): Promise<{ point: Point; area: string } | null> {
+export async function geocodeAddress(query: string, within: Pick<Area, "box" | "wideName" | "wideSaid">): Promise<{ point: Point; area: string } | null> {
   const url = `https://nominatim.openstreetmap.org/search?${new URLSearchParams({
     q: query,
     format: "jsonv2",
     limit: "1",
     countrycodes: "us",
     addressdetails: "1",
-    viewbox: VIEWBOX,
+    // left, top, right, bottom: the area's own box, so the same street name in another town is not found
+    viewbox: `${within.box.west},${within.box.north},${within.box.east},${within.box.south}`,
     bounded: "1",
   })}`;
   const res = await fetch(url, { headers: { Accept: "application/json" } });
@@ -30,7 +30,7 @@ export async function geocodeAddress(query: string): Promise<{ point: Point; are
   return {
     // Four decimals is about 11 meters: plenty for drive estimates.
     point: { lat: Number(Number(row.lat).toFixed(4)), lng: Number(Number(row.lon).toFixed(4)) },
-    area: a.city ?? a.town ?? a.village ?? a.suburb ?? a.county ?? "the Bay Area",
+    area: a.city ?? a.town ?? a.village ?? a.suburb ?? a.county ?? within.wideSaid ?? within.wideName,
   };
 }
 

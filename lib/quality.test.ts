@@ -1,0 +1,100 @@
+// The rating bar for food places, with made-up readings: no place, rating or review count
+// here is real, and none is ever written to a file (lib/quality.ts says why).
+import assert from "node:assert/strict";
+import test from "node:test";
+import { areaIds, defaultArea, listAreas } from "./areas";
+import { areaHref, inBox } from "./area";
+import { loadCatalog } from "./catalog";
+import { clearsBar, DEFAULT_FOOD_BAR, dueForCheck, foodBar, isFoodPlace, judge, openedDaysAgo, sameName, type Reading } from "./quality";
+import { OPEN_BAR, readiness } from "./readiness";
+
+const bar = DEFAULT_FOOD_BAR;
+const open = (rating: number | null, reviews: number | null): Reading => ({ rating, reviews, status: "OPERATIONAL" });
+const settled = { openedDaysAgo: null, was: null };
+
+test("the bar: 4.3 from 50 reviews gets a place in", () => {
+  assert.equal(judge(open(4.3, 50), bar, settled), "pass");
+  assert.equal(judge(open(4.8, 2400), bar, settled), "pass");
+  assert.equal(judge(open(4.2, 900), bar, settled), "below");
+  // A fine average from a handful of reviews is not yet an average.
+  assert.equal(judge(open(4.9, 12), bar, settled), "few");
+  assert.equal(judge(open(null, null), bar, settled), "few");
+  assert.equal(judge(null, bar, settled), "missing");
+});
+
+test("the bar: a new place needs fewer reviews, and is held to the full count once it is old enough", () => {
+  assert.equal(judge(open(4.6, 24), bar, { openedDaysAgo: 40, was: null }), "new");
+  assert.equal(judge(open(4.6, 12), bar, { openedDaysAgo: 40, was: null }), "few");
+  assert.equal(judge(open(4.6, 80), bar, { openedDaysAgo: 40, was: null }), "pass");
+  assert.equal(judge(open(4.6, 24), bar, { openedDaysAgo: 400, was: "new" }), "few");
+  assert.equal(openedDaysAgo("2026-11-01", "2026-12-13"), 42);
+  assert.equal(openedDaysAgo("2026-11", "2026-12-13"), 28);
+  assert.equal(openedDaysAgo(null, "2026-12-13"), null);
+});
+
+test("the bar: a place already in is not dropped for sitting on the line", () => {
+  assert.equal(judge(open(4.2, 300), bar, { openedDaysAgo: null, was: "pass" }), "pass");
+  assert.equal(judge(open(4.1, 300), bar, { openedDaysAgo: null, was: "pass" }), "below");
+  // One that was out has to clear the full bar to come back.
+  assert.equal(judge(open(4.2, 300), bar, { openedDaysAgo: null, was: "below" }), "below");
+});
+
+test("the bar: a place the service says has shut is out, whatever its stars", () => {
+  assert.equal(judge({ rating: 4.9, reviews: 800, status: "CLOSED_PERMANENTLY" }, bar, settled), "closed");
+  assert.equal(judge({ rating: 4.9, reviews: 800, status: "CLOSED_TEMPORARILY" }, bar, settled), "closed");
+});
+
+test("the bar never empties the jar on its own: unchecked and unfound places stay", () => {
+  assert.equal(clearsBar({ quality: null }), true);
+  assert.equal(clearsBar({}), true);
+  for (const [verdict, stays] of [["pass", true], ["new", true], ["missing", true], ["below", false], ["few", false], ["closed", false]] as const) {
+    assert.equal(clearsBar({ quality: { checked: "2026-12-01", verdict } }), stays, verdict);
+  }
+});
+
+test("an area may ask for fewer reviews, and keeps the rest of the bar", () => {
+  assert.deepEqual(foodBar({ foodBar: { minReviews: 30 } }), { ...DEFAULT_FOOD_BAR, minReviews: 30 });
+  assert.deepEqual(foodBar({}), DEFAULT_FOOD_BAR);
+});
+
+test("a run looks at the places that have waited longest, and no more than its ceiling", () => {
+  const spots = [
+    { id: "a", quality: { checked: "2026-12-10", verdict: "pass" as const } }, // three days ago: not due
+    { id: "b", quality: { checked: "2026-10-01", verdict: "pass" as const } },
+    { id: "c", quality: null },
+    { id: "d", quality: { checked: "2026-11-01", verdict: "below" as const } },
+  ];
+  assert.deepEqual(dueForCheck(spots, "2026-12-13", 10).map((s) => s.id), ["c", "b", "d"]);
+  assert.deepEqual(dueForCheck(spots, "2026-12-13", 2).map((s) => s.id), ["c", "b"]);
+  assert.deepEqual(dueForCheck(spots, "2026-12-13", 0), []);
+});
+
+test("an id is only kept when the two names are the same place", () => {
+  assert.equal(sameName("Blue Door Noodles (night market start)", "Blue Door Noodles"), true);
+  assert.equal(sameName("Cafe Lumen", "Lumen Café & Bar"), true);
+  assert.equal(sameName("The Copper Kettle Tea Room", "Copper Kettle"), true);
+  assert.equal(sameName("Blue Door Noodles", "Blue Door Hardware"), false);
+  assert.equal(sameName("Harbor Pizza", "Sunrise Donuts"), false);
+});
+
+test("every area loads, one is at the front door, and each keeps to its own box", () => {
+  const areas = listAreas();
+  assert.ok(areas.length >= 1);
+  assert.equal(areas.filter((a) => a.default).length, 1);
+  assert.equal(areaHref(defaultArea()), "/");
+  for (const area of areas) {
+    const c = loadCatalog(area.id);
+    assert.equal(c.area.id, area.id);
+    assert.ok(inBox(area, area.start), `${area.id}: the start point is in the area`);
+    // A kind tied to one town's own thing is only offered there.
+    for (const k of c.kinds) assert.ok(!k.areas || k.areas.includes(area.id), `${area.id} offers ${k.id}`);
+    // The chooser offers the open areas, and always the one on screen.
+    assert.ok(c.areas.some((a) => a.id === area.id));
+    for (const a of c.areas) assert.equal(a.href, a.id === defaultArea().id ? "/" : `/${a.id}`);
+    // Nothing under the bar reaches a phone.
+    for (const s of c.spots) if (isFoodPlace(s, c.kinds)) assert.ok(clearsBar(s), `${s.id} is under the bar`);
+    if (area.status === "open") assert.deepEqual(readiness(area.id).missing, [], `${area.id} is open and full enough`);
+  }
+  assert.deepEqual(areaIds(), areas.map((a) => a.id));
+  assert.ok(OPEN_BAR.places >= 40);
+});

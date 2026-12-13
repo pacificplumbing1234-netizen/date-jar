@@ -47,7 +47,7 @@ export function icsTime(params: string, value: string): { date: string; minutes:
   const tzid = /TZID=([^;:]+)/i.exec(params)?.[1]?.replace(/^"|"$/g, "") ?? null;
   const utc = m[7] === "Z" || (tzid !== null && /^(UTC|Etc\/UTC|GMT)$/i.test(tzid));
   if (utc) return pacificParts(new Date(Date.UTC(+m[1], +m[2] - 1, +m[3], +m[4], +m[5], +m[6])));
-  // A local time with no zone is the organizer's own clock, and every source here is in the Bay Area.
+  // A local time with no zone is the organizer's own clock, and every area is on Pacific time (AreaSchema allows no other yet).
   if (tzid === null || /^(America\/Los_Angeles|US\/Pacific|PST8PDT)$/i.test(tzid)) {
     return { date: `${m[1]}-${m[2]}-${m[3]}`, minutes: +m[4] * 60 + +m[5] };
   }

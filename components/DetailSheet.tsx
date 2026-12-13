@@ -54,6 +54,7 @@ export function DetailSheet({
   askName,
   saved,
   onSave,
+  transit,
 }: {
   c: Scored | null;
   /** what can be added to this idea, and what has been */
@@ -71,6 +72,8 @@ export function DetailSheet({
   /** on the saved list */
   saved: boolean;
   onSave: (c: Scored) => void;
+  /** the area's rail line, by name ("BART"), for a place that is easy by it */
+  transit?: string | null;
 }) {
   // The list of second stops opens in place, inside this sheet (a sheet on a sheet is one too many).
   const [listOpen, setListOpen] = useState(false);
@@ -133,10 +136,10 @@ export function DetailSheet({
             <span>{c.place.address}</span>
           </p>
         )}
-        {c.flags.bart && c.place && (
+        {c.flags.bart && c.place && transit && (
           <p className="fact">
             <TrainFront aria-hidden="true" />
-            <span>Easy by BART</span>
+            <span>Easy by {transit}</span>
           </p>
         )}
         {/* Off the card, kept here: the setting and the feel. */}

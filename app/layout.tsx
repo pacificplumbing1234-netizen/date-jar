@@ -28,6 +28,8 @@ export const metadata: Metadata = {
   title: { default: APP_NAME, template: `%s | ${APP_NAME}` },
   description: APP_TAGLINE,
   applicationName: APP_NAME,
+  // The front door's home-screen app. An area's own page names its own (app/[area]/page.tsx).
+  manifest: "/app.webmanifest",
   appleWebApp: { capable: true, title: APP_NAME, statusBarStyle: "black-translucent" },
   formatDetection: { telephone: false },
   // A private tool for two: keep it out of search results.
