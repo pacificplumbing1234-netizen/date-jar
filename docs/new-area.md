@@ -101,6 +101,8 @@ It fills the map points, inside the area's box, one request a second, cached. Re
 
 Only official machine-readable feeds from the organizers themselves: RSS, Atom or iCalendar. Read robots.txt first and never work around a refusal.
 
+Once the places are in (step 5), run `npm run events:discover -- <id>` with `--site` for the visitor bureau, the fairgrounds and any big venue that is not a place, then again with `--add`. It checks every organizer site the area knows for a feed and adds the ones with future dated events. Livermore's first run found the Bankhead's 50 shows, the fairgrounds, the Blackhawk Museum, the Niles Canyon Railway and three wineries. Read what it added before committing.
+
 Where to look, in the order that has paid off: the performing arts center, the college or university calendar, the visitor bureau, the city and the park district, the library, the downtown association, museums and gardens, the winery or brewery association, farmers markets, bookstores and music venues.
 
 Addresses worth trying on a calendar page (all seen working in December 2026):
@@ -178,7 +180,7 @@ npm run area:factcheck -- chico sample
 
 - `links:check` opens every official page once and records the result in the area's `quality.json`.
 - `area:audit` prints completeness, where the food was found (press, directory, own site), reach, price and cuisine spread, the week ahead evening by evening, the calendar, then the gates and what a person should look at (duplicates, a site that gives two sets of hours, hours about to run out, a page shared by two places, a calendar entry that is also a place).
-- `area:factcheck ... sample` draws 51 random entries across all files and writes a brief, `.cache/factcheck/<id>/brief.md`, for a checker who did not write them (an agent given only that brief, or a person). The checker writes its answers to the file the brief names; then `area:factcheck -- chico score` measures them and lists every wrong fact. Fix those, look for the same mistake elsewhere, and if any entry was wrong, run `sample --more 30` for a fresh round and score again.
+- `area:factcheck ... sample` draws 51 random entries across all files and writes a brief, `.cache/factcheck/<id>/brief.md`, for a checker who did not write them (an agent given only that brief, or a person). The checker writes its answers to the file the brief names; then `area:factcheck -- chico score` measures them and lists every wrong fact. Fix those, look for the same mistake elsewhere, and if any entry was wrong, run `sample --more 51` for a fresh round of entries not drawn before; the gate is judged on that round alone.
 
 Then `npm test`, `npm run build`, and look at `/<id>` at phone size: the home screen says "Around <city>", three or four draws, What's on, Settings, About (the credits name the area's own feeds).
 
@@ -232,7 +234,7 @@ Say so plainly when one of these would matter, and build it before promising the
 
 - **Pacific time only.** `timeZone` accepts only `America/Los_Angeles`, and the clock code (`lib/picker/time.ts`, the calendar files, the pipeline's dates) assumes it. An area in another zone needs that work first.
 - **Joining areas both ways.** What's on keeps to a reach (30 minutes, an hour, anywhere), so an area can name a neighbor and get its places as longer drives without being flooded: Livermore names the East Bay. The East Bay does not name Livermore back yet. Do that when Livermore is open, and look at the East Bay's draws afterwards: a neighbor's places must stay the exception in the jar, not the rule.
-- **Feeds without dates.** Several organizers publish titles and links only (the Bankhead in Livermore). Reading each event's own page for its date would be a step past what Blake has allowed (an event's page may be read for what the feed left out, CLAUDE.md), so ask him before building it.
+- **Paid ticketing listings.** Ticketmaster's and SeatGeek's free developer programs list big-venue shows with dates, but need a key Blake makes and their terms read for keeping and showing listings. Not built.
 - **Quotes for each fact.** The guidance on AI research is to keep a short quote from the source beside every fact. The catalog is public, so quotes are kept out of it; the independent sample check stands in for them, and the checker's quotes stay in `.cache/factcheck/`.
 - **Kinds tied to one town.** A kind can carry `areas` in `kinds.json` (the BART ride is East Bay only). A new town's own thing (a tram, a river tube run) is a new kind with its `areas` set.
 

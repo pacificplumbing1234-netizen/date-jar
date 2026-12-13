@@ -666,7 +666,12 @@
     "minutes": 60,
     "hours": {
       "week": [
-        [],
+        [
+          [
+            "10:00",
+            "14:00"
+          ]
+        ],
         [],
         [
           [
@@ -684,10 +689,10 @@
           ]
         ]
       ],
-      "note": "Museum hours. The city's two pages disagree on Thursday and Sunday, so check first. The grounds are open in daylight."
+      "note": "Museum hours; the grounds are open in daylight."
     },
     "bookingNeeded": false,
-    "tips": "An 1856 schoolhouse, an 1859 church and the pioneer cemetery on ten acres.",
+    "tips": "A historic schoolhouse, a church and the pioneer cemetery on one park site.",
     "url": "https://dublin.ca.gov/269/Dublin-Heritage-Park-and-Museums",
     "sourceUrl": "https://dublin.ca.gov/Facilities/Facility/Details/Dublin-Heritage-Park-amp-Museums-25",
     "lastVerified": "2026-12-13",

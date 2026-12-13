@@ -31,8 +31,11 @@ export interface Source {
    * "event": the calendar entry itself (every ics source).
    * "fields": the feed gives each item its event day, time and place in fields of its own, beside
    *   the usual ones (library calendars on Bibliocommons, city calendars on CivicPlus).
+   * "page": the feed lists events by name and link only; each new item's own page is read once, when
+   *   it is first seen, for its days (pipeline/pagefacts.ts, pageDates). That read counts as the
+   *   first of the two looks an event's page may have (pipeline/enrich.ts).
    */
-  dates?: "title" | "pubdate" | "event" | "fields";
+  dates?: "title" | "pubdate" | "event" | "fields" | "page";
   /** A one-place or one-town source: where its events are when the listing does not say. `zone` is an id in the area's places.json. */
   place?: { venue?: string; city?: string; zone?: string };
   /** Calendar categories to keep (any match). Empty or missing keeps everything. */

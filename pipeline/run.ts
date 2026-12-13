@@ -348,6 +348,12 @@ async function runArea(area: Area, shared: { now: Date; today: string; seen: See
   // address, and whether it is still on. robots.txt first. If this step fails, the events still go out as they are.
   let listed = events;
   // Until this area's events have been through the page reader, their entries in the log stand as they are.
+  // A page read for its date when it was collected counts as the event's first look, so the page
+  // reader only ever adds the one look allowed just before the date.
+  for (const e of kept) {
+    if (shared.pages[e.id] || sourceById(e.source)?.dates !== "page") continue;
+    shared.pages[e.id] = { at: today, result: "read", time: e.occurrences.some((o) => Boolean(o.end)), price: false, looks: 1 };
+  }
   let pageLog: PageLog = Object.fromEntries(events.flatMap((e) => (shared.pages[e.id] ? [[e.id, shared.pages[e.id]]] : [])));
   if (!DRY) {
     try {

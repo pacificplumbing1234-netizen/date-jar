@@ -7,7 +7,7 @@
 // "not listed": no "usually $40 to $100" guessed from the kind of date. And a
 // price is said in the fewest honest words (priceText): a range only when it
 // is tight.
-import { dayLabel, formatClock, monthDay, weekdayName, weekdayOf } from "./picker/time";
+import { dayLabel, formatClock, holidayOn, monthDay, weekdayName, weekdayOf } from "./picker/time";
 import type { Pairing } from "./picker/pair";
 import type { Candidate, DateEntry, Scored } from "./picker/types";
 
@@ -169,6 +169,8 @@ export function unconfirmedText(c: Candidate, withPrice = true): string | null {
   if (c.flags.timeUnknown) items.push("start time");
   if (c.flags.showsVary) items.push("what is on that night");
   if (c.flags.hoursUnknown) items.push("opening hours");
+  // On a holiday a place often keeps other hours than its usual week (lib/picker/time.ts).
+  else if (c.type === "spot" && c.open && holidayOn(c.date)) items.push(`hours on ${holidayOn(c.date)}`);
   // A missing price is not on this list any more: the details say "not listed" where the price would be.
   void withPrice;
   if (c.place?.approximate && !c.mapsQuery) items.push("address");

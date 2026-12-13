@@ -59,6 +59,49 @@ function clockMinutes(h: string, m: string | undefined, ap: string): number | nu
   return ((hour % 12) + (ap.toLowerCase() === "p" ? 12 : 0)) * 60 + min;
 }
 
+const MONTHS = ["january", "february", "march", "april", "may", "june", "july", "august", "september", "october", "november", "december"];
+
+/** One day an event is on, as its own page states it. `startMin` is null when the page gives the day only. */
+export interface PageDate {
+  date: string;
+  startMin: number | null;
+  endMin: number | null;
+}
+
+/**
+ * The days an event's own page says it is on, for a feed that lists events without dates (Blake,
+ * 2026-12-13: "do everything in your power that is free and allowed to find events"). Read the same
+ * two ways as every other fact from a page, and nothing else: the page's structured event data
+ * (schema.org startDate), or a plainly labelled line ("Date: December 16, 2026", "Showtimes
+ * December 16, 2026 ... 7:30pm"). A page that states neither gives nothing, and the item is dropped.
+ */
+export function pageDates(html: string): PageDate[] {
+  const out = new Map<string, PageDate>();
+  for (const node of eventNodes(html)) {
+    const start = stamp(node.startDate);
+    if (!start) continue;
+    const end = stamp(node.endDate);
+    // Midnight is how "date only" is written with a time.
+    const startMin = start.minutes === 0 || start.minutes === null ? null : start.minutes;
+    let endMin = startMin !== null && end && end.minutes !== null && end.ymd === start.ymd && end.minutes > startMin ? end.minutes : null;
+    if (endMin !== null && startMin !== null && endMin - startMin > 14 * 60) endMin = null;
+    if (!out.has(start.ymd)) out.set(start.ymd, { date: start.ymd, startMin, endMin });
+  }
+  if (out.size > 0) return [...out.values()].sort((a, b) => a.date.localeCompare(b.date));
+  // A labelled line in the page's own words.
+  const text = visibleText(html);
+  const labelled = /\b(?:Date|Dates|When|Event date|Showtimes?)\s*:?\s+(?:(?:Mon|Tue|Wed|Thu|Fri|Sat|Sun)[a-z]*,?\s+)?(January|February|March|April|May|June|July|August|September|October|November|December)\s+(\d{1,2}),?\s+(\d{4})([^|]{0,80})/gi;
+  for (const m of text.matchAll(labelled)) {
+    const month = MONTHS.indexOf(m[1].toLowerCase()) + 1;
+    const day = Number(m[2]);
+    if (day < 1 || day > 31) continue;
+    const date = `${m[3]}-${String(month).padStart(2, "0")}-${String(day).padStart(2, "0")}`;
+    const span = parseTimeText(m[4] ?? "");
+    if (!out.has(date)) out.set(date, { date, startMin: span?.startMin ?? null, endMin: span?.endMin ?? null });
+  }
+  return [...out.values()].sort((a, b) => a.date.localeCompare(b.date));
+}
+
 /** "8:00 PM", "6:00 PM to 9:00 PM", "7pm (doors at 6)": the first clock time, and a second one when it is given as the end. */
 export function parseTimeText(text: string): Span | null {
   const m = RANGE_RE.exec(text);
@@ -87,8 +130,11 @@ export function parsePriceText(text: string): PageFacts["price"] {
 // ---- structured data -------------------------------------------------------------------
 
 /** An ISO-like stamp to a Pacific day and clock time. Without an offset it is already the venue's wall clock. */
-function stamp(value: unknown): { ymd: string; minutes: number | null } | null {
-  if (typeof value !== "string" || !/^\d{4}-\d{2}-\d{2}/.test(value)) return null;
+function stamp(raw: unknown): { ymd: string; minutes: number | null } | null {
+  if (typeof raw !== "string") return null;
+  // Some pages write dates unpadded ("2027-9-5T08:00-8:00"): pad them before reading.
+  const value = raw.trim().replace(/^(\d{4})-(\d{1,2})-(\d{1,2})/, (_, y, m, d) => `${y}-${m.padStart(2, "0")}-${d.padStart(2, "0")}`).replace(/([+-])(\d):(\d{2})$/, "$10$2:$3");
+  if (!/^\d{4}-\d{2}-\d{2}/.test(value)) return null;
   const ymd = value.slice(0, 10);
   const clock = /T(\d{2}):(\d{2})/.exec(value);
   if (!clock) return { ymd, minutes: null };
@@ -96,6 +142,10 @@ function stamp(value: unknown): { ymd: string; minutes: number | null } | null {
     const d = new Date(value);
     if (Number.isNaN(d.getTime())) return null;
     const p = pacific(d);
+    // A Pacific offset from the wrong season (-08:00 on a summer date, -07:00 on a winter one) is the
+    // publisher writing its own clock with a fixed offset: the clock as written is what it means.
+    const wall = Number(clock[1]) * 60 + Number(clock[2]);
+    if (/-0?[78]:?00$/.test(value) && p.ymd === ymd && Math.abs(p.minutes - wall) === 60) return { ymd, minutes: wall };
     return { ymd: p.ymd, minutes: p.minutes };
   }
   return { ymd, minutes: Number(clock[1]) * 60 + Number(clock[2]) };

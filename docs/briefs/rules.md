@@ -27,8 +27,9 @@ Write only the file your assignment names. Do not edit any other file in the rep
 6. **Nothing private, nothing invented.** No made-up places. No chains (more than three locations under one name).
 7. **When a site disagrees with itself** (two sets of hours, two addresses): prefer the page dedicated to it (a "Hours" or "Visit" page over a footer); if that does not settle it, use the more restrictive hours and write `"note": "The site shows two schedules; ..."` inside `hours`. The audit lists these for a person. Two addresses that cannot be settled: leave the place out as `unverifiable`.
 8. **An opening date** (`opened`) only when the place itself or a newspaper states it. A blog or a realtor's post is not enough.
-9. **Targets are floors, not caps.** If you find more good places than the target, keep them all. Never cut a good place to hit a number.
-10. Our own words in `tips`, `view`, `summary`: plain, specific, useful to two people on a date, and short. No sales language, no exclamation marks.
+9. **Holiday closures and special hours.** When the page lists days it is closed or keeps other hours in the next two months (Christmas, New Year, a winter break, an early close on December 24), write the closures in `hours.closed` and the early closes in `hours.note`. The first independent check found four of five mistakes here.
+10. **Targets are floors, not caps.** If you find more good places than the target, keep them all. Never cut a good place to hit a number.
+11. Our own words in `tips`, `view`, `summary`: plain, specific, useful to two people on a date, and short. No sales language, no exclamation marks.
 
 ## Who owns what (so two researchers never write the same thing)
 
@@ -96,7 +97,7 @@ Field by field:
 - `bookingNeeded`: `true` when the page says reservations or tickets are required.
 - `opened`: only for a restaurant that opened in the last 12 months and whose opening date an official or news source states: "YYYY-MM" or "YYYY-MM-DD". Such a place also gets the kind `new-restaurant`.
 - `tips`: one line, **15 words at most**, the single most useful thing for two people going ("Ask for the patio at sunset; the oak-lined lawn faces the vineyard."). Only things the official source supports. Or `null`.
-- `trail` (hikes): `{ "route": "Brushy Peak Loop", "miles": 4.5, "climbFt": 700, "shape": "loop" }`. `route` names the trail or trails as the park's map does. `miles` is the whole outing. `shape` is `loop`, `out-and-back` or `one-way`. Give `miles`, `climbFt` and `shape` only when the park's own page or trail map states them; leave out what it does not state.
+- `trail` (hikes): `{ "route": "Brushy Peak Loop", "miles": 4.5, "climbFt": 700, "shape": "loop", "source": "https://the-trail-map-or-guidebook.pdf" }` (`source` only when the numbers are not on `url`). `route` names the trail or trails as the park's map does. `miles` is the whole outing. `shape` is `loop`, `out-and-back` or `one-way`. Give `miles`, `climbFt` and `shape` only when the park's own page or trail map states them; leave out what it does not state.
 - `view` (viewpoints and summits): what is seen, in our words, **12 words at most** ("Mount Diablo, the whole valley floor and the Altamont windmills").
 - `url`: the official page you read. `sourceUrl`: where you learned of it. `lastVerified`: "{{TODAY}}". `status`: "active".
 

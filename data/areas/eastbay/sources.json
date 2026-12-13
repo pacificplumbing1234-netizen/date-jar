@@ -224,5 +224,39 @@
     "originality": 2,
     "enabled": true,
     "notes": "Main feed. Keep only Nosh openings posts."
+  },
+  {
+    "id": "lawrence-hall-of-science",
+    "name": "Lawrence Hall of Science",
+    "url": "https://www.lawrencehallofscience.org/events/feed/",
+    "homepage": "https://www.lawrencehallofscience.org/visit/",
+    "use": "events",
+    "originality": 3,
+    "enabled": true,
+    "format": "rss",
+    "dates": "page",
+    "place": {
+      "venue": "Lawrence Hall of Science",
+      "city": "Berkeley",
+      "zone": "uc-berkeley"
+    },
+    "notes": "Found by events:discover on 2026-12-13: a common calendar address (names and links; dates on each item's own page). 10 upcoming when found."
+  },
+  {
+    "id": "childrens-fairyland",
+    "name": "Children's Fairyland",
+    "url": "https://fairyland.org/events-calendar/?ical=1",
+    "homepage": "https://fairyland.org",
+    "use": "events",
+    "originality": 3,
+    "enabled": true,
+    "format": "ics",
+    "dates": "event",
+    "place": {
+      "venue": "Children's Fairyland",
+      "city": "Oakland",
+      "zone": "lake-merritt"
+    },
+    "notes": "Found by events:discover on 2026-12-13: offered by the page. 7 upcoming when found. Mostly for children; triage keeps the evenings for adults."
   }
 ]

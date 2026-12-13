@@ -1,6 +1,6 @@
 /**
  * npm run area:factcheck -- livermore sample [--n 51] [--seed 7]   pick the sample, write the checker's brief
- * npm run area:factcheck -- livermore sample --more 30              a fresh round of entries not drawn before
+ * npm run area:factcheck -- livermore sample --more 51              a fresh round after fixes, none drawn before
  * npm run area:factcheck -- livermore score                         read the checker's answers, measure, record
  *
  * The independent check (docs/new-area.md, step 8). A random sample of an area's places and calendar
@@ -114,12 +114,12 @@ function sample() {
   const before: SampleFile | null = more && fs.existsSync(SAMPLE) ? (JSON.parse(fs.readFileSync(SAMPLE, "utf8")) as SampleFile) : null;
   if (more && !before) throw new Error("no earlier round: run sample first");
   const round = before ? (before.rounds ?? 1) + 1 : 1;
-  const n = more ? opt("more", 30) : opt("n", 51);
+  const n = more ? opt("more", 51) : opt("n", 51);
   const seed = opt("seed", Number(pacificToday().replace(/-/g, "")) + round);
   const taken = new Set(before?.entries.map((e) => e.id) ?? []);
   const kindName = (k: string) => data.kinds.find((x) => x.id === k)?.name ?? k;
   const pool: SampleEntry[] = [
-    ...data.spots.filter((s) => s.status === "active").map((s) => ({ id: s.id, file: s.file, name: s.name, url: s.url, also: s.hours?.source ?? undefined, claims: claimsFor({ kind: "spot", s }, kindName) })),
+    ...data.spots.filter((s) => s.status === "active").map((s) => ({ id: s.id, file: s.file, name: s.name, url: s.url, also: [s.hours?.source, s.trail?.source].filter(Boolean).join(" and ") || undefined, claims: claimsFor({ kind: "spot", s }, kindName) })),
     ...data.recurring.filter((r) => r.status === "active").map((r) => ({ id: r.id, file: "recurring.json", name: r.name, url: r.url, claims: claimsFor({ kind: "recurring", r }) })),
     ...data.annual.filter((r) => r.status === "active" && r.nextDates).map((r) => ({ id: r.id, file: "annual.json", name: r.name, url: r.url, claims: claimsFor({ kind: "annual", r }) })),
   ].filter((e) => !taken.has(e.id));
@@ -139,7 +139,7 @@ function sample() {
   fs.writeFileSync(SAMPLE, JSON.stringify(file, null, 2) + "\n");
   const brief = fs.readFileSync(path.join(process.cwd(), "docs", "briefs", "factcheck.md"), "utf8");
   const listed = picked
-    .map((e, i) => [`### ${i + 1}. ${e.name} (\`${e.id}\`)`, `Official page: ${e.url}${e.also ? `\nHours page: ${e.also}` : ""}`, ...Object.entries(e.claims).map(([k, v]) => `- **${k}**: ${v}`)].join("\n"))
+    .map((e, i) => [`### ${i + 1}. ${e.name} (\`${e.id}\`)`, `Official page: ${e.url}${e.also ? `\nAlso from the same body: ${e.also}` : ""}`, ...Object.entries(e.claims).map(([k, v]) => `- **${k}**: ${v}`)].join("\n"))
     .join("\n\n");
   fs.writeFileSync(
     briefFile(round),
@@ -164,10 +164,18 @@ function score() {
   const drawn = JSON.parse(fs.readFileSync(SAMPLE, "utf8")) as SampleFile;
   drawn.rounds ??= 1; // a sample drawn before rounds existed
   const asked = new Map(drawn.entries.map((e) => [e.id, e]));
-  const answers = Array.from({ length: drawn.rounds }, (_, i) => resultFile(i + 1))
-    .filter((f) => fs.existsSync(f))
-    .flatMap((f) => ResultSchema.parse(JSON.parse(fs.readFileSync(f, "utf8"))));
-  if (answers.length === 0) throw new Error(`no answers yet: the checker writes ${path.relative(process.cwd(), resultFile(1))}`);
+  // Each round is judged on its own: after a round with mistakes, the list is fixed and a fresh round
+  // decides (acceptance sampling with rework). Earlier rounds are printed for the record.
+  const rounds = Array.from({ length: drawn.rounds }, (_, i) => i + 1).filter((r) => fs.existsSync(resultFile(r)));
+  if (rounds.length === 0) throw new Error(`no answers yet: the checker writes ${path.relative(process.cwd(), resultFile(1))}`);
+  const latest = rounds[rounds.length - 1];
+  for (const r of rounds.slice(0, -1)) {
+    const earlier = ResultSchema.parse(JSON.parse(fs.readFileSync(resultFile(r), "utf8")));
+    const wrongOnes = earlier.filter((x) => x.open === "closed" || Object.values(x.claims).some((v) => v.verdict === "wrong")).length;
+    console.log(`[factcheck] round ${r} (for the record): ${earlier.length} entries, ${wrongOnes} wrong`);
+  }
+  const answers = ResultSchema.parse(JSON.parse(fs.readFileSync(resultFile(latest), "utf8")));
+  const inRound = new Set(drawn.entries.filter((e) => (e.round ?? 1) === latest).map((e) => e.id));
   let claims = 0;
   let confirmed = 0;
   let wrong = 0;
@@ -212,9 +220,9 @@ function score() {
     if (bad) wrongEntries++;
   }
   const entries = seen.size;
-  const missing = drawn.entries.filter((e) => !seen.has(e.id)).map((e) => e.id);
+  const missing = drawn.entries.filter((e) => inRound.has(e.id) && !seen.has(e.id)).map((e) => e.id);
   const upper = exactUpper(wrongEntries, entries);
-  console.log(`[factcheck] ${entries} entries answered over ${drawn.rounds} round(s)${missing.length ? `; not answered yet: ${missing.join(", ")}` : ""}`);
+  console.log(`[factcheck] round ${latest}: ${entries} entries answered${missing.length ? `; not answered yet: ${missing.join(", ")}` : ""}`);
   console.log(`[factcheck] ${wrongEntries} wrong entries (${closed.length} closed); ${claims} facts: ${confirmed} confirmed, ${wrong} wrong, ${notStated} not stated on the page`);
   console.log(`[factcheck] wrong entries under ${(upper * 100).toFixed(1)}% with 95% confidence`);
   for (const [k, b] of [...byClaim.entries()].sort()) console.log(`  ${k.padEnd(9)} ${b.ok} confirmed, ${b.bad} wrong, ${b.none} not stated`);

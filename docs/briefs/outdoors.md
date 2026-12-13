@@ -3,7 +3,7 @@
 
 One entry is one outing: a named route from a named trailhead, or a named viewpoint. A big park gives several entries (a short loop, a long one, a sunset spot), each with its own id.
 
-- **Hikes** (`hike-short` under two hours, `hike-big` half a day): a `trail` with the route as the park's own map names it, and the miles, climb in feet and shape wherever the park's page or official trail map states them. Never borrow a number from a hiking site or a blog; leave out what the park does not state. `address` is the staging area by name and road. `tips` (15 words at most): what matters most: shade, a gate that locks at closing, a parking fee, dogs, poison oak, cattle, a permit, summer heat.
+- **Hikes** (`hike-short` under two hours, `hike-big` half a day): a `trail` with the route as the park's own map names it, and the miles, climb in feet and shape wherever the park's page or official trail map states them. Never borrow a number from a hiking site or a blog; leave out what the park does not state. When the route and numbers come from the park district's trail map or guidebook rather than the park's page, put that document's address in `trail.source`, so the independent check can find them. `address` is the staging area by name and road. `tips` (15 words at most): what matters most: shade, a gate that locks at closing, a parking fee, dogs, poison oak, cattle, a permit, summer heat.
 - **Views** (`sunset-spot`, `sunrise-spot`): a `view` line (12 words at most) saying what is seen, and how far the walk from the car is (in `tips`). A drive-up counts as much as a summit.
 - **Picnic** spots, **water** (`shoreline-walk`, `paddle` with the concession's hours and prices), **bike rides** on a paved trail (with its length), **public gardens**.
 

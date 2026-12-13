@@ -23,6 +23,8 @@ export interface RawItem {
    * Funcheap items have none: their date is in the title.
    */
   event?: { date: string; startMin: number | null; endMin: number | null; location: string | null };
+  /** the item's own page was read for its date when it was collected (a "page" source): its first look */
+  pageRead?: boolean;
 }
 
 type MediaNode = { $?: { url?: string; width?: string; medium?: string; type?: string } };

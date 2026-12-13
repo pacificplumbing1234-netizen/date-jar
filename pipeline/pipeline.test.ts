@@ -15,7 +15,7 @@ import { parseRobots, robotsAllow } from "./robots";
 import { SOURCES, type Source } from "./sources";
 import type { DatedEvent } from "../lib/schema";
 import { applyFacts, enrichEvents, findKnown, knownPlaces, missing } from "./enrich";
-import { factsFromHtml, parsePriceText, parseTimeText, visibleText, type PageFacts } from "./pagefacts";
+import { factsFromHtml, pageDates, parsePriceText, parseTimeText, visibleText, type PageFacts } from "./pagefacts";
 
 // Made-up listings are placed among the East Bay zones and venues, the first area the app had.
 const data = (f: string) => JSON.parse(fs.readFileSync(path.join(process.cwd(), "data", "areas", "eastbay", f), "utf8"));
@@ -579,4 +579,22 @@ test("a feed with event fields of its own gives the day, the hours and the place
   assert.equal(addressCity(city[1].event!.location!), "Dublin");
   // The same feed read the ordinary way carries no event at all.
   assert.ok((await parseFeed(CITY_FEED, { ...fields, dates: "title" })).every((i) => !i.event));
+});
+
+test("an event's own page gives its days, from structured data or a labelled line, and nothing else", () => {
+  const ld = (o: object) => `<html><head><script type="application/ld+json">${JSON.stringify(o)}</script></head><body><p>A show.</p></body></html>`;
+  assert.deepEqual(pageDates(ld({ "@type": "Event", name: "A Concert", startDate: "2026-12-18T19:30:00-08:00", endDate: "2026-12-18T21:30:00-08:00" })), [{ date: "2026-12-18", startMin: 19 * 60 + 30, endMin: 21 * 60 + 30 }]);
+  // Unpadded dates, as one fairgrounds site writes them.
+  assert.deepEqual(pageDates(ld({ "@type": "Event", startDate: "2027-12-5T08:00-8:00" })), [{ date: "2027-12-05", startMin: 8 * 60, endMin: null }]);
+  // A winter offset on a summer date: the clock as written is what the venue means.
+  assert.deepEqual(pageDates(ld({ "@type": "Event", startDate: "2027-9-5T08:00-8:00" })), [{ date: "2027-09-05", startMin: 8 * 60, endMin: null }]);
+  assert.deepEqual(pageDates(ld({ "@type": "Event", startDate: "2027-09-05T08:00:00-07:00" })), [{ date: "2027-09-05", startMin: 8 * 60, endMin: null }]);
+  // A date at midnight is a day with no time.
+  assert.deepEqual(pageDates(ld({ "@type": "Event", startDate: "2027-01-09T00:00:00" })), [{ date: "2027-01-09", startMin: null, endMin: null }]);
+  // A plainly labelled line, as a theater's page states it.
+  assert.deepEqual(pageDates("<html><body><h1>A Holiday Tour</h1><p>Showtimes December 16, 2026 - December 16, 2026 Wed Dec 16 7:30pm</p></body></html>"), [{ date: "2026-12-16", startMin: 19 * 60 + 30, endMin: null }]);
+  assert.deepEqual(pageDates("<html><body><p>Date: Saturday, January 9, 2027</p><p>Time: 2 PM</p></body></html>").map((d) => d.date), ["2027-01-09"]);
+  // A date mentioned in passing is not the event's date.
+  assert.deepEqual(pageDates("<html><body><p>Founded on March 3, 1998, the theater seats 500.</p></body></html>"), []);
+  assert.deepEqual(pageDates("<html><body><p>No dates here.</p></body></html>"), []);
 });

@@ -43,7 +43,7 @@ import { budgetLimit, defaultFilters, drawSurprise, runPicker, topThree } from "
 import { planSlots } from "./replan";
 import type { SavedIdea } from "../jar/doc";
 import { savedEnding, savedIsOver, savedViews } from "./saved";
-import { addDays, formatClock, pacific, pacificToDate, weekdayOf } from "./time";
+import { addDays, formatClock, holidayOn, pacific, pacificToDate, weekdayOf } from "./time";
 import type { DateEntry, Env, Filters } from "./types";
 import { forecastUrl, parseForecast, sunFor, windowWeather, type Forecast } from "./weather";
 
@@ -1029,4 +1029,15 @@ test("a good dinner has a kind of its own, and it can be the meal of another dat
   const dinner = catalog.kinds.find((k) => k.id === "dinner-out");
   assert.ok(dinner && dinner.group === "food" && dinner.source === "spots");
   assert.equal(agendaTypeOf(dinner), "food");
+});
+
+test("on a holiday a place's usual hours are not promised", () => {
+  assert.equal(holidayOn("2026-12-24"), "Christmas Eve");
+  assert.equal(holidayOn("2026-11-26"), "Thanksgiving");
+  assert.equal(holidayOn("2026-11-19"), null);
+  assert.equal(holidayOn("2026-12-23"), null);
+  const place = runPicker(catalog, filters({ when: "weekend" }), env()).candidates.find((c) => c.type === "spot" && c.open && !c.flags.hoursUnknown)!;
+  assert.ok(place, "a place with known hours");
+  assert.match(cardCautionText({ ...place, date: "2026-12-24" }) ?? "", /Not confirmed: hours on Christmas Eve/);
+  assert.doesNotMatch(cardCautionText({ ...place, date: "2026-12-23" }) ?? "", /hours on/);
 });

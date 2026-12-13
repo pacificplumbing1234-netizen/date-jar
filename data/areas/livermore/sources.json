@@ -200,5 +200,124 @@
       "zone": "tv-livermore-wine-country"
     },
     "notes": "The winery's own events calendar: music, dinners, tastings. It also lists weekly deals and holiday hours, which triage drops."
+  },
+  {
+    "id": "bankhead-theater",
+    "name": "Bankhead Theater (Livermore Valley Arts)",
+    "url": "https://livermorearts.org/events/feed/",
+    "homepage": "https://livermorearts.org/",
+    "use": "events",
+    "originality": 3,
+    "enabled": true,
+    "format": "rss",
+    "dates": "page",
+    "place": {
+      "venue": "Bankhead Theater",
+      "city": "Livermore",
+      "zone": "tv-downtown-livermore"
+    },
+    "notes": "Found by events:discover on 2026-12-13: a common calendar address (names and links; dates on each item's own page). 50 upcoming when found."
+  },
+  {
+    "id": "niles-canyon-railway",
+    "name": "Niles Canyon Railway (Sunol Depot)",
+    "url": "https://www.ncry.org/events/?ical=1",
+    "homepage": "https://www.ncry.org/ride/2026-train-rides/",
+    "use": "events",
+    "originality": 3,
+    "enabled": true,
+    "format": "ics",
+    "dates": "event",
+    "place": {
+      "venue": "Niles Canyon Railway (Sunol Depot)",
+      "city": "Sunol",
+      "zone": "tv-sunol"
+    },
+    "notes": "Found by events:discover on 2026-12-13: offered by the page. 11 upcoming when found."
+  },
+  {
+    "id": "blackhawk-museum",
+    "name": "Blackhawk Museum",
+    "url": "https://blackhawkmuseum.org/events/feed/",
+    "homepage": "https://blackhawkmuseum.org/admission/",
+    "use": "events",
+    "originality": 3,
+    "enabled": true,
+    "format": "rss",
+    "dates": "page",
+    "place": {
+      "venue": "Blackhawk Museum",
+      "city": "Danville",
+      "zone": "tv-blackhawk"
+    },
+    "notes": "Found by events:discover on 2026-12-13: offered by the page (names and links; dates on each item's own page). 10 upcoming when found."
+  },
+  {
+    "id": "alameda-county-fairgrounds",
+    "name": "Alameda County Fairgrounds",
+    "url": "https://alamedacountyfair.com/events/feed/",
+    "homepage": "https://www.alamedacountyfair.com/events/",
+    "use": "events",
+    "originality": 3,
+    "enabled": true,
+    "format": "rss",
+    "dates": "page",
+    "place": {
+      "venue": "Alameda County Fairgrounds",
+      "city": "Pleasanton",
+      "zone": "tv-pleasanton"
+    },
+    "notes": "Found by events:discover on 2026-12-13: offered by the page (names and links; dates on each item's own page). 10 upcoming when found."
+  },
+  {
+    "id": "arroyocellars",
+    "name": "Arroyo Cellars",
+    "url": "https://www.arroyocellars.com/events/?ical=1",
+    "homepage": "https://www.arroyocellars.com/visit-arroyo-cellars/",
+    "use": "events",
+    "originality": 3,
+    "enabled": true,
+    "format": "ics",
+    "dates": "event",
+    "place": {
+      "venue": "Arroyo Cellars",
+      "city": "Livermore",
+      "zone": "tv-livermore-wine-country"
+    },
+    "notes": "Found by events:discover on 2026-12-13: offered by the page. 6 upcoming when found."
+  },
+  {
+    "id": "occasiowinery",
+    "name": "Occasio Winery",
+    "url": "https://occasiowinery.com/events/?ical=1",
+    "homepage": "https://occasiowinery.com/craft-winemaking/tasting-room/",
+    "use": "events",
+    "originality": 3,
+    "enabled": true,
+    "format": "ics",
+    "dates": "event",
+    "place": {
+      "venue": "Occasio Winery",
+      "city": "Livermore",
+      "zone": "tv-livermore-wine-country"
+    },
+    "notes": "Found by events:discover on 2026-12-13: offered by the page. 2 upcoming when found."
+  },
+  {
+    "id": "charlesrwinery",
+    "name": "Charles R Vineyards",
+    "url": "https://charlesrwinery.com/events/?ical=1",
+    "homepage": "https://charlesrwinery.com/tasting-room/",
+    "use": "events",
+    "originality": 3,
+    "enabled": true,
+    "format": "ics",
+    "dates": "event",
+    "place": {
+      "venue": "Charles R Vineyards",
+      "city": "Livermore",
+      "zone": "tv-del-valle"
+    },
+    "notes": "Found by events:discover on 2026-12-13: offered by the page. 1 upcoming when found."
   }
 ]

@@ -90,8 +90,8 @@ export const GATES = {
    * The fact check, per entry: an entry is wrong if any fact on it is wrong or the place has closed.
    * At least this many random entries, and the exact one-sided 95% upper bound on the share of wrong
    * entries under this. With 51 entries that means none wrong; a wrong one means fixing it, looking
-   * for the same mistake across the list, and checking a fresh round (npm run area:factcheck -- <id>
-   * sample --more 30).
+   * for the same mistake across the list, and checking a fresh round of 51 (npm run area:factcheck --
+   * <id> sample --more 51), which is judged on its own.
    */
   factCheckEntries: 51,
   factCheckErrorUpper: 0.06,

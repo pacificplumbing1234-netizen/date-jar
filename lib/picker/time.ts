@@ -129,3 +129,20 @@ export function fallbackSun(ymd: string): { sunriseMin: number; sunsetMin: numbe
   const i = monthOf(ymd) - 1;
   return { sunriseMin: SUNRISE_BY_MONTH[i], sunsetMin: SUNSET_BY_MONTH[i] };
 }
+
+/**
+ * Days when places often keep other hours than their usual week (Christmas Eve, New Year's Eve and
+ * the big holidays). A place's own page may list them, and the first independent check found the
+ * catalog missing most of those that did, so on these days a card says its hours are not confirmed.
+ */
+export function holidayOn(ymd: string): string | null {
+  const md = ymd.slice(5);
+  const fixed: Record<string, string> = { "01-01": "New Year's Day", "07-04": "the Fourth of July", "12-24": "Christmas Eve", "12-25": "Christmas Day", "12-31": "New Year's Eve" };
+  if (fixed[md]) return fixed[md];
+  // Thanksgiving: the fourth Thursday of November.
+  if (md.startsWith("11-") && weekdayOf(ymd) === 4) {
+    const day = Number(ymd.slice(8, 10));
+    if (day >= 22 && day <= 28) return "Thanksgiving";
+  }
+  return null;
+}

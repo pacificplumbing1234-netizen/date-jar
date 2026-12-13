@@ -87,10 +87,7 @@
     "geocodeQuery": "44 Church Street, Danville, California",
     "cuisine": "American with Asian accents (wasabi salmon, curry prawns, prime steak)",
     "cuisineFamily": "american",
-    "costForTwo": [
-      38,
-      98
-    ],
+    "costForTwo": null,
     "setting": "either",
     "vibes": [
       "romantic",
@@ -2171,72 +2168,6 @@
     "sourceUrl": "https://www.pleasantonweekly.com/blogs/tri-valley-foodist/2025/08/12/dining-at-city-center-bishop-ranch/",
     "lastVerified": "2026-12-13",
     "status": "active",
-    "hours": {
-      "week": [
-        [
-          [
-            "11:30",
-            "20:30"
-          ]
-        ],
-        [
-          [
-            "11:30",
-            "14:30"
-          ],
-          [
-            "17:00",
-            "20:30"
-          ]
-        ],
-        [
-          [
-            "11:30",
-            "14:30"
-          ],
-          [
-            "17:00",
-            "20:30"
-          ]
-        ],
-        [
-          [
-            "11:30",
-            "14:30"
-          ],
-          [
-            "17:00",
-            "20:30"
-          ]
-        ],
-        [
-          [
-            "11:30",
-            "14:30"
-          ],
-          [
-            "17:00",
-            "20:30"
-          ]
-        ],
-        [
-          [
-            "11:30",
-            "14:30"
-          ],
-          [
-            "17:00",
-            "21:00"
-          ]
-        ],
-        [
-          [
-            "11:30",
-            "21:00"
-          ]
-        ]
-      ]
-    },
     "lat": 37.76294,
     "lng": -121.95981
   },

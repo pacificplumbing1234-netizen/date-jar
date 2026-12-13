@@ -176,6 +176,8 @@ export const SpotSchema = z.object({
       miles: z.number().positive().nullish(),
       climbFt: z.number().int().positive().nullish(),
       shape: z.enum(["loop", "out-and-back", "one-way"]).nullish(),
+      /** the official page or trail map the route and numbers come from, when it is not `url` (so a checker can find them) */
+      source: url.nullish(),
     })
     .nullish(),
   /** What is seen from a viewpoint or a summit, in our words, 12 words at most ("Mount Diablo and the whole valley floor"). */
@@ -475,7 +477,7 @@ export const SourceSchema = z.object({
   enabled: z.boolean(),
   notes: z.string().optional(),
   format: z.enum(["rss", "ics"]).optional(),
-  dates: z.enum(["title", "pubdate", "event", "fields"]).optional(),
+  dates: z.enum(["title", "pubdate", "event", "fields", "page"]).optional(),
   place: z.object({ venue: z.string().optional(), city: z.string().optional(), zone: z.string().optional() }).optional(),
   keep: z.array(z.string()).optional(),
   drop: z.array(z.string()).optional(),
