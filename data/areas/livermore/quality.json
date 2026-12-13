@@ -8,14 +8,16 @@
   },
   "factCheck": {
     "checked": "2026-12-13",
-    "entries": 39,
-    "claims": 165,
-    "confirmed": 145,
-    "wrong": 5,
-    "notStated": 15,
-    "wrongEntries": 5,
-    "closed": [],
-    "errorUpper95": 0.2509
+    "entries": 51,
+    "claims": 218,
+    "confirmed": 199,
+    "wrong": 7,
+    "notStated": 12,
+    "wrongEntries": 7,
+    "closed": [
+      "shadow-cliffs-boat-rentals"
+    ],
+    "errorUpper95": 0.2424
   },
   "audit": {
     "checked": "2026-12-13",

@@ -30,9 +30,8 @@ const PAGE_GAP_MS = 1100;
  * site; at most `cap` pages a run (the rest wait). An item whose page gives no date is still filed,
  * without one, so the daily run marks it seen and it is never read again.
  */
-async function datesFromPages(items: RawItem[], known: Set<string>, lookaheadDays: number, cap: number): Promise<RawItem[]> {
+async function datesFromPages(items: RawItem[], known: Set<string>, cap: number): Promise<RawItem[]> {
   const today = pacificDate(new Date());
-  const last = new Date(Date.parse(`${today}T12:00:00Z`) + lookaheadDays * 86_400_000).toISOString().slice(0, 10);
   const out: RawItem[] = [];
   let read = 0;
   for (const item of items) {
@@ -43,7 +42,9 @@ async function datesFromPages(items: RawItem[], known: Set<string>, lookaheadDay
     read++;
     const res = await fetchText(item.url, { timeoutMs: 15_000, maxBytes: 1_500_000, accept: "text/html,application/xhtml+xml;q=0.9,*/*;q=0.5" });
     if (!res.ok) continue; // tried again next run
-    const days = pageDates(res.text).filter((d) => d.date >= today && d.date <= last).slice(0, 6);
+    // Every coming day, however far off: the daily run leaves a far one in the inbox, unseen, until it
+    // is near enough, so a show months away is not lost and its page is not read again for it.
+    const days = pageDates(res.text).filter((d) => d.date >= today).slice(0, 6);
     const place = factsFromHtml(res.text).place;
     const location = place ? [place.venue, place.address].filter(Boolean).join(", ") || null : null;
     if (days.length === 0) {
@@ -100,7 +101,7 @@ async function main() {
           console.warn(`[collect] ${source.id} did not parse: ${(err as Error).message.slice(0, 100)}`);
           return;
         }
-        if (source.dates === "page") items = await datesFromPages(items, known, source.lookaheadDays ?? 90, source.maxItems ?? 25);
+        if (source.dates === "page") items = await datesFromPages(items, known, source.maxItems ?? 25);
         const added = items.filter((i) => !known.has(i.id));
         for (const i of added) {
           known.add(i.id);

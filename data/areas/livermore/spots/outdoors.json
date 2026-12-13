@@ -440,7 +440,7 @@
     "url": "https://www.outbackadventures.com/rentals/kayaking/del_valle/",
     "sourceUrl": "https://www.ebparks.org/parks/del-valle",
     "lastVerified": "2026-12-13",
-    "status": "active",
+    "status": "seasonal-closed",
     "lat": 37.59648,
     "lng": -121.7062
   },
@@ -1061,7 +1061,7 @@
     "url": "https://www.boardbrosconcessions.com/rental-fleet-price",
     "sourceUrl": "https://www.ebparks.org/parks/shadow-cliffs",
     "lastVerified": "2026-12-13",
-    "status": "active",
+    "status": "seasonal-closed",
     "hours": {
       "week": [
         [
@@ -2653,7 +2653,7 @@
     "address": "South Gate Entrance, 2675 Mt. Diablo Scenic Boulevard",
     "geocodeQuery": "Rock City, Contra Costa County, California",
     "costForTwo": [
-      10,
+      6,
       10
     ],
     "setting": "outside",
@@ -2663,7 +2663,7 @@
     ],
     "minutes": 90,
     "bookingNeeded": false,
-    "tips": "About a mile past the South Gate kiosk. No dogs on the trails.",
+    "tips": "A mile past the South Gate kiosk; $6 a car, $10 at peak times.",
     "trail": {
       "route": "Rock City: Sentinel Rock, the Wind Caves and the Trail Through Time",
       "source": "https://www.parks.ca.gov/pages/517/files/MountDiabloFinalWebLayout2018.pdf"
