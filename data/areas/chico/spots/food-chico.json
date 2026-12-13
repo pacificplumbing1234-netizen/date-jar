@@ -1,0 +1,2531 @@
+[
+  {
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "id": "5th-street-steakhouse-chico",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "5th Street Steakhouse",
+    "city": "Chico",
+    "neighborhood": "Downtown",
+    "address": "345 West Fifth Street",
+    "geocodeQuery": "345 West 5th Street, Chico, California",
+    "cuisine": "USDA Prime beef, fresh seafood and an extensive wine list",
+    "cuisineFamily": "american",
+    "costForTwo": [
+      60,
+      128
+    ],
+    "setting": "inside",
+    "vibes": [
+      "romantic"
+    ],
+    "minutes": 105,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Reservations taken all week by phone or Resy, not through the website.",
+    "url": "http://www.5thstreetsteakhouse.com",
+    "sourceUrl": "https://bestofchico.newsreview.com/food-and-drink/best-fine-dining",
+    "hours": {
+      "week": [
+        [
+          [
+            "16:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "16:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "16:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "16:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "16:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "14:00"
+          ],
+          [
+            "16:30",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "16:30",
+            "22:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 39.72669,
+    "lng": -121.84026
+  },
+  {
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "id": "sicilian-cafe-chico",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Sicilian Cafe",
+    "city": "Chico",
+    "address": "240 Wall St",
+    "geocodeQuery": "240 Wall Street, Chico, California",
+    "cuisine": "Fine dining in the tradition of Southern Italy",
+    "cuisineFamily": "pizza-italian",
+    "costForTwo": [
+      42,
+      104
+    ],
+    "setting": "inside",
+    "vibes": [
+      "romantic",
+      "cozy"
+    ],
+    "minutes": 100,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Walk-ins welcome, but the restaurant highly recommends reserving.",
+    "url": "http://siciliancafe.com",
+    "sourceUrl": "https://bestofchico.newsreview.com/food-and-drink/best-italian-cuisine",
+    "closedDays": [
+      0,
+      1
+    ],
+    "hours": {
+      "week": [
+        [],
+        [],
+        [
+          [
+            "15:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "15:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "15:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "15:30",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "15:30",
+            "21:30"
+          ]
+        ]
+      ]
+    },
+    "lat": 39.73062,
+    "lng": -121.83918
+  },
+  {
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "id": "grana-chico",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Grana",
+    "city": "Chico",
+    "neighborhood": "Downtown",
+    "address": "198 E. 2nd Street",
+    "geocodeQuery": "198 East 2nd Street, Chico, California",
+    "cuisine": "Wood-fired Neapolitan pizza and seasonal Italian from local farms",
+    "cuisineFamily": "pizza-italian",
+    "costForTwo": [
+      46,
+      106
+    ],
+    "setting": "either",
+    "vibes": [
+      "romantic",
+      "social"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Dinner reservations by phone; happy hour runs 3 to 5 pm.",
+    "url": "http://www.granachico.com/",
+    "sourceUrl": "https://www.explorebuttecounty.com/places/grana",
+    "closedDays": [
+      0,
+      1,
+      2
+    ],
+    "hours": {
+      "week": [
+        [],
+        [],
+        [],
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ]
+      ],
+      "note": "Lunch 11:30 to 3, happy hour 3 to 5, dinner 5 to 9."
+    },
+    "lat": 39.73092,
+    "lng": -121.83984
+  },
+  {
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "id": "the-grill-chico",
+    "kinds": [
+      "dinner-out",
+      "brunch"
+    ],
+    "name": "The Grill",
+    "city": "Chico",
+    "neighborhood": "Downtown",
+    "address": "220 W 4th St",
+    "geocodeQuery": "220 West 4th Street, Chico, California",
+    "cuisine": "Elevated comfort food, steak and seafood, crafted cocktails",
+    "cuisineFamily": "american",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "romantic",
+      "cozy"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Inside the historic Diamond Hotel; the lounge pours until 10 pm.",
+    "url": "https://www.thegrillchico.com/",
+    "sourceUrl": "https://www.explorebuttecounty.com/places/the-grill",
+    "closedDays": [
+      1
+    ],
+    "hours": {
+      "week": [
+        [
+          [
+            "08:00",
+            "13:00"
+          ]
+        ],
+        [],
+        [
+          [
+            "16:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "13:00"
+          ],
+          [
+            "16:00",
+            "21:00"
+          ]
+        ]
+      ],
+      "note": "Dinner Tuesday to Saturday, brunch Saturday and Sunday. Lounge drinks and bar bites Tuesday to Saturday 3 to 10 pm."
+    },
+    "lat": 39.72827,
+    "lng": -121.84036
+  },
+  {
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "id": "basque-norte-chico",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Basque Norte",
+    "city": "Chico",
+    "neighborhood": "North Esplanade",
+    "address": "3355 Esplanade",
+    "geocodeQuery": "3355 Esplanade, Chico, California",
+    "cuisine": "Basque dinners, serving since 1975",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "social"
+    ],
+    "minutes": 105,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Seating is limited; reservations recommended, call after 3 pm on open days.",
+    "url": "http://www.basquenorte.com/basque-norte-restaurant.php",
+    "sourceUrl": "https://www.explorebuttecounty.com/places/basque-norte-restaurant",
+    "closedDays": [
+      0,
+      1,
+      2
+    ],
+    "hours": {
+      "week": [
+        [],
+        [],
+        [],
+        [
+          [
+            "17:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "20:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 39.7753,
+    "lng": -121.88088
+  },
+  {
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "id": "rione-chico",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Rione",
+    "city": "Chico",
+    "address": "1990 Belgium Avenue",
+    "geocodeQuery": "1990 Belgium Avenue, Chico, California",
+    "cuisine": "Traditional Roman and regional Italian",
+    "cuisineFamily": "pizza-italian",
+    "costForTwo": [
+      44,
+      96
+    ],
+    "setting": "inside",
+    "vibes": [
+      "romantic",
+      "cozy"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "A modern Roman trattoria: start with the cacio e pepe, gricia or carbonara.",
+    "url": "https://rionechico.com/",
+    "sourceUrl": "https://www.explorebuttecounty.com/places/rione-italian-restaurant",
+    "hours": {
+      "week": [
+        [
+          [
+            "16:30",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "14:00"
+          ],
+          [
+            "16:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "14:00"
+          ],
+          [
+            "16:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "14:00"
+          ],
+          [
+            "16:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "14:00"
+          ],
+          [
+            "16:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "14:00"
+          ],
+          [
+            "16:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "16:30",
+            "21:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 39.72702,
+    "lng": -121.78582
+  },
+  {
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "id": "cocodine-thai-chico",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Cocodine Thai Cuisine",
+    "city": "Chico",
+    "neighborhood": "South Chico",
+    "address": "2485 Notre Dame Blvd, #250",
+    "geocodeQuery": "2485 Notre Dame Boulevard, Chico, California",
+    "cuisine": "Thai curries, noodles and seafood",
+    "cuisineFamily": "lao-thai",
+    "costForTwo": [
+      33,
+      42
+    ],
+    "setting": "inside",
+    "vibes": [
+      "chill",
+      "cozy"
+    ],
+    "minutes": 75,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Order the papaya salad Thai style, or Lao style if you like it funky.",
+    "url": "https://www.cocodinethai.com/",
+    "sourceUrl": "https://bestofchico.newsreview.com/food-and-drink/best-international-cuisine",
+    "closedDays": [
+      1,
+      2
+    ],
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "14:30"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [],
+        [],
+        [
+          [
+            "11:00",
+            "14:30"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "14:30"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "14:30"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "14:30"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 39.7162,
+    "lng": -121.7933
+  },
+  {
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "id": "tres-hombres-chico",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Tres Hombres",
+    "city": "Chico",
+    "neighborhood": "Downtown",
+    "address": "100 Broadway St",
+    "geocodeQuery": "100 Broadway Street, Chico, California",
+    "cuisine": "Polished Mexican cuisine",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social"
+    ],
+    "minutes": 75,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Open until 11 pm on Friday and Saturday, later than most downtown kitchens.",
+    "url": "http://treshombreschico.com/",
+    "sourceUrl": "https://www.newsreview.com/chico/content/itienes-hambrei-try-tres-hombres/38863",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "23:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 39.7301,
+    "lng": -121.84221
+  },
+  {
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "id": "unwined-kitchen-bar-chico",
+    "kinds": [
+      "dinner-out",
+      "brunch"
+    ],
+    "name": "Unwined Kitchen & Bar",
+    "city": "Chico",
+    "address": "980 Mangrove Ave",
+    "geocodeQuery": "980 Mangrove Avenue, Chico, California",
+    "cuisine": "New American",
+    "cuisineFamily": "american",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "romantic",
+      "chill"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Reservations through OpenTable for the full-service dining room.",
+    "url": "https://unwinedchico.com/",
+    "sourceUrl": "https://www.explorebuttecounty.com/places/unwined-at-980",
+    "closedDays": [
+      1,
+      2
+    ],
+    "hours": {
+      "week": [
+        [
+          [
+            "09:00",
+            "14:00"
+          ]
+        ],
+        [],
+        [],
+        [
+          [
+            "11:00",
+            "14:00"
+          ],
+          [
+            "16:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "14:00"
+          ],
+          [
+            "16:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "14:00"
+          ],
+          [
+            "16:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "13:00"
+          ],
+          [
+            "16:00",
+            "21:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 39.73383,
+    "lng": -121.83549
+  },
+  {
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "id": "lilis-brazilian-steakhouse-chico",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Lili's Brazilian Steakhouse",
+    "city": "Chico",
+    "neighborhood": "North Esplanade",
+    "address": "2760 Esplanade Suite 100",
+    "geocodeQuery": "2760 Esplanade, Chico, California",
+    "cuisine": "Brazilian steakhouse",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "romantic"
+    ],
+    "minutes": 100,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Book online; Sunday is brunch only, 11 to 2.",
+    "url": "http://lilisbraziliansteakhouse.com/",
+    "sourceUrl": "https://www.explorebuttecounty.com/places/lilis-brazilian-steakhouse",
+    "closedDays": [
+      1
+    ],
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "14:00"
+          ]
+        ],
+        [],
+        [
+          [
+            "16:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "16:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "16:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 39.7601,
+    "lng": -121.86438
+  },
+  {
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "id": "big-hot-crab-chico",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Big Hot Crab",
+    "city": "Chico",
+    "address": "701 Main St",
+    "geocodeQuery": "701 Main Street, Chico, California",
+    "cuisine": "Casual Cajun-inspired seafood boils",
+    "cuisineFamily": "american",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "adventurous"
+    ],
+    "minutes": 75,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "A hands-on seafood boil eaten with your fingers; dress for mess.",
+    "url": "https://bighotcrab.com/",
+    "sourceUrl": "https://www.newsreview.com/chico/content/laying-it-all-on-the-table/18389796/",
+    "closedDays": [
+      1,
+      2
+    ],
+    "hours": {
+      "week": [
+        [
+          [
+            "12:00",
+            "21:30"
+          ]
+        ],
+        [],
+        [],
+        [
+          [
+            "15:00",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "15:00",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "21:30"
+          ]
+        ]
+      ]
+    },
+    "lat": 39.72692,
+    "lng": -121.83615
+  },
+  {
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "id": "nashs-restaurant-chico",
+    "kinds": [
+      "brunch"
+    ],
+    "name": "Nash's Restaurant",
+    "city": "Chico",
+    "address": "1717 Esplanade Avenue",
+    "geocodeQuery": "1717 Esplanade, Chico, California",
+    "cuisine": "Breakfast, brunch, lunch and dinner",
+    "cuisineFamily": "american",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 75,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "tips": "Weekend breakfast runs until 2 pm; dinner only Thursday to Saturday.",
+    "url": "https://www.nashschico.com/",
+    "sourceUrl": "https://bestofchico.newsreview.com/food-and-drink/best-brunch",
+    "hours": {
+      "week": [
+        [
+          [
+            "08:00",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "15:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "15:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "15:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "15:00"
+          ],
+          [
+            "16:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "15:00"
+          ],
+          [
+            "16:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "14:00"
+          ],
+          [
+            "16:00",
+            "20:00"
+          ]
+        ]
+      ],
+      "note": "Breakfast weekdays 7 to 11:30, lunch weekdays 11 to 3, dinner Thursday to Saturday 4 to 8."
+    },
+    "lat": 39.74434,
+    "lng": -121.85053
+  },
+  {
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "id": "morning-thunder-cafe-chico",
+    "kinds": [
+      "brunch"
+    ],
+    "name": "Morning Thunder Cafe",
+    "city": "Chico",
+    "address": "352 Vallombrosa Ave",
+    "geocodeQuery": "352 Vallombrosa Avenue, Chico, California",
+    "cuisine": "American diner and cafe, fresh ingredients and huge portions",
+    "cuisineFamily": "american",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "chill",
+      "cozy"
+    ],
+    "minutes": 60,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "tips": "Known for huge portions, so come hungry or plan to share.",
+    "url": "https://morningthundercafe.com/",
+    "sourceUrl": "https://bestofchico.newsreview.com/food-and-drink/best-diner",
+    "hours": {
+      "week": [
+        [
+          [
+            "07:00",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "06:30",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "06:30",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "06:30",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "06:30",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "06:30",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "14:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 39.73325,
+    "lng": -121.83774
+  },
+  {
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "id": "the-rawbar-chico",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "The Rawbar",
+    "city": "Chico",
+    "neighborhood": "Downtown",
+    "address": "346 Broadway Street",
+    "geocodeQuery": "346 Broadway Street, Chico, California",
+    "cuisine": "Sushi and Asian fusion",
+    "cuisineFamily": "japanese",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "social",
+      "romantic"
+    ],
+    "minutes": 75,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Reserve a seat at the sushi bar or on the patio, weather allowing.",
+    "url": "http://rawbarchico.com",
+    "sourceUrl": "https://bestofchico.newsreview.com/food-and-drink/best-sushi",
+    "closedDays": [
+      2,
+      3
+    ],
+    "lat": 39.72865,
+    "lng": -121.84018
+  },
+  {
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "id": "mosaic-mezze-chico",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Mosaic Mezze",
+    "city": "Chico",
+    "neighborhood": "Downtown",
+    "address": "163 E 2nd St",
+    "geocodeQuery": "163 East 2nd Street, Chico, California",
+    "cuisine": "Modern Greek Mediterranean, with Greek and Turkish roots",
+    "cuisineFamily": "mediterranean",
+    "costForTwo": [
+      52,
+      72
+    ],
+    "setting": "inside",
+    "vibes": [
+      "romantic",
+      "cozy"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Share the mezethes plate of five dips with warm pita, then the lamb.",
+    "url": "https://www.mosaicmezze.com/",
+    "sourceUrl": "https://www.downtownchico.com/restaurants_mosaic-mezze-651.htm",
+    "closedDays": [
+      1
+    ],
+    "hours": {
+      "week": [
+        [
+          [
+            "16:30",
+            "21:00"
+          ]
+        ],
+        [],
+        [
+          [
+            "16:30",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "16:30",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "16:30",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "16:30",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "16:30",
+            "22:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 39.73067,
+    "lng": -121.83975
+  },
+  {
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "id": "pho-bonsa-chico",
+    "kinds": [
+      "cheap-eats-crawl"
+    ],
+    "name": "Pho Bonsa",
+    "city": "Chico",
+    "neighborhood": "Near Chico State",
+    "address": "221 Normal Ave #B",
+    "geocodeQuery": "221 Normal Avenue, Chico, California",
+    "cuisine": "Vietnamese noodle soup",
+    "cuisineFamily": "vietnamese",
+    "costForTwo": [
+      32,
+      32
+    ],
+    "setting": "inside",
+    "vibes": [
+      "chill",
+      "cozy"
+    ],
+    "minutes": 45,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Thirteen kinds of pho, all one price; closed Tuesdays and between lunch and dinner.",
+    "url": "https://www.phobonsa.com/",
+    "sourceUrl": "https://bestofchico.newsreview.com/food-and-drink/best-pho",
+    "closedDays": [
+      2
+    ],
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "14:30"
+          ],
+          [
+            "16:30",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "14:30"
+          ],
+          [
+            "16:30",
+            "20:00"
+          ]
+        ],
+        [],
+        [
+          [
+            "11:00",
+            "14:30"
+          ],
+          [
+            "16:30",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "14:30"
+          ],
+          [
+            "16:30",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "14:30"
+          ],
+          [
+            "16:30",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "14:30"
+          ],
+          [
+            "16:30",
+            "20:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 39.7281,
+    "lng": -121.84231
+  },
+  {
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "id": "ali-baba-chico",
+    "kinds": [
+      "cheap-eats-crawl"
+    ],
+    "name": "Ali Baba",
+    "city": "Chico",
+    "neighborhood": "Downtown",
+    "address": "146 W 2nd St",
+    "geocodeQuery": "146 West 2nd Street, Chico, California",
+    "cuisine": "Syrian kebabs, shawarma and falafel",
+    "cuisineFamily": "mediterranean",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "chill"
+    ],
+    "minutes": 45,
+    "bookingNeeded": false,
+    "tips": "Closes at 7 pm and all day Sunday, so plan an early dinner.",
+    "url": "https://www.alibabachico.com/",
+    "sourceUrl": "https://www.explorebuttecounty.com/places/ali-baba",
+    "closedDays": [
+      0
+    ],
+    "hours": {
+      "week": [
+        [],
+        [
+          [
+            "11:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "19:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 39.72998,
+    "lng": -121.84131
+  },
+  {
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "id": "aca-taco-downtown-chico",
+    "kinds": [
+      "cheap-eats-crawl"
+    ],
+    "name": "Aca Taco Downtown",
+    "city": "Chico",
+    "neighborhood": "Downtown",
+    "address": "133 Broadway St",
+    "geocodeQuery": "133 Broadway Street, Chico, California",
+    "cuisine": "Mexican food in Chico since 1994",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 40,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Open until 10 pm Friday and Saturday; a second shop is on Nord Avenue.",
+    "url": "https://acataco.com/locations/",
+    "sourceUrl": "https://bestofchico.newsreview.com/food-and-drink/best-burrito",
+    "hours": {
+      "week": [
+        [
+          [
+            "10:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "22:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 39.73022,
+    "lng": -121.84171
+  },
+  {
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "id": "shuberts-ice-cream-chico",
+    "kinds": [
+      "dessert-crawl"
+    ],
+    "name": "Shubert's Ice Cream & Candy",
+    "city": "Chico",
+    "address": "178 E 7th St.",
+    "geocodeQuery": "178 East 7th Street, Chico, California",
+    "cuisine": "Homemade ice cream and handmade candy, a Chico icon since 1938",
+    "cuisineFamily": "bakery-dessert",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "minutes": 30,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Open until 10 pm every night; candy is handmade every week.",
+    "url": "http://www.shuberts.com/",
+    "sourceUrl": "https://bestofchico.newsreview.com/food-and-drink/best-ice-cream-frozen-yogurt",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 39.72733,
+    "lng": -121.83607
+  },
+  {
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "id": "savor-ice-cream-chico",
+    "kinds": [
+      "dessert-crawl"
+    ],
+    "name": "Savor Ice Cream",
+    "city": "Chico",
+    "address": "1920 Market Place #110",
+    "geocodeQuery": "1920 Market Place, Chico, California",
+    "cuisine": "Organic-based, gluten-free, made-from-scratch ice cream, dairy and vegan",
+    "cuisineFamily": "bakery-dessert",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "chill"
+    ],
+    "minutes": 30,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Every flavor is gluten-free, with vegan choices alongside the dairy ones.",
+    "url": "https://www.savoricecream.com/",
+    "sourceUrl": "https://bestofchico.newsreview.com/food-and-drink/best-ice-cream-frozen-yogurt",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ]
+      ],
+      "note": "Fall and winter hours.",
+      "closed": [
+        {
+          "from": "2026-12-24",
+          "to": "2027-01-03"
+        }
+      ]
+    },
+    "lat": 39.72837,
+    "lng": -121.79462
+  },
+  {
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "id": "tin-roof-bakery-chico",
+    "kinds": [
+      "dessert-crawl",
+      "brunch"
+    ],
+    "name": "Tin Roof Bakery & Cafe",
+    "city": "Chico",
+    "neighborhood": "Downtown",
+    "address": "627 Broadway Street",
+    "geocodeQuery": "627 Broadway Street, Chico, California",
+    "cuisine": "Scratch bakery and cafe, fresh local ingredients",
+    "cuisineFamily": "bakery-dessert",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "minutes": 45,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "tips": "Opens at 7 am every day; pastries, then sandwiches, soup and salad at lunch.",
+    "url": "https://tinroofbakery.com/",
+    "sourceUrl": "https://bestofchico.newsreview.com/food-and-drink/best-bakery",
+    "lat": 39.72681,
+    "lng": -121.83784
+  },
+  {
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "id": "frankys-chico",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Franky's",
+    "city": "Chico",
+    "neighborhood": "Near Chico State",
+    "address": "506 Ivy Street",
+    "geocodeQuery": "506 Ivy Street, Chico, California",
+    "cuisine": "Fine Italian dining",
+    "cuisineFamily": "pizza-italian",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "romantic",
+      "social"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Dinner every night of the week; book on Resy, late bar Thursday to Saturday.",
+    "url": "http://www.frankyschico.com/",
+    "sourceUrl": "https://www.explorebuttecounty.com/places/frankys",
+    "hours": {
+      "week": [
+        [
+          [
+            "16:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "21:00"
+          ]
+        ]
+      ],
+      "note": "Dinner service hours. A late-night bar runs Thursday to Saturday 9 pm to midnight, and a pizza window stays open later."
+    },
+    "lat": 39.72414,
+    "lng": -121.84361
+  },
+  {
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "id": "wine-time-chico",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Wine Time",
+    "city": "Chico",
+    "neighborhood": "North Chico",
+    "address": "26 Lost Dutchman Drive",
+    "geocodeQuery": "26 Lost Dutchman Drive, Chico, California",
+    "cuisine": "Creative, locally inspired seasonal dishes, restaurant and full bar",
+    "cuisineFamily": "american",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "romantic",
+      "cozy"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Set in a 1901 barn; the kitchen closes before the bar does.",
+    "url": "https://winetimechico.com/hours-and-location",
+    "sourceUrl": "https://www.explorebuttecounty.com/places/wine-time",
+    "closedDays": [
+      0,
+      1
+    ],
+    "hours": {
+      "week": [
+        [],
+        [],
+        [
+          [
+            "16:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "22:00"
+          ]
+        ]
+      ],
+      "note": "Kitchen closes at 8:30 Tuesday to Thursday and at 9 Friday and Saturday."
+    },
+    "lat": 39.77102,
+    "lng": -121.87623
+  },
+  {
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "id": "gather-chico",
+    "kinds": [
+      "brunch"
+    ],
+    "name": "Gather Coffee House & Supper Club",
+    "city": "Chico",
+    "address": "196 Cohasset Road, Suite 150",
+    "geocodeQuery": "196 Cohasset Road, Chico, California",
+    "cuisine": "Seasonal, locally sourced cafe food from chef Sarah Fragoso",
+    "cuisineFamily": "american",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "minutes": 60,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "tips": "Sunday brunch runs 9 to 2; Friday evening is dinner, 5 to 8.",
+    "url": "https://gatherchico.com/",
+    "sourceUrl": "https://www.explorebuttecounty.com/places/gather-coffee-house",
+    "closedDays": [
+      6
+    ],
+    "hours": {
+      "week": [
+        [
+          [
+            "09:00",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "14:00"
+          ],
+          [
+            "17:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "14:00"
+          ],
+          [
+            "17:00",
+            "20:00"
+          ]
+        ],
+        []
+      ],
+      "note": "Thursday evening is happy hour and trivia; Friday evening is dinner."
+    },
+    "lat": 39.75144,
+    "lng": -121.85418
+  },
+  {
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "id": "spiteris-deli-chico",
+    "kinds": [
+      "cheap-eats-crawl"
+    ],
+    "name": "Spiteri's Delicatessen",
+    "city": "Chico",
+    "address": "971 East Avenue",
+    "geocodeQuery": "971 East Avenue, Chico, California",
+    "cuisine": "Deli sandwiches, counter service",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "chill"
+    ],
+    "minutes": 30,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "tips": "Daytime only, 9 to 4, closed Sunday: pick up sandwiches for a picnic.",
+    "url": "http://spiterisdeli.com/",
+    "sourceUrl": "https://bestofchico.newsreview.com/food-and-drink/best-sandwich",
+    "closedDays": [
+      0
+    ],
+    "hours": {
+      "week": [
+        [],
+        [
+          [
+            "09:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "16:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 39.76084,
+    "lng": -121.84013
+  },
+  {
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "id": "la-comida-chico",
+    "kinds": [
+      "cheap-eats-crawl"
+    ],
+    "name": "La Comida",
+    "city": "Chico",
+    "address": "954 Mangrove Ave.",
+    "geocodeQuery": "954 Mangrove Avenue, Chico, California",
+    "cuisine": "Fresh, affordable Mexican",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "chill"
+    ],
+    "minutes": 40,
+    "bookingNeeded": false,
+    "tips": "Open Tuesday to Saturday until 8 pm; closed Sunday and Monday.",
+    "url": "https://lacomidarestaurants.com/",
+    "sourceUrl": "https://bestofchico.newsreview.com/food-and-drink/best-cheap-eats",
+    "closedDays": [
+      0,
+      1
+    ],
+    "hours": {
+      "week": [
+        [],
+        [],
+        [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 39.73457,
+    "lng": -121.83558
+  },
+  {
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "id": "moms-restaurant-chico",
+    "kinds": [
+      "brunch"
+    ],
+    "name": "Mom's Restaurant",
+    "city": "Chico",
+    "neighborhood": "Near Chico State",
+    "address": "209 Salem St.",
+    "geocodeQuery": "209 Salem Street, Chico, California",
+    "cuisine": "Breakfast and lunch diner",
+    "cuisineFamily": "american",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "minutes": 60,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "tips": "Open every day 8 to 2, right next to Chico State.",
+    "url": "https://momschico.com/",
+    "sourceUrl": "https://bestofchico.newsreview.com/food-and-drink/best-diner",
+    "hours": {
+      "week": [
+        [
+          [
+            "08:00",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "14:00"
+          ]
+        ]
+      ],
+      "note": "The site says hours are subject to change."
+    },
+    "lat": 39.729,
+    "lng": -121.84186
+  },
+  {
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "id": "ranchers-daughter-chico",
+    "kinds": [
+      "dinner-out",
+      "brunch"
+    ],
+    "name": "Rancher's Daughter",
+    "city": "Chico",
+    "neighborhood": "South Chico",
+    "address": "1930 Baney Lane",
+    "geocodeQuery": "1930 Baney Lane, Chico, California",
+    "cuisine": "Rustic California flavors, artfully presented",
+    "cuisineFamily": "american",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "romantic",
+      "social"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "The rooftop bar is closed until spring 2027; the dining room serves from 7 am.",
+    "url": "https://www.ranchersdaughterchico.com/",
+    "sourceUrl": "https://www.explorebuttecounty.com/places/ranchers-daughter",
+    "hours": {
+      "week": [
+        [
+          [
+            "07:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "22:00"
+          ]
+        ]
+      ],
+      "note": "Dining room hours. The rooftop bar, without reservations, is closed until spring 2027."
+    },
+    "lat": 39.72482,
+    "lng": -121.80421
+  },
+  {
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "id": "la-hacienda-chico",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "La Hacienda",
+    "city": "Chico",
+    "neighborhood": "North Esplanade",
+    "address": "2635 Esplanade",
+    "geocodeQuery": "2635 Esplanade, Chico, California",
+    "cuisine": "Family-recipe Mexican with modern creations, since 1948",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "social"
+    ],
+    "minutes": 75,
+    "bookingNeeded": false,
+    "tips": "Founded in 1948, it calls itself Chico's oldest continuously operated restaurant.",
+    "url": "http://lahacienda-chico.com/",
+    "sourceUrl": "https://www.explorebuttecounty.com/places/la-hacienda",
+    "closedDays": [
+      0,
+      1
+    ],
+    "hours": {
+      "week": [
+        [],
+        [],
+        [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 39.75866,
+    "lng": -121.86394
+  },
+  {
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "id": "cafe-coda-chico",
+    "kinds": [
+      "brunch"
+    ],
+    "name": "Cafe Coda",
+    "city": "Chico",
+    "address": "265 Humboldt Avenue",
+    "geocodeQuery": "265 Humboldt Avenue, Chico, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "minutes": 60,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "tips": "Open every day 8 to 2; check the specials board on its site first.",
+    "url": "https://www.cafecoda.com/",
+    "sourceUrl": "https://bestofchico.newsreview.com/food-and-drink/best-breakfast",
+    "hours": {
+      "week": [
+        [
+          [
+            "08:00",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "14:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 39.72578,
+    "lng": -121.83292
+  },
+  {
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "id": "bodega-slice-shop-chico",
+    "kinds": [
+      "cheap-eats-crawl"
+    ],
+    "name": "Bodega Slice Shop",
+    "city": "Chico",
+    "neighborhood": "Downtown",
+    "address": "148 Main St",
+    "geocodeQuery": "148 Main Street, Chico, California",
+    "cuisine": "Pizza by the slice and whole pies",
+    "cuisineFamily": "pizza-italian",
+    "costForTwo": [
+      30,
+      37
+    ],
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 30,
+    "bookingNeeded": false,
+    "tips": "Slices from about $6; share a whole vodka or white pie for two.",
+    "url": "https://bodegasliceshop.square.site/",
+    "sourceUrl": "https://bestofchico.newsreview.com/food-and-drink/best-pizza",
+    "lat": 39.73028,
+    "lng": -121.84078
+  },
+  {
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "id": "sofiz-kitchen-bar-chico",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Sofi'z Kitchen and Bar",
+    "city": "Chico",
+    "neighborhood": "East Chico",
+    "address": "800 Bruce Rd #100",
+    "geocodeQuery": "800 Bruce Road, Chico, California",
+    "cuisine": "Pakistani and Indian: curries, biryani, kabobs, breads and desserts",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "social"
+    ],
+    "minutes": 75,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Closed Monday and Tuesday; open until 9:30 pm Thursday to Saturday.",
+    "url": "https://sofizkitchen.com/",
+    "sourceUrl": "https://bestofchico.newsreview.com/food-and-drink/best-international-cuisine",
+    "closedDays": [
+      1,
+      2
+    ],
+    "hours": {
+      "week": [
+        [
+          [
+            "10:30",
+            "21:00"
+          ]
+        ],
+        [],
+        [],
+        [
+          [
+            "10:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "10:30",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "10:30",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "10:30",
+            "21:30"
+          ]
+        ]
+      ],
+      "note": "The site's text also mentions a downtown Broadway address; its address block gives Bruce Road, where local news reported it moved in August 2026."
+    },
+    "lat": 39.75095,
+    "lng": -121.79452
+  },
+  {
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "id": "hulas-chinese-bbq-chico",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Hula's Chinese Bar-B-Q",
+    "city": "Chico",
+    "address": "1937 E. 20th St.",
+    "geocodeQuery": "1937 East 20th Street, Chico, California",
+    "cuisine": "All-you-can-eat Chinese barbecue, an adventure in eating",
+    "cuisineFamily": "chinese",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "adventurous"
+    ],
+    "minutes": 75,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Dinner is all you can eat, every night 4 to 9, Mondays included.",
+    "url": "http://hulasbbq.com/",
+    "sourceUrl": "https://www.explorebuttecounty.com/places/hulas-chinese-bar-b-q",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ]
+      ],
+      "note": "Lunch 11 to 4 Friday to Sunday is one trip; dinner from 4 is all you can eat."
+    },
+    "lat": 39.72555,
+    "lng": -121.80397
+  },
+  {
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "id": "the-allies-pub-chico",
+    "kinds": [
+      "dinner-out",
+      "wine-cider-tasting"
+    ],
+    "name": "The Allies Pub",
+    "city": "Chico",
+    "neighborhood": "Downtown",
+    "address": "426 Broadway Suite 130",
+    "geocodeQuery": "426 Broadway Street, Chico, California",
+    "cuisine": "British public house: pasties, bangers and mash, boards",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "social",
+      "cozy"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "A community-owned nonprofit pub with weekly local music and trivia; tables can be reserved.",
+    "url": "https://www.thealliespub.com/",
+    "sourceUrl": "https://www.downtownchico.com/restaurants_the-allies-pub-569.htm",
+    "hours": {
+      "week": [
+        [
+          [
+            "12:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "21:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 39.72771,
+    "lng": -121.8396
+  },
+  {
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "id": "sin-of-cortez-chico",
+    "kinds": [
+      "brunch"
+    ],
+    "name": "Sin of Cortez",
+    "city": "Chico",
+    "address": "2290 Esplanade",
+    "geocodeQuery": "2290 Esplanade, Chico, California",
+    "cuisine": "Breakfast, brunch and lunch, everything made in-house",
+    "cuisineFamily": "american",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "minutes": 60,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "tips": "Breakfast is served every day from 8 to 2.",
+    "url": "https://sinofcortez.com/",
+    "sourceUrl": "https://www.explorebuttecounty.com/stories/triple-d-in-chico",
+    "hours": {
+      "week": [
+        [
+          [
+            "08:00",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "14:00"
+          ]
+        ]
+      ],
+      "note": "The site shows two schedules for lunch (every day, or Monday to Friday, 11 to 2); breakfast runs 8 to 2 every day."
+    },
+    "lat": 39.75254,
+    "lng": -121.85669
+  }
+]

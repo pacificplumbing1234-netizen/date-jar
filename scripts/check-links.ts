@@ -55,7 +55,14 @@ async function check(row: Row & { file: string }): Promise<{ row: Row & { file: 
   if (!(await allowedByRobots(row.url))) return { row, verdict: "robots.txt does not allow it (not opened)" };
   const res = await fetchText(row.url, { timeoutMs: 15_000, maxBytes: 400_000, accept: "text/html,application/xhtml+xml;q=0.9,*/*;q=0.5" });
   if (!res.ok) return { row, verdict: res.status === 403 || res.status === 429 || res.status === 406 ? `refused us (HTTP ${res.status})` : `DID NOT ANSWER (${res.error ?? res.status})` };
+  // A PDF (a park's rules or trail map) answered, but its words are compressed inside it, so the
+  // name test would call a good page dead. That it answered is all this check can say.
+  if (/\.pdf($|\?)/i.test(row.url) || res.text.startsWith("%PDF")) return { row, verdict: "ok" };
   const text = res.text.toLowerCase().normalize("NFKD").replace(/[\u0300-\u036f]/g, "");
+  // Some sites send an empty shell and draw every word with scripts (Ramble West in Chico): no text
+  // at all is not a page taken over by someone else, which always says something (a domain for sale).
+  const visible = text.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>|<[^>]+>/g, " ").replace(/\s+/g, " ").trim();
+  if (visible.length < 200 && /<script/.test(text)) return { row, verdict: "ok" };
   const want = words(row.name);
   const found = want.filter((w) => text.includes(w));
   if (want.length > 0 && found.length === 0) return { row, verdict: "answered, but its name is nowhere on the page" };

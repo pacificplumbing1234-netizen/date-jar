@@ -1,1 +1,102 @@
-[]
+[
+  {
+    "id": "goldenbeaverdistillery",
+    "name": "Golden Beaver Distillery, Park Avenue Still House",
+    "url": "https://goldenbeaverdistillery.com/events/?ical=1",
+    "homepage": "https://goldenbeaverdistillery.com/the-tasting-room/",
+    "use": "events",
+    "originality": 3,
+    "enabled": true,
+    "format": "ics",
+    "dates": "event",
+    "place": {
+      "venue": "Golden Beaver Distillery, Park Avenue Still House",
+      "city": "Chico",
+      "zone": "ch-downtown-chico"
+    },
+    "notes": "Found by events:discover on 2026-12-13: offered by the page. 30 upcoming when found."
+  },
+  {
+    "id": "chicoperformances",
+    "name": "Chico Performances",
+    "url": "https://www.chicoperformances.com/events/?ical=1",
+    "homepage": "https://www.chicoperformances.com",
+    "use": "events",
+    "originality": 3,
+    "enabled": true,
+    "format": "ics",
+    "dates": "event",
+    "place": {
+      "city": "Chico"
+    },
+    "notes": "Found by events:discover on 2026-12-13: offered by the page. 26 upcoming when found."
+  },
+  {
+    "id": "thebreakbeatchico",
+    "name": "The Breakbeat",
+    "url": "https://www.thebreakbeatchico.com/events-BF3bA?format=rss",
+    "homepage": "https://www.thebreakbeatchico.com/",
+    "use": "events",
+    "originality": 3,
+    "enabled": true,
+    "format": "rss",
+    "dates": "page",
+    "place": {
+      "venue": "The Breakbeat",
+      "city": "Chico",
+      "zone": "ch-downtown-chico"
+    },
+    "notes": "Found by events:discover on 2026-12-13: a Squarespace calendar (names and links; dates on each item's own page). 23 upcoming when found."
+  },
+  {
+    "id": "featherfallscasino",
+    "name": "Feather Falls Brewing Co.",
+    "url": "https://featherfallscasino.com/events/feed/",
+    "homepage": "https://featherfallscasino.com/feather-falls-brewing-co/",
+    "use": "events",
+    "originality": 3,
+    "enabled": true,
+    "format": "rss",
+    "dates": "page",
+    "place": {
+      "venue": "Feather Falls Brewing Co.",
+      "city": "Oroville",
+      "zone": "ch-oroville"
+    },
+    "notes": "Found by events:discover on 2026-12-13: a common calendar address (names and links; dates on each item's own page). 10 upcoming when found."
+  },
+  {
+    "id": "nationalyoyo",
+    "name": "National Yo-Yo Museum (in Bird in Hand)",
+    "url": "https://nationalyoyo.org/events/feed/",
+    "homepage": "https://nationalyoyo.org/",
+    "use": "events",
+    "originality": 3,
+    "enabled": true,
+    "format": "rss",
+    "dates": "page",
+    "place": {
+      "venue": "National Yo-Yo Museum (in Bird in Hand)",
+      "city": "Chico",
+      "zone": "ch-downtown-chico"
+    },
+    "notes": "Found by events:discover on 2026-12-13: a common calendar address (names and links; dates on each item's own page). 2 upcoming when found."
+  },
+  {
+    "id": "paradiseperformingarts",
+    "name": "Paradise Performing Arts Center",
+    "url": "https://www.paradiseperformingarts.com/events/?ical=1",
+    "homepage": "https://www.paradiseperformingarts.com/",
+    "use": "events",
+    "originality": 3,
+    "enabled": true,
+    "format": "ics",
+    "dates": "event",
+    "place": {
+      "venue": "Paradise Performing Arts Center",
+      "city": "Paradise",
+      "zone": "ch-paradise"
+    },
+    "notes": "Found by events:discover on 2026-12-13: offered by the page. 1 upcoming when found."
+  }
+]

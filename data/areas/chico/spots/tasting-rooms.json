@@ -1,0 +1,1243 @@
+[
+  {
+    "id": "larocca-vineyards-tasting-room-chico",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "LaRocca Vineyards Tasting Room",
+    "city": "Chico",
+    "neighborhood": "Downtown",
+    "address": "222 W 2nd St",
+    "geocodeQuery": "222 West 2nd Street, Chico, California",
+    "cuisine": "Organic wines with no sulfites added",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "minutes": 60,
+    "closedDays": [
+      1,
+      2,
+      3
+    ],
+    "bookingNeeded": false,
+    "tips": "Open until 7 pm Thursday to Saturday, in the heart of downtown Chico.",
+    "url": "https://www.laroccavineyards.com/try-our-wines",
+    "sourceUrl": "https://chico.newsreview.com/?p=41714",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "12:00",
+            "17:00"
+          ]
+        ],
+        [],
+        [],
+        [],
+        [
+          [
+            "15:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "15:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "19:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 39.72957,
+    "lng": -121.84187
+  },
+  {
+    "id": "new-clairvaux-vineyard-vina",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "New Clairvaux Vineyard",
+    "city": "Vina",
+    "neighborhood": "Abbey of New Clairvaux",
+    "address": "26240 7th Street",
+    "geocodeQuery": "26240 7th Street, Vina, Tehama County, California",
+    "cuisine": "Wines made with the Trappist monks of the Abbey of New Clairvaux",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": [
+      20,
+      20
+    ],
+    "setting": "either",
+    "vibes": [
+      "chill",
+      "romantic"
+    ],
+    "minutes": 90,
+    "bookingNeeded": false,
+    "tips": "Monks pour on Saturdays; free 75-minute tours most Saturdays at 11 am and 3 pm.",
+    "url": "https://www.newclairvauxvineyard.com/visit/",
+    "sourceUrl": "https://chico.newsreview.com/?p=41714",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 39.93482,
+    "lng": -122.05506
+  },
+  {
+    "id": "odyssey-winery-chico",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "Odyssey Winery",
+    "city": "Chico",
+    "neighborhood": "Cohasset Road",
+    "address": "6237 Cohasset Road",
+    "geocodeQuery": "6237 Cohasset Road, Butte County, California",
+    "cuisine": "Estate wines, market items and custom grazing boards",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "romantic",
+      "chill"
+    ],
+    "minutes": 90,
+    "closedDays": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "bookingNeeded": false,
+    "tips": "Open until 7 pm Saturdays; order a grazing board, and leashed dogs may sit outside.",
+    "url": "https://www.odysseywinery.com/faq",
+    "sourceUrl": "https://chico.newsreview.com/?p=41714",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "12:00",
+            "17:00"
+          ]
+        ],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [
+          [
+            "12:00",
+            "19:00"
+          ]
+        ]
+      ],
+      "note": "Fall and winter hours. The site says hours may change for weather, private events or a seasonal closure, so check ahead."
+    },
+    "lat": 39.83831,
+    "lng": -121.83961
+  },
+  {
+    "id": "gale-vineyards-durham",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "Gale Vineyards",
+    "city": "Durham",
+    "address": "9345 Stanford Lane",
+    "geocodeQuery": "9345 Stanford Lane, Durham, Butte County, California",
+    "cuisine": "Small-batch estate Primitivo, Albarino and other Old World style wines",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "minutes": 75,
+    "closedDays": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "bookingNeeded": false,
+    "tips": "Seven miles from downtown Chico; the cellar is built from rice straw bales.",
+    "url": "https://www.galevineyards.com/tasting-room",
+    "sourceUrl": "https://www.explorebuttecounty.com/stories/explore-butte-county-wineries",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [
+          [
+            "12:00",
+            "17:00"
+          ]
+        ]
+      ],
+      "note": "The site shows two schedules; its tasting room page says Saturdays only, noon to 5, while its footer adds Sundays. Saturday is the safe day."
+    },
+    "lat": 39.64358,
+    "lng": -121.78594
+  },
+  {
+    "id": "grey-fox-vineyards-oroville",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "Grey Fox Vineyards",
+    "city": "Oroville",
+    "address": "90 Grey Fox Ln",
+    "geocodeQuery": "90 Grey Fox Lane, Oroville, Butte County, California",
+    "cuisine": "Barbera, Syrah, Cabernet, Chardonnay, Viognier and port",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "chill",
+      "cozy"
+    ],
+    "minutes": 75,
+    "closedDays": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "bookingNeeded": false,
+    "tips": "Bottles average about $20, and the list ends with port for after dinner.",
+    "url": "https://greyfox.net/",
+    "sourceUrl": "https://www.explorebuttecounty.com/taste/wineries/places",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "12:00",
+            "17:00"
+          ]
+        ],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [
+          [
+            "12:00",
+            "17:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 39.49617,
+    "lng": -121.47543
+  },
+  {
+    "id": "live-vine-vineyard-winery-oroville",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "LIVE VINE Vineyard & Winery",
+    "city": "Oroville",
+    "neighborhood": "Thermalito Afterbay",
+    "address": "743 Luds Way",
+    "geocodeQuery": "743 Luds Way, Oroville, Butte County, California",
+    "cuisine": "Rhone-style estate wines, hard cider, mead and agave seltzer made on site",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "romantic",
+      "social"
+    ],
+    "minutes": 120,
+    "bestTime": "sunset",
+    "closedDays": [
+      1,
+      2,
+      3
+    ],
+    "bookingNeeded": false,
+    "tips": "Open until 9 pm Thursday to Saturday, with hand-tossed pizza and Afterbay water views.",
+    "url": "https://www.livevinewines.com/",
+    "sourceUrl": "https://www.explorebuttecounty.com/stories/pour-decisions",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "12:00",
+            "17:00"
+          ]
+        ],
+        [],
+        [],
+        [],
+        [
+          [
+            "16:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "21:00"
+          ]
+        ]
+      ],
+      "note": "The site's hours list Thursday and Friday evenings, but its venue page says the winery is open only on weekends. The hours list is used."
+    },
+    "lat": 39.4941,
+    "lng": -121.65433
+  },
+  {
+    "id": "nascere-vineyards-durham",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "Nascere Vineyards",
+    "city": "Chico",
+    "neighborhood": "Durham",
+    "address": "3471 Durham-Dayton Highway",
+    "geocodeQuery": "3471 Durham-Dayton Highway, Butte County, California",
+    "cuisine": "Organically grown estate wines",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "chill",
+      "romantic"
+    ],
+    "minutes": 75,
+    "closedDays": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "bookingNeeded": false,
+    "tips": "Closed all of January; taste on the outdoor patio on a mild afternoon.",
+    "url": "https://www.nascerevineyards.com/",
+    "sourceUrl": "https://www.explorebuttecounty.com/stories/explore-butte-county-wineries",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "13:00",
+            "17:00"
+          ]
+        ],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [
+          [
+            "13:00",
+            "17:00"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2027-01-01",
+          "to": "2027-01-31"
+        }
+      ],
+      "note": "Closed throughout January and July."
+    },
+    "lat": 39.65278,
+    "lng": -121.85338
+  },
+  {
+    "id": "raging-bull-vineyards-orland",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "Raging Bull Vineyards",
+    "city": "Orland",
+    "address": "18850 Newville Rd",
+    "geocodeQuery": "18850 Newville Road, Glenn County, California",
+    "cuisine": "Over 30 handcrafted wines made on site",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "chill",
+      "active"
+    ],
+    "minutes": 105,
+    "closedDays": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "bookingNeeded": false,
+    "tips": "Walk the vineyard trails or sit by the pond; leashed dogs are welcome.",
+    "url": "https://www.ragingbullvineyard.com/tasting-room",
+    "sourceUrl": "https://chico.newsreview.com/?p=41714",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ],
+        [],
+        [],
+        [],
+        [],
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 39.74991,
+    "lng": -122.20356
+  },
+  {
+    "id": "hickman-family-vineyards-bangor",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "Hickman Family Vineyards",
+    "city": "Bangor",
+    "address": "77 Orange Avenue",
+    "geocodeQuery": "Bangor, California",
+    "cuisine": "Family winery in the Sierra foothills, sold almost entirely at its own door",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "chill",
+      "cozy"
+    ],
+    "minutes": 75,
+    "closedDays": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "bookingNeeded": false,
+    "tips": "Nearly all its wines are sold only here, so bring home the one you like.",
+    "url": "https://www.hickmanfamilyvineyards.com/",
+    "sourceUrl": "https://www.explorebuttecounty.com/activities/tastings-in-the-bangor-wine-spirits-region",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "12:00",
+            "17:00"
+          ]
+        ],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [
+          [
+            "12:00",
+            "17:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 39.37922,
+    "lng": -121.40145
+  },
+  {
+    "id": "ramble-west-brewing-chico",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "Ramble West Brewing",
+    "city": "Chico",
+    "neighborhood": "West 8th Street",
+    "address": "849 West 8th Street",
+    "geocodeQuery": "849 West 8th Street, Chico, California",
+    "cuisine": "House-brewed lagers, pale ales, hazy IPAs and stouts",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": [
+      22,
+      22
+    ],
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "closedDays": [
+      1,
+      2
+    ],
+    "bookingNeeded": false,
+    "tips": "Open until 9 pm Wednesday to Saturday; food trucks park out front, dogs welcome.",
+    "url": "https://www.ramblewestbrewing.com/",
+    "sourceUrl": "https://www.explorebuttecounty.com/stories/7-craft-beer-breweries",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "12:00",
+            "20:00"
+          ]
+        ],
+        [],
+        [],
+        [
+          [
+            "16:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "13:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "21:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 39.72145,
+    "lng": -121.84255
+  },
+  {
+    "id": "paradise-brew-werks-chico",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "Paradise Brew Werks",
+    "city": "Chico",
+    "address": "132 Meyers Street, Ste. 120",
+    "geocodeQuery": "132 Meyers Street, Chico, California",
+    "cuisine": "Rotating lagers, hazy and West Coast IPAs, culinary sours and stouts",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "closedDays": [
+      1
+    ],
+    "bookingNeeded": false,
+    "tips": "Open until 9 pm Tuesday to Saturday, with taps that rotate often.",
+    "url": "https://paradisebrewwerks.com/",
+    "sourceUrl": "https://www.explorebuttecounty.com/stories/7-craft-beer-breweries",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "15:00",
+            "19:00"
+          ]
+        ],
+        [],
+        [
+          [
+            "15:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "15:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "15:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "21:00"
+          ]
+        ]
+      ],
+      "note": "The site shows two schedules for Sunday: its weekly list says noon to 7, while its today box showed 3 to 9 on a Sunday. The shorter overlap is used; it also points to its social pages for the weekly schedule."
+    },
+    "lat": 39.71484,
+    "lng": -121.81664
+  },
+  {
+    "id": "farmers-brewing-restaurant-taproom-chico",
+    "kinds": [
+      "wine-cider-tasting",
+      "dinner-out"
+    ],
+    "name": "Farmers Brewing Co. Restaurant & Taproom",
+    "city": "Chico",
+    "neighborhood": "Meriam Park",
+    "address": "1950 Market Place",
+    "geocodeQuery": "1950 Market Place, Chico, California",
+    "cuisine": "Farm-to-glass beers on 46 taps, with a farm-to-table menu",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Open daily until 8 or 9 pm; dogs are welcome on the patio.",
+    "url": "https://www.farmersbrewing.com/chico2026",
+    "sourceUrl": "https://www.explorebuttecounty.com/taste/breweries/places",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 39.72837,
+    "lng": -121.79462
+  },
+  {
+    "id": "lassen-traditional-cider-chico",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "Lassen Traditional Cidery & Tasting Room",
+    "city": "Chico",
+    "address": "643 Entler Ave. Suite 52",
+    "geocodeQuery": "Entler Avenue",
+    "cuisine": "Dry, unfiltered ciders from American heirloom apples, barrel aged",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "minutes": 60,
+    "closedDays": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "bookingNeeded": false,
+    "tips": "Open Fridays until 8 pm; the ciders are fully dry, with no added sugar.",
+    "url": "https://www.lassencider.com/contact.html",
+    "sourceUrl": "https://www.explorebuttecounty.com/taste/breweries/places",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [
+          [
+            "16:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "13:00",
+            "18:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 39.70434,
+    "lng": -121.79406
+  },
+  {
+    "id": "feather-falls-brewing-oroville",
+    "kinds": [
+      "wine-cider-tasting",
+      "dinner-out"
+    ],
+    "name": "Feather Falls Brewing Co.",
+    "city": "Oroville",
+    "neighborhood": "Feather Falls Casino",
+    "address": "3 Alverda Drive",
+    "geocodeQuery": "3 Alverda Drive, Oroville, Butte County, California",
+    "cuisine": "House beers, with chef's signature dishes, hand-tossed pizza and sushi",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Inside Feather Falls Casino; happy hour runs 2 to 6 daily with $4.50 craft beers.",
+    "url": "https://featherfallscasino.com/feather-falls-brewing-co/",
+    "sourceUrl": "https://www.explorebuttecounty.com/stories/7-craft-beer-breweries",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "09:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "24:00"
+          ]
+        ]
+      ],
+      "note": "Bar hours. The kitchen serves 11 am to 9 pm, until 10 pm Friday and Saturday."
+    },
+    "lat": 39.46649,
+    "lng": -121.51779
+  },
+  {
+    "id": "villavino-wine-bar-oroville",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "VillaVino",
+    "city": "Oroville",
+    "neighborhood": "Historic downtown",
+    "address": "1440 Myers St",
+    "geocodeQuery": "1440 Myers Street, Oroville, California",
+    "cuisine": "California, world and local Butte County wines, custom flights, charcuterie",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "romantic"
+    ],
+    "minutes": 75,
+    "bestTime": "night",
+    "closedDays": [
+      0,
+      1,
+      2
+    ],
+    "bookingNeeded": false,
+    "tips": "Ask for a custom flight of four wines, poured from light to bold.",
+    "url": "https://www.villavinowinebar.com/",
+    "sourceUrl": "https://www.explorebuttecounty.com/stories/pour-decisions",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [],
+        [],
+        [],
+        [
+          [
+            "16:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "21:00"
+          ]
+        ]
+      ],
+      "note": "The site says hours may change for holidays and private events, with changes posted on its social pages."
+    },
+    "lat": 39.51278,
+    "lng": -121.55496
+  },
+  {
+    "id": "golden-beaver-park-avenue-still-house-chico",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "Golden Beaver Distillery, Park Avenue Still House",
+    "city": "Chico",
+    "neighborhood": "Park Avenue",
+    "address": "2420 Park Ave.",
+    "geocodeQuery": "2420 Park Avenue, Chico, California",
+    "cuisine": "Craft cocktails and spirits distilled from rice: soju, vodka, gin and whiskey",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "cozy"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "closedDays": [
+      1,
+      2
+    ],
+    "bookingNeeded": false,
+    "tips": "Open until 10 pm Wednesday to Saturday, with craft cocktails.",
+    "url": "https://goldenbeaverdistillery.com/the-tasting-room/",
+    "sourceUrl": "https://www.explorebuttecounty.com/taste/distilleries/places",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "14:00",
+            "19:00"
+          ]
+        ],
+        [],
+        [],
+        [
+          [
+            "16:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "14:00",
+            "22:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 39.71727,
+    "lng": -121.81968
+  },
+  {
+    "id": "burnt-barn-distilling-paradise",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "Burnt Barn Distilling Co.",
+    "city": "Paradise",
+    "address": "195 Wayland Rd",
+    "geocodeQuery": "195 Wayland Road, Paradise, Butte County, California",
+    "cuisine": "Grain-to-glass vodka, gins and rums, and a bourbon in the barrel",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "minutes": 60,
+    "closedDays": [
+      1,
+      2,
+      3
+    ],
+    "bookingNeeded": false,
+    "tips": "A family distillery built after the Camp Fire; call ahead to ask about a tasting.",
+    "url": "https://burntbarndistilling.com/?page_id=69",
+    "sourceUrl": "https://www.explorebuttecounty.com/stories/pour-decisions",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "15:00"
+          ]
+        ],
+        [],
+        [],
+        [],
+        [
+          [
+            "13:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "13:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "13:00",
+            "18:00"
+          ]
+        ]
+      ],
+      "note": "The site lists these as store hours. Cocktails and a distillery tour are offered Thursday to Sunday for groups of six or more who call ahead."
+    },
+    "lat": 39.72656,
+    "lng": -121.64922
+  },
+  {
+    "id": "cobble-ridge-distillery-bangor",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "Cobble Ridge Distillery",
+    "city": "Bangor",
+    "address": "555 Avacado Rd.",
+    "geocodeQuery": "Avacado Road, Butte County",
+    "cuisine": "Small-batch grappa moonshine, brandy and rum, field to flask",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "chill",
+      "cozy"
+    ],
+    "minutes": 60,
+    "closedDays": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "bookingNeeded": false,
+    "tips": "Its spirits are sold only online in California or here, so taste before you buy.",
+    "url": "https://www.cobbleridgedistillery.com/pages/tasting-room-events",
+    "sourceUrl": "https://www.explorebuttecounty.com/activities/tastings-in-the-bangor-wine-spirits-region",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "12:00",
+            "17:00"
+          ]
+        ],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [
+          [
+            "12:00",
+            "17:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 39.4072,
+    "lng": -121.43385
+  },
+  {
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "city": "Chico",
+    "address": "1075 E 20th St",
+    "geocodeQuery": "1075 East 20th Street, Chico, California",
+    "id": "sierra-nevada-taproom-chico",
+    "kinds": [
+      "wine-cider-tasting",
+      "dinner-out"
+    ],
+    "name": "Sierra Nevada Taproom & Restaurant",
+    "neighborhood": "East Chico",
+    "cuisine": "Brewery restaurant pouring the freshest Sierra Nevada beer",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Most tables are walk-in; join the live waitlist online before you drive over.",
+    "url": "https://sierranevada.com/visit/chico/taproom/",
+    "sourceUrl": "https://sierranevada.com/visit/chico/taproom/",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-25",
+          "to": "2026-12-25"
+        },
+        {
+          "from": "2027-01-01",
+          "to": "2027-01-01"
+        }
+      ],
+      "note": "Closes at 2 pm on December 24."
+    },
+    "lat": 39.72632,
+    "lng": -121.77564
+  }
+]

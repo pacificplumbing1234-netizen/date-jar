@@ -1,1 +1,732 @@
-[]
+[
+  {
+    "id": "chico-ice-rink",
+    "kind": "seasonal",
+    "name": "Chico Ice Rink",
+    "venue": "Chico City Plaza",
+    "address": "132 W 4th St",
+    "city": "Chico",
+    "neighborhood": "Downtown",
+    "geocodeQuery": "Chico City Plaza, Chico, California",
+    "cost": {
+      "free": false,
+      "minPerPerson": 15,
+      "maxPerPerson": 15,
+      "note": "Skate rental is $15 a person; half price on Cheap-Skate nights (Mondays December 14, January 4 and January 11)"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "active",
+      "romantic"
+    ],
+    "minutes": 90,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-13",
+    "confirmPattern": "chico ice rink",
+    "summary": "CARD's outdoor holiday ice rink in Chico City Plaza, with skate rental and food from PB & Jimmy's.",
+    "note": "Open daily November 12 through January 17. December hours (posted through Dec 20): Mon, Wed, Thu 3 to 9pm, Tue 3 to 6:30pm, Fri 3 to 10pm, Sat noon to 10pm, Sun noon to 9pm. Hours for Christmas week and after are not posted yet; CARD updates them daily and closes for bad weather.",
+    "url": "https://www.chicorec.gov/chico-ice-rink",
+    "sourceUrl": "https://butte365.com/annual-signature-events-in-butte-county",
+    "status": "active",
+    "usualMonths": [
+      11,
+      12,
+      1
+    ],
+    "usualTiming": "Mid November to mid January",
+    "nextDates": {
+      "start": "2026-11-12",
+      "end": "2027-01-17"
+    },
+    "dailyStart": "15:00",
+    "dailyEnd": "21:00",
+    "daysOfWeek": [
+      0,
+      1,
+      3,
+      4,
+      5,
+      6
+    ],
+    "lat": 39.72879,
+    "lng": -121.83918
+  },
+  {
+    "id": "snow-goose-festival-chico",
+    "kind": "festival",
+    "name": "Snow Goose Festival of the Pacific Flyway",
+    "venue": null,
+    "address": null,
+    "city": "Chico",
+    "neighborhood": null,
+    "geocodeQuery": "Chico, California",
+    "cost": {
+      "free": null,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Field trips and the banquet need registration (open since December 8); the page gives no prices, and some family activities are free"
+    },
+    "rsvpRequired": true,
+    "setting": "outside",
+    "vibes": [
+      "adventurous",
+      "chill"
+    ],
+    "minutes": 240,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-13",
+    "confirmPattern": "snow goose festival",
+    "summary": "Altacal Bird Alliance's four-day birding festival: guided field trips, birding and wine trips, owl nights, workshops.",
+    "note": "27th festival, January 28 to 31, 2027. Over 55 field trips across Butte, Glenn and Tehama counties; workshops at Patrick Ranch Museum (Jan 30 and 31); Birds! art reception at monca on Jan 29; banquet Jan 30 at Chico State.",
+    "url": "https://www.snowgoosefestival.org/",
+    "sourceUrl": "https://butte365.com/annual-signature-events-in-butte-county",
+    "status": "active",
+    "usualMonths": [
+      1
+    ],
+    "usualTiming": "The last weekend of January, Thursday to Sunday",
+    "nextDates": {
+      "start": "2027-01-28",
+      "end": "2027-01-31"
+    },
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 39.72849,
+    "lng": -121.83748
+  },
+  {
+    "id": "silver-dollar-fair-chico",
+    "kind": "festival",
+    "name": "Silver Dollar Fair",
+    "venue": "Silver Dollar Fairgrounds",
+    "address": "2357 Fair Street",
+    "city": "Chico",
+    "neighborhood": null,
+    "geocodeQuery": "2357 Fair Street, Chico, California",
+    "cost": {
+      "free": null,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": null
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "social"
+    ],
+    "minutes": 180,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-13",
+    "confirmPattern": "silver dollar fair",
+    "summary": "Chico's annual fair at the Silver Dollar Fairgrounds, held over Memorial Day weekend.",
+    "note": "The 2026 fair ran May 21 to 25. The fair's 2027 page says info coming soon.",
+    "url": "https://www.silverdollarfair.org/p/annual-fair",
+    "sourceUrl": "https://butte365.com/annual-signature-events-in-butte-county",
+    "status": "active",
+    "usualMonths": [
+      5
+    ],
+    "usualTiming": "Five days ending on Memorial Day",
+    "nextDates": null,
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 39.71642,
+    "lng": -121.81493
+  },
+  {
+    "id": "butte-county-fair-gridley",
+    "kind": "festival",
+    "name": "Butte County Fair",
+    "venue": "Butte County Fairgrounds",
+    "address": "199 East Hazel Street",
+    "city": "Gridley",
+    "neighborhood": null,
+    "geocodeQuery": "199 East Hazel Street, Gridley, California",
+    "cost": {
+      "free": null,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": null
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "social"
+    ],
+    "minutes": 180,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-13",
+    "confirmPattern": "butte county fair",
+    "summary": "The Butte County Fair, 79 years running: four days on the tree-lined Gridley fairgrounds, Thursday to Sunday.",
+    "note": "August 12 to 15, 2027. Fair hours: Thursday 4 to 11pm, Friday 4pm to midnight, Saturday 2pm to midnight, Sunday 2 to 11pm.",
+    "url": "https://www.buttecountyfair.org/fair-2026",
+    "sourceUrl": "https://butte365.com/annual-signature-events-in-butte-county",
+    "status": "active",
+    "usualMonths": [
+      8
+    ],
+    "usualTiming": "Thursday to Sunday in mid August",
+    "nextDates": {
+      "start": "2027-08-12",
+      "end": "2027-08-15"
+    },
+    "dailyStart": "16:00",
+    "dailyEnd": "23:00",
+    "daysOfWeek": null,
+    "lat": 39.36588,
+    "lng": -121.68589
+  },
+  {
+    "id": "johnny-appleseed-days-paradise",
+    "kind": "festival",
+    "name": "Johnny Appleseed Days",
+    "venue": "Terry Ashe Park",
+    "address": "6626 Skyway",
+    "city": "Paradise",
+    "neighborhood": null,
+    "geocodeQuery": "6626 Skyway, Paradise, California",
+    "cost": {
+      "free": null,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": null
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 120,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-13",
+    "confirmPattern": "johnny appleseed days",
+    "summary": "California's oldest harvest festival, first held in 1888: apple pie, artisans and hometown music in Paradise.",
+    "note": "Saturday October 2, 2027, 10am to 5pm, and Sunday October 3, 10am to 4pm. Fresh apples from Noble Orchards and slices of apple pie in the Pie Pavilion.",
+    "url": "https://www.paradisechamber.com/johnny-appleseed-days/",
+    "sourceUrl": "https://butte365.com/annual-signature-events-in-butte-county",
+    "status": "active",
+    "usualMonths": [
+      10
+    ],
+    "usualTiming": "The first weekend of October",
+    "nextDates": {
+      "start": "2027-10-02",
+      "end": "2027-10-03"
+    },
+    "dailyStart": "10:00",
+    "dailyEnd": "16:00",
+    "daysOfWeek": null,
+    "lat": 39.76123,
+    "lng": -121.62274
+  },
+  {
+    "id": "taste-of-downtown-chico",
+    "kind": "festival",
+    "name": "Taste of Downtown (Chico)",
+    "venue": "Downtown Chico",
+    "address": null,
+    "city": "Chico",
+    "neighborhood": "Downtown",
+    "geocodeQuery": "City Plaza, Chico, California",
+    "cost": {
+      "free": null,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "The closing City Plaza concert is free; the page gives no price for the tasting crawl"
+    },
+    "rsvpRequired": false,
+    "setting": "either",
+    "vibes": [
+      "social"
+    ],
+    "minutes": 240,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-13",
+    "confirmPattern": "taste of downtown",
+    "summary": "A Sunday restaurant and pub crawl through downtown Chico, 25 plus spots pouring bites and sips, then a Plaza concert.",
+    "note": "The 2026 edition was Sunday September 6: crawl 11am to 4pm, free concert 3:30 to 5:30pm in City Plaza. Waits for the 2027 date.",
+    "url": "https://www.downtownchico.com/event-taste-of-downtown_11.htm",
+    "sourceUrl": "https://www.downtownchico.com/signature-events.htm",
+    "status": "active",
+    "usualMonths": [
+      9
+    ],
+    "usualTiming": "A Sunday in early September",
+    "nextDates": null,
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 39.72831,
+    "lng": -121.83888
+  },
+  {
+    "id": "art-and-wine-walk-chico",
+    "kind": "art-walk",
+    "name": "Art & Wine Walk (Downtown Chico)",
+    "venue": "Downtown Chico",
+    "address": null,
+    "city": "Chico",
+    "neighborhood": "Downtown",
+    "geocodeQuery": "City Plaza, Chico, California",
+    "cost": {
+      "free": false,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Tastings need a ticket, sold online only, 21 and over; strolling is open to all. The page gives no price."
+    },
+    "rsvpRequired": true,
+    "setting": "either",
+    "vibes": [
+      "social",
+      "romantic"
+    ],
+    "minutes": 180,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-13",
+    "confirmPattern": "art wine walk",
+    "summary": "An October evening of wine, beer and cider tastings in downtown Chico shops and galleries, with artists and music.",
+    "note": "The 2026 walk was Friday October 9, 5 to 8pm, with check-in on 3rd Street between Main and Broadway. Waits for the 2027 date.",
+    "url": "https://www.downtownchico.com/event-art-wine-walk_165.htm",
+    "sourceUrl": "https://www.downtownchico.com/signature-events.htm",
+    "status": "active",
+    "usualMonths": [
+      10
+    ],
+    "usualTiming": "A Friday evening in early October",
+    "nextDates": null,
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 39.72831,
+    "lng": -121.83888
+  },
+  {
+    "id": "christmas-preview-chico",
+    "kind": "holiday-market-lights",
+    "name": "Christmas Preview (Downtown Chico)",
+    "venue": "Downtown Chico",
+    "address": null,
+    "city": "Chico",
+    "neighborhood": "Downtown",
+    "geocodeQuery": "City Plaza, Chico, California",
+    "cost": {
+      "free": true,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Open to the public; downtown merchants hand out treats"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "social",
+      "cozy"
+    ],
+    "minutes": 120,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-13",
+    "confirmPattern": "christmas preview",
+    "summary": "Downtown Chico's holiday kickoff since 1978: shops open with treats, decorations, entertainment and Santa.",
+    "note": "The 2026 edition was Sunday November 22, 4 to 8pm. Waits for the 2027 date.",
+    "url": "https://www.downtownchico.com/event-christmas-preview_14.htm",
+    "sourceUrl": "https://www.downtownchico.com/signature-events.htm",
+    "status": "active",
+    "usualMonths": [
+      11
+    ],
+    "usualTiming": "The Sunday before Thanksgiving, late afternoon into evening",
+    "nextDates": null,
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 39.72831,
+    "lng": -121.83888
+  },
+  {
+    "id": "community-tree-lighting-chico",
+    "kind": "holiday-market-lights",
+    "name": "Community Tree Lighting Ceremony (Chico)",
+    "venue": "Chico City Plaza",
+    "address": null,
+    "city": "Chico",
+    "neighborhood": "Downtown",
+    "geocodeQuery": "City Plaza, Chico, California",
+    "cost": {
+      "free": true,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "The page says free"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "social",
+      "cozy"
+    ],
+    "minutes": 90,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-13",
+    "confirmPattern": "tree lighting",
+    "summary": "Chico lights the community tree outside City Plaza with holiday music, dance, hot cocoa and shopping booths.",
+    "note": "The 48th lighting was Friday December 4, 2026, 6 to 8pm (ceremony 6 to 6:30pm). Waits for the 2027 date.",
+    "url": "https://www.downtownchico.com/event-community-tree-lighting-ceremony_15.htm",
+    "sourceUrl": "https://www.downtownchico.com/signature-events.htm",
+    "status": "active",
+    "usualMonths": [
+      12
+    ],
+    "usualTiming": "The first Friday evening of December",
+    "nextDates": null,
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 39.72831,
+    "lng": -121.83888
+  },
+  {
+    "id": "chico-soulstice-festival",
+    "kind": "festival",
+    "name": "Chico Soulstice Festival",
+    "venue": "The Barn at Meriam Park",
+    "address": null,
+    "city": "Chico",
+    "neighborhood": "Meriam Park",
+    "geocodeQuery": "Chico, California",
+    "cost": {
+      "free": false,
+      "minPerPerson": 30,
+      "maxPerPerson": 40,
+      "note": "Advance ticket $30 (early bird sold out), $40 at the door"
+    },
+    "rsvpRequired": true,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "cozy"
+    ],
+    "minutes": 180,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-13",
+    "confirmPattern": "soulstice",
+    "summary": "A new winter solstice festival of Americana, folk, soul and roots on two stages at the Barn at Meriam Park.",
+    "note": "First edition, Monday December 21, 2026: live music 3 to 9:30pm on two stages, plus makers, local food and drink. All ages.",
+    "url": "https://www.chicosoulstice.com/",
+    "sourceUrl": "https://butte365.com/winter-holiday-events-in-butte-county",
+    "status": "active",
+    "usualMonths": [
+      12
+    ],
+    "usualTiming": "The winter solstice, December 21",
+    "nextDates": {
+      "start": "2026-12-21",
+      "end": null
+    },
+    "dailyStart": "15:00",
+    "dailyEnd": "21:30",
+    "daysOfWeek": null,
+    "lat": 39.72849,
+    "lng": -121.83748
+  },
+  {
+    "id": "butte-county-museum-weekend",
+    "kind": "free-museum-day",
+    "name": "Butte County Museum Weekend",
+    "venue": "Participating museums across Butte County",
+    "address": null,
+    "city": "Chico",
+    "neighborhood": null,
+    "geocodeQuery": "Chico, California",
+    "cost": {
+      "free": true,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Free entry to participating museums"
+    },
+    "rsvpRequired": false,
+    "setting": "inside",
+    "vibes": [
+      "chill",
+      "cozy"
+    ],
+    "minutes": 180,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-13",
+    "confirmPattern": "museum weekend",
+    "summary": "A weekend when participating museums in Chico, Oroville, Gridley, Paradise and Durham are free, 10am to 4pm.",
+    "note": "February 27 and 28, 2027, 10am to 4pm each day. Hosted by Explore Butte County since 2020.",
+    "url": "https://butte365.com/event/butte-county-museum-weekend",
+    "sourceUrl": "https://butte365.com/annual-signature-events-in-butte-county",
+    "status": "active",
+    "usualMonths": [
+      2
+    ],
+    "usualTiming": "The last weekend of February",
+    "nextDates": {
+      "start": "2027-02-27",
+      "end": "2027-02-28"
+    },
+    "dailyStart": "10:00",
+    "dailyEnd": "16:00",
+    "daysOfWeek": null,
+    "lat": 39.72849,
+    "lng": -121.83748
+  },
+  {
+    "id": "wildflower-nature-festival-oroville",
+    "kind": "festival",
+    "name": "Wildflower & Nature Festival (Oroville)",
+    "venue": "Riverbend Park",
+    "address": "50 Montgomery Street",
+    "city": "Oroville",
+    "neighborhood": null,
+    "geocodeQuery": "Riverbend Park, Oroville, California",
+    "cost": {
+      "free": true,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "The page says free admission"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "active",
+      "social"
+    ],
+    "minutes": 180,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-13",
+    "confirmPattern": "wildflower nature festival",
+    "summary": "A free spring day at Riverbend Park: local makers, live music, food trucks, a beer garden, guided river kayak tours.",
+    "note": "Saturday April 3, 2027, 10am to 4pm (always the first Saturday of April). The two-hour guided kayak tour runs from the Feather River Fish Hatchery to Riverbend Park, with a shuttle from the park's boat ramp.",
+    "url": "https://www.frrpd.com/wildflower-nature-festival",
+    "sourceUrl": "https://butte365.com/annual-signature-events-in-butte-county",
+    "status": "active",
+    "usualMonths": [
+      4
+    ],
+    "usualTiming": "The first Saturday of April",
+    "nextDates": {
+      "start": "2027-04-03",
+      "end": null
+    },
+    "dailyStart": "10:00",
+    "dailyEnd": "16:00",
+    "daysOfWeek": null,
+    "lat": 39.50408,
+    "lng": -121.57639
+  },
+  {
+    "id": "chico-art-festival",
+    "kind": "festival",
+    "name": "Chico ART Festival",
+    "venue": "St John's Episcopal Church",
+    "address": "2341 Floral Ave",
+    "city": "Chico",
+    "neighborhood": null,
+    "geocodeQuery": "2341 Floral Avenue, Chico, California",
+    "cost": {
+      "free": null,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": null
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 120,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-13",
+    "confirmPattern": "chico art festival",
+    "summary": "ChiVAA's Mother's Day weekend art, music and dance festival on the church grounds, with fire dancing Friday night.",
+    "note": "14th festival: Friday May 7, 2027, 4 to 8pm (fire dancing from 8pm), and Saturday May 8, 10am to 4pm. Demos, live music, a margarita bar and food trucks.",
+    "url": "https://www.chivaa.org/chico-art-festival-2027/",
+    "sourceUrl": "https://www.chivaa.org/",
+    "status": "active",
+    "usualMonths": [
+      5
+    ],
+    "usualTiming": "Friday and Saturday of Mother's Day weekend",
+    "nextDates": {
+      "start": "2027-05-07",
+      "end": "2027-05-08"
+    },
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 39.75978,
+    "lng": -121.83084
+  },
+  {
+    "id": "paradise-chocolate-fest",
+    "kind": "festival",
+    "name": "Paradise Chocolate Fest",
+    "venue": "Terry Ashe Park",
+    "address": "6626 Skyway",
+    "city": "Paradise",
+    "neighborhood": null,
+    "geocodeQuery": "6626 Skyway, Paradise, California",
+    "cost": {
+      "free": false,
+      "minPerPerson": 5,
+      "maxPerPerson": 5,
+      "note": "Fest admission $5; the 21 and over wine garden is $5 and includes the Fest"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 150,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-13",
+    "confirmPattern": "chocolate fest",
+    "summary": "A Saturday chocolate festival in Paradise with a wine, brew and spirits garden and two music stages, for youth charities.",
+    "note": "The 2026 fest was Saturday May 9, 10am to 5pm, with the Chocolate, Wine, Brew & Spirits garden 11am to 4pm. Waits for the 2027 date.",
+    "url": "https://chocolatefest.us/",
+    "sourceUrl": "https://butte365.com/annual-signature-events-in-butte-county",
+    "status": "active",
+    "usualMonths": [
+      5
+    ],
+    "usualTiming": "A Saturday in early May",
+    "nextDates": null,
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 39.76123,
+    "lng": -121.62274
+  },
+  {
+    "id": "open-studios-art-tour-chico",
+    "kind": "art-walk",
+    "name": "Open Studios Art Tour (Chico Art Center)",
+    "venue": "Artists' studios around Butte County",
+    "address": null,
+    "city": "Chico",
+    "neighborhood": null,
+    "geocodeQuery": "450 Orange Street, Chico, California",
+    "cost": {
+      "free": false,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "A $15 guidebook gives the studio addresses"
+    },
+    "rsvpRequired": false,
+    "setting": "inside",
+    "vibes": [
+      "chill",
+      "adventurous"
+    ],
+    "minutes": 240,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-13",
+    "confirmPattern": "open studios art tour",
+    "summary": "Two October weekends when more than 60 local artists open their private studios for a self-guided tour.",
+    "note": "The 2026 tour weekends were October 10 and 11 and 17 and 18, with a preview exhibit at the Chico Art Center (450 Orange Street). Guidebooks sold at the Art Center, monca and local shops. Waits for the 2027 dates.",
+    "url": "https://chicoartcenter.com/osat26/",
+    "sourceUrl": "https://chicoartcenter.com/",
+    "status": "active",
+    "usualMonths": [
+      10
+    ],
+    "usualTiming": "The second and third weekends of October",
+    "nextDates": null,
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 39.72342,
+    "lng": -121.84621
+  },
+  {
+    "id": "butte-county-wine-trail",
+    "kind": "festival",
+    "name": "Butte County Wine Trail",
+    "venue": "Participating Butte County wineries",
+    "address": null,
+    "city": "Chico",
+    "neighborhood": null,
+    "geocodeQuery": "Chico, California",
+    "cost": {
+      "free": false,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "A passport ticket is sold through CellarPass; the page gives no 2027 price"
+    },
+    "rsvpRequired": true,
+    "setting": "either",
+    "vibes": [
+      "social",
+      "romantic"
+    ],
+    "minutes": 300,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-13",
+    "confirmPattern": "butte county wine trail",
+    "summary": "A passport weekend of tastings at Butte County wineries, marking the end of harvest.",
+    "note": "The official address (buttecounty.wine) opens the 2026 passport page on CellarPass, which shows no dates; Explore Butte County listed the 2026 trail for October 10 and 11. Waits for the 2027 date.",
+    "url": "https://www.buttecounty.wine/",
+    "sourceUrl": "https://butte365.com/annual-signature-events-in-butte-county",
+    "status": "active",
+    "usualMonths": [
+      10
+    ],
+    "usualTiming": "A weekend in October, at the end of harvest",
+    "nextDates": null,
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 39.72849,
+    "lng": -121.83748
+  },
+  {
+    "id": "wildflower-century-chico",
+    "kind": "festival",
+    "name": "Chico Wildflower Century Ride & Festival",
+    "venue": "Silver Dollar Fairgrounds",
+    "address": "2357 Fair Street",
+    "city": "Chico",
+    "neighborhood": null,
+    "geocodeQuery": "2357 Fair Street, Chico, California",
+    "cost": {
+      "free": false,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Riders register in advance (early pricing through February 1); the page gives no price"
+    },
+    "rsvpRequired": true,
+    "setting": "outside",
+    "vibes": [
+      "active",
+      "adventurous"
+    ],
+    "minutes": 360,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-13",
+    "confirmPattern": "wildflower century",
+    "summary": "Chico Velo's spring ride through Butte County wildflowers, routes of 12 to 125 miles, with a festival day before.",
+    "note": "46th ride: pre-ride festival and check-in Saturday April 24, 2027, noon to 6pm; ride day Sunday April 25, check-in from 5:30am. All routes start and finish at the Silver Dollar Fairgrounds.",
+    "url": "https://www.wildflowercentury.org/",
+    "sourceUrl": "https://www.chicovelo.org/",
+    "status": "active",
+    "usualMonths": [
+      4
+    ],
+    "usualTiming": "The last full weekend of April",
+    "nextDates": {
+      "start": "2027-04-24",
+      "end": "2027-04-25"
+    },
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 39.71642,
+    "lng": -121.81493
+  }
+]

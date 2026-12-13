@@ -1,0 +1,668 @@
+[
+  {
+    "id": "union-oroville",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Union",
+    "city": "Oroville",
+    "neighborhood": "Downtown",
+    "address": "2053 Montgomery St",
+    "geocodeQuery": "2053 Montgomery Street, Oroville, California",
+    "cuisine": "New American dishes made with fresh ingredients from California farms",
+    "cuisineFamily": "american",
+    "costForTwo": [
+      40,
+      58
+    ],
+    "setting": "either",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "closedDays": [
+      1
+    ],
+    "bookingNeeded": false,
+    "tips": "In the old Union Hotel; live music on the patio Friday and Saturday.",
+    "url": "https://unionfork.com/",
+    "sourceUrl": "https://bestofchico.newsreview.com/food-and-drink/best-local-restaurant-oroville",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        [],
+        [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 39.51415,
+    "lng": -121.55498
+  },
+  {
+    "id": "farwood-bar-and-grill-orland",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Farwood Bar & Grill",
+    "city": "Orland",
+    "neighborhood": "Downtown",
+    "address": "705 Fifth Street",
+    "geocodeQuery": "705 5th Street, Orland, California",
+    "cuisine": "Hand-cut Black Angus steaks and a seasonal dinner menu",
+    "cuisineFamily": "american",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "romantic"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "The carved English oak bar has stood here since 1916. Reservations encouraged.",
+    "url": "https://farwoodbarandgrill.com/",
+    "sourceUrl": "https://www.onlyinyourstate.com/food/california/small-town-pub-norcal",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ]
+      ],
+      "note": "Dinner menu from 4 pm."
+    },
+    "lat": 39.7472,
+    "lng": -122.19532
+  },
+  {
+    "id": "meehos-mexican-restaurant-paradise",
+    "kinds": [
+      "cheap-eats-crawl",
+      "takeout-park-picnic",
+      "dinner-out"
+    ],
+    "name": "Meehos Mexican Restaurant",
+    "city": "Paradise",
+    "address": "6808 Skyway",
+    "geocodeQuery": "6808 Skyway, Paradise, California",
+    "cuisine": "Authentic Mexican dishes",
+    "costForTwo": [
+      26,
+      34
+    ],
+    "setting": "inside",
+    "vibes": [
+      "chill",
+      "social"
+    ],
+    "minutes": 60,
+    "bookingNeeded": false,
+    "tips": "Get charbroiled chicken to go; Terry Ashe Park is a short walk down Skyway.",
+    "url": "https://www.meehosmexicanrestaurant.com/",
+    "sourceUrl": "https://www.explorebuttecounty.com/taste/restaurants/places",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "07:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "20:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 39.76351,
+    "lng": -121.62045
+  },
+  {
+    "id": "authentic-thai-cuisine-paradise",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Authentic Thai Cuisine of Paradise",
+    "city": "Paradise",
+    "address": "6689 Skyway",
+    "geocodeQuery": "6689 Skyway, Paradise, California",
+    "cuisine": "Authentic Thai cuisine",
+    "cuisineFamily": "lao-thai",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "minutes": 75,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Serving the Ridge since 2005; weekdays close 3 to 4 pm between lunch and dinner.",
+    "url": "https://www.authenticthaiparadise.com/",
+    "sourceUrl": "https://www.explorebuttecounty.com/taste/restaurants/places",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [],
+        [
+          [
+            "11:00",
+            "15:00"
+          ],
+          [
+            "16:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "15:00"
+          ],
+          [
+            "16:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "15:00"
+          ],
+          [
+            "16:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "15:00"
+          ],
+          [
+            "16:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "15:00"
+          ],
+          [
+            "16:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "21:00"
+          ]
+        ]
+      ],
+      "note": "The site lists no Sunday hours."
+    },
+    "lat": 39.76168,
+    "lng": -121.62277
+  },
+  {
+    "id": "safire-steakhouse-oroville",
+    "kinds": [
+      "dinner-out",
+      "brunch"
+    ],
+    "name": "Safire Steakhouse",
+    "city": "Oroville",
+    "neighborhood": "Gold Country Casino Resort",
+    "address": "4020 Olive Highway",
+    "geocodeQuery": "4020 Olive Highway, Oroville, California",
+    "cuisine": "Prime cuts, chef-crafted entrees and fresh seafood",
+    "cuisineFamily": "american",
+    "costForTwo": [
+      48,
+      90
+    ],
+    "setting": "inside",
+    "vibes": [
+      "romantic",
+      "cozy"
+    ],
+    "minutes": 105,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Come 4:30 to 5:30 pm Thursday to Saturday for the Sunset Specials menu.",
+    "url": "https://www.goldcountrycasino.com/food-and-drink/safire-steakhouse/",
+    "sourceUrl": "https://www.goldcountrycasino.com/food-and-drink/safire-steakhouse/",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "10:00",
+            "14:00"
+          ]
+        ],
+        [],
+        [],
+        [],
+        [
+          [
+            "16:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "16:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "16:30",
+            "21:00"
+          ]
+        ]
+      ],
+      "note": "Sunday is brunch only. The site lists no Monday to Wednesday hours."
+    },
+    "lat": 39.50482,
+    "lng": -121.50369
+  },
+  {
+    "id": "joy-lyns-candies-paradise",
+    "kinds": [
+      "dessert-crawl"
+    ],
+    "name": "Joy Lyn's Candies",
+    "city": "Paradise",
+    "address": "220 Pearson Rd.",
+    "geocodeQuery": "220 Pearson Road, Paradise, California",
+    "cuisine": "Box chocolates, traditional candies and candies made with Sierra Nevada beer",
+    "cuisineFamily": "bakery-dessert",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "minutes": 20,
+    "closedDays": [
+      0
+    ],
+    "bookingNeeded": false,
+    "tips": "A family candy kitchen since 1969, rebuilt here in 2020 after the fire.",
+    "url": "https://www.joylynscandies.com/",
+    "sourceUrl": "https://www.explorebuttecounty.com/stories/a-first-timers-guide-to-the-paradise-ridge-where-to-eat-play-and-explore",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 39.75251,
+    "lng": -121.62511
+  },
+  {
+    "id": "casa-lupe-gridley",
+    "kinds": [
+      "dinner-out",
+      "cheap-eats-crawl"
+    ],
+    "name": "Casa Lupe",
+    "city": "Gridley",
+    "address": "130 Magnolia St.",
+    "geocodeQuery": "130 Magnolia Street, Gridley, California",
+    "cuisine": "Authentic Mexican taqueria and restaurant",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "chill",
+      "social"
+    ],
+    "minutes": 60,
+    "closedDays": [
+      1,
+      2
+    ],
+    "bookingNeeded": false,
+    "tips": "The De La Torre family has cooked here since 1971; their market is next door.",
+    "url": "http://www.casalupe.com/",
+    "sourceUrl": "https://www.explorebuttecounty.com/places/casa-lupe-mexican-restaurant",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [],
+        [],
+        [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 39.36329,
+    "lng": -121.68835
+  },
+  {
+    "id": "ms-zees-kitchen-oroville",
+    "kinds": [
+      "new-restaurant",
+      "dinner-out"
+    ],
+    "name": "Ms. Zee's Kitchen",
+    "city": "Oroville",
+    "neighborhood": "Downtown",
+    "address": "2025 Bird St.",
+    "geocodeQuery": "2025 Bird Street, Oroville, California",
+    "cuisine": "Family-style soul food and seafood",
+    "costForTwo": [
+      35,
+      64
+    ],
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "minutes": 75,
+    "closedDays": [
+      2,
+      3
+    ],
+    "bookingNeeded": false,
+    "opened": "2026-04",
+    "tips": "Supper plates come with two sides; save room for the peach cobbler cake.",
+    "url": "https://mszeeskitchen.com/",
+    "sourceUrl": "https://www.actionnewsnow.com/news/celebrating-new-local-businesses-in-oroville/article_d22965a3-09ac-422a-8ab5-ec46dc0d7172.html",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "12:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "20:00"
+          ]
+        ],
+        [],
+        [],
+        [
+          [
+            "12:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "20:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 39.51321,
+    "lng": -121.55468
+  },
+  {
+    "id": "yoville-frozen-yogurt-oroville",
+    "kinds": [
+      "dessert-crawl"
+    ],
+    "name": "Yoville Frozen Yogurt",
+    "city": "Oroville",
+    "address": "2550 Olive Hwy",
+    "geocodeQuery": "2550 Olive Highway, Oroville, California",
+    "cuisine": "Self-serve frozen yogurt with 10 flavors and 40-plus toppings",
+    "cuisineFamily": "bakery-dessert",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "chill"
+    ],
+    "minutes": 30,
+    "bookingNeeded": false,
+    "tips": "Buy one, get one free in the last hour, except Wednesdays and Sundays.",
+    "url": "https://www.yovilleyogurt.com/",
+    "sourceUrl": "https://www.explorebuttecounty.com/places/yoville-frozen-yogurt",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "13:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "13:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 39.50625,
+    "lng": -121.54507
+  }
+]

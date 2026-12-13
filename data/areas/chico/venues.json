@@ -24,30 +24,6 @@
     "lng": -121.81535
   },
   {
-    "id": "senator-theatre-chico",
-    "name": "Senator Theatre",
-    "aliases": [
-      "senator theatre",
-      "senator theater"
-    ],
-    "zone": "ch-downtown-chico",
-    "geocodeQuery": "Senator Theatre, Chico, California",
-    "lat": 39.72818,
-    "lng": -121.83749
-  },
-  {
-    "id": "el-rey-theater-chico",
-    "name": "El Rey Theater",
-    "aliases": [
-      "el rey theater",
-      "el rey theatre"
-    ],
-    "zone": "ch-downtown-chico",
-    "geocodeQuery": "El Rey Theater, Chico, California",
-    "lat": 39.72955,
-    "lng": -121.84208
-  },
-  {
     "id": "gateway-science-museum",
     "name": "Gateway Science Museum",
     "aliases": [
@@ -72,14 +48,29 @@
   },
   {
     "id": "state-theatre-oroville",
-    "name": "State Theatre",
+    "name": "Oroville State Theater",
     "aliases": [
       "state theatre",
-      "state theater oroville"
+      "state theater oroville",
+      "oroville state theater",
+      "oroville state theatre"
     ],
     "zone": "ch-downtown-oroville",
     "geocodeQuery": "State Theatre, Oroville, California",
     "lat": 39.51269,
     "lng": -121.55443
+  },
+  {
+    "id": "blue-room-theatre-chico",
+    "name": "Blue Room Theatre",
+    "aliases": [
+      "blue room theatre",
+      "blue room theater",
+      "blue room"
+    ],
+    "zone": "ch-downtown-chico",
+    "geocodeQuery": "1005 West 1st Street, Chico, California",
+    "lat": 39.72527,
+    "lng": -121.84959
   }
 ]

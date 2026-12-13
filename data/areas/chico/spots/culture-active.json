@@ -1,1 +1,1155 @@
-[]
+[
+  {
+    "id": "blue-room-theatre-chico",
+    "kinds": [
+      "theater",
+      "comedy-show"
+    ],
+    "name": "Blue Room Theatre",
+    "city": "Chico",
+    "address": "1005 W 1st St",
+    "geocodeQuery": "1005 West 1st Street, Chico, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "social"
+    ],
+    "minutes": 120,
+    "bestTime": "night",
+    "noFixedHours": true,
+    "bookingNeeded": false,
+    "tips": "A 50-seat black box: bold plays, plus improv and standup nights between runs.",
+    "url": "https://www.blueroomtheatre.org/",
+    "sourceUrl": "https://chico.newsreview.com/artsculture/whats-going-on-december-1016-2aa54105",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "lat": 39.72527,
+    "lng": -121.84959
+  },
+  {
+    "id": "pageant-theatre-chico",
+    "kinds": [
+      "theater"
+    ],
+    "name": "The Pageant Theatre",
+    "city": "Chico",
+    "neighborhood": "Downtown",
+    "address": "351 East 6th Street",
+    "geocodeQuery": "351 East 6th Street, Chico, California",
+    "costForTwo": [
+      20,
+      20
+    ],
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "romantic"
+    ],
+    "minutes": 150,
+    "bestTime": "night",
+    "noFixedHours": true,
+    "bookingNeeded": false,
+    "tips": "Volunteer-run arthouse with no ads; all seats $10, cash only at the box office.",
+    "url": "http://www.pageantchico.com/about.html",
+    "sourceUrl": "https://www.explorebuttecounty.com/stories/top-20-things-to-do-chico",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "lat": 39.72882,
+    "lng": -121.83509
+  },
+  {
+    "id": "laxson-auditorium-chico",
+    "kinds": [
+      "theater",
+      "live-music"
+    ],
+    "name": "Laxson Auditorium (Chico Performances)",
+    "city": "Chico",
+    "neighborhood": "Chico State",
+    "address": "Corner of First and Salem Streets",
+    "geocodeQuery": "Laxson Auditorium, Chico, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "romantic",
+      "social"
+    ],
+    "minutes": 150,
+    "bestTime": "night",
+    "noFixedHours": true,
+    "bookingNeeded": true,
+    "tips": "Chico State's 1,200-seat hall; the entrance faces Kendall Hall.",
+    "url": "https://www.csuchico.edu/academics/college/humanities-fine-arts/about/buildings-facilities.shtml",
+    "sourceUrl": "https://www.chicoperformances.com/your-visit/",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "lat": 39.72992,
+    "lng": -121.8437
+  },
+  {
+    "id": "oroville-state-theater",
+    "kinds": [
+      "theater",
+      "tourists-at-home"
+    ],
+    "name": "Oroville State Theater",
+    "city": "Oroville",
+    "neighborhood": "Downtown",
+    "address": "1489 Myers Street",
+    "geocodeQuery": "1489 Myers Street, Oroville, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "romantic",
+      "cozy"
+    ],
+    "minutes": 150,
+    "bestTime": "night",
+    "noFixedHours": true,
+    "bookingNeeded": false,
+    "tips": "A late-1920s Timothy Pflueger theater showing films, plays and stage shows.",
+    "url": "https://www.orovillestatetheater.com/",
+    "sourceUrl": "https://www.explorebuttecounty.com/explore/culture/theaters",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "lat": 39.51269,
+    "lng": -121.55443
+  },
+  {
+    "id": "chico-theater-company",
+    "kinds": [
+      "theater"
+    ],
+    "name": "Chico Theater Company",
+    "city": "Chico",
+    "address": "166 Eaton Road",
+    "geocodeQuery": "166 Eaton Road, Chico, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "cozy"
+    ],
+    "minutes": 150,
+    "bestTime": "night",
+    "noFixedHours": true,
+    "bookingNeeded": false,
+    "tips": "Come early: the full bar pours cocktails and serves cheesecakes themed to each show.",
+    "url": "https://chicotheater.com/our-theater/",
+    "sourceUrl": "https://www.explorebuttecounty.com/explore/culture/theaters",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "lat": 39.77292,
+    "lng": -121.87608
+  },
+  {
+    "id": "theatre-on-the-ridge-paradise",
+    "kinds": [
+      "theater"
+    ],
+    "name": "Theatre on the Ridge",
+    "city": "Paradise",
+    "address": "3735 Neal Road",
+    "geocodeQuery": "3735 Neal Road, Paradise, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "social"
+    ],
+    "minutes": 150,
+    "bestTime": "night",
+    "noFixedHours": true,
+    "bookingNeeded": false,
+    "tips": "An intimate 101-seat playhouse, the oldest nonprofit community theatre north of Sacramento.",
+    "url": "https://www.totr.org/blank",
+    "sourceUrl": "https://chico.newsreview.com/artsculture/whats-going-on-november-1218-d5e5d617",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "lat": 39.73938,
+    "lng": -121.64631
+  },
+  {
+    "id": "california-regional-theatre-chico",
+    "kinds": [
+      "theater"
+    ],
+    "name": "California Regional Theatre (Center for the Arts)",
+    "city": "Chico",
+    "address": "1475 East Ave",
+    "geocodeQuery": "1475 East Avenue, Chico, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "romantic",
+      "social"
+    ],
+    "minutes": 150,
+    "bestTime": "night",
+    "noFixedHours": true,
+    "bookingNeeded": true,
+    "tips": "Broadway musicals on a full-size stage with an orchestra pit, in a 577-seat hall.",
+    "url": "https://crtshows.com/theater-location/",
+    "sourceUrl": "https://www.explorebuttecounty.com/explore/culture/theaters",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "lat": 39.75891,
+    "lng": -121.81749
+  },
+  {
+    "id": "paradise-performing-arts-center",
+    "kinds": [
+      "live-music",
+      "theater"
+    ],
+    "name": "Paradise Performing Arts Center",
+    "city": "Paradise",
+    "address": "777 Nunneley Road",
+    "geocodeQuery": "777 Nunneley Road, Paradise, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "romantic"
+    ],
+    "minutes": 150,
+    "bestTime": "night",
+    "noFixedHours": true,
+    "bookingNeeded": true,
+    "tips": "The Ridge's community-built hall, holding over 700, open since 1999.",
+    "url": "https://www.paradiseperformingarts.com/",
+    "sourceUrl": "https://www.paradiseperformingarts.com/events/",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "lat": 39.75631,
+    "lng": -121.61041
+  },
+  {
+    "id": "gateway-science-museum-chico",
+    "kinds": [
+      "tourists-at-home"
+    ],
+    "name": "Gateway Science Museum",
+    "city": "Chico",
+    "neighborhood": "Esplanade",
+    "address": "625 Esplanade",
+    "geocodeQuery": "625 Esplanade, Chico, California",
+    "costForTwo": [
+      20,
+      20
+    ],
+    "setting": "inside",
+    "vibes": [
+      "chill",
+      "social"
+    ],
+    "minutes": 90,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "closedDays": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "tips": "Hands-on science exhibits near Bidwell Mansion; open Thursday to Saturday afternoons.",
+    "url": "https://www.csuchico.edu/gateway/visit/index.shtml",
+    "sourceUrl": "https://www.explorebuttecounty.com/stories/top-20-things-to-do-chico",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [],
+        [],
+        [],
+        [],
+        [
+          [
+            "11:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "16:00"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-20",
+          "to": "2027-01-01"
+        }
+      ]
+    },
+    "lat": 39.73365,
+    "lng": -121.84374
+  },
+  {
+    "id": "monca-chico",
+    "kinds": [
+      "tourists-at-home"
+    ],
+    "name": "Museum of Northern California Art (monca)",
+    "city": "Chico",
+    "neighborhood": "Esplanade",
+    "address": "900 Esplanade",
+    "geocodeQuery": "900 Esplanade, Chico, California",
+    "costForTwo": [
+      10,
+      10
+    ],
+    "setting": "inside",
+    "vibes": [
+      "chill",
+      "romantic"
+    ],
+    "minutes": 60,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "closedDays": [
+      1,
+      2,
+      3
+    ],
+    "tips": "North State artists in the old Veterans Memorial Building; street parking on E. Washington.",
+    "url": "https://monca.org/pages/visit",
+    "sourceUrl": "https://www.explorebuttecounty.com/stories/top-20-things-to-do-chico",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ],
+        [],
+        [],
+        [],
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-24",
+          "to": "2026-12-25"
+        }
+      ]
+    },
+    "lat": 39.73672,
+    "lng": -121.84421
+  },
+  {
+    "id": "chico-history-museum",
+    "kinds": [
+      "tourists-at-home"
+    ],
+    "name": "Chico History Museum",
+    "city": "Chico",
+    "neighborhood": "Downtown",
+    "address": "141 Salem & 2nd St",
+    "geocodeQuery": "141 Salem Street, Chico, California",
+    "costForTwo": [
+      10,
+      10
+    ],
+    "setting": "inside",
+    "vibes": [
+      "chill",
+      "cozy"
+    ],
+    "minutes": 45,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "closedDays": [
+      1,
+      2,
+      3
+    ],
+    "tips": "A small downtown museum of Chico's past; suggested admission is $5 a person.",
+    "url": "https://chicohistorymuseum.org/",
+    "sourceUrl": "https://www.explorebuttecounty.com/stories/top-20-things-to-do-chico",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "16:00"
+          ]
+        ],
+        [],
+        [],
+        [],
+        [
+          [
+            "11:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "16:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 39.72948,
+    "lng": -121.8423
+  },
+  {
+    "id": "national-yo-yo-museum-chico",
+    "kinds": [
+      "tourists-at-home"
+    ],
+    "name": "National Yo-Yo Museum (in Bird in Hand)",
+    "city": "Chico",
+    "neighborhood": "Downtown",
+    "address": "320 Broadway Street",
+    "geocodeQuery": "320 Broadway Street, Chico, California",
+    "costForTwo": "free",
+    "setting": "inside",
+    "vibes": [
+      "chill",
+      "social"
+    ],
+    "minutes": 30,
+    "bookingNeeded": false,
+    "tips": "Free, inside the Bird in Hand shop; look for Big-Yo, a 256-pound working yo-yo.",
+    "url": "https://nationalyoyo.org/",
+    "sourceUrl": "https://www.explorebuttecounty.com/stories/top-20-things-to-do-chico",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-25",
+          "to": "2026-12-25"
+        },
+        {
+          "from": "2027-01-01",
+          "to": "2027-01-01"
+        }
+      ],
+      "note": "Open during Bird in Hand's hours, which run later before Christmas (to 7 pm most days, December 14 to 23); closes at 4 pm on December 24 and 3 pm on December 31.",
+      "source": "https://birdinhand.com/pages/seasonal-and-holiday-store-hours"
+    },
+    "lat": 39.72856,
+    "lng": -121.84047
+  },
+  {
+    "id": "chico-air-museum",
+    "kinds": [
+      "tourists-at-home"
+    ],
+    "name": "Chico Air Museum",
+    "city": "Chico",
+    "neighborhood": "Chico Municipal Airport",
+    "address": "165 Ryan Avenue",
+    "geocodeQuery": "165 Ryan Avenue, Chico, California",
+    "costForTwo": "free",
+    "setting": "either",
+    "vibes": [
+      "adventurous",
+      "chill"
+    ],
+    "minutes": 75,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "closedDays": [
+      1,
+      2,
+      3
+    ],
+    "tips": "Free admission at the Chico airport; no dogs.",
+    "url": "https://www.chicoairmuseum.org/",
+    "sourceUrl": "https://www.explorebuttecounty.com/stories/top-20-things-to-do-chico",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "10:00",
+            "15:00"
+          ]
+        ],
+        [],
+        [],
+        [],
+        [
+          [
+            "10:00",
+            "15:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "15:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "15:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 39.80344,
+    "lng": -121.85811
+  },
+  {
+    "id": "oroville-chinese-temple",
+    "kinds": [
+      "tourists-at-home"
+    ],
+    "name": "Oroville Chinese Temple",
+    "city": "Oroville",
+    "address": "1500 Broderick Street",
+    "geocodeQuery": "1500 Broderick Street, Oroville, California",
+    "costForTwo": [
+      8,
+      8
+    ],
+    "setting": "either",
+    "vibes": [
+      "chill",
+      "romantic"
+    ],
+    "minutes": 60,
+    "bestTime": "morning",
+    "noFixedHours": true,
+    "bookingNeeded": false,
+    "tips": "Built in 1873; it opens when volunteers are in, so call ahead. Cash only.",
+    "url": "https://www.orovilleca.gov/Facilities/Facility/Details/Chinese-Temple-10",
+    "sourceUrl": "https://www.explorebuttecounty.com/explore/culture/tours",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "lat": 39.51379,
+    "lng": -121.5616
+  },
+  {
+    "id": "the-breakbeat-chico",
+    "kinds": [
+      "live-music"
+    ],
+    "name": "The Breakbeat",
+    "city": "Chico",
+    "neighborhood": "Downtown",
+    "address": "112 W 2nd Street",
+    "geocodeQuery": "112 West 2nd Street, Chico, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "adventurous"
+    ],
+    "minutes": 150,
+    "bestTime": "night",
+    "noFixedHours": true,
+    "bookingNeeded": false,
+    "tips": "Every show runs through an L-Acoustics 3D spatial sound system.",
+    "url": "https://www.thebreakbeatchico.com/",
+    "sourceUrl": "https://www.explorebuttecounty.com/stories/best-things-to-do-when-its-smoky-out-in-butte-county",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "lat": 39.73028,
+    "lng": -121.84065
+  },
+  {
+    "id": "argus-bar-patio-chico",
+    "kinds": [
+      "live-music"
+    ],
+    "name": "Argus Bar + Patio",
+    "city": "Chico",
+    "neighborhood": "Downtown",
+    "address": "212 W. 2nd St.",
+    "geocodeQuery": "212 West 2nd Street, Chico, California",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "social",
+      "romantic"
+    ],
+    "minutes": 120,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "closedDays": [
+      0,
+      1
+    ],
+    "tips": "Artisanal cocktails and a patio, with DJs and live shows on its events calendar.",
+    "url": "https://www.argusvenue.com/",
+    "sourceUrl": "https://chico.newsreview.com/artsculture/whats-going-on-december-1016-2aa54105",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [],
+        [],
+        [
+          [
+            "11:30",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "01:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "02:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "02:00"
+          ]
+        ]
+      ],
+      "note": "The site shows two schedules; we used the newer one at the top of the page (the footer still lists Monday and Sunday evening hours)."
+    },
+    "lat": 39.72967,
+    "lng": -121.84157
+  },
+  {
+    "id": "chico-womens-club",
+    "kinds": [
+      "live-music"
+    ],
+    "name": "Chico Women's Club",
+    "city": "Chico",
+    "address": "592 East 3rd Street",
+    "geocodeQuery": "592 East 3rd Street, Chico, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "social"
+    ],
+    "minutes": 150,
+    "bestTime": "night",
+    "noFixedHours": true,
+    "bookingNeeded": false,
+    "tips": "A clubhouse founded in 1913 that hosts public concerts and events.",
+    "url": "https://www.chicowomensclub.org/",
+    "sourceUrl": "https://chico.newsreview.com/artsculture/whats-going-on-november-1925-61d7037b",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "lat": 39.73274,
+    "lng": -121.8351
+  },
+  {
+    "id": "stansbury-home-chico",
+    "kinds": [
+      "tourists-at-home"
+    ],
+    "name": "Stansbury Home",
+    "city": "Chico",
+    "address": "307 W 5th Street",
+    "geocodeQuery": "307 West 5th Street, Chico, California",
+    "costForTwo": [
+      10,
+      10
+    ],
+    "setting": "inside",
+    "vibes": [
+      "romantic",
+      "chill"
+    ],
+    "minutes": 60,
+    "bookingNeeded": false,
+    "closedDays": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "tips": "Dr. Stansbury's 1883 Victorian home; tours at 1, 2 and 3 pm, cash only.",
+    "url": "https://thestansburyhome.com/",
+    "sourceUrl": "https://www.downtownchico.com/museums_stansbury-home-279.htm",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "13:00",
+            "16:00"
+          ]
+        ],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [
+          [
+            "13:00",
+            "16:00"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-13",
+          "to": "2026-12-31"
+        }
+      ],
+      "note": "Tours resume in January 2027, Saturdays and Sundays at 1, 2 and 3 pm; arrive 5 minutes before."
+    },
+    "lat": 39.72687,
+    "lng": -121.83999
+  },
+  {
+    "id": "chico-escape-rooms",
+    "kinds": [
+      "game-cafe"
+    ],
+    "name": "Chico Escape Rooms",
+    "city": "Chico",
+    "address": "55 Declaration Drive, Suite C",
+    "geocodeQuery": "55 Declaration Drive, Chico, California",
+    "costForTwo": [
+      60,
+      60
+    ],
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "adventurous"
+    ],
+    "minutes": 75,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "closedDays": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "tips": "Three themed rooms, 60 minutes each; book online, $30 a person.",
+    "url": "https://chicoescaperooms.com/",
+    "sourceUrl": "https://www.explorebuttecounty.com/stories/best-things-to-do-when-its-smoky-out-in-butte-county",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "12:00",
+            "17:00"
+          ]
+        ],
+        [],
+        [],
+        [],
+        [],
+        [
+          [
+            "17:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "22:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 39.77146,
+    "lng": -121.87325
+  },
+  {
+    "id": "hatchet-hangout-chico",
+    "kinds": [
+      "bowling-arcade"
+    ],
+    "name": "The Hatchet Hangout",
+    "city": "Chico",
+    "address": "824 Cherry St",
+    "geocodeQuery": "824 Cherry Street, Chico, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "active",
+      "social"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "closedDays": [
+      2,
+      3
+    ],
+    "tips": "Axe throwing plus a golf simulator and arcade; wear closed-toe shoes.",
+    "url": "https://thehatchethangout.com/",
+    "sourceUrl": "https://www.explorebuttecounty.com/stories/best-things-to-do-when-its-smoky-out-in-butte-county",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "13:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "21:00"
+          ]
+        ],
+        [],
+        [],
+        [
+          [
+            "16:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "13:00",
+            "22:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 39.72157,
+    "lng": -121.84202
+  },
+  {
+    "id": "terrain-park-climbing-center-chico",
+    "kinds": [
+      "climbing-gym"
+    ],
+    "name": "Terrain Park Climbing Center",
+    "city": "Chico",
+    "address": "931 W 5th St. Suite 100",
+    "geocodeQuery": "931 West 5th Street, Chico, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "active",
+      "social"
+    ],
+    "minutes": 120,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "About 150 boulder problems, V0 to V10, reset every other week; sign the waiver first.",
+    "url": "https://www.terrainparkclimbingcenter.com/contact-us-terrainparkclimbingcenter",
+    "sourceUrl": "https://www.explorebuttecounty.com/places/terrain-park-climbing-center",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 39.72274,
+    "lng": -121.84603
+  },
+  {
+    "id": "the-bookstore-chico",
+    "kinds": [
+      "bookstore-cafe"
+    ],
+    "name": "The Bookstore",
+    "city": "Chico",
+    "neighborhood": "Downtown",
+    "address": "118 Main Street",
+    "geocodeQuery": "118 Main Street, Chico, California",
+    "costForTwo": "free",
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "minutes": 45,
+    "bookingNeeded": false,
+    "tips": "Used, rare and signed books on Main Street since 1992; hundreds of titles added weekly.",
+    "url": "https://www.chicobooks.com/",
+    "sourceUrl": "https://www.explorebuttecounty.com/places/the-bookstore",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 39.73058,
+    "lng": -121.84099
+  },
+  {
+    "id": "patrick-ranch-museum-durham",
+    "kinds": [
+      "tourists-at-home"
+    ],
+    "name": "Patrick Ranch Museum",
+    "city": "Durham",
+    "address": "10381 Midway",
+    "geocodeQuery": "10381 Midway, Durham, Butte County, California",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "chill",
+      "romantic"
+    ],
+    "minutes": 90,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "closedDays": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "tips": "Tour the 1877 Glenwood Farmhouse and the barns on 28 acres between Chico and Durham.",
+    "url": "https://www.patrickranchmuseum.org/contact",
+    "sourceUrl": "https://chico.newsreview.com/artsculture/whats-going-on-oct-29nov-4-41d63ee2",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "15:00"
+          ]
+        ],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [
+          [
+            "11:00",
+            "15:00"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-24",
+          "to": "2027-01-05"
+        }
+      ]
+    },
+    "lat": 39.6209,
+    "lng": -121.79034
+  },
+  {
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "city": "Chico",
+    "address": "1075 E 20th St",
+    "geocodeQuery": "1075 East 20th Street, Chico, California",
+    "id": "sierra-nevada-big-room-chico",
+    "kinds": [
+      "live-music"
+    ],
+    "name": "Big Room at Sierra Nevada",
+    "neighborhood": "East Chico",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social"
+    ],
+    "minutes": 150,
+    "bestTime": "night",
+    "bookingNeeded": true,
+    "noFixedHours": true,
+    "tips": "Americana, bluegrass, rock and more beside the brewhouse; seats are first come.",
+    "url": "https://sierranevada.com/visit/chico/big-room/",
+    "sourceUrl": "https://sierranevada.com/visit/chico/big-room/",
+    "lat": 39.72632,
+    "lng": -121.77564
+  }
+]

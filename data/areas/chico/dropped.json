@@ -1,0 +1,1317 @@
+[
+  {
+    "name": "Paradise Saturday farmers market (5505 Skyway)",
+    "city": "Paradise",
+    "reason": "no-official-site",
+    "note": "Listed by Explore Butte County and a chamber listing, but no organizer page with a schedule could be found.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Oroville Saturday farmers market (Kings Courtyard / Convention Center lot)",
+    "city": "Oroville",
+    "reason": "no-official-site",
+    "note": "Directories disagree on place, day and hours; no organizer page found. Seasonal, off until spring.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Oroville Hospital Community Farmers Market",
+    "city": "Oroville",
+    "reason": "unverifiable",
+    "note": "Only older third-party listings (Wednesday, May to September); no current organizer page found.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Oroville Salmon Festival",
+    "city": "Oroville",
+    "reason": "no-official-site",
+    "note": "The Oroville Chamber site is stale (latest news 2023) and no organizer page gives a date.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Slice of Chico",
+    "city": "Chico",
+    "reason": "not-for-a-date",
+    "note": "A daytime downtown sidewalk sale with free watermelon (DCBA, July).",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Sierra Nevada Brewing events (Big Room, Oktoberfest)",
+    "city": "Chico",
+    "reason": "refused",
+    "note": "sierranevada.com/events answered with a bot challenge (403).",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Gold Nugget Days",
+    "city": "Paradise",
+    "reason": "unverifiable",
+    "note": "The Gold Nugget Museum site's events page lists nothing and gives no date or details.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "The Allies Pub Sea Shanty Night",
+    "city": "Chico",
+    "reason": "unverifiable",
+    "note": "The pub says the middle Wednesday between Irish session weeks, at 6pm; that falls on the 2nd or 3rd Wednesday, so no fixed rule fits, and its date list is last year's.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "The Allies Pub Pub Piano Parlour and Thursday bands",
+    "city": "Chico",
+    "reason": "unverifiable",
+    "note": "Neither has a page with days and times; the band nights are booked into a Google Calendar embed that robots.txt does not let us read.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Farmers Brewing Wednesday trivia",
+    "city": "Chico",
+    "reason": "not-for-a-date",
+    "note": "Trivia only; no music, comedy or dancing.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Union patio live music (Fridays and Saturdays)",
+    "city": "Oroville",
+    "reason": "no-official-site",
+    "note": "Could not locate the venue's own site to confirm the nights.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Ramble West Brewing Saturday music",
+    "city": "Chico",
+    "reason": "unverifiable",
+    "note": "Its site says it hosts live music but gives no weekly schedule; the dates are only in a Google Calendar embed that robots.txt does not let us read.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Dysfunctional Friday Comedy (Bidwell Perk)",
+    "city": "Chico",
+    "reason": "unverifiable",
+    "note": "The cafe's events page says five comedians, $5 cover, but the day and time appear only in an image.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "monca salsa, bachata and West Coast swing series",
+    "city": "Chico",
+    "reason": "unverifiable",
+    "note": "monca's events page lists no current series; past ones were fixed four to five week runs, not a standing weekly night.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Chico Air Museum hangar swing dances",
+    "city": "Chico",
+    "reason": "unverifiable",
+    "note": "One-off dated dances (September, fall), none upcoming; no fixed pattern.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Mulberry Station swing social (Thursdays)",
+    "city": "Chico",
+    "reason": "no-official-site",
+    "note": "Known only from a Butte365 listing; no venue site with the schedule found.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Paradise Brew Werks Live Music Fridays",
+    "city": "Chico",
+    "reason": "no-official-site",
+    "note": "Known only from Butte365 and directory listings; no brewery site found.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Voices of Nature series (Chico Creek Nature Center)",
+    "city": "Chico",
+    "reason": "unverifiable",
+    "note": "CARD says only toward the end of each month, with no fixed day, and it is an all-ages family program.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Chico Art Center exhibit receptions",
+    "city": "Chico",
+    "reason": "unverifiable",
+    "note": "Receptions fall on a different Friday each month (Oct 2, Nov 13, Jan 8), so no fixed rule can be written.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "The Shops of Downtown Chico Shoppe Hop",
+    "city": "Chico",
+    "reason": "not-for-a-date",
+    "note": "A weekly downtown shopping promotion.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Sierra Nevada Big Room",
+    "city": "Chico",
+    "reason": "refused",
+    "note": "Its page answers with a bot wall (403), twice.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "El Rey Theater",
+    "city": "Chico",
+    "reason": "closed",
+    "note": "A nonprofit owns it and is raising money to reopen it; no shows now.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Senator Theatre",
+    "city": "Chico",
+    "reason": "no-official-site",
+    "note": "No site of its own; its promoter lists no shows there and books Chico shows at The BrickWorks.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "The BrickWorks",
+    "city": "Chico",
+    "reason": "no-official-site",
+    "note": "Known only through its promoter's ticket listings, which give no street address.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Bidwell Mansion State Historic Park",
+    "city": "Chico",
+    "reason": "closed",
+    "note": "The mansion is closed after the December 2024 fire; only the visitor center opens, Friday and Saturday.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Lost on Main",
+    "city": "Chico",
+    "reason": "stale",
+    "note": "Still books shows, but its own site was last updated in 2017.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Down Lo",
+    "city": "Chico",
+    "reason": "stale",
+    "note": "Billiards bar with music; it shares the 2017 Lost on Main site.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "The Tackle Box",
+    "city": "Chico",
+    "reason": "refused",
+    "note": "Its site drops our requests; one retry gave no address or hours.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Mulberry Music Station",
+    "city": "Chico",
+    "reason": "no-address",
+    "note": "Formerly Mulberry Station Brewing; its site is an age gate with no street number or hours.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Duffy's Tavern",
+    "city": "Chico",
+    "reason": "no-official-site",
+    "note": "Only a Facebook page.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Lyon Books",
+    "city": "Chico",
+    "reason": "refused",
+    "note": "Its site answers 403.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Orient & Flume Art Glass",
+    "city": "Chico",
+    "reason": "unverifiable",
+    "note": "Its site is a shop: no showroom hours and no word that visitors can watch glassblowing.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Janet Turner Print Museum",
+    "city": "Chico",
+    "reason": "unverifiable",
+    "note": "Between exhibitions until January 26, 2027, and its pages give no opening hours.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Pioneer History Museum",
+    "city": "Oroville",
+    "reason": "unverifiable",
+    "note": "The city lists every day as closed and \"open upon volunteer availability\".",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Back in Time Arcade II",
+    "city": "Gridley",
+    "reason": "not-for-a-date",
+    "note": "Open only Friday evenings (free play), so it belongs on the calendar, not in places.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Gold Nugget Museum",
+    "city": "Paradise",
+    "reason": "closed",
+    "note": "Its site says closed until further notice while it rebuilds after the Camp Fire.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Lucky Strike Chico (formerly Bowlero)",
+    "city": "Chico",
+    "reason": "chain",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Cal Skate",
+    "city": "Chico",
+    "reason": "closed",
+    "note": "Northern California Public Radio reported in August 2026 that the rink was closing for a change of owner; no reopening date.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Chico Art Center",
+    "city": "Chico",
+    "reason": "not-for-a-date",
+    "note": "A small community gallery with daytime hours; a fine add-on, not a date on its own.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "1078 Gallery",
+    "city": "Chico",
+    "reason": "not-for-a-date",
+    "note": "Artist-run gallery whose desk is staffed only Friday to Sunday, 10 to 2; its shows and readings suit the calendar better.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Affinity Arts Chico",
+    "city": "Chico",
+    "reason": "no-official-site",
+    "note": "Dance classes known only through Eventbrite listings.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Karaoke Television",
+    "city": "Chico",
+    "reason": "not-for-a-date",
+    "note": "Private karaoke rooms; no kind in the app fits them yet.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Tong Fong Low",
+    "city": "Oroville",
+    "reason": "refused",
+    "note": "Its site answered 403 twice. First in the 2025 Best of Chico readers' poll for Oroville, reviewed by the Chico News & Review, and on the visitor bureau's downtown list: worth a person checking by hand.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Provisions",
+    "city": "Oroville",
+    "reason": "refused",
+    "note": "Its only site is a Toast ordering page, which answered 403. On the visitor bureau's downtown and patio lists: worth a person checking by hand.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Nic's",
+    "city": "Paradise",
+    "reason": "refused",
+    "note": "Its Toast site answered 403. The visitor bureau names it in three Ridge guides (patio, charcuterie, wine): worth a person checking by hand.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Big Tuna Sushi Bistro at Miners Alley",
+    "city": "Oroville",
+    "reason": "refused",
+    "note": "Its Toast site answered 403.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Hecho on 4th Street (4th Street Cafe & Bakery)",
+    "city": "Orland",
+    "reason": "no-official-site",
+    "note": "Its old domain no longer resolves and its Toast page answered 403. Edible Shasta Butte and Only In Your State praise its cinnamon rolls: worth a person checking by hand.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "The Boss Burger",
+    "city": "Oroville",
+    "reason": "no-official-site",
+    "note": "Its domain shows a Wix 'not connected' page. Third in the 2025 Best of Chico poll for Oroville.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Pho Noodle House",
+    "city": "Oroville",
+    "reason": "no-official-site",
+    "note": "The downtown association links only to a review site. A 2025 Best of Chico finalist for Oroville.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Barrett's American Bistro",
+    "city": "Oroville",
+    "reason": "no-official-site",
+    "note": "Only a Facebook page, which looks new; worth a look later.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Ethan's Eatery",
+    "city": "Oroville",
+    "reason": "no-official-site",
+    "note": "Facebook only. On the visitor bureau's patio list for brunch.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Uncle Ping's",
+    "city": "Oroville",
+    "reason": "no-official-site",
+    "note": "Its menu site answered 404.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "The Italian Kitchen",
+    "city": "Oroville",
+    "reason": "no-official-site",
+    "note": "No site found; the visitor bureau page for it is gone.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Casa Vieja",
+    "city": "Oroville",
+    "reason": "no-official-site",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Chiangmai Thai",
+    "city": "Oroville",
+    "reason": "no-official-site",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Time Pho & Boba",
+    "city": "Oroville",
+    "reason": "no-official-site",
+    "note": "Facebook only.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Jenn's Cafe",
+    "city": "Oroville",
+    "reason": "no-official-site",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Unicone",
+    "city": "Oroville",
+    "reason": "no-official-site",
+    "note": "Facebook only.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Early Bird Donuts",
+    "city": "Oroville",
+    "reason": "no-official-site",
+    "note": "Facebook only.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Ridge Top Parlor",
+    "city": "Paradise",
+    "reason": "no-official-site",
+    "note": "Its domain redirects to an unrelated site.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Our Town Pizzeria & Deli",
+    "city": "Paradise",
+    "reason": "no-official-site",
+    "note": "Its domain redirects to an unrelated site.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Red Lion Pizza",
+    "city": "Magalia",
+    "reason": "no-official-site",
+    "note": "Only a Google business.site page, a service that has shut down.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Debbie's Restaurant",
+    "city": "Paradise",
+    "reason": "no-official-site",
+    "note": "Breakfast and lunch only; the Chico News & Review and the visitor bureau like its thin pancakes.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "LoFi Cafe",
+    "city": "Paradise",
+    "reason": "no-official-site",
+    "note": "Facebook only.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Izzy's Bar and Grill",
+    "city": "Magalia",
+    "reason": "no-official-site",
+    "note": "Facebook only.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Cozy Diner",
+    "city": "Paradise",
+    "reason": "no-official-site",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Barney O'Rourke's",
+    "city": "Paradise",
+    "reason": "no-official-site",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Kalico Kitchen of Paradise",
+    "city": "Paradise",
+    "reason": "no-official-site",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Lynn's Coffee & Crepes",
+    "city": "Paradise",
+    "reason": "no-official-site",
+    "note": "Facebook only.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Paradise Blue Lagoon Chowder House",
+    "city": "Paradise",
+    "reason": "no-official-site",
+    "note": "No site found; one directory marks it closed.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Maria's Kitchen",
+    "city": "Paradise",
+    "reason": "no-official-site",
+    "note": "Facebook only.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Lovelock Inn",
+    "city": "Magalia",
+    "reason": "no-official-site",
+    "note": "Facebook only.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Ice Burgie",
+    "city": "Gridley",
+    "reason": "no-official-site",
+    "note": "Facebook only.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Panaderia Meneses",
+    "city": "Gridley",
+    "reason": "no-official-site",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Gridley Grill",
+    "city": "Gridley",
+    "reason": "no-official-site",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "I-5 Cafe and Creamery",
+    "city": "Orland",
+    "reason": "no-official-site",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "4th Street Ice Cream & Treats",
+    "city": "Orland",
+    "reason": "no-official-site",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Sakura Hut Japanese Sushi House",
+    "city": "Orland",
+    "reason": "no-official-site",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "The Hilltop Cafe",
+    "city": "Magalia",
+    "reason": "stale",
+    "note": "Its site was last changed in March 2023 (daily 6 am to 8 pm, breakfast all day). The visitor bureau names it in two Ridge guides updated in 2026.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Sakura Sushi #1",
+    "city": "Magalia",
+    "reason": "stale",
+    "note": "Its site carries a 2024 copyright and a May 2024 special date. The visitor bureau names it in two Ridge guides updated in 2026.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Rail House Pub & Grill",
+    "city": "Gridley",
+    "reason": "stale",
+    "note": "Its site was last changed in November 2024 (Monday to Saturday 11 am to 9 pm).",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Sohnrey Family Foods",
+    "city": "Oroville",
+    "reason": "closed",
+    "note": "Its own site says it is permanently closed. Was a 2025 Best of Chico finalist for Oroville.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Nori Asian Kitchen & Sushi",
+    "city": "Oroville",
+    "reason": "closed",
+    "note": "A directory marks it permanently closed; Ms. Zee's Kitchen now uses 2025 Bird St.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "East Coast Pub & Grill",
+    "city": "Orland",
+    "reason": "unverifiable",
+    "note": "Its site still shows 426 Walker St, but What Now Sacramento (October 2026) says Hula's Chinese Bar-B-Q opens there in January 2027.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Hula's Chinese Bar-B-Q (Orland)",
+    "city": "Orland",
+    "reason": "unverifiable",
+    "note": "Not open yet: What Now Sacramento says the owners target January 2027 at 426 Walker St. Worth adding once open.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Mike's Grande Burger",
+    "city": "Oroville",
+    "reason": "not-for-a-date",
+    "note": "A pickup burger stand; its site lists no prices or seating.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Jake's Burgers & More",
+    "city": "Oroville",
+    "reason": "not-for-a-date",
+    "note": "A burger and breakfast burrito counter; its site lists no prices.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Happy Day",
+    "city": "Magalia",
+    "reason": "not-for-a-date",
+    "note": "A small Chinese takeout and dine-in; its site gives hours and nothing else.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Wagon Wheel Market",
+    "city": "Oroville",
+    "reason": "not-for-a-date",
+    "note": "A market with a deli; its site gives no hours or deli menu.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Huckleberry's",
+    "city": "Gridley",
+    "reason": "chain",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Wahlburgers (Gold Country Casino)",
+    "city": "Oroville",
+    "reason": "chain",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Pizza Factory",
+    "city": "Paradise",
+    "reason": "chain",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "VillaVino",
+    "city": "Oroville",
+    "reason": "duplicate",
+    "note": "A wine bar with flights: belongs to the tasting-room slice. Its site lists Wednesday to Saturday evenings only.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Feather Falls Brewing Co.",
+    "city": "Oroville",
+    "reason": "duplicate",
+    "note": "A brewery restaurant: belongs to the tasting-room slice.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Ojiya",
+    "city": "Chico",
+    "reason": "not-for-a-date",
+    "note": "Casual Japanese: bento, sushi rolls, tempura; fine, not a date pick.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Amigos de Acapulco",
+    "city": "Chico",
+    "reason": "not-for-a-date",
+    "note": "Casual Mexican closing at 8 pm or earlier; its site gives two schedules.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Thai Basil",
+    "city": "Chico",
+    "reason": "no-official-site",
+    "note": "No site of its own found.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "B Street Public House",
+    "city": "Chico",
+    "reason": "no-official-site",
+    "note": "No site of its own found.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Burgers & Brew",
+    "city": "Chico",
+    "reason": "chain",
+    "note": "Its site says four or five locations in California.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Sipho's Restaurant and Cafe",
+    "city": "Chico",
+    "reason": "refused",
+    "note": "Its own site answered 403 twice. A rare Jamaican kitchen: worth a person checking by hand.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Nobby's",
+    "city": "Chico",
+    "reason": "no-official-site",
+    "note": "No site of its own found. CN&R best burger 2025: worth a person checking.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Gordo Burrito",
+    "city": "Chico",
+    "reason": "no-official-site",
+    "note": "Its listed web address does not resolve. CN&R cheap eats and munchies finalist 2025.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "The Foodie Cafe",
+    "city": "Chico",
+    "reason": "no-official-site",
+    "note": "No site of its own found; directory hours disagree. SF Chronicle pick for Saturday brunch.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Ginger's Restaurant",
+    "city": "Chico",
+    "reason": "no-official-site",
+    "note": "No site of its own found. CN&R best takeout second place 2025.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Pueblito Mexican Grill",
+    "city": "Durham",
+    "reason": "not-for-a-date",
+    "note": "Family Tex-Mex on Midway; its site gives an address but no hours.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Red Rooster Cafe",
+    "city": "Durham",
+    "reason": "unverifiable",
+    "note": "Its site did not answer (server error); breakfast and lunch only per listings.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Halo Hawaiian BBQ",
+    "city": "Chico",
+    "reason": "not-for-a-date",
+    "note": "Counter-service plates with limited seating; its site gives no hours. CN&R best barbecue and takeout 2025.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Discovery Bar & Kitchen",
+    "city": "Chico",
+    "reason": "not-for-a-date",
+    "note": "A bar and grill for burgers and sandwiches; fine, not a date pick.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Kalico Kitchen",
+    "city": "Chico",
+    "reason": "not-for-a-date",
+    "note": "A breakfast and lunch diner, 6:30 to 2:30; fine, not a date pick.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Bidwell Perk",
+    "city": "Chico",
+    "reason": "not-for-a-date",
+    "note": "A coffee house first (out of this slice), with breakfast and lunch.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Juice Unwind Caribbean Barbeque",
+    "city": "Chico",
+    "reason": "no-official-site",
+    "note": "Its listed site returns page not found.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Jack's Family Restaurant",
+    "city": "Chico",
+    "reason": "no-official-site",
+    "note": "Only a Facebook page.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Priya Indian Cuisine",
+    "city": "Chico",
+    "reason": "stale",
+    "note": "Its site dates from 2015 and gives no hours. CN&R best international second place 2025: worth a person checking.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Jon & Bon's Yogurt Shoppe",
+    "city": "Chico",
+    "reason": "no-official-site",
+    "note": "Its web address now forwards to Instagram.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Tio's Pizza",
+    "city": "Chico",
+    "reason": "no-official-site",
+    "note": "No site of its own found; listings call it temporarily closed. CN&R best new eatery second place 2025.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Chico Chaihouse",
+    "city": "Chico",
+    "reason": "not-for-a-date",
+    "note": "A daytime chai house, Thursday to Saturday only per listings; a cafe, outside this slice.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Beatniks Coffee House & Breakfast Joint",
+    "city": "Chico",
+    "reason": "not-for-a-date",
+    "note": "A coffee house and breakfast joint whose site gives three different schedules.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Sol Mexican Grill",
+    "city": "Chico",
+    "reason": "not-for-a-date",
+    "note": "Fast casual Mexican; fine, not a date pick.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Aonami Sustainable Sushi",
+    "city": "Chico",
+    "reason": "no-official-site",
+    "note": "Only a Yelp page.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Oshio",
+    "city": "Chico",
+    "reason": "no-official-site",
+    "note": "Only a Yelp page.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "La Cocina Economica",
+    "city": "Chico",
+    "reason": "not-for-a-date",
+    "note": "Affordable counter Mexican, closes before 8 pm; only the downtown directory lists it.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "The Roost Cafe",
+    "city": "Chico",
+    "reason": "refused",
+    "note": "No site of its own; its online ordering page answered 403. CN&R best breakfast 2025: worth a person checking by hand.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Deja Vu Breakfast Company",
+    "city": "Chico",
+    "reason": "no-official-site",
+    "note": "No site of its own found. CN&R best breakfast and brunch finalist 2025.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "HelenGrace Homemade Pastries",
+    "city": "Chico",
+    "reason": "no-official-site",
+    "note": "No site of its own found. CN&R best bakery second place 2025.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Mittsu",
+    "city": "Chico",
+    "reason": "no-official-site",
+    "note": "A small omakase and sushi bar at 234 W 3rd St, reported new; no site of its own found. Worth a second look once it has one.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Burban Kitchen",
+    "city": "Chico",
+    "reason": "no-official-site",
+    "note": "Its web address now redirects to an unrelated site.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Gogi's Cafe",
+    "city": "Chico",
+    "reason": "unverifiable",
+    "note": "Its site is an empty ordering page with no address or hours.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Tres Marias",
+    "city": "Chico",
+    "reason": "unverifiable",
+    "note": "Its site fails with a security error.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "The Handle Bar",
+    "city": "Chico",
+    "reason": "duplicate",
+    "note": "A specialty beer bar with 28 taps and pub food: belongs to the tasting-room researcher. CN&R local restaurant finalist 2025.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Italian Cottage",
+    "city": "Chico",
+    "reason": "not-for-a-date",
+    "note": "A family deli, pizza and Italian dinner house open 7:30 am to 8 pm; fine, not a date pick.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "The Banshee",
+    "city": "Chico",
+    "reason": "no-official-site",
+    "note": "Its old web address now shows unrelated casino pages. CN&R best local restaurant 2025: worth a person checking for a new site.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Parkside Tap House",
+    "city": "Chico",
+    "reason": "refused",
+    "note": "Its own site answered 403 twice. CN&R best chef second place 2025: worth a person checking by hand.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Crush",
+    "city": "Chico",
+    "reason": "unverifiable",
+    "note": "Its web address no longer resolves. CN&R best Italian third place 2025: worth a person checking whether it is still open.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Chada Thai Cuisine",
+    "city": "Chico",
+    "reason": "no-official-site",
+    "note": "Its domain has expired.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Madison Bear Garden",
+    "city": "Chico",
+    "reason": "refused",
+    "note": "Its own site answered 403 twice. A student landmark (Sunset); worth a person checking.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Celestino's New York Pizza",
+    "city": "Chico",
+    "reason": "chain",
+    "note": "The name has locations in Chico, Oroville, Rocklin and Yuba City.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Mas Amor",
+    "city": "Chico",
+    "reason": "unverifiable",
+    "note": "Its site fails with a certificate error.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Upper Crust Bakery & Cafe",
+    "city": "Chico",
+    "reason": "refused",
+    "note": "Its own site answered 403 twice. Press pick (CN&R best bakery 2025, Sunset): worth a person checking by hand.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "El Guayacan Mexican Restaurant",
+    "city": "Chico",
+    "reason": "no-official-site",
+    "note": "No site of its own found. CN&R best Mexican 2025: worth a person checking.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Happy Garden Chinese Restaurant",
+    "city": "Chico",
+    "reason": "no-official-site",
+    "note": "No site of its own found, only delivery listings. CN&R best Asian 2025: worth a person checking.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Momona",
+    "city": "Chico",
+    "reason": "closed",
+    "note": "Its own site says its final day of service is December 28.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Red Tavern",
+    "city": "Chico",
+    "reason": "refused",
+    "note": "Its own site answered 403 twice. Press pick (CN&R fine dining and local restaurant, Sunset, Fodor's): worth a person checking by hand.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Big Tuna Sushi Bistro",
+    "city": "Chico",
+    "reason": "unverifiable",
+    "note": "Its own site fails with a certificate error, so nothing could be read. Press pick (CN&R best sushi 2025): worth a person checking by hand.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Ichiban",
+    "city": "Chico",
+    "reason": "unverifiable",
+    "note": "Its own site fails with an expired certificate. CN&R best sushi third place 2025: worth a person checking by hand.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Broadway Heights California Cuisine",
+    "city": "Chico",
+    "reason": "unverifiable",
+    "note": "Its site shows only a maintenance notice. CN&R best lunch second place 2025: worth a person checking later.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Tea Bar & Fusion Cafe",
+    "city": "Chico",
+    "reason": "chain",
+    "note": "Locations in Chico, Redding, Sacramento and Rocklin.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "The Commons Social Empourium",
+    "city": "Chico",
+    "reason": "duplicate",
+    "note": "A self-pour taproom, cocktail bar and music venue with pizza: belongs to the tasting-room or live-music researcher.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "The Pour House",
+    "city": "Chico",
+    "reason": "refused",
+    "note": "Its own site answered 403 twice. CN&R best patio and appetizers 2025: worth a person checking by hand.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Farm Star Pizza",
+    "city": "Chico",
+    "reason": "refused",
+    "note": "Its own site answered 403 twice. CN&R best pizza third place 2025: worth a person checking by hand.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Bacio",
+    "city": "Chico",
+    "reason": "not-for-a-date",
+    "note": "Mainly a caterer; the eatery is lunch only, Tuesday to Friday 11 to 3.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Feather Falls National Recreation Trail (Plumas National Forest)",
+    "city": "Oroville",
+    "reason": "unverifiable",
+    "note": "The Forest Service has no current page for the trail; its trailhead campground is closed indefinitely after the 2020 North Complex Fire, so the trail's status could not be confirmed.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Lake Oroville recreation pages (Department of Water Resources)",
+    "city": "Oroville",
+    "reason": "refused",
+    "note": "water.ca.gov answered 403, so DWR's trail list and the Kelly Ridge visitor center hours could not be read.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Forebay Aquatic Center",
+    "city": "Oroville",
+    "reason": "unverifiable",
+    "note": "Rentals are closed for winter and the site gives no season, hours or prices.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Magalia Paradise Lake Loop Trail",
+    "city": "Magalia",
+    "reason": "unverifiable",
+    "note": "A planned 20-mile loop; trail work began spring 2026 and there is no trail map yet.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Oroville Wildlife Area",
+    "city": "Oroville",
+    "reason": "not-for-a-date",
+    "note": "Its page names no trail or viewpoint; mostly hunting, fishing and a shooting range.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Bille Park",
+    "city": "Paradise",
+    "reason": "unverifiable",
+    "note": "Its page gives no hours and no trail detail; new trails are planned under a grant.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Bidwell Canyon Marina boat and kayak rentals",
+    "city": "Oroville",
+    "reason": "no-address",
+    "note": "Its own site gives no street address and no prices; the restaurant is closed for the season.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Lime Saddle Marina boat and kayak rentals",
+    "city": "Paradise",
+    "reason": "no-address",
+    "note": "Its own site gives no street address, prices or winter hours.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Black Butte Lake (US Army Corps of Engineers)",
+    "city": "Orland",
+    "reason": "refused",
+    "note": "spk.usace.army.mil answered 403.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Big Chico Creek Ecological Reserve",
+    "city": "Chico",
+    "reason": "closed",
+    "note": "Closed to the public since the 2024 Park Fire; visits need prior authorization.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Butte Creek Ecological Preserve",
+    "city": "Chico",
+    "reason": "unverifiable",
+    "note": "The university's public use page no longer answers (404).",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Woodson Bridge State Recreation Area",
+    "city": "Corning",
+    "reason": "closed",
+    "note": "Seasonal: closed October 1 to March 31, and the page says no day use at this time.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Deer Creek Trail from the Red Bridge trailhead (Lassen National Forest)",
+    "city": "Chico",
+    "reason": "not-for-a-date",
+    "note": "Over an hour away; the Forest Service says the trail is not currently maintained and crosses private land.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Butte Creek Watershed Overlook",
+    "city": "Paradise",
+    "reason": "no-official-site",
+    "note": "A county-bought vista on the Skyway with no agency page giving hours or rules.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Colby Mountain Lookout",
+    "city": "Butte Meadows",
+    "reason": "no-official-site",
+    "note": "No Forest Service page for the lookout; its future was still being decided in 2026.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Paradise Memorial Trailway (Yellowstone Kelly Heritage Trail)",
+    "city": "Paradise",
+    "reason": "no-official-site",
+    "note": "The park district page is a design review only; no official page gives length, access or status.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Forks of Butte Creek Recreation Area (BLM)",
+    "city": "Paradise",
+    "reason": "unverifiable",
+    "note": "No current BLM page with access or trail facts; summer-only access on a rough road.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Upper Butte Basin Wildlife Area (Howard Slough and Little Dry Creek)",
+    "city": "Butte City",
+    "reason": "not-for-a-date",
+    "note": "Hunting units with no trail, platform or auto tour on the page.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Sacramento River National Wildlife Refuge units (Pine Creek, Ord Bend)",
+    "city": "Hamilton City",
+    "reason": "unverifiable",
+    "note": "Only a one-line location per unit; the Pine Creek wording conflicts with the state park's directions.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Lake Oroville Spillway day use area and Oroville Dam crest",
+    "city": "Oroville",
+    "reason": "unverifiable",
+    "note": "Only the 2018 brochure says to drive across the dam; current crest access is on DWR's site, which refused.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Bald Rock Dome Trail (Plumas National Forest)",
+    "city": "Berry Creek",
+    "reason": "no-official-site",
+    "note": "No Forest Service page found for the trail.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Sierra Nevada Brewing Co. Taproom",
+    "city": "Chico",
+    "reason": "refused",
+    "note": "Its site answered 403 behind a bot check (to a plain fetch and to WebFetch). The area's best-known taproom: worth a person checking by hand.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Almendra Winery & Distillery",
+    "city": "Durham",
+    "reason": "unverifiable",
+    "note": "Its own site is flagged as a security threat and would not load, and the county visitor site has dropped its listing.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Long Creek Winery and Ranch",
+    "city": "Oroville",
+    "reason": "unverifiable",
+    "note": "Its site says it opens only every other weekend and asks visitors to call first; no set hours.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Bangor Ranch Vineyard & Winery",
+    "city": "Bangor",
+    "reason": "unverifiable",
+    "note": "Its visit page gives only summer hours (weekends 12 to 5) and appointments; no winter schedule.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Roney Wines",
+    "city": "Chico",
+    "reason": "not-for-a-date",
+    "note": "Its site says tastings are by appointment only.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Secret Trail Brewing Co.",
+    "city": "Chico",
+    "reason": "unverifiable",
+    "note": "Its domain now sends visitors to a parked lander page; Paradise Brew Werks now pours at 132 Meyers Street, the address listings give for Secret Trail.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Mulberry Station Brewing Company",
+    "city": "Chico",
+    "reason": "unverifiable",
+    "note": "Its domain now redirects to an unrelated restaurant site that did not load; no official page to read.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Eckert Malting & Brewing",
+    "city": "Chico",
+    "reason": "unverifiable",
+    "note": "Its site covers the gluten-free malting business and office hours (weekdays 9 to 4) only, with no taproom hours.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Beer Lobo",
+    "city": "Chico",
+    "reason": "not-for-a-date",
+    "note": "Outside this slice: a downtown craft beer bar (18 taps, a kitchen), not a brewery. Could suit a bar or food list; its Friday and Saturday closing time is misprinted on its site.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Farmers Brewing Co. Princeton Taproom",
+    "city": "Princeton",
+    "reason": "duplicate",
+    "note": "Kept the Chico restaurant and taproom instead; the Princeton taproom is a farm production site about 40 minutes south.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Hooker Oak Distillery",
+    "city": "Chico",
+    "reason": "no-official-site",
+    "note": "Its domain no longer resolves; Golden Beaver's Park Avenue Still House now pours at 2420 Park Ave, the address once given for Hooker Oak.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Waganupa Brewing (Chico tap room)",
+    "city": "Chico",
+    "reason": "closed",
+    "note": "Its own site now lists only its Lake Almanor and Chester tap rooms; no Chico room.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Purple Line Urban Winery",
+    "city": "Oroville",
+    "reason": "unverifiable",
+    "note": "Its site refused the connection twice. An urban winery with a restaurant in downtown Oroville: worth a person checking by hand.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Miner's Alley Brewing Company",
+    "city": "Oroville",
+    "reason": "no-official-site",
+    "note": "No official site found; listings mark it permanently closed.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Western Pacific Brewing",
+    "city": "Oroville",
+    "reason": "no-official-site",
+    "note": "No official site found; a brewery directory lists it as out of business.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Dog Creek Cellars",
+    "city": "Durham",
+    "reason": "no-official-site",
+    "note": "No official site found, and the county visitor site has dropped its listing; past listings gave tastings one Sunday a month or by appointment.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Wine Time and Lost Dutchman Taproom",
+    "city": "Chico",
+    "reason": "unverifiable",
+    "note": "Their shared site has an expired certificate and would not load. A wine bar with a taproom and beer garden beside it in North Chico: worth a person checking by hand.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Nor Cal Brewing Company",
+    "city": "Chico",
+    "reason": "closed",
+    "note": "Its old taproom at 800 Broadway is now Beer Lobo, a beer bar; no current site found.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "The Allies Pub (British Bulldog Brewery)",
+    "city": "Chico",
+    "reason": "duplicate",
+    "note": "Same pub as the food entry, which now carries the tasting kind too.",
+    "checked": "2026-12-13"
+  }
+]
