@@ -1,0 +1,1223 @@
+[
+  {
+    "name": "LUMA Ice (Petaluma Fairgrounds holiday rink)",
+    "city": "Petaluma",
+    "reason": "closed",
+    "note": "Its own site says it will not return to the Petaluma Fairgrounds.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Healdsburg Certified Farmers Market",
+    "city": "Healdsburg",
+    "reason": "refused",
+    "note": "Its site reset the connection, then answered 403.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Summer Nights on the Green (Windsor)",
+    "city": "Windsor",
+    "reason": "unverifiable",
+    "note": "The Town of Windsor page could not be opened (expired security certificate, twice).",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "California Artisan Cheese Festival",
+    "city": "Petaluma",
+    "reason": "refused",
+    "note": "Its site answered 403 to a plain fetch and to a second tool.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Sonoma Sundays on the Plaza (Music in Place)",
+    "city": "Sonoma",
+    "reason": "unverifiable",
+    "note": "Free Sunday concerts at the Plaza's Grinstead Amphitheater in summer; musicinplace.org answered 502 twice.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Barrel Proof Lounge Friday comedy",
+    "city": "Santa Rosa",
+    "reason": "unverifiable",
+    "note": "Its own pages say comedy, music, karaoke and trivia Tuesday to Sunday but state no weekly comedy day or time; the calendar is an Eventbrite widget. A venue, so it belongs with the culture spots.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "North Bay Country Dance Society contra dances",
+    "city": "Petaluma",
+    "reason": "unverifiable",
+    "note": "Its pages list dated dances (Petaluma Jan 3, 2027; Santa Rosa at Monroe Hall Dec 19) but state no fixed weekday. Its iCal feed carries each date, so it belongs with the event feeds.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Jasmine Worrell Dance swing series",
+    "city": "Petaluma",
+    "reason": "not-for-a-date",
+    "note": "A six-week paid beginner course (Petaluma: Thursdays from Jan 14, 2027, 7 to 8 PM, Hermann Sons Hall), not a drop-in night. The lead said Wednesdays; the Wednesday series is in Santa Rosa.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Mixed Level Improv (Polly Klaas Community Theater)",
+    "city": "Petaluma",
+    "reason": "not-for-a-date",
+    "note": "A four-week paid improv course with sign-up (Tuesdays Jan 5 to 26, 2027, $200), not a drop-in night.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "WonderStump music nights",
+    "city": "Petaluma",
+    "reason": "unverifiable",
+    "note": "Its site lists exhibit hours (Thu to Sat 2 to 8 PM) and one-off shows on its ticket page, but no regular music night.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "The Big Easy (free Wednesday big band, first-Monday open mic)",
+    "city": "Petaluma",
+    "reason": "unverifiable",
+    "note": "Its own site is a placeholder page with no schedule; only the visitor bureau states these nights.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Adobe Road Winery live music",
+    "city": "Petaluma",
+    "reason": "unverifiable",
+    "note": "Its events page lists dated music nights, mostly Thursdays and Saturdays, but states no weekly schedule or times. Its site also reset a plain fetch.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Montagne Russe Winery Saturday music",
+    "city": "Petaluma",
+    "reason": "unverifiable",
+    "note": "montagnerusse.com carries no winery schedule; only Visit Petaluma and the downtown calendar list its music nights.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Anaba Wines live music",
+    "city": "Sonoma",
+    "reason": "unverifiable",
+    "note": "Its page says live music on the patio in summer and by the fire in winter, with no days or times.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Gundlach Bundschu concert series",
+    "city": "Sonoma",
+    "reason": "unverifiable",
+    "note": "No 2027 concert series or dates posted; its events feed carries what is listed.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Paradise Ridge New Year's Eve party",
+    "city": "Santa Rosa",
+    "reason": "unverifiable",
+    "note": "Its site names a Dec 31 party but its page text gives no time, price or details.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Moonlight Brewing Wednesday trivia",
+    "city": "Santa Rosa",
+    "reason": "not-for-a-date",
+    "note": "The catalog has no trivia kind for a rule; not checked further.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Parliament Brewing trivia",
+    "city": "Rohnert Park",
+    "reason": "not-for-a-date",
+    "note": "The catalog has no trivia kind for a rule; not checked further.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Lagunitas Music Bingo",
+    "city": "Petaluma",
+    "reason": "not-for-a-date",
+    "note": "The catalog has no bingo kind for a rule; its Dec 19 and 26 music nights are single dates for events.json. Not checked further.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Holiday Hen Hunt (Petaluma)",
+    "city": "Petaluma",
+    "reason": "not-for-a-date",
+    "note": "A downtown shop scavenger hunt (Nov 28 to Jan 4) aimed at families.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Santa's Riverboat Arrival (Petaluma)",
+    "city": "Petaluma",
+    "reason": "not-for-a-date",
+    "note": "A children's holiday event, Nov 27, 2027.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "The Big Easy",
+    "city": "Petaluma",
+    "reason": "no-address",
+    "note": "Its own site renders no address, hours or music schedule; only the visitor bureau lists them.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Redwood Cafe",
+    "city": "Cotati",
+    "reason": "no-official-site",
+    "note": "Its old domain now redirects to an unrelated animal hospital site.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Twin Oaks Roadhouse",
+    "city": "Penngrove",
+    "reason": "no-official-site",
+    "note": "Its domain redirects to an unrelated dental office site; HopMonk's site does not list it.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Vertex Climbing Center",
+    "city": "Santa Rosa",
+    "reason": "no-official-site",
+    "note": "Its domain is parked for sale; possibly closed.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Double Decker Lanes",
+    "city": "Rohnert Park",
+    "reason": "chain",
+    "note": "Its site now redirects to Bowlero.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Petaluma Arts Center",
+    "city": "Petaluma",
+    "reason": "not-for-a-date",
+    "note": "Small free gallery, Thursday to Sunday 12 to 4; its last show closed December 12. Fine, not a date on its own.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Wine or Lose Board Game Cafe",
+    "city": "Petaluma",
+    "reason": "closed",
+    "note": "Its own site says it has closed permanently.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Wind & Rye Kitchen",
+    "city": "Penngrove",
+    "reason": "stale",
+    "note": "Cooking school site still says it is booking through September 2024.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Relish Culinary Adventures",
+    "city": "Healdsburg",
+    "reason": "no-address",
+    "note": "Now relishsonoma.com; gives no street address and runs mostly private and roving events.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Copperfield's Books",
+    "city": "Petaluma",
+    "reason": "chain",
+    "note": "Nine stores across Sonoma, Napa and Marin.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Word Horde Emporium of the Weird & Fantastic",
+    "city": "Petaluma",
+    "reason": "no-address",
+    "note": "Its site shows only the store name, no address or hours.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Levin & Company",
+    "city": "Healdsburg",
+    "reason": "no-official-site",
+    "note": "levinbooks.com returns 404.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Santa Rosa Salsa",
+    "city": "Santa Rosa",
+    "reason": "stale",
+    "note": "Site shows one undated salsa night and no weekly schedule.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Shady Oak Barrel House",
+    "city": "Santa Rosa",
+    "reason": "unverifiable",
+    "note": "Known for pinball, but its own site does not mention it and shows two schedules; a taproom for the drinks list if anywhere.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Game the Room",
+    "city": "Rohnert Park",
+    "reason": "no-official-site",
+    "note": "Escape room; its domain is parked for sale.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Reed Between the Lines",
+    "city": "Rohnert Park",
+    "reason": "unverifiable",
+    "note": "Escape room booking Thursday to Monday, but its site lists no rooms or prices.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Polly Klaas Community Theater",
+    "city": "Petaluma",
+    "reason": "not-for-a-date",
+    "note": "100 seats, just renovated, with a thin calendar (one concert, a Tuesday improv class); shows can come through the feeds.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Pacific Coast Air Museum",
+    "city": "Santa Rosa",
+    "reason": "not-for-a-date",
+    "note": "Aircraft collection Thursday to Sunday 10 to 4, weather permitting; no admission posted. Niche for a date.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Sebastopol Center for the Arts",
+    "city": "Sebastopol",
+    "reason": "not-for-a-date",
+    "note": "Community gallery Tuesday to Sunday 10 to 4; its page gave no address or current show.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Summerfield Cinemas",
+    "city": "Santa Rosa",
+    "reason": "no-official-site",
+    "note": "Its domain now hosts an online casino affiliate page.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Central Milling Artisan Baking Center",
+    "city": "Petaluma",
+    "reason": "unverifiable",
+    "note": "Daytime baking classes ($150 to $200 each), but the class page gives no address and does not say hands-on; none listed for January.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Hana Japanese Restaurant",
+    "city": "Rohnert Park",
+    "reason": "closed",
+    "note": "Sonoma Magazine lists it among the county's 2025 closures.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Walter Hansel Wine & Bistro",
+    "city": "Santa Rosa",
+    "reason": "closed",
+    "note": "Sonoma Magazine lists it among the county's 2025 closures.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Cafe Citti",
+    "city": "Kenwood",
+    "reason": "closed",
+    "note": "Remodeled and reopened as Stella.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Gypsy Cafe",
+    "city": "Sebastopol",
+    "reason": "closed",
+    "note": "Sonoma Magazine reports it closed.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Piala Restaurant and Wine Bar",
+    "city": "Sebastopol",
+    "reason": "closed",
+    "note": "Sonoma Magazine lists it among the county's 2025 closures.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "The Farmer's Wife",
+    "city": "Sebastopol",
+    "reason": "closed",
+    "note": "Sonoma Magazine lists it among the county's 2025 closures.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Maya Restaurant",
+    "city": "Sonoma",
+    "reason": "closed",
+    "note": "Sonoma Magazine lists it among the county's 2025 closures.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Trattoria Cattaneo",
+    "city": "Santa Rosa",
+    "reason": "closed",
+    "note": "Sonoma Magazine lists it among the county's 2025 closures.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Enclos",
+    "city": "Sonoma",
+    "reason": "no-official-site",
+    "note": "Only a booking page, which says every reservation is sold out.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "OSO Sonoma",
+    "city": "Sonoma",
+    "reason": "no-official-site",
+    "note": "Its domain is listed for sale.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "LaSalette Restaurant",
+    "city": "Sonoma",
+    "reason": "no-official-site",
+    "note": "Its domain now carries unrelated spam.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "The Fremont Diner",
+    "city": "Sonoma",
+    "reason": "no-official-site",
+    "note": "Its domain redirects to an unrelated restaurant in another state.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Psychic Pie",
+    "city": "Sebastopol",
+    "reason": "refused",
+    "note": "Its site answered 403.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "A&M BBQ",
+    "city": "Sebastopol",
+    "reason": "refused",
+    "note": "Its site answered 403.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Fork Roadhouse",
+    "city": "Sebastopol",
+    "reason": "closed",
+    "note": "Sonoma Magazine reports it became The Wild Poppy Cafe.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Sushi Kosho",
+    "city": "Sebastopol",
+    "reason": "no-official-site",
+    "note": "Only The Barlow's directory page; no site of its own found.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "The Wild Poppy Cafe (The Barlow)",
+    "city": "Sebastopol",
+    "reason": "no-address",
+    "note": "Its site gives hours for the new Barlow cafe but no street address. The Bodega Highway cafe is written.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Screamin' Mimi's",
+    "city": "Sebastopol",
+    "reason": "no-address",
+    "note": "Its site gives hours but no street address.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Sarmentine",
+    "city": "Sebastopol",
+    "reason": "unverifiable",
+    "note": "Its visit page did not show addresses or hours per location.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Perch + Plow",
+    "city": "Santa Rosa",
+    "reason": "not-for-a-date",
+    "note": "Open Thursday to Saturday only, and more a late-night club than a dinner spot.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Salt & Stone",
+    "city": "Kenwood",
+    "reason": "no-official-site",
+    "note": "Only booking and ordering pages found.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Kenwood Restaurant",
+    "city": "Kenwood",
+    "reason": "closed",
+    "note": "Sonoma Magazine reports the space became Salt & Stone.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Animo",
+    "city": "Sonoma",
+    "reason": "no-official-site",
+    "note": "Sonoma Magazine says it has no phone or website.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "John Ash & Co.",
+    "city": "Santa Rosa",
+    "reason": "refused",
+    "note": "The resort site answered 403.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "SEA Thai Bistro",
+    "city": "Santa Rosa",
+    "reason": "no-official-site",
+    "note": "Its old domain now carries unrelated content.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "La Gare",
+    "city": "Santa Rosa",
+    "reason": "refused",
+    "note": "Its site refused the connection.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Vineyards Inn Bar & Grill",
+    "city": "Kenwood",
+    "reason": "refused",
+    "note": "Its site refused the connection.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Americana",
+    "city": "Santa Rosa",
+    "reason": "no-official-site",
+    "note": "Its domain is parked for sale.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Alesta Modern Mediterranean",
+    "city": "Sebastopol",
+    "reason": "no-official-site",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Bonnie Bagels & Co.",
+    "city": "Sebastopol",
+    "reason": "no-address",
+    "note": "Opened in August 2026; its site shows no street address or hours.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Dolce Rosa Cafe",
+    "city": "Santa Rosa",
+    "reason": "no-official-site",
+    "note": "Opened in July 2026; Sonoma Magazine lists no website.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Glen Ellen Inn",
+    "city": "Glen Ellen",
+    "reason": "not-for-a-date",
+    "note": "Its site now describes only a martini bar, Wednesday to Sunday afternoons, with no food.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Yeti Restaurant",
+    "city": "Glen Ellen",
+    "reason": "unverifiable",
+    "note": "Its site redirects to a domain whose certificate belongs to another restaurant.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Les Pascals",
+    "city": "Glen Ellen",
+    "reason": "no-official-site",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Sweet Pea Bake Shop",
+    "city": "Sonoma",
+    "reason": "no-official-site",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Mission Kitchen & Bar",
+    "city": "Santa Rosa",
+    "reason": "no-official-site",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Mitote Food Park",
+    "city": "Santa Rosa",
+    "reason": "unverifiable",
+    "note": "It moved in 2025 and press gives conflicting hours and status.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "L’Oro di Napoli",
+    "city": "Santa Rosa",
+    "reason": "refused",
+    "note": "Its site answered 403.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Della Santina’s",
+    "city": "Sonoma",
+    "reason": "no-official-site",
+    "note": "The domain Sonoma Magazine gives does not resolve.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Campanella",
+    "city": "Sebastopol",
+    "reason": "unverifiable",
+    "note": "Its site failed the secure connection.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Golden Bear Station",
+    "city": "Kenwood",
+    "reason": "unverifiable",
+    "note": "Its page gives no hours and no description of the food.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Gary Chu’s",
+    "city": "Santa Rosa",
+    "reason": "no-official-site",
+    "note": "Its domain now redirects to a sushi restaurant.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Café Carrusel",
+    "city": "Santa Rosa",
+    "reason": "no-official-site",
+    "note": "Opened June 23, 2026 per Sonoma Magazine; only an Instagram account found.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Parkside Eats",
+    "city": "Santa Rosa",
+    "reason": "no-official-site",
+    "note": "Opened April 2026; only an online ordering page found.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Redwood Gospel Baking Company",
+    "city": "Santa Rosa",
+    "reason": "not-for-a-date",
+    "note": "Weekday breakfast and lunch bakery run as a job-training program.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "L'Oro di Napoli",
+    "city": "Petaluma",
+    "reason": "refused",
+    "note": "Its site answered 403.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Old Caz Backyard",
+    "city": "Petaluma",
+    "reason": "duplicate",
+    "note": "A brewery's own beer garden (Old Caz Beer); belongs to the tasting-room slice.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Mazza Kitchen",
+    "city": "Petaluma",
+    "reason": "no-official-site",
+    "note": "Instagram only, and open weekday lunch only.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Levant",
+    "city": "Petaluma",
+    "reason": "no-official-site",
+    "note": "Only an Instagram account and an ordering page.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Pho Sonoma",
+    "city": "Petaluma",
+    "reason": "unverifiable",
+    "note": "Its site shows no readable address or hours.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Lunchette",
+    "city": "Petaluma",
+    "reason": "unverifiable",
+    "note": "Its site shows no readable address or hours.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Wishbone",
+    "city": "Petaluma",
+    "reason": "no-official-site",
+    "note": "Its old domain now redirects to an unrelated site.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Fru-ta Natural Artisan Ice Cream",
+    "city": "Petaluma",
+    "reason": "chain",
+    "note": "Five locations.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Angela's Organic Ice Cream",
+    "city": "Petaluma",
+    "reason": "chain",
+    "note": "Eight locations.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Stellina Cucina",
+    "city": "Petaluma",
+    "reason": "no-official-site",
+    "note": "Opened November 17, 2026 (Sonoma Magazine), but no page of its own yet; worth a second look.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Mama J's Pizzeria",
+    "city": "Penngrove",
+    "reason": "not-for-a-date",
+    "note": "A family pizzeria for takeout and delivery.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Penngrove Market",
+    "city": "Penngrove",
+    "reason": "not-for-a-date",
+    "note": "A neighborhood grocery with grab-and-go food; no street address on its site.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Himalayan Grill & Dosa",
+    "city": "Petaluma",
+    "reason": "unverifiable",
+    "note": "Its site is an archived copy, so hours may be stale.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Taps",
+    "city": "Petaluma",
+    "reason": "stale",
+    "note": "Its domain is for sale.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Mi Pueblo El Centro",
+    "city": "Petaluma",
+    "reason": "unverifiable",
+    "note": "Its site would not open (secure connection failed).",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Sugo Trattoria",
+    "city": "Petaluma",
+    "reason": "no-official-site",
+    "note": "sugopetaluma.com does not resolve.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Costeaux French Bakery",
+    "city": "Petaluma",
+    "reason": "chain",
+    "note": "Five locations.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Two Niner Diner",
+    "city": "Petaluma",
+    "reason": "no-address",
+    "note": "Its site gives no street address.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Washoe House",
+    "city": "Petaluma",
+    "reason": "no-official-site",
+    "note": "The listed site does not resolve.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Stellina Alimentari",
+    "city": "Petaluma",
+    "reason": "unverifiable",
+    "note": "Its site shows no readable content.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Torches",
+    "city": "Petaluma",
+    "reason": "not-for-a-date",
+    "note": "Broad comfort-food menu; no Sunday or Monday hours posted.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Riverfront Cafe",
+    "city": "Petaluma",
+    "reason": "not-for-a-date",
+    "note": "Plain breakfast and lunch; its site says nothing of the river deck.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Kabuki Japanese Restaurant",
+    "city": "Petaluma",
+    "reason": "no-official-site",
+    "note": "Its domain now redirects to an unrelated site.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Pete's Henny Penny",
+    "city": "Petaluma",
+    "reason": "unverifiable",
+    "note": "Its site would not open (secure connection failed).",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Full Circle Bakery",
+    "city": "Penngrove",
+    "reason": "no-official-site",
+    "note": "No site of its own found.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Charley's Wine Country Deli",
+    "city": "Petaluma",
+    "reason": "not-for-a-date",
+    "note": "Liquor store and weekday lunch deli.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Ray's Deli & Tavern",
+    "city": "Petaluma",
+    "reason": "unverifiable",
+    "note": "Its site refused the connection.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Kinka Sushi",
+    "city": "Petaluma",
+    "reason": "unverifiable",
+    "note": "No site of its own; booking sites mark it permanently closed.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Water Street Bistro",
+    "city": "Petaluma",
+    "reason": "closed",
+    "note": "Closed February 6 (Petaluma Argus-Courier).",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Once Upon a Slush",
+    "city": "Petaluma",
+    "reason": "closed",
+    "note": "Closed August 30, 2026 (Petaluma Argus-Courier).",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Chan Chao Thai",
+    "city": "Petaluma",
+    "reason": "refused",
+    "note": "Its site answered 403.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Lily Kai Chinese Cuisine",
+    "city": "Petaluma",
+    "reason": "not-for-a-date",
+    "note": "A plain neighborhood Chinese restaurant.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Hog Island Oyster Co. pickup window",
+    "city": "Petaluma",
+    "reason": "not-for-a-date",
+    "note": "Shellfish to go by pre-order; its own pages give two schedules.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Mr. Stroopwafel",
+    "city": "Petaluma",
+    "reason": "unverifiable",
+    "note": "Its site gives no hours.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Blooms End at Neighboring Fields",
+    "city": "Petaluma",
+    "reason": "not-for-a-date",
+    "note": "A farm pastry stand open three hours on Friday and Saturday.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Petaluma Creamery",
+    "city": "Petaluma",
+    "reason": "not-for-a-date",
+    "note": "A cheese shop open weekday daytime; its site mentions no ice cream.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Aqus Cafe",
+    "city": "Petaluma",
+    "reason": "not-for-a-date",
+    "note": "A community coffee house.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Grand Central Cafe",
+    "city": "Petaluma",
+    "reason": "unverifiable",
+    "note": "Its site gives no hours.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "El Roy's",
+    "city": "Petaluma",
+    "reason": "no-official-site",
+    "note": "Food trucks only since the Petaluma restaurant closed; no site of its own found.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Acre Pizza",
+    "city": "Petaluma",
+    "reason": "chain",
+    "note": "Four locations named in the press (Petaluma, Cotati, Sebastopol, Healdsburg).",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Sugarloaf Ridge State Park (Bald Mountain)",
+    "city": "Kenwood",
+    "reason": "refused",
+    "note": "The operator's site, sugarloafpark.org, refused the read (403); the state parks page and its brochures give no trail names or distances.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Hood Mountain Regional Park (Gunsight Rock)",
+    "city": "Santa Rosa",
+    "reason": "unverifiable",
+    "note": "The park page gives no route or distance to Gunsight Rock, the trail map PDF is too large to read, and the Summit Trail is still closed after the Glass Fire.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Mount Burdell Open Space Preserve",
+    "city": "Novato",
+    "reason": "refused",
+    "note": "Marin County Parks refused the read (403).",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Rush Creek Open Space Preserve",
+    "city": "Novato",
+    "reason": "refused",
+    "note": "Marin County Parks refused the read (403).",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Shollenberger Park",
+    "city": "Petaluma",
+    "reason": "refused",
+    "note": "The City of Petaluma site refused two reads (403). Worth a person's look: it is the town's own marsh walk.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Lafferty Ranch",
+    "city": "Petaluma",
+    "reason": "refused",
+    "note": "City of Petaluma site refused the read (403).",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Sonoma Overlook Trail",
+    "city": "Sonoma",
+    "reason": "refused",
+    "note": "The City of Sonoma page refused the read (403) and the stewards' brochure link is dead.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Montini Preserve",
+    "city": "Sonoma",
+    "reason": "refused",
+    "note": "Its pages are on the City of Sonoma site, which refuses automated reads.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Howarth Park and Lake Ralphine",
+    "city": "Santa Rosa",
+    "reason": "refused",
+    "note": "The City of Santa Rosa site refused the read (403).",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Riverfront Regional Park (Lake Benoist loop)",
+    "city": "Healdsburg",
+    "reason": "closed",
+    "note": "The back section of the lake loop is closed by flooding, so the loop cannot be walked.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Crane Creek Regional Park",
+    "city": "Rohnert Park",
+    "reason": "not-for-a-date",
+    "note": "Short loops of a mile or two, and part of the park is closed for trail construction. Fine, not a pick.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Laguna de Santa Rosa Trail",
+    "city": "Sebastopol",
+    "reason": "not-for-a-date",
+    "note": "A flat 1.8-mile gravel path that floods in winter; pleasant, not a date.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Sonoma Valley Regional Park",
+    "city": "Glen Ellen",
+    "reason": "not-for-a-date",
+    "note": "Short trails, and the page gives two lengths for several of them.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Ragle Ranch Regional Park",
+    "city": "Sebastopol",
+    "reason": "not-for-a-date",
+    "note": "Mostly a sports park with a 1.65-mile perimeter trail.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Sonoma Developmental Center trails (Suttonfield Lake Loop)",
+    "city": "Glen Ellen",
+    "reason": "unverifiable",
+    "note": "Sonoma Land Trust lists the loops, but no official page gives hours, a trailhead or access rules.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Spring Lake kayak and paddleboard rentals",
+    "city": "Santa Rosa",
+    "reason": "unverifiable",
+    "note": "Summer only (Memorial Day to Labor Day) and the page gives no prices or hours.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Burdell Mountain summit from Olompali",
+    "city": "Novato",
+    "reason": "unverifiable",
+    "note": "The state park page says about 9 miles round trip depending on loops, and names no route.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Tomales Point Trail to the point",
+    "city": "Inverness",
+    "reason": "unverifiable",
+    "note": "The park gives 9.4 and 9.7 miles in two places and the far end collapsed in 2017; the Lower Pierce Ranch turnaround is written instead.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Petaluma Hills Brewing Company",
+    "city": "Petaluma",
+    "reason": "unverifiable",
+    "note": "Its site is now titled an archive, with no address or hours.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "HenHouse Brewing (Santa Rosa)",
+    "city": "Santa Rosa",
+    "reason": "duplicate",
+    "note": "Kept the Petaluma Palace of Barrels instead; same beers.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Old Caz Beer SOMO Brewpub",
+    "city": "Rohnert Park",
+    "reason": "duplicate",
+    "note": "Kept the Old Caz Backyard in downtown Petaluma instead.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Scribe Winery",
+    "city": "Sonoma",
+    "reason": "not-for-a-date",
+    "note": "Its site says estate visits are for members of its society only.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Three Sticks Wines (The Adobe)",
+    "city": "Sonoma",
+    "reason": "not-for-a-date",
+    "note": "By appointment only, with no public hours or prices on its site.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Hanson of Sonoma Distillery",
+    "city": "Sonoma",
+    "reason": "unverifiable",
+    "note": "Its site posts no tasting room hours; tastings are booked by time slot.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Arrowood Winery",
+    "city": "Glen Ellen",
+    "reason": "closed",
+    "note": "Its site says the tasting room and veranda closed in April 2025; it now sends visitors to Copain in Healdsburg.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Old Possum Brewing Co.",
+    "city": "Santa Rosa",
+    "reason": "closed",
+    "note": "Its site says it is temporarily closed for remodeling; worth a look again later.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Deerfield Ranch Winery",
+    "city": "Kenwood",
+    "reason": "unverifiable",
+    "note": "Its visit page lists experiences but no address, hours or prices.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "DeLoach Vineyards",
+    "city": "Santa Rosa",
+    "reason": "refused",
+    "note": "Its site answered 403.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Balletto Vineyards",
+    "city": "Santa Rosa",
+    "reason": "unverifiable",
+    "note": "Its site would not load (certificate error).",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Benovia Winery",
+    "city": "Santa Rosa",
+    "reason": "unverifiable",
+    "note": "Its site would not load (certificate error).",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Iron Ox Brewing",
+    "city": "Santa Rosa",
+    "reason": "unverifiable",
+    "note": "Its site would not load (certificate error).",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Cooperage Brewing Company",
+    "city": "Santa Rosa",
+    "reason": "unverifiable",
+    "note": "Its site gives two addresses (Airway Court and Ross Street) but no hours.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Fogbelt Brewing Company",
+    "city": "Santa Rosa",
+    "reason": "unverifiable",
+    "note": "Its site gives the Cleveland Ave address but no hours.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Belden Barns",
+    "city": "Santa Rosa",
+    "reason": "unverifiable",
+    "note": "Visits are scheduled; its site posts no hours or prices.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Lynmar Estate",
+    "city": "Sebastopol",
+    "reason": "unverifiable",
+    "note": "Its visit, experiences and contact pages give no hours or prices.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Dutton-Goldfield Winery",
+    "city": "Sebastopol",
+    "reason": "no-address",
+    "note": "Walk-ins welcome daily 10 to 4, but its visit pages give no street address.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Spirit Works Distillery",
+    "city": "Sebastopol",
+    "reason": "unverifiable",
+    "note": "Its site (now spiritworksdistilling.com) gives no address or hours.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Golden State Cider",
+    "city": "Sebastopol",
+    "reason": "unverifiable",
+    "note": "Its site returned no readable content about a taproom.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Region Wine Bar (The Barlow)",
+    "city": "Sebastopol",
+    "reason": "unverifiable",
+    "note": "Its domain did not resolve.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Sosie Wines",
+    "city": "Sonoma",
+    "reason": "unverifiable",
+    "note": "Its visit page gives the Plaza address but no hours or prices.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Amapola Creek Vineyards & Winery",
+    "city": "Sonoma",
+    "reason": "no-address",
+    "note": "Its site gives no street address or hours; visits by appointment email.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Blue Waters Kayaking (Heart's Desire)",
+    "city": "Inverness",
+    "reason": "duplicate",
+    "note": "Same beach as the Heart's Desire entry; its site gives no hours and no price for two.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Monroe Hall",
+    "city": "Santa Rosa",
+    "reason": "duplicate",
+    "note": "Its dances are in the calendar as rules, each on the days its page states.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Parliament Brewing",
+    "city": "Rohnert Park",
+    "reason": "refused",
+    "note": "Its robots.txt disallows every automated reader.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Shollenberger Park",
+    "city": "Petaluma",
+    "reason": "refused",
+    "note": "Its official site refuses scripts (403) though robots.txt allows the page. Worth a person adding by hand.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Canyon and Pony Gate loop, Sugarloaf Ridge",
+    "city": "Kenwood",
+    "reason": "refused",
+    "note": "Its official site refuses scripts (403) though robots.txt allows the page. Worth a person adding by hand.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Camp Butler sunset walk, Sugarloaf Ridge",
+    "city": "Kenwood",
+    "reason": "refused",
+    "note": "Its official site refuses scripts (403) though robots.txt allows the page. Worth a person adding by hand.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Mount Burdell Preserve",
+    "city": "Novato",
+    "reason": "refused",
+    "note": "Its official site refuses scripts (403) though robots.txt allows the page. Worth a person adding by hand.",
+    "checked": "2026-12-13"
+  }
+]

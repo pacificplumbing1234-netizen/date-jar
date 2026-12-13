@@ -1,1 +1,756 @@
-[]
+[
+  {
+    "id": "sonoma-valley-friday-farmers-market",
+    "kind": "farmers-market",
+    "name": "Sonoma Valley Farmers Market",
+    "venue": "Depot Park (Arnold Field lot)",
+    "address": "284 First St. West",
+    "city": "Sonoma",
+    "neighborhood": null,
+    "geocodeQuery": "284 1st Street West, Sonoma, California",
+    "cost": {
+      "free": true,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Open public market; the page lists no entry fee"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 75,
+    "exceptions": [
+      "2026-11-27",
+      "2026-12-25"
+    ],
+    "lastConfirmed": "2026-12-13",
+    "confirmPattern": "sonoma valley farmers market",
+    "summary": "Friday morning farmers market at Depot Park in Sonoma, every week of the year, running since 1985.",
+    "note": "No market on Friday Dec 25, 2026; a Christmas week market runs Tuesday Dec 22, 9 AM to 12:30 PM instead. The New Year's Day market (Friday Jan 1, 2027) is on. No pets.",
+    "url": "https://sonomafarmersmarket.com/",
+    "sourceUrl": "https://sonomacounty.gov/natural-resources/agriculture-weights-and-measures/programs-and-services/farmers-markets-and-direct-marketing/certified-farmers-markets",
+    "status": "active",
+    "pattern": {
+      "type": "weekly",
+      "weekday": 5
+    },
+    "startTime": "09:00",
+    "endTime": "12:30",
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null,
+    "lat": 38.29527,
+    "lng": -122.45827
+  },
+  {
+    "id": "petaluma-east-side-farmers-market",
+    "kind": "farmers-market",
+    "name": "Petaluma East Side Farmers' Market",
+    "venue": "Lucchesi Park",
+    "address": "320 N McDowell Blvd.",
+    "city": "Petaluma",
+    "neighborhood": "East Petaluma",
+    "geocodeQuery": "320 North McDowell Boulevard, Petaluma, California",
+    "cost": {
+      "free": true,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Open public market; the page lists no entry fee"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "chill",
+      "social"
+    ],
+    "minutes": 60,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-13",
+    "confirmPattern": "petaluma east side farmers market",
+    "summary": "Petaluma's year-round farmers market, Tuesday mornings at Lucchesi Park on the east side.",
+    "note": null,
+    "url": "https://www.ilovefarmersmarkets.org/markets",
+    "sourceUrl": "https://sonomacounty.gov/natural-resources/agriculture-weights-and-measures/programs-and-services/farmers-markets-and-direct-marketing/certified-farmers-markets",
+    "status": "active",
+    "pattern": {
+      "type": "weekly",
+      "weekday": 2
+    },
+    "startTime": "09:30",
+    "endTime": "13:30",
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null,
+    "lat": 38.25202,
+    "lng": -122.63068
+  },
+  {
+    "id": "petaluma-walnut-park-farmers-market",
+    "kind": "farmers-market",
+    "name": "Petaluma Walnut Park Farmers' Market",
+    "venue": "Walnut Park",
+    "address": "4th St & D St",
+    "city": "Petaluma",
+    "neighborhood": "Downtown",
+    "geocodeQuery": "Walnut Park, Petaluma, California",
+    "cost": {
+      "free": true,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Open public market; the page lists no entry fee"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 75,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-13",
+    "confirmPattern": "walnut park farmers market",
+    "summary": "Saturday afternoon farmers market in downtown Petaluma's Walnut Park, with live music, May to November.",
+    "note": "Seasonal, Saturdays 2 to 5 PM from May to November. The organizer's page still shows past seasons' dates, so set active once the 2027 opening day is posted.",
+    "url": "https://www.ilovefarmersmarkets.org/markets",
+    "sourceUrl": "https://sonomacounty.gov/natural-resources/agriculture-weights-and-measures/programs-and-services/farmers-markets-and-direct-marketing/certified-farmers-markets",
+    "status": "paused",
+    "pattern": {
+      "type": "weekly",
+      "weekday": 6
+    },
+    "startTime": "14:00",
+    "endTime": "17:00",
+    "monthsOff": [
+      12,
+      1,
+      2,
+      3,
+      4
+    ],
+    "seasonStart": null,
+    "seasonEnd": null,
+    "lat": 38.23194,
+    "lng": -122.63654
+  },
+  {
+    "id": "santa-rosa-community-farmers-market-saturday",
+    "kind": "farmers-market",
+    "name": "Santa Rosa Community Farmers' Market",
+    "venue": "Farmers Lane Plaza",
+    "address": "1351 Maple Ave",
+    "city": "Santa Rosa",
+    "neighborhood": null,
+    "geocodeQuery": "1351 Maple Avenue, Santa Rosa, California",
+    "cost": {
+      "free": true,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Open public market; the page lists no entry fee"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 75,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-13",
+    "confirmPattern": "santa rosa community farmers market",
+    "summary": "Year-round Saturday morning farmers market in Santa Rosa, with live music on market days.",
+    "note": "The organizer's markets page gives 1351 Maple Ave; its home page gives 1501 Farmers Lane for the same plaza. Also Wednesdays 9 AM to 1 PM.",
+    "url": "https://www.ilovefarmersmarkets.org/markets",
+    "sourceUrl": "https://sonomacounty.gov/natural-resources/agriculture-weights-and-measures/programs-and-services/farmers-markets-and-direct-marketing/certified-farmers-markets",
+    "status": "active",
+    "pattern": {
+      "type": "weekly",
+      "weekday": 6
+    },
+    "startTime": "08:30",
+    "endTime": "13:00",
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null,
+    "lat": 38.43413,
+    "lng": -122.70109
+  },
+  {
+    "id": "santa-rosa-original-farmers-market-saturday",
+    "kind": "farmers-market",
+    "name": "Santa Rosa Original Certified Farmers Market",
+    "venue": "Luther Burbank Center for the Arts",
+    "address": "50 Mark West Springs Rd",
+    "city": "Santa Rosa",
+    "neighborhood": null,
+    "geocodeQuery": "50 Mark West Springs Road, Santa Rosa, California",
+    "cost": {
+      "free": true,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Open market with free parking; the page lists no entry fee"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 75,
+    "exceptions": [
+      "2026-12-26"
+    ],
+    "lastConfirmed": "2026-12-13",
+    "confirmPattern": "santa rosa original certified farmers market",
+    "summary": "Sonoma County's oldest and largest farmers market, Saturday mornings year round, with live music.",
+    "note": "The market's public calendar marks Saturday Dec 26, 2026 closed. Also Wednesdays 8:30 AM to 1 PM, March to December.",
+    "url": "https://thesantarosafarmersmarket.com/locations/",
+    "sourceUrl": "https://sonomacounty.gov/natural-resources/agriculture-weights-and-measures/programs-and-services/farmers-markets-and-direct-marketing/certified-farmers-markets",
+    "status": "active",
+    "pattern": {
+      "type": "weekly",
+      "weekday": 6
+    },
+    "startTime": "08:30",
+    "endTime": "13:00",
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null,
+    "lat": 38.49304,
+    "lng": -122.74931
+  },
+  {
+    "id": "sebastopol-sunday-farmers-market",
+    "kind": "farmers-market",
+    "name": "Sebastopol Farmers Market",
+    "venue": "Sebastopol Town Plaza",
+    "address": "6908 Weeks Way",
+    "city": "Sebastopol",
+    "neighborhood": "Downtown",
+    "geocodeQuery": "6908 Weeks Way, Sebastopol, California",
+    "cost": {
+      "free": true,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Open public market; the page lists no entry fee"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 75,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-13",
+    "confirmPattern": "sebastopol farmers market",
+    "summary": "Sunday farmers market on Sebastopol's town plaza, every week all year, rain or shine.",
+    "note": null,
+    "url": "https://www.sebastopolfarmersmarket.org/",
+    "sourceUrl": "https://sonomacounty.gov/natural-resources/agriculture-weights-and-measures/programs-and-services/farmers-markets-and-direct-marketing/certified-farmers-markets",
+    "status": "active",
+    "pattern": {
+      "type": "weekly",
+      "weekday": 0
+    },
+    "startTime": "09:00",
+    "endTime": "13:30",
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null,
+    "lat": 38.40302,
+    "lng": -122.82333
+  },
+  {
+    "id": "sonoma-tuesday-night-market",
+    "kind": "farmers-market",
+    "name": "Sonoma's Tuesday Night Market",
+    "venue": "Sonoma Plaza",
+    "address": null,
+    "city": "Sonoma",
+    "neighborhood": "Sonoma Plaza",
+    "geocodeQuery": "Sonoma Plaza, Sonoma, California",
+    "cost": {
+      "free": true,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Open public market; the page lists no entry fee"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "social",
+      "romantic"
+    ],
+    "minutes": 90,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-13",
+    "confirmPattern": "sonoma tuesday night market",
+    "summary": "Summer evening market on the historic Sonoma Plaza with live music, food stands, beer and wine.",
+    "note": "Seasonal, May to early September. The 2026 season ended September 8; set active once the 2027 dates are posted. No pets.",
+    "url": "https://www.sonomastuesdaynightmarket.com/",
+    "sourceUrl": "https://sonomacounty.gov/natural-resources/agriculture-weights-and-measures/programs-and-services/farmers-markets-and-direct-marketing/certified-farmers-markets",
+    "status": "paused",
+    "pattern": {
+      "type": "weekly",
+      "weekday": 2
+    },
+    "startTime": "17:00",
+    "endTime": "20:00",
+    "monthsOff": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4
+    ],
+    "seasonStart": null,
+    "seasonEnd": null,
+    "lat": 38.29281,
+    "lng": -122.4577
+  },
+  {
+    "id": "windsor-sunday-farmers-market",
+    "kind": "farmers-market",
+    "name": "Windsor Certified Farmers Market",
+    "venue": "Windsor Town Green",
+    "address": "701 McClelland Dr.",
+    "city": "Windsor",
+    "neighborhood": "Town Green",
+    "geocodeQuery": "701 McClelland Drive, Windsor, California",
+    "cost": {
+      "free": true,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Open public market; the page lists no entry fee"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 75,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-13",
+    "confirmPattern": "windsor farmers market",
+    "summary": "Sunday morning farmers market on the Windsor Town Green, April to early December.",
+    "note": "The 2026 season ran April 12 to December 6 (Sundays 9 to 12:30). Set active once the 2027 opening day is posted.",
+    "url": "https://windsorfarmersmarket.com/",
+    "sourceUrl": "https://sonomacounty.gov/natural-resources/agriculture-weights-and-measures/programs-and-services/farmers-markets-and-direct-marketing/certified-farmers-markets",
+    "status": "paused",
+    "pattern": {
+      "type": "weekly",
+      "weekday": 0
+    },
+    "startTime": "09:00",
+    "endTime": "12:30",
+    "monthsOff": [
+      1,
+      2,
+      3
+    ],
+    "seasonStart": null,
+    "seasonEnd": null,
+    "lat": 38.54826,
+    "lng": -122.81526
+  },
+  {
+    "id": "petaluma-first-fridays",
+    "kind": "art-walk",
+    "name": "Petaluma First Fridays (Arts Alive)",
+    "venue": "Downtown Petaluma",
+    "address": null,
+    "city": "Petaluma",
+    "neighborhood": "Downtown",
+    "geocodeQuery": "Downtown Petaluma, Petaluma, California",
+    "cost": {
+      "free": true,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Attendance is free; some venues may suggest reservations"
+    },
+    "rsvpRequired": false,
+    "setting": "either",
+    "vibes": [
+      "social",
+      "romantic"
+    ],
+    "minutes": 120,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-13",
+    "confirmPattern": "petaluma first fridays",
+    "summary": "Monthly downtown art walk: gallery showings, live music and shops open late on the first Friday.",
+    "note": "Host venues have included Alchemia Gallery, Aqus Cafe, Copperfields Books and the Art Hatchery.",
+    "url": "https://petalumadowntown.com/arts-alive-petaluma",
+    "sourceUrl": "https://petalumadowntown.com/first-fridays",
+    "status": "active",
+    "pattern": {
+      "type": "nth-weekday",
+      "nth": 1,
+      "weekday": 5
+    },
+    "startTime": "17:00",
+    "endTime": "20:00",
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null,
+    "lat": 38.23742,
+    "lng": -122.63505
+  },
+  {
+    "id": "petaluma-wetlands-shollenberger-bird-walk",
+    "kind": "guided-walk",
+    "name": "Bird and Nature Walk at Shollenberger Park",
+    "venue": "Shollenberger Park",
+    "address": "South McDowell Blvd at Cader Lane",
+    "city": "Petaluma",
+    "neighborhood": null,
+    "geocodeQuery": "Shollenberger Park, Petaluma, California",
+    "cost": {
+      "free": true,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "No reservation needed; the page lists no fee"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "chill",
+      "active"
+    ],
+    "minutes": 120,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-13",
+    "confirmPattern": "shollenberger bird walk",
+    "summary": "Docent-led bird and nature walk around the Shollenberger wetlands, about a mile, October to June.",
+    "note": "Led by Petaluma Wetlands Alliance docents; meet in the park's parking lot. Cancelled for rain, nearby fires or bad air. Bring binoculars and layers.",
+    "url": "https://petalumawetlands.org/bird-walks/",
+    "sourceUrl": "https://petalumawetlands.org/bird-walks/",
+    "status": "active",
+    "pattern": {
+      "type": "nth-weekday",
+      "nth": 2,
+      "weekday": 6
+    },
+    "startTime": "09:00",
+    "endTime": "11:00",
+    "monthsOff": [
+      7,
+      8,
+      9
+    ],
+    "seasonStart": null,
+    "seasonEnd": null,
+    "lat": 38.22539,
+    "lng": -122.60019
+  },
+  {
+    "id": "petaluma-wetlands-ellis-creek-bird-walk",
+    "kind": "guided-walk",
+    "name": "Bird and Nature Walk at Ellis Creek Trails",
+    "venue": "Ellis Creek Water Recycling Facility trails",
+    "address": "East end of Cypress Drive",
+    "city": "Petaluma",
+    "neighborhood": null,
+    "geocodeQuery": "Cypress Drive, Petaluma, California",
+    "cost": {
+      "free": true,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "No reservation needed; the page lists no fee"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "chill",
+      "active"
+    ],
+    "minutes": 120,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-13",
+    "confirmPattern": "ellis creek bird walk",
+    "summary": "Docent-led bird and nature walk on the Ellis Creek wetland trails, about a mile, October to June.",
+    "note": "Led by Petaluma Wetlands Alliance docents; meet in the parking lot inside the gate. Cancelled for rain, nearby fires or bad air.",
+    "url": "https://petalumawetlands.org/bird-walks/",
+    "sourceUrl": "https://petalumawetlands.org/bird-walks/",
+    "status": "active",
+    "pattern": {
+      "type": "nth-weekday",
+      "nth": 4,
+      "weekday": 6
+    },
+    "startTime": "09:00",
+    "endTime": "11:00",
+    "monthsOff": [
+      7,
+      8,
+      9
+    ],
+    "seasonStart": null,
+    "seasonEnd": null,
+    "lat": 38.22735,
+    "lng": -122.58622
+  },
+  {
+    "id": "petaluma-vintage-market",
+    "kind": "street-fair",
+    "name": "Petaluma Vintage Market",
+    "venue": "Petaluma Fairgrounds",
+    "address": "175 Fairgrounds Drive",
+    "city": "Petaluma",
+    "neighborhood": null,
+    "geocodeQuery": "175 Fairgrounds Drive, Petaluma, California",
+    "cost": {
+      "free": null,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": null
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "chill",
+      "social"
+    ],
+    "minutes": 90,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-13",
+    "confirmPattern": "petaluma vintage",
+    "summary": "Monthly outdoor market of 85 plus vintage and antique dealers: records, mid-century furniture, clothing, posters.",
+    "note": "On-site parking. The fairgrounds page gives no admission price.",
+    "url": "https://www.petalumafairgrounds.com/events",
+    "sourceUrl": "https://www.petalumafairgrounds.com/events",
+    "status": "active",
+    "pattern": {
+      "type": "nth-weekday",
+      "nth": 3,
+      "weekday": 0
+    },
+    "startTime": "09:00",
+    "endTime": "15:00",
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null,
+    "lat": 38.2411,
+    "lng": -122.62247
+  },
+  {
+    "id": "brooks-note-friday-live-music",
+    "kind": "live-music-free",
+    "name": "Friday Live Music at Brooks Note Winery",
+    "venue": "Brooks Note Winery tasting room",
+    "address": "426 Petaluma Blvd N",
+    "city": "Petaluma",
+    "neighborhood": "Downtown",
+    "geocodeQuery": "426 Petaluma Boulevard North, Petaluma, California",
+    "cost": {
+      "free": null,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "The page does not say whether the music carries a charge; wine is by the tasting or glass"
+    },
+    "rsvpRequired": false,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 90,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-13",
+    "confirmPattern": "brooks note live music",
+    "summary": "Downtown Petaluma tasting room stays open late on Fridays for live music.",
+    "note": "Open until 7 PM on Fridays with live music; last tasting 4 PM on Fridays, before the music. The page gives no music start time.",
+    "url": "https://www.brooksnotewinery.com/visit-us/",
+    "sourceUrl": "https://www.brooksnotewinery.com/visit-us/",
+    "status": "active",
+    "pattern": {
+      "type": "weekly",
+      "weekday": 5
+    },
+    "startTime": null,
+    "endTime": "19:00",
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null,
+    "lat": 38.24008,
+    "lng": -122.64292
+  },
+  {
+    "id": "monroe-hall-sunday-dance-santa-rosa",
+    "kind": "dance",
+    "name": "Sunday Dance with DJ Steve Luther (Monroe Hall)",
+    "venue": "Monroe Hall",
+    "address": "1400 West College Avenue",
+    "city": "Santa Rosa",
+    "neighborhood": null,
+    "geocodeQuery": "1400 West College Avenue, Santa Rosa, California",
+    "cost": {
+      "free": false,
+      "minPerPerson": 10,
+      "maxPerPerson": 15,
+      "note": "$10 for DJ nights, $15 with a live band"
+    },
+    "rsvpRequired": false,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "active"
+    ],
+    "minutes": 240,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-13",
+    "confirmPattern": "monroe hall dance",
+    "summary": "Drop-in Sunday dance at Santa Rosa's 1922 dance hall: a lesson first, then a big social dance.",
+    "note": "Lesson at 5 PM, dance 7 to 9:30 PM. Theme nights vary (Country Sundays, Waltzapalooza and more). No partner, experience or registration needed. The hall says days and times can vary; its calendar has specifics.",
+    "url": "https://www.monroe-hall.com/class/dj-steve-luther/",
+    "sourceUrl": "https://www.monroe-hall.com/class/dj-steve-luther/",
+    "status": "active",
+    "pattern": {
+      "type": "weekly",
+      "weekday": 0
+    },
+    "startTime": "17:00",
+    "endTime": "21:30",
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null,
+    "lat": 38.44482,
+    "lng": -122.74385
+  },
+  {
+    "id": "monroe-hall-first-friday-dance-santa-rosa",
+    "kind": "dance",
+    "name": "Friday Dance with DJ Steve Luther (Monroe Hall)",
+    "venue": "Monroe Hall",
+    "address": "1400 West College Avenue",
+    "city": "Santa Rosa",
+    "neighborhood": null,
+    "geocodeQuery": "1400 West College Avenue, Santa Rosa, California",
+    "cost": {
+      "free": false,
+      "minPerPerson": 10,
+      "maxPerPerson": 15,
+      "note": "$10 for DJ nights, $15 with a live band"
+    },
+    "rsvpRequired": false,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "active"
+    ],
+    "minutes": 240,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-13",
+    "confirmPattern": "monroe hall dance",
+    "summary": "Drop-in Friday dance at Monroe Hall: a lesson at 7, then dancing 8 to 11 PM.",
+    "note": "Also on 4th and 5th Fridays. No partner, experience or registration needed. The hall says days and times can vary; its calendar has specifics.",
+    "url": "https://www.monroe-hall.com/class/dj-steve-luther/",
+    "sourceUrl": "https://www.monroe-hall.com/class/dj-steve-luther/",
+    "status": "active",
+    "pattern": {
+      "type": "nth-weekday",
+      "nth": 1,
+      "weekday": 5
+    },
+    "startTime": "19:00",
+    "endTime": "23:00",
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null,
+    "lat": 38.44482,
+    "lng": -122.74385
+  },
+  {
+    "id": "monroe-hall-saturday-swing-night-santa-rosa",
+    "kind": "dance",
+    "name": "Saturday Dance Night with DJ Steve Luther (Monroe Hall)",
+    "venue": "Monroe Hall",
+    "address": "1400 West College Avenue",
+    "city": "Santa Rosa",
+    "neighborhood": null,
+    "geocodeQuery": "1400 West College Avenue, Santa Rosa, California",
+    "cost": {
+      "free": false,
+      "minPerPerson": 10,
+      "maxPerPerson": 15,
+      "note": "$10 for DJ nights, $15 with a live band"
+    },
+    "rsvpRequired": false,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "active",
+      "romantic"
+    ],
+    "minutes": 240,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-13",
+    "confirmPattern": "monroe hall swing",
+    "summary": "Saturday swing, zydeco or theme dance at Monroe Hall, lesson at 7 and dancing 8 to 11 PM.",
+    "note": "The page lists 3rd and 4th Saturdays; the 3rd Saturday of December 2026 has a contra dance at the hall instead, so only the 4th is kept here. The hall says days and times can vary.",
+    "url": "https://www.monroe-hall.com/class/dj-steve-luther/",
+    "sourceUrl": "https://www.monroe-hall.com/class/dj-steve-luther/",
+    "status": "active",
+    "pattern": {
+      "type": "nth-weekday",
+      "nth": 4,
+      "weekday": 6
+    },
+    "startTime": "19:00",
+    "endTime": "23:00",
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null,
+    "lat": 38.44482,
+    "lng": -122.74385
+  },
+  {
+    "id": "salsa-sundays-the-california-santa-rosa",
+    "kind": "dance",
+    "name": "Salsa Sundays at The California",
+    "venue": "The California Theatre",
+    "address": "528 7th Street",
+    "city": "Santa Rosa",
+    "neighborhood": "Downtown",
+    "geocodeQuery": "528 7th Street, Santa Rosa, California",
+    "cost": {
+      "free": false,
+      "minPerPerson": 15,
+      "maxPerPerson": 20,
+      "note": "$15 in advance, $20 at the door"
+    },
+    "rsvpRequired": false,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "active",
+      "romantic"
+    ],
+    "minutes": 240,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-13",
+    "confirmPattern": "salsa sundays",
+    "summary": "Monthly salsa and bachata social downtown: a group lesson from 6, then DJ dancing until 10.",
+    "note": "No partner needed. Full bar. Its page lists only past dates, so it is held until new ones are posted.",
+    "url": "https://www.caltheatre.com/salsa-sundays",
+    "sourceUrl": "https://www.caltheatre.com/salsa-sundays",
+    "status": "paused",
+    "pattern": {
+      "type": "nth-weekday",
+      "nth": 1,
+      "weekday": 0
+    },
+    "startTime": "18:00",
+    "endTime": "22:00",
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null,
+    "lat": 38.44228,
+    "lng": -122.71613
+  }
+]

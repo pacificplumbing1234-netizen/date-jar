@@ -7,4 +7,6 @@ Cover as many of these kinds as the area really has, one entry per place: `theat
 
 For each, from its own site: address, what a visit is (one line in `tips`), public hours or session times (a venue with shows on a calendar has `noFixedHours: true` and no `hours`), admission or ticket prices if posted (two adults is `costForTwo`), whether booking is needed. Leave out children's play places, trampoline parks and anything aimed mainly at children's parties. A place open only on set days (a monthly open house) is the calendar researcher's: record it in your report instead.
 
+Check every theater and music room in the area's venues list against its own site: companies move (in Petaluma, Cinnabar Theater had left its old schoolhouse for a stage at Sonoma State, and a new company plays there now). Report any venue that has moved or been renamed, with what its site says.
+
 Where to find candidates: {{INDEX}}

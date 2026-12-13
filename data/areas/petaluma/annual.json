@@ -1,1 +1,738 @@
-[]
+[
+  {
+    "id": "butter-and-egg-days-petaluma",
+    "kind": "street-fair",
+    "name": "Butter & Egg Days Parade and Festival",
+    "venue": "Downtown Petaluma",
+    "address": null,
+    "city": "Petaluma",
+    "neighborhood": "Downtown",
+    "geocodeQuery": "Downtown Petaluma, Petaluma, California",
+    "cost": {
+      "free": true,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Street parade and festival; the page lists no admission"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "social"
+    ],
+    "minutes": 150,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-13",
+    "confirmPattern": "butter egg days",
+    "summary": "Petaluma's hometown parade and street festival celebrating its farm history, parade at noon.",
+    "note": "Rain or shine. Busy and usually warm; the organizers ask that pets stay home.",
+    "url": "https://petalumadowntown.com/butter-eggs-parade.html",
+    "sourceUrl": "https://petalumadowntown.com/festivals---events-overview",
+    "status": "active",
+    "usualMonths": [
+      4
+    ],
+    "usualTiming": "The third Saturday of April",
+    "nextDates": {
+      "start": "2027-04-17",
+      "end": null
+    },
+    "dailyStart": "10:00",
+    "dailyEnd": "17:00",
+    "daysOfWeek": null,
+    "lat": 38.23742,
+    "lng": -122.63505
+  },
+  {
+    "id": "petaluma-spring-antique-faire",
+    "kind": "street-fair",
+    "name": "Petaluma Spring Antique Faire",
+    "venue": "Downtown Petaluma",
+    "address": null,
+    "city": "Petaluma",
+    "neighborhood": "Downtown",
+    "geocodeQuery": "Downtown Petaluma, Petaluma, California",
+    "cost": {
+      "free": true,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Admission is free; city parking is free that day"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 150,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-13",
+    "confirmPattern": "petaluma antique faire",
+    "summary": "Over 200 antique dealers fill the streets of historic downtown Petaluma for one Sunday.",
+    "note": "Rain or shine. Very crowded; leave pets at home.",
+    "url": "https://petalumadowntown.com/antique-show",
+    "sourceUrl": "https://petalumadowntown.com/festivals---events-overview",
+    "status": "active",
+    "usualMonths": [
+      4
+    ],
+    "usualTiming": "The last Sunday of April",
+    "nextDates": {
+      "start": "2027-04-25",
+      "end": null
+    },
+    "dailyStart": "08:00",
+    "dailyEnd": "16:00",
+    "daysOfWeek": null,
+    "lat": 38.23742,
+    "lng": -122.63505
+  },
+  {
+    "id": "petaluma-fall-antique-faire",
+    "kind": "street-fair",
+    "name": "Petaluma Fall Antique Faire",
+    "venue": "Downtown Petaluma",
+    "address": null,
+    "city": "Petaluma",
+    "neighborhood": "Downtown",
+    "geocodeQuery": "Downtown Petaluma, Petaluma, California",
+    "cost": {
+      "free": null,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": null
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 150,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-13",
+    "confirmPattern": "petaluma antique faire",
+    "summary": "The autumn edition of downtown Petaluma's big street antique fair.",
+    "note": "The organizer's overview gives the date only; hours and details are not posted yet.",
+    "url": "https://petalumadowntown.com/festivals---events-overview",
+    "sourceUrl": "https://petalumadowntown.com/festivals---events-overview",
+    "status": "active",
+    "usualMonths": [
+      9
+    ],
+    "usualTiming": "The last Sunday of September",
+    "nextDates": {
+      "start": "2027-09-26",
+      "end": null
+    },
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 38.23742,
+    "lng": -122.63505
+  },
+  {
+    "id": "petaluma-art-and-garden-festival",
+    "kind": "festival",
+    "name": "Petaluma Art & Garden Festival",
+    "venue": "Downtown Petaluma",
+    "address": null,
+    "city": "Petaluma",
+    "neighborhood": "Downtown",
+    "geocodeQuery": "Downtown Petaluma, Petaluma, California",
+    "cost": {
+      "free": null,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": null
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 150,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-13",
+    "confirmPattern": "art garden festival",
+    "summary": "Downtown Petaluma's summer art and garden street festival, one Sunday in July.",
+    "note": "Rain or shine.",
+    "url": "https://petalumadowntown.com/art-garden.html",
+    "sourceUrl": "https://petalumadowntown.com/festivals---events-overview",
+    "status": "active",
+    "usualMonths": [
+      7
+    ],
+    "usualTiming": "The second Sunday of July",
+    "nextDates": {
+      "start": "2027-07-11",
+      "end": null
+    },
+    "dailyStart": "11:00",
+    "dailyEnd": "17:00",
+    "daysOfWeek": null,
+    "lat": 38.23742,
+    "lng": -122.63505
+  },
+  {
+    "id": "petaluma-lighted-boat-parade",
+    "kind": "holiday-market-lights",
+    "name": "Petaluma Lighted Boat Parade",
+    "venue": "Petaluma Turning Basin",
+    "address": "12 C St",
+    "city": "Petaluma",
+    "neighborhood": "Downtown",
+    "geocodeQuery": "12 C Street, Petaluma, California",
+    "cost": {
+      "free": true,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Free to watch from around the Turning Basin; dock seating is free but needs a reservation"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "romantic",
+      "social"
+    ],
+    "minutes": 90,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-13",
+    "confirmPattern": "lighted boat parade",
+    "summary": "Boats strung with holiday lights parade down the Petaluma River past the downtown Turning Basin.",
+    "note": "Hosted by the Petaluma Yacht Club; the date is set by the tides. The 2026 parade was December 12, 6 to 8 PM. Waits for the 2027 date.",
+    "url": "https://petalumadowntown.com/lighted-boat-parade",
+    "sourceUrl": "https://petalumadowntown.com/holidays-in-petaluma",
+    "status": "active",
+    "usualMonths": [
+      12
+    ],
+    "usualTiming": "A Saturday evening in December, set by the tides",
+    "nextDates": null,
+    "dailyStart": "18:00",
+    "dailyEnd": "20:00",
+    "daysOfWeek": null,
+    "lat": 38.23453,
+    "lng": -122.63717
+  },
+  {
+    "id": "petaluma-city-of-lights-driving-tour",
+    "kind": "holiday-market-lights",
+    "name": "Petaluma City of Lights Driving Tour",
+    "venue": "Petaluma Visitors Center (map pickup)",
+    "address": "210 Lakeville St",
+    "city": "Petaluma",
+    "neighborhood": "Downtown",
+    "geocodeQuery": "210 Lakeville Street, Petaluma, California",
+    "cost": {
+      "free": true,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Self-guided drive past decorated homes; the map is a free download"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "romantic",
+      "cozy"
+    ],
+    "minutes": 60,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-13",
+    "confirmPattern": "city of lights",
+    "summary": "Self-guided evening drive past Petaluma's most spectacularly lit homes and businesses, with a printed map.",
+    "note": "The 2026 map is on the page; printed copies at the Petaluma Visitors Center.",
+    "url": "https://petalumadowntown.com/city-of-lights",
+    "sourceUrl": "https://petalumadowntown.com/holidays-in-petaluma",
+    "status": "active",
+    "usualMonths": [
+      12
+    ],
+    "usualTiming": "All of December",
+    "nextDates": {
+      "start": "2026-12-01",
+      "end": "2026-12-31"
+    },
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 38.23781,
+    "lng": -122.63578
+  },
+  {
+    "id": "petaluma-tree-lighting-theatre-square",
+    "kind": "holiday-market-lights",
+    "name": "Light Up the Square Tree Lighting (Petaluma)",
+    "venue": "Theatre Square Plaza",
+    "address": null,
+    "city": "Petaluma",
+    "neighborhood": "Theatre District",
+    "geocodeQuery": "140 2nd Street, Petaluma, California",
+    "cost": {
+      "free": true,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "The page says free"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "social",
+      "cozy"
+    ],
+    "minutes": 90,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-13",
+    "confirmPattern": "tree lighting petaluma",
+    "summary": "Theatre Square's giant tree is lit with live music and a laser show to open Petaluma's holidays.",
+    "note": "The 2026 lighting was Saturday December 5, 6 to 8 PM, tree at 7. Waits for the 2027 date.",
+    "url": "https://petalumadowntown.com/tree-lighting-celebration",
+    "sourceUrl": "https://petalumadowntown.com/holidays-in-petaluma",
+    "status": "active",
+    "usualMonths": [
+      12
+    ],
+    "usualTiming": "Early December",
+    "nextDates": null,
+    "dailyStart": "18:00",
+    "dailyEnd": "20:00",
+    "daysOfWeek": null,
+    "lat": 38.23327,
+    "lng": -122.63744
+  },
+  {
+    "id": "santa-rosa-winter-lights-tree-lighting",
+    "kind": "holiday-market-lights",
+    "name": "Winter Lights Tree Lighting Celebration (Santa Rosa)",
+    "venue": "Old Courthouse Square",
+    "address": null,
+    "city": "Santa Rosa",
+    "neighborhood": "Downtown",
+    "geocodeQuery": "Old Courthouse Square, Santa Rosa, California",
+    "cost": {
+      "free": true,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "The page calls it a free community celebration"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "social",
+      "cozy"
+    ],
+    "minutes": 90,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-13",
+    "confirmPattern": "winter lights tree lighting",
+    "summary": "Santa Rosa lights its Courthouse Square tree with live entertainment and holiday food, the day after Thanksgiving.",
+    "note": "Presented by the Santa Rosa Metro Chamber for over 40 years. The 2026 lighting was Friday November 27. Waits for the 2027 date.",
+    "url": "https://www.santarosametrochamber.com/events/signature-chamber-events/winter-lights/",
+    "sourceUrl": "https://www.visitsantarosa.com/events/signature-events/",
+    "status": "active",
+    "usualMonths": [
+      11
+    ],
+    "usualTiming": "The Friday after Thanksgiving",
+    "nextDates": null,
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 38.44008,
+    "lng": -122.71375
+  },
+  {
+    "id": "petaluma-fair",
+    "kind": "festival",
+    "name": "Petaluma Fair",
+    "venue": "Petaluma Fairgrounds",
+    "address": "175 Fairgrounds Drive",
+    "city": "Petaluma",
+    "neighborhood": null,
+    "geocodeQuery": "175 Fairgrounds Drive, Petaluma, California",
+    "cost": {
+      "free": false,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "One ticket covers entry, all concerts, all carnival rides and exhibits; food and games are extra. Prices not posted yet."
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "social",
+      "adventurous"
+    ],
+    "minutes": 180,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-13",
+    "confirmPattern": "petaluma fair",
+    "summary": "Petaluma's four-day summer fair: concerts, carnival rides, livestock barns, exhibits and fair food on one ticket.",
+    "note": "Presented by the City of Petaluma. Daily hours are not posted yet.",
+    "url": "https://www.petalumafairgrounds.com/petaluma-fair",
+    "sourceUrl": "https://www.petalumafairgrounds.com/",
+    "status": "active",
+    "usualMonths": [
+      6
+    ],
+    "usualTiming": "Four days in mid to late June",
+    "nextDates": {
+      "start": "2027-06-17",
+      "end": "2027-06-20"
+    },
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 38.2411,
+    "lng": -122.62247
+  },
+  {
+    "id": "sonoma-county-fair",
+    "kind": "festival",
+    "name": "Sonoma County Fair",
+    "venue": "Sonoma County Fairgrounds",
+    "address": "1350 Bennett Valley Road",
+    "city": "Santa Rosa",
+    "neighborhood": null,
+    "geocodeQuery": "1350 Bennett Valley Road, Santa Rosa, California",
+    "cost": {
+      "free": false,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Ticketed; the fairgrounds charges for parking at public events"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "social",
+      "adventurous"
+    ],
+    "minutes": 180,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-13",
+    "confirmPattern": "sonoma county fair",
+    "summary": "Ten days of rides, live music, rodeo, the flower show and the World Championship Grape Stomp in Santa Rosa.",
+    "note": "2027 ticket prices and daily hours are not posted yet.",
+    "url": "https://sonomacountyfair.com/pages/sonoma-county-fair",
+    "sourceUrl": "https://www.visitsantarosa.com/events/signature-events/",
+    "status": "active",
+    "usualMonths": [
+      7
+    ],
+    "usualTiming": "Mid to late July",
+    "nextDates": {
+      "start": "2027-07-16",
+      "end": "2027-07-25"
+    },
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 38.43315,
+    "lng": -122.69809
+  },
+  {
+    "id": "sonoma-county-harvest-fair-tasting",
+    "kind": "festival",
+    "name": "Sonoma County Harvest Fair Awards Night",
+    "venue": "Grace Pavilion, Sonoma County Fairgrounds",
+    "address": "1450 Bennett Valley Road",
+    "city": "Santa Rosa",
+    "neighborhood": null,
+    "geocodeQuery": "1450 Bennett Valley Road, Santa Rosa, California",
+    "cost": {
+      "free": false,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Ticketed; tickets go on sale in July 2027"
+    },
+    "rsvpRequired": false,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "romantic"
+    ],
+    "minutes": 180,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-13",
+    "confirmPattern": "sonoma county harvest fair",
+    "summary": "One-night tasting of medal-winning Sonoma County wines and local bites, with the sweepstakes winners unveiled.",
+    "note": "The organizer says it is held every year on the second Saturday in October; it asks guests to dress up. Waits for the 2027 date.",
+    "url": "https://harvestfair.org/tasting-pavilion/",
+    "sourceUrl": "https://www.visitsantarosa.com/events/signature-events/",
+    "status": "active",
+    "usualMonths": [
+      10
+    ],
+    "usualTiming": "The second Saturday in October",
+    "nextDates": null,
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 38.43315,
+    "lng": -122.69809
+  },
+  {
+    "id": "sonoma-county-hot-air-balloon-classic",
+    "kind": "festival",
+    "name": "Sonoma County Hot Air Balloon Classic",
+    "venue": "Sonoma County Fairgrounds",
+    "address": "1350 Bennett Valley Road",
+    "city": "Santa Rosa",
+    "neighborhood": null,
+    "geocodeQuery": "Sonoma County Fairgrounds, Santa Rosa, California",
+    "cost": {
+      "free": false,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Admission sold online; in 2026 tethered rides were $15, bought at the event, and parking was included"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "romantic",
+      "adventurous"
+    ],
+    "minutes": 180,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-13",
+    "confirmPattern": "hot air balloon classic",
+    "summary": "Dawn balloon festival: a glow show at 5 AM, then about 20 balloons launch around 6:30.",
+    "note": "Gates open 4 AM both days; tethered rides until about 10:30 AM, wind permitting. The 2026 edition was July 18 and 19. Waits for the 2027 dates.",
+    "url": "https://www.schabc.org/event-information/",
+    "sourceUrl": "https://www.visitsantarosa.com/events/signature-events/",
+    "status": "active",
+    "usualMonths": [
+      7
+    ],
+    "usualTiming": "A weekend in mid-July",
+    "nextDates": null,
+    "dailyStart": "04:00",
+    "dailyEnd": "10:30",
+    "daysOfWeek": null,
+    "lat": 38.42963,
+    "lng": -122.70221
+  },
+  {
+    "id": "sonoma-international-film-festival",
+    "kind": "festival",
+    "name": "Sonoma International Film Festival",
+    "venue": "Sebastiani Theatre and other venues around Sonoma",
+    "address": null,
+    "city": "Sonoma",
+    "neighborhood": "Sonoma Plaza",
+    "geocodeQuery": "Sebastiani Theatre, Sonoma, California",
+    "cost": {
+      "free": false,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Festival passes are on sale; single tickets later"
+    },
+    "rsvpRequired": false,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "romantic"
+    ],
+    "minutes": 180,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-13",
+    "confirmPattern": "sonoma international film festival",
+    "summary": "Six days of independent film, filmmaker conversations and wine receptions in downtown Sonoma; the 30th edition.",
+    "note": null,
+    "url": "https://sonomafilmfest.org/about/press/press-releases/celebrating-30-years-the-sonoma-international-film-festival-announces-2027-festival-dates-and-opens-film-submissions",
+    "sourceUrl": "https://www.sonomavalley.com/media/press-releases/major-annual-events-in-sonoma-valley-2026/",
+    "status": "active",
+    "usualMonths": [
+      3
+    ],
+    "usualTiming": "Late March",
+    "nextDates": {
+      "start": "2027-03-16",
+      "end": "2027-03-21"
+    },
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 38.29227,
+    "lng": -122.45648
+  },
+  {
+    "id": "monroe-hall-new-years-eve-dance",
+    "kind": "dance",
+    "name": "New Year's Eve Dance at Monroe Hall",
+    "venue": "Monroe Hall",
+    "address": "1400 West College Avenue",
+    "city": "Santa Rosa",
+    "neighborhood": null,
+    "geocodeQuery": "1400 West College Avenue, Santa Rosa, California",
+    "cost": {
+      "free": false,
+      "minPerPerson": 35,
+      "maxPerPerson": 45,
+      "note": "$35 in advance, $45 after December 27"
+    },
+    "rsvpRequired": false,
+    "setting": "inside",
+    "vibes": [
+      "romantic",
+      "social",
+      "active"
+    ],
+    "minutes": 240,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-13",
+    "confirmPattern": "monroe hall new year",
+    "summary": "New Year's Eve swing, nightclub and Latin dancing with DJ Steve Luther and a dessert buffet.",
+    "note": "The page heads the event 5 to 11 PM but says doors open at 7 PM; dancing and dessert buffet from 7:30, with celebrations for New York at 9, Chicago at 10 and New Year's Eve at 11 PM. It says the event sells out quickly.",
+    "url": "https://www.monroe-hall.com/event/dance-into-2027-with-dj-steve-luther/",
+    "sourceUrl": "https://www.monroe-hall.com/event/dance-into-2027-with-dj-steve-luther/",
+    "status": "active",
+    "usualMonths": [
+      12
+    ],
+    "usualTiming": "December 31",
+    "nextDates": {
+      "start": "2026-12-31",
+      "end": null
+    },
+    "dailyStart": "19:00",
+    "dailyEnd": "23:00",
+    "daysOfWeek": null,
+    "lat": 38.44482,
+    "lng": -122.74385
+  },
+  {
+    "id": "barber-lee-xmas-fondue-feast",
+    "kind": "seasonal",
+    "name": "Xmas Fondue Feast After Dark (Barber Lee Spirits)",
+    "venue": "Barber Lee Spirits",
+    "address": "120 Washington Street",
+    "city": "Petaluma",
+    "neighborhood": "Downtown",
+    "geocodeQuery": "120 Washington Street, Petaluma, California",
+    "cost": {
+      "free": false,
+      "minPerPerson": 115,
+      "maxPerPerson": 115,
+      "note": "$230 a table for 2 to 4 people, with a bottle of wine, fondue, charcuterie, cookies and an after-dinner pour"
+    },
+    "rsvpRequired": true,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "romantic"
+    ],
+    "minutes": 120,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-13",
+    "confirmPattern": "fondue feast",
+    "summary": "Holiday fondue dinner, lights down, beside a twinkling Christmas village in a distillery set in a 1910 brick warehouse.",
+    "note": "Only three tables, at 7 PM, on Mondays and Tuesdays in December; book a time slot.",
+    "url": "https://www.barberleespirits.com/events/xmas-fondue-feast-after-dark",
+    "sourceUrl": "https://www.tastepetaluma.com/",
+    "status": "active",
+    "usualMonths": [
+      12
+    ],
+    "usualTiming": "Mondays and Tuesdays in December",
+    "nextDates": {
+      "start": "2026-12-08",
+      "end": "2026-12-29"
+    },
+    "dailyStart": "19:00",
+    "dailyEnd": "21:00",
+    "daysOfWeek": [
+      1,
+      2
+    ],
+    "lat": 38.23547,
+    "lng": -122.64227
+  },
+  {
+    "id": "wine-road-winter-wineland",
+    "kind": "festival",
+    "name": "Winter WINEland (Wine Road)",
+    "venue": "Wine Road wineries across northern Sonoma County",
+    "address": null,
+    "city": "Healdsburg",
+    "neighborhood": null,
+    "geocodeQuery": "Healdsburg, California",
+    "cost": {
+      "free": false,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Ticketed; tasting-ticket holders get a glass and wristband at their starting winery"
+    },
+    "rsvpRequired": true,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "romantic"
+    ],
+    "minutes": 300,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-13",
+    "confirmPattern": "winter wineland",
+    "summary": "A winter weekend of tastings at 64 Wine Road wineries in northern Sonoma County, most around Healdsburg.",
+    "note": "11 AM to 4 PM each day. Pick a starting winery when buying tickets and check in there first. Designated drivers must be 21 or older.",
+    "url": "https://www.wineroad.com/events/winter-wineland/",
+    "sourceUrl": "https://www.visitsantarosa.com/events/signature-events/",
+    "status": "active",
+    "usualMonths": [
+      1
+    ],
+    "usualTiming": "A weekend in mid-January",
+    "nextDates": {
+      "start": "2027-01-16",
+      "end": "2027-01-17"
+    },
+    "dailyStart": "11:00",
+    "dailyEnd": "16:00",
+    "daysOfWeek": null,
+    "lat": 38.61068,
+    "lng": -122.87014
+  },
+  {
+    "id": "wine-road-barrel-weekend",
+    "kind": "festival",
+    "name": "Barrel Weekend (Wine Road)",
+    "venue": "Wine Road wineries across northern Sonoma County",
+    "address": null,
+    "city": "Healdsburg",
+    "neighborhood": null,
+    "geocodeQuery": "Healdsburg, California",
+    "cost": {
+      "free": false,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Ticketed"
+    },
+    "rsvpRequired": true,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "romantic"
+    ],
+    "minutes": 300,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-13",
+    "confirmPattern": "barrel weekend",
+    "summary": "Northern Sonoma wineries pour library wines, current releases and samples straight from the barrel.",
+    "note": "The 2027 hours and winery list are not posted yet; some wineries pour Friday as well as the weekend.",
+    "url": "https://www.wineroad.com/events/",
+    "sourceUrl": "https://www.visitsantarosa.com/events/signature-events/",
+    "status": "active",
+    "usualMonths": [
+      3
+    ],
+    "usualTiming": "A weekend in early March",
+    "nextDates": {
+      "start": "2027-03-05",
+      "end": "2027-03-07"
+    },
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 38.61068,
+    "lng": -122.87014
+  }
+]

@@ -107,6 +107,10 @@ async function geocodeArea(area: Area): Promise<string[]> {
 
   // 2. spots and rules
   const files = [...spotFiles(area.id), areaFile(area.id, AREA_FILES.recurring), areaFile(area.id, AREA_FILES.annual)].filter((f) => fs.existsSync(f));
+  // When OpenStreetMap does not know a house number it answers with the middle of the street, so
+  // places far apart on one long road land on one point (in Petaluma, four Carneros wineries on
+  // Arnold Drive were put in Glen Ellen). Points shared by addresses whose numbers differ widely are listed.
+  const byPoint = new Map<string, { id: string; num: number }[]>();
   for (const file of files) {
     const items = readList<Located>(file);
     for (const it of items) {
@@ -133,6 +137,12 @@ async function geocodeArea(area: Area): Promise<string[]> {
         if (used !== it.geocodeQuery) problems.push(`fallback query for ${it.id}: "${used}" -> ${hit.name}`);
       }
       if (!has(it)) continue;
+      const [, digits, street] = /^\s*(\d+)\s+([A-Za-z]+(?:\s+[A-Za-z]+)?)/.exec(it.address ?? "") ?? [];
+      const num = Number(digits);
+      if (num) {
+        const key = `${it.lat.toFixed(4)},${it.lng.toFixed(4)} on ${street.toLowerCase()}`;
+        byPoint.set(key, [...(byPoint.get(key) ?? []), { id: it.id, num }]);
+      }
       if (!inBox(area, it)) problems.push(`outside the area's box: ${it.id} at ${it.lat}, ${it.lng}`);
       const city = cityPoint(it.city);
       if (city && has(city) && km(city, it) > 14) {
@@ -140,6 +150,12 @@ async function geocodeArea(area: Area): Promise<string[]> {
       }
     }
     writeList(file, items);
+  }
+  for (const [point, at] of byPoint) {
+    const nums = at.map((a) => a.num);
+    if (at.length > 1 && Math.max(...nums) - Math.min(...nums) > 200) {
+      problems.push(`one point for addresses far apart (the middle of a street?): ${at.map((a) => `${a.id} (${a.num})`).join(", ")} at ${point}`);
+    }
   }
 
   // 3. venues, for matching listings to a zone

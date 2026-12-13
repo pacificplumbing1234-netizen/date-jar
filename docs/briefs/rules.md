@@ -29,6 +29,8 @@ Write only the file your assignment names, plus your list of what you left out (
 8. **An opening date** (`opened`) only when the place itself or a newspaper states it. A blog or a realtor's post is not enough.
 9. **Holiday closures and special hours.** When the page lists days it is closed or keeps other hours in the next two months (Christmas, New Year, a winter break, an early close on December 24), write the closures in `hours.closed` and the early closes in `hours.note`. The first independent check found four of five mistakes here.
 10. **Targets are floors, not caps.** If you find more good places than the target, keep them all. Never cut a good place to hit a number.
+11. **A site that answers but shows no text to a plain fetch** (built with Square, Wix or similar: the text is drawn by scripts) is not a reason to leave a place out. Read it in a browser if you have one (decline optional cookies), or put it in your report as worth a person checking by hand. A site that refuses a script (403, 429, a bot check) is a refusal under rule 4 even when a browser would show it: never use a browser to get past it. In Petaluma a Michelin Bib Gourmand restaurant and a bakery the regional magazine picked were nearly lost this way.
+12. **A parked or for-sale domain** (it redirects to an unrelated site or a domain seller) usually means the place has closed. Leave it out as `no-official-site` unless a newspaper in the last year shows it open, and say so in your report.
 11. Our own words in `tips`, `view`, `summary`: plain, specific, useful to two people on a date, and short. No sales language, no exclamation marks.
 
 ## Who owns what (so two researchers never write the same thing)

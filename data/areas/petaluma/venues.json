@@ -16,12 +16,15 @@
     "name": "Cinnabar Theater",
     "aliases": [
       "cinnabar theater",
-      "cinnabar theatre"
+      "cinnabar theatre",
+      "warren theater",
+      "warren theatre",
+      "ives hall"
     ],
-    "zone": "pt-petaluma",
-    "geocodeQuery": "Cinnabar Theater, Petaluma Boulevard North, Petaluma, California",
-    "lat": 38.25908,
-    "lng": -122.66054
+    "zone": "pt-rohnert-park",
+    "geocodeQuery": "1801 East Cotati Avenue, Rohnert Park, California",
+    "lat": 38.33781,
+    "lng": -122.67814
   },
   {
     "id": "petaluma-historical-library-museum",

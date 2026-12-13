@@ -1,0 +1,3837 @@
+[
+  {
+    "id": "adobe-road-winery-petaluma",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "Adobe Road Winery",
+    "city": "Petaluma",
+    "neighborhood": "Downtown riverfront",
+    "address": "1 C St",
+    "geocodeQuery": "1 C Street, Petaluma, California",
+    "cuisine": "Adobe Road wines, Classic, Racing Series and Reserve tastings",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": [
+      80,
+      120
+    ],
+    "setting": "either",
+    "vibes": [
+      "romantic",
+      "social"
+    ],
+    "minutes": 75,
+    "bookingNeeded": false,
+    "tips": "Open until 7 pm daily; walk-ins welcome and the courtyard is pet-friendly.",
+    "url": "https://adoberoadwines.com/visit/",
+    "sourceUrl": "https://www.sonomamag.com/best-sonoma-wineries-tasting-rooms",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "19:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 38.23448,
+    "lng": -122.63697
+  },
+  {
+    "id": "brooks-note-winery-petaluma",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "Brooks Note Winery",
+    "city": "Petaluma",
+    "neighborhood": "Downtown",
+    "address": "426 Petaluma Blvd N",
+    "geocodeQuery": "426 Petaluma Boulevard North, Petaluma, California",
+    "cuisine": "Current releases and a Pinot Noir flight",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": [
+      70,
+      100
+    ],
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "minutes": 75,
+    "bookingNeeded": false,
+    "tips": "Walk-ins welcome, but the last tasting starts at 4:30 pm (4 pm Fridays).",
+    "url": "https://www.brooksnotewinery.com/visit-us/",
+    "sourceUrl": "https://www.sonomamag.com/best-sonoma-wineries-tasting-rooms",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "18:00"
+          ]
+        ]
+      ],
+      "note": "Last tasting starts at 4:30 pm (4 pm on Fridays), and may be earlier on event days."
+    },
+    "lat": 38.24008,
+    "lng": -122.64292
+  },
+  {
+    "id": "barber-lee-spirits-petaluma",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "Barber Lee Spirits (Taste Petaluma)",
+    "city": "Petaluma",
+    "neighborhood": "Downtown",
+    "address": "120 Washington St",
+    "geocodeQuery": "120 Washington Street, Petaluma, California",
+    "cuisine": "House spirits and cocktails, plus Barber Cellars wines by the glass or as a tasting",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "cozy"
+    ],
+    "minutes": 75,
+    "bestTime": "night",
+    "closedDays": [
+      1,
+      2
+    ],
+    "bookingNeeded": false,
+    "tips": "Open until 10 or 11 pm; Barber Cellars wines pour beside the cocktails.",
+    "url": "https://www.barberleespirits.com/visit-the-distillery",
+    "sourceUrl": "https://www.sonomamag.com/taste-petaluma-is-a-new-hub-for-local-wine-food-and-drinks/",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "15:00",
+            "21:00"
+          ]
+        ],
+        [],
+        [],
+        [
+          [
+            "15:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "15:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "15:00",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "15:00",
+            "23:00"
+          ]
+        ]
+      ],
+      "note": "Last call 30 minutes before closing."
+    },
+    "lat": 38.23547,
+    "lng": -122.64227
+  },
+  {
+    "id": "montagne-russe-winery-petaluma",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "Montagne Russe Winery & Record Lounge",
+    "city": "Petaluma",
+    "neighborhood": "Downtown",
+    "address": "155 Petaluma Blvd N",
+    "geocodeQuery": "155 Petaluma Boulevard North, Petaluma, California",
+    "cuisine": "Montagne Russe wines, two five-pour tastings",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": [
+      70,
+      70
+    ],
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "cozy"
+    ],
+    "minutes": 75,
+    "closedDays": [
+      2
+    ],
+    "bookingNeeded": false,
+    "tips": "Over 4,000 records for sale; takeout from nearby restaurants is welcome.",
+    "url": "https://www.russewines.com/visit/",
+    "sourceUrl": "https://www.sonomamag.com/montagne-russe-boosts-petalumas-downtown-wine-scene/",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "12:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "18:00"
+          ]
+        ],
+        [],
+        [
+          [
+            "12:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "20:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 38.235,
+    "lng": -122.64086
+  },
+  {
+    "id": "portworks-wine-lounge-petaluma",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "Portworks Wine Lounge",
+    "city": "Petaluma",
+    "neighborhood": "Foundry Wharf",
+    "address": "613 2nd Street",
+    "geocodeQuery": "613 2nd Street, Petaluma, California",
+    "cuisine": "Port and Heringer Estates wines, four-wine flights",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": [
+      40,
+      40
+    ],
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "minutes": 75,
+    "closedDays": [
+      2,
+      3
+    ],
+    "bookingNeeded": false,
+    "tips": "Add a cheese box of local cheeses and chocolates to the flight.",
+    "url": "https://www.portworks.com/visits",
+    "sourceUrl": "https://www.sonomamag.com/portworks-wine-lounge-in-petaluma-expands-offerings-under-new-ownership/",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "13:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "13:00",
+            "19:00"
+          ]
+        ],
+        [],
+        [],
+        [
+          [
+            "13:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "13:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "18:00"
+          ]
+        ]
+      ],
+      "note": "The site shows two schedules; its front page has Friday and Saturday 1 to 8 pm and Sunday noon to 6 pm. Last tasting starts an hour before closing."
+    },
+    "lat": 38.23118,
+    "lng": -122.63114
+  },
+  {
+    "id": "lagunitas-taproom-petaluma",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "Lagunitas Brewing Company TapRoom",
+    "city": "Petaluma",
+    "neighborhood": "North McDowell",
+    "address": "1280 N. McDowell Blvd.",
+    "geocodeQuery": "1280 North McDowell Boulevard, Petaluma, California",
+    "cuisine": "Lagunitas beers, with burgers and shareables Friday to Sunday",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 75,
+    "bookingNeeded": false,
+    "tips": "The kitchen cooks Friday to Sunday; food trucks Monday to Thursday. Dogs welcome.",
+    "url": "https://www.lagunitas.com/en-us/taproom/",
+    "sourceUrl": "https://www.sonomamag.com/best-sonoma-county-breweries/",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "12:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "20:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 38.27264,
+    "lng": -122.6619
+  },
+  {
+    "id": "henhouse-palace-of-barrels-petaluma",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "HenHouse Brewing Palace of Barrels",
+    "city": "Petaluma",
+    "neighborhood": "North McDowell",
+    "address": "1333 N. McDowell Boulevard",
+    "geocodeQuery": "1333 North McDowell Boulevard, Petaluma, California",
+    "cuisine": "HenHouse beers on tap, food trucks",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 75,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Open until 9 pm every night; check the food truck calendar first.",
+    "url": "https://henhousebrewing.com/location/petaluma/",
+    "sourceUrl": "https://www.sonomamag.com/best-sonoma-county-breweries/",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "14:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "14:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "14:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "14:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-25",
+          "to": "2026-12-25"
+        }
+      ]
+    },
+    "lat": 38.27335,
+    "lng": -122.66547
+  },
+  {
+    "id": "keller-estate-petaluma",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "Keller Estate",
+    "city": "Petaluma",
+    "neighborhood": "Petaluma Gap",
+    "address": "5875 Lakeville Hwy",
+    "geocodeQuery": "5875 Lakeville Highway, Sonoma County, California",
+    "cuisine": "Estate cool-climate wines, a six-wine tasting with empanadas",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": [
+      100,
+      150
+    ],
+    "setting": "outside",
+    "vibes": [
+      "romantic",
+      "chill"
+    ],
+    "minutes": 75,
+    "closedDays": [
+      1,
+      2
+    ],
+    "bookingNeeded": false,
+    "tips": "Reservations strongly recommended; the Vista seating offers panoramic estate views.",
+    "url": "https://www.kellerestate.com/pages/tasting-room",
+    "sourceUrl": "https://www.sonomamag.com/best-sonoma-wineries-tasting-rooms",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ],
+        [],
+        [],
+        [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 38.1944,
+    "lng": -122.5441
+  },
+  {
+    "id": "mcevoy-ranch-petaluma",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "McEvoy Ranch",
+    "city": "Petaluma",
+    "neighborhood": "Petaluma Gap",
+    "address": "5935 Red Hill Rd",
+    "geocodeQuery": "5935 Red Hill Road, Sonoma County, California",
+    "cuisine": "Estate wine flights and organic olive oil tastings",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": [
+      60,
+      96
+    ],
+    "setting": "outside",
+    "vibes": [
+      "romantic",
+      "chill"
+    ],
+    "minutes": 75,
+    "bookingNeeded": false,
+    "tips": "Taste wine or olive oil on the patio; leashed dogs are welcome there.",
+    "url": "https://www.mcevoyranch.com/pages/tastings",
+    "sourceUrl": "https://www.sonomamag.com/best-sonoma-wineries-tasting-rooms",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 38.1877,
+    "lng": -122.66446
+  },
+  {
+    "id": "old-caz-backyard-petaluma",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "Old Caz Backyard",
+    "city": "Petaluma",
+    "neighborhood": "Downtown",
+    "address": "20 Grey St.",
+    "geocodeQuery": "20 Grey Street, Petaluma, California",
+    "cuisine": "Old Caz beer with wood-fired pizza and weekend food trucks",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": null,
+    "setting": "outside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 75,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Wood-fired pizza until 8 pm; the bar stays open to 10 on Fridays and Saturdays.",
+    "url": "https://www.oldcaz.com/backyard",
+    "sourceUrl": "https://www.sonomamag.com/best-sonoma-county-breweries/",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "15:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "15:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "15:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "15:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "15:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-24",
+          "to": "2026-12-25"
+        }
+      ]
+    },
+    "lat": 38.23691,
+    "lng": -122.63903
+  },
+  {
+    "id": "cline-cellars-sonoma",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "Cline Cellars",
+    "city": "Sonoma",
+    "neighborhood": "Carneros",
+    "address": "24737 Arnold Drive",
+    "geocodeQuery": "24737 Arnold Drive, Sonoma County, California",
+    "cuisine": "Cline wines, bar and seated reserve tastings",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": [
+      50,
+      70
+    ],
+    "setting": "outside",
+    "vibes": [
+      "chill",
+      "romantic"
+    ],
+    "minutes": 75,
+    "bookingNeeded": false,
+    "tips": "Bring your own picnic for the pond; walk-ins welcome at the tasting bar.",
+    "url": "https://clinecellars.com/visit-us",
+    "sourceUrl": "https://www.sonomamag.com/best-sonoma-wineries-tasting-rooms",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-25",
+          "to": "2026-12-25"
+        }
+      ],
+      "note": "Closes 3:30 pm on December 24 and 4 pm on December 31 and January 1. The site lists differing holiday schedules; these are the shortest.",
+      "source": "https://clinecellars.com/holiday-hours"
+    },
+    "lat": 38.21537,
+    "lng": -122.45506
+  },
+  {
+    "id": "jacuzzi-family-vineyards-sonoma",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "Jacuzzi Family Vineyards",
+    "city": "Sonoma",
+    "neighborhood": "Carneros",
+    "address": "24724 Arnold Drive",
+    "geocodeQuery": "24724 Arnold Drive, Sonoma County, California",
+    "cuisine": "Jacuzzi wines, A Taste of Italy tasting",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": [
+      70,
+      70
+    ],
+    "setting": "either",
+    "vibes": [
+      "chill",
+      "social"
+    ],
+    "minutes": 75,
+    "bookingNeeded": false,
+    "tips": "Walk-ins welcome for A Taste of Italy; last tastings start an hour before close.",
+    "url": "https://www.jacuzziwines.com/visit-us",
+    "sourceUrl": "https://www.sonomamag.com/best-sonoma-wineries-tasting-rooms",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-25",
+          "to": "2026-12-25"
+        }
+      ],
+      "note": "Closes 3:30 pm on December 24 and 4 pm on December 31 and January 1. The site lists differing holiday schedules; these are the shortest. Tastings end an hour before closing.",
+      "source": "https://www.jacuzziwines.com/holiday-hours"
+    },
+    "lat": 38.21548,
+    "lng": -122.45505
+  },
+  {
+    "id": "gloria-ferrer-sonoma",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "Gloria Ferrer",
+    "city": "Sonoma",
+    "neighborhood": "Carneros",
+    "address": "23555 Arnold Drive",
+    "geocodeQuery": "Gloria Ferrer, Sonoma",
+    "cuisine": "Sparkling and still wines from its Carneros estate vineyards",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": [
+      124,
+      124
+    ],
+    "setting": "either",
+    "vibes": [
+      "romantic",
+      "chill"
+    ],
+    "minutes": 75,
+    "closedDays": [
+      2
+    ],
+    "bookingNeeded": true,
+    "tips": "Book the tasting ahead; walk-ins are welcome for a glass with the Carneros views.",
+    "url": "https://www.gloriaferrer.com/plan-your-visit/",
+    "sourceUrl": "https://www.sonomacounty.com/wine/wineries/gloria-ferrer-caves-vineyards/",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ]
+      ],
+      "note": "Tastings run 10 am to 3:30 pm."
+    },
+    "lat": 38.22391,
+    "lng": -122.47131
+  },
+  {
+    "id": "buena-vista-winery-sonoma",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "Buena Vista Winery",
+    "city": "Sonoma",
+    "address": "18000 Old Winery Road",
+    "geocodeQuery": "18000 Old Winery Road, Sonoma, California",
+    "cuisine": "Buena Vista wines, with sparkling flights in the Bubble Lounge",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "romantic",
+      "social"
+    ],
+    "minutes": 75,
+    "bookingNeeded": false,
+    "tips": "Try the Bubble Lounge sparkling flight or a seated current-release tasting.",
+    "url": "https://buenavistawinery.com/buena-vista-winery-sonoma",
+    "sourceUrl": "https://www.sonomamag.com/best-sonoma-wineries-tasting-rooms",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:30",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:30",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:30",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:30",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:30",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 38.29958,
+    "lng": -122.42206
+  },
+  {
+    "id": "anaba-wines-sonoma",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "Anaba Wines",
+    "city": "Sonoma",
+    "neighborhood": "Carneros",
+    "address": "62 Bonneau Road",
+    "geocodeQuery": "62 Bonneau Road, Sonoma, California",
+    "cuisine": "Anaba wines, Signature and Pinnacle of Pinot tastings",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": [
+      90,
+      130
+    ],
+    "setting": "either",
+    "vibes": [
+      "chill",
+      "social"
+    ],
+    "minutes": 75,
+    "bookingNeeded": false,
+    "tips": "Dogs welcome; tastings come with nibbles, and some days bring live music.",
+    "url": "https://www.anabawines.com/visit-us/menu-tastings/",
+    "sourceUrl": "https://www.sonomamag.com/best-sonoma-wineries-tasting-rooms",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "10:30",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:30",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:30",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:30",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:30",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:30",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:30",
+            "17:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 38.23593,
+    "lng": -122.46263
+  },
+  {
+    "id": "gundlach-bundschu-sonoma",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "Gundlach Bundschu Winery",
+    "city": "Sonoma",
+    "address": "2000 Denmark Street",
+    "geocodeQuery": "2000 Denmark Street, Sonoma, California",
+    "cuisine": "Rhinefarm estate wines, courtyard, barrel room and cave tastings",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": [
+      60,
+      130
+    ],
+    "setting": "either",
+    "vibes": [
+      "romantic",
+      "social"
+    ],
+    "minutes": 75,
+    "bookingNeeded": false,
+    "tips": "Walk-ins get the bar tasting (up to four); reserve for the cave tasting.",
+    "url": "https://www.gunbun.com/visit/",
+    "sourceUrl": "https://www.sonomamag.com/best-sonoma-wineries-tasting-rooms",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "17:30"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-24",
+          "to": "2026-12-25"
+        },
+        {
+          "from": "2027-01-01",
+          "to": "2027-01-01"
+        }
+      ],
+      "note": "The site's visitor FAQ gives 11 am to 4:30 pm daily instead; these are the visit page hours."
+    },
+    "lat": 38.28088,
+    "lng": -122.41721
+  },
+  {
+    "id": "viansa-sonoma",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "Viansa Winery",
+    "city": "Sonoma",
+    "neighborhood": "Carneros",
+    "address": "25200 Arnold Drive",
+    "geocodeQuery": "Viansa Winery",
+    "cuisine": "Viansa wines, bar and terrace tastings",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": [
+      50,
+      120
+    ],
+    "setting": "either",
+    "vibes": [
+      "romantic",
+      "chill"
+    ],
+    "minutes": 75,
+    "bookingNeeded": true,
+    "tips": "Tastings need a reservation; the Alta Terrazza lawn is first come, first served.",
+    "url": "https://viansa.com/visit",
+    "sourceUrl": "https://viansa.com/visit",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-25",
+          "to": "2026-12-25"
+        }
+      ],
+      "note": "Closes at 1 pm on December 16 and 3 pm on December 24 and 31."
+    },
+    "lat": 38.20841,
+    "lng": -122.4518
+  },
+  {
+    "id": "sebastiani-sonoma",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "Sebastiani Vineyards & Winery",
+    "city": "Sonoma",
+    "neighborhood": "Near the Plaza",
+    "address": "389 4th Street East",
+    "geocodeQuery": "389 4th Street East, Sonoma, California",
+    "cuisine": "Sonoma Valley wines, The Family Table tasting",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": [
+      50,
+      50
+    ],
+    "setting": "either",
+    "vibes": [
+      "chill",
+      "social"
+    ],
+    "minutes": 75,
+    "bookingNeeded": false,
+    "tips": "Walk-ins welcome; a free three-wine pour runs at the bar 11 am to 2 pm.",
+    "url": "https://www.sebastiani.com/visit-us/",
+    "sourceUrl": "https://www.sonomamag.com/best-sonoma-wineries-tasting-rooms",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "10:30",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:30",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:30",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:30",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:30",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:30",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:30",
+            "17:00"
+          ]
+        ]
+      ],
+      "note": "The site shows two schedules (10 am and 10:30 am openings); last reservation 3:30 pm."
+    },
+    "lat": 38.29336,
+    "lng": -122.44926
+  },
+  {
+    "id": "bartholomew-estate-sonoma",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "Bartholomew Estate Winery",
+    "city": "Sonoma",
+    "address": "1000 Vineyard Lane",
+    "geocodeQuery": "1000 Vineyard Lane, Sonoma, California",
+    "cuisine": "Estate tasting flights, wine to go for a picnic in the park",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": [
+      90,
+      110
+    ],
+    "setting": "either",
+    "vibes": [
+      "romantic",
+      "active"
+    ],
+    "minutes": 75,
+    "bookingNeeded": false,
+    "tips": "Free park trails start here; take wine to go to the picnic areas.",
+    "url": "https://www.bartholomewestate.com/visit/",
+    "sourceUrl": "https://www.sonomamag.com/best-sonoma-wineries-tasting-rooms",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "16:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "16:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "16:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "16:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "16:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "16:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "16:30"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-24",
+          "to": "2026-12-25"
+        },
+        {
+          "from": "2026-12-31",
+          "to": "2027-01-01"
+        }
+      ],
+      "note": "Reservations recommended; walk-ins when seats are free. Park last entry 4:30 pm."
+    },
+    "lat": 38.30177,
+    "lng": -122.4248
+  },
+  {
+    "id": "sonoma-springs-brewing-sonoma",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "Sonoma Springs Brewing Company",
+    "city": "Sonoma",
+    "address": "19449 Riverside Drive, Suite 101",
+    "geocodeQuery": "19449 Riverside Drive, Sonoma, California",
+    "cuisine": "House-brewed beers, food trucks Thursday to Sunday",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 75,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Open until 9 pm every night; food trucks usually Thursday to Sunday.",
+    "url": "https://www.sonomaspringsbrewing.com/",
+    "sourceUrl": "https://www.sonomamag.com/best-sonoma-county-breweries/",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "13:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "15:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "15:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "15:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "15:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "13:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "13:00",
+            "21:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 38.29522,
+    "lng": -122.47713
+  },
+  {
+    "id": "rams-gate-winery-sonoma",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "Ram's Gate Winery",
+    "city": "Sonoma",
+    "neighborhood": "Carneros",
+    "address": "28700 Arnold Drive",
+    "geocodeQuery": "Ram's Gate",
+    "cuisine": "Five-wine seated tasting; Equinox food and wine pairing",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": [
+      120,
+      120
+    ],
+    "setting": "either",
+    "vibes": [
+      "romantic",
+      "chill"
+    ],
+    "minutes": 75,
+    "closedDays": [
+      2,
+      3
+    ],
+    "bookingNeeded": false,
+    "tips": "Book the seated tasting on Tock; leashed dogs are welcome on the patio.",
+    "url": "https://www.ramsgatewinery.com/visit/",
+    "sourceUrl": "https://www.sonomamag.com/best-sonoma-wineries-tasting-rooms",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ],
+        [],
+        [],
+        [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-24",
+          "to": "2026-12-25"
+        },
+        {
+          "from": "2027-01-01",
+          "to": "2027-01-01"
+        }
+      ],
+      "note": "Also open Tuesday and Wednesday, December 22, 23, 29 and 30."
+    },
+    "lat": 38.17412,
+    "lng": -122.45044
+  },
+  {
+    "id": "bedrock-wine-co-sonoma",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "Bedrock Wine Co.",
+    "city": "Sonoma",
+    "neighborhood": "Near the Plaza",
+    "address": "414 First Street East",
+    "geocodeQuery": "414 First Street East, Sonoma, California",
+    "cuisine": "Heritage-vineyard wines; sparkling flight Friday to Sunday",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": [
+      90,
+      130
+    ],
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "romantic"
+    ],
+    "minutes": 75,
+    "bookingNeeded": true,
+    "tips": "Appointments required; tastings are held in the General Joseph Hooker House.",
+    "url": "https://www.bedrockwineco.com/tastings/",
+    "sourceUrl": "https://www.sonomamag.com/best-sonoma-wineries-tasting-rooms",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "lat": 38.30698,
+    "lng": -122.46884
+  },
+  {
+    "id": "kivelstadt-cellars-sonoma",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "Kivelstadt Cellars Tasting Lounge",
+    "city": "Sonoma",
+    "neighborhood": "Carneros",
+    "address": "22900 Broadway",
+    "geocodeQuery": "22900 Broadway, Sonoma, California",
+    "cuisine": "Kivelstadt wines, with lunch from its Bloom Carneros restaurant",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": [
+      60,
+      80
+    ],
+    "setting": "outside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 75,
+    "closedDays": [
+      2,
+      3
+    ],
+    "bookingNeeded": false,
+    "tips": "Eat at Bloom Carneros on the patio or garden; dogs and kids welcome.",
+    "url": "https://kivelstadtcellars.com/experiences",
+    "sourceUrl": "https://www.sonomamag.com/best-sonoma-wineries-tasting-rooms",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "16:00"
+          ]
+        ],
+        [],
+        [],
+        [
+          [
+            "11:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "16:00"
+          ]
+        ]
+      ],
+      "note": "Last tasting one hour before closing."
+    },
+    "lat": 38.24515,
+    "lng": -122.44915
+  },
+  {
+    "id": "donum-estate-sonoma",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "The Donum Estate",
+    "city": "Sonoma",
+    "neighborhood": "Carneros",
+    "address": "24500 Ramal Road",
+    "geocodeQuery": "24500 Ramal Road, Sonoma County, California",
+    "cuisine": "Donum estate wine tastings among an outdoor sculpture collection",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": [
+      160,
+      200
+    ],
+    "setting": "outside",
+    "vibes": [
+      "romantic",
+      "adventurous"
+    ],
+    "minutes": 75,
+    "bookingNeeded": true,
+    "tips": "Reservation only; an art-only sculpture tour is offered as well.",
+    "url": "https://www.thedonumestate.com/visiting",
+    "sourceUrl": "https://www.sonomamag.com/best-sonoma-wineries-tasting-rooms",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-24",
+          "to": "2026-12-25"
+        },
+        {
+          "from": "2026-12-31",
+          "to": "2027-01-01"
+        }
+      ],
+      "note": "By appointment only."
+    },
+    "lat": 38.23169,
+    "lng": -122.40178
+  },
+  {
+    "id": "benziger-family-winery-glen-ellen",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "Benziger Family Winery",
+    "city": "Glen Ellen",
+    "neighborhood": "Sonoma Mountain",
+    "address": "1883 London Ranch Road",
+    "geocodeQuery": "1883 London Ranch Road, Glen Ellen, California",
+    "cuisine": "Benziger estate wines, bar and seated tastings",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": [
+      50,
+      70
+    ],
+    "setting": "either",
+    "vibes": [
+      "chill",
+      "adventurous"
+    ],
+    "minutes": 75,
+    "bookingNeeded": false,
+    "tips": "Walk-ins welcome at the main bar; book the biodynamic tractor tram tour.",
+    "url": "https://benziger.com/tours-and-tastings/",
+    "sourceUrl": "https://www.sonomamag.com/best-sonoma-wineries-tasting-rooms",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-25",
+          "to": "2026-12-25"
+        },
+        {
+          "from": "2027-01-01",
+          "to": "2027-01-01"
+        }
+      ],
+      "note": "Last main-bar tasting at 4:30 pm. Closes at 2 pm on December 24 and 31.",
+      "source": "https://benziger.com/visiting-faq/"
+    },
+    "lat": 38.35931,
+    "lng": -122.5383
+  },
+  {
+    "id": "br-cohn-winery-glen-ellen",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "B.R. Cohn Winery",
+    "city": "Glen Ellen",
+    "address": "15000 Sonoma Hwy.",
+    "geocodeQuery": "15000 Sonoma Highway, Glen Ellen, California",
+    "cuisine": "Estate wine flights, Vin et Chocolat pairing, olive oil",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": [
+      80,
+      120
+    ],
+    "setting": "either",
+    "vibes": [
+      "chill",
+      "romantic"
+    ],
+    "minutes": 75,
+    "bookingNeeded": false,
+    "tips": "Walk-ins always welcome for a glass or bottle in the picnic seating.",
+    "url": "https://brcohn.com/visit",
+    "sourceUrl": "https://brcohn.com/visit",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ]
+      ],
+      "note": "Last tasting 3:30 pm. Reservations recommended for flights."
+    },
+    "lat": 38.34936,
+    "lng": -122.50173
+  },
+  {
+    "id": "imagery-estate-winery-glen-ellen",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "Imagery Estate Winery",
+    "city": "Glen Ellen",
+    "address": "14335 Highway 12",
+    "geocodeQuery": "14335 Highway 12, Glen Ellen, California",
+    "cuisine": "Imagery wines, bar and seated tastings, Vintage & Vinyl pairing",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": [
+      50,
+      70
+    ],
+    "setting": "either",
+    "vibes": [
+      "chill",
+      "social"
+    ],
+    "minutes": 75,
+    "bookingNeeded": false,
+    "tips": "Walk-ins and leashed dogs welcome; browse the art gallery inside the tasting room.",
+    "url": "https://imagerywinery.com/visiting-faqs/",
+    "sourceUrl": "https://imagerywinery.com/experiences/",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-25",
+          "to": "2026-12-25"
+        },
+        {
+          "from": "2027-01-01",
+          "to": "2027-01-01"
+        }
+      ],
+      "note": "Closes at 2 pm on December 24 and 31. Bring a picnic for the lawn (wine purchase required for tables)."
+    },
+    "lat": 38.35353,
+    "lng": -122.50107
+  },
+  {
+    "id": "kunde-family-winery-kenwood",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "Kunde Family Winery",
+    "city": "Kenwood",
+    "address": "9825 Sonoma Hwy",
+    "geocodeQuery": "9825 Sonoma Highway, Kenwood, California",
+    "cuisine": "Kunde estate wines, bar, Kinneybrook and winter cave tastings",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": [
+      50,
+      90
+    ],
+    "setting": "either",
+    "vibes": [
+      "chill",
+      "adventurous"
+    ],
+    "minutes": 75,
+    "bookingNeeded": false,
+    "tips": "Walk in for the bar tasting; winter cave tastings run Thursday to Sunday by reservation.",
+    "url": "https://kunde.com/visit",
+    "sourceUrl": "https://www.sonomamag.com/best-sonoma-wineries-tasting-rooms",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "10:30",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:30",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:30",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:30",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:30",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:30",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:30",
+            "17:00"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-25",
+          "to": "2026-12-25"
+        }
+      ],
+      "note": "Closes at 1 pm on December 16 and 3 pm on December 24 and 31. The mountaintop tour is closed until spring."
+    },
+    "lat": 38.41039,
+    "lng": -122.53971
+  },
+  {
+    "id": "chateau-st-jean-kenwood",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "Chateau St. Jean",
+    "city": "Kenwood",
+    "address": "8555 Sonoma Highway",
+    "geocodeQuery": "8555 Sonoma Highway, Kenwood, California",
+    "cuisine": "Chateau St. Jean wines, bar and Belle Terre tastings",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": [
+      60,
+      100
+    ],
+    "setting": "either",
+    "vibes": [
+      "romantic",
+      "chill"
+    ],
+    "minutes": 75,
+    "bookingNeeded": false,
+    "tips": "Walk-ins accepted; the Estate Picnic is beneath the redwoods near the Chateau gardens.",
+    "url": "https://www.chateaustjean.com/visit-us",
+    "sourceUrl": "https://www.sonomamag.com/best-sonoma-wineries-tasting-rooms",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 38.42322,
+    "lng": -122.55499
+  },
+  {
+    "id": "vjb-cellars-kenwood",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "VJB Cellars",
+    "city": "Kenwood",
+    "address": "60 Shaw Ave",
+    "geocodeQuery": "60 Shaw Avenue, Kenwood, California",
+    "cuisine": "Italian-inspired wines, with a deli and two kitchens on the piazza",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": [
+      60,
+      80
+    ],
+    "setting": "either",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 75,
+    "bookingNeeded": false,
+    "tips": "Stay for lunch from the deli or the La Cucina and Red Rooster kitchens.",
+    "url": "https://www.vjbcellars.com/tasting-our-wines/",
+    "sourceUrl": "https://www.sonomamag.com/best-sonoma-wineries-tasting-rooms",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ]
+      ],
+      "source": "https://www.vjbcellars.com/our-kitchens/"
+    },
+    "lat": 38.41746,
+    "lng": -122.54981
+  },
+  {
+    "id": "landmark-vineyards-kenwood",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "Landmark Vineyards Kenwood Estate",
+    "city": "Kenwood",
+    "address": "101 Adobe Canyon Road",
+    "geocodeQuery": "101 Adobe Canyon Road, Kenwood, California",
+    "cuisine": "Landmark wines, tastings with bocce among the vineyards",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 75,
+    "closedDays": [
+      2,
+      3
+    ],
+    "bookingNeeded": false,
+    "tips": "Play bocce ball while you taste; book on the estate's reservation page.",
+    "url": "https://www.landmarkwine.com/visit/kenwood-estate",
+    "sourceUrl": "https://www.sonomamag.com/best-sonoma-wineries-tasting-rooms",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [],
+        [],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 38.42568,
+    "lng": -122.5557
+  },
+  {
+    "id": "st-francis-winery-santa-rosa",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "St. Francis Winery & Vineyards",
+    "city": "Santa Rosa",
+    "neighborhood": "Sonoma Valley, at Highway 12",
+    "address": "100 Pythian Road",
+    "geocodeQuery": "100 Pythian Road, Santa Rosa, California",
+    "cuisine": "Five-wine guided tasting on the terrace; wine and food pairings",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": [
+      90,
+      90
+    ],
+    "setting": "either",
+    "vibes": [
+      "romantic",
+      "chill"
+    ],
+    "minutes": 75,
+    "bookingNeeded": true,
+    "tips": "Book ahead; the guided tasting is hosted on the tasting room terrace.",
+    "url": "https://www.stfranciswinery.com/wine-tasting-experience/",
+    "sourceUrl": "https://www.sonomamag.com/best-sonoma-wineries-tasting-rooms",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-24",
+          "to": "2026-12-25"
+        },
+        {
+          "from": "2027-01-01",
+          "to": "2027-01-01"
+        }
+      ],
+      "source": "https://www.stfranciswinery.com/contact/"
+    },
+    "lat": 38.43693,
+    "lng": -122.57656
+  },
+  {
+    "id": "russian-river-brewing-santa-rosa",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "Russian River Brewing Company Santa Rosa Brewpub",
+    "city": "Santa Rosa",
+    "neighborhood": "Downtown",
+    "address": "725 4th Street",
+    "geocodeQuery": "725 4th Street, Santa Rosa, California",
+    "cuisine": "Russian River beers, pub menu",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 75,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Open until 10 pm daily; the kitchen closes at 9.",
+    "url": "https://www.russianriverbrewing.com/santa-rosa-location/",
+    "sourceUrl": "https://www.sonomamag.com/best-sonoma-county-breweries/",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-25",
+          "to": "2026-12-25"
+        }
+      ]
+    },
+    "lat": 38.4418,
+    "lng": -122.71166
+  },
+  {
+    "id": "moonlight-brewing-santa-rosa",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "Moonlight Brewing Company",
+    "city": "Santa Rosa",
+    "address": "3350 Coffey Lane Ste. D",
+    "geocodeQuery": "3350 Coffey Lane, Santa Rosa, California",
+    "cuisine": "Moonlight beers on tap",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "chill",
+      "social"
+    ],
+    "minutes": 75,
+    "bestTime": "night",
+    "closedDays": [
+      1
+    ],
+    "bookingNeeded": false,
+    "tips": "Open until 10 pm Fridays and Saturdays; dogs are welcome.",
+    "url": "https://www.moonlightbrewing.com/",
+    "sourceUrl": "https://www.sonomamag.com/best-sonoma-county-breweries/",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "12:00",
+            "19:00"
+          ]
+        ],
+        [],
+        [
+          [
+            "16:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "13:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "22:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 38.47171,
+    "lng": -122.74434
+  },
+  {
+    "id": "matanzas-creek-winery-santa-rosa",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "Matanzas Creek Winery",
+    "city": "Santa Rosa",
+    "neighborhood": "Bennett Valley",
+    "address": "6097 Bennett Valley Rd",
+    "geocodeQuery": "6097 Bennett Valley Road, Santa Rosa, California",
+    "cuisine": "Estate and Cellar Selection tastings",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": [
+      70,
+      110
+    ],
+    "setting": "either",
+    "vibes": [
+      "romantic",
+      "chill"
+    ],
+    "minutes": 75,
+    "bookingNeeded": true,
+    "tips": "A stroll through the lavender gardens is included; dogs welcome outdoors.",
+    "url": "https://www.matanzascreek.com/visit.html",
+    "sourceUrl": "https://www.sonomamag.com/best-sonoma-wineries-tasting-rooms",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "10:00",
+            "16:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "16:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "16:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "16:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "16:30"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "16:30"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "16:30"
+          ]
+        ]
+      ],
+      "note": "The site says both 'by reservation only' and that reservations are strongly encouraged. Lavender blooms mid-May through July."
+    },
+    "lat": 38.4317,
+    "lng": -122.70685
+  },
+  {
+    "id": "paradise-ridge-winery-santa-rosa",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "Paradise Ridge Winery",
+    "city": "Santa Rosa",
+    "address": "4555 Thomas Lake Harris Drive",
+    "geocodeQuery": "4555 Thomas Lake Harris Drive, Santa Rosa, California",
+    "cuisine": "Russian River Valley estate wines and Rockpile wines",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": [
+      70,
+      90
+    ],
+    "setting": "either",
+    "vibes": [
+      "romantic",
+      "adventurous"
+    ],
+    "minutes": 75,
+    "bookingNeeded": false,
+    "tips": "Walk-ins welcome; explore the sculpture grove and the panoramic views.",
+    "url": "https://www.prwinery.com/wine-tasting/",
+    "sourceUrl": "https://www.sonomamag.com/best-sonoma-wineries-tasting-rooms",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ]
+      ],
+      "note": "Tastings run 11 am to 3:30 pm. A free three-wine splash Monday to Thursday, 11 am to 2 pm."
+    },
+    "lat": 38.49267,
+    "lng": -122.71312
+  },
+  {
+    "id": "shady-oak-barrel-house-santa-rosa",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "Shady Oak Barrel House",
+    "city": "Santa Rosa",
+    "neighborhood": "Downtown",
+    "address": "420 First Street",
+    "geocodeQuery": "420 1st Street, Santa Rosa, California",
+    "cuisine": "House-brewed beers",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 75,
+    "bestTime": "night",
+    "closedDays": [
+      1
+    ],
+    "bookingNeeded": false,
+    "tips": "A downtown taproom open until 9 most nights, 10 on Saturdays.",
+    "url": "https://www.shadyoakbrewing.com/",
+    "sourceUrl": "https://www.sonomamag.com/best-sonoma-county-breweries/",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "14:00",
+            "20:00"
+          ]
+        ],
+        [],
+        [
+          [
+            "15:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "15:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "15:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "15:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "14:00",
+            "22:00"
+          ]
+        ]
+      ],
+      "note": "The site's footer gives other hours (Thursday to Sunday only, noon on weekends); these are the main listing."
+    },
+    "lat": 38.43709,
+    "lng": -122.71533
+  },
+  {
+    "id": "iron-horse-vineyards-sebastopol",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "Iron Horse Vineyards",
+    "city": "Sebastopol",
+    "address": "9786 Ross Station Road",
+    "geocodeQuery": "9786 Ross Station Road, Sonoma County, California",
+    "cuisine": "Estate sparkling wines, tasted outdoors",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": [
+      80,
+      80
+    ],
+    "setting": "outside",
+    "vibes": [
+      "romantic",
+      "adventurous"
+    ],
+    "minutes": 75,
+    "bookingNeeded": true,
+    "tips": "Reserve ahead (two weeks for weekends); the outdoor tasting room looks across Sonoma County.",
+    "url": "https://ironhorsevineyards.com/visit-iron-horse/",
+    "sourceUrl": "https://www.sonomamag.com/best-sonoma-wineries-tasting-rooms",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "10:00",
+            "16:30"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "16:30"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "16:30"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "16:30"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "16:30"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "16:30"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "16:30"
+          ]
+        ]
+      ],
+      "note": "Appointments on the hour, 10 am to 4 pm. Closed on major holidays (dates not listed). No pets."
+    },
+    "lat": 38.45612,
+    "lng": -122.89869
+  },
+  {
+    "id": "horse-and-plow-sebastopol",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "Horse & Plow",
+    "city": "Sebastopol",
+    "address": "1272 Hwy 116 N",
+    "geocodeQuery": "1272 Highway 116 North, Sebastopol, California",
+    "cuisine": "Horse & Plow wines, seated tastings in the Tasting Barn",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "chill",
+      "cozy"
+    ],
+    "minutes": 75,
+    "closedDays": [
+      2,
+      3
+    ],
+    "bookingNeeded": false,
+    "tips": "Bring a picnic ($25 for up to six); leashed dogs are welcome.",
+    "url": "https://horseandplow.com/tasting-barn/",
+    "sourceUrl": "https://horseandplow.com/",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "12:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "17:00"
+          ]
+        ],
+        [],
+        [],
+        [
+          [
+            "12:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "17:00"
+          ]
+        ]
+      ],
+      "note": "Reservations recommended; walk-ins only as space allows."
+    },
+    "lat": 38.39106,
+    "lng": -122.81672
+  },
+  {
+    "id": "crooked-goat-brewing-sebastopol",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "Crooked Goat Brewing (Sebastopol)",
+    "city": "Sebastopol",
+    "neighborhood": "The Barlow",
+    "address": "120 Morris Street #120",
+    "geocodeQuery": "120 Morris Street, Sebastopol, California",
+    "cuisine": "Crooked Goat beers; food from neighboring Barlow restaurants",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 75,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Order food from Acre, Barrio, Chippy or Salt and Sea next door; dogs welcome.",
+    "url": "https://www.crookedgoatbrewing.com/",
+    "sourceUrl": "https://www.sonomamag.com/best-sonoma-county-breweries/",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "23:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 38.40391,
+    "lng": -122.81967
+  },
+  {
+    "id": "crooked-goat-brewing-petaluma",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "Crooked Goat Brewing (Petaluma)",
+    "city": "Petaluma",
+    "neighborhood": "Downtown",
+    "address": "110 Howard Street",
+    "geocodeQuery": "110 Howard Street, Petaluma, California",
+    "cuisine": "Crooked Goat beers; food from Acme Burger and Stefano's next door",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 75,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Open until 10 pm Thursday to Saturday; bring burgers or pizza from next door.",
+    "url": "https://www.crookedgoatbrewing.com/",
+    "sourceUrl": "https://www.pressdemocrat.com/article/business/crooked-goat-brewing-expands-into-petaluma-with-the-popularity-of-its-varie/",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "22:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 38.2337,
+    "lng": -122.64501
+  },
+  {
+    "id": "purple-pachyderm-sebastopol",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "Purple Pachyderm Tasting Room (Pachyderm Station)",
+    "city": "Sebastopol",
+    "address": "5425 Gravenstein Hwy N",
+    "geocodeQuery": "5425 Gravenstein Highway North, Sebastopol, California",
+    "cuisine": "Purple Pachyderm and Claypool Cellars wines",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 75,
+    "closedDays": [
+      2
+    ],
+    "bookingNeeded": false,
+    "tips": "Open until 5:30 pm, a little later than most wineries; closed Tuesdays.",
+    "url": "http://purplepachyderm.com/",
+    "sourceUrl": "https://www.sonomamag.com/best-sonoma-wineries-tasting-rooms",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:30",
+            "17:30"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "17:30"
+          ]
+        ],
+        [],
+        [
+          [
+            "11:30",
+            "17:30"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "17:30"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "17:30"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "17:30"
+          ]
+        ]
+      ],
+      "note": "Closed on major holidays (dates not listed)."
+    },
+    "lat": 38.40656,
+    "lng": -122.8379
+  },
+  {
+    "id": "freeman-winery-sebastopol",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "Freeman Vineyard & Winery",
+    "city": "Sebastopol",
+    "address": "1300 Montgomery Road",
+    "geocodeQuery": "1300 Montgomery Road, Sebastopol, California",
+    "cuisine": "Small-lot Freeman wines in the estate cave or the redwood grove",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": [
+      60,
+      100
+    ],
+    "setting": "either",
+    "vibes": [
+      "romantic",
+      "cozy"
+    ],
+    "minutes": 75,
+    "bookingNeeded": true,
+    "tips": "Book the estate cave tasting; it costs less Monday to Thursday.",
+    "url": "https://www.freemanwinery.com/visit/tasting-experiences",
+    "sourceUrl": "https://www.sonomamag.com/best-sonoma-wineries-tasting-rooms",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ]
+      ],
+      "note": "By appointment. These hours appear only in the site's Japanese-language section."
+    },
+    "lat": 38.40967,
+    "lng": -122.88184
+  },
+  {
+    "id": "inman-family-wines-santa-rosa",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "Inman Family Wines",
+    "city": "Santa Rosa",
+    "address": "3900 Piner Road",
+    "geocodeQuery": "3900 Piner Road, Santa Rosa, California",
+    "cuisine": "Inman estate wines, tasted on the patio or inside",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": [
+      60,
+      60
+    ],
+    "setting": "either",
+    "vibes": [
+      "chill",
+      "romantic"
+    ],
+    "minutes": 75,
+    "closedDays": [
+      2,
+      3
+    ],
+    "bookingNeeded": false,
+    "tips": "Book online or by phone; leashed dogs welcome, breadsticks come with the tasting.",
+    "url": "https://www.inmanfamilywines.com/visit-us/",
+    "sourceUrl": "https://www.sonomamag.com/best-sonoma-wineries-tasting-rooms",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "16:00"
+          ]
+        ],
+        [],
+        [],
+        [
+          [
+            "11:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "16:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 38.4671,
+    "lng": -122.74963
+  },
+  {
+    "id": "patz-and-hall-sonoma",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "Patz & Hall (The Sonoma House)",
+    "city": "Sonoma",
+    "address": "596 1st Street East",
+    "geocodeQuery": "596 1st Street East, Sonoma, California",
+    "cuisine": "Single-vineyard Chardonnay and Pinot Noir flights; bubbles and caviar",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": [
+      40,
+      80
+    ],
+    "setting": "either",
+    "vibes": [
+      "romantic",
+      "chill"
+    ],
+    "minutes": 75,
+    "closedDays": [
+      2,
+      3
+    ],
+    "bookingNeeded": false,
+    "tips": "Reservations encouraged; the self-guided Bungalow Flight is the easy, inexpensive pick.",
+    "url": "https://www.patzhall.com/visit/",
+    "sourceUrl": "https://www.sonomamag.com/best-sonoma-wineries-tasting-rooms",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ],
+        [],
+        [],
+        [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-24",
+          "to": "2026-12-25"
+        },
+        {
+          "from": "2027-01-01",
+          "to": "2027-01-01"
+        }
+      ],
+      "note": "Last appointment starts at 3 pm."
+    },
+    "lat": 38.29015,
+    "lng": -122.45674
+  },
+  {
+    "id": "corner-103-sonoma",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "Corner 103",
+    "city": "Sonoma",
+    "neighborhood": "Sonoma Plaza",
+    "address": "103 W. Napa Street",
+    "geocodeQuery": "103 West Napa Street, Sonoma, California",
+    "cuisine": "Sonoma-sourced Corner 103 wines with cheese or food pairings",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": [
+      70,
+      130
+    ],
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "romantic"
+    ],
+    "minutes": 75,
+    "bookingNeeded": false,
+    "tips": "Try the cheese or food pairing; groups of four at most, no dogs.",
+    "url": "https://www.corner103.com/visit/",
+    "sourceUrl": "https://www.sonomamag.com/best-sonoma-wineries-tasting-rooms",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-23",
+          "to": "2027-01-01"
+        }
+      ],
+      "note": "Last tasting at 3 pm."
+    },
+    "lat": 38.29192,
+    "lng": -122.45921
+  },
+  {
+    "id": "pangloss-cellars-sonoma",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "Pangloss Cellars",
+    "city": "Sonoma",
+    "neighborhood": "Sonoma Plaza",
+    "address": "35 East Napa Street",
+    "geocodeQuery": "35 East Napa Street, Sonoma, California",
+    "cuisine": "Pangloss and Repris wine flights with small-plate add-ons",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": [
+      80,
+      140
+    ],
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "social"
+    ],
+    "minutes": 75,
+    "bookingNeeded": false,
+    "tips": "Book a seating; walk-ins welcome when there's room. Add small plates.",
+    "url": "https://panglosscellars.com/visit",
+    "sourceUrl": "https://www.sonomamag.com/best-sonoma-wineries-tasting-rooms",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "10:00",
+            "17:30"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:30"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:30"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:30"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:30"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:30"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:30"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-24",
+          "to": "2026-12-25"
+        },
+        {
+          "from": "2026-12-31",
+          "to": "2027-01-01"
+        }
+      ],
+      "note": "The site gives seating times rather than hours: 10 am, 12:30, 2:15 and 4 pm, 90 minutes each."
+    },
+    "lat": 38.2917,
+    "lng": -122.45694
+  },
+  {
+    "id": "darling-wines-sonoma",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "Darling Wines",
+    "city": "Sonoma",
+    "neighborhood": "Sonoma Plaza",
+    "address": "27 East Napa Street",
+    "geocodeQuery": "27 East Napa Street, Sonoma, California",
+    "cuisine": "Darling wines, small-producer tastings",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "social"
+    ],
+    "minutes": 75,
+    "closedDays": [
+      1,
+      2,
+      3
+    ],
+    "bookingNeeded": false,
+    "tips": "Open by appointment Thursday to Sunday; walk-ins taken whenever possible.",
+    "url": "https://www.darlingwines.com/visit",
+    "sourceUrl": "https://www.sonomamag.com/best-sonoma-wineries-tasting-rooms",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ],
+        [],
+        [],
+        [],
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 38.29129,
+    "lng": -122.45734
+  },
+  {
+    "id": "mayo-family-winery-glen-ellen",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "Mayo Family Winery Tasting Room",
+    "city": "Glen Ellen",
+    "address": "13101 Arnold Drive",
+    "geocodeQuery": "13101 Arnold Drive, Glen Ellen, California",
+    "cuisine": "Mayo Family wines by the tasting, glass or bottle",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "chill",
+      "social"
+    ],
+    "minutes": 75,
+    "bookingNeeded": false,
+    "tips": "Open until 6:30 pm daily; bring a picnic to the pet-friendly courtyard.",
+    "url": "https://mayofamilywinery.com/tasting-room/",
+    "sourceUrl": "https://www.sonomamag.com/best-sonoma-wineries-tasting-rooms",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "10:30",
+            "18:30"
+          ]
+        ],
+        [
+          [
+            "10:30",
+            "18:30"
+          ]
+        ],
+        [
+          [
+            "10:30",
+            "18:30"
+          ]
+        ],
+        [
+          [
+            "10:30",
+            "18:30"
+          ]
+        ],
+        [
+          [
+            "10:30",
+            "18:30"
+          ]
+        ],
+        [
+          [
+            "10:30",
+            "18:30"
+          ]
+        ],
+        [
+          [
+            "10:30",
+            "18:30"
+          ]
+        ]
+      ]
+    },
+    "lat": 38.37047,
+    "lng": -122.5167
+  },
+  {
+    "id": "mayo-family-reserve-room-kenwood",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "Mayo Family Winery Reserve Room",
+    "city": "Kenwood",
+    "address": "9200 Sonoma Hwy",
+    "geocodeQuery": "9200 Sonoma Highway, Kenwood, California",
+    "cuisine": "Seven small-bite seasonal courses, each paired with a wine",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": [
+      180,
+      180
+    ],
+    "setting": "inside",
+    "vibes": [
+      "romantic",
+      "cozy"
+    ],
+    "minutes": 90,
+    "closedDays": [
+      2,
+      3
+    ],
+    "bookingNeeded": true,
+    "tips": "Reservations required; seven paired courses, open until 6:30 pm.",
+    "url": "https://mayofamilywinery.com/reserve-room/",
+    "sourceUrl": "https://www.sonomamag.com/best-sonoma-wineries-tasting-rooms",
+    "lastVerified": "2026-12-13",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "10:30",
+            "18:30"
+          ]
+        ],
+        [
+          [
+            "10:30",
+            "18:30"
+          ]
+        ],
+        [],
+        [],
+        [
+          [
+            "10:30",
+            "18:30"
+          ]
+        ],
+        [
+          [
+            "10:30",
+            "18:30"
+          ]
+        ],
+        [
+          [
+            "10:30",
+            "18:30"
+          ]
+        ]
+      ]
+    },
+    "lat": 38.41668,
+    "lng": -122.54867
+  }
+]

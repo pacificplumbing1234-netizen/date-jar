@@ -1,1 +1,203 @@
-[]
+[
+  {
+    "id": "schulzmuseum",
+    "name": "Charles M. Schulz Museum & Research Center",
+    "url": "https://schulzmuseum.org/events/?ical=1",
+    "homepage": "https://schulzmuseum.org/visit/",
+    "use": "events",
+    "originality": 3,
+    "enabled": true,
+    "format": "ics",
+    "dates": "event",
+    "place": {
+      "venue": "Charles M. Schulz Museum & Research Center",
+      "city": "Santa Rosa",
+      "zone": "pt-railroad-square"
+    },
+    "notes": "Found by events:discover on 2026-12-13: offered by the page. 29 upcoming when found."
+  },
+  {
+    "id": "lutherburbankcenter",
+    "name": "Luther Burbank Center for the Arts",
+    "url": "https://lutherburbankcenter.org/events/?ical=1",
+    "homepage": "https://lutherburbankcenter.org/",
+    "use": "events",
+    "originality": 3,
+    "enabled": true,
+    "format": "ics",
+    "dates": "event",
+    "place": {
+      "venue": "Luther Burbank Center for the Arts",
+      "city": "Santa Rosa",
+      "zone": "pt-railroad-square"
+    },
+    "notes": "Found by events:discover on 2026-12-13: offered by the page. 24 upcoming when found."
+  },
+  {
+    "id": "adoberoadwines",
+    "name": "Adobe Road Winery",
+    "url": "https://adoberoadwines.com/events/feed/",
+    "homepage": "https://adoberoadwines.com/visit/",
+    "use": "events",
+    "originality": 3,
+    "enabled": true,
+    "format": "rss",
+    "dates": "page",
+    "place": {
+      "venue": "Adobe Road Winery",
+      "city": "Petaluma",
+      "zone": "pt-downtown-petaluma"
+    },
+    "notes": "Found by events:discover on 2026-12-13: a common calendar address (names and links; dates on each item's own page). 18 upcoming when found."
+  },
+  {
+    "id": "pollyklaastheater",
+    "name": "www.pollyklaastheater.org",
+    "url": "https://www.pollyklaastheater.org/calendar/?ical=1",
+    "homepage": "https://www.pollyklaastheater.org",
+    "use": "events",
+    "originality": 3,
+    "enabled": true,
+    "format": "ics",
+    "dates": "event",
+    "place": {
+      "venue": "Polly Klaas Community Theater",
+      "city": "Petaluma"
+    },
+    "notes": "Found by events:discover on 2026-12-13: offered by the page. 15 upcoming when found. The theater's own calendar, mostly classes and shows there."
+  },
+  {
+    "id": "nbcds",
+    "name": "nbcds.org",
+    "url": "https://nbcds.org/event/rss/",
+    "homepage": "https://nbcds.org",
+    "use": "events",
+    "originality": 3,
+    "enabled": true,
+    "format": "rss",
+    "dates": "page",
+    "place": {
+      "city": "Petaluma"
+    },
+    "notes": "Found by events:discover on 2026-12-13: a common calendar address (names and links; dates on each item's own page). 10 upcoming when found."
+  },
+  {
+    "id": "barberleespirits",
+    "name": "Barber Lee Spirits (Taste Petaluma)",
+    "url": "https://www.barberleespirits.com/events?format=rss",
+    "homepage": "https://www.barberleespirits.com/visit-the-distillery",
+    "use": "events",
+    "originality": 3,
+    "enabled": true,
+    "format": "rss",
+    "dates": "page",
+    "place": {
+      "venue": "Barber Lee Spirits (Taste Petaluma)",
+      "city": "Petaluma",
+      "zone": "pt-downtown-petaluma"
+    },
+    "notes": "Found by events:discover on 2026-12-13: a Squarespace calendar (names and links; dates on each item's own page). 7 upcoming when found."
+  },
+  {
+    "id": "gunbun",
+    "name": "Gundlach Bundschu Winery",
+    "url": "https://www.gunbun.com/events/?ical=1",
+    "homepage": "https://www.gunbun.com/visit/",
+    "use": "events",
+    "originality": 3,
+    "enabled": true,
+    "format": "ics",
+    "dates": "event",
+    "place": {
+      "venue": "Gundlach Bundschu Winery",
+      "city": "Sonoma",
+      "zone": "pt-sonoma-plaza"
+    },
+    "notes": "Found by events:discover on 2026-12-13: a common calendar address. 2 upcoming when found."
+  },
+  {
+    "id": "corner103",
+    "name": "Corner 103",
+    "url": "https://www.corner103.com/event/rss/",
+    "homepage": "https://www.corner103.com/visit/",
+    "use": "events",
+    "originality": 3,
+    "enabled": true,
+    "format": "rss",
+    "dates": "page",
+    "place": {
+      "venue": "Corner 103",
+      "city": "Sonoma",
+      "zone": "pt-sonoma-plaza"
+    },
+    "notes": "Found by events:discover on 2026-12-13: a common calendar address (names and links; dates on each item's own page). 2 upcoming when found."
+  },
+  {
+    "id": "petalumamuseum",
+    "name": "Petaluma Historical Library & Museum",
+    "url": "https://www.petalumamuseum.com/events-calendar/?ical=1",
+    "homepage": "https://www.petalumamuseum.com/",
+    "use": "events",
+    "originality": 3,
+    "enabled": true,
+    "format": "ics",
+    "dates": "event",
+    "place": {
+      "venue": "Petaluma Historical Library & Museum",
+      "city": "Petaluma",
+      "zone": "pt-downtown-petaluma"
+    },
+    "notes": "Found by events:discover on 2026-12-13: offered by the page. 1 upcoming when found."
+  },
+  {
+    "id": "gloriaferrer",
+    "name": "Gloria Ferrer",
+    "url": "https://www.gloriaferrer.com/events/?ical=1",
+    "homepage": "https://www.gloriaferrer.com/plan-your-visit/",
+    "use": "events",
+    "originality": 3,
+    "enabled": true,
+    "format": "ics",
+    "dates": "event",
+    "place": {
+      "venue": "Gloria Ferrer",
+      "city": "Sonoma",
+      "zone": "pt-sonoma-plaza"
+    },
+    "notes": "Found by events:discover on 2026-12-13: a common calendar address. 1 upcoming when found."
+  },
+  {
+    "id": "anabawines",
+    "name": "Anaba Wines",
+    "url": "https://www.anabawines.com/events/feed/",
+    "homepage": "https://www.anabawines.com/visit-us/menu-tastings/",
+    "use": "events",
+    "originality": 3,
+    "enabled": true,
+    "format": "rss",
+    "dates": "page",
+    "place": {
+      "venue": "Anaba Wines",
+      "city": "Sonoma",
+      "zone": "pt-sonoma-plaza"
+    },
+    "notes": "Found by events:discover on 2026-12-13: a common calendar address (names and links; dates on each item's own page). 1 upcoming when found."
+  },
+  {
+    "id": "mayofamilywinery",
+    "name": "Mayo Family Winery Tasting Room",
+    "url": "https://mayofamilywinery.com/all-events/?ical=1",
+    "homepage": "https://mayofamilywinery.com/tasting-room/",
+    "use": "events",
+    "originality": 3,
+    "enabled": true,
+    "format": "ics",
+    "dates": "event",
+    "place": {
+      "venue": "Mayo Family Winery Tasting Room",
+      "city": "Glen Ellen",
+      "zone": "pt-glen-ellen"
+    },
+    "notes": "Found by events:discover on 2026-12-13: offered by the page. 1 upcoming when found."
+  }
+]
