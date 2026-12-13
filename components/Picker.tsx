@@ -8,7 +8,7 @@ import { isPlan, MAX_PHOTOS, type Ritual, type SavedIdea } from "@/lib/jar/doc";
 import { ritualText, useJar, type JarState } from "@/lib/jar/useJar";
 import { usePhotos } from "@/lib/photos/usePhotos";
 import { adoptArea, APP_MARK, chooseArea, chosenArea, inBox, said } from "@/lib/area";
-import { APP_NAME } from "@/lib/site";
+import { APP_NAME, APP_TAGLINE } from "@/lib/site";
 import { CUISINE_FAMILIES, type Catalog, type CuisineFamily } from "@/lib/schema";
 import { currentPosition } from "@/lib/geocode-home";
 import { AGENDA_REACHES, agendaPool, USUAL_REACH, type AgendaPick, type AgendaReach } from "@/lib/picker/agenda";
@@ -982,7 +982,7 @@ export function Picker({ catalog, linking }: { catalog: Catalog; linking: boolea
               What are we doing <em>{whenWords}</em>?
             </h1>
             {/* What the jar does, said until the first date is in. After that it is known, and the question stands alone. */}
-            {dates.length === 0 && <p>One real, local idea that fits the weather, the drive and the budget.</p>}
+            {dates.length === 0 && <p>{APP_TAGLINE}</p>}
           </section>
           )}
 

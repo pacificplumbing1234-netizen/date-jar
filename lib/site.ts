@@ -2,7 +2,8 @@
 export const REPO_URL = "https://github.com/pacificplumbing1234-netizen/date-jar";
 
 export const APP_NAME = "Date Jar";
-export const APP_TAGLINE = "One good idea for tonight, picked for the two of you.";
+/** The slogan under the home question, and the app's description (Blake picked it, 2026-12-13). */
+export const APP_TAGLINE = "Your next date, already picked.";
 
 /**
  * The one User-Agent every automated request carries (feeds, robots.txt, the

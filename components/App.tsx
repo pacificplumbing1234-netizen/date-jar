@@ -2,7 +2,7 @@
 
 import { useSyncExternalStore } from "react";
 import type { Catalog } from "@/lib/schema";
-import { APP_NAME } from "@/lib/site";
+import { APP_NAME, APP_TAGLINE } from "@/lib/site";
 import { JarMark } from "./JarMark";
 import { Picker } from "./Picker";
 import { TabBar } from "./TabBar";
@@ -37,7 +37,7 @@ export function App({ catalog, linking }: { catalog: Catalog; linking: boolean }
           <h1>
             What are we doing <em>tonight</em>?
           </h1>
-          <p>One real, local idea that fits the weather, the drive and the budget.</p>
+          <p>{APP_TAGLINE}</p>
         </section>
         <div className="actions">
           <button type="button" className="btn btn-primary" disabled>
