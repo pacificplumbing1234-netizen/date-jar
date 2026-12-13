@@ -7,6 +7,8 @@ import { adoptArea, areaHref, inBox, shareUrl } from "./area";
 import { loadCatalog } from "./catalog";
 import { clearsBar, DEFAULT_FOOD_BAR, dueForCheck, foodBar, isFoodPlace, judge, openedDaysAgo, sameName, type Reading } from "./quality";
 import { OPEN_BAR, readiness } from "./readiness";
+import { defaultFilters, runPicker } from "./picker/pick";
+import { defaultSettings } from "./storage";
 
 const bar = DEFAULT_FOOD_BAR;
 const open = (rating: number | null, reviews: number | null): Reading => ({ rating, reviews, status: "OPERATIONAL" });
@@ -119,4 +121,19 @@ test("every area loads, one is at the front door, and each keeps to its own box"
   }
   assert.deepEqual(areaIds(), areas.map((a) => a.id));
   assert.ok(OPEN_BAR.places >= 40);
+});
+
+test("half an hour's drive is the default reach for every kind of idea, in every area", () => {
+  for (const area of listAreas().filter((a) => a.status === "open")) {
+    const c = loadCatalog(area.id);
+    const settings = defaultSettings("2026-12-13");
+    assert.equal(settings.distance, "easy");
+    const env = { now: new Date("2026-12-12T20:00:00Z"), start: area.start, forecast: null, history: [], nevers: [], settings, rng: () => 0.5, pace: area.drive };
+    // A full area has three ideas within half an hour, so nothing loosens and nothing is further.
+    for (const when of ["tonight", "tomorrow", "weekend"] as const) {
+      const pick = runPicker(c, { ...defaultFilters(settings), when }, env);
+      assert.deepEqual(pick.notes.filter((n) => /within about/.test(n)), [], `${area.id} ${when}: ${pick.notes.join(" ")}`);
+      for (const x of pick.candidates) assert.ok(x.driveMin === null || x.driveMin <= 32, `${area.id} ${when}: ${x.title} is ${x.driveMin} min away`);
+    }
+  }
 });

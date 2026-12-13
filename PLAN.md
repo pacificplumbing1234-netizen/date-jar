@@ -344,11 +344,13 @@ then x 0.5 if same group as either of the last two dates (variety)
 
 ### Relaxation (when fewer than 3 candidates)
 
-In this order, and tell us what changed ("Nothing within 15 min, showing up to 30"):
-1. Widen distance one band.
-2. Widen the time window (Tonight to This weekend) only if "When" wasn't a specific date.
-3. Setting Either, if weather allows.
-4. Budget up 25%.
+In this order, and tell us what changed ("Nothing within 30 min, showing up to 60"):
+1. Setting Either, if weather allows.
+2. Budget up 25%.
+3. Widen distance one band.
+4. Widen the time window (Tonight to This weekend) only if "When" wasn't a specific date.
+
+(Reordered 2026-12-13: half an hour's drive is the default reach for every kind of idea, so the drive grows only after the small changes. The first order put distance first.)
 
 Never relax the hard filters above.
 

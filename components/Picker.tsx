@@ -1,13 +1,13 @@
 "use client";
 
-import { Check, ChevronLeft, Heart, Hourglass, ImagePlus, Info, Send, Settings as SettingsIcon, TriangleAlert } from "lucide-react";
+import { Check, ChevronLeft, Heart, MapPin, Hourglass, ImagePlus, Info, Send, Settings as SettingsIcon, TriangleAlert } from "lucide-react";
 import { type CSSProperties, type PointerEvent, useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { toast } from "sonner";
 import { isEvening, listReasons, planStops, planTitle } from "@/lib/format";
 import { isPlan, MAX_PHOTOS, type Ritual, type SavedIdea } from "@/lib/jar/doc";
 import { ritualText, useJar, type JarState } from "@/lib/jar/useJar";
 import { usePhotos } from "@/lib/photos/usePhotos";
-import { adoptArea, APP_MARK, chooseArea, chosenArea, inBox } from "@/lib/area";
+import { adoptArea, APP_MARK, chooseArea, chosenArea, inBox, said } from "@/lib/area";
 import { APP_NAME } from "@/lib/site";
 import { CUISINE_FAMILIES, type Catalog, type CuisineFamily } from "@/lib/schema";
 import { currentPosition } from "@/lib/geocode-home";
@@ -1079,12 +1079,15 @@ export function Picker({ catalog, linking }: { catalog: Catalog; linking: boolea
                   {ending.next.type === "event" ? `${dayLabel(ending.next.date, today)}, ${ending.next.timely.lastChanceLabel!.charAt(0).toLowerCase()}${ending.next.timely.lastChanceLabel!.slice(1)}` : ending.next.timely.lastChanceLabel}
                 </span>
               </button>
-            ) : !lead && !home ? (
-              <button type="button" className="quiet-line" onClick={() => setSheet("settings")}>
-                Set your home for better distances
-              </button>
             ) : !lead && ritual && !jarNight ? (
               <div className="quiet-line">Jar night is {ritualText(ritual).replace(/s at /, " at ")}</div>
+            ) : !lead ? (
+              // Where the ideas come from, so a phone opened from a sent link sees its city at once. A home
+              // address is optional (Settings): the city's own square stands in until one is set.
+              <div className="quiet-line">
+                <MapPin aria-hidden="true" />
+                <span>Around {said(area).name}</span>
+              </div>
             ) : (
               <div className="quiet-line" aria-hidden="true" />
             )}

@@ -340,11 +340,11 @@ export function SettingsSheet({
 
       <div className="field">
         <div className="field-label">Send {APP_NAME} to someone</div>
-        {areas.length > 1 && <ChipGroup label="Their area" options={areas.map((a) => ({ value: a.id, label: a.name }))} value={sendTo} onChange={(id) => id && setSendTo(id)} />}
+        {areas.length > 1 && <ChipGroup label="Their city" options={areas.map((a) => ({ value: a.id, label: a.name }))} value={sendTo} onChange={(id) => id && setSendTo(id)} />}
         <button type="button" className={`btn btn-quiet btn-small${areas.length > 1 ? " mt-2.5" : ""}`} onClick={() => void sendLink()}>
           Send the link
         </button>
-        <p className="field-help">{areas.length > 1 ? "Pick their area first. The link opens there, and so does the app once it is on their home screen." : "The link opens the app as it is here."}</p>
+        <p className="field-help">{areas.length > 1 ? "Only the city goes with the link. Everything else starts fresh on their phone." : "Everything starts fresh on their phone."}</p>
       </div>
 
       <div className="mt-5 text-center">
