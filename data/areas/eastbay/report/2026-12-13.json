@@ -1,23 +1,15 @@
 {
   "date": "2026-12-13",
   "area": "eastbay",
-  "startedAt": "2026-12-13T18:37:11.182Z",
+  "startedAt": "2026-12-13T19:51:56.322Z",
   "dry": false,
   "model": "claude-haiku-5-5",
-  "tag": {
-    "input": 6,
-    "batches": 1,
-    "failedBatches": 0,
-    "skipped": 0,
-    "tagged": 6,
-    "kept": 2
-  },
   "pages": {
     "asked": 0,
     "times": 0,
     "prices": 0,
     "places": 0,
-    "matched": 2,
+    "matched": 0,
     "again": 0,
     "off": 0,
     "notAllowed": 0,
@@ -25,24 +17,16 @@
     "waiting": 0
   },
   "counts": {
-    "inbox": 18,
+    "inbox": 7,
     "undated": 7,
     "past": 0,
     "tooFar": 0,
     "hidden": 0,
     "confirmedRules": 0,
-    "listings": 11
+    "listings": 0
   },
-  "newEvents": [
-    "6 [seasonal] Winter Weeks (uc-berkeley)",
-    "7 [seasonal] New Year's Eve Confetti Launch (uc-berkeley)"
-  ],
-  "rejected": [
-    "2 Open 12pm-7pm (Fairy Winterland): Regular park hours for a kids park",
-    "2 Open 10am-4pm: Regular park hours for a kids park",
-    "2 Member Winter Sunprint Making: Members-only event",
-    "1 Closed: Closed, with no event"
-  ],
+  "newEvents": [],
+  "rejected": [],
   "confirmedRules": [],
   "unknownZones": [],
   "totals": {
@@ -50,13 +34,13 @@
     "next14Days": 46
   },
   "usage": {
-    "calls": 1,
-    "inputTokens": 931,
-    "outputTokens": 2522,
+    "calls": 0,
+    "inputTokens": 0,
+    "outputTokens": 0,
     "cacheReadTokens": 0,
-    "cacheWriteTokens": 3602,
-    "estimatedCostUsd": 0.0018
+    "cacheWriteTokens": 0,
+    "estimatedCostUsd": 0
   },
   "warnings": [],
-  "finishedAt": "2026-12-13T18:37:22.313Z"
+  "finishedAt": "2026-12-13T19:51:56.367Z"
 }

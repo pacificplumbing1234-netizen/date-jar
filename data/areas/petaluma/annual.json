@@ -8,6 +8,8 @@
     "city": "Petaluma",
     "neighborhood": "Downtown",
     "geocodeQuery": "Downtown Petaluma, Petaluma, California",
+    "lat": 38.23742,
+    "lng": -122.63505,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -38,9 +40,7 @@
     },
     "dailyStart": "10:00",
     "dailyEnd": "17:00",
-    "daysOfWeek": null,
-    "lat": 38.23742,
-    "lng": -122.63505
+    "daysOfWeek": null
   },
   {
     "id": "petaluma-spring-antique-faire",
@@ -51,6 +51,8 @@
     "city": "Petaluma",
     "neighborhood": "Downtown",
     "geocodeQuery": "Downtown Petaluma, Petaluma, California",
+    "lat": 38.23742,
+    "lng": -122.63505,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -82,9 +84,7 @@
     },
     "dailyStart": "08:00",
     "dailyEnd": "16:00",
-    "daysOfWeek": null,
-    "lat": 38.23742,
-    "lng": -122.63505
+    "daysOfWeek": null
   },
   {
     "id": "petaluma-fall-antique-faire",
@@ -95,6 +95,8 @@
     "city": "Petaluma",
     "neighborhood": "Downtown",
     "geocodeQuery": "Downtown Petaluma, Petaluma, California",
+    "lat": 38.23742,
+    "lng": -122.63505,
     "cost": {
       "free": null,
       "minPerPerson": null,
@@ -126,9 +128,7 @@
     },
     "dailyStart": null,
     "dailyEnd": null,
-    "daysOfWeek": null,
-    "lat": 38.23742,
-    "lng": -122.63505
+    "daysOfWeek": null
   },
   {
     "id": "petaluma-art-and-garden-festival",
@@ -139,6 +139,8 @@
     "city": "Petaluma",
     "neighborhood": "Downtown",
     "geocodeQuery": "Downtown Petaluma, Petaluma, California",
+    "lat": 38.23742,
+    "lng": -122.63505,
     "cost": {
       "free": null,
       "minPerPerson": null,
@@ -170,9 +172,7 @@
     },
     "dailyStart": "11:00",
     "dailyEnd": "17:00",
-    "daysOfWeek": null,
-    "lat": 38.23742,
-    "lng": -122.63505
+    "daysOfWeek": null
   },
   {
     "id": "petaluma-lighted-boat-parade",
@@ -183,6 +183,8 @@
     "city": "Petaluma",
     "neighborhood": "Downtown",
     "geocodeQuery": "12 C Street, Petaluma, California",
+    "lat": 38.23453,
+    "lng": -122.63717,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -211,9 +213,7 @@
     "nextDates": null,
     "dailyStart": "18:00",
     "dailyEnd": "20:00",
-    "daysOfWeek": null,
-    "lat": 38.23453,
-    "lng": -122.63717
+    "daysOfWeek": null
   },
   {
     "id": "petaluma-city-of-lights-driving-tour",
@@ -224,6 +224,8 @@
     "city": "Petaluma",
     "neighborhood": "Downtown",
     "geocodeQuery": "210 Lakeville Street, Petaluma, California",
+    "lat": 38.23781,
+    "lng": -122.63578,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -255,9 +257,7 @@
     },
     "dailyStart": null,
     "dailyEnd": null,
-    "daysOfWeek": null,
-    "lat": 38.23781,
-    "lng": -122.63578
+    "daysOfWeek": null
   },
   {
     "id": "petaluma-tree-lighting-theatre-square",
@@ -268,6 +268,8 @@
     "city": "Petaluma",
     "neighborhood": "Theatre District",
     "geocodeQuery": "140 2nd Street, Petaluma, California",
+    "lat": 38.23327,
+    "lng": -122.63744,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -296,9 +298,7 @@
     "nextDates": null,
     "dailyStart": "18:00",
     "dailyEnd": "20:00",
-    "daysOfWeek": null,
-    "lat": 38.23327,
-    "lng": -122.63744
+    "daysOfWeek": null
   },
   {
     "id": "santa-rosa-winter-lights-tree-lighting",
@@ -309,6 +309,8 @@
     "city": "Santa Rosa",
     "neighborhood": "Downtown",
     "geocodeQuery": "Old Courthouse Square, Santa Rosa, California",
+    "lat": 38.44008,
+    "lng": -122.71375,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -337,9 +339,7 @@
     "nextDates": null,
     "dailyStart": null,
     "dailyEnd": null,
-    "daysOfWeek": null,
-    "lat": 38.44008,
-    "lng": -122.71375
+    "daysOfWeek": null
   },
   {
     "id": "petaluma-fair",
@@ -350,6 +350,8 @@
     "city": "Petaluma",
     "neighborhood": null,
     "geocodeQuery": "175 Fairgrounds Drive, Petaluma, California",
+    "lat": 38.2411,
+    "lng": -122.62247,
     "cost": {
       "free": false,
       "minPerPerson": null,
@@ -381,9 +383,7 @@
     },
     "dailyStart": null,
     "dailyEnd": null,
-    "daysOfWeek": null,
-    "lat": 38.2411,
-    "lng": -122.62247
+    "daysOfWeek": null
   },
   {
     "id": "sonoma-county-fair",
@@ -394,6 +394,8 @@
     "city": "Santa Rosa",
     "neighborhood": null,
     "geocodeQuery": "1350 Bennett Valley Road, Santa Rosa, California",
+    "lat": 38.43315,
+    "lng": -122.69809,
     "cost": {
       "free": false,
       "minPerPerson": null,
@@ -425,9 +427,7 @@
     },
     "dailyStart": null,
     "dailyEnd": null,
-    "daysOfWeek": null,
-    "lat": 38.43315,
-    "lng": -122.69809
+    "daysOfWeek": null
   },
   {
     "id": "sonoma-county-harvest-fair-tasting",
@@ -438,6 +438,8 @@
     "city": "Santa Rosa",
     "neighborhood": null,
     "geocodeQuery": "1450 Bennett Valley Road, Santa Rosa, California",
+    "lat": 38.43315,
+    "lng": -122.69809,
     "cost": {
       "free": false,
       "minPerPerson": null,
@@ -466,9 +468,7 @@
     "nextDates": null,
     "dailyStart": null,
     "dailyEnd": null,
-    "daysOfWeek": null,
-    "lat": 38.43315,
-    "lng": -122.69809
+    "daysOfWeek": null
   },
   {
     "id": "sonoma-county-hot-air-balloon-classic",
@@ -479,6 +479,8 @@
     "city": "Santa Rosa",
     "neighborhood": null,
     "geocodeQuery": "Sonoma County Fairgrounds, Santa Rosa, California",
+    "lat": 38.42963,
+    "lng": -122.70221,
     "cost": {
       "free": false,
       "minPerPerson": null,
@@ -507,9 +509,7 @@
     "nextDates": null,
     "dailyStart": "04:00",
     "dailyEnd": "10:30",
-    "daysOfWeek": null,
-    "lat": 38.42963,
-    "lng": -122.70221
+    "daysOfWeek": null
   },
   {
     "id": "sonoma-international-film-festival",
@@ -520,6 +520,8 @@
     "city": "Sonoma",
     "neighborhood": "Sonoma Plaza",
     "geocodeQuery": "Sebastiani Theatre, Sonoma, California",
+    "lat": 38.29227,
+    "lng": -122.45648,
     "cost": {
       "free": false,
       "minPerPerson": null,
@@ -551,9 +553,7 @@
     },
     "dailyStart": null,
     "dailyEnd": null,
-    "daysOfWeek": null,
-    "lat": 38.29227,
-    "lng": -122.45648
+    "daysOfWeek": null
   },
   {
     "id": "monroe-hall-new-years-eve-dance",
@@ -564,6 +564,8 @@
     "city": "Santa Rosa",
     "neighborhood": null,
     "geocodeQuery": "1400 West College Avenue, Santa Rosa, California",
+    "lat": 38.44482,
+    "lng": -122.74385,
     "cost": {
       "free": false,
       "minPerPerson": 35,
@@ -596,9 +598,7 @@
     },
     "dailyStart": "19:00",
     "dailyEnd": "23:00",
-    "daysOfWeek": null,
-    "lat": 38.44482,
-    "lng": -122.74385
+    "daysOfWeek": null
   },
   {
     "id": "barber-lee-xmas-fondue-feast",
@@ -609,6 +609,8 @@
     "city": "Petaluma",
     "neighborhood": "Downtown",
     "geocodeQuery": "120 Washington Street, Petaluma, California",
+    "lat": 38.23547,
+    "lng": -122.64227,
     "cost": {
       "free": false,
       "minPerPerson": 115,
@@ -643,9 +645,7 @@
     "daysOfWeek": [
       1,
       2
-    ],
-    "lat": 38.23547,
-    "lng": -122.64227
+    ]
   },
   {
     "id": "wine-road-winter-wineland",
@@ -656,6 +656,8 @@
     "city": "Healdsburg",
     "neighborhood": null,
     "geocodeQuery": "Healdsburg, California",
+    "lat": 38.61068,
+    "lng": -122.87014,
     "cost": {
       "free": false,
       "minPerPerson": null,
@@ -687,9 +689,7 @@
     },
     "dailyStart": "11:00",
     "dailyEnd": "16:00",
-    "daysOfWeek": null,
-    "lat": 38.61068,
-    "lng": -122.87014
+    "daysOfWeek": null
   },
   {
     "id": "wine-road-barrel-weekend",
@@ -700,6 +700,8 @@
     "city": "Healdsburg",
     "neighborhood": null,
     "geocodeQuery": "Healdsburg, California",
+    "lat": 38.61068,
+    "lng": -122.87014,
     "cost": {
       "free": false,
       "minPerPerson": null,
@@ -731,8 +733,6 @@
     },
     "dailyStart": null,
     "dailyEnd": null,
-    "daysOfWeek": null,
-    "lat": 38.61068,
-    "lng": -122.87014
+    "daysOfWeek": null
   }
 ]

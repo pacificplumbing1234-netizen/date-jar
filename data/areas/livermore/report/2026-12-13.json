@@ -1,23 +1,23 @@
 {
   "date": "2026-12-13",
   "area": "livermore",
-  "startedAt": "2026-12-13T18:37:11.182Z",
+  "startedAt": "2026-12-13T19:51:56.322Z",
   "dry": false,
   "model": "claude-haiku-5-5",
   "tag": {
-    "input": 13,
+    "input": 22,
     "batches": 1,
     "failedBatches": 0,
     "skipped": 0,
-    "tagged": 13,
-    "kept": 9
+    "tagged": 22,
+    "kept": 19
   },
   "pages": {
-    "asked": 4,
+    "asked": 0,
     "times": 0,
     "prices": 0,
-    "places": 3,
-    "matched": 6,
+    "places": 0,
+    "matched": 19,
     "again": 0,
     "off": 0,
     "notAllowed": 0,
@@ -25,59 +25,56 @@
     "waiting": 0
   },
   "counts": {
-    "inbox": 54,
-    "undated": 27,
+    "inbox": 52,
+    "undated": 17,
     "past": 0,
-    "tooFar": 0,
+    "tooFar": 11,
     "hidden": 0,
-    "confirmedRules": 11,
-    "listings": 16
+    "confirmedRules": 0,
+    "listings": 24
   },
   "newEvents": [
-    "7 [live-music] Arroyo Live - Classic Rock Tunes and more (tv-livermore-wine-country)",
-    "7 [dinner-out] Cabernet Franc Feast (tv-livermore-wine-country)",
-    "7 [wine-cider-tasting] Smoking Bishop (tv-livermore-wine-country)",
-    "8 [seasonal] Moo-y Christmas! (tv-del-valle)",
-    "8 [live-music] Motown Mania! Motown's Greatest Hits Live starring Pete Peterkin's Solid Gold Soul Review (tv-downtown-livermore)",
-    "6 [talk-lecture] The Queen's Cartoonists (tv-downtown-livermore)",
-    "7 [live-music] Del Valle Fine Arts Akropolis Reed Quintet (tv-downtown-livermore)",
-    "7 [live-music] Pacific Chamber Orchestra Dreams & Magic (tv-downtown-livermore)",
-    "8 [live-music] Livermore-Amador Symphony American in Paris (tv-downtown-livermore)"
+    "7 [botanical-garden] 2027 Pacific Bonsai Expo (tv-pleasanton)",
+    "6 [theater] #IMOMSOHARD: The Crashing Out Tour (tv-downtown-livermore)",
+    "6 [theater] The Broadway Boys (tv-downtown-livermore)",
+    "7 [theater] Piff the Magic Dragon (tv-downtown-livermore)",
+    "7 [live-music] Sue Foley: One Guitar Woman (tv-downtown-livermore)",
+    "6 [live-music] Del Valle Fine Arts Duo Beaux Arts, piano (tv-downtown-livermore)",
+    "7 [live-music] Pacific Chamber Orchestra Mozart Unleashed (tv-downtown-livermore)",
+    "7 [live-music] Livermore-Amador Symphony Soaring at Sunrise (tv-downtown-livermore)",
+    "6 [live-music] Revisiting Creedence (tv-downtown-livermore)",
+    "7 [theater] LVO La Fanciulla Del West Girl of the Golden West (tv-downtown-livermore)",
+    "7 [live-music] Mads Tolling & John R. Burr Ramblin' AND Matt Finders & Friends (tv-downtown-livermore)",
+    "7 [live-music] Five For Fighting with Strings (tv-downtown-livermore)",
+    "6 [talk-lecture] A Conversation with Tara Lipinski (tv-downtown-livermore)",
+    "8 [live-music] International Guitar Night (tv-downtown-livermore)",
+    "7 [seasonal] An Evening with Peter Billingsley and A Christmas Story (tv-downtown-livermore)",
+    "8 [live-music] Ladysmith Black Mambazo (tv-downtown-livermore)",
+    "6 [live-music] Campana Sobre Campana (tv-downtown-livermore)",
+    "7 [live-music] Kat Edmonson Have Your Merry Christmas With Me (tv-downtown-livermore)",
+    "6 [live-music] Skylar Tang (tv-downtown-livermore)"
   ],
   "rejected": [
-    "3 Introduction to Clay: Class with no details, likely a series",
-    "3 StoryTelling Workshop: Workshop for participants, not a show",
-    "2 Santa Meet & Greet: Santa visit aimed at young children",
-    "1 Tasting Room Open: Regular tasting room hours, not a real event"
+    "3 Comedy Workshop: Workshop for learners, not a show",
+    "3 Winter Break Art at the Bothwell: Winter break art program, likely for kids",
+    "2 Stüssy Outlet Sale​: Retail clothing sale, mostly brand promotion"
   ],
-  "confirmedRules": [
-    "niles-canyon-train-of-lights-sunol 2026-12-13",
-    "niles-canyon-train-of-lights-sunol 2026-12-16",
-    "niles-canyon-train-of-lights-sunol 2026-12-18",
-    "niles-canyon-train-of-lights-sunol 2026-12-19",
-    "niles-canyon-train-of-lights-sunol 2026-12-20",
-    "niles-canyon-train-of-lights-sunol 2026-12-21",
-    "niles-canyon-train-of-lights-sunol 2026-12-23",
-    "niles-canyon-train-of-lights-sunol 2026-12-27",
-    "niles-canyon-train-of-lights-sunol 2026-12-28",
-    "niles-canyon-train-of-lights-sunol 2026-12-29",
-    "niles-canyon-train-of-lights-sunol 2026-12-30"
-  ],
+  "confirmedRules": [],
   "unknownZones": [],
   "totals": {
-    "events": 22,
-    "next14Days": 15
+    "events": 41,
+    "next14Days": 18
   },
   "usage": {
-    "calls": 2,
-    "inputTokens": 3404,
-    "outputTokens": 8429,
+    "calls": 1,
+    "inputTokens": 2735,
+    "outputTokens": 8322,
     "cacheReadTokens": 0,
-    "cacheWriteTokens": 7205,
-    "estimatedCostUsd": 0.0055
+    "cacheWriteTokens": 3598,
+    "estimatedCostUsd": 0.0049
   },
   "warnings": [
-    "only 15 date-worthy events in the next 14 days (target 25). If this lasts three days, add sources before loosening the bar."
+    "only 18 date-worthy events in the next 14 days (target 25). If this lasts three days, add sources before loosening the bar."
   ],
-  "finishedAt": "2026-12-13T18:37:49.411Z"
+  "finishedAt": "2026-12-13T19:52:28.089Z"
 }

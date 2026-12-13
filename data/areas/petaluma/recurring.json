@@ -8,6 +8,8 @@
     "city": "Sonoma",
     "neighborhood": null,
     "geocodeQuery": "284 1st Street West, Sonoma, California",
+    "lat": 38.29527,
+    "lng": -122.45827,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -40,9 +42,7 @@
     "endTime": "12:30",
     "monthsOff": [],
     "seasonStart": null,
-    "seasonEnd": null,
-    "lat": 38.29527,
-    "lng": -122.45827
+    "seasonEnd": null
   },
   {
     "id": "petaluma-east-side-farmers-market",
@@ -53,6 +53,8 @@
     "city": "Petaluma",
     "neighborhood": "East Petaluma",
     "geocodeQuery": "320 North McDowell Boulevard, Petaluma, California",
+    "lat": 38.25202,
+    "lng": -122.63068,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -82,9 +84,7 @@
     "endTime": "13:30",
     "monthsOff": [],
     "seasonStart": null,
-    "seasonEnd": null,
-    "lat": 38.25202,
-    "lng": -122.63068
+    "seasonEnd": null
   },
   {
     "id": "petaluma-walnut-park-farmers-market",
@@ -95,6 +95,8 @@
     "city": "Petaluma",
     "neighborhood": "Downtown",
     "geocodeQuery": "Walnut Park, Petaluma, California",
+    "lat": 38.23194,
+    "lng": -122.63654,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -130,9 +132,7 @@
       4
     ],
     "seasonStart": null,
-    "seasonEnd": null,
-    "lat": 38.23194,
-    "lng": -122.63654
+    "seasonEnd": null
   },
   {
     "id": "santa-rosa-community-farmers-market-saturday",
@@ -143,6 +143,8 @@
     "city": "Santa Rosa",
     "neighborhood": null,
     "geocodeQuery": "1351 Maple Avenue, Santa Rosa, California",
+    "lat": 38.43413,
+    "lng": -122.70109,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -172,9 +174,7 @@
     "endTime": "13:00",
     "monthsOff": [],
     "seasonStart": null,
-    "seasonEnd": null,
-    "lat": 38.43413,
-    "lng": -122.70109
+    "seasonEnd": null
   },
   {
     "id": "santa-rosa-original-farmers-market-saturday",
@@ -185,6 +185,8 @@
     "city": "Santa Rosa",
     "neighborhood": null,
     "geocodeQuery": "50 Mark West Springs Road, Santa Rosa, California",
+    "lat": 38.49304,
+    "lng": -122.74931,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -216,9 +218,7 @@
     "endTime": "13:00",
     "monthsOff": [],
     "seasonStart": null,
-    "seasonEnd": null,
-    "lat": 38.49304,
-    "lng": -122.74931
+    "seasonEnd": null
   },
   {
     "id": "sebastopol-sunday-farmers-market",
@@ -229,6 +229,8 @@
     "city": "Sebastopol",
     "neighborhood": "Downtown",
     "geocodeQuery": "6908 Weeks Way, Sebastopol, California",
+    "lat": 38.40302,
+    "lng": -122.82333,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -258,9 +260,7 @@
     "endTime": "13:30",
     "monthsOff": [],
     "seasonStart": null,
-    "seasonEnd": null,
-    "lat": 38.40302,
-    "lng": -122.82333
+    "seasonEnd": null
   },
   {
     "id": "sonoma-tuesday-night-market",
@@ -271,6 +271,8 @@
     "city": "Sonoma",
     "neighborhood": "Sonoma Plaza",
     "geocodeQuery": "Sonoma Plaza, Sonoma, California",
+    "lat": 38.29281,
+    "lng": -122.4577,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -308,9 +310,7 @@
       4
     ],
     "seasonStart": null,
-    "seasonEnd": null,
-    "lat": 38.29281,
-    "lng": -122.4577
+    "seasonEnd": null
   },
   {
     "id": "windsor-sunday-farmers-market",
@@ -321,6 +321,8 @@
     "city": "Windsor",
     "neighborhood": "Town Green",
     "geocodeQuery": "701 McClelland Drive, Windsor, California",
+    "lat": 38.54826,
+    "lng": -122.81526,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -354,9 +356,7 @@
       3
     ],
     "seasonStart": null,
-    "seasonEnd": null,
-    "lat": 38.54826,
-    "lng": -122.81526
+    "seasonEnd": null
   },
   {
     "id": "petaluma-first-fridays",
@@ -367,6 +367,8 @@
     "city": "Petaluma",
     "neighborhood": "Downtown",
     "geocodeQuery": "Downtown Petaluma, Petaluma, California",
+    "lat": 38.23742,
+    "lng": -122.63505,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -397,9 +399,7 @@
     "endTime": "20:00",
     "monthsOff": [],
     "seasonStart": null,
-    "seasonEnd": null,
-    "lat": 38.23742,
-    "lng": -122.63505
+    "seasonEnd": null
   },
   {
     "id": "petaluma-wetlands-shollenberger-bird-walk",
@@ -410,6 +410,8 @@
     "city": "Petaluma",
     "neighborhood": null,
     "geocodeQuery": "Shollenberger Park, Petaluma, California",
+    "lat": 38.22539,
+    "lng": -122.60019,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -444,9 +446,7 @@
       9
     ],
     "seasonStart": null,
-    "seasonEnd": null,
-    "lat": 38.22539,
-    "lng": -122.60019
+    "seasonEnd": null
   },
   {
     "id": "petaluma-wetlands-ellis-creek-bird-walk",
@@ -457,6 +457,8 @@
     "city": "Petaluma",
     "neighborhood": null,
     "geocodeQuery": "Cypress Drive, Petaluma, California",
+    "lat": 38.22735,
+    "lng": -122.58622,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -491,9 +493,7 @@
       9
     ],
     "seasonStart": null,
-    "seasonEnd": null,
-    "lat": 38.22735,
-    "lng": -122.58622
+    "seasonEnd": null
   },
   {
     "id": "petaluma-vintage-market",
@@ -504,6 +504,8 @@
     "city": "Petaluma",
     "neighborhood": null,
     "geocodeQuery": "175 Fairgrounds Drive, Petaluma, California",
+    "lat": 38.2411,
+    "lng": -122.62247,
     "cost": {
       "free": null,
       "minPerPerson": null,
@@ -534,9 +536,7 @@
     "endTime": "15:00",
     "monthsOff": [],
     "seasonStart": null,
-    "seasonEnd": null,
-    "lat": 38.2411,
-    "lng": -122.62247
+    "seasonEnd": null
   },
   {
     "id": "brooks-note-friday-live-music",
@@ -547,6 +547,8 @@
     "city": "Petaluma",
     "neighborhood": "Downtown",
     "geocodeQuery": "426 Petaluma Boulevard North, Petaluma, California",
+    "lat": 38.24008,
+    "lng": -122.64292,
     "cost": {
       "free": null,
       "minPerPerson": null,
@@ -576,9 +578,7 @@
     "endTime": "19:00",
     "monthsOff": [],
     "seasonStart": null,
-    "seasonEnd": null,
-    "lat": 38.24008,
-    "lng": -122.64292
+    "seasonEnd": null
   },
   {
     "id": "monroe-hall-sunday-dance-santa-rosa",
@@ -589,6 +589,8 @@
     "city": "Santa Rosa",
     "neighborhood": null,
     "geocodeQuery": "1400 West College Avenue, Santa Rosa, California",
+    "lat": 38.44482,
+    "lng": -122.74385,
     "cost": {
       "free": false,
       "minPerPerson": 10,
@@ -618,9 +620,7 @@
     "endTime": "21:30",
     "monthsOff": [],
     "seasonStart": null,
-    "seasonEnd": null,
-    "lat": 38.44482,
-    "lng": -122.74385
+    "seasonEnd": null
   },
   {
     "id": "monroe-hall-first-friday-dance-santa-rosa",
@@ -631,6 +631,8 @@
     "city": "Santa Rosa",
     "neighborhood": null,
     "geocodeQuery": "1400 West College Avenue, Santa Rosa, California",
+    "lat": 38.44482,
+    "lng": -122.74385,
     "cost": {
       "free": false,
       "minPerPerson": 10,
@@ -661,9 +663,7 @@
     "endTime": "23:00",
     "monthsOff": [],
     "seasonStart": null,
-    "seasonEnd": null,
-    "lat": 38.44482,
-    "lng": -122.74385
+    "seasonEnd": null
   },
   {
     "id": "monroe-hall-saturday-swing-night-santa-rosa",
@@ -674,6 +674,8 @@
     "city": "Santa Rosa",
     "neighborhood": null,
     "geocodeQuery": "1400 West College Avenue, Santa Rosa, California",
+    "lat": 38.44482,
+    "lng": -122.74385,
     "cost": {
       "free": false,
       "minPerPerson": 10,
@@ -705,9 +707,7 @@
     "endTime": "23:00",
     "monthsOff": [],
     "seasonStart": null,
-    "seasonEnd": null,
-    "lat": 38.44482,
-    "lng": -122.74385
+    "seasonEnd": null
   },
   {
     "id": "salsa-sundays-the-california-santa-rosa",
@@ -718,6 +718,8 @@
     "city": "Santa Rosa",
     "neighborhood": "Downtown",
     "geocodeQuery": "528 7th Street, Santa Rosa, California",
+    "lat": 38.44228,
+    "lng": -122.71613,
     "cost": {
       "free": false,
       "minPerPerson": 15,
@@ -749,8 +751,6 @@
     "endTime": "22:00",
     "monthsOff": [],
     "seasonStart": null,
-    "seasonEnd": null,
-    "lat": 38.44228,
-    "lng": -122.71613
+    "seasonEnd": null
   }
 ]

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T18:37:11.182Z",
+  "generatedAt": "2026-12-13T19:51:56.322Z",
   "events": [
     {
       "id": "ev-eb8ace913a",
@@ -67,6 +67,41 @@
       "summary": "A holiday brunch from 10 am to noon at an address in downtown Danville.",
       "url": "https://www.danville.ca.gov/Calendar.aspx?EID=4068",
       "source": "danville-town",
+      "sponsored": false,
+      "firstSeen": "2026-12-13"
+    },
+    {
+      "id": "ev-7328776842",
+      "kind": "live-music",
+      "title": "Kat Edmonson Have Your Merry Christmas With Me",
+      "occurrences": [
+        {
+          "start": "2026-12-17T03:30:00.000Z"
+        }
+      ],
+      "venue": "Bankhead Theater",
+      "city": "Livermore",
+      "neighborhood": null,
+      "zone": "tv-livermore",
+      "lat": 37.68338,
+      "lng": -121.76831,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "cozy",
+        "romantic"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "Kat Edmonson presents a holiday concert, Have Your Merry Christmas With Me.",
+      "url": "https://livermorearts.org/events/kat-edmonson-merry-christmas/",
+      "source": "bankhead-theater",
       "sponsored": false,
       "firstSeen": "2026-12-13"
     },
@@ -471,6 +506,41 @@
       "firstSeen": "2026-12-13"
     },
     {
+      "id": "ev-5f73b64ccf",
+      "kind": "seasonal",
+      "title": "An Evening with Peter Billingsley and A Christmas Story",
+      "occurrences": [
+        {
+          "start": "2026-12-22T03:30:00.000Z"
+        }
+      ],
+      "venue": "Bankhead Theater",
+      "city": "Livermore",
+      "neighborhood": null,
+      "zone": "tv-livermore",
+      "lat": 37.68338,
+      "lng": -121.76831,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "cozy"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "An evening with Peter Billingsley and A Christmas Story at the Bankhead Theater.",
+      "url": "https://livermorearts.org/events/an-evening-with-peter-billingsley/",
+      "source": "bankhead-theater",
+      "sponsored": false,
+      "firstSeen": "2026-12-13"
+    },
+    {
       "id": "ev-b341c74965",
       "kind": "dinner-out",
       "title": "Cabernet Franc Feast",
@@ -536,6 +606,41 @@
       "summary": "Five-course Italian dinner with four Livermore wineries pouring Cabernet Franc pairings.",
       "url": "https://cudaridgewines.com/event/cabernet-franc-feast-at-locanda-wine-bar/",
       "source": "cuda-ridge-wines",
+      "sponsored": false,
+      "firstSeen": "2026-12-13"
+    },
+    {
+      "id": "ev-ec4a6539e2",
+      "kind": "live-music",
+      "title": "Campana Sobre Campana",
+      "occurrences": [
+        {
+          "start": "2026-12-23T03:30:00.000Z"
+        }
+      ],
+      "venue": "Bankhead Theater",
+      "city": "Livermore",
+      "neighborhood": null,
+      "zone": "tv-livermore",
+      "lat": 37.68338,
+      "lng": -121.76831,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "adventurous",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "Campana Sobre Campana performs at the Bankhead Theater, per the title only.",
+      "url": "https://livermorearts.org/events/campana-sobre-campana/",
+      "source": "bankhead-theater",
       "sponsored": false,
       "firstSeen": "2026-12-13"
     },
@@ -661,6 +766,149 @@
       "firstSeen": "2026-12-13"
     },
     {
+      "id": "ev-07544e8332",
+      "kind": "live-music",
+      "title": "Mads Tolling & John R. Burr Ramblin' AND Matt Finders & Friends",
+      "occurrences": [
+        {
+          "start": "2027-01-03T04:00:00.000Z"
+        }
+      ],
+      "venue": "Bankhead Theater",
+      "city": "Livermore",
+      "neighborhood": null,
+      "zone": "tv-livermore",
+      "lat": 37.68338,
+      "lng": -121.76831,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "cozy"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "A double bill: Mads Tolling with John R. Burr, and Matt Finders and Friends.",
+      "url": "https://livermorearts.org/events/club-bankhead-matt-finders/",
+      "source": "bankhead-theater",
+      "sponsored": false,
+      "firstSeen": "2026-12-13"
+    },
+    {
+      "id": "ev-264101b687",
+      "kind": "live-music",
+      "title": "Five For Fighting with Strings",
+      "occurrences": [
+        {
+          "start": "2027-01-23T04:00:00.000Z"
+        }
+      ],
+      "venue": "Bankhead Theater",
+      "city": "Livermore",
+      "neighborhood": null,
+      "zone": "tv-livermore",
+      "lat": 37.68338,
+      "lng": -121.76831,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "romantic",
+        "cozy"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "Five For Fighting performs with a string ensemble at the Bankhead Theater.",
+      "url": "https://livermorearts.org/events/five-for-fighting-with-strings/",
+      "source": "bankhead-theater",
+      "sponsored": false,
+      "firstSeen": "2026-12-13"
+    },
+    {
+      "id": "ev-ae2caa92fc",
+      "kind": "live-music",
+      "title": "Revisiting Creedence",
+      "occurrences": [
+        {
+          "start": "2027-01-30T04:00:00.000Z"
+        }
+      ],
+      "venue": "Bankhead Theater",
+      "city": "Livermore",
+      "neighborhood": null,
+      "zone": "tv-livermore",
+      "lat": 37.68338,
+      "lng": -121.76831,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "A Creedence tribute show, Revisiting Creedence, at the Bankhead Theater.",
+      "url": "https://livermorearts.org/events/revisiting-creedence/",
+      "source": "bankhead-theater",
+      "sponsored": false,
+      "firstSeen": "2026-12-13"
+    },
+    {
+      "id": "ev-23c810fb2b",
+      "kind": "botanical-garden",
+      "title": "2027 Pacific Bonsai Expo",
+      "occurrences": [
+        {
+          "start": "2027-02-06T17:00:00.000Z",
+          "end": "2027-02-07T01:00:00.000Z"
+        },
+        {
+          "start": "2027-02-07T17:00:00.000Z",
+          "end": "2027-02-08T00:00:00.000Z"
+        }
+      ],
+      "venue": "Alameda County Fairgrounds",
+      "city": "Pleasanton",
+      "neighborhood": null,
+      "zone": "tv-downtown-pleasanton",
+      "lat": 37.66199,
+      "lng": -121.88855,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "either",
+      "vibes": [
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "A juried show of more than 80 bonsai trees, with exhibits and vendor tables.",
+      "url": "https://alamedacountyfair.com/events/2027-pacific-bonsai-expo/",
+      "source": "alameda-county-fairgrounds",
+      "sponsored": false,
+      "firstSeen": "2026-12-13"
+    },
+    {
       "id": "ev-0a58a822c1",
       "kind": "live-music",
       "title": "Del Valle Fine Arts Akropolis Reed Quintet",
@@ -731,6 +979,41 @@
       "firstSeen": "2026-12-13"
     },
     {
+      "id": "ev-add11d2a8e",
+      "kind": "live-music",
+      "title": "Ladysmith Black Mambazo",
+      "occurrences": [
+        {
+          "start": "2027-02-13T04:00:00.000Z"
+        }
+      ],
+      "venue": "Bankhead Theater",
+      "city": "Livermore",
+      "neighborhood": null,
+      "zone": "tv-livermore",
+      "lat": 37.68338,
+      "lng": -121.76831,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "romantic"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "Ladysmith Black Mambazo performs a concert at the Bankhead Theater.",
+      "url": "https://livermorearts.org/events/ladysmith-black-mambazo/",
+      "source": "bankhead-theater",
+      "sponsored": false,
+      "firstSeen": "2026-12-13"
+    },
+    {
       "id": "ev-d6ab7dbd76",
       "kind": "live-music",
       "title": "Livermore-Amador Symphony American in Paris",
@@ -766,6 +1049,76 @@
       "firstSeen": "2026-12-13"
     },
     {
+      "id": "ev-0d12e2f9c9",
+      "kind": "live-music",
+      "title": "International Guitar Night",
+      "occurrences": [
+        {
+          "start": "2027-02-20T04:00:00.000Z"
+        }
+      ],
+      "venue": "Bankhead Theater",
+      "city": "Livermore",
+      "neighborhood": null,
+      "zone": "tv-livermore",
+      "lat": 37.68338,
+      "lng": -121.76831,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "romantic",
+        "adventurous"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "An International Guitar Night bringing guitar styles from several countries to one stage.",
+      "url": "https://livermorearts.org/events/international-guitar-night/",
+      "source": "bankhead-theater",
+      "sponsored": false,
+      "firstSeen": "2026-12-13"
+    },
+    {
+      "id": "ev-06d001f6cd",
+      "kind": "theater",
+      "title": "LVO La Fanciulla Del West Girl of the Golden West",
+      "occurrences": [
+        {
+          "start": "2027-02-28T00:00:00.000Z"
+        }
+      ],
+      "venue": "Bankhead Theater",
+      "city": "Livermore",
+      "neighborhood": null,
+      "zone": "tv-livermore",
+      "lat": 37.68338,
+      "lng": -121.76831,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "romantic",
+        "cozy"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "Livermore Valley Opera presents Puccini's La Fanciulla Del West at the Bankhead Theater.",
+      "url": "https://livermorearts.org/events/lvo-la-fanciulla-del-west-by-puccini/",
+      "source": "bankhead-theater",
+      "sponsored": false,
+      "firstSeen": "2026-12-13"
+    },
+    {
       "id": "ev-3e36ec4655",
       "kind": "talk-lecture",
       "title": "The Queen's Cartoonists",
@@ -796,6 +1149,318 @@
       "dateScore": 6,
       "summary": "A Bankhead Theater program about the Queen's cartoonists, with few details listed.",
       "url": "https://livermorearts.org/events/the-queens-cartoonists/",
+      "source": "bankhead-theater",
+      "sponsored": false,
+      "firstSeen": "2026-12-13"
+    },
+    {
+      "id": "ev-409e37c3be",
+      "kind": "talk-lecture",
+      "title": "A Conversation with Tara Lipinski",
+      "occurrences": [
+        {
+          "start": "2027-03-19T02:30:00.000Z"
+        }
+      ],
+      "venue": "Bankhead Theater",
+      "city": "Livermore",
+      "neighborhood": null,
+      "zone": "tv-livermore",
+      "lat": 37.68338,
+      "lng": -121.76831,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "An onstage conversation with Tara Lipinski at the Bankhead Theater.",
+      "url": "https://livermorearts.org/events/rdss-tara-lipinski/",
+      "source": "bankhead-theater",
+      "sponsored": false,
+      "firstSeen": "2026-12-13"
+    },
+    {
+      "id": "ev-0cbbb5a8e6",
+      "kind": "theater",
+      "title": "#IMOMSOHARD: The Crashing Out Tour",
+      "occurrences": [
+        {
+          "start": "2027-03-20T03:00:00.000Z"
+        }
+      ],
+      "venue": "Bankhead Theater",
+      "city": "Livermore",
+      "neighborhood": null,
+      "zone": "tv-livermore",
+      "lat": 37.68338,
+      "lng": -121.76831,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "A touring show called The Crashing Out Tour at the Bankhead Theater.",
+      "url": "https://livermorearts.org/events/imomsohard/",
+      "source": "bankhead-theater",
+      "sponsored": false,
+      "firstSeen": "2026-12-13"
+    },
+    {
+      "id": "ev-d97069986e",
+      "kind": "live-music",
+      "title": "Del Valle Fine Arts Duo Beaux Arts, piano",
+      "occurrences": [
+        {
+          "start": "2027-03-20T22:00:00.000Z"
+        }
+      ],
+      "venue": "Bankhead Theater",
+      "city": "Livermore",
+      "neighborhood": null,
+      "zone": "tv-livermore",
+      "lat": 37.68338,
+      "lng": -121.76831,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "cozy",
+        "romantic"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "A piano program by the Del Valle Fine Arts Duo Beaux Arts at the Bankhead Theater.",
+      "url": "https://livermorearts.org/events/dvfa-duo-beaux-arts-piano/",
+      "source": "bankhead-theater",
+      "sponsored": false,
+      "firstSeen": "2026-12-13"
+    },
+    {
+      "id": "ev-5421e787cb",
+      "kind": "live-music",
+      "title": "Sue Foley: One Guitar Woman",
+      "occurrences": [
+        {
+          "start": "2027-03-21T03:00:00.000Z"
+        }
+      ],
+      "venue": "Bankhead Theater",
+      "city": "Livermore",
+      "neighborhood": null,
+      "zone": "tv-livermore",
+      "lat": 37.68338,
+      "lng": -121.76831,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "romantic",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "Blues guitarist Sue Foley performs solo at the Bankhead Theater.",
+      "url": "https://livermorearts.org/events/sue-foley/",
+      "source": "bankhead-theater",
+      "sponsored": false,
+      "firstSeen": "2026-12-13"
+    },
+    {
+      "id": "ev-16c135b059",
+      "kind": "theater",
+      "title": "Piff the Magic Dragon",
+      "occurrences": [
+        {
+          "start": "2027-03-21T22:00:00.000Z"
+        }
+      ],
+      "venue": "Bankhead Theater",
+      "city": "Livermore",
+      "neighborhood": null,
+      "zone": "tv-livermore",
+      "lat": 37.68338,
+      "lng": -121.76831,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "adventurous"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "A magic show by Piff the Magic Dragon at the Bankhead Theater.",
+      "url": "https://livermorearts.org/events/piff-the-magic-dragon/",
+      "source": "bankhead-theater",
+      "sponsored": false,
+      "firstSeen": "2026-12-13"
+    },
+    {
+      "id": "ev-22600ccff9",
+      "kind": "live-music",
+      "title": "Skylar Tang",
+      "occurrences": [
+        {
+          "start": "2027-04-03T03:00:00.000Z"
+        }
+      ],
+      "venue": "Bankhead Theater",
+      "city": "Livermore",
+      "neighborhood": null,
+      "zone": "tv-livermore",
+      "lat": 37.68338,
+      "lng": -121.76831,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "A live show by Skylar Tang at the Bankhead Theater.",
+      "url": "https://livermorearts.org/events/club-bankhead-skylar-tang/",
+      "source": "bankhead-theater",
+      "sponsored": false,
+      "firstSeen": "2026-12-13"
+    },
+    {
+      "id": "ev-f89716e12a",
+      "kind": "theater",
+      "title": "The Broadway Boys",
+      "occurrences": [
+        {
+          "start": "2027-04-04T03:00:00.000Z"
+        }
+      ],
+      "venue": "Bankhead Theater",
+      "city": "Livermore",
+      "neighborhood": null,
+      "zone": "tv-livermore",
+      "lat": 37.68338,
+      "lng": -121.76831,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "A live show by The Broadway Boys at the Bankhead Theater.",
+      "url": "https://livermorearts.org/events/broadway-boys/",
+      "source": "bankhead-theater",
+      "sponsored": false,
+      "firstSeen": "2026-12-13"
+    },
+    {
+      "id": "ev-9750690d20",
+      "kind": "live-music",
+      "title": "Pacific Chamber Orchestra Mozart Unleashed",
+      "occurrences": [
+        {
+          "start": "2027-04-04T22:00:00.000Z"
+        }
+      ],
+      "venue": "Bankhead Theater",
+      "city": "Livermore",
+      "neighborhood": null,
+      "zone": "tv-livermore",
+      "lat": 37.68338,
+      "lng": -121.76831,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "romantic",
+        "cozy"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "The Pacific Chamber Orchestra plays Mozart Unleashed at the Bankhead Theater.",
+      "url": "https://livermorearts.org/events/pco-mozart-unleashed/",
+      "source": "bankhead-theater",
+      "sponsored": false,
+      "firstSeen": "2026-12-13"
+    },
+    {
+      "id": "ev-ee0c1033c3",
+      "kind": "live-music",
+      "title": "Livermore-Amador Symphony Soaring at Sunrise",
+      "occurrences": [
+        {
+          "start": "2027-04-11T02:30:00.000Z"
+        }
+      ],
+      "venue": "Bankhead Theater",
+      "city": "Livermore",
+      "neighborhood": null,
+      "zone": "tv-livermore",
+      "lat": 37.68338,
+      "lng": -121.76831,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "romantic",
+        "cozy"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "The Livermore-Amador Symphony presents Soaring at Sunrise at the Bankhead Theater.",
+      "url": "https://livermorearts.org/events/las-soaring-at-sunrise/",
       "source": "bankhead-theater",
       "sponsored": false,
       "firstSeen": "2026-12-13"

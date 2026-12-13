@@ -1,4 +1,501 @@
 {
-  "generatedAt": null,
-  "events": []
+  "generatedAt": "2026-12-13T19:51:56.322Z",
+  "events": [
+    {
+      "id": "ev-125b59a319",
+      "kind": "holiday-market-lights",
+      "title": "Petaluma's 5th Annual Holiday Maker's Fair",
+      "occurrences": [
+        {
+          "start": "2026-12-13T23:00:00.000Z",
+          "end": "2026-12-14T04:00:00.000Z"
+        }
+      ],
+      "venue": "Barber Lee Spirits",
+      "address": "120 Washington St, Petaluma",
+      "city": "Petaluma",
+      "neighborhood": "Downtown",
+      "zone": "pt-petaluma",
+      "lat": 38.23547,
+      "lng": -122.64227,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "cozy"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "Local artisans sell handmade gifts at a holiday fair inside a downtown distillery.",
+      "url": "https://www.barberleespirits.com/events/yf0730u51cxqc0exwjpmeca0hw3sfx",
+      "source": "barberleespirits",
+      "sponsored": false,
+      "firstSeen": "2026-12-13"
+    },
+    {
+      "id": "ev-590ae4dcd1",
+      "kind": "comedy-show",
+      "title": "Murray & Peter Present A Drag Queen Christmas",
+      "occurrences": [
+        {
+          "start": "2026-12-14T03:30:00.000Z"
+        }
+      ],
+      "venue": "Luther Burbank Center for the Arts",
+      "city": "Santa Rosa",
+      "neighborhood": null,
+      "zone": "pt-santa-rosa",
+      "lat": 38.49304,
+      "lng": -122.74931,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "A drag queen holiday comedy show with two hosts at the Luther Burbank Center.",
+      "url": "https://lutherburbankcenter.org/event/drag-queen-christmas26/",
+      "source": "lutherburbankcenter",
+      "sponsored": false,
+      "firstSeen": "2026-12-13"
+    },
+    {
+      "id": "ev-a6ec095b9c",
+      "kind": "dinner-out",
+      "title": "Wit & Wisdom Wine Dinner Series (Sonoma)",
+      "occurrences": [
+        {
+          "start": "2026-12-16T01:00:00.000Z",
+          "end": "2026-12-16T05:00:00.000Z"
+        }
+      ],
+      "venue": "Wit & Wisdom",
+      "city": "Sonoma",
+      "neighborhood": null,
+      "zone": "pt-sonoma-plaza",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "romantic"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "Tasting menu with Gundlach Bundschu wine pairings, served nightly through December 19.",
+      "url": "https://www.gunbun.com/event/wit-wisdom-wine-dinner/",
+      "source": "gunbun",
+      "sponsored": false,
+      "firstSeen": "2026-12-13"
+    },
+    {
+      "id": "ev-671a7faa5d",
+      "kind": "live-music",
+      "title": "Ugly Sweater Party Feat. Live Music w/ Michelle Lambert",
+      "occurrences": [
+        {
+          "start": "2026-12-17T17:00:00.000Z",
+          "end": "2026-12-17T19:30:00.000Z"
+        }
+      ],
+      "venue": "Adobe Road Winery",
+      "address": "1 C St, Petaluma",
+      "city": "Petaluma",
+      "neighborhood": null,
+      "zone": "pt-petaluma",
+      "lat": 38.23448,
+      "lng": -122.63697,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "An ugly sweater party at Adobe Road Winery with live music by Michelle Lambert.",
+      "url": "https://adoberoadwines.com/events/live-music-michelle-lambert-2026-12-17/",
+      "source": "adoberoadwines",
+      "sponsored": false,
+      "firstSeen": "2026-12-13"
+    },
+    {
+      "id": "ev-8c3aeb6cd1",
+      "kind": "theater",
+      "title": "Talmi Entertainment Presents: Nutcracker! Magical Christmas Ballet 🔑",
+      "occurrences": [
+        {
+          "start": "2026-12-18T03:00:00.000Z"
+        }
+      ],
+      "venue": "Luther Burbank Center for the Arts",
+      "city": "Santa Rosa",
+      "neighborhood": null,
+      "zone": "pt-santa-rosa",
+      "lat": 38.49304,
+      "lng": -122.74931,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "romantic",
+        "cozy"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "A holiday ballet production of The Nutcracker at the Luther Burbank Center.",
+      "url": "https://lutherburbankcenter.org/event/nutcracker-magical26/",
+      "source": "lutherburbankcenter",
+      "sponsored": false,
+      "firstSeen": "2026-12-13"
+    },
+    {
+      "id": "ev-8ed55d108d",
+      "kind": "live-music",
+      "title": "Merging Music & Humanity for Global Healing with Tom McDermott and Aurora Nealand",
+      "occurrences": [
+        {
+          "start": "2026-12-18T16:00:00.000Z",
+          "end": "2026-12-19T06:00:00.000Z"
+        }
+      ],
+      "venue": "Polly Klaas Community Theater",
+      "address": "417 Western Avenue, Petaluma",
+      "city": "Petaluma",
+      "neighborhood": null,
+      "zone": "pt-petaluma",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "romantic",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "New Orleans musicians Tom McDermott and Aurora Nealand play a benefit concert for a Honduras hospital.",
+      "url": "https://www.pollyklaastheater.org/event/merging-music-humanity-for-global-healing-with-tom-mcdermott-and-aurora-nealand/",
+      "source": "pollyklaastheater",
+      "sponsored": false,
+      "firstSeen": "2026-12-13"
+    },
+    {
+      "id": "ev-1096be9267",
+      "kind": "wine-cider-tasting",
+      "title": "Inside the Bottle: Winemaker's Collection",
+      "occurrences": [
+        {
+          "start": "2026-12-19T02:00:00.000Z",
+          "end": "2026-12-19T03:30:00.000Z"
+        }
+      ],
+      "venue": "Gloria Ferrer Winery",
+      "address": "23555 Arnold Dr, Sonoma",
+      "city": "Sonoma",
+      "neighborhood": null,
+      "zone": "pt-sonoma-plaza",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "romantic",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "A behind-the-scenes tasting of Gloria Ferrer's rarest wines, with winemaker stories.",
+      "url": "https://www.gloriaferrer.com/events/inside-the-bottle-winemakers-collection/",
+      "source": "gloriaferrer",
+      "sponsored": false,
+      "firstSeen": "2026-12-13"
+    },
+    {
+      "id": "ev-e7b3e91b03",
+      "kind": "theater",
+      "title": "A Magical Cirque Christmas",
+      "occurrences": [
+        {
+          "start": "2026-12-19T03:30:00.000Z"
+        }
+      ],
+      "venue": "Luther Burbank Center for the Arts",
+      "city": "Santa Rosa",
+      "neighborhood": null,
+      "zone": "pt-santa-rosa",
+      "lat": 38.49304,
+      "lng": -122.74931,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "A circus-style holiday show with acrobats and aerial acts at Luther Burbank.",
+      "url": "https://lutherburbankcenter.org/event/magical-cirque-christmas26/",
+      "source": "lutherburbankcenter",
+      "sponsored": false,
+      "firstSeen": "2026-12-13"
+    },
+    {
+      "id": "ev-c95bd49d90",
+      "kind": "live-music",
+      "title": "Live Music - Dan Durkin",
+      "occurrences": [
+        {
+          "start": "2026-12-19T17:00:00.000Z",
+          "end": "2026-12-19T19:00:00.000Z"
+        }
+      ],
+      "venue": "Adobe Road Winery",
+      "address": "1 C St, Petaluma",
+      "city": "Petaluma",
+      "neighborhood": null,
+      "zone": "pt-petaluma",
+      "lat": 38.23448,
+      "lng": -122.63697,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "Dan Durkin plays live music at Adobe Road Winery on a December evening.",
+      "url": "https://adoberoadwines.com/events/live-music-dan-durkin-2026-12-19/",
+      "source": "adoberoadwines",
+      "sponsored": false,
+      "firstSeen": "2026-12-13"
+    },
+    {
+      "id": "ev-739aa85dad",
+      "kind": "cooking-class",
+      "title": "Cocktail Class 'Manhattans & Martinis'",
+      "occurrences": [
+        {
+          "start": "2026-12-19T20:00:00.000Z"
+        }
+      ],
+      "venue": "Barber Lee Spirits",
+      "address": "120 Washington St, Petaluma",
+      "city": "Petaluma",
+      "neighborhood": null,
+      "zone": "pt-petaluma",
+      "lat": 38.23547,
+      "lng": -122.64227,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "romantic",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "Hands-on cocktail class at Barber Lee Spirits covering Manhattans and Martinis.",
+      "url": "https://www.barberleespirits.com/events/cocktail-class-manhattans-martinis",
+      "source": "barberleespirits",
+      "sponsored": false,
+      "firstSeen": "2026-12-13"
+    },
+    {
+      "id": "ev-3455c8938e",
+      "kind": "theater",
+      "title": "Roustabout Theater's Apprentice Program Presents White Christmas, the Musical",
+      "occurrences": [
+        {
+          "start": "2026-12-20T03:30:00.000Z"
+        }
+      ],
+      "venue": "Luther Burbank Center for the Arts",
+      "city": "Santa Rosa",
+      "neighborhood": null,
+      "zone": "pt-santa-rosa",
+      "lat": 38.49304,
+      "lng": -122.74931,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "cozy",
+        "romantic"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "An apprentice theater company stages the musical White Christmas at Luther Burbank.",
+      "url": "https://lutherburbankcenter.org/event/roustabout-white-christmas26/2026-12-19/2/",
+      "source": "lutherburbankcenter",
+      "sponsored": false,
+      "firstSeen": "2026-12-13"
+    },
+    {
+      "id": "ev-358714b9ff",
+      "kind": "live-music",
+      "title": "Dave Koz and Friends Christmas Tour 2026 🔑",
+      "occurrences": [
+        {
+          "start": "2026-12-24T03:30:00.000Z"
+        }
+      ],
+      "venue": "Luther Burbank Center for the Arts",
+      "city": "Santa Rosa",
+      "neighborhood": null,
+      "zone": "pt-santa-rosa",
+      "lat": 38.49304,
+      "lng": -122.74931,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "romantic",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "Saxophonist Dave Koz and friends play a holiday concert at the Luther Burbank Center.",
+      "url": "https://lutherburbankcenter.org/event/dave-koz-and-friends-2026/",
+      "source": "lutherburbankcenter",
+      "sponsored": false,
+      "firstSeen": "2026-12-13"
+    },
+    {
+      "id": "ev-97ba6fac0c",
+      "kind": "seasonal",
+      "title": "Happy New Year, Charlie Brown!",
+      "occurrences": [
+        {
+          "start": "2026-12-31T18:00:00.000Z",
+          "end": "2027-01-01T00:00:00.000Z"
+        }
+      ],
+      "venue": "Charles M. Schulz Museum & Research Center",
+      "address": "2301 Hardies Lane, Santa Rosa",
+      "city": "Santa Rosa",
+      "neighborhood": null,
+      "zone": "pt-railroad-square",
+      "lat": 38.46035,
+      "lng": -122.73583,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "New Year's Eve party at the Schulz Museum with crafts, photos with Snoopy and balloon drops.",
+      "url": "https://schulzmuseum.org/event/happy-new-year-charlie-brown-7/",
+      "source": "schulzmuseum",
+      "sponsored": false,
+      "firstSeen": "2026-12-13"
+    },
+    {
+      "id": "ev-ce0fc1cad0",
+      "kind": "dance",
+      "title": "Cheers to 120 Years!",
+      "occurrences": [
+        {
+          "start": "2027-01-01T03:00:00.000Z",
+          "end": "2027-01-01T05:00:00.000Z"
+        }
+      ],
+      "venue": "Petaluma Historical Library and Museum",
+      "address": "20 4th St, Petaluma",
+      "city": "Petaluma",
+      "neighborhood": null,
+      "zone": "pt-petaluma",
+      "lat": 38.23258,
+      "lng": -122.64002,
+      "cost": {
+        "free": false,
+        "minPerPerson": 65,
+        "maxPerPerson": 65,
+        "note": null
+      },
+      "rsvpRequired": true,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "romantic"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "A New Year's Eve party with live music, dancing and bubbly, supporting the Petaluma Museum.",
+      "url": "https://www.petalumamuseum.com/calendar-event/cheers-to-120-years/",
+      "source": "petalumamuseum",
+      "sponsored": false,
+      "firstSeen": "2026-12-13"
+    }
+  ]
 }
