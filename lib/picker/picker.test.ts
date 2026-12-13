@@ -602,12 +602,16 @@ test("the hand-added gems show up when they are really on", () => {
   assert.equal(whenText(bowls, "2026-12-10"), "Sunday, 10am to 12pm");
   assert.equal(costText(bowls), "Free");
   assert.ok(sunday.some((c) => c.refId === "botanic-garden-sunday-tour"));
-  const walk = sunday.find((c) => c.refId === "hand-bpw-2026-12-13");
-  assert.ok(walk, "the Path Wanderers walk is missing on its day");
-  assert.equal(walk.kind.id, "guided-walk");
-  assert.equal(whenText(walk, "2026-12-10"), "Sunday, 8:30am to 1pm");
-  assert.equal(walk.place?.label, "Berkeley Rose Garden", "a venue named for its town does not repeat it");
-  assert.equal(costText(walk), "Free");
+  // A hand-added event leaves the catalog once it is over (the daily run prunes the past), so the
+  // walk is only checked while it is still listed.
+  if (catalog.events.some((e) => e.id === "hand-bpw-2026-12-13")) {
+    const walk = sunday.find((c) => c.refId === "hand-bpw-2026-12-13");
+    assert.ok(walk, "the Path Wanderers walk is missing on its day");
+    assert.equal(walk.kind.id, "guided-walk");
+    assert.equal(whenText(walk, "2026-12-10"), "Sunday, 8:30am to 1pm");
+    assert.equal(walk.place?.label, "Berkeley Rose Garden", "a venue named for its town does not repeat it");
+    assert.equal(costText(walk), "Free");
+  }
   // And not on a day they are not on.
   const saturday = on("2026-12-12", "morning");
   assert.ok(!saturday.some((c) => c.refId === "berkeley-lawn-bowling-free-lessons" || c.refId === "hand-bpw-2026-12-13"));
