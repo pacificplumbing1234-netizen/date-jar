@@ -1,4 +1,540 @@
 {
-  "generatedAt": null,
-  "events": []
+  "generatedAt": "2026-12-13T20:17:19.675Z",
+  "events": [
+    {
+      "id": "ev-d33f93404b",
+      "kind": "brunch",
+      "title": "Brunch with Live Music",
+      "occurrences": [
+        {
+          "start": "2026-12-13T19:00:00.000Z",
+          "end": "2026-12-13T22:00:00.000Z"
+        },
+        {
+          "start": "2026-12-20T19:00:00.000Z",
+          "end": "2026-12-20T22:00:00.000Z"
+        },
+        {
+          "start": "2026-12-27T19:00:00.000Z",
+          "end": "2026-12-27T22:00:00.000Z"
+        },
+        {
+          "start": "2027-01-03T19:00:00.000Z",
+          "end": "2027-01-03T22:00:00.000Z"
+        }
+      ],
+      "venue": "Golden Beaver Distillery, Park Avenue Still House",
+      "address": "2420 Park Ave., Chico",
+      "city": "Chico",
+      "neighborhood": null,
+      "zone": "ch-chico",
+      "lat": 39.71727,
+      "lng": -121.81968,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "cozy"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "Late brunch with live music at the Golden Beaver Distillery's Park Avenue Still House in Chico.",
+      "url": "https://goldenbeaverdistillery.com/event/brunch-with-live-music-63/",
+      "source": "goldenbeaverdistillery",
+      "sponsored": false,
+      "firstSeen": "2026-12-13"
+    },
+    {
+      "id": "ev-54e3591e82",
+      "kind": "theater",
+      "title": "Legacy Stage presents A Christmas Carol",
+      "occurrences": [
+        {
+          "start": "2026-12-13T22:00:00.000Z"
+        }
+      ],
+      "venue": "Laxson Auditorium",
+      "city": "Chico",
+      "neighborhood": null,
+      "zone": "ch-chico-state",
+      "lat": 39.72992,
+      "lng": -121.8437,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": true,
+      "setting": "inside",
+      "vibes": [
+        "romantic",
+        "cozy"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "Legacy Stage stages Dickens' A Christmas Carol at Laxson Auditorium, showings December 11 to 13.",
+      "url": "https://www.chicoperformances.com/event/christmas-carol-4/",
+      "source": "chicoperformances",
+      "sponsored": false,
+      "firstSeen": "2026-12-13"
+    },
+    {
+      "id": "ev-f8d025928c",
+      "kind": "game-cafe",
+      "title": "Trivia Night",
+      "occurrences": [
+        {
+          "start": "2026-12-17T03:00:00.000Z",
+          "end": "2026-12-17T05:00:00.000Z"
+        },
+        {
+          "start": "2026-12-24T03:00:00.000Z",
+          "end": "2026-12-24T05:00:00.000Z"
+        },
+        {
+          "start": "2026-12-31T03:00:00.000Z",
+          "end": "2026-12-31T05:00:00.000Z"
+        }
+      ],
+      "venue": "Golden Beaver Distillery, Park Avenue Still House",
+      "address": "2420 Park Ave., Chico",
+      "city": "Chico",
+      "neighborhood": null,
+      "zone": "ch-chico",
+      "lat": 39.71727,
+      "lng": -121.81968,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "Weekly trivia night at the Golden Beaver Distillery's Park Avenue Still House in Chico.",
+      "url": "https://goldenbeaverdistillery.com/event/trivia-night-64/",
+      "source": "goldenbeaverdistillery",
+      "sponsored": false,
+      "firstSeen": "2026-12-13"
+    },
+    {
+      "id": "ev-2665a706ca",
+      "kind": "live-music",
+      "title": "LOW FREQUENCY FANTASY",
+      "occurrences": [
+        {
+          "start": "2026-12-17T05:00:00.000Z"
+        }
+      ],
+      "venue": "The Breakbeat",
+      "address": "112 W 2nd Street, Chico",
+      "city": "Chico",
+      "neighborhood": null,
+      "zone": "ch-downtown-chico",
+      "lat": 39.73028,
+      "lng": -121.84065,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "active"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "Dubstep, UK garage and drum and bass night at The Breakbeat with several DJs. All ages, $10 at the door.",
+      "url": "https://www.thebreakbeatchico.com/events-BF3bA/av654ubvsqavlxwnv12kdlpi5cvv4r",
+      "source": "thebreakbeatchico",
+      "sponsored": false,
+      "firstSeen": "2026-12-13"
+    },
+    {
+      "id": "ev-1403353ff6",
+      "kind": "live-music",
+      "title": "Camila Fernández y su Mariachi: Una auténtica fiesta mexicana",
+      "occurrences": [
+        {
+          "start": "2026-12-18T03:30:00.000Z"
+        }
+      ],
+      "venue": "Laxson Auditorium",
+      "city": "Chico",
+      "neighborhood": null,
+      "zone": "ch-chico-state",
+      "lat": 39.72992,
+      "lng": -121.8437,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": true,
+      "setting": "inside",
+      "vibes": [
+        "romantic",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "Mexican regional music concert by Camila Fernández and her mariachi at Laxson Auditorium.",
+      "url": "https://www.chicoperformances.com/event/camila-fernandez/",
+      "source": "chicoperformances",
+      "sponsored": false,
+      "firstSeen": "2026-12-13"
+    },
+    {
+      "id": "ev-f285673b38",
+      "kind": "theater",
+      "title": "The Nutcracker",
+      "occurrences": [
+        {
+          "start": "2026-12-19T03:15:00.000Z",
+          "end": "2026-12-19T05:15:00.000Z"
+        }
+      ],
+      "venue": "Paradise Performing Arts Center",
+      "address": "777 Nunneley Rd, Paradise",
+      "city": "Paradise",
+      "neighborhood": null,
+      "zone": "ch-paradise",
+      "lat": 39.75631,
+      "lng": -121.61041,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": true,
+      "setting": "inside",
+      "vibes": [
+        "romantic",
+        "cozy"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "Northern California Ballet performs The Nutcracker at Paradise Performing Arts Center, December 18 to 20.",
+      "url": "https://www.paradiseperformingarts.com/event/the-nutcracker-2/",
+      "source": "paradiseperformingarts",
+      "sponsored": false,
+      "firstSeen": "2026-12-13"
+    },
+    {
+      "id": "ev-b178635841",
+      "kind": "dance",
+      "title": "DJ Juan Gonzalez",
+      "occurrences": [
+        {
+          "start": "2026-12-19T05:00:00.000Z",
+          "end": "2026-12-19T07:59:00.000Z"
+        }
+      ],
+      "venue": "Feather Falls Brewing Co.",
+      "address": "3 Alverda Drive, Oroville",
+      "city": "Oroville",
+      "neighborhood": null,
+      "zone": "ch-oroville",
+      "lat": 39.46649,
+      "lng": -121.51779,
+      "cost": {
+        "free": true,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "active"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "Free dance party with DJ Juan Gonzalez in the Bow and Arrow Lounge at Feather Falls Brewing Co.",
+      "url": "https://featherfallscasino.com/events/dj-juan-gonzalez-10/",
+      "source": "featherfallscasino",
+      "sponsored": false,
+      "firstSeen": "2026-12-13"
+    },
+    {
+      "id": "ev-834beb192f",
+      "kind": "dance",
+      "title": "Modern Methods - High Strangeness - DJ Erock Lee",
+      "occurrences": [
+        {
+          "start": "2026-12-19T05:30:00.000Z"
+        }
+      ],
+      "venue": "The Breakbeat",
+      "address": "112 W 2nd Street, Chico",
+      "city": "Chico",
+      "neighborhood": null,
+      "zone": "ch-downtown-chico",
+      "lat": 39.73028,
+      "lng": -121.84065,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "active"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "Local DJs spin a festive dance night at The Breakbeat with heavy grooves, $5 at the door.",
+      "url": "https://www.thebreakbeatchico.com/events-BF3bA/modern-methods-high-strangeness-dj-erock-lee",
+      "source": "thebreakbeatchico",
+      "sponsored": false,
+      "firstSeen": "2026-12-13"
+    },
+    {
+      "id": "ev-89ec8dcfa7",
+      "kind": "game-cafe",
+      "title": "Chico Yo-Yo Club",
+      "occurrences": [
+        {
+          "start": "2026-12-19T20:00:00.000Z",
+          "end": "2026-12-19T22:00:00.000Z"
+        }
+      ],
+      "venue": "National Yo-Yo Museum",
+      "address": "320 Broadway Street, Chico",
+      "city": "Chico",
+      "neighborhood": null,
+      "zone": "ch-downtown-chico",
+      "lat": 39.72856,
+      "lng": -121.84047,
+      "cost": {
+        "free": true,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "outside",
+      "vibes": [
+        "social",
+        "chill"
+      ],
+      "minutes": 120,
+      "dateScore": 6,
+      "summary": "Weekly yo-yo meetup in Diamond Alley outside the National Yo-Yo Museum. All ages, free lessons, bring your own yo-yo.",
+      "url": "https://nationalyoyo.org/events/chico-yo-yo-club/",
+      "source": "nationalyoyo",
+      "sponsored": false,
+      "firstSeen": "2026-12-13"
+    },
+    {
+      "id": "ev-e6d11f72ff",
+      "kind": "theater",
+      "title": "Miss Dee's Ho Ho Ho Show",
+      "occurrences": [
+        {
+          "start": "2026-12-20T04:00:00.000Z"
+        }
+      ],
+      "venue": "The Breakbeat",
+      "address": "112 W 2nd Street, Chico",
+      "city": "Chico",
+      "neighborhood": null,
+      "zone": "ch-downtown-chico",
+      "lat": 39.73028,
+      "lng": -121.84065,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": true,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "adventurous"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "Miss Dee's holiday drag and burlesque show at The Breakbeat, with pre-sale tickets.",
+      "url": "https://www.thebreakbeatchico.com/events-BF3bA/miss-dees-ho-ho-ho-show",
+      "source": "thebreakbeatchico",
+      "sponsored": false,
+      "firstSeen": "2026-12-13"
+    },
+    {
+      "id": "ev-470768ee63",
+      "kind": "dance",
+      "title": "DJ UNeK",
+      "occurrences": [
+        {
+          "start": "2026-12-20T05:00:00.000Z",
+          "end": "2026-12-20T07:59:00.000Z"
+        }
+      ],
+      "venue": "Feather Falls Brewing Co.",
+      "address": "3 Alverda Drive, Oroville",
+      "city": "Oroville",
+      "neighborhood": null,
+      "zone": "ch-oroville",
+      "lat": 39.46649,
+      "lng": -121.51779,
+      "cost": {
+        "free": true,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "active"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "Free dance party with DJ UNeK in the Bow and Arrow Lounge at Feather Falls Brewing Co.",
+      "url": "https://featherfallscasino.com/events/dj-unek-98/",
+      "source": "featherfallscasino",
+      "sponsored": false,
+      "firstSeen": "2026-12-13"
+    },
+    {
+      "id": "ev-fa15c3b01c",
+      "kind": "dance",
+      "title": "DJ LeRoy Scott",
+      "occurrences": [
+        {
+          "start": "2026-12-26T05:00:00.000Z",
+          "end": "2026-12-26T07:59:00.000Z"
+        },
+        {
+          "start": "2027-01-01T05:00:00.000Z",
+          "end": "2027-01-01T07:59:00.000Z"
+        }
+      ],
+      "venue": "Feather Falls Brewing Co.",
+      "address": "3 Alverda Drive, Oroville",
+      "city": "Oroville",
+      "neighborhood": null,
+      "zone": "ch-oroville",
+      "lat": 39.46649,
+      "lng": -121.51779,
+      "cost": {
+        "free": true,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "active"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "Free dance party with DJ LeRoy Scott in the Bow and Arrow Lounge at Feather Falls Brewing Co.",
+      "url": "https://featherfallscasino.com/events/dj-leroy-scott-87/",
+      "source": "featherfallscasino",
+      "sponsored": false,
+      "firstSeen": "2026-12-13"
+    },
+    {
+      "id": "ev-e239b81b1a",
+      "kind": "live-music-free",
+      "title": "Nathan Owens Detroit Motown Legends",
+      "occurrences": [
+        {
+          "start": "2026-12-26T06:00:00.000Z",
+          "end": "2026-12-26T07:59:00.000Z"
+        }
+      ],
+      "venue": "Feather Falls Brewing Co.",
+      "address": "3 Alverda Drive, Oroville",
+      "city": "Oroville",
+      "neighborhood": null,
+      "zone": "ch-oroville",
+      "lat": 39.46649,
+      "lng": -121.51779,
+      "cost": {
+        "free": true,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "romantic"
+      ],
+      "minutes": 120,
+      "dateScore": 8,
+      "summary": "Free Motown and soul revue by Nathan Owens at Feather Falls Brewing Co. on Christmas night.",
+      "url": "https://featherfallscasino.com/events/nathan-owens-detroit-motown-legends-2/",
+      "source": "featherfallscasino",
+      "sponsored": false,
+      "firstSeen": "2026-12-13"
+    },
+    {
+      "id": "ev-02ad1a9a9a",
+      "kind": "dance",
+      "title": "DJ Az Redsmoke",
+      "occurrences": [
+        {
+          "start": "2026-12-27T05:00:00.000Z",
+          "end": "2026-12-27T07:59:00.000Z"
+        }
+      ],
+      "venue": "Feather Falls Brewing Co.",
+      "address": "3 Alverda Drive, Oroville",
+      "city": "Oroville",
+      "neighborhood": null,
+      "zone": "ch-oroville",
+      "lat": 39.46649,
+      "lng": -121.51779,
+      "cost": {
+        "free": true,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "active"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "Free dance party with DJ Az Redsmoke in the Bow and Arrow Lounge at Feather Falls Brewing Co.",
+      "url": "https://featherfallscasino.com/events/dj-az-redsmoke-67/",
+      "source": "featherfallscasino",
+      "sponsored": false,
+      "firstSeen": "2026-12-13"
+    }
+  ]
 }

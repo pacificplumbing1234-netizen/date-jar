@@ -1,23 +1,15 @@
 {
   "date": "2026-12-13",
   "area": "livermore",
-  "startedAt": "2026-12-13T19:51:56.322Z",
+  "startedAt": "2026-12-13T20:17:19.675Z",
   "dry": false,
   "model": "claude-haiku-5-5",
-  "tag": {
-    "input": 22,
-    "batches": 1,
-    "failedBatches": 0,
-    "skipped": 0,
-    "tagged": 22,
-    "kept": 19
-  },
   "pages": {
     "asked": 0,
     "times": 0,
     "prices": 0,
     "places": 0,
-    "matched": 19,
+    "matched": 0,
     "again": 0,
     "off": 0,
     "notAllowed": 0,
@@ -25,40 +17,16 @@
     "waiting": 0
   },
   "counts": {
-    "inbox": 52,
-    "undated": 17,
+    "inbox": 11,
+    "undated": 0,
     "past": 0,
     "tooFar": 11,
     "hidden": 0,
     "confirmedRules": 0,
-    "listings": 24
+    "listings": 0
   },
-  "newEvents": [
-    "7 [botanical-garden] 2027 Pacific Bonsai Expo (tv-pleasanton)",
-    "6 [theater] #IMOMSOHARD: The Crashing Out Tour (tv-downtown-livermore)",
-    "6 [theater] The Broadway Boys (tv-downtown-livermore)",
-    "7 [theater] Piff the Magic Dragon (tv-downtown-livermore)",
-    "7 [live-music] Sue Foley: One Guitar Woman (tv-downtown-livermore)",
-    "6 [live-music] Del Valle Fine Arts Duo Beaux Arts, piano (tv-downtown-livermore)",
-    "7 [live-music] Pacific Chamber Orchestra Mozart Unleashed (tv-downtown-livermore)",
-    "7 [live-music] Livermore-Amador Symphony Soaring at Sunrise (tv-downtown-livermore)",
-    "6 [live-music] Revisiting Creedence (tv-downtown-livermore)",
-    "7 [theater] LVO La Fanciulla Del West Girl of the Golden West (tv-downtown-livermore)",
-    "7 [live-music] Mads Tolling & John R. Burr Ramblin' AND Matt Finders & Friends (tv-downtown-livermore)",
-    "7 [live-music] Five For Fighting with Strings (tv-downtown-livermore)",
-    "6 [talk-lecture] A Conversation with Tara Lipinski (tv-downtown-livermore)",
-    "8 [live-music] International Guitar Night (tv-downtown-livermore)",
-    "7 [seasonal] An Evening with Peter Billingsley and A Christmas Story (tv-downtown-livermore)",
-    "8 [live-music] Ladysmith Black Mambazo (tv-downtown-livermore)",
-    "6 [live-music] Campana Sobre Campana (tv-downtown-livermore)",
-    "7 [live-music] Kat Edmonson Have Your Merry Christmas With Me (tv-downtown-livermore)",
-    "6 [live-music] Skylar Tang (tv-downtown-livermore)"
-  ],
-  "rejected": [
-    "3 Comedy Workshop: Workshop for learners, not a show",
-    "3 Winter Break Art at the Bothwell: Winter break art program, likely for kids",
-    "2 Stüssy Outlet Sale​: Retail clothing sale, mostly brand promotion"
-  ],
+  "newEvents": [],
+  "rejected": [],
   "confirmedRules": [],
   "unknownZones": [],
   "totals": {
@@ -67,14 +35,14 @@
   },
   "usage": {
     "calls": 1,
-    "inputTokens": 2735,
-    "outputTokens": 8322,
-    "cacheReadTokens": 0,
-    "cacheWriteTokens": 3598,
-    "estimatedCostUsd": 0.0049
+    "inputTokens": 2914,
+    "outputTokens": 7822,
+    "cacheReadTokens": 3593,
+    "cacheWriteTokens": 0,
+    "estimatedCostUsd": 0.0042
   },
   "warnings": [
     "only 18 date-worthy events in the next 14 days (target 25). If this lasts three days, add sources before loosening the bar."
   ],
-  "finishedAt": "2026-12-13T19:52:28.089Z"
+  "finishedAt": "2026-12-13T20:17:52.995Z"
 }

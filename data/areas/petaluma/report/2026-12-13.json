@@ -1,23 +1,15 @@
 {
   "date": "2026-12-13",
   "area": "petaluma",
-  "startedAt": "2026-12-13T19:51:56.322Z",
+  "startedAt": "2026-12-13T20:17:19.675Z",
   "dry": false,
   "model": "claude-haiku-5-5",
-  "tag": {
-    "input": 31,
-    "batches": 2,
-    "failedBatches": 0,
-    "skipped": 0,
-    "tagged": 31,
-    "kept": 14
-  },
   "pages": {
-    "asked": 10,
+    "asked": 0,
     "times": 0,
-    "prices": 1,
-    "places": 3,
-    "matched": 11,
+    "prices": 0,
+    "places": 0,
+    "matched": 0,
     "again": 0,
     "off": 0,
     "notAllowed": 0,
@@ -25,49 +17,16 @@
     "waiting": 0
   },
   "counts": {
-    "inbox": 63,
-    "undated": 5,
+    "inbox": 12,
+    "undated": 0,
     "past": 0,
     "tooFar": 12,
     "hidden": 0,
     "confirmedRules": 0,
-    "listings": 46
+    "listings": 0
   },
-  "newEvents": [
-    "6 [seasonal] Happy New Year, Charlie Brown! (pt-railroad-square)",
-    "8 [comedy-show] Murray & Peter Present A Drag Queen Christmas (pt-santa-rosa)",
-    "7 [theater] Talmi Entertainment Presents: Nutcracker! Magical Christmas Ballet 🔑 (pt-santa-rosa)",
-    "6 [theater] A Magical Cirque Christmas (pt-santa-rosa)",
-    "7 [theater] Roustabout Theater's Apprentice Program Presents White Christmas, the Musical (pt-santa-rosa)",
-    "8 [live-music] Dave Koz and Friends Christmas Tour 2026 🔑 (pt-santa-rosa)",
-    "8 [live-music] Merging Music & Humanity for Global Healing with Tom McDermott and Aurora Nealand (pt-petaluma)",
-    "6 [holiday-market-lights] Petaluma's 5th Annual Holiday Maker's Fair (pt-downtown-petaluma)",
-    "6 [cooking-class] Cocktail Class 'Manhattans & Martinis' (pt-downtown-petaluma)",
-    "6 [dinner-out] Wit & Wisdom Wine Dinner Series (Sonoma) (pt-sonoma-plaza)",
-    "8 [dance] Cheers to 120 Years! (pt-downtown-petaluma)",
-    "6 [wine-cider-tasting] Inside the Bottle: Winemaker's Collection (pt-sonoma-plaza)",
-    "7 [live-music] Live Music - Dan Durkin (pt-downtown-petaluma)",
-    "7 [live-music] Ugly Sweater Party Feat. Live Music w/ Michelle Lambert (pt-downtown-petaluma)"
-  ],
-  "rejected": [
-    "4 Gold Rush Tasting: Mostly a winery sales pitch for club members",
-    "3 Mobile Tasting Experience in a City Near You: Vague winery promotion with too few details",
-    "2 Winter Release Party (Wine Club Event): Members-only wine club pickup",
-    "1 Winter Break Camps for Kids: Kids-only holiday camps",
-    "1 LEGO Animation 1 (Grades 1-6): Sold out kids camp",
-    "1 Winter Wonderland Mini (Grades TK-K): Sold out kids camp",
-    "1 Reindeer Games (Grades 1-3): Sold out kids camp",
-    "1 Arctic Adventures (Grades TK-K): Sold out kids camp",
-    "1 Holiday Gift-Making (Grades 1-6): Sold out kids camp",
-    "1 Kids Cook for the Holidays Mini (Grades TK-K): Sold out kids camp",
-    "1 Kids Cook for the Holidays (Grades 1-3): Sold out kids camp",
-    "1 Little Elves Workshop (Grades TK-K): Sold out kids camp",
-    "1 Winter Wonderland (Grades 1-3): Kids-only winter camp",
-    "1 Winter STEAM Lab (Grades 4-6): Kids-only science camp",
-    "1 Reindeer Games Mini (Grades TK-K): Sold out kids camp",
-    "1 Winter Watercolors (Grades 1-6): Sold out kids camp",
-    "1 Winter Science Mini (Grades TK-K): Sold out kids camp"
-  ],
+  "newEvents": [],
+  "rejected": [],
   "confirmedRules": [],
   "unknownZones": [],
   "totals": {
@@ -75,13 +34,15 @@
     "next14Days": 12
   },
   "usage": {
-    "calls": 3,
-    "inputTokens": 10317,
-    "outputTokens": 22386,
-    "cacheReadTokens": 0,
-    "cacheWriteTokens": 10792,
-    "estimatedCostUsd": 0.0136
+    "calls": 1,
+    "inputTokens": 2914,
+    "outputTokens": 7822,
+    "cacheReadTokens": 3593,
+    "cacheWriteTokens": 0,
+    "estimatedCostUsd": 0.0042
   },
-  "warnings": [],
-  "finishedAt": "2026-12-13T19:53:12.260Z"
+  "warnings": [
+    "only 12 date-worthy events in the next 14 days (target 25). If this lasts three days, add sources before loosening the bar."
+  ],
+  "finishedAt": "2026-12-13T20:17:53.019Z"
 }

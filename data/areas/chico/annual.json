@@ -8,6 +8,8 @@
     "city": "Chico",
     "neighborhood": "Downtown",
     "geocodeQuery": "Chico City Plaza, Chico, California",
+    "lat": 39.72879,
+    "lng": -121.83918,
     "cost": {
       "free": false,
       "minPerPerson": 15,
@@ -48,9 +50,7 @@
       4,
       5,
       6
-    ],
-    "lat": 39.72879,
-    "lng": -121.83918
+    ]
   },
   {
     "id": "snow-goose-festival-chico",
@@ -61,6 +61,8 @@
     "city": "Chico",
     "neighborhood": null,
     "geocodeQuery": "Chico, California",
+    "lat": 39.72849,
+    "lng": -121.83748,
     "cost": {
       "free": null,
       "minPerPerson": null,
@@ -92,9 +94,7 @@
     },
     "dailyStart": null,
     "dailyEnd": null,
-    "daysOfWeek": null,
-    "lat": 39.72849,
-    "lng": -121.83748
+    "daysOfWeek": null
   },
   {
     "id": "silver-dollar-fair-chico",
@@ -105,6 +105,8 @@
     "city": "Chico",
     "neighborhood": null,
     "geocodeQuery": "2357 Fair Street, Chico, California",
+    "lat": 39.71642,
+    "lng": -121.81493,
     "cost": {
       "free": null,
       "minPerPerson": null,
@@ -132,9 +134,7 @@
     "nextDates": null,
     "dailyStart": null,
     "dailyEnd": null,
-    "daysOfWeek": null,
-    "lat": 39.71642,
-    "lng": -121.81493
+    "daysOfWeek": null
   },
   {
     "id": "butte-county-fair-gridley",
@@ -145,6 +145,8 @@
     "city": "Gridley",
     "neighborhood": null,
     "geocodeQuery": "199 East Hazel Street, Gridley, California",
+    "lat": 39.36588,
+    "lng": -121.68589,
     "cost": {
       "free": null,
       "minPerPerson": null,
@@ -175,9 +177,7 @@
     },
     "dailyStart": "16:00",
     "dailyEnd": "23:00",
-    "daysOfWeek": null,
-    "lat": 39.36588,
-    "lng": -121.68589
+    "daysOfWeek": null
   },
   {
     "id": "johnny-appleseed-days-paradise",
@@ -188,6 +188,8 @@
     "city": "Paradise",
     "neighborhood": null,
     "geocodeQuery": "6626 Skyway, Paradise, California",
+    "lat": 39.76123,
+    "lng": -121.62274,
     "cost": {
       "free": null,
       "minPerPerson": null,
@@ -219,9 +221,7 @@
     },
     "dailyStart": "10:00",
     "dailyEnd": "16:00",
-    "daysOfWeek": null,
-    "lat": 39.76123,
-    "lng": -121.62274
+    "daysOfWeek": null
   },
   {
     "id": "taste-of-downtown-chico",
@@ -232,6 +232,8 @@
     "city": "Chico",
     "neighborhood": "Downtown",
     "geocodeQuery": "City Plaza, Chico, California",
+    "lat": 39.72831,
+    "lng": -121.83888,
     "cost": {
       "free": null,
       "minPerPerson": null,
@@ -259,9 +261,7 @@
     "nextDates": null,
     "dailyStart": null,
     "dailyEnd": null,
-    "daysOfWeek": null,
-    "lat": 39.72831,
-    "lng": -121.83888
+    "daysOfWeek": null
   },
   {
     "id": "art-and-wine-walk-chico",
@@ -272,6 +272,8 @@
     "city": "Chico",
     "neighborhood": "Downtown",
     "geocodeQuery": "City Plaza, Chico, California",
+    "lat": 39.72831,
+    "lng": -121.83888,
     "cost": {
       "free": false,
       "minPerPerson": null,
@@ -300,9 +302,7 @@
     "nextDates": null,
     "dailyStart": null,
     "dailyEnd": null,
-    "daysOfWeek": null,
-    "lat": 39.72831,
-    "lng": -121.83888
+    "daysOfWeek": null
   },
   {
     "id": "christmas-preview-chico",
@@ -313,6 +313,8 @@
     "city": "Chico",
     "neighborhood": "Downtown",
     "geocodeQuery": "City Plaza, Chico, California",
+    "lat": 39.72831,
+    "lng": -121.83888,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -341,9 +343,7 @@
     "nextDates": null,
     "dailyStart": null,
     "dailyEnd": null,
-    "daysOfWeek": null,
-    "lat": 39.72831,
-    "lng": -121.83888
+    "daysOfWeek": null
   },
   {
     "id": "community-tree-lighting-chico",
@@ -354,6 +354,8 @@
     "city": "Chico",
     "neighborhood": "Downtown",
     "geocodeQuery": "City Plaza, Chico, California",
+    "lat": 39.72831,
+    "lng": -121.83888,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -382,9 +384,7 @@
     "nextDates": null,
     "dailyStart": null,
     "dailyEnd": null,
-    "daysOfWeek": null,
-    "lat": 39.72831,
-    "lng": -121.83888
+    "daysOfWeek": null
   },
   {
     "id": "chico-soulstice-festival",
@@ -395,6 +395,8 @@
     "city": "Chico",
     "neighborhood": "Meriam Park",
     "geocodeQuery": "Chico, California",
+    "lat": 39.72849,
+    "lng": -121.83748,
     "cost": {
       "free": false,
       "minPerPerson": 30,
@@ -426,9 +428,7 @@
     },
     "dailyStart": "15:00",
     "dailyEnd": "21:30",
-    "daysOfWeek": null,
-    "lat": 39.72849,
-    "lng": -121.83748
+    "daysOfWeek": null
   },
   {
     "id": "butte-county-museum-weekend",
@@ -439,6 +439,8 @@
     "city": "Chico",
     "neighborhood": null,
     "geocodeQuery": "Chico, California",
+    "lat": 39.72849,
+    "lng": -121.83748,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -470,9 +472,7 @@
     },
     "dailyStart": "10:00",
     "dailyEnd": "16:00",
-    "daysOfWeek": null,
-    "lat": 39.72849,
-    "lng": -121.83748
+    "daysOfWeek": null
   },
   {
     "id": "wildflower-nature-festival-oroville",
@@ -483,6 +483,8 @@
     "city": "Oroville",
     "neighborhood": null,
     "geocodeQuery": "Riverbend Park, Oroville, California",
+    "lat": 39.50408,
+    "lng": -121.57639,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -514,9 +516,7 @@
     },
     "dailyStart": "10:00",
     "dailyEnd": "16:00",
-    "daysOfWeek": null,
-    "lat": 39.50408,
-    "lng": -121.57639
+    "daysOfWeek": null
   },
   {
     "id": "chico-art-festival",
@@ -527,6 +527,8 @@
     "city": "Chico",
     "neighborhood": null,
     "geocodeQuery": "2341 Floral Avenue, Chico, California",
+    "lat": 39.75978,
+    "lng": -121.83084,
     "cost": {
       "free": null,
       "minPerPerson": null,
@@ -558,9 +560,7 @@
     },
     "dailyStart": null,
     "dailyEnd": null,
-    "daysOfWeek": null,
-    "lat": 39.75978,
-    "lng": -121.83084
+    "daysOfWeek": null
   },
   {
     "id": "paradise-chocolate-fest",
@@ -571,6 +571,8 @@
     "city": "Paradise",
     "neighborhood": null,
     "geocodeQuery": "6626 Skyway, Paradise, California",
+    "lat": 39.76123,
+    "lng": -121.62274,
     "cost": {
       "free": false,
       "minPerPerson": 5,
@@ -599,9 +601,7 @@
     "nextDates": null,
     "dailyStart": null,
     "dailyEnd": null,
-    "daysOfWeek": null,
-    "lat": 39.76123,
-    "lng": -121.62274
+    "daysOfWeek": null
   },
   {
     "id": "open-studios-art-tour-chico",
@@ -612,6 +612,8 @@
     "city": "Chico",
     "neighborhood": null,
     "geocodeQuery": "450 Orange Street, Chico, California",
+    "lat": 39.72342,
+    "lng": -121.84621,
     "cost": {
       "free": false,
       "minPerPerson": null,
@@ -640,9 +642,7 @@
     "nextDates": null,
     "dailyStart": null,
     "dailyEnd": null,
-    "daysOfWeek": null,
-    "lat": 39.72342,
-    "lng": -121.84621
+    "daysOfWeek": null
   },
   {
     "id": "butte-county-wine-trail",
@@ -653,6 +653,8 @@
     "city": "Chico",
     "neighborhood": null,
     "geocodeQuery": "Chico, California",
+    "lat": 39.72849,
+    "lng": -121.83748,
     "cost": {
       "free": false,
       "minPerPerson": null,
@@ -681,9 +683,7 @@
     "nextDates": null,
     "dailyStart": null,
     "dailyEnd": null,
-    "daysOfWeek": null,
-    "lat": 39.72849,
-    "lng": -121.83748
+    "daysOfWeek": null
   },
   {
     "id": "wildflower-century-chico",
@@ -694,6 +694,8 @@
     "city": "Chico",
     "neighborhood": null,
     "geocodeQuery": "2357 Fair Street, Chico, California",
+    "lat": 39.71642,
+    "lng": -121.81493,
     "cost": {
       "free": false,
       "minPerPerson": null,
@@ -725,8 +727,6 @@
     },
     "dailyStart": null,
     "dailyEnd": null,
-    "daysOfWeek": null,
-    "lat": 39.71642,
-    "lng": -121.81493
+    "daysOfWeek": null
   }
 ]

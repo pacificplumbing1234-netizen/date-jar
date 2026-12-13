@@ -8,6 +8,8 @@
     "city": "Chico",
     "neighborhood": "Downtown",
     "geocodeQuery": "Wall Street, Chico",
+    "lat": 39.73124,
+    "lng": -121.83972,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -37,9 +39,7 @@
     "endTime": "13:00",
     "monthsOff": [],
     "seasonStart": null,
-    "seasonEnd": null,
-    "lat": 39.73124,
-    "lng": -121.83972
+    "seasonEnd": null
   },
   {
     "id": "chico-wednesday-farmers-market",
@@ -50,6 +50,8 @@
     "city": "Chico",
     "neighborhood": "North Valley Plaza",
     "geocodeQuery": "North Valley Plaza, Chico, California",
+    "lat": 39.75975,
+    "lng": -121.84645,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -78,9 +80,7 @@
     "endTime": "12:00",
     "monthsOff": [],
     "seasonStart": null,
-    "seasonEnd": null,
-    "lat": 39.75975,
-    "lng": -121.84645
+    "seasonEnd": null
   },
   {
     "id": "chico-thursday-night-market",
@@ -91,6 +91,8 @@
     "city": "Chico",
     "neighborhood": "Downtown",
     "geocodeQuery": "City Plaza, Chico, California",
+    "lat": 39.72831,
+    "lng": -121.83888,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -127,9 +129,7 @@
       12
     ],
     "seasonStart": null,
-    "seasonEnd": null,
-    "lat": 39.72831,
-    "lng": -121.83888
+    "seasonEnd": null
   },
   {
     "id": "chico-friday-night-concerts",
@@ -140,6 +140,8 @@
     "city": "Chico",
     "neighborhood": "Downtown",
     "geocodeQuery": "Chico City Plaza, Chico, California",
+    "lat": 39.7287,
+    "lng": -121.83863,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -178,9 +180,7 @@
       12
     ],
     "seasonStart": null,
-    "seasonEnd": null,
-    "lat": 39.7287,
-    "lng": -121.83863
+    "seasonEnd": null
   },
   {
     "id": "paradise-party-in-the-park",
@@ -191,6 +191,8 @@
     "city": "Paradise",
     "neighborhood": null,
     "geocodeQuery": "5570 Black Olive Drive, Paradise, California",
+    "lat": 39.75293,
+    "lng": -121.6237,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -231,9 +233,7 @@
       12
     ],
     "seasonStart": null,
-    "seasonEnd": null,
-    "lat": 39.75293,
-    "lng": -121.6237
+    "seasonEnd": null
   },
   {
     "id": "chico-community-observatory-friday",
@@ -244,6 +244,8 @@
     "city": "Chico",
     "neighborhood": "Upper Bidwell Park",
     "geocodeQuery": "Chico Community Observatory, Chico, California",
+    "lat": 39.7712,
+    "lng": -121.78275,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -273,9 +275,7 @@
     "endTime": null,
     "monthsOff": [],
     "seasonStart": null,
-    "seasonEnd": null,
-    "lat": 39.7712,
-    "lng": -121.78275
+    "seasonEnd": null
   },
   {
     "id": "chico-community-observatory-saturday",
@@ -286,6 +286,8 @@
     "city": "Chico",
     "neighborhood": "Upper Bidwell Park",
     "geocodeQuery": "Chico Community Observatory, Chico, California",
+    "lat": 39.7712,
+    "lng": -121.78275,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -315,9 +317,7 @@
     "endTime": null,
     "monthsOff": [],
     "seasonStart": null,
-    "seasonEnd": null,
-    "lat": 39.7712,
-    "lng": -121.78275
+    "seasonEnd": null
   },
   {
     "id": "chico-community-observatory-sunday",
@@ -328,6 +328,8 @@
     "city": "Chico",
     "neighborhood": "Upper Bidwell Park",
     "geocodeQuery": "Chico Community Observatory, Chico, California",
+    "lat": 39.7712,
+    "lng": -121.78275,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -357,9 +359,7 @@
     "endTime": null,
     "monthsOff": [],
     "seasonStart": null,
-    "seasonEnd": null,
-    "lat": 39.7712,
-    "lng": -121.78275
+    "seasonEnd": null
   },
   {
     "id": "oroville-spring-concerts-in-the-park",
@@ -370,6 +370,8 @@
     "city": "Oroville",
     "neighborhood": null,
     "geocodeQuery": "Riverbend Park, Oroville, California",
+    "lat": 39.50408,
+    "lng": -121.57639,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -411,9 +413,7 @@
       12
     ],
     "seasonStart": null,
-    "seasonEnd": null,
-    "lat": 39.50408,
-    "lng": -121.57639
+    "seasonEnd": null
   },
   {
     "id": "oroville-fall-concerts-in-the-park",
@@ -424,6 +424,8 @@
     "city": "Oroville",
     "neighborhood": null,
     "geocodeQuery": "Riverbend Park, Oroville, California",
+    "lat": 39.50408,
+    "lng": -121.57639,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -465,9 +467,7 @@
       12
     ],
     "seasonStart": null,
-    "seasonEnd": null,
-    "lat": 39.50408,
-    "lng": -121.57639
+    "seasonEnd": null
   },
   {
     "id": "speakeasy-poetry-night-1078-gallery",
@@ -478,6 +478,8 @@
     "city": "Chico",
     "neighborhood": "Park Avenue",
     "geocodeQuery": "1710 Park Avenue, Chico, California",
+    "lat": 39.71727,
+    "lng": -121.81968,
     "cost": {
       "free": false,
       "minPerPerson": 3,
@@ -508,9 +510,7 @@
     "endTime": "19:30",
     "monthsOff": [],
     "seasonStart": null,
-    "seasonEnd": null,
-    "lat": 39.71727,
-    "lng": -121.81968
+    "seasonEnd": null
   },
   {
     "id": "feather-falls-wednesday-night-acoustics",
@@ -521,6 +521,8 @@
     "city": "Oroville",
     "neighborhood": null,
     "geocodeQuery": "3 Alverda Drive, Oroville, California",
+    "lat": 39.46649,
+    "lng": -121.51779,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -550,9 +552,7 @@
     "endTime": "20:00",
     "monthsOff": [],
     "seasonStart": null,
-    "seasonEnd": null,
-    "lat": 39.46649,
-    "lng": -121.51779
+    "seasonEnd": null
   },
   {
     "id": "allies-pub-irish-session-first-monday",
@@ -563,6 +563,8 @@
     "city": "Chico",
     "neighborhood": "Downtown",
     "geocodeQuery": "426 Broadway, Chico, California",
+    "lat": 39.72771,
+    "lng": -121.8396,
     "cost": {
       "free": null,
       "minPerPerson": null,
@@ -593,9 +595,7 @@
     "endTime": null,
     "monthsOff": [],
     "seasonStart": null,
-    "seasonEnd": null,
-    "lat": 39.72771,
-    "lng": -121.8396
+    "seasonEnd": null
   },
   {
     "id": "allies-pub-irish-session-third-monday",
@@ -606,6 +606,8 @@
     "city": "Chico",
     "neighborhood": "Downtown",
     "geocodeQuery": "426 Broadway, Chico, California",
+    "lat": 39.72771,
+    "lng": -121.8396,
     "cost": {
       "free": null,
       "minPerPerson": null,
@@ -636,9 +638,7 @@
     "endTime": null,
     "monthsOff": [],
     "seasonStart": null,
-    "seasonEnd": null,
-    "lat": 39.72771,
-    "lng": -121.8396
+    "seasonEnd": null
   },
   {
     "id": "golden-beaver-thursday-open-mic",
@@ -649,6 +649,8 @@
     "city": "Chico",
     "neighborhood": "Park Avenue",
     "geocodeQuery": "2420 Park Avenue, Chico, California",
+    "lat": 39.71727,
+    "lng": -121.81968,
     "cost": {
       "free": null,
       "minPerPerson": null,
@@ -678,9 +680,7 @@
     "endTime": "20:00",
     "monthsOff": [],
     "seasonStart": null,
-    "seasonEnd": null,
-    "lat": 39.71727,
-    "lng": -121.81968
+    "seasonEnd": null
   },
   {
     "id": "golden-beaver-friday-live-music",
@@ -691,6 +691,8 @@
     "city": "Chico",
     "neighborhood": "Park Avenue",
     "geocodeQuery": "2420 Park Avenue, Chico, California",
+    "lat": 39.71727,
+    "lng": -121.81968,
     "cost": {
       "free": null,
       "minPerPerson": null,
@@ -721,7 +723,10 @@
     "monthsOff": [],
     "seasonStart": null,
     "seasonEnd": null,
-    "lat": 39.71727,
-    "lng": -121.81968
+    "confirmedDates": [
+      "2026-12-18",
+      "2026-12-25",
+      "2027-01-01"
+    ]
   }
 ]

@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-13",
+  "area": "chico",
+  "startedAt": "2026-12-13T20:17:19.675Z",
+  "dry": false,
+  "model": "claude-haiku-5-5",
+  "tag": {
+    "input": 14,
+    "batches": 1,
+    "failedBatches": 0,
+    "skipped": 0,
+    "tagged": 14,
+    "kept": 14
+  },
+  "pages": {
+    "asked": 5,
+    "times": 0,
+    "prices": 0,
+    "places": 1,
+    "matched": 14,
+    "again": 0,
+    "off": 0,
+    "notAllowed": 0,
+    "failed": 0,
+    "waiting": 0
+  },
+  "counts": {
+    "inbox": 48,
+    "undated": 24,
+    "past": 0,
+    "tooFar": 1,
+    "hidden": 0,
+    "confirmedRules": 3,
+    "listings": 20
+  },
+  "newEvents": [
+    "6 [brunch] Brunch with Live Music (ch-downtown-chico)",
+    "7 [game-cafe] Trivia Night (ch-downtown-chico)",
+    "8 [theater] Legacy Stage presents A Christmas Carol (ch-chico-state)",
+    "8 [live-music] Camila Fernández y su Mariachi: Una auténtica fiesta mexicana (ch-chico-state)",
+    "7 [theater] The Nutcracker (ch-paradise)",
+    "6 [game-cafe] Chico Yo-Yo Club (ch-downtown-chico)",
+    "8 [live-music-free] Nathan Owens Detroit Motown Legends (ch-oroville)",
+    "7 [dance] DJ LeRoy Scott (ch-oroville)",
+    "7 [dance] DJ Az Redsmoke (ch-oroville)",
+    "7 [dance] DJ Juan Gonzalez (ch-oroville)",
+    "7 [dance] DJ UNeK (ch-oroville)",
+    "7 [live-music] LOW FREQUENCY FANTASY (ch-downtown-chico)",
+    "7 [dance] Modern Methods - High Strangeness - DJ Erock Lee (ch-downtown-chico)",
+    "8 [theater] Miss Dee's Ho Ho Ho Show (ch-downtown-chico)"
+  ],
+  "rejected": [],
+  "confirmedRules": [
+    "golden-beaver-friday-live-music 2026-12-18",
+    "golden-beaver-friday-live-music 2026-12-25",
+    "golden-beaver-friday-live-music 2027-01-01"
+  ],
+  "unknownZones": [],
+  "totals": {
+    "events": 14,
+    "next14Days": 14
+  },
+  "usage": {
+    "calls": 1,
+    "inputTokens": 2914,
+    "outputTokens": 7822,
+    "cacheReadTokens": 3593,
+    "cacheWriteTokens": 0,
+    "estimatedCostUsd": 0.0042
+  },
+  "warnings": [],
+  "finishedAt": "2026-12-13T20:17:52.927Z"
+}
