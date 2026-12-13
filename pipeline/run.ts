@@ -91,9 +91,13 @@ interface Listing {
 interface Group {
   key: string;
   id: string;
+  /** The id this event would have had before ids named their area; events stored under it still match. */
+  legacyId: string;
   title: string;
   listings: Listing[];
 }
+
+const hashId = (s: string) => `ev-${createHash("sha1").update(s).digest("hex").slice(0, 10)}`;
 
 function hasCredentials(): boolean {
   return (
@@ -212,11 +216,15 @@ async function runArea(area: Area, shared: { now: Date; today: string; seen: See
     const tokens = titleTokens(l.title);
     const hit = groups.find((g) => g.key === key || jaccard(tokens, titleTokens(g.title)) >= SAME_EVENT);
     if (hit) hit.listings.push(l);
-    else groups.push({ key, id: `ev-${createHash("sha1").update(key).digest("hex").slice(0, 10)}`, title: l.title, listings: [l] });
+    // Ids are unique across all areas, and a title alone is not ("Trivia Night" is on in Oakland
+    // and in Chico), so an event's id names its area. The front door's area keeps the plain form
+    // its events were stored under.
+    else groups.push({ key, id: hashId(area.default ? key : `${area.id}|${key}`), legacyId: hashId(key), title: l.title, listings: [l] });
   }
 
   // 5. Groups that are already events just gain occurrences; the rest need tagging.
   const byId = new Map(existing.map((e) => [e.id, e]));
+  for (const g of groups) if (!byId.has(g.id) && byId.has(g.legacyId)) g.id = g.legacyId;
   const fresh = groups.filter((g) => !byId.has(g.id));
   const occurrencesFor = (g: Group, startTime: string | null, endTime: string | null) => {
     const start = parseClock(startTime);
