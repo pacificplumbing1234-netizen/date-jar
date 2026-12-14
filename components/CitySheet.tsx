@@ -1,13 +1,11 @@
 "use client";
 
-import { Check } from "lucide-react";
-import { useState, type CSSProperties } from "react";
+import { useState } from "react";
 import { toast } from "sonner";
 import type { AreaChoice } from "@/lib/area";
+import { APP_NAME } from "@/lib/site";
+import { CityRows } from "./CityRows";
 import { Sheet } from "./Sheet";
-
-// The chosen city wears the paper color, as "this one" does everywhere.
-const PAPER = { "--accent": "var(--color-paper)" } as CSSProperties;
 
 /**
  * The city the ideas come from, opened from "Around <city>" on the home screen (Blake,
@@ -20,12 +18,15 @@ export function CitySheet({
   current,
   areas,
   onPick,
+  onShare,
 }: {
   open: boolean;
   onOpenChange: (open: boolean) => void;
   current: string;
   areas: AreaChoice[];
   onPick: (next: AreaChoice) => void;
+  /** Close this sheet and open the share sheet (a sheet never opens on top of another). */
+  onShare: () => void;
 }) {
   const [city, setCity] = useState("");
   const [busy, setBusy] = useState(false);
@@ -55,26 +56,7 @@ export function CitySheet({
 
   return (
     <Sheet open={open} onOpenChange={onOpenChange} title="Your city" description="Ideas, What's on and drive times all come from the city you pick.">
-      <div className="stop-list city-list">
-        <ul>
-          {areas.map((a) => {
-            const chosen = a.id === current;
-            return (
-              <li key={a.id}>
-                <button type="button" className="stop-row" style={PAPER} aria-pressed={chosen} onClick={() => (chosen ? onOpenChange(false) : onPick(a))}>
-                  <span className="stop-mark" aria-hidden="true">
-                    {chosen && <Check />}
-                  </span>
-                  <span className="stop-row-text">
-                    <strong>{a.name}</strong>
-                    <span>{a.covers}</span>
-                  </span>
-                </button>
-              </li>
-            );
-          })}
-        </ul>
-      </div>
+      <CityRows areas={areas} chosen={current} onPick={(a) => (a.id === current ? onOpenChange(false) : onPick(a))} />
       <div className="field">
         <div className="field-label">Not here yet</div>
         <form
@@ -100,6 +82,11 @@ export function CitySheet({
           </button>
         </form>
         <p className="field-help">Only the name of the city is sent.</p>
+      </div>
+      <div className="mt-5 text-center">
+        <button type="button" className="text-btn" onClick={onShare}>
+          Send {APP_NAME} to someone
+        </button>
       </div>
     </Sheet>
   );

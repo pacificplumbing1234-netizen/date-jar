@@ -32,6 +32,9 @@ export const metadata: Metadata = {
   manifest: "/app.webmanifest",
   appleWebApp: { capable: true, title: APP_NAME, statusBarStyle: "black-translucent" },
   formatDetection: { telephone: false },
+  // What a sent link shows: the name, the slogan and a picture (app/opengraph-image.tsx, lib/og.tsx).
+  openGraph: { type: "website", siteName: APP_NAME, title: APP_NAME, description: APP_TAGLINE },
+  twitter: { card: "summary_large_image", title: APP_NAME, description: APP_TAGLINE },
   // A private tool for two: keep it out of search results.
   robots: { index: false, follow: false },
 };

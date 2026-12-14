@@ -3996,3 +3996,12 @@ button.city-line:active {
   margin-left: 0;
   margin-right: -0.25rem;
 }
+
+/* The link the share sheet will send, said small under the cities, so it is never a mystery. */
+.share-url {
+  margin-top: 0.75rem;
+  font-size: var(--text-caption);
+  color: var(--color-paper-faint);
+  text-align: center;
+  overflow-wrap: anywhere;
+}

@@ -8,10 +8,10 @@ import { ChevronDown, LocateFixed } from "lucide-react";
 import Link from "next/link";
 import { useState } from "react";
 import { toast } from "sonner";
-import { inBox, said, shareUrl, type AreaChoice } from "@/lib/area";
+import { inBox, said, type AreaChoice } from "@/lib/area";
 import { currentPosition, geocodeAddress } from "@/lib/geocode-home";
 import type { Settings } from "@/lib/picker/types";
-import { APP_NAME, APP_TAGLINE } from "@/lib/site";
+import { APP_NAME } from "@/lib/site";
 import { CUISINE_LABEL, type Area, type CuisineFamily } from "@/lib/schema";
 import { ChipGroup } from "./ChipGroup";
 import { Sheet } from "./Sheet";
@@ -75,6 +75,7 @@ export function SettingsSheet({
   area,
   areas,
   onArea,
+  onShare,
 }: {
   open: boolean;
   onOpenChange: (open: boolean) => void;
@@ -92,13 +93,13 @@ export function SettingsSheet({
   /** every area on offer. The choice is only shown when there is more than one. */
   areas: AreaChoice[];
   onArea: (next: AreaChoice) => void;
+  /** Close Settings and open the share sheet, where their city is picked (components/ShareSheet.tsx). */
+  onShare: () => void;
 }) {
   const [address, setAddress] = useState("");
   const [busy, setBusy] = useState(false);
   // The two food lists are set once and then left alone, so each stays folded to a line until it is tapped.
   const [food, setFood] = useState<"foodLove" | "foodSkip" | null>(null);
-  // Sending the app to someone: the area is picked first, so the link opens in their city.
-  const [sendTo, setSendTo] = useState(area.id);
   const set = <K extends keyof Settings>(key: K, value: Settings[K]) => onChange({ ...settings, [key]: value });
   // A home saved while in another area is kept, and simply not used here.
   const homeHere = Boolean(settings.home && inBox(area, settings.home));
@@ -131,22 +132,6 @@ export function SettingsSheet({
       toast("The lookup did not work. Try again in a moment.");
     } finally {
       setBusy(false);
-    }
-  }
-
-  async function sendLink() {
-    const to = areas.find((a) => a.id === sendTo) ?? areas.find((a) => a.id === area.id);
-    if (!to) return;
-    const url = shareUrl(window.location.origin, to.id);
-    const text = `${APP_NAME}, set for ${to.name}. ${APP_TAGLINE}`;
-    try {
-      if (navigator.share) await navigator.share({ title: APP_NAME, text, url });
-      else {
-        await navigator.clipboard.writeText(url);
-        toast("Link copied", { description: `It opens in ${to.name}.` });
-      }
-    } catch {
-      // the share sheet was closed: nothing to do
     }
   }
 
@@ -340,11 +325,10 @@ export function SettingsSheet({
 
       <div className="field">
         <div className="field-label">Send {APP_NAME} to someone</div>
-        {areas.length > 1 && <ChipGroup label="Their city" options={areas.map((a) => ({ value: a.id, label: a.name }))} value={sendTo} onChange={(id) => id && setSendTo(id)} />}
-        <button type="button" className={`btn btn-quiet btn-small${areas.length > 1 ? " mt-2.5" : ""}`} onClick={() => void sendLink()}>
-          Send the link
+        <button type="button" className="btn btn-quiet btn-small" onClick={onShare}>
+          Pick their city and share
         </button>
-        <p className="field-help">{areas.length > 1 ? "Only the city goes with the link. Everything else starts fresh on their phone." : "Everything starts fresh on their phone."}</p>
+        <p className="field-help">Only the city goes with the link. Everything else starts fresh on their phone.</p>
       </div>
 
       <div className="mt-5 text-center">

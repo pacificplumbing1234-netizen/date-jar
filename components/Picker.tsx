@@ -39,6 +39,7 @@ import { AddPhotos } from "./Photos";
 import { BigCard, MiniCard } from "./ResultCard";
 import { CitySheet } from "./CitySheet";
 import { SettingsSheet } from "./SettingsSheet";
+import { ShareSheet } from "./ShareSheet";
 import { Stops } from "./Stops";
 import { TabBar, type Tab } from "./TabBar";
 import { WeatherStrip } from "./WeatherStrip";
@@ -156,7 +157,7 @@ export function Picker({ catalog, linking }: { catalog: Catalog; linking: boolea
     saveReach(next);
   }, []);
   const shell = useRef<HTMLElement | null>(null);
-  const [sheet, setSheet] = useState<"filters" | "settings" | "city" | null>(null);
+  const [sheet, setSheet] = useState<"filters" | "settings" | "city" | "share" | null>(null);
   const [detail, setDetail] = useState<Scored | null>(null);
   const [detailOpen, setDetailOpen] = useState(false);
   const timer = useRef<ReturnType<typeof setTimeout> | null>(null);
@@ -1226,7 +1227,9 @@ export function Picker({ catalog, linking }: { catalog: Catalog; linking: boolea
           chooseArea(next.id);
           window.location.assign(next.href);
         }}
+        onShare={() => setSheet("share")}
       />
+      <ShareSheet open={sheet === "share"} onOpenChange={(open) => setSheet(open ? "share" : null)} current={area.id} areas={catalog.areas} />
       <SettingsSheet
         open={sheet === "settings"}
         onOpenChange={(open) => setSheet(open ? "settings" : null)}
@@ -1234,6 +1237,7 @@ export function Picker({ catalog, linking }: { catalog: Catalog; linking: boolea
         foodFamilies={foodFamilies}
         area={area}
         areas={catalog.areas}
+        onShare={() => setSheet("share")}
         onArea={(next) => {
           chooseArea(next.id);
           window.location.assign(next.href);
