@@ -1,0 +1,164 @@
+[
+  {
+    "id": "stockton-bob-hope-theatre",
+    "name": "Bob Hope Theatre",
+    "aliases": [
+      "bob hope theatre",
+      "bob hope theater"
+    ],
+    "zone": "downtown-stockton",
+    "geocodeQuery": "Bob Hope Theatre, Stockton, California",
+    "lat": 37.95288,
+    "lng": -121.28753
+  },
+  {
+    "id": "stockton-arena",
+    "name": "Adventist Health Arena",
+    "aliases": [
+      "adventist health arena",
+      "stockton arena"
+    ],
+    "zone": "downtown-stockton",
+    "geocodeQuery": "Stockton Arena, Stockton, California",
+    "lat": 37.95604,
+    "lng": -121.29588
+  },
+  {
+    "id": "stockton-banner-island-ballpark",
+    "name": "Banner Island Ballpark",
+    "aliases": [
+      "banner island ballpark"
+    ],
+    "zone": "downtown-stockton",
+    "geocodeQuery": "Banner Island Ballpark, Stockton, California",
+    "lat": 37.95499,
+    "lng": -121.29753
+  },
+  {
+    "id": "stockton-weber-point",
+    "name": "Weber Point Events Center",
+    "aliases": [
+      "weber point"
+    ],
+    "zone": "downtown-stockton",
+    "geocodeQuery": "Weber Point Events Center, Stockton, California",
+    "lat": 37.95479,
+    "lng": -121.29316
+  },
+  {
+    "id": "stockton-haggin-museum",
+    "name": "Haggin Museum",
+    "aliases": [
+      "haggin museum",
+      "the haggin"
+    ],
+    "zone": "stockton-miracle-mile",
+    "geocodeQuery": "Haggin Museum, Stockton, California",
+    "lat": 37.96065,
+    "lng": -121.31387
+  },
+  {
+    "id": "stockton-faye-spanos-concert-hall",
+    "name": "Faye Spanos Concert Hall",
+    "aliases": [
+      "faye spanos concert hall"
+    ],
+    "zone": "university-of-the-pacific",
+    "geocodeQuery": "Faye Spanos Concert Hall, Stockton, California",
+    "lat": 37.97993,
+    "lng": -121.30824
+  },
+  {
+    "id": "stockton-civic-theatre",
+    "name": "Stockton Civic Theatre",
+    "aliases": [
+      "stockton civic theatre"
+    ],
+    "zone": "stockton",
+    "geocodeQuery": "2312 Rose Marie Lane, Stockton, California",
+    "lat": 37.98337,
+    "lng": -121.3347
+  },
+  {
+    "id": "stockton-fairgrounds",
+    "name": "San Joaquin County Fairgrounds",
+    "aliases": [
+      "san joaquin county fairgrounds",
+      "san joaquin fair"
+    ],
+    "zone": "stockton",
+    "geocodeQuery": "San Joaquin County Fairgrounds, Stockton, California",
+    "lat": 37.93867,
+    "lng": -121.26342
+  },
+  {
+    "id": "modesto-gallo-center",
+    "name": "Gallo Center for the Arts",
+    "aliases": [
+      "gallo center for the arts",
+      "gallo center"
+    ],
+    "zone": "downtown-modesto",
+    "geocodeQuery": "Gallo Center for the Arts, Modesto, California",
+    "lat": 37.63926,
+    "lng": -120.99807
+  },
+  {
+    "id": "modesto-state-theatre",
+    "name": "State Theatre",
+    "aliases": [
+      "state theatre modesto",
+      "the state theatre"
+    ],
+    "zone": "downtown-modesto",
+    "geocodeQuery": "State Theatre, Modesto, California",
+    "lat": 37.64307,
+    "lng": -120.99743
+  },
+  {
+    "id": "tracy-grand-theatre",
+    "name": "Grand Theatre Center for the Arts",
+    "aliases": [
+      "grand theatre center for the arts",
+      "the grand theatre"
+    ],
+    "zone": "downtown-tracy",
+    "geocodeQuery": "Grand Theatre Center for the Arts, Tracy, California",
+    "lat": 37.73589,
+    "lng": -121.42622
+  },
+  {
+    "id": "lodi-hutchins-street-square",
+    "name": "Hutchins Street Square",
+    "aliases": [
+      "hutchins street square"
+    ],
+    "zone": "downtown-lodi",
+    "geocodeQuery": "Hutchins Street Square, Lodi, California",
+    "lat": 38.13183,
+    "lng": -121.28033
+  },
+  {
+    "id": "lodi-grape-festival-grounds",
+    "name": "Lodi Grape Festival Grounds",
+    "aliases": [
+      "grape festival grounds",
+      "lodi grape festival"
+    ],
+    "zone": "lodi",
+    "geocodeQuery": "Lodi Grape Festival, Lodi, California",
+    "lat": 38.13886,
+    "lng": -121.26418
+  },
+  {
+    "id": "stockton-micke-grove",
+    "name": "Micke Grove Regional Park",
+    "aliases": [
+      "micke grove"
+    ],
+    "zone": "lodi",
+    "geocodeQuery": "Micke Grove Park",
+    "lat": 38.08124,
+    "lng": -121.27227
+  }
+]

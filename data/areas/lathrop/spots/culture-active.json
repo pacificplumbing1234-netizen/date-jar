@@ -1,0 +1,1044 @@
+[
+  {
+    "id": "haggin-museum-stockton",
+    "kinds": [
+      "tourists-at-home"
+    ],
+    "name": "Haggin Museum",
+    "city": "Stockton",
+    "neighborhood": "Victory Park",
+    "address": "1201 N. Pershing Ave",
+    "geocodeQuery": "1201 North Pershing Avenue, Stockton, California",
+    "costForTwo": [
+      16,
+      16
+    ],
+    "setting": "inside",
+    "vibes": [
+      "chill",
+      "romantic"
+    ],
+    "minutes": 90,
+    "bookingNeeded": false,
+    "closedDays": [
+      1,
+      2
+    ],
+    "hours": {
+      "week": [
+        [
+          [
+            "12:00",
+            "17:00"
+          ]
+        ],
+        [],
+        [],
+        [
+          [
+            "13:30",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "13:30",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "13:30",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "17:00"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-24",
+          "to": "2026-12-25"
+        },
+        {
+          "from": "2027-01-01",
+          "to": "2027-01-01"
+        }
+      ],
+      "note": "Open until 9 pm on the first and third Thursdays; last admission 4:45 pm on other days."
+    },
+    "tips": "Go on a first or third Thursday, when it stays open until 9 pm.",
+    "url": "https://hagginmuseum.org/visit/",
+    "sourceUrl": "https://www.visitstockton.org/blog/experience-history-culture-at-these-stockton-california-museums/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.96065,
+    "lng": -121.31387
+  },
+  {
+    "costForTwo": null,
+    "setting": "inside",
+    "minutes": 150,
+    "bestTime": "night",
+    "noFixedHours": true,
+    "bookingNeeded": true,
+    "id": "bob-hope-theatre-stockton",
+    "kinds": [
+      "theater",
+      "live-music"
+    ],
+    "name": "Bob Hope Theatre",
+    "city": "Stockton",
+    "neighborhood": "Downtown",
+    "address": "242 East Main Street",
+    "geocodeQuery": "242 East Main Street, Stockton, California",
+    "vibes": [
+      "romantic",
+      "social"
+    ],
+    "tips": "A restored 1930 landmark theatre with no elevator; ask about seating if stairs matter.",
+    "url": "https://www.stocktonlive.com/events/bob-hope-theatre",
+    "sourceUrl": "https://www.visitstockton.org/things-to-do/arts-entertainment/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.95288,
+    "lng": -121.28753
+  },
+  {
+    "id": "oak-park-ice-rink-stockton",
+    "kinds": [
+      "roller-skating"
+    ],
+    "name": "Oak Park Ice Rink",
+    "city": "Stockton",
+    "neighborhood": "Oak Park",
+    "address": "3545 Alvarado Ave",
+    "geocodeQuery": "3545 Alvarado Avenue, Stockton, California",
+    "costForTwo": [
+      20,
+      32
+    ],
+    "setting": "inside",
+    "vibes": [
+      "active",
+      "social"
+    ],
+    "minutes": 90,
+    "noFixedHours": true,
+    "bookingNeeded": false,
+    "tips": "Public session times change week to week; skate rental is included.",
+    "url": "https://oakparkicerink.com/programs/skating/public/",
+    "sourceUrl": "https://www.visitstockton.org/blog/experience-winter-fun-in-stockton-california/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.98476,
+    "lng": -121.29082
+  },
+  {
+    "costForTwo": [
+      50,
+      80
+    ],
+    "setting": "inside",
+    "minutes": 150,
+    "bestTime": "night",
+    "noFixedHours": true,
+    "bookingNeeded": true,
+    "id": "stockton-civic-theatre",
+    "kinds": [
+      "theater"
+    ],
+    "name": "Stockton Civic Theatre",
+    "city": "Stockton",
+    "address": "2312 Rosemarie Lane",
+    "geocodeQuery": "2312 Rosemarie Lane, Stockton, California",
+    "vibes": [
+      "cozy",
+      "social"
+    ],
+    "tips": "Thursday previews are $25 a seat; smaller plays run in the Pam Kitto Black Box.",
+    "url": "https://sctlivetheatre.com/show-times/",
+    "sourceUrl": "https://www.visitstockton.org/blog/arts-and-entertainment-stockton/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.98328,
+    "lng": -121.33439
+  },
+  {
+    "costForTwo": null,
+    "setting": "inside",
+    "minutes": 150,
+    "bestTime": "night",
+    "noFixedHours": true,
+    "bookingNeeded": true,
+    "id": "gallo-center-for-the-arts-modesto",
+    "kinds": [
+      "theater",
+      "live-music"
+    ],
+    "name": "Gallo Center for the Arts",
+    "city": "Modesto",
+    "neighborhood": "Downtown",
+    "address": "1000 I Street",
+    "geocodeQuery": "1000 I Street, Modesto, California",
+    "vibes": [
+      "romantic",
+      "social"
+    ],
+    "tips": "Its season mixes the Modesto Symphony, touring musicals, ballet and comedy nights.",
+    "url": "https://galloarts.org/",
+    "sourceUrl": "https://visitmodesto.com/arts-entertainment/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.63926,
+    "lng": -120.99807
+  },
+  {
+    "costForTwo": null,
+    "setting": "inside",
+    "minutes": 150,
+    "bestTime": "night",
+    "noFixedHours": true,
+    "id": "state-theatre-modesto",
+    "kinds": [
+      "theater"
+    ],
+    "name": "The State Theatre",
+    "city": "Modesto",
+    "neighborhood": "Downtown",
+    "address": "1307 J Street",
+    "geocodeQuery": "1307 J Street, Modesto, California",
+    "vibes": [
+      "cozy",
+      "romantic"
+    ],
+    "tips": "A 1934 movie house with Silent Film Sundays and Modesto Film Society screenings.",
+    "url": "https://thestate.org/",
+    "sourceUrl": "https://visitmodesto.com/arts-entertainment/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.64307,
+    "lng": -120.99743
+  },
+  {
+    "costForTwo": null,
+    "setting": "inside",
+    "minutes": 150,
+    "bestTime": "night",
+    "noFixedHours": true,
+    "bookingNeeded": true,
+    "id": "grand-theatre-center-for-the-arts-tracy",
+    "kinds": [
+      "theater",
+      "live-music"
+    ],
+    "name": "Grand Theatre Center for the Arts",
+    "city": "Tracy",
+    "neighborhood": "Downtown",
+    "address": "715 Central Avenue",
+    "geocodeQuery": "715 Central Avenue, Tracy, California",
+    "vibes": [
+      "romantic",
+      "social"
+    ],
+    "tips": "Free gallery exhibitions share the building with a season of touring concerts.",
+    "url": "https://atthegrand.org/",
+    "sourceUrl": "https://www.cityoftracy.org/News-articles/The-Grand-Theatre-Center-for-the-Arts-Unveils-202627-Season",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.73568,
+    "lng": -121.42592
+  },
+  {
+    "costForTwo": null,
+    "setting": "inside",
+    "minutes": 150,
+    "bestTime": "night",
+    "noFixedHours": true,
+    "bookingNeeded": true,
+    "id": "hutchins-street-square-lodi",
+    "kinds": [
+      "theater"
+    ],
+    "name": "Hutchins Street Square (Charlene Powers Lange Theatre)",
+    "city": "Lodi",
+    "address": "125 S. Hutchins Street",
+    "geocodeQuery": "125 South Hutchins Street, Lodi, California",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "tips": "City-run theatre at the Square; tickets for each show are sold from this events page.",
+    "url": "https://www.lodi.gov/845/Events-Performances",
+    "sourceUrl": "https://visitlodi.com/things-to-do/hutchins-street-square/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 38.13286,
+    "lng": -121.27929
+  },
+  {
+    "costForTwo": null,
+    "setting": "inside",
+    "minutes": 150,
+    "bestTime": "night",
+    "noFixedHours": true,
+    "bookingNeeded": true,
+    "id": "prospect-theater-project-modesto",
+    "kinds": [
+      "theater"
+    ],
+    "name": "Prospect Theater Project",
+    "city": "Modesto",
+    "neighborhood": "Downtown",
+    "address": "1214 K Street",
+    "geocodeQuery": "1214 K Street, Modesto, California",
+    "vibes": [
+      "cozy",
+      "romantic"
+    ],
+    "tips": "Intimate black box; no late seating, and Radio Cavalcade nights sell out early.",
+    "url": "https://prospecttheaterproject.org/plan-your-visit",
+    "sourceUrl": "https://visitmodesto.com/arts-entertainment/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.64302,
+    "lng": -120.99926
+  },
+  {
+    "costForTwo": null,
+    "setting": "inside",
+    "minutes": 120,
+    "bestTime": "night",
+    "noFixedHours": true,
+    "id": "deaf-puppy-comedy-club-manteca",
+    "kinds": [
+      "comedy-show"
+    ],
+    "name": "Deaf Puppy Comedy Club",
+    "city": "Manteca",
+    "neighborhood": "Downtown",
+    "address": "127 N. Main St.",
+    "geocodeQuery": "127 North Main Street, Manteca, California",
+    "vibes": [
+      "social"
+    ],
+    "tips": "Free open mic nights carry a two-drink minimum; headliners play select weekends.",
+    "url": "https://www.deafpuppyclub.com/events",
+    "sourceUrl": "https://www.mantecabulletin.com/news/local-news/california-keys-help-usher-in-2026-with-2-shows-at-dead-puppy-comedy-club",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.79773,
+    "lng": -121.21658
+  },
+  {
+    "id": "limitless-escape-games-stockton",
+    "kinds": [
+      "game-cafe"
+    ],
+    "name": "Limitless Escape Games",
+    "city": "Stockton",
+    "neighborhood": "Lincoln Center",
+    "address": "280 Lincoln Center",
+    "geocodeQuery": "280 Lincoln Center, Stockton, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "adventurous"
+    ],
+    "minutes": 75,
+    "noFixedHours": true,
+    "bookingNeeded": true,
+    "tips": "Arrive early: games start on the minute and latecomers cannot join.",
+    "url": "https://www.limitlessescapegames.com/contact/",
+    "sourceUrl": "https://www.visitstockton.org/things-to-do/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 38.01196,
+    "lng": -121.3213
+  },
+  {
+    "id": "limitless-axes-and-ales-stockton",
+    "kinds": [
+      "bowling-arcade"
+    ],
+    "name": "Limitless Axes & Ales",
+    "city": "Stockton",
+    "neighborhood": "Lincoln Center",
+    "address": "277 Lincoln Center",
+    "geocodeQuery": "277 Lincoln Center, Stockton, California",
+    "costForTwo": [
+      70,
+      70
+    ],
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "active"
+    ],
+    "minutes": 75,
+    "bestTime": "night",
+    "closedDays": [
+      1,
+      2
+    ],
+    "hours": {
+      "week": [
+        [
+          [
+            "13:00",
+            "22:00"
+          ]
+        ],
+        [],
+        [],
+        [
+          [
+            "16:30",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "16:30",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "14:30",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "13:00",
+            "24:00"
+          ]
+        ]
+      ],
+      "note": "Monday and Tuesday are for private bookings only."
+    },
+    "tips": "Closed-toe shoes are required; Friday and Saturday lanes run until midnight.",
+    "url": "https://limitlessaxes.com/contact/",
+    "sourceUrl": "https://www.visitstockton.org/things-to-do/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 38.01196,
+    "lng": -121.3213
+  },
+  {
+    "id": "quantum-escapes-modesto",
+    "kinds": [
+      "game-cafe"
+    ],
+    "name": "Quantum Escapes",
+    "city": "Modesto",
+    "address": "1501 Coffee Rd, Suite G",
+    "geocodeQuery": "1501 Coffee Road, Modesto, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "adventurous"
+    ],
+    "minutes": 75,
+    "bestTime": "night",
+    "bookingNeeded": true,
+    "hours": {
+      "week": [
+        [
+          [
+            "10:30",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "10:30",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "10:30",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "10:30",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "10:30",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "10:30",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "10:30",
+            "23:00"
+          ]
+        ]
+      ],
+      "note": "By appointment only."
+    },
+    "tips": "A pair pays the four-player minimum; bookings run until 11 pm every day.",
+    "url": "https://quantumescapes.com/faqs/",
+    "sourceUrl": "https://stacker.com/stories/california/modesto/best-places-6-popular-indoor-activities-modesto",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.66546,
+    "lng": -120.97582
+  },
+  {
+    "id": "west-lane-bowl-stockton",
+    "kinds": [
+      "bowling-arcade"
+    ],
+    "name": "West Lane Bowl",
+    "city": "Stockton",
+    "address": "3900 West Lane",
+    "geocodeQuery": "3900 West Lane, Stockton, California",
+    "costForTwo": [
+      19,
+      38
+    ],
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "hours": {
+      "week": [
+        [
+          [
+            "09:00",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "24:00"
+          ]
+        ]
+      ],
+      "note": "Leagues can take lanes, so open play depends on availability."
+    },
+    "tips": "Weeknight games after 6 pm cost $7.50 each; Bourbon Street bar and grill inside.",
+    "url": "https://westlanebowl.com/rates-and-hours/",
+    "sourceUrl": "https://www.visitstockton.org/blog/experience-winter-fun-in-stockton-california/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.98965,
+    "lng": -121.28422
+  },
+  {
+    "id": "lodi-bowling-lounge-and-bar",
+    "kinds": [
+      "bowling-arcade"
+    ],
+    "name": "Lodi Bowling Bar & Lounge",
+    "city": "Lodi",
+    "neighborhood": "Downtown",
+    "address": "302 N Sacramento Street",
+    "geocodeQuery": "302 North Sacramento Street, Lodi, California",
+    "costForTwo": [
+      20,
+      50
+    ],
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "active"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "01:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "01:30"
+          ]
+        ]
+      ],
+      "source": "https://www.lodibowlinglounge.com/contact"
+    },
+    "tips": "Two-story downtown lounge; Monday to Wednesday is unlimited bowling for $20 each.",
+    "url": "https://www.lodibowlinglounge.com/bowling",
+    "sourceUrl": "https://visitlodi.com/directory/lodi-bowling-lounge-bar-indoor-venues/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 38.13884,
+    "lng": -121.27207
+  },
+  {
+    "id": "san-joaquin-county-historical-museum-lodi",
+    "kinds": [
+      "tourists-at-home"
+    ],
+    "name": "San Joaquin County Historical Museum",
+    "city": "Lodi",
+    "neighborhood": "Micke Grove Regional Park",
+    "address": "11793 N. Micke Grove Road",
+    "geocodeQuery": "11793 North Micke Grove Road, San Joaquin County, California",
+    "costForTwo": [
+      14,
+      14
+    ],
+    "setting": "either",
+    "vibes": [
+      "chill"
+    ],
+    "minutes": 120,
+    "bookingNeeded": false,
+    "closedDays": [
+      1,
+      2,
+      3
+    ],
+    "hours": {
+      "week": [
+        [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ],
+        [],
+        [],
+        [],
+        [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ]
+      ],
+      "note": "Exhibit hours can change for private events and park closures."
+    },
+    "tips": "Micke Grove Park charges its own per-car entry fee on top of admission.",
+    "url": "https://sanjoaquinhistory.org/visit/",
+    "sourceUrl": "https://www.visitstockton.org/blog/experience-history-culture-at-these-stockton-california-museums/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 38.08171,
+    "lng": -121.26932
+  },
+  {
+    "id": "mchenry-mansion-modesto",
+    "kinds": [
+      "tourists-at-home"
+    ],
+    "name": "McHenry Mansion",
+    "city": "Modesto",
+    "neighborhood": "Downtown",
+    "address": "906 15th Street",
+    "geocodeQuery": "906 15th Street, Modesto, California",
+    "costForTwo": "free",
+    "setting": "inside",
+    "vibes": [
+      "romantic",
+      "chill"
+    ],
+    "minutes": 60,
+    "bookingNeeded": false,
+    "closedDays": [
+      2,
+      3,
+      4,
+      6
+    ],
+    "hours": {
+      "week": [
+        [
+          [
+            "12:30",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "12:30",
+            "16:00"
+          ]
+        ],
+        [],
+        [],
+        [],
+        [
+          [
+            "12:30",
+            "16:00"
+          ]
+        ],
+        []
+      ],
+      "closed": [
+        {
+          "from": "2026-12-24",
+          "to": "2026-12-24"
+        },
+        {
+          "from": "2026-12-31",
+          "to": "2026-12-31"
+        }
+      ],
+      "note": "Guided tours only, from 12:30 pm every half hour; the last starts at 3:30 pm."
+    },
+    "tips": "Free 45-minute docent tours leave the visitor center at 924 15th Street.",
+    "url": "https://mchenrymansion.org/tours/",
+    "sourceUrl": "https://mchenrymansion.org/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.64354,
+    "lng": -120.99442
+  },
+  {
+    "id": "mchenry-museum-modesto",
+    "kinds": [
+      "tourists-at-home"
+    ],
+    "name": "McHenry Museum",
+    "city": "Modesto",
+    "neighborhood": "Downtown",
+    "address": "1402 I Street",
+    "geocodeQuery": "1402 I Street, Modesto, California",
+    "costForTwo": "free",
+    "setting": "inside",
+    "vibes": [
+      "chill"
+    ],
+    "minutes": 60,
+    "bookingNeeded": false,
+    "closedDays": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "hours": {
+      "week": [
+        [
+          [
+            "12:00",
+            "16:00"
+          ]
+        ],
+        [],
+        [],
+        [],
+        [],
+        [
+          [
+            "12:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "16:00"
+          ]
+        ]
+      ]
+    },
+    "tips": "Free county history museum, from Native Stanislaus history to the American Graffiti era.",
+    "url": "https://www.mchenrymuseum.org/",
+    "sourceUrl": "https://www.mchenrymuseum.org/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.64243,
+    "lng": -120.99493
+  },
+  {
+    "id": "midnights-bookshop-lodi",
+    "kinds": [
+      "bookstore-cafe"
+    ],
+    "name": "Midnights Bookshop",
+    "city": "Lodi",
+    "address": "400 E Kettleman Ln, Suite 11",
+    "geocodeQuery": "400 East Kettleman Lane, Lodi, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "minutes": 45,
+    "bookingNeeded": false,
+    "closedDays": [
+      1
+    ],
+    "hours": {
+      "week": [
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "19:00"
+          ]
+        ]
+      ]
+    },
+    "tips": "Hand-curated indie bookshop, open until 7 pm on Fridays and Saturdays.",
+    "url": "https://midnightsbookshop.com/visit/",
+    "sourceUrl": "https://visitlodi.com/directory/midnights-bookshop/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 38.11513,
+    "lng": -121.26503
+  },
+  {
+    "costForTwo": null,
+    "setting": "inside",
+    "minutes": 120,
+    "bestTime": "night",
+    "noFixedHours": true,
+    "id": "faye-spanos-concert-hall-stockton",
+    "kinds": [
+      "live-music"
+    ],
+    "name": "Faye Spanos Concert Hall (University of the Pacific)",
+    "city": "Stockton",
+    "neighborhood": "University of the Pacific",
+    "address": "3601 Pacific Ave.",
+    "geocodeQuery": "University of the Pacific, 3601 Pacific Avenue, Stockton, California",
+    "vibes": [
+      "romantic",
+      "chill"
+    ],
+    "tips": "Opened in 1928, the 872-seat hall hosts Conservatory concerts and recitals.",
+    "url": "https://www.pacific.edu/music/about-the-conservatory/conservatory-of-music-venues",
+    "sourceUrl": "https://www.visitstockton.org/blog/arts-and-entertainment-stockton/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.98042,
+    "lng": -121.31285
+  },
+  {
+    "id": "bookish-modesto",
+    "kinds": [
+      "bookstore-cafe"
+    ],
+    "name": "Bookish",
+    "city": "Modesto",
+    "address": "811 W. Roseburg Ave",
+    "geocodeQuery": "811 West Roseburg Avenue, Modesto, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "minutes": 60,
+    "bookingNeeded": false,
+    "closedDays": [
+      0,
+      1
+    ],
+    "hours": {
+      "week": [
+        [],
+        [],
+        [
+          [
+            "10:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "18:00"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-25",
+          "to": "2026-12-25"
+        }
+      ],
+      "note": "Some events run past regular hours; the events page lists them."
+    },
+    "tips": "Independent bookshop with an in-store cafe; events sometimes keep it open later.",
+    "url": "https://bookishmodesto.com/contact-hours",
+    "sourceUrl": "https://www.mantecabulletin.com/news/local-news/ripon-bookstore-part-of-month-long-bookstore-crawl-thru-the-valley",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.66031,
+    "lng": -121.00341
+  },
+  {
+    "id": "explore-lodi-walking-tours",
+    "kinds": [
+      "guided-walk"
+    ],
+    "name": "Explore Lodi Guided Walking Tours",
+    "city": "Lodi",
+    "neighborhood": "Downtown",
+    "address": "24 S. Sacramento Street",
+    "geocodeQuery": "24 South Sacramento Street, Lodi, California",
+    "costForTwo": "free",
+    "setting": "outside",
+    "vibes": [
+      "chill"
+    ],
+    "minutes": 120,
+    "noFixedHours": true,
+    "bookingNeeded": true,
+    "tips": "Tour #1 starts inside the historic train depot; two hours, under a mile, donations welcome.",
+    "url": "https://explorelodi.org/guided-tours/",
+    "sourceUrl": "https://visitlodi.com/blog/25-things-to-do-in-lodi-california-bucket-list/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 38.13285,
+    "lng": -121.27177
+  }
+]

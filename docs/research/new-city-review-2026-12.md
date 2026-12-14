@@ -72,3 +72,11 @@ Researchers fetch through one shared helper that caches pages for the day, space
 - `events:discover` no longer tries a calendar's second address when robots.txt refuses the first.
 - A dead link no longer counts against an area once its entry is taken out.
 - Neighbors are measured and weighted (`AWAY_WEIGHT`), and a feed can serve two areas (`alsoFor`).
+
+## Lathrop, the same day
+
+Lathrop (opened 2026-12-14, eight researchers and a top-up) bore the review out and added three lessons:
+
+- **Search is a shared, limited budget.** Four of the eight researchers ran out of web searches partway and said their slices were thinner for it (Lathrop and Manteca food came in at 9 places). Candidates first (item 1) spends searches once, in one place, instead of eight times over.
+- **A guessed address can be someone else.** One feed added from a guessed domain belonged to a theater in Pennsylvania. Feeds now get their homepage title and town checked before they are kept (`docs/new-area.md`, step 3); `events:discover` could check that a feed's first events lie inside the area's box.
+- **Where the local press refuses AI readers, the press gate cannot work.** The Stockton Record refuses Claude-User, and the Modesto Bee, the Sacramento Bee and the Lodi News refused or did not answer, so only 11 of 130 food places carry a press pick. The rating key (item 8) is the only quality bar such an area can have.

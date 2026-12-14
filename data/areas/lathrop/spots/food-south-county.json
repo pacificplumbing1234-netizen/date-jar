@@ -1,0 +1,647 @@
+[
+  {
+    "id": "the-boathouse-lathrop",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "The Boathouse",
+    "city": "Lathrop",
+    "neighborhood": "River Islands",
+    "address": "980 Lakeside Dr",
+    "geocodeQuery": "980 Lakeside Drive, Lathrop, California",
+    "cuisine": "American, wood-fired pizza, steaks and seafood",
+    "cuisineFamily": "american",
+    "costForTwo": [
+      46,
+      80
+    ],
+    "setting": "either",
+    "vibes": [
+      "chill",
+      "social"
+    ],
+    "minutes": 90,
+    "bestTime": "sunset",
+    "bookingNeeded": false,
+    "tips": "Arrive before sunset for the lake view; wood-fired pizza is Wednesday to Sunday only.",
+    "url": "https://theboathouseatriverisland.com/",
+    "sourceUrl": "https://sanjoaquinmagazine.com/2019/05/lathrop/",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ]
+      ]
+    },
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.79101,
+    "lng": -121.31729
+  },
+  {
+    "id": "primos-restaurant-tequila-bar-ripon",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Primos Restaurant & Tequila Bar",
+    "city": "Ripon",
+    "address": "222 W River Rd Suite G",
+    "geocodeQuery": "222 West River Road, Ripon, California",
+    "cuisine": "Authentic and modern Mexican, with a long list of tequilas and mezcals",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 75,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Open every night; the bar carries an extensive range of tequilas and mezcals.",
+    "url": "https://www.primosripon.com/",
+    "sourceUrl": "https://www.209magazine.com/departments/flavors/take-sip-primos/",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ]
+      ]
+    },
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.76114,
+    "lng": -121.12506
+  },
+  {
+    "id": "retro-pie-manteca",
+    "kinds": [
+      "cheap-eats-crawl"
+    ],
+    "name": "Retro Pie Pizzeria & Taphouse",
+    "city": "Manteca",
+    "address": "211 E. Yosemite Ave",
+    "geocodeQuery": "211 East Yosemite Avenue, Manteca, California",
+    "cuisine": "New York-style brick-oven pizza with craft beer on tap",
+    "cuisineFamily": "pizza-italian",
+    "costForTwo": [
+      36,
+      44
+    ],
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 60,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "An 80s-inspired pizzeria and taphouse; slices are sold from open to close.",
+    "url": "https://www.retropie.co/pages/menu",
+    "sourceUrl": "https://www.mantecabulletin.com/news/local-news/a-lot-of-doors-set-to-open-in-manteca-in-2026/",
+    "hours": {
+      "week": [
+        [
+          [
+            "12:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "23:00"
+          ]
+        ]
+      ],
+      "note": "The site shows two schedules; the menu and contact pages say 9 pm Sunday to Thursday, the home page footer says 10 pm."
+    },
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.79747,
+    "lng": -121.19646
+  },
+  {
+    "id": "noni-vita-ravioli-manteca",
+    "kinds": [
+      "cheap-eats-crawl"
+    ],
+    "name": "Noni Vita Ravioli Company & Delicatessen",
+    "city": "Manteca",
+    "address": "823 Mellon Ave",
+    "geocodeQuery": "823 Mellon Avenue, Manteca, California",
+    "cuisine": "Handmade raviolis, pastas, sauces and sandwiches from family Italian recipes",
+    "cuisineFamily": "pizza-italian",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "minutes": 60,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Pastas and raviolis come with salad and garlic bread; take a quart of Bolognese home.",
+    "url": "https://nonivitaraviolicompany.com/",
+    "sourceUrl": "https://www.mantecabulletin.com/news/local-news/bon-appetite-manteca-menu-of-dining-options-growing/",
+    "hours": {
+      "week": [
+        [],
+        [],
+        [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ]
+      ]
+    },
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.79046,
+    "lng": -121.21083
+  },
+  {
+    "id": "ichiban-teppanyaki-sushi-manteca",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Ichiban Teppanyaki & Sushi",
+    "city": "Manteca",
+    "address": "1242 W Lathrop Rd",
+    "geocodeQuery": "1242 West Lathrop Road, Manteca, California",
+    "cuisine": "Teppanyaki and sushi bar",
+    "cuisineFamily": "japanese",
+    "costForTwo": [
+      48,
+      70
+    ],
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "romantic"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Sit at the hibachi grill for the chef's show; call ahead to reserve.",
+    "url": "https://ichiban1.com/contact-us",
+    "sourceUrl": "https://www.openstreetmap.org/node/13565702732",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "22:00"
+          ]
+        ]
+      ]
+    },
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.82538,
+    "lng": -121.23688
+  },
+  {
+    "id": "masumi-japanese-restaurant-ripon",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Masumi Japanese Restaurant",
+    "city": "Ripon",
+    "address": "1140 Colony Road Ste 110",
+    "geocodeQuery": "1140 Colony Road, Ripon, California",
+    "cuisine": "Authentic Japanese: sushi, sashimi, teriyaki, tempura and noodles",
+    "cuisineFamily": "japanese",
+    "costForTwo": [
+      34,
+      58
+    ],
+    "setting": "inside",
+    "vibes": [
+      "chill",
+      "cozy"
+    ],
+    "minutes": 75,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Family-run since 2008; ask about the special dish of the day. Closed Tuesdays.",
+    "url": "https://www.masumijapanese.com/contact-us",
+    "sourceUrl": "https://riponchamber.org/business-directory/wpbdp_category/restaurants-food-beverages/page/2/",
+    "closedDays": [
+      2
+    ],
+    "hours": {
+      "week": [
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ],
+        [],
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:30"
+          ]
+        ]
+      ]
+    },
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.75386,
+    "lng": -121.13515
+  },
+  {
+    "id": "the-vine-house-ripon",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "The Vine House Wine Bar & Bistro",
+    "city": "Ripon",
+    "address": "222 W. River Rd, Suite B",
+    "geocodeQuery": "222 West River Road, Ripon, California",
+    "cuisine": "Farm to fork, French-inspired cuisine with California flair, plus wine and cocktails",
+    "cuisineFamily": "french",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "romantic",
+      "cozy"
+    ],
+    "minutes": 90,
+    "bookingNeeded": false,
+    "tips": "A small room of 40 seats; its site gives two different schedules, so call first.",
+    "url": "https://www.thevinehouseripon.com/contact",
+    "sourceUrl": "https://riponchamber.org/business-directory/wpbdp_category/restaurants-food-beverages/page/4/",
+    "closedDays": [
+      0,
+      1
+    ],
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.76114,
+    "lng": -121.12506
+  },
+  {
+    "id": "el-jardin-manteca",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "El Jardín Mexican Restaurant",
+    "city": "Manteca",
+    "address": "1119 S Main St",
+    "geocodeQuery": "1119 South Main Street, Manteca, California",
+    "cuisine": "Authentic Mexican: molcajete, sizzling fajitas, wet burritos and fresh fruit margaritas",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 75,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Share the molcajete, a bubbling lava rock bowl of grilled meats, with a margarita.",
+    "url": "https://eljardinmanteca.com/",
+    "sourceUrl": "https://sanjoaquinmagazine.com/2019/04/for-the-love-of-tacos/",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ]
+      ]
+    },
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.78738,
+    "lng": -121.21576
+  },
+  {
+    "id": "the-cajun-spot-manteca",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "The Cajun Spot",
+    "city": "Manteca",
+    "address": "283 West Louise Avenue",
+    "geocodeQuery": "283 West Louise Avenue, Manteca, California",
+    "cuisine": "Authentic Cajun: seafood, garlic noodles, gumbo and fresh shucked oysters",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "adventurous"
+    ],
+    "minutes": 75,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Closed 3:30 to 5 pm between lunch and dinner, and all day Monday.",
+    "url": "https://www.thecajunspot.com/welcome",
+    "sourceUrl": "https://sanjoaquinmagazine.com/2020/07/best-of-san-joaquin-magazine-2020/",
+    "closedDays": [
+      1
+    ],
+    "hours": {
+      "week": [
+        [
+          [
+            "11:30",
+            "15:30"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [],
+        [
+          [
+            "11:30",
+            "15:30"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "15:30"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "15:30"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "15:30"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "15:30"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ]
+      ],
+      "note": "The site looks unchanged since about 2020; call ahead to confirm."
+    },
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.81184,
+    "lng": -121.24724
+  }
+]

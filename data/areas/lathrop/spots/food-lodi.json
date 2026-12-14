@@ -1,0 +1,1714 @@
+[
+  {
+    "id": "jimmys-lodi",
+    "kinds": [
+      "new-restaurant",
+      "dinner-out"
+    ],
+    "name": "Jimmy's",
+    "city": "Lodi",
+    "neighborhood": "Kettleman Lane",
+    "address": "317 E Kettleman Ln",
+    "geocodeQuery": "317 East Kettleman Lane, Lodi, California",
+    "cuisine": "Italian-American supper club: steaks, martinis, raw bar and seafood",
+    "cuisineFamily": "american",
+    "costForTwo": [
+      58,
+      152
+    ],
+    "setting": "inside",
+    "vibes": [
+      "romantic",
+      "social"
+    ],
+    "minutes": 105,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "opened": "2026-07-09",
+    "tips": "Dim lights, martinis and a raw bar; try Nettie's famous lasagna.",
+    "url": "https://www.jimmyslodi.com/location/jimmys/",
+    "sourceUrl": "https://www.abridged.org/news/jimmys-lodi-italian-supper-club/",
+    "hours": {
+      "week": [
+        [
+          [
+            "12:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "23:00"
+          ]
+        ]
+      ]
+    },
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 38.11585,
+    "lng": -121.26643
+  },
+  {
+    "id": "pietros-trattoria-lodi",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Pietro's Trattoria",
+    "city": "Lodi",
+    "neighborhood": "Reynolds Ranch",
+    "address": "282 Rocky Lane",
+    "geocodeQuery": "282 Rocky Lane, Lodi, California",
+    "cuisine": "Family-style Italian classics, pasta made in-house",
+    "cuisineFamily": "pizza-italian",
+    "costForTwo": [
+      48,
+      84
+    ],
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "cozy"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Pasta is made in-house; doors open at 10 am on weekends, with a brunch menu.",
+    "url": "https://www.pietroslodi.com/location/pietros/",
+    "sourceUrl": "https://www.abridged.org/news/your-guide-to-a-great-day-in-lodi/",
+    "hours": {
+      "week": [
+        [
+          [
+            "10:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "22:00"
+          ]
+        ]
+      ]
+    },
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 38.09935,
+    "lng": -121.26695
+  },
+  {
+    "id": "americana-house-lodi",
+    "kinds": [
+      "dinner-out",
+      "brunch"
+    ],
+    "name": "Americana House",
+    "city": "Lodi",
+    "neighborhood": "Appellation Lodi, Wine & Roses",
+    "address": "2505 W. Turner Road",
+    "geocodeQuery": "2505 West Turner Road, Lodi, California",
+    "cuisine": "Progressive American cooking by Charlie Palmer, Lodi-centric wine list",
+    "cuisineFamily": "american",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "romantic",
+      "cozy"
+    ],
+    "minutes": 105,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Live music Friday to Monday evenings; happy hour Monday to Thursday, 3:30 to 5:30.",
+    "url": "https://www.americanahouselodi.com/location/americana-house/",
+    "sourceUrl": "https://www.abridged.org/news/your-guide-to-a-great-day-in-lodi/",
+    "hours": {
+      "week": [
+        [
+          [
+            "09:00",
+            "14:00"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [],
+        [],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "14:00"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ]
+      ],
+      "note": "Dinner Thursday to Monday; the bar and lounge is open daily 3:30 to 10 pm with bar bites until 9. Christmas Eve is a set dinner (4 to 9 pm, $125 a person), Christmas Day is brunch only (10 am to 3 pm), and New Year's Eve has set seatings at 5 and 8:30 pm."
+    },
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 38.14693,
+    "lng": -121.30706
+  },
+  {
+    "id": "maison-lodi",
+    "kinds": [
+      "dessert-crawl",
+      "brunch"
+    ],
+    "name": "Maison Lodi",
+    "city": "Lodi",
+    "neighborhood": "Appellation Lodi, Wine & Roses",
+    "address": "2505 W Turner Rd",
+    "geocodeQuery": "2505 West Turner Road, Lodi, California",
+    "cuisine": "Artisanal cafe and bakery, French baking by Charlie Palmer",
+    "cuisineFamily": "bakery-dessert",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "minutes": 45,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "tips": "Apero runs daily 3 to 5 pm: cocktails and Lodi wines by the glass.",
+    "url": "https://www.maisonlodi.com/location/maison-lodi/",
+    "sourceUrl": "https://www.abridged.org/news/your-guide-to-a-great-day-in-lodi/",
+    "hours": {
+      "week": [
+        [
+          [
+            "07:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "06:30",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "06:30",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "06:30",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "06:30",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "06:30",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "18:00"
+          ]
+        ]
+      ]
+    },
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 38.14693,
+    "lng": -121.30706
+  },
+  {
+    "id": "papapavlos-lodi",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Papapavlo's Bistro & Bar",
+    "city": "Lodi",
+    "neighborhood": "Downtown",
+    "address": "223 N School Street",
+    "geocodeQuery": "223 North School Street, Lodi, California",
+    "cuisine": "Continental, with a Mediterranean flair",
+    "cuisineFamily": "mediterranean",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Patio dining in every season, and a bar where you can watch the chefs.",
+    "url": "https://www.papapavlos.com/",
+    "sourceUrl": "https://visitlodi.com/blog/cocktail-spots-in-lodi/",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ]
+      ],
+      "note": "Dinner menu from 4 pm; the site says dinner typically stops at 9 pm (10 pm Friday and Saturday)."
+    },
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 38.13735,
+    "lng": -121.27332
+  },
+  {
+    "id": "guantonios-wood-fired-lodi",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Guantonio's Wood Fired",
+    "city": "Lodi",
+    "address": "600 West Lockeford Street",
+    "geocodeQuery": "600 West Lockeford Street, Lodi, California",
+    "cuisine": "Naturally leavened wood-fired pizza and seasonal plates from local farms",
+    "cuisineFamily": "pizza-italian",
+    "costForTwo": [
+      44,
+      64
+    ],
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "social"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Book on Resy; tables are kept to 90 minutes and the menu follows the season.",
+    "url": "https://www.guantonios.com/",
+    "sourceUrl": "https://www.abridged.org/news/your-guide-to-a-great-day-in-lodi/",
+    "closedDays": [
+      0,
+      1
+    ],
+    "hours": {
+      "week": [
+        [],
+        [],
+        [
+          [
+            "17:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ]
+      ]
+    },
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 38.13799,
+    "lng": -121.28029
+  },
+  {
+    "id": "market-tavern-lodi",
+    "kinds": [
+      "dinner-out",
+      "brunch"
+    ],
+    "name": "Market Tavern Lodi",
+    "city": "Lodi",
+    "neighborhood": "Downtown",
+    "address": "28 South School Street",
+    "geocodeQuery": "28 South School Street, Lodi, California",
+    "lat": 38.13318,
+    "lng": -121.27346,
+    "cuisine": "Farm-to-table seasonal menu, wood-fired pizzas and hand-cut steaks",
+    "cuisineFamily": "american",
+    "costForTwo": [
+      48,
+      89
+    ],
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "cozy"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "The restaurant advises booking ahead; there is a brunch menu with brunch cocktails.",
+    "url": "https://markettavernlodi.com/",
+    "sourceUrl": "https://visitlodi.com/blog/cocktail-spots-in-lodi/",
+    "hours": {
+      "week": [
+        [
+          [
+            "10:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "22:00"
+          ]
+        ]
+      ]
+    },
+    "lastVerified": "2026-12-14",
+    "status": "active"
+  },
+  {
+    "id": "fuego-prime-lodi",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Fuego Prime",
+    "city": "Lodi",
+    "neighborhood": "Downtown",
+    "address": "125 N Sacramento Street",
+    "geocodeQuery": "125 North Sacramento Street, Lodi, California",
+    "cuisine": "Mexican, part of the Fuego Taqueria group",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social"
+    ],
+    "minutes": 75,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": null,
+    "url": "https://fuego-taqueria.com/",
+    "sourceUrl": "https://downtownlodi.org/restaurants",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "01:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "01:00"
+          ]
+        ]
+      ]
+    },
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 38.13623,
+    "lng": -121.27233
+  },
+  {
+    "id": "yume-japanese-cuisine-lodi",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Yume Japanese Cuisine",
+    "city": "Lodi",
+    "address": "2401 W Turner Rd",
+    "geocodeQuery": "2401 West Turner Road, Lodi, California",
+    "cuisine": "Traditional and modern Japanese, with a sushi bar",
+    "cuisineFamily": "japanese",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "romantic"
+    ],
+    "minutes": 75,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Chef Masayuki Hattori runs the sushi bar; dinner ends at 8 pm.",
+    "url": "https://yumelodi.com/",
+    "sourceUrl": "https://visitlodi.com/directory/yume-japanese-cuisine/",
+    "closedDays": [
+      0
+    ],
+    "hours": {
+      "week": [
+        [],
+        [
+          [
+            "11:00",
+            "14:00"
+          ],
+          [
+            "17:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "14:00"
+          ],
+          [
+            "17:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "14:00"
+          ],
+          [
+            "17:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "14:00"
+          ],
+          [
+            "17:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "14:00"
+          ],
+          [
+            "17:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "20:00"
+          ]
+        ]
+      ]
+    },
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 38.14566,
+    "lng": -121.30469
+  },
+  {
+    "id": "m-sushi-bistro-lodi",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "M Sushi Bistro",
+    "city": "Lodi",
+    "neighborhood": "Downtown",
+    "address": "212 S. School Street",
+    "geocodeQuery": "212 South School Street, Lodi, California",
+    "cuisine": "Sushi, nigiri and sashimi, bentos and big plates, sake",
+    "cuisineFamily": "japanese",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "chill",
+      "social"
+    ],
+    "minutes": 75,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Open Sunday night but closed Monday and Tuesday; outside desserts are not allowed.",
+    "url": "https://www.msushibistro.com/",
+    "sourceUrl": "https://visitlodi.com/directory/m-sushi-bistro/",
+    "closedDays": [
+      1,
+      2
+    ],
+    "hours": {
+      "week": [
+        [
+          [
+            "12:00",
+            "20:00"
+          ]
+        ],
+        [],
+        [],
+        [
+          [
+            "12:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "21:00"
+          ]
+        ]
+      ]
+    },
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 38.13151,
+    "lng": -121.27375
+  },
+  {
+    "id": "agave-lodi",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Agave Lodi",
+    "city": "Lodi",
+    "address": "1327 W Lockeford St",
+    "geocodeQuery": "1327 West Lockeford Street, Lodi, California",
+    "cuisine": "Oaxacan, from rich mole to mezcal",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "cozy"
+    ],
+    "minutes": 75,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "The chef is from Oaxaca; ask about the mole and the mezcal list.",
+    "url": "https://agavelodi.com/contact/",
+    "sourceUrl": "https://visitlodi.com/dining/lodi-restaurant-week/",
+    "hours": {
+      "week": [
+        [
+          [
+            "09:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "20:00"
+          ]
+        ]
+      ],
+      "note": "The site shows two schedules; the home page says every day 8 am to 9 pm, the contact page the shorter hours used here."
+    },
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 38.13858,
+    "lng": -121.29027
+  },
+  {
+    "id": "richmaid-restaurant-lodi",
+    "kinds": [
+      "brunch"
+    ],
+    "name": "Richmaid Restaurant",
+    "city": "Lodi",
+    "neighborhood": "Cherokee Lane",
+    "address": "100 S Cherokee Lane",
+    "geocodeQuery": "100 South Cherokee Lane, Lodi, California",
+    "cuisine": "Home-style American cooking, breakfast, lunch and dinner",
+    "cuisineFamily": "american",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "minutes": 60,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "tips": "A Lodi diner for over 80 years; turkey, pot roast and meatloaf are baked daily.",
+    "url": "https://richmaidrestaurant.com/",
+    "sourceUrl": "https://visitlodi.com/blog/cherokee-lane-lodi-food/",
+    "hours": {
+      "week": [
+        [
+          [
+            "07:00",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "20:00"
+          ]
+        ]
+      ]
+    },
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 38.12366,
+    "lng": -121.26043
+  },
+  {
+    "id": "hollywood-family-cafe-lodi",
+    "kinds": [
+      "brunch"
+    ],
+    "name": "Hollywood Family Cafe & Catering",
+    "city": "Lodi",
+    "neighborhood": "Cherokee Lane",
+    "address": "315 Cherokee Lane",
+    "geocodeQuery": "315 Cherokee Lane, Lodi, California",
+    "lat": 38.13027,
+    "lng": -121.26081,
+    "cuisine": "Breakfast, brunch and lunch cafe, many gluten-free options, mimosas",
+    "cuisineFamily": "american",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "minutes": 60,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "tips": "Serving Lodi since 1944; a good pick when one of you eats gluten-free.",
+    "url": "https://www.hollywoodcafecatering.com/",
+    "sourceUrl": "https://visitlodi.com/blog/cherokee-lane-lodi-food/",
+    "hours": {
+      "week": [
+        [
+          [
+            "07:00",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "13:30"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "13:30"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "13:30"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "13:30"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "14:00"
+          ]
+        ]
+      ]
+    },
+    "lastVerified": "2026-12-14",
+    "status": "active"
+  },
+  {
+    "id": "mimosas-gourmet-lodi",
+    "kinds": [
+      "brunch"
+    ],
+    "name": "Mimosas Gourmet",
+    "city": "Lodi",
+    "neighborhood": "Downtown",
+    "address": "117 W Elm St",
+    "geocodeQuery": "117 West Elm Street, Lodi, California",
+    "cuisine": "Brunch, breakfast, lunch and mimosas",
+    "cuisineFamily": "american",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 60,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "tips": "Weekend hours run an hour later, to 4 pm; open daily for dine-in.",
+    "url": "https://mimosasgourmet.com/locations/lodi",
+    "sourceUrl": "https://visitlodi.com/dining/lodi-restaurant-week/",
+    "hours": {
+      "week": [
+        [
+          [
+            "07:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "15:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "15:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "15:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "15:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "15:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "16:00"
+          ]
+        ]
+      ]
+    },
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 38.13625,
+    "lng": -121.29462
+  },
+  {
+    "id": "hidden-tea-room-lodi",
+    "kinds": [
+      "dessert-crawl"
+    ],
+    "name": "The Hidden Tea Room",
+    "city": "Lodi",
+    "address": "310 N. California",
+    "geocodeQuery": "Hidden Tea Room, Lodi",
+    "cuisine": "Afternoon tea: scones, tea sandwiches, sweets and loose-leaf tea",
+    "cuisineFamily": "tea",
+    "costForTwo": [
+      50,
+      86
+    ],
+    "setting": "inside",
+    "vibes": [
+      "romantic",
+      "cozy"
+    ],
+    "minutes": 90,
+    "bookingNeeded": true,
+    "tips": "Reservation only; seatings last 90 minutes and start on time, so arrive early.",
+    "url": "https://www.hiddentearoomlodi.com/reservation",
+    "sourceUrl": "https://visitlodi.com/directory/the-hidden-tea-room/",
+    "closedDays": [
+      1,
+      2,
+      3
+    ],
+    "hours": {
+      "week": [
+        [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ],
+        [],
+        [],
+        [],
+        [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ]
+      ]
+    },
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 38.13844,
+    "lng": -121.28003
+  },
+  {
+    "id": "el-zaguan-galt",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "El Zaguán Cocina & Cantina",
+    "city": "Galt",
+    "neighborhood": "C Street",
+    "address": "908 C St",
+    "geocodeQuery": "908 C Street, Galt, California",
+    "cuisine": "Modern Mexican, handmade tortillas and craft margaritas",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "romantic"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "New in 2026; the owner suggests the steak tacos or the molcajete first.",
+    "url": "https://www.elzaguangalt.com/",
+    "sourceUrl": "https://whatnow.com/sacramento/restaurants/el-zaguan-restaurant-bar-set-to-open-in-galt-this-september/",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:30"
+          ]
+        ]
+      ],
+      "note": "The site shows two schedules; it also says it is open until midnight, or until 11:45 pm, on Friday and Saturday."
+    },
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 38.25303,
+    "lng": -121.29914
+  },
+  {
+    "id": "pastosa-by-lucia-galt",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Pastosa By Lucia",
+    "city": "Galt",
+    "address": "545 Industrial Dr.",
+    "geocodeQuery": "545 Industrial Drive, Galt, California",
+    "cuisine": "Calabrian Italian, pasta made entirely from scratch",
+    "cuisineFamily": "pizza-italian",
+    "costForTwo": [
+      35,
+      43
+    ],
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "minutes": 60,
+    "bookingNeeded": false,
+    "tips": "Closed Sunday and Monday; go early, the kitchen closes at 8 pm.",
+    "url": "https://www.pastosapasta.com/",
+    "sourceUrl": "https://www.pastosapasta.com/",
+    "closedDays": [
+      0,
+      1
+    ],
+    "hours": {
+      "week": [
+        [],
+        [],
+        [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ]
+      ]
+    },
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 38.27108,
+    "lng": -121.3081
+  },
+  {
+    "id": "the-gypsy-bistro-lockeford",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "The Gypsy Bistro",
+    "city": "Lockeford",
+    "address": "12562 Locke Rd",
+    "geocodeQuery": "12562 Locke Road, Lockeford, California",
+    "cuisine": "Rustic farm-to-fork cooking from local farms, Lodi wines",
+    "cuisineFamily": "american",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "romantic"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Half a mile off Highway 88; reclaimed wood and low light in the dining room.",
+    "url": "https://www.gypsy-bistro.com/",
+    "sourceUrl": "https://visitlodi.com/directory/gypsy-bistro/",
+    "closedDays": [
+      1
+    ],
+    "hours": {
+      "week": [
+        [
+          [
+            "16:00",
+            "20:00"
+          ]
+        ],
+        [],
+        [
+          [
+            "16:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "20:30"
+          ]
+        ]
+      ],
+      "note": "The site shows two schedules; these are the hours printed on the page, which differ from its hidden listing data."
+    },
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 38.15504,
+    "lng": -121.16138
+  },
+  {
+    "id": "rubys-bakery-and-cafe-lodi",
+    "kinds": [
+      "dessert-crawl",
+      "brunch"
+    ],
+    "name": "Ruby's Bakery and Cafe",
+    "city": "Lodi",
+    "neighborhood": "Downtown",
+    "address": "11 S Church St, Ste. B",
+    "geocodeQuery": "Ruby's Bakery, Lodi",
+    "cuisine": "Artisan pastries, bread, cakes and pies made from scratch daily; brunch and lunch",
+    "cuisineFamily": "bakery-dessert",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "minutes": 45,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "tips": "Closed Tuesdays; pan pizza is a Thursday and Saturday special after 10:30.",
+    "url": "https://www.rubysbakeryandcafe.com/",
+    "sourceUrl": "https://visitlodi.com/directory/rubys-bakery-caf%C3%A9/",
+    "closedDays": [
+      2
+    ],
+    "hours": {
+      "week": [
+        [
+          [
+            "08:00",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "07:30",
+            "14:00"
+          ]
+        ],
+        [],
+        [
+          [
+            "07:30",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "07:30",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "07:30",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "14:00"
+          ]
+        ]
+      ]
+    },
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 38.13378,
+    "lng": -121.27531
+  },
+  {
+    "id": "corner-scone-lodi",
+    "kinds": [
+      "dessert-crawl"
+    ],
+    "name": "Corner Scone",
+    "city": "Lodi",
+    "neighborhood": "Downtown",
+    "address": "322 N California Street",
+    "geocodeQuery": "Corner Scone, Lodi",
+    "cuisine": "Family bakery: scones, pies, cinnamon rolls and espresso",
+    "cuisineFamily": "bakery-dessert",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "minutes": 30,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "tips": "Pastries are baked the same day; it closes at 1 pm, so come early.",
+    "url": "https://www.cornersconelodi.com/",
+    "sourceUrl": "https://visitlodi.com/directory/corner-scone/",
+    "closedDays": [
+      0,
+      1
+    ],
+    "hours": {
+      "week": [
+        [],
+        [],
+        [
+          [
+            "07:00",
+            "13:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "13:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "13:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "13:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "13:00"
+          ]
+        ]
+      ]
+    },
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 38.13876,
+    "lng": -121.28032
+  },
+  {
+    "id": "frosted-flour-lodi",
+    "kinds": [
+      "dessert-crawl"
+    ],
+    "name": "Frosted Flour",
+    "city": "Lodi",
+    "address": "904 W. Lodi Ave",
+    "geocodeQuery": "904 West Lodi Avenue, Lodi, California",
+    "cuisine": "Cupcakes and custom cakes",
+    "cuisineFamily": "bakery-dessert",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 20,
+    "bookingNeeded": false,
+    "tips": "Cupcake happy hour: $1 each, Wednesday 4:30 to 5:30 and Saturday 3 to 4.",
+    "url": "https://www.frostedflour.com/",
+    "sourceUrl": "https://visitlodi.com/directory/frosted-flour-cakery-supplies-dining/",
+    "closedDays": [
+      0
+    ],
+    "hours": {
+      "week": [
+        [],
+        [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:30"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:30"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:30"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:30"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ]
+      ]
+    },
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 38.13004,
+    "lng": -121.27796
+  },
+  {
+    "id": "yafa-hummus-lodi",
+    "kinds": [
+      "cheap-eats-crawl"
+    ],
+    "name": "Yafa Hummus",
+    "city": "Lodi",
+    "address": "612 W Lodi Ave Suite 106",
+    "geocodeQuery": "612 West Lodi Avenue, Lodi, California",
+    "cuisine": "Mediterranean made from scratch: handmade falafel, hummus, halal shawarma",
+    "cuisineFamily": "mediterranean",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "chill"
+    ],
+    "minutes": 40,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Open every night until 9 (8 on Sunday); vegan and vegetarian plates daily.",
+    "url": "https://yafahummus.com/lodi",
+    "sourceUrl": "https://visitlodi.com/directory/yafa-hummus/",
+    "hours": {
+      "week": [
+        [
+          [
+            "10:30",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "10:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "10:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "10:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "10:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "10:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "10:30",
+            "21:00"
+          ]
+        ]
+      ]
+    },
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 38.13001,
+    "lng": -121.28371
+  },
+  {
+    "id": "la-mexicana-birrieria-lodi",
+    "kinds": [
+      "cheap-eats-crawl"
+    ],
+    "name": "La Mexicana Restaurante & Birrieria",
+    "city": "Lodi",
+    "neighborhood": "Cherokee Lane",
+    "address": "215 N Cherokee Ln",
+    "geocodeQuery": "215 North Cherokee Lane, Lodi, California",
+    "cuisine": "Mexican, known for its birria",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "chill",
+      "social"
+    ],
+    "minutes": 45,
+    "bookingNeeded": false,
+    "tips": "Come for the birria; breakfast burritos are a weekend thing.",
+    "url": "https://lamexicanarestbirrieria.com/",
+    "sourceUrl": "https://visitlodi.com/blog/cherokee-lane-lodi-food/",
+    "hours": {
+      "week": [
+        [
+          [
+            "08:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "20:00"
+          ]
+        ]
+      ]
+    },
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 38.12366,
+    "lng": -121.26043
+  }
+]

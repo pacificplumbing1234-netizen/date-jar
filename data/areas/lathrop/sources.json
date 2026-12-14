@@ -1,0 +1,160 @@
+[
+  {
+    "id": "haggin-museum",
+    "name": "The Haggin Museum",
+    "url": "https://www.hagginmuseum.org/events/?ical=1",
+    "homepage": "https://www.hagginmuseum.org",
+    "use": "events",
+    "originality": 3,
+    "enabled": true,
+    "format": "ics",
+    "dates": "event",
+    "place": {
+      "venue": "Haggin Museum",
+      "city": "Stockton",
+      "zone": "stockton-miracle-mile"
+    },
+    "notes": "Found by events:discover on 2026-12-14: The Events Calendar export. 30 upcoming when found. Talks, openings and evening events at Stockton's museum in Victory Park."
+  },
+  {
+    "id": "tracy-city-center",
+    "name": "Tracy City Center Association",
+    "url": "https://tracycitycenter.com/events/?ical=1",
+    "homepage": "https://tracycitycenter.com",
+    "use": "events",
+    "originality": 3,
+    "enabled": true,
+    "format": "ics",
+    "dates": "event",
+    "place": {
+      "city": "Tracy",
+      "zone": "downtown-tracy"
+    },
+    "notes": "Found by events:discover on 2026-12-14: offered by the page (The Events Calendar export). 20 upcoming when found. Downtown Tracy events."
+  },
+  {
+    "id": "grand-theatre-tracy",
+    "name": "Grand Theatre Center for the Arts",
+    "url": "https://www.atthegrand.org/events/feed/",
+    "homepage": "https://www.atthegrand.org",
+    "use": "events",
+    "originality": 3,
+    "enabled": true,
+    "dates": "page",
+    "place": {
+      "venue": "Grand Theatre Center for the Arts",
+      "city": "Tracy",
+      "zone": "downtown-tracy"
+    },
+    "notes": "Found by events:discover on 2026-12-14: a common calendar address (names and links; dates on each item's own page). 10 upcoming when found."
+  },
+  {
+    "id": "state-theatre-modesto",
+    "name": "The State Theatre, Modesto",
+    "url": "https://thestate.org/events-intermission/?ical=1",
+    "homepage": "https://thestate.org",
+    "use": "events",
+    "originality": 3,
+    "enabled": true,
+    "dates": "event",
+    "place": {
+      "venue": "State Theatre",
+      "city": "Modesto",
+      "zone": "downtown-modesto"
+    },
+    "notes": "Found by the things-to-do researcher on 2026-12-14: The Events Calendar export of the theater's own site (thestate.org). Jazz nights, film talks and events in the restored 1934 theater. (thestatetheatre.org is a different theater, in Pennsylvania.)",
+    "format": "ics"
+  },
+  {
+    "id": "downtown-lodi",
+    "name": "Downtown Lodi",
+    "url": "https://www.downtownlodi.com/events-1?format=rss",
+    "homepage": "https://www.downtownlodi.com",
+    "use": "events",
+    "originality": 2,
+    "enabled": true,
+    "dates": "page",
+    "place": {
+      "city": "Lodi",
+      "zone": "downtown-lodi"
+    },
+    "notes": "Found by events:discover on 2026-12-14: a Squarespace calendar (names and links; dates on each item's own page). 3 upcoming when found."
+  },
+  {
+    "id": "lodi-city",
+    "name": "City of Lodi",
+    "url": "https://www.lodi.gov/RSSFeed.aspx?ModID=58&CID=All-calendar.xml",
+    "homepage": "https://www.lodi.gov",
+    "use": "events",
+    "originality": 2,
+    "enabled": true,
+    "dates": "fields",
+    "place": {
+      "city": "Lodi",
+      "zone": "lodi"
+    },
+    "notes": "Found by events:discover on 2026-12-14: a CivicPlus city calendar (dates in its own fields). 19 upcoming when found. Mostly meetings, which triage drops."
+  },
+  {
+    "id": "modesto-city",
+    "name": "City of Modesto",
+    "url": "https://www.modestogov.com/RSSFeed.aspx?ModID=58&CID=All-calendar.xml",
+    "homepage": "https://www.modestogov.com",
+    "use": "events",
+    "originality": 2,
+    "enabled": true,
+    "dates": "fields",
+    "place": {
+      "city": "Modesto",
+      "zone": "modesto"
+    },
+    "notes": "Found by events:discover on 2026-12-14: a CivicPlus city calendar (dates in its own fields). 34 upcoming when found. Mostly meetings, which triage drops."
+  },
+  {
+    "id": "manteca-city",
+    "name": "City of Manteca",
+    "url": "https://www.manteca.gov/RSSFeed.aspx?ModID=58&CID=All-calendar.xml",
+    "homepage": "https://www.manteca.gov",
+    "use": "events",
+    "originality": 2,
+    "enabled": true,
+    "dates": "fields",
+    "place": {
+      "city": "Manteca",
+      "zone": "manteca"
+    },
+    "notes": "Found by events:discover on 2026-12-14: a CivicPlus city calendar (dates in its own fields). 4 upcoming when found."
+  },
+  {
+    "id": "downtown-stockton",
+    "name": "Downtown Stockton Alliance",
+    "url": "https://downtownstockton.org/events/feed/",
+    "homepage": "https://www.downtownstockton.org",
+    "use": "events",
+    "originality": 2,
+    "enabled": true,
+    "dates": "pubdate",
+    "place": {
+      "city": "Stockton",
+      "zone": "downtown-stockton"
+    },
+    "notes": "Found by the calendar researcher on 2026-12-14: each item is dated with the day the event starts. 10 upcoming when found. Art nights, games and downtown events."
+  },
+  {
+    "id": "midnights-bookshop-lodi",
+    "name": "Midnights Bookshop",
+    "url": "https://midnightsbookshop.com/events/?ical=1",
+    "homepage": "https://midnightsbookshop.com",
+    "use": "events",
+    "originality": 3,
+    "enabled": true,
+    "format": "ics",
+    "dates": "event",
+    "place": {
+      "venue": "Midnights Bookshop",
+      "city": "Lodi",
+      "zone": "lodi"
+    },
+    "notes": "Found by the things-to-do researcher on 2026-12-14: The Events Calendar export. Book clubs and readings."
+  }
+]

@@ -1,0 +1,26 @@
+{
+  "links": {
+    "checked": "2026-12-14",
+    "opened": 208,
+    "ok": 206,
+    "refused": 2,
+    "dead": []
+  },
+  "factCheck": {
+    "checked": "2026-12-14",
+    "entries": 53,
+    "claims": 233,
+    "confirmed": 222,
+    "wrong": 5,
+    "notStated": 6,
+    "wrongEntries": 4,
+    "closed": [],
+    "errorUpper95": 0.1644
+  },
+  "audit": {
+    "checked": "2026-12-14",
+    "gatesPassed": 5,
+    "gates": 8,
+    "findings": 13
+  }
+}

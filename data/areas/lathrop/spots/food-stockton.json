@@ -1,0 +1,2727 @@
+[
+  {
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "market-tavern-stockton",
+    "kinds": [
+      "dinner-out",
+      "brunch"
+    ],
+    "name": "Market Tavern",
+    "city": "Stockton",
+    "neighborhood": "Lincoln Center",
+    "address": "236 Lincoln Center",
+    "geocodeQuery": "236 Lincoln Center, Stockton, California",
+    "cuisine": "From-scratch contemporary American",
+    "cuisineFamily": "american",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "social",
+      "cozy"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Weekend brunch 10 am to 2:30 pm; patio dining and a grab-and-go market.",
+    "url": "https://www.markettavernstk.com/",
+    "sourceUrl": "https://sanjoaquinmagazine.com/2021/06/best-of-san-joaquin-2021/",
+    "hours": {
+      "week": [
+        [
+          [
+            "10:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "22:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 38.01196,
+    "lng": -121.3213
+  },
+  {
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "mezzo-stockton",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Mezzo",
+    "city": "Stockton",
+    "neighborhood": "Brookside",
+    "address": "3499 Brookside Road Suite A",
+    "geocodeQuery": "3499 Brookside Road, Stockton, California",
+    "cuisine": "Seasonal Italian-inspired, house-made pasta",
+    "cuisineFamily": "pizza-italian",
+    "costForTwo": [
+      50,
+      116
+    ],
+    "setting": "either",
+    "vibes": [
+      "romantic",
+      "cozy"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Heated covered patio; the ravioli changes every week with a wine pairing.",
+    "url": "https://mezzostockton.com/visit/",
+    "sourceUrl": "https://www.visitstockton.org/blog/a-foodies-guide-to-stocktons-slate-of-ethnic-cuisine/",
+    "closedDays": [
+      0,
+      1
+    ],
+    "hours": {
+      "week": [
+        [],
+        [],
+        [
+          [
+            "11:30",
+            "14:00"
+          ],
+          [
+            "16:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "14:00"
+          ],
+          [
+            "16:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "14:00"
+          ],
+          [
+            "16:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "14:00"
+          ],
+          [
+            "16:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "14:00"
+          ],
+          [
+            "16:30",
+            "21:00"
+          ]
+        ]
+      ],
+      "note": "The site also lists a Saturday brunch from 10 am to 2 pm. The bar opens at 4 pm."
+    },
+    "lat": 37.98614,
+    "lng": -121.35476
+  },
+  {
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "cocoro-bistro-stockton",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Cocoro Japanese Bistro & Sushi Bar",
+    "city": "Stockton",
+    "neighborhood": "Miracle Mile",
+    "address": "2105 Pacific Avenue",
+    "geocodeQuery": "2105 Pacific Avenue, Stockton, California",
+    "cuisine": "Japanese bistro and sushi bar",
+    "cuisineFamily": "japanese",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 75,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Happy hour Monday to Thursday, 4 to 6 pm; outdoor dining too.",
+    "url": "https://www.cocorobistro.com/",
+    "sourceUrl": "https://stocktonia.org/news/community/2026/07/17/5-stops-miracle-mile-pub-crawl-stockton/",
+    "closedDays": [
+      0
+    ],
+    "hours": {
+      "week": [
+        [],
+        [
+          [
+            "16:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.9712,
+    "lng": -121.30029
+  },
+  {
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "seoul-soon-dubu-stockton",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Seoul Soon Dubu",
+    "city": "Stockton",
+    "neighborhood": "Miracle Mile",
+    "address": "2041 Pacific Ave.",
+    "geocodeQuery": "2041 Pacific Avenue, Stockton, California",
+    "cuisine": "Korean BBQ, tofu soups, noodles and dumplings",
+    "cuisineFamily": "korean",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "social",
+      "cozy"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Private rooms for a celebration; open Sunday and Monday evenings, closed Tuesdays.",
+    "url": "https://seoulsoontobu.com/",
+    "sourceUrl": "https://www.visitstockton.org/restaurants/stockton-restaurant-week/",
+    "closedDays": [
+      2
+    ],
+    "hours": {
+      "week": [
+        [
+          [
+            "16:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "14:30"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [],
+        [
+          [
+            "12:00",
+            "14:30"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "14:30"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "21:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.97079,
+    "lng": -121.30009
+  },
+  {
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "la-palma-stockton",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "La Palma Mexican Cuisine",
+    "city": "Stockton",
+    "neighborhood": "Miracle Mile",
+    "address": "2301 Pacific Ave",
+    "geocodeQuery": "2301 Pacific Avenue, Stockton, California",
+    "cuisine": "Mexican cuisine with a full tequila bar",
+    "costForTwo": [
+      32,
+      44
+    ],
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "cozy"
+    ],
+    "minutes": 75,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "More than 50 imported tequilas behind the bar; open every day.",
+    "url": "https://lapalmaonthemile.com/",
+    "sourceUrl": "https://sanjoaquinmagazine.com/2020/07/best-of-san-joaquin-magazine-2020/",
+    "hours": {
+      "week": [
+        [
+          [
+            "10:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "21:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.97214,
+    "lng": -121.30096
+  },
+  {
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "the-black-rabbit-stockton",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "The Black Rabbit",
+    "city": "Stockton",
+    "neighborhood": "Miracle Mile",
+    "address": "2353 Pacific Ave ste b",
+    "geocodeQuery": "2353 Pacific Avenue, Stockton, California",
+    "cuisine": "Gastropub with craft beer and hand-crafted cocktails",
+    "cuisineFamily": "american",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "social",
+      "adventurous"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Reservations recommended; open late, to 1:30 am on Fridays and Saturdays.",
+    "url": "https://theblackrabbit209.com/",
+    "sourceUrl": "https://stocktonia.org/news/community/2026/07/17/5-stops-miracle-mile-pub-crawl-stockton/",
+    "hours": {
+      "week": [
+        [
+          [
+            "15:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "01:30"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "01:30"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.97249,
+    "lng": -121.30148
+  },
+  {
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "garlic-brothers-stockton",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Garlic Brothers",
+    "city": "Stockton",
+    "neighborhood": "Delta waterfront",
+    "address": "6629 Embarcadero Dr.",
+    "geocodeQuery": "6629 Embarcadero Drive, Stockton, California",
+    "cuisine": "Wood-fired grill and oven: pizzas, pastas and seafood",
+    "cuisineFamily": "pizza-italian",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 90,
+    "bestTime": "sunset",
+    "bookingNeeded": false,
+    "tips": "On the banks of the Delta with guest boat docking; try the house Mai Tai.",
+    "url": "https://garlicbrothersonline.com/contact-us/",
+    "sourceUrl": "https://sanjoaquinmagazine.com/2020/07/best-of-san-joaquin-magazine-2020/",
+    "lat": 38.00136,
+    "lng": -121.36726
+  },
+  {
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "german-guys-stockton",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "German Guys Restaurant",
+    "city": "Stockton",
+    "neighborhood": "Waterloo",
+    "address": "10438 Waterloo rd",
+    "geocodeQuery": "10438 Waterloo Road, San Joaquin County, California",
+    "cuisine": "Traditional homemade German food and German beer",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "cozy",
+      "social"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Run by a couple from Germany; closed Mondays and Tuesdays.",
+    "url": "https://german-guys.com/contact-page",
+    "sourceUrl": "https://www.visitstockton.org/restaurants/stockton-restaurant-week/",
+    "closedDays": [
+      1,
+      2
+    ],
+    "hours": {
+      "week": [
+        [
+          [
+            "11:30",
+            "20:00"
+          ]
+        ],
+        [],
+        [],
+        [
+          [
+            "16:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "20:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 38.03453,
+    "lng": -121.18725
+  },
+  {
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "mannys-california-fresh-cafe-stockton",
+    "kinds": [
+      "cheap-eats-crawl"
+    ],
+    "name": "Manny's California Fresh Cafe",
+    "city": "Stockton",
+    "neighborhood": "Miracle Mile",
+    "address": "1612 Pacific Avenue",
+    "geocodeQuery": "1612 Pacific Avenue, Stockton, California",
+    "cuisine": "Sandwiches and grain-fed chicken meals",
+    "cuisineFamily": "american",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "chill"
+    ],
+    "minutes": 45,
+    "bookingNeeded": false,
+    "tips": "Family-run on the Miracle Mile since 1955; closed Tuesdays, open until 7 pm.",
+    "url": "https://mannyscaliforniafreshcafe.com/",
+    "sourceUrl": "https://www.visitstockton.org/directory/mannys-california-fresh-cafe/",
+    "closedDays": [
+      2
+    ],
+    "hours": {
+      "week": [
+        [
+          [
+            "12:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "19:00"
+          ]
+        ],
+        [],
+        [
+          [
+            "12:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "19:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.96799,
+    "lng": -121.29825
+  },
+  {
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "the-waterloo-stockton",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "The Waterloo",
+    "city": "Stockton",
+    "neighborhood": "Waterloo",
+    "address": "10447 Waterloo Road",
+    "geocodeQuery": "10447 Waterloo Road, San Joaquin County, California",
+    "cuisine": "Family-run kitchen known for Bette's BBQ sauce and pesto",
+    "cuisineFamily": "american",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Expect a crowd, some noise and very big portions; closed Mondays and Tuesdays.",
+    "url": "https://thewaterloo.com/",
+    "sourceUrl": "https://sanjoaquinmagazine.com/2021/06/best-of-san-joaquin-2021/",
+    "closedDays": [
+      1,
+      2
+    ],
+    "hours": {
+      "week": [
+        [
+          [
+            "11:30",
+            "20:00"
+          ]
+        ],
+        [],
+        [],
+        [
+          [
+            "11:30",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 38.03484,
+    "lng": -121.18763
+  },
+  {
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "angelinas-spaghetti-house-stockton",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Angelina's Spaghetti House",
+    "city": "Stockton",
+    "address": "1563 East Fremont St.",
+    "geocodeQuery": "1563 East Fremont Street, Stockton, California",
+    "cuisine": "Family Genovese Italian cooking",
+    "cuisineFamily": "pizza-italian",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "social"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Genovese family recipes, served here since December 1976.",
+    "url": "https://angelinas.com/",
+    "sourceUrl": "https://www.visitstockton.org/blog/a-foodies-guide-to-stocktons-slate-of-ethnic-cuisine/",
+    "lat": 37.96122,
+    "lng": -121.27141
+  },
+  {
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "dave-wongs-stockton",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Dave Wong's Restaurant",
+    "city": "Stockton",
+    "neighborhood": "March Lane",
+    "address": "2828 West March Lane",
+    "geocodeQuery": "2828 West March Lane, Stockton, California",
+    "cuisine": "Chinese cuisine",
+    "cuisineFamily": "chinese",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "cozy"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Call to reserve; private dining rooms for a celebration.",
+    "url": "https://davewongsrestaurant.com/",
+    "sourceUrl": "https://sanjoaquinmagazine.com/2021/06/best-of-san-joaquin-2021/",
+    "hours": {
+      "week": [
+        [
+          [
+            "12:00",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "15:00"
+          ],
+          [
+            "16:30",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "15:00"
+          ],
+          [
+            "16:30",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "15:00"
+          ],
+          [
+            "16:30",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "15:00"
+          ],
+          [
+            "16:30",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-25",
+          "to": "2026-12-25"
+        }
+      ]
+    },
+    "lat": 37.98376,
+    "lng": -121.34632
+  },
+  {
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "buds-seafood-grille-stockton",
+    "kinds": [
+      "dinner-out",
+      "brunch"
+    ],
+    "name": "Bud's Seafood Grille",
+    "city": "Stockton",
+    "neighborhood": "Lincoln Center",
+    "address": "314 Lincoln Center",
+    "geocodeQuery": "314 Lincoln Center, Stockton, California",
+    "cuisine": "Fresh seafood, clam chowder and cocktails",
+    "cuisineFamily": "american",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "chill",
+      "social"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Chowder in a sourdough bread bowl is the house favorite; Sunday brunch on the patio.",
+    "url": "https://budsseafood.com/",
+    "sourceUrl": "https://sanjoaquinmagazine.com/2021/06/best-of-san-joaquin-2021/",
+    "hours": {
+      "week": [
+        [
+          [
+            "10:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ]
+      ],
+      "note": "The site shows two schedules; one has Friday and Saturday until 9 pm. Sunday brunch 10 am to 2 pm."
+    },
+    "lat": 38.01196,
+    "lng": -121.3213
+  },
+  {
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "papapavlos-stockton",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Papapavlo's Bistro & Bar",
+    "city": "Stockton",
+    "neighborhood": "Lincoln Center",
+    "address": "501 N Lincoln Center",
+    "geocodeQuery": "501 North Lincoln Center, Stockton, California",
+    "cuisine": "Continental with a Mediterranean flair",
+    "cuisineFamily": "mediterranean",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "romantic",
+      "social"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Patio dining in every season; watch the chefs from the full-service bar.",
+    "url": "https://papapavlos.com/",
+    "sourceUrl": "https://sanjoaquinmagazine.com/2021/06/best-of-san-joaquin-2021/",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ]
+      ],
+      "note": "Dinner menu from 4 pm. The site says it typically stops serving at these times unless there is a special event."
+    },
+    "lat": 38.01196,
+    "lng": -121.3213
+  },
+  {
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "misaki-sushi-stockton",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Misaki Sushi & Bar",
+    "city": "Stockton",
+    "neighborhood": "Downtown",
+    "address": "222 N El. Dorado Street",
+    "geocodeQuery": "222 North El Dorado Street, Stockton, California",
+    "cuisine": "Sushi, sashimi and traditional Japanese dishes, with sake",
+    "cuisineFamily": "japanese",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 75,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Beside the downtown Regal IMAX cinema: sushi and sake before a movie.",
+    "url": "https://www.misakistockton.com/",
+    "sourceUrl": "https://www.visitstockton.org/blog/a-foodies-guide-to-stocktons-slate-of-ethnic-cuisine/",
+    "hours": {
+      "week": [
+        [
+          [
+            "15:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "14:30"
+          ],
+          [
+            "16:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "14:30"
+          ],
+          [
+            "16:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "14:30"
+          ],
+          [
+            "16:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "14:30"
+          ],
+          [
+            "16:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "14:30"
+          ],
+          [
+            "16:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "15:00",
+            "21:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.95533,
+    "lng": -121.28982
+  },
+  {
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "sho-mi-stockton",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Sho Mi",
+    "city": "Stockton",
+    "neighborhood": "Lincoln Center",
+    "address": "419 Lincoln Center",
+    "geocodeQuery": "419 Lincoln Center, Stockton, California",
+    "cuisine": "Sushi, teriyaki, ramen and Japanese comfort food",
+    "cuisineFamily": "japanese",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "minutes": 75,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "A Lincoln Center sushi kitchen since 1995; open every evening.",
+    "url": "https://www.shomi-restaurant.com/",
+    "sourceUrl": "https://www.visitstockton.org/blog/a-foodies-guide-to-stocktons-slate-of-ethnic-cuisine/",
+    "hours": {
+      "week": [
+        [
+          [
+            "12:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "14:00"
+          ],
+          [
+            "16:30",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "14:00"
+          ],
+          [
+            "16:30",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "14:00"
+          ],
+          [
+            "16:30",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-25",
+          "to": "2026-12-25"
+        },
+        {
+          "from": "2027-01-01",
+          "to": "2027-01-01"
+        }
+      ]
+    },
+    "lat": 38.01206,
+    "lng": -121.32122
+  },
+  {
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "de-vega-brothers-stockton",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "De Vega Brothers Italian Cuisine",
+    "city": "Stockton",
+    "neighborhood": "Stonecreek Village",
+    "address": "5757 Pacific Ave. Suite A140",
+    "geocodeQuery": "5757 Pacific Avenue, Stockton, California",
+    "cuisine": "Italian cuisine",
+    "cuisineFamily": "pizza-italian",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "cozy",
+      "social"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Happy hour with $10 martinis and $9 appetizers; patio seating.",
+    "url": "https://www.devegabrothers.com/",
+    "sourceUrl": "https://www.visitstockton.org/restaurants/stockton-restaurant-week/",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 38.00167,
+    "lng": -121.31941
+  },
+  {
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "fired-pizza-stockton",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "FIRED Pizza",
+    "city": "Stockton",
+    "address": "678 Grider Way Suite A",
+    "geocodeQuery": "678 Grider Way, Stockton, California",
+    "cuisine": "Hand-crafted pizza",
+    "cuisineFamily": "pizza-italian",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "chill",
+      "cozy"
+    ],
+    "minutes": 60,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Dinner only, Wednesday to Sunday, from 4 pm.",
+    "url": "https://www.fired-pizza.com/",
+    "sourceUrl": "https://www.visitstockton.org/restaurants/stockton-restaurant-week/",
+    "closedDays": [
+      1,
+      2
+    ],
+    "hours": {
+      "week": [
+        [
+          [
+            "16:00",
+            "20:00"
+          ]
+        ],
+        [],
+        [],
+        [
+          [
+            "16:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "21:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 38.04511,
+    "lng": -121.32215
+  },
+  {
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "creperie-le-pompon-stockton",
+    "kinds": [
+      "brunch"
+    ],
+    "name": "Creperie Le Pompon",
+    "city": "Stockton",
+    "neighborhood": "Miracle Mile",
+    "address": "2319 N Pacific Ave",
+    "geocodeQuery": "2319 Pacific Avenue, Stockton, California",
+    "cuisine": "Savory and sweet crepes, omelettes and breakfast plates",
+    "cuisineFamily": "french",
+    "costForTwo": [
+      26,
+      38
+    ],
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "minutes": 60,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "tips": "Savory crepes for brunch, then share a sweet one; 8 am to 2 pm daily.",
+    "url": "https://www.creperielepompon.com/",
+    "sourceUrl": "https://www.visitstockton.org/restaurants/stockton-restaurant-week/",
+    "hours": {
+      "week": [
+        [
+          [
+            "08:00",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "14:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.97249,
+    "lng": -121.30121
+  },
+  {
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "binge-vietnamese-fusion-stockton",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Binge Vietnamese Fusion",
+    "city": "Stockton",
+    "neighborhood": "Stonecreek Village",
+    "address": "5779 Pacific Ave. C115",
+    "geocodeQuery": "5779 Pacific Avenue, Stockton, California",
+    "cuisine": "Vietnamese fusion and nhau-style shared plates",
+    "cuisineFamily": "vietnamese",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "adventurous"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Open until 10 pm every night but Tuesday, Mondays included.",
+    "url": "https://bingevietnamesefusion.com/",
+    "sourceUrl": "https://www.visitstockton.org/blog/a-foodies-guide-to-stocktons-slate-of-ethnic-cuisine/",
+    "closedDays": [
+      2
+    ],
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "15:00",
+            "22:00"
+          ]
+        ],
+        [],
+        [
+          [
+            "15:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 38.00249,
+    "lng": -121.31796
+  },
+  {
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "american-waffle-diner-stockton",
+    "kinds": [
+      "brunch"
+    ],
+    "name": "American Waffle Diner",
+    "city": "Stockton",
+    "neighborhood": "March Lane",
+    "address": "1540 E March Ln # B5",
+    "geocodeQuery": "1540 East March Lane, Stockton, California",
+    "cuisine": "Breakfast and lunch: waffles, omelettes, burgers and mimosas",
+    "cuisineFamily": "american",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "minutes": 60,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "tips": "Morning only; the s'mores waffle comes with ice cream on top.",
+    "url": "https://americanwafflediner.com/",
+    "sourceUrl": "https://www.visitstockton.org/restaurants/stockton-restaurant-week/",
+    "hours": {
+      "week": [
+        [
+          [
+            "08:00",
+            "13:45"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "12:45"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "12:45"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "12:45"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "12:45"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "12:45"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "13:45"
+          ]
+        ]
+      ]
+    },
+    "lat": 38.00226,
+    "lng": -121.28851
+  },
+  {
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "gians-deli-stockton",
+    "kinds": [
+      "cheap-eats-crawl"
+    ],
+    "name": "Gian's Deli",
+    "city": "Stockton",
+    "neighborhood": "Miracle Mile",
+    "address": "2112 Pacific Ave",
+    "geocodeQuery": "2112 Pacific Avenue, Stockton, California",
+    "cuisine": "Homemade Italian deli: sandwiches on focaccia and ravioli",
+    "cuisineFamily": "pizza-italian",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "chill",
+      "cozy"
+    ],
+    "minutes": 45,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "tips": "Homemade ravioli with Gian's meat sauce; the sausage sandwich was on Diners, Drive-Ins and Dives.",
+    "url": "https://giansdeli.com/",
+    "sourceUrl": "https://stocktonia.org/news/community/2025/12/05/what-makes-stockton-special/",
+    "closedDays": [
+      0
+    ],
+    "hours": {
+      "week": [
+        [],
+        [
+          [
+            "07:30",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "07:30",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "07:30",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "07:30",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "07:30",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "07:30",
+            "15:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.97131,
+    "lng": -121.30013
+  },
+  {
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "sunset-sweets-stockton",
+    "kinds": [
+      "dessert-crawl"
+    ],
+    "name": "Sunset Sweets",
+    "city": "Stockton",
+    "neighborhood": "Village West Marina",
+    "address": "6649 Embarcadero Dr.",
+    "geocodeQuery": "6649 Embarcadero Drive, Stockton, California",
+    "cuisine": "Ice cream and fresh-baked cookies",
+    "cuisineFamily": "bakery-dessert",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "chill",
+      "romantic"
+    ],
+    "minutes": 30,
+    "bestTime": "sunset",
+    "bookingNeeded": false,
+    "tips": "Ice cream at Village West Marina; cookies are baked daily, first come, first served.",
+    "url": "https://www.sunsetsweetsdelta.com/",
+    "sourceUrl": "https://www.visitstockton.org/directory/sunset-sweets/",
+    "hours": {
+      "week": [
+        [
+          [
+            "09:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "19:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.99938,
+    "lng": -121.36973
+  },
+  {
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "cast-iron-trading-co-stockton",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Cast Iron Trading Co.",
+    "city": "Stockton",
+    "neighborhood": "Downtown",
+    "address": "114 N San Joaquin St",
+    "geocodeQuery": "114 North San Joaquin Street, Stockton, California",
+    "cuisine": "Scratch-made pub food, pizzas and rotating specials with craft beer",
+    "cuisineFamily": "american",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 75,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Wednesday pint night brings $5 pints and half-off pizzas.",
+    "url": "https://www.castirontrading.com/",
+    "sourceUrl": "https://sanjoaquinmagazine.com/2021/06/best-of-san-joaquin-2021/",
+    "closedDays": [
+      0
+    ],
+    "hours": {
+      "week": [
+        [],
+        [
+          [
+            "11:00",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "21:00"
+          ]
+        ]
+      ],
+      "note": "The site shows two schedules; these are the hours printed on its page."
+    },
+    "lat": 37.95452,
+    "lng": -121.28732
+  },
+  {
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "bobs-at-the-marina-stockton",
+    "kinds": [
+      "brunch",
+      "cheap-eats-crawl"
+    ],
+    "name": "Bob's at the Marina",
+    "city": "Stockton",
+    "neighborhood": "Village West Marina",
+    "address": "6639 Embarcadero Drive",
+    "geocodeQuery": "6639 Embarcadero Drive, Stockton, California",
+    "cuisine": "Burgers, breakfast and smokehouse BBQ",
+    "cuisineFamily": "american",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "chill",
+      "social"
+    ],
+    "minutes": 60,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "tips": "Breakfast on the Delta at Village West Marina, served until 1 pm on weekends.",
+    "url": "https://www.bobsatthemarina.com/Directions-and-Hours",
+    "sourceUrl": "https://sanjoaquinmagazine.com/2020/07/best-of-san-joaquin-magazine-2020/",
+    "hours": {
+      "week": [
+        [
+          [
+            "07:00",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "19:30"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "19:30"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "19:30"
+          ]
+        ]
+      ],
+      "note": "BBQ is served Thursday to Saturday from 2 pm.",
+      "closed": [
+        {
+          "from": "2026-12-25",
+          "to": "2026-12-25"
+        }
+      ]
+    },
+    "lat": 38.00144,
+    "lng": -121.36728
+  },
+  {
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "heirloom-kitchen-stockton",
+    "kinds": [
+      "brunch"
+    ],
+    "name": "Heirloom Kitchen",
+    "city": "Stockton",
+    "neighborhood": "Lincoln Center",
+    "address": "61 Lincoln Center",
+    "geocodeQuery": "61 Lincoln Center, Stockton, California",
+    "cuisine": "Breakfast and brunch",
+    "cuisineFamily": "american",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "minutes": 60,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "tips": "Takes reservations; closed Tuesdays.",
+    "url": "https://www.heirloomkitchen209.com/",
+    "sourceUrl": "https://www.visitstockton.org/directory/heirloom-kitchen/",
+    "closedDays": [
+      2
+    ],
+    "hours": {
+      "week": [
+        [
+          [
+            "08:00",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "14:00"
+          ]
+        ],
+        [],
+        [
+          [
+            "07:00",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "14:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 38.01118,
+    "lng": -121.32097
+  },
+  {
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "broth-and-soul-stockton",
+    "kinds": [
+      "cheap-eats-crawl"
+    ],
+    "name": "Broth & Soul",
+    "city": "Stockton",
+    "neighborhood": "Grand Canal",
+    "address": "2233 Grand Canal Blvd, STE119",
+    "geocodeQuery": "2233 Grand Canal Boulevard, Stockton, California",
+    "cuisine": "Ramen, pho, rice bowls and handmade tea drinks",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "minutes": 45,
+    "bookingNeeded": false,
+    "tips": "A cozy new noodle cafe; closed Tuesdays, free plaza parking.",
+    "url": "https://brothandsoul.com/",
+    "sourceUrl": "https://www.visitstockton.org/restaurants/stockton-restaurant-week/",
+    "closedDays": [
+      2
+    ],
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        [],
+        [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ]
+      ],
+      "note": "Newly opened; the site says hours may shift a little for now."
+    },
+    "lat": 37.98488,
+    "lng": -121.33391
+  },
+  {
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "nickys-italian-stockton",
+    "kinds": [
+      "cheap-eats-crawl"
+    ],
+    "name": "Nicky's Italian",
+    "city": "Stockton",
+    "neighborhood": "March Lane",
+    "address": "1221 West March Lane",
+    "geocodeQuery": "1221 West March Lane, Stockton, California",
+    "cuisine": "Scratch-made Italian sandwiches and pasta",
+    "cuisineFamily": "pizza-italian",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "chill"
+    ],
+    "minutes": 45,
+    "bookingNeeded": false,
+    "tips": "House-baked bread and hand-pulled mozzarella; open until 8 on Fridays and Saturdays.",
+    "url": "https://nickysitalian.com/",
+    "sourceUrl": "https://www.visitstockton.org/directory/nickys-italian/",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ]
+      ],
+      "note": "A catering paragraph lower on the page still says open daily 11 to 7; the hours at the top are used."
+    },
+    "lat": 37.98941,
+    "lng": -121.32068
+  },
+  {
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "fed-stockton",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "FED",
+    "city": "Stockton",
+    "neighborhood": "Downtown",
+    "address": "116 North Hunter Street",
+    "geocodeQuery": "116 North Hunter Street, Stockton, California",
+    "cuisine": "Elevated-casual dining, specialty cocktails and craft beer",
+    "cuisineFamily": "american",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "romantic",
+      "social"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": true,
+    "tips": "Full dinner menu Friday and Saturday 4 to 9, reservation only; business casual dress.",
+    "url": "https://www.fedstockton.com/",
+    "sourceUrl": "https://www.downtownstockton.org/category/food-scene/",
+    "closedDays": [
+      0
+    ],
+    "hours": {
+      "week": [
+        [],
+        [
+          [
+            "10:30",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "10:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "10:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "10:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "10:30",
+            "01:00"
+          ]
+        ],
+        [
+          [
+            "15:00",
+            "01:00"
+          ]
+        ]
+      ],
+      "note": "Sunday to Thursday the menu is cocktails, burgers and bar bites; the full dinner menu is Friday and Saturday only."
+    },
+    "lat": 37.95415,
+    "lng": -121.2887
+  },
+  {
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "la-mesa-stockton",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "La Mesa",
+    "city": "Stockton",
+    "neighborhood": "Lincoln Center",
+    "address": "329 Lincoln Center",
+    "geocodeQuery": "329 Lincoln Center, Stockton, California",
+    "cuisine": "From-scratch elevated Mexican with craft cocktails",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "social",
+      "romantic"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Ask for the al fresco patio; craft cocktails, beer and wine at the bar.",
+    "url": "https://www.lamesastockton.com/",
+    "sourceUrl": "https://www.visitstockton.org/directory/la-mesa-a-mexican-kitchen/",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 38.01196,
+    "lng": -121.3213
+  },
+  {
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "noveltea-stockton",
+    "kinds": [
+      "brunch"
+    ],
+    "name": "NovelTea Events and Tea Room",
+    "city": "Stockton",
+    "neighborhood": "Waterfront Warehouse",
+    "address": "445 West Weber Avenue",
+    "geocodeQuery": "445 West Weber Avenue, Stockton, California",
+    "cuisine": "Literary-themed afternoon tea with savories and scones",
+    "cuisineFamily": "tea",
+    "costForTwo": [
+      98,
+      98
+    ],
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "romantic"
+    ],
+    "minutes": 90,
+    "bookingNeeded": true,
+    "noFixedHours": true,
+    "tips": "Reservations required, with a retainer; tea is served on fine china.",
+    "url": "https://noveltea209.com/menu",
+    "sourceUrl": "https://www.visitstockton.org/directory/noveltea-events-and-tea-room/",
+    "lat": 37.95282,
+    "lng": -121.29735
+  },
+  {
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "drizzled-stockton",
+    "kinds": [
+      "dessert-crawl"
+    ],
+    "name": "Drizzled",
+    "city": "Stockton",
+    "neighborhood": "North Stockton",
+    "address": "9035 Davis Road",
+    "geocodeQuery": "9035 Davis Road, Stockton, California",
+    "cuisine": "Dessert trailer: strawberry cups, crepes, waffles and milk tea",
+    "cuisineFamily": "bakery-dessert",
+    "costForTwo": null,
+    "setting": "outside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 30,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Open every night until 10 pm, 11 pm on Fridays and Saturdays.",
+    "url": "https://drizzled209.com/",
+    "sourceUrl": "https://www.visitstockton.org/directory/drizzled/",
+    "hours": {
+      "week": [
+        [
+          [
+            "15:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "16:30",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "16:30",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "16:30",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "16:30",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "16:30",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "16:30",
+            "23:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 38.03221,
+    "lng": -121.33275
+  },
+  {
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "arroyos-cafe-stockton",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Arroyo's Cafe & Cantina",
+    "city": "Stockton",
+    "neighborhood": "Quail Lakes",
+    "address": "2381 W. March Lane",
+    "geocodeQuery": "2381 West March Lane, Stockton, California",
+    "cuisine": "Authentic Mexican dining",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "cozy"
+    ],
+    "minutes": 75,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Family-owned since 1946; closes at 7 pm Monday to Thursday, closed Sundays.",
+    "url": "https://arroyoscafe.com/",
+    "sourceUrl": "https://www.visitstockton.org/directory/arroyos-cafe/",
+    "closedDays": [
+      0
+    ],
+    "hours": {
+      "week": [
+        [],
+        [
+          [
+            "11:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.98759,
+    "lng": -121.33658
+  },
+  {
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "delta-bistro-lounge-stockton",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Delta Bistro & Lounge",
+    "city": "Stockton",
+    "neighborhood": "Downtown waterfront",
+    "address": "110 West Fremont Street",
+    "geocodeQuery": "110 West Fremont Street, Stockton, California",
+    "cuisine": "Casual California cuisine with a full-service bar",
+    "cuisineFamily": "american",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "chill",
+      "romantic"
+    ],
+    "minutes": 90,
+    "bestTime": "sunset",
+    "bookingNeeded": false,
+    "tips": "Take the patio for the waterfront view; the lounge stays open later.",
+    "url": "https://universityplazawaterfronthotel.com/dining/",
+    "sourceUrl": "https://www.visitstockton.org/restaurants/stockton-restaurant-week/",
+    "hours": {
+      "week": [
+        [
+          [
+            "07:00",
+            "11:00"
+          ],
+          [
+            "15:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "11:00"
+          ],
+          [
+            "15:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "11:00"
+          ],
+          [
+            "15:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "11:00"
+          ],
+          [
+            "15:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "11:00"
+          ],
+          [
+            "15:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "11:00"
+          ],
+          [
+            "15:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "11:00"
+          ],
+          [
+            "15:00",
+            "22:00"
+          ]
+        ]
+      ],
+      "note": "Inside the University Plaza Waterfront Hotel. The lounge is open 3 to 10 pm, to midnight on Fridays and Saturdays."
+    },
+    "lat": 37.95659,
+    "lng": -121.29464
+  },
+  {
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "dream-ice-cream-parlor-stockton",
+    "kinds": [
+      "dessert-crawl"
+    ],
+    "name": "Dream Ice Cream Parlor",
+    "city": "Stockton",
+    "address": "5052 West Lane Suite 4H",
+    "geocodeQuery": "5052 West Lane, Stockton, California",
+    "cuisine": "Ice cream in handmade waffle cones, sundaes and boba",
+    "cuisineFamily": "bakery-dessert",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "chill",
+      "social"
+    ],
+    "minutes": 30,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Handmade waffle cones and a churro sundae; open until 10 pm on weekends.",
+    "url": "https://dreamicecreamparlor.com/",
+    "sourceUrl": "https://www.visitstockton.org/directory/dream-ice-cream-parlor/",
+    "closedDays": [
+      2,
+      3
+    ],
+    "hours": {
+      "week": [
+        [
+          [
+            "14:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "15:00",
+            "21:30"
+          ]
+        ],
+        [],
+        [],
+        [
+          [
+            "15:00",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "14:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "14:00",
+            "22:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 38.00264,
+    "lng": -121.29105
+  },
+  {
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "blazin-cajun-stockton",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Blazin Cajun",
+    "city": "Stockton",
+    "address": "5756 Pacific Ave",
+    "geocodeQuery": "5756 Pacific Avenue, Stockton, California",
+    "cuisine": "Cajun seafood: snow crab, oysters and fried shrimp",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "adventurous"
+    ],
+    "minutes": 75,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Try The Trap or the snow crab; happy hour runs 3 to 6 pm.",
+    "url": "https://www.blazincajunstockton.com/",
+    "sourceUrl": "https://sanjoaquinmagazine.com/2020/07/best-of-san-joaquin-magazine-2020/",
+    "closedDays": [
+      1
+    ],
+    "hours": {
+      "week": [
+        [
+          [
+            "15:00",
+            "21:00"
+          ]
+        ],
+        [],
+        [
+          [
+            "15:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "15:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "15:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "15:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "15:00",
+            "21:30"
+          ]
+        ]
+      ]
+    },
+    "lat": 38.0021,
+    "lng": -121.31687
+  },
+  {
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "yayas-kitchen-stockton",
+    "kinds": [
+      "cheap-eats-crawl"
+    ],
+    "name": "Yaya's Kitchen",
+    "city": "Stockton",
+    "neighborhood": "Downtown",
+    "address": "222 N El Dorado St, Ste H",
+    "geocodeQuery": "222 North El Dorado Street, Stockton, California",
+    "cuisine": "Authentic Greek food: gyros, souvlaki and falafel",
+    "cuisineFamily": "mediterranean",
+    "costForTwo": [
+      32,
+      32
+    ],
+    "setting": "inside",
+    "vibes": [
+      "chill",
+      "cozy"
+    ],
+    "minutes": 45,
+    "bookingNeeded": false,
+    "tips": "Family Greek recipes downtown, open 9 am to 8 pm every day.",
+    "url": "https://www.yayaskitchen.net/",
+    "sourceUrl": "https://www.visitstockton.org/directory/yayas-kitchen/",
+    "hours": {
+      "week": [
+        [
+          [
+            "09:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "20:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.95533,
+    "lng": -121.28982
+  }
+]

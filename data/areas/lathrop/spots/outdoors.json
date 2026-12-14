@@ -1,0 +1,1620 @@
+[
+  {
+    "id": "oak-grove-mi-wuk-trail-stockton",
+    "kinds": [
+      "hike-short"
+    ],
+    "name": "Mi-Wuk Trail (Shumway Oak Grove Regional Park)",
+    "city": "Stockton",
+    "address": "Shumway Oak Grove Regional Park, 4520 W. Eight Mile Road",
+    "geocodeQuery": "4520 West Eight Mile Road, Stockton, California",
+    "lat": 38.05617,
+    "lng": -121.36463,
+    "costForTwo": [
+      5,
+      6
+    ],
+    "setting": "outside",
+    "vibes": [
+      "chill",
+      "active"
+    ],
+    "minutes": 60,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "tips": "Parking is $5 on weekdays and $6 on weekends; the park closes at sunset.",
+    "trail": {
+      "route": "Mi-Wuk Trail",
+      "miles": 1.5
+    },
+    "url": "https://www.sjparks.com/parks/shumway-oak-grove-regional-park",
+    "sourceUrl": "https://www.sjparks.com/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "id": "micke-grove-japanese-garden-lodi",
+    "kinds": [
+      "botanical-garden"
+    ],
+    "name": "Japanese Garden (Micke Grove Regional Park)",
+    "city": "Lodi",
+    "address": "Micke Grove Regional Park, 11793 N. Micke Grove Road",
+    "geocodeQuery": "11793 North Micke Grove Road, San Joaquin County, California",
+    "lat": 38.08526,
+    "lng": -121.27023,
+    "costForTwo": [
+      5,
+      6
+    ],
+    "setting": "outside",
+    "vibes": [
+      "romantic",
+      "chill"
+    ],
+    "minutes": 60,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "tips": "Koi pond and red arch bridge; no pets, and weddings book some weekend afternoons.",
+    "url": "https://www.sjparks.com/parks/micke-grove-regional-park/japanese-garden",
+    "sourceUrl": "https://www.sjparks.com/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ]
+      ],
+      "note": "These are the park's hours; the garden itself lists none of its own."
+    }
+  },
+  {
+    "id": "dos-reis-regional-park-lathrop",
+    "kinds": [
+      "picnic"
+    ],
+    "name": "Dos Reis Regional Park",
+    "city": "Lathrop",
+    "address": "890 W. Dos Reis Road",
+    "geocodeQuery": "890 West Dos Reis Road, Lathrop, California",
+    "lat": 37.83153,
+    "lng": -121.31073,
+    "costForTwo": null,
+    "setting": "outside",
+    "vibes": [
+      "chill"
+    ],
+    "minutes": 75,
+    "bookingNeeded": false,
+    "tips": "Picnic tables and barbecues on the San Joaquin River, half a mile off I-5.",
+    "url": "https://www.sjparks.com/parks/dos-reis-regional-park",
+    "sourceUrl": "https://www.sjparks.com/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "id": "westgate-landing-regional-park-lodi",
+    "kinds": [
+      "picnic"
+    ],
+    "name": "Westgate Landing Regional Park",
+    "city": "Lodi",
+    "neighborhood": "Terminous",
+    "address": "15799 N. Glasscock Road",
+    "geocodeQuery": "15799 North Glasscock Road, San Joaquin County, California",
+    "lat": 38.12441,
+    "lng": -121.49006,
+    "costForTwo": [
+      5,
+      6
+    ],
+    "setting": "outside",
+    "vibes": [
+      "chill"
+    ],
+    "minutes": 75,
+    "bookingNeeded": false,
+    "tips": "Half a mile of Delta river frontage; the fishing dock is open, mooring closed.",
+    "url": "https://www.sjparks.com/parks/westgate-landing-regional-park",
+    "sourceUrl": "https://www.sjparks.com/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "id": "caswell-memorial-nature-trail-ripon",
+    "kinds": [
+      "hike-short"
+    ],
+    "name": "Nature Trail (Caswell Memorial State Park)",
+    "city": "Ripon",
+    "address": "Caswell Memorial State Park, 28000 South Austin Road",
+    "geocodeQuery": "28000 South Austin Road, San Joaquin County, California",
+    "lat": 37.70003,
+    "lng": -121.1829,
+    "costForTwo": [
+      10,
+      12
+    ],
+    "setting": "outside",
+    "vibes": [
+      "chill",
+      "romantic"
+    ],
+    "minutes": 45,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "tips": "Flood damage has closed parts of the park; dogs are not allowed on trails.",
+    "trail": {
+      "route": "Self-guided nature trail",
+      "miles": 0.7,
+      "shape": "loop",
+      "source": "https://www.parks.ca.gov/pages/557/files/CaswellMemorialSPFinalWebLayout2018.pdf"
+    },
+    "url": "https://www.parks.ca.gov/?page_id=557",
+    "sourceUrl": "https://www.parks.ca.gov/?page_id=557",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ]
+      ],
+      "note": "Parts of the park are closed after flood damage; check the park page before going."
+    }
+  },
+  {
+    "id": "dos-rios-confluence-trail-modesto",
+    "kinds": [
+      "hike-short"
+    ],
+    "name": "Confluence Trail (Dos Rios)",
+    "city": "Modesto",
+    "address": "Dos Rios, 3559 Shiloh Road",
+    "geocodeQuery": "3559 Shiloh Road, Stanislaus County, California",
+    "costForTwo": "free",
+    "setting": "outside",
+    "vibes": [
+      "active",
+      "chill"
+    ],
+    "minutes": 105,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "tips": "Open Friday to Sunday only; a short stretch is closed by erosion.",
+    "trail": {
+      "route": "Confluence Trail",
+      "miles": 3.8,
+      "shape": "out-and-back"
+    },
+    "url": "https://www.parks.ca.gov/?page_id=31363",
+    "sourceUrl": "https://www.mantecabulletin.com/news/local-news/dos-rios-now-open-18-miles-south-manteca/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "07:00",
+            "17:00"
+          ]
+        ],
+        [],
+        [],
+        [],
+        [],
+        [
+          [
+            "07:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "17:00"
+          ]
+        ]
+      ],
+      "note": "Also open on Martin Luther King Jr. Day (January 19) and Presidents' Day (February 16). Trails close when the floodplain floods."
+    },
+    "lat": 37.58778,
+    "lng": -121.13587
+  },
+  {
+    "id": "dos-rios-pond-loop-modesto",
+    "kinds": [
+      "hike-short",
+      "picnic"
+    ],
+    "name": "Pond Loop Trail (Dos Rios)",
+    "city": "Modesto",
+    "address": "Dos Rios, 3559 Shiloh Road",
+    "geocodeQuery": "3559 Shiloh Road, Stanislaus County, California",
+    "costForTwo": "free",
+    "setting": "outside",
+    "vibes": [
+      "chill"
+    ],
+    "minutes": 60,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "tips": "Free, leashed dogs welcome; ramadas along the pond suit a picnic.",
+    "trail": {
+      "route": "Pond Loop Trail",
+      "miles": 1.85,
+      "shape": "loop"
+    },
+    "url": "https://www.parks.ca.gov/?page_id=31363",
+    "sourceUrl": "https://www.mantecabulletin.com/news/local-news/dos-rios-now-open-18-miles-south-manteca/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "07:00",
+            "17:00"
+          ]
+        ],
+        [],
+        [],
+        [],
+        [],
+        [
+          [
+            "07:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "17:00"
+          ]
+        ]
+      ],
+      "note": "Also open on Martin Luther King Jr. Day (January 19) and Presidents' Day (February 16). Trails close when the floodplain floods."
+    },
+    "lat": 37.58778,
+    "lng": -121.13587
+  },
+  {
+    "id": "dos-rios-san-joaquin-river-loop-modesto",
+    "kinds": [
+      "hike-short"
+    ],
+    "name": "San Joaquin River Loop Trail (Dos Rios)",
+    "city": "Modesto",
+    "address": "Dos Rios, 3559 Shiloh Road",
+    "geocodeQuery": "3559 Shiloh Road, Stanislaus County, California",
+    "costForTwo": "free",
+    "setting": "outside",
+    "vibes": [
+      "chill",
+      "romantic"
+    ],
+    "minutes": 70,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "tips": "Old oaks along the riverbank; no dogs on this trail.",
+    "trail": {
+      "route": "San Joaquin River Loop Trail",
+      "miles": 2.2,
+      "shape": "loop",
+      "source": "https://www.parks.ca.gov/NewsRelease/1385"
+    },
+    "url": "https://www.parks.ca.gov/?page_id=31363",
+    "sourceUrl": "https://www.parks.ca.gov/NewsRelease/1385",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "07:00",
+            "17:00"
+          ]
+        ],
+        [],
+        [],
+        [],
+        [],
+        [
+          [
+            "07:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "17:00"
+          ]
+        ]
+      ],
+      "note": "Also open on Martin Luther King Jr. Day (January 19) and Presidents' Day (February 16). Trails close when the floodplain floods."
+    },
+    "lat": 37.58778,
+    "lng": -121.13587
+  },
+  {
+    "id": "dos-rios-quail-trail-modesto",
+    "kinds": [
+      "hike-short"
+    ],
+    "name": "Quail Trail (Dos Rios)",
+    "city": "Modesto",
+    "address": "Dos Rios, 3559 Shiloh Road",
+    "geocodeQuery": "3559 Shiloh Road, Stanislaus County, California",
+    "costForTwo": "free",
+    "setting": "outside",
+    "vibes": [
+      "active",
+      "chill"
+    ],
+    "minutes": 100,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "tips": "Through the floodplain forest with open views of the Diablo Range; no dogs.",
+    "trail": {
+      "route": "Quail Trail",
+      "miles": 3.6,
+      "shape": "out-and-back",
+      "source": "https://www.parks.ca.gov/NewsRelease/1385"
+    },
+    "url": "https://www.parks.ca.gov/?page_id=31363",
+    "sourceUrl": "https://www.parks.ca.gov/NewsRelease/1385",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "07:00",
+            "17:00"
+          ]
+        ],
+        [],
+        [],
+        [],
+        [],
+        [
+          [
+            "07:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "17:00"
+          ]
+        ]
+      ],
+      "note": "Also open on Martin Luther King Jr. Day (January 19) and Presidents' Day (February 16). Trails close when the floodplain floods."
+    },
+    "lat": 37.58778,
+    "lng": -121.13587
+  },
+  {
+    "id": "dos-rios-upper-tuolumne-river-trail-modesto",
+    "kinds": [
+      "hike-short"
+    ],
+    "name": "Upper Tuolumne River Trail (Dos Rios)",
+    "city": "Modesto",
+    "address": "Dos Rios, 3559 Shiloh Road",
+    "geocodeQuery": "3559 Shiloh Road, Stanislaus County, California",
+    "costForTwo": "free",
+    "setting": "outside",
+    "vibes": [
+      "chill",
+      "romantic"
+    ],
+    "minutes": 75,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "tips": "A walk beside the clear Tuolumne River; no dogs on this trail.",
+    "trail": {
+      "route": "Upper Tuolumne River Trail",
+      "miles": 2.25,
+      "source": "https://www.parks.ca.gov/NewsRelease/1385"
+    },
+    "url": "https://www.parks.ca.gov/?page_id=31363",
+    "sourceUrl": "https://www.parks.ca.gov/NewsRelease/1385",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "07:00",
+            "17:00"
+          ]
+        ],
+        [],
+        [],
+        [],
+        [],
+        [
+          [
+            "07:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "17:00"
+          ]
+        ]
+      ],
+      "note": "Also open on Martin Luther King Jr. Day (January 19) and Presidents' Day (February 16). Trails close when the floodplain floods."
+    },
+    "lat": 37.58778,
+    "lng": -121.13587
+  },
+  {
+    "id": "brannan-island-sunset-rio-vista",
+    "kinds": [
+      "sunset-spot",
+      "picnic"
+    ],
+    "name": "Brannan Island State Recreation Area",
+    "city": "Rio Vista",
+    "address": "17645 Highway 160",
+    "geocodeQuery": "17645 Highway 160, Sacramento County, California",
+    "costForTwo": [
+      10,
+      10
+    ],
+    "setting": "outside",
+    "vibes": [
+      "chill",
+      "romantic"
+    ],
+    "minutes": 75,
+    "bestTime": "sunset",
+    "bookingNeeded": false,
+    "tips": "Delta breezes often gust to 25 mph; the gate locks an hour after sunset.",
+    "view": "The wide Sacramento River at sunset, Mount Diablo to the south",
+    "url": "https://www.parks.ca.gov/?page_id=487",
+    "sourceUrl": "https://www.parks.ca.gov/pages/487/files/BrannanIsl_FranksTractFinalWebLayout060518.pdf",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "sunrise",
+            "sunset+60"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "sunset+60"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "sunset+60"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "sunset+60"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "sunset+60"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "sunset+60"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "sunset+60"
+          ]
+        ]
+      ]
+    },
+    "lat": 38.32822,
+    "lng": -121.57309
+  },
+  {
+    "id": "bethany-reservoir-byron",
+    "kinds": [
+      "shoreline-walk",
+      "picnic"
+    ],
+    "name": "Bethany Reservoir State Recreation Area",
+    "city": "Byron",
+    "address": "13638 Christensen Road",
+    "geocodeQuery": "13638 Christensen Road, Alameda County, California",
+    "costForTwo": [
+      10,
+      11
+    ],
+    "setting": "outside",
+    "vibes": [
+      "chill"
+    ],
+    "minutes": 75,
+    "bookingNeeded": false,
+    "tips": "Harmful algae may be present; the Aqueduct Bikeway is reached from the main lot.",
+    "url": "https://www.parks.ca.gov/?page_id=562",
+    "sourceUrl": "https://www.parks.ca.gov/?page_id=562",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "07:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "sunset"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.78757,
+    "lng": -121.61588
+  },
+  {
+    "id": "cosumnes-boardwalk-cranes-galt",
+    "kinds": [
+      "sunset-spot"
+    ],
+    "name": "Boardwalk and Viewing Platform (Cosumnes River Preserve)",
+    "city": "Galt",
+    "address": "Cosumnes River Preserve, 13501 Franklin Blvd",
+    "geocodeQuery": "13501 Franklin Boulevard, Sacramento County, California",
+    "costForTwo": "free",
+    "setting": "outside",
+    "vibes": [
+      "romantic",
+      "chill"
+    ],
+    "minutes": 45,
+    "bestTime": "sunset",
+    "seasons": [
+      "fall",
+      "winter"
+    ],
+    "bookingNeeded": false,
+    "tips": "Boardwalk to the platform is about half a mile round trip; gate locks at 5.",
+    "trail": {
+      "route": "Boardwalk",
+      "miles": 0.5,
+      "shape": "out-and-back"
+    },
+    "view": "Marsh ponds where sandhill cranes fly in to roost at dusk",
+    "url": "https://www.cosumnes.org/hiking-trails/",
+    "sourceUrl": "https://www.cosumnes.org/see-the-sandhill-cranes/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "09:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "17:00"
+          ]
+        ]
+      ],
+      "source": "https://www.cosumnes.org/faqs/"
+    },
+    "lat": 38.26246,
+    "lng": -121.44074
+  },
+  {
+    "id": "cosumnes-wetlands-walk-galt",
+    "kinds": [
+      "hike-short"
+    ],
+    "name": "Wetlands Walk Trail (Cosumnes River Preserve)",
+    "city": "Galt",
+    "address": "Cosumnes River Preserve, 13501 Franklin Blvd",
+    "geocodeQuery": "13501 Franklin Boulevard, Sacramento County, California",
+    "costForTwo": "free",
+    "setting": "outside",
+    "vibes": [
+      "chill"
+    ],
+    "minutes": 45,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "tips": "Flat and paved past marshes where cranes and waterfowl feed; no dogs.",
+    "trail": {
+      "route": "Wetlands Walk Trail",
+      "miles": 1
+    },
+    "url": "https://www.cosumnes.org/hiking-trails/",
+    "sourceUrl": "https://www.cosumnes.org/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "09:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "17:00"
+          ]
+        ]
+      ],
+      "source": "https://www.cosumnes.org/faqs/"
+    },
+    "lat": 38.26246,
+    "lng": -121.44074
+  },
+  {
+    "id": "cosumnes-river-walk-galt",
+    "kinds": [
+      "hike-short"
+    ],
+    "name": "River Walk Trail (Cosumnes River Preserve)",
+    "city": "Galt",
+    "address": "Cosumnes River Preserve, 13501 Franklin Blvd",
+    "geocodeQuery": "13501 Franklin Boulevard, Sacramento County, California",
+    "costForTwo": "free",
+    "setting": "outside",
+    "vibes": [
+      "active",
+      "chill"
+    ],
+    "minutes": 90,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "tips": "Winter floods can cover parts of this levee trail; no dogs allowed.",
+    "trail": {
+      "route": "River Walk Trail",
+      "miles": 3
+    },
+    "url": "https://www.cosumnes.org/hiking-trails/",
+    "sourceUrl": "https://www.cosumnes.org/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "09:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "17:00"
+          ]
+        ]
+      ],
+      "note": "The site gives the upper lot two closing times, 5:00 and 6:30 p.m.; we use the earlier.",
+      "source": "https://www.cosumnes.org/faqs/"
+    },
+    "lat": 38.26246,
+    "lng": -121.44074
+  },
+  {
+    "id": "staten-island-road-cranes-walnut-grove",
+    "kinds": [
+      "sunset-spot"
+    ],
+    "name": "Staten Island Road crane viewing",
+    "city": "Walnut Grove",
+    "neighborhood": "Staten Island",
+    "address": "Staten Island Road, off Walnut Grove Road",
+    "geocodeQuery": "Staten Island Road",
+    "costForTwo": null,
+    "setting": "outside",
+    "vibes": [
+      "romantic",
+      "adventurous"
+    ],
+    "minutes": 60,
+    "bestTime": "sunset",
+    "seasons": [
+      "fall",
+      "winter",
+      "spring"
+    ],
+    "bookingNeeded": false,
+    "tips": "Stay on Staten Island Road; levees and fields are private. Pavement ends after 2 miles.",
+    "view": "Cranes and waterbirds flying over flooded Delta farm fields",
+    "url": "https://www.cosumnes.org/see-the-sandhill-cranes/",
+    "sourceUrl": "https://www.nature.org/en-us/get-involved/how-to-help/places-we-protect/staten-island/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 38.1728,
+    "lng": -121.51236
+  },
+  {
+    "id": "woodbridge-ecological-reserve-cranes-lodi",
+    "kinds": [
+      "sunset-spot"
+    ],
+    "name": "Woodbridge Ecological Reserve, South Site (Isenberg Sandhill Crane Reserve)",
+    "city": "Lodi",
+    "address": "7730 West Woodbridge Road",
+    "geocodeQuery": "7730 West Woodbridge Road, San Joaquin County, California",
+    "costForTwo": [
+      11.94,
+      11.94
+    ],
+    "setting": "outside",
+    "vibes": [
+      "romantic",
+      "chill"
+    ],
+    "minutes": 60,
+    "bestTime": "sunset",
+    "seasons": [
+      "fall",
+      "winter"
+    ],
+    "bookingNeeded": false,
+    "tips": "A CDFW Lands Pass is required for anyone 16 or older; park in the turnout.",
+    "view": "Sandhill cranes, geese and swans settling into Delta wetlands at dusk",
+    "url": "https://wildlife.ca.gov/Lands/Places-to-Visit/Woodbridge-ER",
+    "sourceUrl": "https://www.kcra.com/article/sandhill-cranes-return-to-lodi-reserve/29744641",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ]
+      ],
+      "note": "The South Site is open at all times; the North Site only on docent-led tours."
+    },
+    "lat": 38.16316,
+    "lng": -121.4104
+  },
+  {
+    "id": "san-joaquin-river-refuge-pelican-trail-vernalis",
+    "kinds": [
+      "hike-short"
+    ],
+    "name": "Pelican Nature Trail (San Joaquin River National Wildlife Refuge)",
+    "city": "Vernalis",
+    "address": "Pelican Trailhead, 2714 Dairy Road",
+    "geocodeQuery": "2714 Dairy Road, Stanislaus County, California",
+    "costForTwo": "free",
+    "setting": "outside",
+    "vibes": [
+      "active",
+      "chill"
+    ],
+    "minutes": 110,
+    "bestTime": "morning",
+    "seasons": [
+      "fall",
+      "winter",
+      "spring"
+    ],
+    "bookingNeeded": false,
+    "tips": "Free; bring water and repellent, as summer can pass 100 degrees.",
+    "trail": {
+      "route": "Pelican Nature Trail",
+      "miles": 4
+    },
+    "url": "https://www.fws.gov/locations/san-joaquin-river-national-wildlife-refuge",
+    "sourceUrl": "https://www.fws.gov/locations/san-joaquin-river-national-wildlife-refuge",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "sunrise-30",
+            "sunset+30"
+          ]
+        ],
+        [
+          [
+            "sunrise-30",
+            "sunset+30"
+          ]
+        ],
+        [
+          [
+            "sunrise-30",
+            "sunset+30"
+          ]
+        ],
+        [
+          [
+            "sunrise-30",
+            "sunset+30"
+          ]
+        ],
+        [
+          [
+            "sunrise-30",
+            "sunset+30"
+          ]
+        ],
+        [
+          [
+            "sunrise-30",
+            "sunset+30"
+          ]
+        ],
+        [
+          [
+            "sunrise-30",
+            "sunset+30"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.61261,
+    "lng": -121.22204
+  },
+  {
+    "id": "san-joaquin-river-refuge-beckwith-vernalis",
+    "kinds": [
+      "sunset-spot"
+    ],
+    "name": "Beckwith Wildlife Observation Area (San Joaquin River National Wildlife Refuge)",
+    "city": "Vernalis",
+    "address": "Beckwith Wildlife Observation Area, Beckwith Road",
+    "geocodeQuery": "Beckwith Road, Stanislaus County, California",
+    "costForTwo": "free",
+    "setting": "outside",
+    "vibes": [
+      "chill",
+      "romantic"
+    ],
+    "minutes": 45,
+    "bestTime": "sunset",
+    "seasons": [
+      "fall",
+      "winter"
+    ],
+    "bookingNeeded": false,
+    "tips": "Free viewing area on Beckwith Road, open in the winter months only.",
+    "view": "Wintering geese and sandhill cranes over the refuge wetlands",
+    "url": "https://www.fws.gov/locations/san-joaquin-river-national-wildlife-refuge",
+    "sourceUrl": "https://www.fws.gov/locations/san-joaquin-river-national-wildlife-refuge",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "sunrise-30",
+            "sunset+30"
+          ]
+        ],
+        [
+          [
+            "sunrise-30",
+            "sunset+30"
+          ]
+        ],
+        [
+          [
+            "sunrise-30",
+            "sunset+30"
+          ]
+        ],
+        [
+          [
+            "sunrise-30",
+            "sunset+30"
+          ]
+        ],
+        [
+          [
+            "sunrise-30",
+            "sunset+30"
+          ]
+        ],
+        [
+          [
+            "sunrise-30",
+            "sunset+30"
+          ]
+        ],
+        [
+          [
+            "sunrise-30",
+            "sunset+30"
+          ]
+        ]
+      ],
+      "until": "2027-02-28",
+      "note": "Generally open November through February; the same page also says mid-October to mid-March."
+    },
+    "lat": 37.68135,
+    "lng": -121.18226
+  },
+  {
+    "id": "black-diamond-mines-coal-canyon-loop-antioch",
+    "kinds": [
+      "hike-big"
+    ],
+    "name": "Nortonville, Coal Canyon and Manhattan Canyon Loop (Black Diamond Mines Regional Preserve)",
+    "city": "Antioch",
+    "address": "Upper parking lot, 5175 Somersville Road",
+    "geocodeQuery": "5175 Somersville Road, Antioch, California",
+    "lat": 37.97415,
+    "lng": -121.86151,
+    "costForTwo": [
+      0,
+      5
+    ],
+    "setting": "outside",
+    "vibes": [
+      "active",
+      "adventurous"
+    ],
+    "minutes": 180,
+    "bestTime": "morning",
+    "seasons": [
+      "fall",
+      "winter",
+      "spring"
+    ],
+    "bookingNeeded": false,
+    "tips": "Steep climbs, little shade on the ridges; muddy in winter. Parking $5 when staffed.",
+    "trail": {
+      "route": "Nortonville Trail, Black Diamond Trail, Coal Canyon Trail, Manhattan Canyon Trail and Chaparral Loop Trail",
+      "miles": 5.2,
+      "climbFt": 1266,
+      "shape": "loop",
+      "source": "https://www.ebparks.org/sites/default/files/TC-2026-Guidebook-web.pdf"
+    },
+    "url": "https://www.ebparks.org/parks/black-diamond",
+    "sourceUrl": "https://www.ebparks.org/sites/default/files/TC-2026-Guidebook-web.pdf",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ]
+      ],
+      "until": "2027-01-30",
+      "note": "Gate hours through January 30; the gate stays open until 6 p.m. from January 31."
+    }
+  },
+  {
+    "id": "big-break-regional-shoreline-oakley",
+    "kinds": [
+      "sunset-spot",
+      "shoreline-walk"
+    ],
+    "name": "Big Break Regional Shoreline",
+    "city": "Oakley",
+    "address": "69 Big Break Road",
+    "geocodeQuery": "69 Big Break Road, Oakley, California",
+    "costForTwo": "free",
+    "setting": "outside",
+    "vibes": [
+      "chill",
+      "romantic"
+    ],
+    "minutes": 60,
+    "bestTime": "sunset",
+    "bookingNeeded": false,
+    "tips": "Free parking; the gate locks at 5 p.m. through February, so come early.",
+    "view": "Delta waters and marsh from a 100-foot observation pier",
+    "url": "https://www.ebparks.org/parks/big-break",
+    "sourceUrl": "https://www.ebparks.org/parks/big-break",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ]
+      ],
+      "until": "2027-02-28",
+      "note": "Gate hours for November to February; the gate stays open until 6 p.m. from March."
+    },
+    "lat": 38.00565,
+    "lng": -121.73219
+  },
+  {
+    "id": "lodi-lake-nature-trail-lodi",
+    "kinds": [
+      "hike-short"
+    ],
+    "name": "Lodi Lake Nature Trail (Lodi Lake Park)",
+    "city": "Lodi",
+    "address": "Lodi Lake Park, 1101 W. Turner Road",
+    "geocodeQuery": "1101 West Turner Road, Lodi, California",
+    "costForTwo": [
+      8,
+      10
+    ],
+    "setting": "outside",
+    "vibes": [
+      "chill"
+    ],
+    "minutes": 45,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "tips": "Mostly shaded; no dogs on the Nature Trail. Parking is $10 for non-residents.",
+    "trail": {
+      "route": "Lodi Lake Nature Trail",
+      "miles": 1,
+      "shape": "loop"
+    },
+    "url": "https://www.lodi.gov/982/Trails-and-Pathways",
+    "sourceUrl": "https://www.lodi.gov/348/Lodi-Lake",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 38.1456,
+    "lng": -121.31488
+  },
+  {
+    "id": "lodi-boathouse-kayak-lodi",
+    "kinds": [
+      "paddle"
+    ],
+    "name": "Lodi Boathouse (kayak and paddleboard rentals on Lodi Lake)",
+    "city": "Lodi",
+    "address": "1101 W Turner Rd",
+    "geocodeQuery": "1101 West Turner Road, Lodi, California",
+    "costForTwo": [
+      50,
+      67
+    ],
+    "setting": "outside",
+    "vibes": [
+      "active",
+      "romantic"
+    ],
+    "minutes": 90,
+    "bookingNeeded": false,
+    "tips": "Tandem kayak $50 the first hour; last rentals go out an hour before closing.",
+    "url": "https://lodiboathouse.com/",
+    "sourceUrl": "https://www.lodi.gov/348/Lodi-Lake",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "16:00"
+          ]
+        ],
+        [],
+        [],
+        [],
+        [],
+        [
+          [
+            "11:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "16:00"
+          ]
+        ]
+      ],
+      "note": "The site calls these its fall hours. Lodi Lake Park also charges a parking fee."
+    },
+    "lat": 38.1456,
+    "lng": -121.31488
+  },
+  {
+    "id": "river-islands-gatto-trail-lathrop",
+    "kinds": [
+      "bike-ride",
+      "shoreline-walk"
+    ],
+    "name": "Bennie and Joyce Gatto Trail (River Islands)",
+    "city": "Lathrop",
+    "neighborhood": "River Islands",
+    "geocodeQuery": "River Islands Parkway, Lathrop, California",
+    "costForTwo": null,
+    "setting": "outside",
+    "vibes": [
+      "active",
+      "chill"
+    ],
+    "minutes": 75,
+    "bookingNeeded": false,
+    "tips": "Paved for 5.25 miles along the San Joaquin, with benches and workout stations.",
+    "trail": {
+      "route": "Bennie and Joyce Gatto Trail, paved section",
+      "miles": 5.25
+    },
+    "url": "https://www.riverislands.com/recreation/linear-trail/",
+    "sourceUrl": "https://www.mantecabulletin.com/news/local-news/san-joaquin-rivers-premier-walking-trail/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.80586,
+    "lng": -121.3741
+  }
+]

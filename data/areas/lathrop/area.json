@@ -1,0 +1,39 @@
+{
+  "id": "lathrop",
+  "name": "Lathrop",
+  "covers": "Lathrop, Manteca, Tracy, Stockton and Lodi",
+  "wideName": "San Joaquin County",
+  "nameSaid": "Lathrop",
+  "wideSaid": "San Joaquin County",
+  "status": "open",
+  "timeZone": "America/Los_Angeles",
+  "start": {
+    "label": "Lathrop City Hall",
+    "lat": 37.804,
+    "lng": -121.304
+  },
+  "box": {
+    "south": 37.26,
+    "west": -121.99,
+    "north": 38.34,
+    "east": -120.5
+  },
+  "neighbors": [
+    "livermore"
+  ],
+  "drive": {
+    "minutesPerKm": 0.8,
+    "plusMinutes": 5
+  },
+  "press": [
+    "recordnet.com",
+    "stocktonia.org",
+    "mantecabulletin.com",
+    "tracypress.com",
+    "lodinews.com",
+    "modbee.com",
+    "sacbee.com",
+    "kcra.com",
+    "abc10.com"
+  ]
+}

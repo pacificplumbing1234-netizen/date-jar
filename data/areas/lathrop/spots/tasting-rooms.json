@@ -1,0 +1,2665 @@
+[
+  {
+    "id": "bokisch-vineyards-lodi",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "Bokisch Vineyards",
+    "city": "Lodi",
+    "neighborhood": "Clements Hills",
+    "address": "18921 Atkins Road",
+    "geocodeQuery": "18921 Atkins Road, San Joaquin County, California",
+    "cuisine": "Spanish-variety estate wines and Lo Xalet sparkling",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": [
+      50,
+      50
+    ],
+    "setting": "either",
+    "vibes": [
+      "romantic",
+      "chill"
+    ],
+    "minutes": 90,
+    "bookingNeeded": false,
+    "tips": "Walk-ins welcome when there is room; the tasting room sits atop Terra Alta Vineyard.",
+    "url": "https://bokischvineyards.com/tasting-room/",
+    "sourceUrl": "https://matadornetwork.com/read/things-to-do-in-lodi/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 38.15867,
+    "lng": -121.09648
+  },
+  {
+    "id": "oak-farm-vineyards-lodi",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "Oak Farm Vineyards",
+    "city": "Lodi",
+    "neighborhood": "Mokelumne River",
+    "address": "23627 N. DeVries Road",
+    "geocodeQuery": "23627 North Devries Road, San Joaquin County, California",
+    "cuisine": "Estate wines from an 1860 oak-shaded estate, with breakfast and lunch",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": [
+      40,
+      40
+    ],
+    "setting": "either",
+    "vibes": [
+      "romantic",
+      "social"
+    ],
+    "minutes": 90,
+    "bookingNeeded": false,
+    "tips": "Open until 8 on Thursdays with live music and wine by the glass.",
+    "url": "https://www.oakfarmvineyards.com/contact-us/",
+    "sourceUrl": "https://matadornetwork.com/read/things-to-do-in-lodi/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "09:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "17:00"
+          ]
+        ]
+      ],
+      "note": "Tastings run from 11 am, last tasting booking 3:45 pm; the kitchen closes at 4. Thursday 5 to 8 pm is wine by the glass with live music. Adults 21 and over only."
+    },
+    "lat": 38.15252,
+    "lng": -121.3529
+  },
+  {
+    "id": "acquiesce-winery-acampo",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "Acquiesce Winery",
+    "city": "Acampo",
+    "address": "22353 N Tretheway Road",
+    "geocodeQuery": "22353 North Tretheway Road, San Joaquin County, California",
+    "cuisine": "Rhone-inspired white and rose wines, each paired with a savory bite",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": [
+      40,
+      40
+    ],
+    "setting": "either",
+    "vibes": [
+      "romantic",
+      "chill"
+    ],
+    "minutes": 75,
+    "closedDays": [
+      1,
+      2,
+      3
+    ],
+    "bookingNeeded": false,
+    "tips": "Seated tasting with a small bite per wine in a century-old barn; adults only.",
+    "url": "https://www.acquiescevineyards.com/visit/",
+    "sourceUrl": "https://uproxx.com/life/lodi-california-travel-guide-2023/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ],
+        [],
+        [],
+        [],
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ]
+      ],
+      "note": "Walk-ins welcome for 1 to 4 guests, subject to availability. Everyone must be 21 or over, infants included. No pets or outside food."
+    },
+    "lat": 38.18853,
+    "lng": -121.17977
+  },
+  {
+    "id": "harney-lane-vineyards-lodi",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "Harney Lane Vineyards",
+    "city": "Lodi",
+    "address": "9010 E Harney Lane",
+    "geocodeQuery": "9010 East Harney Lane, San Joaquin County, California",
+    "cuisine": "Estate Lodi Zinfandel and other family-grown wines",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": [
+      40,
+      40
+    ],
+    "setting": "either",
+    "vibes": [
+      "chill",
+      "romantic"
+    ],
+    "minutes": 75,
+    "bookingNeeded": false,
+    "tips": "Walk in for a flight, then take a glass to the garden under the cedars.",
+    "url": "https://harneylane.com/visit/",
+    "sourceUrl": "https://uproxx.com/life/lodi-california-travel-guide-2023/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ]
+      ],
+      "note": "Everyone on the property must be 21 or over, infants included. Food you bring is eaten outdoors at the patio or garden tables."
+    },
+    "lat": 38.10146,
+    "lng": -121.20342
+  },
+  {
+    "id": "stonum-vineyards-lodi",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "Stonum Vineyards",
+    "city": "Lodi",
+    "address": "16388 North Alpine Road",
+    "geocodeQuery": "Klinker Brick Winery",
+    "cuisine": "Estate and single-vineyard wines from a small family winery",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": [
+      40,
+      40
+    ],
+    "setting": "either",
+    "vibes": [
+      "romantic",
+      "chill"
+    ],
+    "minutes": 75,
+    "closedDays": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "bookingNeeded": false,
+    "tips": "Add the Cheese Central pairing (12:30 to 3:30); taste by the pond or garden rooms.",
+    "url": "https://www.stonumvineyards.com/tasting-room/",
+    "sourceUrl": "https://stocktonia.org/news/opinion/2025/07/26/stonum-vineyards-and-winery-is-an-all-hands-on-deck-jewel-in-lodi/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "12:00",
+            "17:00"
+          ]
+        ],
+        [],
+        [],
+        [],
+        [],
+        [
+          [
+            "12:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "17:00"
+          ]
+        ]
+      ],
+      "note": "Final tasting at 4:30 pm. Pets welcome."
+    },
+    "lat": 38.12394,
+    "lng": -121.21608
+  },
+  {
+    "id": "lucas-winery-lodi",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "The Lucas Winery",
+    "city": "Lodi",
+    "address": "18196 N. Davis Road",
+    "geocodeQuery": "18196 North Davis Road, San Joaquin County, California",
+    "cuisine": "Old-vine ZinStar Zinfandel and estate wines aged in a French oak barrel room",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "romantic",
+      "cozy"
+    ],
+    "minutes": 75,
+    "closedDays": [
+      1,
+      2
+    ],
+    "bookingNeeded": false,
+    "tips": "Seated tasting in a restored barn by the 1933 ZinStar Vineyard; reserve for weekends.",
+    "url": "https://www.lucaswinery.com/visit/",
+    "sourceUrl": "https://matadornetwork.com/read/things-to-do-in-lodi/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "16:30"
+          ]
+        ],
+        [],
+        [],
+        [
+          [
+            "11:00",
+            "16:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "16:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "16:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "16:30"
+          ]
+        ]
+      ],
+      "note": "Reservations recommended, especially on weekends. Picnics welcome; dog friendly."
+    },
+    "lat": 38.14793,
+    "lng": -121.3341
+  },
+  {
+    "id": "mettler-family-vineyards-lodi",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "Mettler Family Vineyards",
+    "city": "Lodi",
+    "address": "7889 East Harney Lane",
+    "geocodeQuery": "7889 East Harney Lane, San Joaquin County, California",
+    "cuisine": "Family-grown Lodi estate wines",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": [
+      30,
+      30
+    ],
+    "setting": "either",
+    "vibes": [
+      "chill",
+      "romantic"
+    ],
+    "minutes": 75,
+    "closedDays": [
+      2,
+      3
+    ],
+    "bookingNeeded": false,
+    "tips": "Book the back patio for an outdoor tasting; seven acres of gardens to stroll.",
+    "url": "https://www.mettlerwine.com/tasting-room/",
+    "sourceUrl": "https://uproxx.com/life/lodi-california-travel-guide-2023/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ],
+        [],
+        [],
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ]
+      ],
+      "note": "Closed on major holidays. Walk-ins for groups under 6. From March to November weddings can change Saturday hours."
+    },
+    "lat": 38.1026,
+    "lng": -121.22001
+  },
+  {
+    "id": "michael-david-winery-lodi",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "Michael David Winery",
+    "city": "Lodi",
+    "address": "4580 West Highway 12",
+    "geocodeQuery": "Michael David Winery",
+    "cuisine": "Lodi family wines (Freakshow, Earthquake), with a cafe and bakery",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": [
+      30,
+      30
+    ],
+    "setting": "either",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 90,
+    "bookingNeeded": false,
+    "tips": "Breakfast or lunch at the cafe, then a walk-in flight and a pond-side table.",
+    "url": "https://michaeldavidwinery.com/visit/",
+    "sourceUrl": "https://stocktonia.org/news/opinion/2026/05/10/highfill-a-conversation-with-michael-david-winemaker-jeff-farthing/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ]
+      ],
+      "note": "Last pour 4:30 pm. The cafe serves 8 am to 3 pm daily. Closes early on special event days. No outside food or drink."
+    },
+    "lat": 38.11488,
+    "lng": -121.37262
+  },
+  {
+    "id": "woodbridge-uncorked-woodbridge",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "Woodbridge Uncorked",
+    "city": "Woodbridge",
+    "address": "18911 N Lower Sacramento Rd",
+    "geocodeQuery": "18911 North Lower Sacramento Road, Woodbridge, California",
+    "cuisine": "Local boutique wines (Grady Family, Maley Brothers, Klouda, Hunter's Oak) and rotating craft beer",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "cozy"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Open every evening, until 10 on Fridays and Saturdays, in an 1800s brick building.",
+    "url": "https://woodbridgeuncorked.com/",
+    "sourceUrl": "https://www.lodiwine.com/wineries/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "12:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "15:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "15:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "15:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "15:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "22:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 38.17527,
+    "lng": -121.29405
+  },
+  {
+    "id": "viaggio-estate-winery-acampo",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "Viaggio Estate & Winery",
+    "city": "Acampo",
+    "neighborhood": "Mokelumne River",
+    "address": "100 E Taddei Rd",
+    "geocodeQuery": "Viaggio",
+    "cuisine": "Estate wine flights of six, with pizzas, oysters and charcuterie",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "romantic",
+      "social"
+    ],
+    "minutes": 90,
+    "bestTime": "sunset",
+    "bookingNeeded": false,
+    "tips": "Open until 8 every night, no reservation needed; the Mokelumne River is the backdrop.",
+    "url": "https://www.viaggiowinery.com/",
+    "sourceUrl": "https://www.lodiwine.com/wineries/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ]
+      ],
+      "note": "No outside food or drink. Leashed pets outdoors only."
+    },
+    "lat": 38.18446,
+    "lng": -121.31781
+  },
+  {
+    "id": "durst-winery-acampo",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "Durst Winery & Estate",
+    "city": "Acampo",
+    "address": "10173 E. Acampo Road",
+    "geocodeQuery": "10173 East Acampo Road, San Joaquin County, California",
+    "cuisine": "Handcrafted estate wines, with a kitchen on weekends",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 90,
+    "closedDays": [
+      1,
+      2,
+      3
+    ],
+    "bookingNeeded": false,
+    "tips": "Open until 8 on Fridays and Saturdays, and the kitchen cooks until close.",
+    "url": "https://www.durstwinery.com/",
+    "sourceUrl": "https://www.lodiwine.com/wineries/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "12:00",
+            "17:00"
+          ]
+        ],
+        [],
+        [],
+        [],
+        [
+          [
+            "12:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "20:00"
+          ]
+        ]
+      ],
+      "note": "Kitchen open Friday and Saturday 12 to 8 pm and Sunday 12 to 5 pm, with a menu that changes weekly."
+    },
+    "lat": 38.17465,
+    "lng": -121.30945
+  },
+  {
+    "id": "jessies-grove-winery-lodi",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "Jessie's Grove Winery",
+    "city": "Lodi",
+    "address": "1973 West Turner Road",
+    "geocodeQuery": "1973 West Turner Road, Lodi, California",
+    "cuisine": "Old-vine wines poured tableside under a historic oak grove",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": [
+      40,
+      40
+    ],
+    "setting": "outside",
+    "vibes": [
+      "social",
+      "romantic"
+    ],
+    "minutes": 120,
+    "bestTime": "sunset",
+    "bookingNeeded": false,
+    "tips": "Open to 9 Fridays, 8 Saturdays; a table reservation waives the picnic fee.",
+    "url": "https://www.jessiesgrovewinery.com/visit-us/",
+    "sourceUrl": "https://www.lodiwine.com/wineries/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "12:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "20:00"
+          ]
+        ]
+      ],
+      "note": "Last call 30 minutes before closing; hours can change with weather on live music days. Outdoor seating with heaters in winter. Walk-ins in open seating pay a $10 per person picnic fee. Dogs welcome on a leash."
+    },
+    "lat": 38.1456,
+    "lng": -121.31488
+  },
+  {
+    "id": "five-window-beer-co-lodi",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "Five Window Beer Co.",
+    "city": "Lodi",
+    "neighborhood": "Downtown",
+    "address": "9 W. Locust Street",
+    "geocodeQuery": "9 West Locust Street, Lodi, California",
+    "cuisine": "House craft beer and seltzers, local wine, pizza and burgers",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "closedDays": [
+      1
+    ],
+    "bookingNeeded": false,
+    "tips": "Open until 11 on Fridays and Saturdays, a downtown brewpub with pizza and burgers.",
+    "url": "https://www.fivewindow.com/",
+    "sourceUrl": "https://sanjoaquinmagazine.com/2020/08/brew-culture/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "10:00",
+            "20:00"
+          ]
+        ],
+        [],
+        [
+          [
+            "15:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "15:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "15:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "23:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 38.13696,
+    "lng": -121.29393
+  },
+  {
+    "id": "idol-beer-works-lodi",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "Idol Beer Works",
+    "city": "Lodi",
+    "neighborhood": "Downtown",
+    "address": "100 South Sacramento Street",
+    "geocodeQuery": "100 South Sacramento Street, Lodi, California",
+    "cuisine": "Craft beer brewed and poured in its own Lodi tap room",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 75,
+    "bestTime": "night",
+    "closedDays": [
+      1,
+      2,
+      3
+    ],
+    "bookingNeeded": false,
+    "tips": "Winter hours run Thursday to Sunday; closing time shifts with the events calendar.",
+    "url": "https://www.idolbeerworks.com/",
+    "sourceUrl": "https://sanjoaquinmagazine.com/2020/08/brew-culture/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "12:00",
+            "19:00"
+          ]
+        ],
+        [],
+        [],
+        [],
+        [
+          [
+            "15:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "21:00"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-25",
+          "to": "2026-12-25"
+        },
+        {
+          "from": "2027-01-01",
+          "to": "2027-01-01"
+        }
+      ],
+      "note": "The site shows two schedules; the winter one (closed Monday to Wednesday) is used. Thursday to Saturday closing times are approximate and depend on events. Closed Christmas and New Year's Day."
+    },
+    "lat": 38.1328,
+    "lng": -121.2722
+  },
+  {
+    "id": "lodi-beer-company-lodi",
+    "kinds": [
+      "wine-cider-tasting",
+      "dinner-out"
+    ],
+    "name": "Lodi Beer Company",
+    "city": "Lodi",
+    "neighborhood": "Downtown",
+    "address": "105 S. School Street",
+    "geocodeQuery": "105 South School Street, Lodi, California",
+    "cuisine": "House lagers and ales, with pub food, steaks and ribs",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "cozy"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "A brewery restaurant open every night, until 10 on Fridays and Saturdays.",
+    "url": "https://www.lodibeercompany.com/contact-us",
+    "sourceUrl": "https://uproxx.com/life/lodi-california-travel-guide-2023/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "10:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "22:00"
+          ]
+        ]
+      ],
+      "note": "The site shows two schedules; these are the restaurant hours posted on its pages (its hidden listing data says 11 am to 8 pm, 9 pm on Fridays and Saturdays)."
+    },
+    "lat": 38.13282,
+    "lng": -121.27387
+  },
+  {
+    "id": "valley-brew-stockton",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "Valley Brew",
+    "city": "Stockton",
+    "neighborhood": "Miracle Mile",
+    "address": "157 W Adams Street",
+    "geocodeQuery": "157 West Adams Street, Stockton, California",
+    "cuisine": "Stockton's original brewpub: award-winning house beers and a scratch-made pub menu",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "closedDays": [
+      1
+    ],
+    "bookingNeeded": false,
+    "tips": "Check the events calendar for live music and comedy nights.",
+    "url": "http://www.valleybrew.com/",
+    "sourceUrl": "https://www.visitstockton.org/blog/best-place-to-grab-a-beer-in-stockton-california/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "10:00",
+            "21:00"
+          ]
+        ],
+        [],
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.97353,
+    "lng": -121.29695
+  },
+  {
+    "id": "morgan-territory-brewing-tracy",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "Morgan Territory Brewing",
+    "city": "Tracy",
+    "address": "1885 North Macarthur Drive",
+    "geocodeQuery": "1885 North MacArthur Drive, Tracy, California",
+    "cuisine": "Craft beer poured at the production brewery's tasting room",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 75,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Open until 9 every night of the week.",
+    "url": "https://www.morganterritorybrewing.com/",
+    "sourceUrl": "https://sanjoaquinmagazine.com/2020/08/brew-culture/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "12:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "14:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "14:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "14:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "14:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "21:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.74728,
+    "lng": -121.41281
+  },
+  {
+    "id": "delicato-family-wines-manteca",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "Delicato Family Wines Tasting Room",
+    "city": "Manteca",
+    "address": "12001 South Highway 99",
+    "geocodeQuery": "Delicato",
+    "cuisine": "A family winery's wide portfolio, poured in Manteca for over 100 years",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": [
+      20,
+      20
+    ],
+    "setting": "inside",
+    "vibes": [
+      "chill"
+    ],
+    "minutes": 60,
+    "bookingNeeded": false,
+    "tips": "No appointment needed for under six; last tasting at 4.",
+    "url": "https://delicatowineshop.com/",
+    "sourceUrl": "https://www.mantecabulletin.com/living-in-209/delicato-a-true-wine-experience/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "09:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "16:00"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-24",
+          "to": "2026-12-24"
+        },
+        {
+          "from": "2026-12-25",
+          "to": "2026-12-25"
+        },
+        {
+          "from": "2027-01-01",
+          "to": "2027-01-01"
+        }
+      ],
+      "note": "Tastings 9 am to 4 pm; the wine shop stays open to 5:30. New Year's Eve 9 am to 4 pm."
+    },
+    "lat": 37.85451,
+    "lng": -121.22121
+  },
+  {
+    "id": "lucca-winery-ripon",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "Lucca Winery",
+    "city": "Ripon",
+    "address": "16265 East River Rd.",
+    "geocodeQuery": "16265 East River Road, Ripon, California",
+    "cuisine": "Rich, deep San Joaquin County wines from a family farm, four flights to choose from",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": [
+      30,
+      30
+    ],
+    "setting": "either",
+    "vibes": [
+      "chill",
+      "cozy"
+    ],
+    "minutes": 75,
+    "closedDays": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "bookingNeeded": true,
+    "tips": "Book one of the three tasting times: noon, 1:30 or 3.",
+    "url": "https://luccawinery.com/",
+    "sourceUrl": "https://www.209magazine.com/departments/flavors/family-tradition-meets-flavor/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "12:00",
+            "17:00"
+          ]
+        ],
+        [],
+        [],
+        [],
+        [],
+        [
+          [
+            "12:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "17:00"
+          ]
+        ]
+      ],
+      "note": "Tastings are by appointment, starting at 12:00, 1:30 and 3:00. The fee is waived with a wine purchase."
+    },
+    "lat": 37.76137,
+    "lng": -121.1089
+  },
+  {
+    "id": "lumberyard-cellars-escalon",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "Lumberyard Cellars",
+    "city": "Escalon",
+    "neighborhood": "The Merchant Yard",
+    "address": "1455 1st Street Suite 4",
+    "geocodeQuery": "1455 1st Street, Escalon, California",
+    "cuisine": "Small-lot wines from a husband-and-wife winery, with local charcuterie boards",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "cozy",
+      "social"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "closedDays": [
+      1,
+      2,
+      3
+    ],
+    "bookingNeeded": false,
+    "tips": "Open until 9 on Fridays and Saturdays; reservations optional for under six.",
+    "url": "https://www.lumberyardcellars.com/visit/",
+    "sourceUrl": "https://www.209magazine.com/departments/flavors/raise-your-glass/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "12:00",
+            "17:00"
+          ]
+        ],
+        [],
+        [],
+        [],
+        [
+          [
+            "16:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "15:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "21:00"
+          ]
+        ]
+      ],
+      "note": "Adults 21 and over. No reservations on second-Saturday music nights."
+    },
+    "lat": 37.79493,
+    "lng": -120.99397
+  },
+  {
+    "id": "clark-ferrea-winery-escalon",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "Clark Ferrea Winery",
+    "city": "Escalon",
+    "neighborhood": "Zinc House Farm",
+    "address": "20679 CA-120",
+    "geocodeQuery": "20679 California 120, Escalon, California",
+    "cuisine": "Franzia family wines from vineyards across California, poured on a historic farm",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": [
+      50,
+      70
+    ],
+    "setting": "either",
+    "vibes": [
+      "romantic",
+      "chill"
+    ],
+    "minutes": 90,
+    "closedDays": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "bookingNeeded": false,
+    "tips": "Weekend tastings under the grand arbor; reserve, as weekends get busy.",
+    "url": "https://clarkferrea.com/visit-clark-ferrea/",
+    "sourceUrl": "https://sunset.com/home-garden/clark-ferrea-winery",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "12:00",
+            "17:00"
+          ]
+        ],
+        [],
+        [],
+        [],
+        [],
+        [
+          [
+            "12:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "17:00"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-20",
+          "to": "2027-01-01"
+        }
+      ],
+      "note": "Tasting flights Friday to Sunday. The farm store pours wine by the glass or bottle Thursday to Monday, 8 am to 5 pm. No outside food or drink; leashed dogs outside only."
+    },
+    "lat": 37.79913,
+    "lng": -121.05565
+  },
+  {
+    "id": "klinker-brick-winery-lodi",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "Klinker Brick Winery",
+    "city": "Lodi",
+    "address": "15887 N. Alpine Road",
+    "geocodeQuery": "Klinker Brick Winery",
+    "cuisine": "Old Vine Zinfandel, home of Old Ghost, from century-old vineyards",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": [
+      20,
+      40
+    ],
+    "setting": "either",
+    "vibes": [
+      "romantic",
+      "chill"
+    ],
+    "minutes": 75,
+    "bookingNeeded": false,
+    "tips": "Ask for the south patio, which looks across the vines to Mount Diablo.",
+    "url": "https://www.klinkerbrickwinery.com/visit-us/",
+    "sourceUrl": "https://www.lodiwine.com/wineries/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-24",
+          "to": "2026-12-24"
+        },
+        {
+          "from": "2026-12-25",
+          "to": "2026-12-25"
+        },
+        {
+          "from": "2027-01-01",
+          "to": "2027-01-01"
+        }
+      ],
+      "note": "Last flights at 4:15 pm. Reservations highly recommended, especially on weekends; walk-ins when space allows. New Year's Eve 12 to 5 pm. Leashed dogs welcome; the north courtyard is 21 and over, Friday to Sunday."
+    },
+    "lat": 38.12394,
+    "lng": -121.21608
+  },
+  {
+    "id": "m2-wines-acampo",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "m2 Wines",
+    "city": "Acampo",
+    "address": "2900 E Peltier Road",
+    "geocodeQuery": "2900 East Peltier Road, San Joaquin County, California",
+    "cuisine": "Bold Zinfandels and blends from Lodi, the Sierra Foothills and Napa",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "chill",
+      "social"
+    ],
+    "minutes": 75,
+    "bookingNeeded": false,
+    "tips": "Open every day, walk-ins welcome; patios and a lawn look over the vineyards.",
+    "url": "https://www.m2wines.com/",
+    "sourceUrl": "https://www.lodiwine.com/wineries/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "12:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "17:00"
+          ]
+        ]
+      ],
+      "note": "Reservations encouraged, and required for 6 or more. Dogs welcome."
+    },
+    "lat": 38.18842,
+    "lng": -121.28153
+  },
+  {
+    "id": "scottos-wine-and-cider-lodi",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "Scotto's Wine & Cider",
+    "city": "Lodi",
+    "neighborhood": "Downtown",
+    "address": "14 S. School St",
+    "geocodeQuery": "14 South School Street, Lodi, California",
+    "cuisine": "Wine and cider flights, mix-your-own, with popcorn",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 75,
+    "closedDays": [
+      1,
+      2,
+      3
+    ],
+    "bookingNeeded": false,
+    "tips": "Build your own flight of wine and cider; open until 7 on Fridays.",
+    "url": "https://www.scottoswineandcider.com/our-place/visit",
+    "sourceUrl": "https://www.lodiwine.com/wineries/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "18:00"
+          ]
+        ],
+        [],
+        [],
+        [],
+        [
+          [
+            "11:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "18:00"
+          ]
+        ]
+      ],
+      "note": "The site lists live music from 3 to 5:30 pm."
+    },
+    "lat": 38.13391,
+    "lng": -121.27357
+  },
+  {
+    "id": "jeremy-wine-co-lockeford",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "Jeremy Wine Co. (Lockeford Winery)",
+    "city": "Lockeford",
+    "address": "16750 CA-88",
+    "geocodeQuery": "16750 California 88, Lockeford, California",
+    "cuisine": "Old vine Zinfandel from Choral's Vineyard, planted around 1925",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": [
+      30,
+      30
+    ],
+    "setting": "either",
+    "vibes": [
+      "cozy",
+      "romantic"
+    ],
+    "minutes": 90,
+    "closedDays": [
+      1,
+      2,
+      3
+    ],
+    "bookingNeeded": false,
+    "tips": "Bring a picnic; the patio sits above the old-vine Zinfandel it pours.",
+    "url": "https://jeremywineco.com/visit/",
+    "sourceUrl": "https://www.lodiwine.com/wineries/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "12:00",
+            "17:00"
+          ]
+        ],
+        [],
+        [],
+        [],
+        [
+          [
+            "12:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "17:00"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-24",
+          "to": "2026-12-24"
+        },
+        {
+          "from": "2026-12-25",
+          "to": "2026-12-25"
+        },
+        {
+          "from": "2027-01-01",
+          "to": "2027-01-01"
+        }
+      ],
+      "note": "No reservation needed for 8 or fewer. Picnics and dogs welcome; charcuterie and local cheese for sale."
+    },
+    "lat": 38.17977,
+    "lng": -121.11235
+  },
+  {
+    "id": "jeremy-wine-co-lodi",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "Jeremy Wine Co. (Downtown Lodi)",
+    "city": "Lodi",
+    "neighborhood": "Downtown",
+    "address": "6 W. Pine Street",
+    "geocodeQuery": "6 West Pine Street, Lodi, California",
+    "cuisine": "Lockeford old vine Zinfandel and naturally sweet wines, poured at an 1850s bar",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": [
+      30,
+      30
+    ],
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "minutes": 60,
+    "bookingNeeded": false,
+    "tips": "Open daily in an early-1900s building; the bar itself dates to the 1850s.",
+    "url": "https://jeremywineco.com/visit/",
+    "sourceUrl": "https://www.lodiwine.com/wineries/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "12:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "17:00"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-24",
+          "to": "2026-12-24"
+        },
+        {
+          "from": "2026-12-25",
+          "to": "2026-12-25"
+        },
+        {
+          "from": "2027-01-01",
+          "to": "2027-01-01"
+        }
+      ],
+      "note": "No reservation needed for 8 or fewer. Dogs welcome. The courtyard is currently closed."
+    },
+    "lat": 38.13405,
+    "lng": -121.27314
+  },
+  {
+    "id": "st-amant-winery-lodi",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "St. Amant Winery",
+    "city": "Lodi",
+    "address": "1 Winemaster Way, Building I",
+    "geocodeQuery": "1 Winemaster Way, Lodi, California",
+    "cuisine": "Heritage Zinfandel and Barbera, Iberian varieties and port",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "minutes": 60,
+    "closedDays": [
+      2,
+      3
+    ],
+    "bookingNeeded": false,
+    "tips": "A small working winery in a post-Prohibition complex; drop in at the bar.",
+    "url": "https://stamantwine.com/visit/",
+    "sourceUrl": "https://stocktonia.org/news/opinion/2026/02/01/highfill-13-of-lodis-most-interesting-wines/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "16:00"
+          ]
+        ],
+        [],
+        [],
+        [
+          [
+            "11:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "16:00"
+          ]
+        ]
+      ],
+      "note": "Drop-in tastings for 6 or fewer, or reserve a table. On Tuesday or Wednesday call at least 30 minutes ahead."
+    },
+    "lat": 38.14522,
+    "lng": -121.2463
+  },
+  {
+    "id": "macchia-wines-acampo",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "Macchia Wines",
+    "city": "Acampo",
+    "address": "7099 East Peltier Road",
+    "geocodeQuery": "7099 East Peltier Road, San Joaquin County, California",
+    "cuisine": "Big, bold Zinfandel and Primitivo",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": [
+      30,
+      30
+    ],
+    "setting": "either",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 75,
+    "bookingNeeded": false,
+    "tips": "Outside food is welcome, except on food-vendor days; reserve on weekends.",
+    "url": "https://macchiawines.com/visit-us",
+    "sourceUrl": "https://www.lodiwine.com/wineries/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-25",
+          "to": "2026-12-25"
+        },
+        {
+          "from": "2027-01-01",
+          "to": "2027-01-14"
+        }
+      ],
+      "note": "Last tasting 4:30 pm. Winter closure January 1 to 14, reopening January 15. Walk-ins welcome; reservations recommended Saturday and Sunday. Leashed dogs welcome."
+    },
+    "lat": 38.18917,
+    "lng": -121.23083
+  },
+  {
+    "id": "peltier-winery-acampo",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "Peltier Winery & Vineyards",
+    "city": "Acampo",
+    "address": "22150 N Kennefick Road",
+    "geocodeQuery": "22150 North Kennefick Road, San Joaquin County, California",
+    "cuisine": "24 estate-grown, certified sustainable wines on self-serve wine stations",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 75,
+    "closedDays": [
+      2,
+      3,
+      4
+    ],
+    "bookingNeeded": false,
+    "tips": "Pour your own tastes from 24 wines and pay only for what you try.",
+    "url": "https://peltierwinery.com/reservation/",
+    "sourceUrl": "https://www.lodiwine.com/wineries/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ],
+        [],
+        [],
+        [],
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "18:00"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-24",
+          "to": "2026-12-24"
+        },
+        {
+          "from": "2026-12-25",
+          "to": "2026-12-25"
+        },
+        {
+          "from": "2026-12-31",
+          "to": "2026-12-31"
+        },
+        {
+          "from": "2027-01-01",
+          "to": "2027-01-01"
+        }
+      ],
+      "note": "Saturday until 6 pm through February 22, 2027. Reservations get priority; walk-ins welcome when there is room. Adults 21 and over; no pets. The site header also says daily 11 to 5; the tasting room hours above are from the visit page."
+    },
+    "lat": 38.18558,
+    "lng": -121.24376
+  },
+  {
+    "id": "contentment-brewing-modesto",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "Contentment Brewing Co.",
+    "city": "Modesto",
+    "address": "208 Campus Way",
+    "geocodeQuery": "208 Campus Way, Modesto, California",
+    "cuisine": "Small-batch craft beer and house-made soda",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "social",
+      "active"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "closedDays": [
+      2
+    ],
+    "bookingNeeded": false,
+    "tips": "Shuffleboard, pool, pinball and patio games; open until 10 on Fridays and Saturdays.",
+    "url": "https://contentmentbrewing.com/",
+    "sourceUrl": "https://www.modestoview.com/brewview-stanislaus-county-brew-tour/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "12:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "21:00"
+          ]
+        ],
+        [],
+        [
+          [
+            "16:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "22:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.64796,
+    "lng": -121.00927
+  },
+  {
+    "id": "track-424-brewery-modesto",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "Track 424 Brewery and Taproom",
+    "city": "Modesto",
+    "address": "2150 Yosemite Boulevard",
+    "geocodeQuery": "2150 Yosemite Boulevard, Modesto, California",
+    "cuisine": "Small-batch microbrewery beers",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "chill",
+      "social"
+    ],
+    "minutes": 60,
+    "closedDays": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "bookingNeeded": false,
+    "tips": "Open Thursday to Saturday only, until 8.",
+    "url": "https://www.track424brewery.com/",
+    "sourceUrl": "https://www.modestoview.com/brewview-stanislaus-county-brew-tour/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [],
+        [],
+        [],
+        [],
+        [
+          [
+            "16:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "20:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.63693,
+    "lng": -120.95791
+  },
+  {
+    "id": "sabbatical-distillery-holt",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "Sabbatical Distillery",
+    "city": "Holt",
+    "neighborhood": "Victoria Island Farms",
+    "address": "16021 CA-4",
+    "geocodeQuery": "Holt, California",
+    "cuisine": "Farm-distilled bourbon, whiskeys, gin and vodka",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": "free",
+    "setting": "inside",
+    "vibes": [
+      "adventurous",
+      "chill"
+    ],
+    "minutes": 60,
+    "bookingNeeded": false,
+    "tips": "Tastings at the bar are free; book a weekend tour or bottle your own bourbon.",
+    "url": "https://www.drinksabbatical.com/contact",
+    "sourceUrl": "https://www.209magazine.com/departments/flavors/take-break-sabbatical-distillery/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "17:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "17:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "17:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "17:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "17:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "17:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "17:30"
+          ]
+        ]
+      ],
+      "until": "2026-12-31",
+      "closed": [
+        {
+          "from": "2026-12-24",
+          "to": "2026-12-24"
+        },
+        {
+          "from": "2026-12-25",
+          "to": "2026-12-25"
+        }
+      ],
+      "note": "These are extended December holiday hours; the site does not give the regular schedule. Walk-in tastings at the bar need no reservation; guided tours run on weekends by appointment."
+    },
+    "lat": 37.93437,
+    "lng": -121.42717
+  },
+  {
+    "id": "calivines-winery-olive-mill-lodi",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "Calivines Winery & Olive Mill",
+    "city": "Lodi",
+    "address": "13950 N Thornton Rd",
+    "geocodeQuery": "13950 North Thornton Road, San Joaquin County, California",
+    "cuisine": "Coldani family wines with Calivirgin olive oils, vinegars and small bites",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "chill",
+      "social"
+    ],
+    "minutes": 90,
+    "bookingNeeded": false,
+    "tips": "Book the sommelier's wine and olive oil pairing ($30 a person).",
+    "url": "https://club.calivirgin.com/visit-us/",
+    "sourceUrl": "https://stocktonia.org/news/business/2025/05/31/bob-highfill-coldani-family-winery-and-olive-mill-showcases-premium-olive-oil-and-wine/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ]
+      ],
+      "note": "Last wine tasting at 3:30 pm; last glass or bottle at 4:30. Brunch on weekends 10 am to 2 pm. Reservations recommended, walk-ins seated as space allows. No outside food."
+    },
+    "lat": 38.04568,
+    "lng": -121.3504
+  },
+  {
+    "id": "sorelle-winery-stockton",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "Sorelle Winery",
+    "city": "Stockton",
+    "address": "9599 North Highway 88",
+    "geocodeQuery": "9599 California Highway 88, San Joaquin County, California",
+    "cuisine": "Award-winning Italian-variety wines",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": [
+      20,
+      20
+    ],
+    "setting": "either",
+    "vibes": [
+      "chill",
+      "social"
+    ],
+    "minutes": 75,
+    "closedDays": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "bookingNeeded": false,
+    "tips": "Taste any five wines for $10, then take a bottle out to the patio.",
+    "url": "https://sorellewinery.com/tasting-room-%26-patio",
+    "sourceUrl": "https://www.lodiwine.com/wineries/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "12:00",
+            "17:00"
+          ]
+        ],
+        [],
+        [],
+        [],
+        [],
+        [
+          [
+            "12:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "17:00"
+          ]
+        ]
+      ],
+      "note": "No appointment needed for parties under 6. Fee waived with a bottle purchase.",
+      "source": "https://sorellewinery.com/"
+    },
+    "lat": 38.05283,
+    "lng": -121.18902
+  },
+  {
+    "id": "lvvr-sparkling-cellars-lodi",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "LVVR Sparkling Cellars",
+    "city": "Lodi",
+    "address": "17036 N Locust Tree Rd",
+    "geocodeQuery": "17036 North Locust Tree Road, San Joaquin County, California",
+    "cuisine": "Methode champenoise sparkling wine made in Lodi",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "romantic",
+      "cozy"
+    ],
+    "minutes": 60,
+    "closedDays": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "bookingNeeded": false,
+    "tips": "A small sparkling-wine house; walk in with six or fewer, last tasting at 4.",
+    "url": "https://www.emdwinemaking.com/visit/",
+    "sourceUrl": "https://www.lodiwine.com/wineries/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:30",
+            "16:30"
+          ]
+        ],
+        [],
+        [],
+        [],
+        [],
+        [
+          [
+            "11:30",
+            "16:30"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "16:30"
+          ]
+        ]
+      ],
+      "note": "Tastings between 11:30 am and 4 pm."
+    },
+    "lat": 38.13599,
+    "lng": -121.1967
+  },
+  {
+    "id": "lodi-wine-visitor-center-lodi",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "Lodi Wine Visitor Center",
+    "city": "Lodi",
+    "neighborhood": "Wine & Roses",
+    "address": "2545 West Turner Road",
+    "geocodeQuery": "Wine and Roses, Lodi",
+    "cuisine": "A weekly-changing seated flight of four Lodi wines from hundreds made here",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": [
+      24,
+      24
+    ],
+    "setting": "inside",
+    "vibes": [
+      "chill"
+    ],
+    "minutes": 60,
+    "bookingNeeded": false,
+    "tips": "Start here: the list rotates weekly and the staff know the whole region.",
+    "url": "https://www.lodiwine.com/visitor-center/",
+    "sourceUrl": "https://matadornetwork.com/read/things-to-do-in-lodi/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ]
+      ],
+      "note": "Walk-ins welcome; the seated tasting runs 45 to 75 minutes."
+    },
+    "lat": 38.14645,
+    "lng": -121.30738
+  }
+]

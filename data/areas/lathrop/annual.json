@@ -1,0 +1,995 @@
+[
+  {
+    "id": "woodbridge-sandhill-crane-tours-lodi",
+    "kind": "guided-walk",
+    "name": "Sandhill Crane Wetland Tour (Woodbridge Ecological Reserve)",
+    "venue": "Woodbridge Ecological Reserve, South Site",
+    "address": "South Site pullout, Woodbridge Road",
+    "city": "Lodi",
+    "neighborhood": null,
+    "geocodeQuery": "West Woodbridge Road, San Joaquin County, California",
+    "cost": {
+      "free": false,
+      "minPerPerson": 5.66,
+      "maxPerPerson": 5.66,
+      "note": "Register for a tour online; everyone 16 and over needs a CDFW Lands Pass ($5.66 for one day) or a fishing or hunting license"
+    },
+    "rsvpRequired": true,
+    "setting": "outside",
+    "vibes": [
+      "romantic",
+      "adventurous"
+    ],
+    "minutes": 120,
+    "exceptions": [
+      "2026-12-26",
+      "2026-12-27"
+    ],
+    "lastConfirmed": "2026-12-14",
+    "confirmPattern": "sandhill crane tour",
+    "summary": "Docent-led sunset tour to watch sandhill cranes fly in, at a reserve site open only on these tours.",
+    "note": "Tours meet 90 minutes before sunset and end about half an hour after it, rain or shine. Posted tours: December 19 and 20, and January 2, 3, 9, 10, 16 and 17. February sign-up opens at noon on the first working day of January.",
+    "url": "https://wildlife.ca.gov/Regions/3/Crane-Tour",
+    "sourceUrl": "https://wildlife.ca.gov/Regions/3/Crane-Tour",
+    "status": "active",
+    "usualMonths": [
+      10,
+      11,
+      12,
+      1,
+      2
+    ],
+    "usualTiming": "The first three weekends of each month, October to February",
+    "nextDates": {
+      "start": "2026-12-19",
+      "end": "2027-01-17"
+    },
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": [
+      6,
+      0
+    ],
+    "lat": 38.16025,
+    "lng": -121.35821
+  },
+  {
+    "id": "lodi-wine-and-chocolate-weekend",
+    "kind": "festival",
+    "name": "Lodi Wine & Chocolate Weekend",
+    "venue": "Participating Lodi wineries",
+    "address": null,
+    "city": "Lodi",
+    "neighborhood": null,
+    "geocodeQuery": "Lodi, California",
+    "cost": {
+      "free": false,
+      "minPerPerson": 55,
+      "maxPerPerson": 75,
+      "note": "$75 for both days or $55 for Sunday only; advance tickets only, sales close February 4. Designated drivers need no ticket."
+    },
+    "rsvpRequired": true,
+    "setting": "either",
+    "vibes": [
+      "romantic",
+      "social"
+    ],
+    "minutes": 240,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-14",
+    "confirmPattern": "wine chocolate",
+    "summary": "Two days of winery hopping across 30+ Lodi wineries, with tastings and chocolate treats; its 30th year.",
+    "note": "21 and over only. Check in at the winery picked when buying, for a wristband and a glass. Transportation between wineries is not provided.",
+    "url": "https://lodiwineandchocolate.com/faqs/",
+    "sourceUrl": "https://visitlodi.com/events/annual-event-festivals/",
+    "status": "active",
+    "usualMonths": [
+      2
+    ],
+    "usualTiming": "A weekend in early February",
+    "nextDates": {
+      "start": "2027-02-06",
+      "end": "2027-02-07"
+    },
+    "dailyStart": "11:00",
+    "dailyEnd": "16:00",
+    "daysOfWeek": null,
+    "lat": 38.13428,
+    "lng": -121.2736
+  },
+  {
+    "id": "lodi-restaurant-week",
+    "kind": "seasonal",
+    "name": "Lodi Restaurant Week",
+    "venue": "Participating Lodi restaurants",
+    "address": null,
+    "city": "Lodi",
+    "neighborhood": null,
+    "geocodeQuery": "Lodi, California",
+    "cost": {
+      "free": null,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Prix-fixe menus; prices are not posted yet"
+    },
+    "rsvpRequired": false,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "romantic"
+    ],
+    "minutes": 90,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-14",
+    "confirmPattern": "lodi restaurant week",
+    "summary": "Ten days of limited-time prix-fixe menus at Lodi restaurants, from local favorites to hidden gems.",
+    "note": "The menus and the list of restaurants are still being posted.",
+    "url": "https://visitlodi.com/dining/lodi-restaurant-week/",
+    "sourceUrl": "https://visitlodi.com/events/annual-event-festivals/",
+    "status": "active",
+    "usualMonths": [
+      1
+    ],
+    "usualTiming": "Ten days in late January",
+    "nextDates": {
+      "start": "2027-01-22",
+      "end": "2027-01-31"
+    },
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 38.13428,
+    "lng": -121.2736
+  },
+  {
+    "id": "lodi-art-hop",
+    "kind": "art-walk",
+    "name": "Lodi Art Hop",
+    "venue": "Downtown Lodi",
+    "address": null,
+    "city": "Lodi",
+    "neighborhood": "Downtown",
+    "geocodeQuery": "Lodi, California",
+    "cost": {
+      "free": true,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Free art market"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 90,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-14",
+    "confirmPattern": "lodi art hop",
+    "summary": "Downtown Lodi's free outdoor art market, with local artists, live music and partner gallery shows nearby.",
+    "note": "Held every other month from April to October. In 2026 it was in Veterans Park (10 AM to 2 PM), with the August evening at Idol Beer Works. Waits for the 2027 dates.",
+    "url": "https://www.lodiarts.com/lodi-art-hop",
+    "sourceUrl": "https://www.lodiarts.com/lodi-art-hop",
+    "status": "active",
+    "usualMonths": [
+      4,
+      6,
+      8,
+      10
+    ],
+    "usualTiming": "One Saturday every other month, April to October",
+    "nextDates": null,
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 38.13428,
+    "lng": -121.2736
+  },
+  {
+    "id": "ripon-almond-blossom-festival",
+    "kind": "festival",
+    "name": "Ripon Almond Blossom Festival",
+    "venue": "Mistlin Sports Park and Downtown Ripon",
+    "address": null,
+    "city": "Ripon",
+    "neighborhood": null,
+    "geocodeQuery": "Mistlin",
+    "cost": {
+      "free": null,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": null
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "social"
+    ],
+    "minutes": 150,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-14",
+    "confirmPattern": "almond blossom festival",
+    "summary": "Ripon's 65th almond blossom weekend: a parade through downtown, a carnival and a vendor fair at Mistlin Sports Park.",
+    "note": "Always the last full weekend of February. The parade is Saturday, February 27, at 1 PM.",
+    "url": "https://riponchamber.org/almond-blossom-festival/",
+    "sourceUrl": "https://riponchamber.org/almond-blossom-festival/",
+    "status": "active",
+    "usualMonths": [
+      2
+    ],
+    "usualTiming": "The last full weekend of February",
+    "nextDates": {
+      "start": "2027-02-25",
+      "end": "2027-02-28"
+    },
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 37.76356,
+    "lng": -121.13651
+  },
+  {
+    "id": "ripon-brews-and-bites",
+    "kind": "festival",
+    "name": "Ripon Brews and Bites",
+    "venue": "Downtown Ripon",
+    "address": null,
+    "city": "Ripon",
+    "neighborhood": "Downtown",
+    "geocodeQuery": "Main Street, Ripon, California",
+    "cost": {
+      "free": false,
+      "minPerPerson": 45,
+      "maxPerPerson": 45,
+      "note": "$45 general admission with a tasting mug; designated drivers $20"
+    },
+    "rsvpRequired": true,
+    "setting": "either",
+    "vibes": [
+      "social"
+    ],
+    "minutes": 180,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-14",
+    "confirmPattern": "brews and bites",
+    "summary": "An evening walking downtown Ripon tasting craft beer, cider and seltzer, with bites at each stop.",
+    "note": "21 and over, ID checked. Check in 5:30 to 6:30 PM at the Clarence Smit Museum, American Legion Hall or The Fairway Club, as picked on the ticket.",
+    "url": "https://riponchamber.org/brews-and-bites/",
+    "sourceUrl": "https://riponchamber.org/brews-and-bites/",
+    "status": "active",
+    "usualMonths": [
+      6
+    ],
+    "usualTiming": "A Thursday evening in June",
+    "nextDates": {
+      "start": "2027-06-17",
+      "end": null
+    },
+    "dailyStart": "18:00",
+    "dailyEnd": "21:00",
+    "daysOfWeek": null,
+    "lat": 37.73939,
+    "lng": -121.1168
+  },
+  {
+    "id": "ripon-porchfest",
+    "kind": "festival",
+    "name": "Ripon Porchfest",
+    "venue": "Ripon neighborhoods",
+    "address": null,
+    "city": "Ripon",
+    "neighborhood": null,
+    "geocodeQuery": "Ripon, California",
+    "cost": {
+      "free": true,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Free"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 180,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-14",
+    "confirmPattern": "porchfest",
+    "summary": "Front porches become stages for local bands; walk or bike from house to house for mini concerts.",
+    "note": "The 5th Porchfest, run by the Ripon Chamber of Commerce, Greet Ripon and the Ripon Police Department.",
+    "url": "https://riponchamber.org/porchfest/",
+    "sourceUrl": "https://riponchamber.org/porchfest/",
+    "status": "active",
+    "usualMonths": [
+      7
+    ],
+    "usualTiming": "A Saturday afternoon at the end of July",
+    "nextDates": {
+      "start": "2027-07-31",
+      "end": null
+    },
+    "dailyStart": "12:00",
+    "dailyEnd": "17:00",
+    "daysOfWeek": null,
+    "lat": 37.73947,
+    "lng": -121.1247
+  },
+  {
+    "id": "taste-of-ripon",
+    "kind": "festival",
+    "name": "Taste of Ripon",
+    "venue": "Historic Downtown Ripon",
+    "address": null,
+    "city": "Ripon",
+    "neighborhood": "Downtown",
+    "geocodeQuery": "Main Street, Ripon, California",
+    "cost": {
+      "free": null,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Ticketed; the page says it sells out fast"
+    },
+    "rsvpRequired": true,
+    "setting": "either",
+    "vibes": [
+      "social",
+      "cozy"
+    ],
+    "minutes": 150,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-14",
+    "confirmPattern": "taste of ripon",
+    "summary": "An evening strolling business to business in downtown Ripon, sampling food paired with wine tastings.",
+    "note": "The 31st Taste of Ripon was December 3, 2026. Waits for the 2027 date.",
+    "url": "https://riponchamber.org/taste-of-ripon/",
+    "sourceUrl": "https://riponchamber.org/taste-of-ripon/",
+    "status": "active",
+    "usualMonths": [
+      12
+    ],
+    "usualTiming": "An evening in early December",
+    "nextDates": null,
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 37.73939,
+    "lng": -121.1168
+  },
+  {
+    "id": "ripon-christmas-light-parade",
+    "kind": "holiday-market-lights",
+    "name": "Ripon Christmas Light Parade",
+    "venue": "Main Street, Ripon",
+    "address": null,
+    "city": "Ripon",
+    "neighborhood": null,
+    "geocodeQuery": "Main Street, Ripon, California",
+    "cost": {
+      "free": null,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": null
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "cozy",
+      "social"
+    ],
+    "minutes": 90,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-14",
+    "confirmPattern": "christmas light parade",
+    "summary": "Ripon's evening Christmas Light Parade down Main Street.",
+    "note": "Starts at 6 PM at Almond Valley CRC and runs down Main Street to Industrial Avenue.",
+    "url": "https://riponchamber.org/christmas-light-parade/",
+    "sourceUrl": "https://riponchamber.org/christmas-light-parade/",
+    "status": "active",
+    "usualMonths": [
+      12
+    ],
+    "usualTiming": "An evening in early December",
+    "nextDates": {
+      "start": "2027-12-09",
+      "end": null
+    },
+    "dailyStart": "18:00",
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 37.73939,
+    "lng": -121.1168
+  },
+  {
+    "id": "lodi-sandhill-crane-festival",
+    "kind": "festival",
+    "name": "Lodi Sandhill Crane Festival",
+    "venue": "Hutchins Street Square",
+    "address": "125 S. Hutchins Street",
+    "city": "Lodi",
+    "neighborhood": null,
+    "geocodeQuery": "125 South Hutchins Street, Lodi, California",
+    "cost": {
+      "free": true,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Festival admission is free; crane tours are priced separately"
+    },
+    "rsvpRequired": false,
+    "setting": "either",
+    "vibes": [
+      "chill",
+      "adventurous"
+    ],
+    "minutes": 180,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-14",
+    "confirmPattern": "sandhill crane festival",
+    "summary": "A weekend celebrating the cranes' return, with talks, an art show and guided tours out to the Delta.",
+    "note": "The 2026 festival (the 28th) ran November 6 to 8. Waits for the 2027 dates.",
+    "url": "https://lodisandhillcrane.org/about-the-festival/",
+    "sourceUrl": "https://lodisandhillcrane.org/about-the-festival/",
+    "status": "active",
+    "usualMonths": [
+      11
+    ],
+    "usualTiming": "A weekend in November",
+    "nextDates": null,
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 38.13286,
+    "lng": -121.27929
+  },
+  {
+    "id": "san-joaquin-asparagus-festival-stockton",
+    "kind": "festival",
+    "name": "San Joaquin Asparagus Festival",
+    "venue": "San Joaquin County Fairgrounds",
+    "address": "1658 S. Airport Way",
+    "city": "Stockton",
+    "neighborhood": null,
+    "geocodeQuery": "1658 South Airport Way, Stockton, California",
+    "cost": {
+      "free": false,
+      "minPerPerson": 15,
+      "maxPerPerson": 15,
+      "note": "$15 adult single day admission; parking $10, cash only"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "social"
+    ],
+    "minutes": 180,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-14",
+    "confirmPattern": "asparagus festival",
+    "summary": "Stockton's spring food fair, with deep fried asparagus, asparagus ice cream, chef demos and carnival rides.",
+    "note": "The 41st festival is April 23 to 25, 2027. Daily hours are not posted yet; last admission is an hour before closing.",
+    "url": "https://www.sanjoaquinasparagusfestival.net/",
+    "sourceUrl": "https://www.visitstockton.org/events/san-joaquin-asparagus-festival/",
+    "status": "active",
+    "usualMonths": [
+      4
+    ],
+    "usualTiming": "A weekend in late April",
+    "nextDates": {
+      "start": "2027-04-23",
+      "end": "2027-04-25"
+    },
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 37.93613,
+    "lng": -121.26775
+  },
+  {
+    "id": "lodi-grape-festival",
+    "kind": "festival",
+    "name": "Lodi Grape Festival",
+    "venue": "Lodi Grape Festival Grounds",
+    "address": "413 E. Lockeford St.",
+    "city": "Lodi",
+    "neighborhood": null,
+    "geocodeQuery": "413 East Lockeford Street, Lodi, California",
+    "cost": {
+      "free": false,
+      "minPerPerson": 15,
+      "maxPerPerson": 15,
+      "note": "Adults $15. Free for everyone Friday from noon to 5 PM. Parking $12, card only."
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "social"
+    ],
+    "minutes": 180,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-14",
+    "confirmPattern": "lodi grape festival",
+    "summary": "Lodi's four day grape harvest fair, nearly 90 years running: entertainment, grape murals, exhibits and a carnival.",
+    "note": "Hours: Thursday 4 to 11 PM, Friday and Saturday noon to midnight, Sunday noon to 11 PM.",
+    "url": "https://www.grapefestival.com/p/lodi-grape-festival",
+    "sourceUrl": "https://www.grapefestival.com/p/lodi-grape-festival",
+    "status": "active",
+    "usualMonths": [
+      9
+    ],
+    "usualTiming": "Four days in mid September",
+    "nextDates": {
+      "start": "2027-09-09",
+      "end": "2027-09-12"
+    },
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 38.13825,
+    "lng": -121.26484
+  },
+  {
+    "id": "lodi-wine-festival",
+    "kind": "festival",
+    "name": "Lodi Wine Festival",
+    "venue": "Ole Mettler Grape Pavilion, Lodi Grape Festival Grounds",
+    "address": "413 E. Lockeford Street",
+    "city": "Lodi",
+    "neighborhood": null,
+    "geocodeQuery": "413 East Lockeford Street, Lodi, California",
+    "cost": {
+      "free": false,
+      "minPerPerson": 50,
+      "maxPerPerson": 135,
+      "note": "Grand Tasting $50 in advance, $60 at the door; VIP and Bubble Lounge tickets $80 to $135"
+    },
+    "rsvpRequired": false,
+    "setting": "either",
+    "vibes": [
+      "social",
+      "romantic"
+    ],
+    "minutes": 180,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-14",
+    "confirmPattern": "lodi wine festival",
+    "summary": "Up to 40 wineries pouring over 200 varietals in the Grape Pavilion, with live music and craft vendors.",
+    "note": "21 and over. Grand Tasting 2 to 5 PM; VIP tasting from 1 PM. The sparkling wine Bubble Lounge is limited to 150 tickets.",
+    "url": "https://www.grapefestival.com/events/2027/lodi-wine-festival222",
+    "sourceUrl": "https://www.grapefestival.com/events/2027/lodi-wine-festival222",
+    "status": "active",
+    "usualMonths": [
+      4
+    ],
+    "usualTiming": "A Saturday in early April",
+    "nextDates": {
+      "start": "2027-04-03",
+      "end": null
+    },
+    "dailyStart": "13:00",
+    "dailyEnd": "17:00",
+    "daysOfWeek": null,
+    "lat": 38.13825,
+    "lng": -121.26484
+  },
+  {
+    "id": "lodi-beer-fest",
+    "kind": "festival",
+    "name": "Lodi Beer Fest & State BBQ Championship",
+    "venue": "Ole Mettler Grape Pavilion, Lodi Grape Festival Grounds",
+    "address": "413 E. Lockeford Street",
+    "city": "Lodi",
+    "neighborhood": null,
+    "geocodeQuery": "413 East Lockeford Street, Lodi, California",
+    "cost": {
+      "free": false,
+      "minPerPerson": 40,
+      "maxPerPerson": 125,
+      "note": "General admission $40 in advance, $50 that day; VIP tickets $50 to $125"
+    },
+    "rsvpRequired": false,
+    "setting": "either",
+    "vibes": [
+      "social"
+    ],
+    "minutes": 180,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-14",
+    "confirmPattern": "lodi beer fest",
+    "summary": "Beer from up to 50 breweries, live music and a state barbecue championship at the Grape Festival grounds.",
+    "note": "21 and over only, ID required. General admission 2 to 5 PM; VIP entry from 1 PM. Tickets are not refundable.",
+    "url": "https://www.grapefestival.com/events/2027/lodi-wine-festival22222",
+    "sourceUrl": "https://www.grapefestival.com/events/2027/lodi-wine-festival22222",
+    "status": "active",
+    "usualMonths": [
+      4
+    ],
+    "usualTiming": "A Saturday in late April",
+    "nextDates": {
+      "start": "2027-04-24",
+      "end": null
+    },
+    "dailyStart": "13:00",
+    "dailyEnd": "17:00",
+    "daysOfWeek": null,
+    "lat": 38.13825,
+    "lng": -121.26484
+  },
+  {
+    "id": "lodi-street-faire",
+    "kind": "street-fair",
+    "name": "Lodi Street Faire",
+    "venue": "Downtown Lodi",
+    "address": null,
+    "city": "Lodi",
+    "neighborhood": "Downtown",
+    "geocodeQuery": "School Street, Lodi, California",
+    "cost": {
+      "free": true,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Free to walk; vendors sell food and goods"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 120,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-14",
+    "confirmPattern": "lodi street faire",
+    "summary": "Downtown Lodi's big vendor street fair, held twice a year, spring and fall.",
+    "note": "The 2026 faires were May 3 and October 4, 8 AM to 4 PM. Free parking garage at Sacramento and Pine streets fills early. Waits for the 2027 dates.",
+    "url": "https://www.lodichamber.com/lodi-street-faire/",
+    "sourceUrl": "https://www.lodichamber.com/lodi-street-faire/",
+    "status": "active",
+    "usualMonths": [
+      5,
+      10
+    ],
+    "usualTiming": "One day in early May and another in early October",
+    "nextDates": null,
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 38.12304,
+    "lng": -121.27447
+  },
+  {
+    "id": "manteca-pumpkin-fair",
+    "kind": "festival",
+    "name": "Manteca Pumpkin Fair",
+    "venue": "Downtown Manteca",
+    "address": null,
+    "city": "Manteca",
+    "neighborhood": "Downtown",
+    "geocodeQuery": "Manteca, California",
+    "cost": {
+      "free": null,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": null
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "social"
+    ],
+    "minutes": 150,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-14",
+    "confirmPattern": "pumpkin fair",
+    "summary": "Sunrise Kiwanis' downtown fall fair: a classic car show, main stage music, a beer garden and food trucks.",
+    "note": "Held the first full weekend in October each year. Waits for the 2027 dates.",
+    "url": "https://mantecapumpkinfair.org/",
+    "sourceUrl": "https://mantecapumpkinfair.org/",
+    "status": "active",
+    "usualMonths": [
+      10
+    ],
+    "usualTiming": "The first full weekend in October",
+    "nextDates": null,
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 37.79862,
+    "lng": -121.21171
+  },
+  {
+    "id": "dellosso-family-farm-pumpkin-maze-lathrop",
+    "kind": "seasonal",
+    "name": "Dell'Osso Family Farm Corn Maze and Pumpkin Patch",
+    "venue": "Dell'Osso Family Farm",
+    "address": "501 South Manthey Road",
+    "city": "Lathrop",
+    "neighborhood": null,
+    "geocodeQuery": "501 South Manthey Road, Lathrop, California",
+    "cost": {
+      "free": false,
+      "minPerPerson": 24.95,
+      "maxPerPerson": 34.95,
+      "note": "2026 prices: $24.95 Monday to Thursday, $29.95 Friday, $34.95 weekends, with 20+ attractions; parking free; some extras cost more"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "active",
+      "social"
+    ],
+    "minutes": 180,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-14",
+    "confirmPattern": "dell'osso",
+    "summary": "Lathrop's October farm outing: corn mazes, hayrides, a train and pumpkins, with pumpkin blasters extra.",
+    "note": "In 2026 it opened daily October 2 to 31 (weekdays from noon, weekends from 10 AM, last entry 7 PM). Waits for the 2027 dates.",
+    "url": "https://www.pumpkinmaze.com/",
+    "sourceUrl": "https://www.visitstockton.org/events/annual-events/",
+    "status": "active",
+    "usualMonths": [
+      10
+    ],
+    "usualTiming": "Daily through October",
+    "nextDates": null,
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 37.82269,
+    "lng": -121.29224
+  },
+  {
+    "id": "michael-david-apres-lounge-lodi",
+    "kind": "holiday-market-lights",
+    "name": "Après Lounge at Michael David Winery",
+    "venue": "Michael David Winery",
+    "address": "4580 West Highway 12",
+    "city": "Lodi",
+    "neighborhood": null,
+    "geocodeQuery": "Michael David Winery",
+    "cost": {
+      "free": true,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Free admission, no RSVP; drinks are paid for"
+    },
+    "rsvpRequired": false,
+    "setting": "either",
+    "vibes": [
+      "cozy",
+      "romantic"
+    ],
+    "minutes": 90,
+    "exceptions": [
+      "2026-12-25"
+    ],
+    "lastConfirmed": "2026-12-14",
+    "confirmPattern": "apres lounge",
+    "summary": "A December pop-up lounge at the winery with an apres-ski feel, holiday cocktails and Michael David wines.",
+    "note": "Fridays 5 to 8 PM, Saturdays and Sundays 10 AM to 5 PM. Closed December 25. Food trucks on December 18. 21 and over for alcohol.",
+    "url": "https://michaeldavidwinery.com/apres-lounge/",
+    "sourceUrl": "https://michaeldavidwinery.com/events/",
+    "status": "active",
+    "usualMonths": [
+      12
+    ],
+    "usualTiming": "Weekends through December",
+    "nextDates": {
+      "start": "2026-12-04",
+      "end": "2026-12-27"
+    },
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": [
+      5,
+      6,
+      0
+    ],
+    "lat": 38.11488,
+    "lng": -121.37262
+  },
+  {
+    "id": "stockton-greek-food-festival",
+    "kind": "festival",
+    "name": "Stockton Greek Food Festival",
+    "venue": "St. Basil Greek Orthodox Church",
+    "address": "920 W March Ln",
+    "city": "Stockton",
+    "neighborhood": null,
+    "geocodeQuery": "920 West March Lane, Stockton, California",
+    "cost": {
+      "free": null,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "The festival says it will be cashless in 2027"
+    },
+    "rsvpRequired": false,
+    "setting": "either",
+    "vibes": [
+      "social"
+    ],
+    "minutes": 120,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-14",
+    "confirmPattern": "greek food festival",
+    "summary": "St. Basil's three day Greek food festival in Stockton, now in its seventh decade.",
+    "note": "The 67th festival ran September 11 to 13, 2026. Waits for the 2027 dates.",
+    "url": "https://stocktongreekfoodfest.com/",
+    "sourceUrl": "https://www.visitstockton.org/events/annual-events/",
+    "status": "active",
+    "usualMonths": [
+      9
+    ],
+    "usualTiming": "A weekend in mid September",
+    "nextDates": null,
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 37.98951,
+    "lng": -121.31638
+  },
+  {
+    "id": "stockton-chinese-new-year-festival",
+    "kind": "festival",
+    "name": "Chinese New Year Festival (Chinese Cultural Society of Stockton)",
+    "venue": "Stockton",
+    "address": null,
+    "city": "Stockton",
+    "neighborhood": null,
+    "geocodeQuery": "Stockton, California",
+    "cost": {
+      "free": null,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": null
+    },
+    "rsvpRequired": false,
+    "setting": "either",
+    "vibes": [
+      "social",
+      "adventurous"
+    ],
+    "minutes": 120,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-14",
+    "confirmPattern": "chinese new year",
+    "summary": "Stockton's New Year festival since 1979: lion dance, folk dances, kung fu, calligraphy and a food court.",
+    "note": "Held each year in early March. The society's site does not post the 2027 date or place yet.",
+    "url": "https://www.stocktonccss.com/",
+    "sourceUrl": "https://www.visitstockton.org/events/annual-events/",
+    "status": "active",
+    "usualMonths": [
+      3
+    ],
+    "usualTiming": "Early March",
+    "nextDates": null,
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 37.9577,
+    "lng": -121.29078
+  },
+  {
+    "id": "tracy-downtown-wine-stroll",
+    "kind": "festival",
+    "name": "Downtown Tracy Wine Stroll",
+    "venue": "10th Street & Central Avenue",
+    "address": "10th Street & Central Avenue",
+    "city": "Tracy",
+    "neighborhood": "Downtown",
+    "geocodeQuery": "10th Street & Central Avenue, Tracy, California",
+    "lat": 37.73853,
+    "lng": -121.42594,
+    "cost": {
+      "free": null,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Ticketed"
+    },
+    "rsvpRequired": true,
+    "setting": "outside",
+    "vibes": [
+      "romantic",
+      "social"
+    ],
+    "minutes": 150,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-14",
+    "confirmPattern": "wine stroll",
+    "summary": "A self-guided evening of wine tastings in downtown Tracy's shops, with live music along 10th Street and Central Avenue.",
+    "note": "The 2026 stroll was September 19, 5 to 8 PM. Waits for the 2027 date.",
+    "url": "https://tracycitycenter.com/event/downtown-tracy-wine-stroll",
+    "sourceUrl": "https://tracycitycenter.com/event/downtown-tracy-wine-stroll",
+    "status": "active",
+    "usualMonths": [
+      9
+    ],
+    "usualTiming": "A Saturday evening in September",
+    "nextDates": null,
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": null
+  },
+  {
+    "id": "tracy-taps-on-tenth",
+    "kind": "festival",
+    "name": "Taps on Tenth",
+    "venue": "10th Street & Central Avenue",
+    "address": "10th Street & Central Avenue",
+    "city": "Tracy",
+    "neighborhood": "Downtown",
+    "geocodeQuery": "10th Street & Central Avenue, Tracy, California",
+    "lat": 37.73853,
+    "lng": -121.42594,
+    "cost": {
+      "free": null,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Ticketed through Eventbrite"
+    },
+    "rsvpRequired": true,
+    "setting": "outside",
+    "vibes": [
+      "social"
+    ],
+    "minutes": 150,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-14",
+    "confirmPattern": "taps on tenth",
+    "summary": "Craft beer tasting from regional breweries on 10th Street in downtown Tracy, with live music and food.",
+    "note": "21 and over with photo ID; check-in from 5 PM at 10th and B or 10th and Central. The 2026 spring edition was May 2, 5 to 8 PM.",
+    "url": "https://tracycitycenter.com/event/tcca-taps-on-tenth",
+    "sourceUrl": "https://tracycitycenter.com/events-in-downtown-tracy/",
+    "status": "active",
+    "usualMonths": [
+      4,
+      5,
+      11
+    ],
+    "usualTiming": "A spring evening and a fall evening",
+    "nextDates": null,
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": null
+  },
+  {
+    "id": "stockton-miracle-mile-holiday-parade",
+    "kind": "holiday-market-lights",
+    "name": "Miracle Mile Holiday Parade",
+    "venue": "Miracle Mile",
+    "address": null,
+    "city": "Stockton",
+    "neighborhood": "Miracle Mile",
+    "geocodeQuery": "2045 Pacific Avenue, Stockton, California",
+    "cost": {
+      "free": null,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": null
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "cozy",
+      "social"
+    ],
+    "minutes": 90,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-14",
+    "confirmPattern": "miracle mile holiday parade",
+    "summary": "An evening holiday parade along Stockton's Miracle Mile.",
+    "note": "The 2026 parade was Friday, December 4, 6 to 8 PM. Waits for the 2027 date.",
+    "url": "https://stocktonmiraclemile.com/miracle-mile-holiday-parade/",
+    "sourceUrl": "https://stocktonmiraclemile.com/miracle-mile-holiday-parade/",
+    "status": "active",
+    "usualMonths": [
+      12
+    ],
+    "usualTiming": "A Friday evening in early December",
+    "nextDates": null,
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 37.97073,
+    "lng": -121.29994
+  }
+]

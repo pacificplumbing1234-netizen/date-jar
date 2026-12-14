@@ -1,0 +1,324 @@
+[
+  {
+    "id": "stockton-golden-villa-farmers-market",
+    "kind": "farmers-market",
+    "name": "Golden Villa Farmers' Market",
+    "venue": "Under the Crosstown Freeway",
+    "address": "255 South Sutter Street",
+    "city": "Stockton",
+    "neighborhood": "Downtown",
+    "geocodeQuery": "255 South Sutter Street, Stockton, California",
+    "cost": {
+      "free": true,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Open public market. Most vendors take cash only; EBT is exchanged for tokens at the information booth."
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "social",
+      "adventurous"
+    ],
+    "minutes": 60,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-14",
+    "confirmPattern": "golden villa farmers market",
+    "summary": "Stockton's early Saturday market since 1979, once the Asian Farmers' Market: produce, tofu, seafood, Filipino and Chinese food.",
+    "note": "Open year round, on holidays, rain or shine, 5:30 to 9:30 AM or until vendors sell out. The market says 7 AM is the best time to go.",
+    "url": "https://www.goldenvillafarmersmarket.com/",
+    "sourceUrl": "https://www.downtownstockton.org/events/the-golden-villa-farmers-market/",
+    "status": "active",
+    "pattern": {
+      "type": "weekly",
+      "weekday": 6
+    },
+    "startTime": "05:30",
+    "endTime": "09:30",
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null,
+    "lat": 37.95117,
+    "lng": -121.28538
+  },
+  {
+    "id": "tracy-saturday-farmers-market",
+    "kind": "farmers-market",
+    "name": "Downtown Tracy Farmers' Market",
+    "venue": "North Central Avenue at 9th Street",
+    "address": "North Central Avenue & 9th Street",
+    "city": "Tracy",
+    "neighborhood": "Downtown",
+    "geocodeQuery": "Tracy Farmers Market",
+    "cost": {
+      "free": true,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Open public market"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 60,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-14",
+    "confirmPattern": "tracy farmers market",
+    "summary": "Year round Saturday morning market on Central Avenue in downtown Tracy: fruit, vegetables, flowers and pastries.",
+    "note": "Run by the Tracy City Center Association. The location is the one its event listing gives.",
+    "url": "https://tracycitycenter.com/",
+    "sourceUrl": "https://tracycitycenter.com/events-in-downtown-tracy/",
+    "status": "active",
+    "pattern": {
+      "type": "weekly",
+      "weekday": 6
+    },
+    "startTime": "08:00",
+    "endTime": "13:00",
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null,
+    "lat": 37.73661,
+    "lng": -121.44334
+  },
+  {
+    "id": "lodi-thursday-farmers-market",
+    "kind": "farmers-market",
+    "name": "Lodi Certified Farmers Market",
+    "venue": "School Street, Downtown Lodi",
+    "address": null,
+    "city": "Lodi",
+    "neighborhood": "Downtown",
+    "geocodeQuery": "School Street, Lodi, California",
+    "cost": {
+      "free": true,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Open street market; food and drinks are paid for"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 90,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-14",
+    "confirmPattern": "lodi farmers market",
+    "summary": "Thursday evening summer market on downtown Lodi's streets, with live music in the beer and cider gardens on School Street.",
+    "note": "The 2026 season ran Thursdays May 14 to August 27, 5 to 8 PM. Paused until the Lodi Chamber of Commerce posts the 2027 dates.",
+    "url": "https://www.lodichamber.com/lodi-certified-farmers-market/",
+    "sourceUrl": "https://www.lodichamber.com/lodi-certified-farmers-market/",
+    "status": "paused",
+    "pattern": {
+      "type": "weekly",
+      "weekday": 4
+    },
+    "startTime": "17:00",
+    "endTime": "20:00",
+    "monthsOff": [
+      1,
+      2,
+      3,
+      4,
+      9,
+      10,
+      11,
+      12
+    ],
+    "seasonStart": null,
+    "seasonEnd": null,
+    "lat": 38.12304,
+    "lng": -121.27447
+  },
+  {
+    "id": "ripon-thursday-farmers-market",
+    "kind": "farmers-market",
+    "name": "Ripon Farmers Market",
+    "venue": "Garden Joy",
+    "address": "929 W. Main Street",
+    "city": "Ripon",
+    "neighborhood": null,
+    "geocodeQuery": "929 West Main Street, Ripon, California",
+    "cost": {
+      "free": true,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Open public market; it raises money for Garden Joy, a nonprofit community garden"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 75,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-14",
+    "confirmPattern": "ripon farmers market",
+    "summary": "Thursday evening market raising money for Garden Joy's community garden, with food trucks and picnic tables.",
+    "note": "Runs Thursdays 5 to 8 PM, May through September. Paused until the 2027 opening day is posted. The market asks visitors not to park in the Ace Hardware lot.",
+    "url": "https://www.gardenjoyca.com/ripon-farmers-market",
+    "sourceUrl": "https://www.gardenjoyca.com/ripon-farmers-market",
+    "status": "paused",
+    "pattern": {
+      "type": "weekly",
+      "weekday": 4
+    },
+    "startTime": "17:00",
+    "endTime": "20:00",
+    "monthsOff": [
+      1,
+      2,
+      3,
+      4,
+      10,
+      11,
+      12
+    ],
+    "seasonStart": null,
+    "seasonEnd": null,
+    "lat": 37.7395,
+    "lng": -121.13351
+  },
+  {
+    "id": "haggin-museum-free-first-saturday-stockton",
+    "kind": "free-museum-day",
+    "name": "Haggin Museum Free First Saturday",
+    "venue": "Haggin Museum",
+    "address": "1201 N. Pershing Ave",
+    "city": "Stockton",
+    "neighborhood": "Victory Park",
+    "geocodeQuery": "1201 North Pershing Avenue, Stockton, California",
+    "cost": {
+      "free": true,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Free for everyone on the first Saturday; otherwise $8 for adults"
+    },
+    "rsvpRequired": false,
+    "setting": "inside",
+    "vibes": [
+      "chill",
+      "cozy"
+    ],
+    "minutes": 90,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-14",
+    "confirmPattern": "haggin museum free",
+    "summary": "Free admission for all on the first Saturday of the month at Stockton's art and history museum in Victory Park.",
+    "note": "Last admission 4:45 PM. Free parking on the streets around the park.",
+    "url": "https://hagginmuseum.org/hours-directions-and-admission/",
+    "sourceUrl": "https://hagginmuseum.org/hours-directions-and-admission/",
+    "status": "active",
+    "pattern": {
+      "type": "nth-weekday",
+      "nth": 1,
+      "weekday": 6
+    },
+    "startTime": "12:00",
+    "endTime": "17:00",
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null,
+    "lat": 37.96065,
+    "lng": -121.31387
+  },
+  {
+    "id": "lodi-music-in-the-park",
+    "kind": "live-music-free",
+    "name": "Music in the Park at Hutchins Street Square",
+    "venue": "West Park, Hutchins Street Square",
+    "address": "125 S Hutchins Street",
+    "city": "Lodi",
+    "neighborhood": null,
+    "geocodeQuery": "125 South Hutchins Street, Lodi, California",
+    "cost": {
+      "free": true,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Free; food vendors on site, or bring your own dinner"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "chill",
+      "social"
+    ],
+    "minutes": 120,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-14",
+    "confirmPattern": "music in the park",
+    "summary": "Free evening concerts by local bands on the lawn at Hutchins Street Square, one Wednesday a month in summer.",
+    "note": "Held the fourth Wednesday, May through August, 6 to 8 PM. Bring a picnic, a blanket or a low lawn chair. Paused until the City of Lodi posts the 2027 dates.",
+    "url": "https://www.lodi.gov/1136/Music-in-the-Park",
+    "sourceUrl": "https://www.lodi.gov/Calendar.aspx?EID=2295",
+    "status": "paused",
+    "pattern": {
+      "type": "nth-weekday",
+      "nth": 4,
+      "weekday": 3
+    },
+    "startTime": "18:00",
+    "endTime": "20:00",
+    "monthsOff": [
+      1,
+      2,
+      3,
+      4,
+      9,
+      10,
+      11,
+      12
+    ],
+    "seasonStart": null,
+    "seasonEnd": null,
+    "lat": 38.13286,
+    "lng": -121.27929
+  },
+  {
+    "id": "take-5-jazz-club-stockton",
+    "kind": "live-music",
+    "name": "Live Jazz at Take 5 Jazz Club",
+    "venue": "Take 5 Jazz Club at Valley Brew",
+    "address": "157 W Adams St",
+    "city": "Stockton",
+    "neighborhood": "Miracle Mile",
+    "geocodeQuery": "157 West Adams Street, Stockton, California",
+    "cost": {
+      "free": false,
+      "minPerPerson": 15,
+      "maxPerPerson": 20,
+      "note": "General admission $15 to $20; students with ID $5"
+    },
+    "rsvpRequired": false,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "romantic"
+    ],
+    "minutes": 120,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-14",
+    "confirmPattern": "take 5 jazz",
+    "summary": "Thursday night jazz by University of the Pacific students, faculty and guests inside the historic Valley Brew.",
+    "note": "Runs Thursdays 7 to 9 PM during the school term. The last posted line-up was spring 2026, and its April dates were canceled. Paused until Pacific posts a new line-up.",
+    "url": "https://www.pacific.edu/event/live-jazz-take-5-jazz-club-51",
+    "sourceUrl": "https://www.pacific.edu/event/live-jazz-take-5-jazz-club-51",
+    "status": "paused",
+    "pattern": {
+      "type": "weekly",
+      "weekday": 4
+    },
+    "startTime": "19:00",
+    "endTime": "21:00",
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null,
+    "lat": 37.97353,
+    "lng": -121.29695
+  }
+]

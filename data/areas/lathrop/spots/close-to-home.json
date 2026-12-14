@@ -1,0 +1,136 @@
+[
+  {
+    "id": "brethren-brewing-company-manteca",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "Brethren Brewing Company",
+    "city": "Manteca",
+    "neighborhood": "Downtown",
+    "address": "220 N. Main St.",
+    "geocodeQuery": "220 North Main Street, Manteca, California",
+    "lat": 37.79958,
+    "lng": -121.21635,
+    "cuisine": "Craft beer from a downtown Manteca brewery",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 75,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Food vendors rotate daily and some nights are bring your own; check the food page.",
+    "url": "https://brethrenbrewingcompany.com/",
+    "sourceUrl": "https://www.mantecabulletin.com/news/local-news/heres-to-the-future-of-downtown-manteca/",
+    "hours": {
+      "week": [
+        [
+          [
+            "12:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "15:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "15:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "15:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "15:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "15:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "22:00"
+          ]
+        ]
+      ]
+    },
+    "lastVerified": "2026-12-14",
+    "status": "active"
+  },
+  {
+    "id": "house-of-mokha-manteca",
+    "kinds": [
+      "dessert-crawl"
+    ],
+    "name": "House of Mokha Yemeni Coffee Co.",
+    "city": "Manteca",
+    "neighborhood": "Downtown",
+    "address": "137 North Main Street",
+    "geocodeQuery": "137 North Main Street, Manteca, California",
+    "cuisine": "Yemeni coffee and Yemeni pastries",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "minutes": 45,
+    "bookingNeeded": false,
+    "tips": "Yemeni coffee and pastries in a cafe decorated with traditional Yemeni art.",
+    "url": "https://www.houseofmokhaycc.com/",
+    "sourceUrl": "https://manteca.org/member/house-of-mokha-yemeni-coffe-co/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.7981,
+    "lng": -121.2166
+  },
+  {
+    "id": "loma-brewing-company-manteca",
+    "kinds": [
+      "new-restaurant",
+      "wine-cider-tasting"
+    ],
+    "name": "Loma Brewing Company",
+    "city": "Manteca",
+    "address": "1181 Milo Candini Drive",
+    "geocodeQuery": "1181 Milo Candini Drive, Manteca, California",
+    "cuisine": "House-brewed craft beer, tacos, smashburgers and shared plates",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": [
+      36,
+      52
+    ],
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 90,
+    "bookingNeeded": false,
+    "opened": "2026-08",
+    "tips": "House-brewed beer with smashburgers and a half-pound sirloin steak taco plate.",
+    "url": "https://lomabrew.com/",
+    "sourceUrl": "https://www.mantecabulletin.com/news/local-news/grand-openings-celebrate-new-options-to-eat-drink-be-merry/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.78812,
+    "lng": -121.25692
+  }
+]
