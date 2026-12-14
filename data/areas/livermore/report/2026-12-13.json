@@ -1,7 +1,7 @@
 {
   "date": "2026-12-13",
   "area": "livermore",
-  "startedAt": "2026-12-13T21:13:50.974Z",
+  "startedAt": "2026-12-14T03:47:33.536Z",
   "dry": false,
   "model": "claude-haiku-5-5",
   "pages": {
@@ -17,21 +17,21 @@
     "waiting": 0
   },
   "counts": {
-    "inbox": 11,
+    "inbox": 13,
     "undated": 0,
     "past": 0,
     "tooFar": 11,
     "hidden": 0,
     "confirmedRules": 0,
-    "listings": 0
+    "listings": 2
   },
   "newEvents": [],
   "rejected": [],
   "confirmedRules": [],
   "unknownZones": [],
   "totals": {
-    "events": 41,
-    "next14Days": 18
+    "events": 40,
+    "next14Days": 17
   },
   "usage": {
     "calls": 0,
@@ -42,7 +42,7 @@
     "estimatedCostUsd": 0
   },
   "warnings": [
-    "only 18 date-worthy events in the next 14 days (target 25). If this lasts three days, add sources before loosening the bar."
+    "only 17 date-worthy events in the next 14 days (target 25). If this lasts three days, add sources before loosening the bar."
   ],
-  "finishedAt": "2026-12-13T21:13:51.061Z"
+  "finishedAt": "2026-12-14T03:47:33.628Z"
 }
