@@ -3,7 +3,9 @@
 // always the public placeholder in downtown Oakland, never a real home.
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { loadCatalog } from "../catalog";
+import { eventKey, loadCatalog } from "../catalog";
+import fs from "node:fs";
+import { spotFiles } from "../areas";
 import { CUISINE_LABEL } from "../schema";
 import {
   agendaDay,
@@ -582,9 +584,11 @@ test("food and time preferences shape what is offered", () => {
   assert.ok(mornings.candidates.length > 10);
   assert.ok(mornings.candidates.every((c) => c.date >= "2026-12-12" && c.suggestedStart < 13 * 60), "weekend mornings only");
 
-  // Every food place with a cuisine has a family, so the preference can reach it.
+  // Every East Bay food place with a cuisine has a family, so the preference can reach it. (A
+  // neighbor's places are its own area's business: Mexican, Burmese and others have no family yet.)
   const foodKinds = new Set(catalog.kinds.filter((k) => k.group === "food" && k.id !== "cooking-class").map((k) => k.id));
-  for (const s of catalog.spots.filter((x) => x.status === "active" && x.cuisine && x.kinds.some((k) => foodKinds.has(k)))) {
+  const away = new Set(catalog.away);
+  for (const s of catalog.spots.filter((x) => x.status === "active" && !away.has(x.id) && x.cuisine && x.kinds.some((k) => foodKinds.has(k)))) {
     assert.ok(s.cuisineFamily, `${s.id} has a cuisine but no family`);
     assert.ok(CUISINE_LABEL[s.cuisineFamily], `${s.cuisineFamily} has no label`);
   }
@@ -1018,6 +1022,44 @@ test("the bridge is only added in an area with the bay rule", () => {
   const bay = paceFor({ rules: "bay" });
   assert.equal(estimateDrive(PLACEHOLDER_START, { lat: 37.788, lng: -122.4075 }, bay).crossesBay, true);
   assert.equal(bay.minutesPerKm, CITY_PACE.minutesPerKm);
+});
+
+test("the Golden Gate costs a toll but no bridge minutes; the Bay Bridge costs both", () => {
+  const unionSquare = { lat: 37.7879, lng: -122.4075 };
+  const sausalito = { lat: 37.8591, lng: -122.4853 };
+  const pacifica = { lat: 37.6138, lng: -122.4869 };
+  const city = paceFor({ rules: "bay", drive: { minutesPerKm: 1.7, plusMinutes: 6 } });
+  const gg = estimateDrive(unionSquare, sausalito, city);
+  assert.equal(gg.crossesBay, true);
+  assert.equal(gg.minutes, Math.round(gg.km * 1.7 + 6));
+  const bayBridge = estimateDrive(unionSquare, PLACEHOLDER_START, city);
+  assert.equal(bayBridge.crossesBay, true);
+  assert.equal(bayBridge.minutes, Math.round(bayBridge.km * 1.7 + 6 + 15));
+  // Down the coast is the same side of the water.
+  assert.equal(estimateDrive(unionSquare, pacifica, city).crossesBay, false);
+  // From the East Bay, Marin is over the water (the Richmond bridge), as before.
+  assert.equal(estimateDrive(PLACEHOLDER_START, sausalito, paceFor({ rules: "bay" })).crossesBay, true);
+});
+
+test("from the city itself, Include San Francisco never empties the jar", () => {
+  const city = loadCatalog("sf");
+  const at = { now: THURSDAY_10AM, start: city.area.start, pace: paceFor(city.area) };
+  const off = runPicker(city, filters({ when: "weekend", budget: "splurge" }), env({ ...at, settings: { ...settings, includeSf: false } }));
+  const inCity = off.candidates.filter((c) => c.place?.region === "sf");
+  assert.ok(inCity.length > 0, "the switch emptied San Francisco from San Francisco");
+  // No parking charge for a trip that starts in the city.
+  assert.ok(inCity.every((c) => c.cost.parking === 0));
+});
+
+test("a neighbor's ideas are marked away, and the same show from two areas is listed once", () => {
+  const city = loadCatalog("sf");
+  const own = new Set(spotFiles("sf").flatMap((f) => (JSON.parse(fs.readFileSync(f, "utf8")) as { id: string }[]).map((s) => s.id)));
+  assert.ok(city.away.length > 0, "the East Bay's ideas should reach San Francisco as longer drives");
+  assert.ok(city.away.every((id) => !own.has(id)), "an area's own place is never away");
+  const show = (title: string, start: string) => ({ title, occurrences: [{ start }] });
+  assert.equal(eventKey(show("Jazz at the Ferry Building!", "2026-12-18T03:00:00Z")), eventKey(show("jazz at the ferry building", "2026-12-18T05:30:00Z")));
+  assert.notEqual(eventKey(show("Jazz at the Ferry Building", "2026-12-18T03:00:00Z")), eventKey(show("Jazz at the Ferry Building", "2026-12-19T03:00:00Z")));
+  assert.equal(new Set(city.events.map(eventKey)).size, city.events.length);
 });
 
 test("an area may state its own pace for drive estimates", () => {

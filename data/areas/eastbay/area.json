@@ -19,7 +19,9 @@
     "north": 38.6,
     "east": -121.4
   },
-  "neighbors": [],
+  "neighbors": [
+    "sf"
+  ],
   "rules": "bay",
   "transit": "BART",
   "press": [

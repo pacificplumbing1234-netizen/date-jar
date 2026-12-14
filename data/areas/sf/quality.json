@@ -1,0 +1,29 @@
+{
+  "links": {
+    "checked": "2026-12-14",
+    "opened": 477,
+    "ok": 474,
+    "refused": 1,
+    "dead": [
+      "sf-sutton-cellars",
+      "sf-cherry-blossom-festival"
+    ]
+  },
+  "factCheck": {
+    "checked": "2026-12-14",
+    "entries": 51,
+    "claims": 218,
+    "confirmed": 206,
+    "wrong": 3,
+    "notStated": 9,
+    "wrongEntries": 3,
+    "closed": [],
+    "errorUpper95": 0.1451
+  },
+  "audit": {
+    "checked": "2026-12-14",
+    "gatesPassed": 7,
+    "gates": 8,
+    "findings": 8
+  }
+}

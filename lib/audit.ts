@@ -272,12 +272,15 @@ export function auditArea(input: AuditInput): Audit {
   const q = input.quality;
   const fresh = (d: string | undefined) => Boolean(d) && daysBetween(d!, today) <= GATES.measuredWithinDays;
   const weakEvenings = week.filter((w) => w.dinner < GATES.dinnersEachEvening || w.evening < GATES.eveningThingsEachNight);
+  // A dead page whose entry has since been taken out no longer counts against the area.
+  const listed = new Set([...spots, ...recurring, ...annual].map((x) => x.id));
+  const dead = (q.links?.dead ?? []).filter((id) => listed.has(id));
   const weekend = week.filter((w) => w.day === "Saturday" || w.day === "Sunday");
   const gates: Gate[] = [
     {
       name: "Every official page answered",
-      pass: Boolean(q.links && fresh(q.links.checked) && q.links.dead.length === 0),
-      detail: q.links ? `${q.links.ok} of ${q.links.opened} answered, ${q.links.refused} refused scripts, ${q.links.dead.length} dead (checked ${q.links.checked})` : "not checked yet: npm run links:check",
+      pass: Boolean(q.links && fresh(q.links.checked) && dead.length === 0),
+      detail: q.links ? `${q.links.ok} of ${q.links.opened} answered, ${q.links.refused} refused scripts, ${dead.length} dead${dead.length < q.links.dead.length ? ` (${q.links.dead.length - dead.length} more since taken out)` : ""} (checked ${q.links.checked})` : "not checked yet: npm run links:check",
     },
     {
       name: "Facts hold up under an independent check",

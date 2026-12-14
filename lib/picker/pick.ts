@@ -25,6 +25,8 @@ export function defaultFilters(settings: Settings): Filters {
 }
 
 export const MIN_CHOICES = 3;
+/** A neighbor area's ideas weigh this much in a draw, so a neighbor stays the exception in the jar. */
+export const AWAY_WEIGHT = 0.3;
 const FREE_STRETCH_USD = 15;
 
 /** What has been loosened so far. Hard filters are never part of this. */
@@ -91,6 +93,7 @@ function evaluate(catalog: Catalog, base: Filters, relax: Relax, env: Env): Eval
   const today = pacific(env.now).ymd;
   const stats = historyStats(env.history, today);
   const saved = new Set(env.saved ?? []);
+  const away = new Set(catalog.away);
   const limit = TIME_LIMIT[f.timeAvailable];
 
   let rainedOut = 0;
@@ -115,7 +118,9 @@ function evaluate(catalog: Catalog, base: Filters, relax: Relax, env: Env): Eval
       rainWarning = Math.max(rainWarning ?? 0, wx.rainPct);
     }
 
-    const s = scoreCandidate(c, stats, wx, env.settings.foodLove, saved);
+    const scored0 = scoreCandidate(c, stats, wx, env.settings.foodLove, saved);
+    // A neighbor's idea is a longer drive the two of you can still be offered, not the usual draw.
+    const s = away.has(c.refId) ? { ...scored0, score: scored0.score * AWAY_WEIGHT } : scored0;
     // The same place can qualify on two days of a weekend: keep its better day.
     const key = `${c.refId}:${c.kind.id}`;
     const prev = best.get(key);

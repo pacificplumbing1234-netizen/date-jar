@@ -1,0 +1,589 @@
+[
+  {
+    "id": "sfjazz-center",
+    "name": "SFJAZZ Center",
+    "aliases": [
+      "sfjazz"
+    ],
+    "zone": "sf-hayes-valley",
+    "geocodeQuery": "SFJAZZ Center, Franklin Street, San Francisco, California",
+    "lat": 37.77638,
+    "lng": -122.42157
+  },
+  {
+    "id": "the-fillmore",
+    "name": "The Fillmore",
+    "aliases": [
+      "the fillmore"
+    ],
+    "zone": "sf-japantown",
+    "geocodeQuery": "The Fillmore, Geary Boulevard, San Francisco, California",
+    "lat": 37.78408,
+    "lng": -122.43317
+  },
+  {
+    "id": "great-american-music-hall",
+    "name": "Great American Music Hall",
+    "aliases": [
+      "great american music hall"
+    ],
+    "zone": "sf-civic-center",
+    "geocodeQuery": "Great American Music Hall, O'Farrell Street, San Francisco, California",
+    "lat": 37.78477,
+    "lng": -122.41884
+  },
+  {
+    "id": "the-chapel",
+    "name": "The Chapel",
+    "aliases": [
+      "the chapel"
+    ],
+    "zone": "sf-castro",
+    "geocodeQuery": "The Chapel, Valencia Street, San Francisco, California",
+    "lat": 37.76049,
+    "lng": -122.4212
+  },
+  {
+    "id": "punch-line-comedy-club",
+    "name": "Punch Line Comedy Club",
+    "aliases": [
+      "punch line"
+    ],
+    "zone": "sf-chinatown",
+    "geocodeQuery": "Punch Line, Battery Street, San Francisco, California",
+    "lat": 37.79553,
+    "lng": -122.40012
+  },
+  {
+    "id": "cobb-s-comedy-club",
+    "name": "Cobb's Comedy Club",
+    "aliases": [
+      "cobb's"
+    ],
+    "zone": "sf-north-beach",
+    "geocodeQuery": "Cobb's Comedy Club, Columbus Avenue, San Francisco, California",
+    "lat": 37.80292,
+    "lng": -122.4142
+  },
+  {
+    "id": "fort-mason-center",
+    "name": "Fort Mason Center",
+    "aliases": [
+      "fort mason"
+    ],
+    "zone": "sf-marina",
+    "geocodeQuery": "Fort Mason Center, San Francisco, California",
+    "lat": 37.80674,
+    "lng": -122.43138
+  },
+  {
+    "id": "yerba-buena-gardens",
+    "name": "Yerba Buena Gardens",
+    "aliases": [
+      "yerba buena gardens"
+    ],
+    "zone": "sf-soma",
+    "geocodeQuery": "Yerba Buena Gardens, San Francisco, California",
+    "lat": 37.78465,
+    "lng": -122.40234
+  },
+  {
+    "id": "stern-grove",
+    "name": "Stern Grove",
+    "aliases": [
+      "stern grove"
+    ],
+    "zone": "sf-sunset",
+    "geocodeQuery": "Sigmund Stern Grove, San Francisco, California",
+    "lat": 37.73609,
+    "lng": -122.4786
+  },
+  {
+    "id": "sf-the-independent",
+    "name": "The Independent",
+    "aliases": [
+      "the independent"
+    ],
+    "zone": "sf-fillmore",
+    "geocodeQuery": "628 Divisadero Street, San Francisco, California",
+    "lat": 37.77553,
+    "lng": -122.43764
+  },
+  {
+    "id": "sf-bimbos-365-club",
+    "name": "Bimbo's 365 Club",
+    "aliases": [
+      "bimbo's 365",
+      "bimbos 365",
+      "bimbo's"
+    ],
+    "zone": "sf-north-beach",
+    "geocodeQuery": "1025 Columbus Avenue, San Francisco, California",
+    "lat": 37.80373,
+    "lng": -122.41565
+  },
+  {
+    "id": "sf-the-warfield",
+    "name": "The Warfield",
+    "aliases": [
+      "the warfield",
+      "warfield theatre"
+    ],
+    "zone": "sf-union-square",
+    "geocodeQuery": "982 Market Street, San Francisco, California",
+    "lat": 37.78262,
+    "lng": -122.41034
+  },
+  {
+    "id": "sf-castro-theatre",
+    "name": "Castro Theatre",
+    "aliases": [
+      "castro theatre",
+      "castro theater"
+    ],
+    "zone": "sf-castro",
+    "geocodeQuery": "429 Castro Street, San Francisco, California",
+    "lat": 37.76199,
+    "lng": -122.43475
+  },
+  {
+    "id": "sf-roxie-theater",
+    "name": "Roxie Theater",
+    "aliases": [
+      "roxie theater",
+      "the roxie"
+    ],
+    "zone": "sf-mission",
+    "geocodeQuery": "3117 16th Street, San Francisco, California",
+    "lat": 37.76467,
+    "lng": -122.42243
+  },
+  {
+    "id": "sf-balboa-theatre",
+    "name": "Balboa Theatre",
+    "aliases": [
+      "balboa theatre",
+      "balboa theater"
+    ],
+    "zone": "sf-outer-richmond",
+    "geocodeQuery": "3630 Balboa Street, San Francisco, California",
+    "lat": 37.77581,
+    "lng": -122.49797
+  },
+  {
+    "id": "sf-davies-symphony-hall",
+    "name": "Davies Symphony Hall",
+    "aliases": [
+      "davies symphony hall",
+      "davies hall"
+    ],
+    "zone": "sf-civic-center",
+    "geocodeQuery": "201 Van Ness Avenue, San Francisco, California",
+    "lat": 37.77765,
+    "lng": -122.42049
+  },
+  {
+    "id": "sf-war-memorial-opera-house",
+    "name": "War Memorial Opera House",
+    "aliases": [
+      "war memorial opera house"
+    ],
+    "zone": "sf-civic-center",
+    "geocodeQuery": "301 Van Ness Avenue, San Francisco, California",
+    "lat": 37.77854,
+    "lng": -122.42093
+  },
+  {
+    "id": "sf-herbst-theatre",
+    "name": "Herbst Theatre",
+    "aliases": [
+      "herbst theatre",
+      "herbst theater"
+    ],
+    "zone": "sf-civic-center",
+    "geocodeQuery": "401 Van Ness Avenue, San Francisco, California",
+    "lat": 37.77953,
+    "lng": -122.42103
+  },
+  {
+    "id": "sf-curran-theater",
+    "name": "Curran Theater",
+    "aliases": [
+      "curran theater",
+      "curran theatre",
+      "the curran"
+    ],
+    "zone": "sf-union-square",
+    "geocodeQuery": "445 Geary Street, San Francisco, California",
+    "lat": 37.78683,
+    "lng": -122.4106
+  },
+  {
+    "id": "sf-orpheum-theatre",
+    "name": "Orpheum Theatre",
+    "aliases": [
+      "orpheum theatre",
+      "orpheum theater"
+    ],
+    "zone": "sf-civic-center",
+    "geocodeQuery": "1192 Market Street, San Francisco, California",
+    "lat": 37.77916,
+    "lng": -122.41473
+  },
+  {
+    "id": "sf-golden-gate-theatre",
+    "name": "Golden Gate Theatre",
+    "aliases": [
+      "golden gate theatre",
+      "golden gate theater"
+    ],
+    "zone": "sf-tenderloin",
+    "geocodeQuery": "1 Taylor Street, San Francisco, California",
+    "lat": 37.78253,
+    "lng": -122.4111
+  },
+  {
+    "id": "sf-toni-rembe-theater",
+    "name": "Toni Rembe Theater (ACT)",
+    "aliases": [
+      "toni rembe theater",
+      "geary theater",
+      "american conservatory theater"
+    ],
+    "zone": "sf-union-square",
+    "geocodeQuery": "415 Geary Street, San Francisco, California",
+    "lat": 37.78688,
+    "lng": -122.41027
+  },
+  {
+    "id": "sf-chase-center",
+    "name": "Chase Center",
+    "aliases": [
+      "chase center"
+    ],
+    "zone": "sf-mission-bay",
+    "geocodeQuery": "1 Warriors Way, San Francisco, California",
+    "lat": 37.76839,
+    "lng": -122.38651
+  },
+  {
+    "id": "sf-oracle-park",
+    "name": "Oracle Park",
+    "aliases": [
+      "oracle park"
+    ],
+    "zone": "sf-south-beach",
+    "geocodeQuery": "24 Willie Mays Plaza, San Francisco, California",
+    "lat": 37.77861,
+    "lng": -122.38947
+  },
+  {
+    "id": "sf-bill-graham-civic",
+    "name": "Bill Graham Civic Auditorium",
+    "aliases": [
+      "bill graham civic auditorium",
+      "bill graham civic"
+    ],
+    "zone": "sf-civic-center",
+    "geocodeQuery": "99 Grove Street, San Francisco, California",
+    "lat": 37.77805,
+    "lng": -122.41731
+  },
+  {
+    "id": "sf-the-masonic",
+    "name": "The Masonic",
+    "aliases": [
+      "the masonic",
+      "masonic auditorium"
+    ],
+    "zone": "sf-nob-hill",
+    "geocodeQuery": "1111 California Street, San Francisco, California",
+    "lat": 37.79117,
+    "lng": -122.41299
+  },
+  {
+    "id": "sf-august-hall",
+    "name": "August Hall",
+    "aliases": [
+      "august hall"
+    ],
+    "zone": "sf-union-square",
+    "geocodeQuery": "420 Mason Street, San Francisco, California",
+    "lat": 37.78759,
+    "lng": -122.40979
+  },
+  {
+    "id": "sf-swedish-american-hall",
+    "name": "Swedish American Hall",
+    "aliases": [
+      "swedish american hall"
+    ],
+    "zone": "sf-castro",
+    "geocodeQuery": "2174 Market Street, San Francisco, California",
+    "lat": 37.76664,
+    "lng": -122.43037
+  },
+  {
+    "id": "sf-bottom-of-the-hill",
+    "name": "Bottom of the Hill",
+    "aliases": [
+      "bottom of the hill"
+    ],
+    "zone": "sf-potrero-hill",
+    "geocodeQuery": "1233 17th Street, San Francisco, California",
+    "lat": 37.76496,
+    "lng": -122.39641
+  },
+  {
+    "id": "sf-rickshaw-stop",
+    "name": "Rickshaw Stop",
+    "aliases": [
+      "rickshaw stop"
+    ],
+    "zone": "sf-hayes-valley",
+    "geocodeQuery": "155 Fell Street, San Francisco, California",
+    "lat": 37.77599,
+    "lng": -122.42048
+  },
+  {
+    "id": "sf-make-out-room",
+    "name": "Make-Out Room",
+    "aliases": [
+      "make-out room",
+      "make out room"
+    ],
+    "zone": "sf-mission",
+    "geocodeQuery": "3225 22nd Street, San Francisco, California",
+    "lat": 37.75517,
+    "lng": -122.41954
+  },
+  {
+    "id": "sf-boom-boom-room",
+    "name": "Boom Boom Room",
+    "aliases": [
+      "boom boom room"
+    ],
+    "zone": "sf-fillmore",
+    "geocodeQuery": "1601 Fillmore Street, San Francisco, California",
+    "lat": 37.7846,
+    "lng": -122.43314
+  },
+  {
+    "id": "sf-presidio-theatre",
+    "name": "Presidio Theatre",
+    "aliases": [
+      "presidio theatre",
+      "presidio theater"
+    ],
+    "zone": "sf-presidio",
+    "geocodeQuery": "99 Moraga Avenue, San Francisco, California",
+    "lat": 37.79889,
+    "lng": -122.46054
+  },
+  {
+    "id": "sf-palace-of-fine-arts",
+    "name": "Palace of Fine Arts",
+    "aliases": [
+      "palace of fine arts"
+    ],
+    "zone": "sf-marina",
+    "geocodeQuery": "3301 Lyon Street, San Francisco, California",
+    "lat": 37.80292,
+    "lng": -122.4484
+  },
+  {
+    "id": "sf-club-fugazi",
+    "name": "Club Fugazi",
+    "aliases": [
+      "club fugazi"
+    ],
+    "zone": "sf-north-beach",
+    "geocodeQuery": "678 Green Street, San Francisco, California",
+    "lat": 37.79965,
+    "lng": -122.41028
+  },
+  {
+    "id": "sf-ybca",
+    "name": "Yerba Buena Center for the Arts",
+    "aliases": [
+      "yerba buena center for the arts",
+      "ybca"
+    ],
+    "zone": "sf-soma",
+    "geocodeQuery": "701 Mission Street, San Francisco, California",
+    "lat": 37.78623,
+    "lng": -122.40219
+  },
+  {
+    "id": "sf-exploratorium-venue",
+    "name": "Exploratorium",
+    "aliases": [
+      "exploratorium"
+    ],
+    "zone": "sf-embarcadero",
+    "geocodeQuery": "Pier 15, San Francisco, California",
+    "lat": 37.80162,
+    "lng": -122.39737
+  },
+  {
+    "id": "sf-cal-academy-venue",
+    "name": "California Academy of Sciences",
+    "aliases": [
+      "california academy of sciences",
+      "cal academy"
+    ],
+    "zone": "sf-golden-gate-park",
+    "geocodeQuery": "55 Music Concourse Drive, San Francisco, California",
+    "lat": 37.76982,
+    "lng": -122.4661
+  },
+  {
+    "id": "sf-de-young",
+    "name": "de Young Museum",
+    "aliases": [
+      "de young museum",
+      "the de young"
+    ],
+    "zone": "sf-golden-gate-park",
+    "geocodeQuery": "50 Hagiwara Tea Garden Drive, San Francisco, California",
+    "lat": 37.7715,
+    "lng": -122.46909
+  },
+  {
+    "id": "sf-legion-of-honor",
+    "name": "Legion of Honor",
+    "aliases": [
+      "legion of honor"
+    ],
+    "zone": "sf-outer-richmond",
+    "geocodeQuery": "100 34th Avenue, San Francisco, California",
+    "lat": 37.78456,
+    "lng": -122.50096
+  },
+  {
+    "id": "sf-asian-art-museum",
+    "name": "Asian Art Museum",
+    "aliases": [
+      "asian art museum"
+    ],
+    "zone": "sf-civic-center",
+    "geocodeQuery": "200 Larkin Street, San Francisco, California",
+    "lat": 37.78032,
+    "lng": -122.41599
+  },
+  {
+    "id": "sf-sfmoma",
+    "name": "SFMOMA",
+    "aliases": [
+      "sfmoma",
+      "san francisco museum of modern art"
+    ],
+    "zone": "sf-soma",
+    "geocodeQuery": "San Francisco Museum of Modern Art, San Francisco, California",
+    "lat": 37.78592,
+    "lng": -122.40074
+  },
+  {
+    "id": "sf-grace-cathedral",
+    "name": "Grace Cathedral",
+    "aliases": [
+      "grace cathedral"
+    ],
+    "zone": "sf-nob-hill",
+    "geocodeQuery": "Grace Cathedral, San Francisco",
+    "lat": 37.79182,
+    "lng": -122.4135
+  },
+  {
+    "id": "sf-city-lights",
+    "name": "City Lights Booksellers",
+    "aliases": [
+      "city lights booksellers",
+      "city lights bookstore"
+    ],
+    "zone": "sf-north-beach",
+    "geocodeQuery": "261 Columbus Avenue, San Francisco, California",
+    "lat": 37.79765,
+    "lng": -122.40662
+  },
+  {
+    "id": "sf-green-apple-books",
+    "name": "Green Apple Books",
+    "aliases": [
+      "green apple books"
+    ],
+    "zone": "sf-inner-richmond",
+    "geocodeQuery": "506 Clement Street, San Francisco, California",
+    "lat": 37.78307,
+    "lng": -122.46471
+  },
+  {
+    "id": "sf-the-booksmith",
+    "name": "The Booksmith",
+    "aliases": [
+      "the booksmith"
+    ],
+    "zone": "sf-haight",
+    "geocodeQuery": "1727 Haight Street, San Francisco, California",
+    "lat": 37.76924,
+    "lng": -122.45124
+  },
+  {
+    "id": "sf-verdi-club",
+    "name": "Verdi Club",
+    "aliases": [
+      "verdi club"
+    ],
+    "zone": "sf-mission",
+    "geocodeQuery": "2424 Mariposa Street, San Francisco, California",
+    "lat": 37.76339,
+    "lng": -122.40792
+  },
+  {
+    "id": "sf-magic-theatre",
+    "name": "Magic Theatre",
+    "aliases": [
+      "magic theatre",
+      "magic theater"
+    ],
+    "zone": "sf-marina",
+    "geocodeQuery": "2 Marina Boulevard, San Francisco, California",
+    "lat": 37.80689,
+    "lng": -122.43221
+  },
+  {
+    "id": "sf-sf-playhouse",
+    "name": "San Francisco Playhouse",
+    "aliases": [
+      "san francisco playhouse",
+      "sf playhouse"
+    ],
+    "zone": "sf-union-square",
+    "geocodeQuery": "450 Post Street, San Francisco, California",
+    "lat": 37.7885,
+    "lng": -122.4094
+  },
+  {
+    "id": "sf-the-lost-church",
+    "name": "The Lost Church",
+    "aliases": [
+      "the lost church"
+    ],
+    "zone": "sf-north-beach",
+    "geocodeQuery": "988 Columbus Avenue, San Francisco, California",
+    "lat": 37.80342,
+    "lng": -122.41437
+  },
+  {
+    "id": "sf-cafe-du-nord",
+    "name": "Cafe du Nord",
+    "aliases": [
+      "cafe du nord",
+      "café du nord"
+    ],
+    "zone": "sf-castro",
+    "geocodeQuery": "2174 Market Street, San Francisco, California",
+    "lat": 37.76664,
+    "lng": -122.43037
+  }
+]

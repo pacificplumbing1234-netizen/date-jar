@@ -1,6 +1,8 @@
 /**
  * npm run geocode              every area
  * npm run geocode -- chico     one area
+ * npm run geocode -- chico --zones-only   its zones and venues only (spots and rules untouched)
+ * npm run geocode -- chico --spots-only   everything but the calendar files
  *
  * One-time coordinate lookups against OpenStreetMap's Nominatim (PLAN.md section 6):
  * at most one request a second, a custom User-Agent, and every answer cached in
@@ -44,7 +46,14 @@ async function lookup(query: string, area: Area): Promise<Hit> {
     viewbox: `${area.box.west},${area.box.north},${area.box.east},${area.box.south}`,
     bounded: "1",
   })}`;
-  const res = await fetch(url, { headers: { "User-Agent": USER_AGENT, "Accept-Language": "en" } });
+  // A busy server answers 503 (or 429): back off a minute and ask again, three times at most.
+  let res = await fetch(url, { headers: { "User-Agent": USER_AGENT, "Accept-Language": "en" } });
+  for (let tries = 0; (res.status === 503 || res.status === 429) && tries < 3; tries++) {
+    console.warn(`Nominatim answered ${res.status}; waiting a minute`);
+    await new Promise((r) => setTimeout(r, 60_000));
+    lastCall = Date.now();
+    res = await fetch(url, { headers: { "User-Agent": USER_AGENT, "Accept-Language": "en" } });
+  }
   if (!res.ok) throw new Error(`Nominatim HTTP ${res.status} for "${key}"`);
   const rows = (await res.json()) as { lat: string; lon: string; display_name: string }[];
   const hit: Hit = rows[0]
@@ -105,8 +114,11 @@ async function geocodeArea(area: Area): Promise<string[]> {
   const cityPoint = (city?: string) => zones.find((p) => p.name.toLowerCase() === city?.toLowerCase());
   const nearestZone = (p: { lat: number; lng: number }) => [...zones].sort((a, b) => km(a, p) - km(b, p))[0]?.id;
 
-  // 2. spots and rules
-  const files = [...spotFiles(area.id), areaFile(area.id, AREA_FILES.recurring), areaFile(area.id, AREA_FILES.annual)].filter((f) => fs.existsSync(f));
+  // 2. spots and rules (left alone with --zones-only, while researchers are still writing them)
+  const zonesOnly = process.argv.includes("--zones-only");
+  // --spots-only leaves the calendar files alone (while the calendar researcher is writing them).
+  const rules = process.argv.includes("--spots-only") ? [] : [areaFile(area.id, AREA_FILES.recurring), areaFile(area.id, AREA_FILES.annual)];
+  const files = zonesOnly ? [] : [...spotFiles(area.id), ...rules].filter((f) => fs.existsSync(f));
   // When OpenStreetMap does not know a house number it answers with the middle of the street, so
   // places far apart on one long road land on one point (in Petaluma, four Carneros wineries on
   // Arnold Drive were put in Glen Ellen). Points shared by addresses whose numbers differ widely are listed.

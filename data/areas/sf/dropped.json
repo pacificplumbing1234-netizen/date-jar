@@ -1,0 +1,2480 @@
+[
+  {
+    "name": "Heart of the City Farmers Market",
+    "city": "San Francisco",
+    "reason": "no-official-site",
+    "note": "hocfarmersmarket.org now redirects to a parked-domain page; no other official page found.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Ferry Plaza Farmers Market (Tuesday and Thursday)",
+    "city": "San Francisco",
+    "reason": "not-for-a-date",
+    "note": "Small weekday lunch markets (10 to 20 vendors); the Saturday market is in.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Fillmore Farmers' Market",
+    "city": "San Francisco",
+    "reason": "not-for-a-date",
+    "note": "Small Saturday market in the Fillmore Center lot; Saturday already has the Ferry Plaza, Alemany and Hayes Valley.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Stonestown Farmers Market",
+    "city": "San Francisco",
+    "reason": "not-for-a-date",
+    "note": "In a shopping mall lot.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Mill Valley Farmers Market",
+    "city": "Mill Valley",
+    "reason": "no-official-site",
+    "note": "Only a Facebook page; the county's market list refused the fetch.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Strawberry Village Farmers Market",
+    "city": "Mill Valley",
+    "reason": "not-for-a-date",
+    "note": "Tuesday midday market in a shopping center lot.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "SF Travel annual events page (sftravel.com)",
+    "city": "San Francisco",
+    "reason": "refused",
+    "note": "robots.txt answered 403.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Marin County certified farmers market list (marincounty.gov)",
+    "city": "Mill Valley",
+    "reason": "refused",
+    "note": "robots.txt answered 403.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "City of Pacifica events (cityofpacifica.org)",
+    "city": "Pacifica",
+    "reason": "refused",
+    "note": "robots.txt answered 403.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Pacifica Fog Fest",
+    "city": "Pacifica",
+    "reason": "no-official-site",
+    "note": "pacificafogfest.com is a parked 'coming soon' page.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "San Francisco St. Patrick's Day Parade",
+    "city": "San Francisco",
+    "reason": "no-official-site",
+    "note": "sfstpatricksdayparade.com shows a parked page of sponsored links.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "North Beach Festival",
+    "city": "San Francisco",
+    "reason": "no-official-site",
+    "note": "sfnorthbeachfestival.com redirects to a parked lander page.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Sausalito Art Festival",
+    "city": "Sausalito",
+    "reason": "closed",
+    "note": "Its site says the festival has not run since 2021 because Marinship Park is still closed.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Contemporary Jewish Museum",
+    "city": "San Francisco",
+    "reason": "closed",
+    "note": "Its site says the museum is temporarily closed.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Cartoon Art Museum",
+    "city": "San Francisco",
+    "reason": "closed",
+    "note": "Its site says the 781 Beach Street location closed on August 2, 2026.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "de Young and Legion of Honor free days (famsf.org)",
+    "city": "San Francisco",
+    "reason": "refused",
+    "note": "A bot check (403) answered; the carried Legion of Honor entry was left as it was.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Litquake",
+    "city": "San Francisco",
+    "reason": "refused",
+    "note": "robots.txt answered 403.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "San Francisco Symphony (Sing-It-Yourself Messiah and holiday concerts)",
+    "city": "San Francisco",
+    "reason": "refused",
+    "note": "robots.txt disallows all agents.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Sausalito Floating Homes Tour",
+    "city": "Sausalito",
+    "reason": "refused",
+    "note": "A bot check (403) answered.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "SFMOMA free days",
+    "city": "San Francisco",
+    "reason": "unverifiable",
+    "note": "No regular free day; the next Free Community Day is listed as TBD.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Embarcadero Center ice rink and holiday market",
+    "city": "San Francisco",
+    "reason": "unverifiable",
+    "note": "The site only says 'stay tuned for updates coming in 2026'; no rink is mentioned.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Off the Grid Treasure Island",
+    "city": "San Francisco",
+    "reason": "unverifiable",
+    "note": "Wrapped for the season; spring 2027 day and hours not posted.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Off the Grid weekday lunch markets (Salesforce Tower, Levi's Plaza)",
+    "city": "San Francisco",
+    "reason": "not-for-a-date",
+    "note": "Office lunch markets, 11 AM to 2 PM on weekdays.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Japanese Tea Garden free hour",
+    "city": "San Francisco",
+    "reason": "not-for-a-date",
+    "note": "Free only 9 to 10 AM on Monday, Wednesday and Friday.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Noise Pop Festival",
+    "city": "San Francisco",
+    "reason": "not-for-a-date",
+    "note": "Feb 18 to 28, 2027 across 25 plus venues; its single shows reach the app through venue feeds, not as one rule.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "SF Beer Week",
+    "city": "San Francisco",
+    "reason": "not-for-a-date",
+    "note": "Feb 19 to 28, 2027 spread across the Bay Area; the opening gala (Feb 19) is in Oakland, so it belongs to the East Bay.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "San Francisco International Film Festival (SFFILM)",
+    "city": "San Francisco",
+    "reason": "unverifiable",
+    "note": "The 70th festival is announced but no dates are on the page.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Mill Valley Film Festival",
+    "city": "Mill Valley",
+    "reason": "unverifiable",
+    "note": "The 2026 festival is over and 2027 dates are not posted.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Haight-Ashbury Street Fair",
+    "city": "San Francisco",
+    "reason": "unverifiable",
+    "note": "The site thanks 2026 sponsors but gives no date or month for 2027.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "SF Wednesday Contra Dance (BACDS)",
+    "city": "San Francisco",
+    "reason": "unverifiable",
+    "note": "The page says 2nd and 4th Wednesdays at the Polish Club, but no upcoming dates are listed and its calendar feed is empty.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Yerba Buena Gardens Festival",
+    "city": "San Francisco",
+    "reason": "unverifiable",
+    "note": "2026 season over; it runs on varying weekends with no fixed weekday, and 2027 dates are not posted.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "St. Francis Yacht Club Lighted Boat Parade",
+    "city": "San Francisco",
+    "reason": "unverifiable",
+    "note": "The 2026 parade was Dec 11; the only page found is the Fisherman's Wharf district listing, which shows two different dates.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Point Bonita Lighthouse open days (nps.gov)",
+    "city": "Sausalito",
+    "reason": "unverifiable",
+    "note": "nps.gov answered 404 and then a 504 timeout; not retried.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "SF Amateur Astronomers City Star Parties",
+    "city": "San Francisco",
+    "reason": "unverifiable",
+    "note": "Dates live only in an embedded Google Calendar, which robots.txt does not let us read.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Mount Tam Astronomy Programs",
+    "city": "Mill Valley",
+    "reason": "unverifiable",
+    "note": "Friends of Mt Tam's events feed is empty and no 2027 dates are posted (season April to October).",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Grace Cathedral Yoga on the Labyrinth",
+    "city": "San Francisco",
+    "reason": "not-for-a-date",
+    "note": "Tuesday 6:15 PM yoga class; no rule kind fits and no price is posted.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Presidio events",
+    "city": "San Francisco",
+    "reason": "unverifiable",
+    "note": "The Presidio's calendar lists only two December items; no recurring public program found.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Throckmorton Theatre",
+    "city": "Mill Valley",
+    "reason": "duplicate",
+    "note": "A theater venue; its shows belong to the venue list and feeds.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "SF Sketchfest",
+    "city": "San Francisco",
+    "reason": "unverifiable",
+    "note": "sfsketchfest.com answered 502 twice; not retried again.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Fisherman's Wharf Chowder Fest and Italian Heritage Parade",
+    "city": "San Francisco",
+    "reason": "unverifiable",
+    "note": "Both ran in October 2026; 2027 dates are not posted.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Glen Park Tuesday Movie Night",
+    "city": "San Francisco",
+    "reason": "unverifiable",
+    "note": "Rec and Park lists a single night (Dec 15); nothing says it repeats. The Rec and Park feed carries it.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "de Young Museum",
+    "city": "San Francisco",
+    "reason": "refused",
+    "note": "famsf.org answered 403 to the visit page and the front page.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Legion of Honor",
+    "city": "San Francisco",
+    "reason": "refused",
+    "note": "famsf.org answered 403 to the visit page and the front page.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Grace Cathedral",
+    "city": "San Francisco",
+    "reason": "refused",
+    "note": "gracecathedral.org answered 403 to the visit page and the front page.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "San Francisco Bay Ferry",
+    "city": "San Francisco",
+    "reason": "refused",
+    "note": "sfbayferry.com answered 403 to the front page and the fares page.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Yerba Buena Ice Skating and Bowling Center",
+    "city": "San Francisco",
+    "reason": "no-official-site",
+    "note": "skatebowl.com, the site other listings name, has no DNS record today, and no other own site turned up. Worth a person checking.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Palace Games",
+    "city": "San Francisco",
+    "reason": "not-for-a-date",
+    "note": "Its own page says every room needs at least four players (six for one).",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Reason escape rooms",
+    "city": "San Francisco",
+    "reason": "not-for-a-date",
+    "note": "Its smallest room needs five players.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Urban Putt (now Holey Moley)",
+    "city": "San Francisco",
+    "reason": "chain",
+    "note": "The Mission course is now a Holey Moley, a chain with many cities.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "The Beat Museum (540 Broadway)",
+    "city": "San Francisco",
+    "reason": "closed",
+    "note": "Temporarily closed for seismic retrofitting; its Counterculture Museum on Haight St is written instead.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Tenderloin Museum",
+    "city": "San Francisco",
+    "reason": "closed",
+    "note": "Closed since a June 27 water-damage incident; plans to reopen early next year.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "EscapeSF",
+    "city": "San Francisco",
+    "reason": "no-official-site",
+    "note": "escapesf.com redirects to an empty /lander page, the pattern of a parked domain.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Bay Model Visitor Center",
+    "city": "Sausalito",
+    "reason": "refused",
+    "note": "spn.usace.army.mil answered 403 to the Bay Model page and the front page.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Chinese Historical Society of America Museum",
+    "city": "San Francisco",
+    "reason": "not-for-a-date",
+    "note": "Open only Wednesdays and Saturdays, no regular admission posted, and closed Dec 24 to Jan 1; weaker than the others.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Blue & Gold Fleet",
+    "city": "San Francisco",
+    "reason": "duplicate",
+    "note": "Its front page gave no fares or times; the Golden Gate Ferry to Sausalito covers the same ride.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Fifth Arrow",
+    "city": "San Francisco",
+    "reason": "not-for-a-date",
+    "note": "Its own page says it is open only for private events.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Free Gold Watch",
+    "city": "San Francisco",
+    "reason": "no-address",
+    "note": "Its own page gives no street address and only rough hours (10 to 7ish).",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Lore Speakeasy and Escape Room",
+    "city": "San Francisco",
+    "reason": "no-official-site",
+    "note": "Opened June 2025 at 3065 16th St per Mission Local; only Instagram and OpenTable found, no own site. Worth a second look.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Shekoh Culinary Institute",
+    "city": "San Francisco",
+    "reason": "not-for-a-date",
+    "note": "Its site now shows online courses only, no in-person class schedule.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "BiteUnite",
+    "city": "San Francisco",
+    "reason": "no-address",
+    "note": "A class booking service; its page gives no address.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "San Francisco Cooking School",
+    "city": "San Francisco",
+    "reason": "closed",
+    "note": "sfcooking.com answers 404; reported closed in 2022.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "The Cheese School of San Francisco",
+    "city": "San Francisco",
+    "reason": "no-official-site",
+    "note": "cheeseschoolsf.com does not answer today.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Stagecoach Greens",
+    "city": "San Francisco",
+    "reason": "unverifiable",
+    "note": "Its page shows a rain delay, hours 'generally 11 to 7 but may vary', and no address.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Gamescape",
+    "city": "San Francisco",
+    "reason": "not-for-a-date",
+    "note": "A game shop; its board game nights are set days, for the calendar.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Vampire Tour of San Francisco",
+    "city": "San Francisco",
+    "reason": "no-official-site",
+    "note": "sfvampiretour.com now redirects to a casino site.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Haas-Lilienthal House",
+    "city": "San Francisco",
+    "reason": "closed",
+    "note": "Docent tours paused until the end of 2026; otherwise Wednesday and Saturday afternoons only (calendar).",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Hyde Street Pier (San Francisco Maritime National Historical Park)",
+    "city": "San Francisco",
+    "reason": "closed",
+    "note": "The park's page says Hyde Street Pier is closed for now; the ships are berthed at Mare Island in Vallejo, open some weekend afternoons.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Metronome Ballroom",
+    "city": "San Francisco",
+    "reason": "unverifiable",
+    "note": "metronomeballroom.com did not answer (two tries).",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Dance Mission Theater",
+    "city": "San Francisco",
+    "reason": "unverifiable",
+    "note": "dancemission.com did not answer.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "LINES Dance Center",
+    "city": "San Francisco",
+    "reason": "not-for-a-date",
+    "note": "The only classes it prices are open Advanced/Professional ballet; other classes are set by each teacher.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "The Setup",
+    "city": "San Francisco",
+    "reason": "chain",
+    "note": "Runs underground stand-up shows in San Francisco, Los Angeles and New York.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "No Name Bar",
+    "city": "Sausalito",
+    "reason": "no-official-site",
+    "note": "Known for free live music; it has no website of its own.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Madrone Art Bar",
+    "city": "San Francisco",
+    "reason": "unverifiable",
+    "note": "Its site shows art shows and DJ nights, not a live music calendar.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Make-Out Room",
+    "city": "San Francisco",
+    "reason": "unverifiable",
+    "note": "Its calendar is mostly DJ nights; live music could not be confirmed as regular.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Gold Dust Lounge",
+    "city": "San Francisco",
+    "reason": "unverifiable",
+    "note": "Its own site lists karaoke on Tuesdays and Wednesdays only, no live music calendar.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Black Cat",
+    "city": "San Francisco",
+    "reason": "refused",
+    "note": "blackcatsf.com closed the connection on a scripted request (two tries).",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Mr. Tipple's Recording Studio",
+    "city": "San Francisco",
+    "reason": "refused",
+    "note": "mrtipplessf.com closed the connection on a scripted request (two tries).",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "The Deluxe (formerly Club Deluxe)",
+    "city": "San Francisco",
+    "reason": "refused",
+    "note": "Reopened on Haight Street in June 2026 (SFGATE); its site thedeluxesf.com closed the connection on a scripted request. The old sfclubdeluxe.com is now a gambling spam site.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "The Royal Cuckoo Organ Lounge",
+    "city": "San Francisco",
+    "reason": "no-official-site",
+    "note": "royalcuckoo.com is listed for sale on a domain marketplace.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Revolution Cafe",
+    "city": "San Francisco",
+    "reason": "no-official-site",
+    "note": "revolutioncafesf.com now serves unrelated spam content.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "The Saloon",
+    "city": "San Francisco",
+    "reason": "unverifiable",
+    "note": "sfblues.net did not answer.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Green Apple Books",
+    "city": "San Francisco",
+    "reason": "refused",
+    "note": "greenapplebooks.com answered with a Cloudflare bot check (403).",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "The Booksmith",
+    "city": "San Francisco",
+    "reason": "refused",
+    "note": "booksmith.com answered with a Cloudflare bot check (403).",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Book Passage (Ferry Building)",
+    "city": "San Francisco",
+    "reason": "refused",
+    "note": "bookpassage.com answered with a Cloudflare bot check (403).",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Dog Eared Books Valencia",
+    "city": "San Francisco",
+    "reason": "no-address",
+    "note": "Its site still shows template text instead of an address and hours.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Fabulosa Books",
+    "city": "San Francisco",
+    "reason": "no-address",
+    "note": "Its site gives hours but no street address.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Alley Cat Books",
+    "city": "San Francisco",
+    "reason": "no-official-site",
+    "note": "alleycatbooks.com is listed for sale.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Browser Books",
+    "city": "San Francisco",
+    "reason": "no-official-site",
+    "note": "browserbookstore.com is listed for sale on a domain marketplace.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Folio Books",
+    "city": "San Francisco",
+    "reason": "no-official-site",
+    "note": "foliosf.com now redirects to an unrelated gambling site.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Depot Bookstore & Cafe",
+    "city": "Mill Valley",
+    "reason": "no-official-site",
+    "note": "depotbookstore.com now carries an unrelated Indonesian blog; no other official site found.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Orpheum Theatre (BroadwaySF)",
+    "city": "San Francisco",
+    "reason": "refused",
+    "note": "broadwaysf.com redirects to atgtickets.com, which blocked the request (Cloudflare 403). Same for the Golden Gate Theatre and the Curran.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Golden Gate Theatre (BroadwaySF)",
+    "city": "San Francisco",
+    "reason": "refused",
+    "note": "BroadwaySF's site (atgtickets.com) blocked the request (Cloudflare 403).",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Curran Theater (BroadwaySF)",
+    "city": "San Francisco",
+    "reason": "refused",
+    "note": "BroadwaySF's site (atgtickets.com) blocked the request (Cloudflare 403).",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "San Francisco Symphony (Davies Symphony Hall)",
+    "city": "San Francisco",
+    "reason": "refused",
+    "note": "sfsymphony.org robots.txt disallows all paths.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "SFJAZZ Center",
+    "city": "San Francisco",
+    "reason": "refused",
+    "note": "sfjazz.org answered with a Cloudflare bot check (403).",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "The Fillmore",
+    "city": "San Francisco",
+    "reason": "refused",
+    "note": "thefillmore.com answered with a Vercel security checkpoint (429).",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Cobb's Comedy Club",
+    "city": "San Francisco",
+    "reason": "refused",
+    "note": "cobbscomedy.com answered with a Vercel security checkpoint (429).",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "The Trident",
+    "city": "Sausalito",
+    "reason": "no-official-site",
+    "note": "Its domain shows a hosting company's account-suspended page.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Bar Bocce",
+    "city": "Sausalito",
+    "reason": "refused",
+    "note": "Its site answered 403.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Avatar's",
+    "city": "Sausalito",
+    "reason": "no-official-site",
+    "note": "Its old domain does not resolve; only delivery and listing pages found.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Notte Divino",
+    "city": "Sausalito",
+    "reason": "refused",
+    "note": "Its site answered 403. Opened in 2026 in the former Osteria Divino space, worth a person checking.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Cultivar Sausalito",
+    "city": "Sausalito",
+    "reason": "duplicate",
+    "note": "A winery's restaurant and tasting room; left to the tasting-room slice.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Piccino Sul Mare",
+    "city": "Sausalito",
+    "reason": "unverifiable",
+    "note": "Announced for the Sausalito waterfront; Piccino's own site does not list it yet.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Horizons",
+    "city": "Sausalito",
+    "reason": "no-official-site",
+    "note": "horizonssausalito.com redirects to a parked landing page.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Playa",
+    "city": "Mill Valley",
+    "reason": "refused",
+    "note": "Its site answered 403. Michelin Bib Gourmand; worth a person checking by hand.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Buckeye Roadhouse",
+    "city": "Mill Valley",
+    "reason": "refused",
+    "note": "Its site answered 403. A classic roadhouse worth a person checking by hand.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Joe's Taco Lounge",
+    "city": "Mill Valley",
+    "reason": "refused",
+    "note": "Its site answered 403.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Floodwater",
+    "city": "Mill Valley",
+    "reason": "no-official-site",
+    "note": "floodwatermv.com answers 404 Not Found at its front page.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Mamahuhu",
+    "city": "Mill Valley",
+    "reason": "chain",
+    "note": "Four locations under one name, including Palo Alto.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Dipsea Cafe",
+    "city": "Mill Valley",
+    "reason": "no-official-site",
+    "note": "Its domain is listed for sale.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Mill Valley Baking Company",
+    "city": "Mill Valley",
+    "reason": "no-official-site",
+    "note": "Its domain redirects to a parked landing page.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Kitchen Sunnyside",
+    "city": "Mill Valley",
+    "reason": "no-official-site",
+    "note": "Its domain now carries unrelated foreign-language content.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Harmony Restaurant",
+    "city": "Mill Valley",
+    "reason": "unverifiable",
+    "note": "Its site gives lunch and dinner times without saying which days; the cuisine is only in a PDF.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Sol Food",
+    "city": "Mill Valley",
+    "reason": "not-for-a-date",
+    "note": "The Mill Valley branch is takeout and delivery only.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Balboa Cafe",
+    "city": "Mill Valley",
+    "reason": "unverifiable",
+    "note": "balboacafesf.com lists only the Fillmore Street room in San Francisco.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Tamalpie",
+    "city": "Mill Valley",
+    "reason": "unverifiable",
+    "note": "Its site gives no opening hours.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Guaymas",
+    "city": "Tiburon",
+    "reason": "closed",
+    "note": "Its domain is for sale and The Bungalow Kitchen now occupies 5 Main Street.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Waypoint Pizza",
+    "city": "Tiburon",
+    "reason": "unverifiable",
+    "note": "Its site shows two different weekly schedules, one with Tuesday closed.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Sand Dollar Restaurant",
+    "city": "Stinson Beach",
+    "reason": "no-official-site",
+    "note": "stinsonbeachrestaurant.com now carries unrelated betting content.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "The Siren Canteen",
+    "city": "Stinson Beach",
+    "reason": "no-official-site",
+    "note": "thesirencanteen.com redirects to a parked landing page; the NPS lists it closed for remodeling.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Gorilla BBQ",
+    "city": "Pacifica",
+    "reason": "not-for-a-date",
+    "note": "Open Friday to Sunday from noon until sold out, so no evening hours to plan around.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Petite Left Bank",
+    "city": "Tiburon",
+    "reason": "refused",
+    "note": "Its site refused the connection twice. Roland Passot's smaller Left Bank, which 7x7 lists as new; worth a person checking.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "The Caviar Co. (Tiburon)",
+    "city": "Tiburon",
+    "reason": "closed",
+    "note": "Its own Tiburon page says the shop has closed.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Malibu Farm",
+    "city": "Tiburon",
+    "reason": "chain",
+    "note": "A Southern California group with many locations.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Troya",
+    "city": "Tiburon",
+    "reason": "unverifiable",
+    "note": "Its site lists a Tiburon address but shows one set of hours without saying which room it belongs to.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Delphine",
+    "city": "Mill Valley",
+    "reason": "unverifiable",
+    "note": "Its own site says coming soon, opening this fall, at 38 Miller Avenue.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Angela's Organic Ice Cream",
+    "city": "Mill Valley",
+    "reason": "chain",
+    "note": "Six shops under one name, from Healdsburg to San Francisco.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Mill Valley Swirl",
+    "city": "Mill Valley",
+    "reason": "no-address",
+    "note": "Its site gives hours but no street address.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Ditas",
+    "city": "Sausalito",
+    "reason": "no-official-site",
+    "note": "One listed domain redirects to an unrelated company; the other is an empty blog.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Lighthouse Cafe",
+    "city": "Sausalito",
+    "reason": "no-official-site",
+    "note": "No site of its own found; only listing pages.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Sourdough & Co",
+    "city": "Pacifica",
+    "reason": "chain",
+    "note": "Many Bay Area locations under one name.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Arawan Thai",
+    "city": "Sausalito",
+    "reason": "unverifiable",
+    "note": "The domain found shows hours for a restaurant of the same name in Clackamas and was last updated in 2018.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Azalina's",
+    "city": "San Francisco",
+    "reason": "closed",
+    "note": "Its last dinner at 499 Ellis was September 26; it says it is moving, new address not yet given.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Sungho",
+    "city": "San Francisco",
+    "reason": "no-official-site",
+    "note": "No site of its own found; only booking and guide listings.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Mensho Tokyo",
+    "city": "San Francisco",
+    "reason": "chain",
+    "note": "A Tokyo ramen group with shops beyond the Bay Area.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Neighbor Bakehouse",
+    "city": "San Francisco",
+    "reason": "no-official-site",
+    "note": "No site of its own found; its old domain no longer resolves.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Marcella's Lasagneria & Cucina",
+    "city": "San Francisco",
+    "reason": "no-official-site",
+    "note": "Its domain shows only a placeholder blog post, no address or hours.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Papito",
+    "city": "San Francisco",
+    "reason": "unverifiable",
+    "note": "Its site gives no hours and an address (1457 18th St) that differs from the guides.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Agrodolce Provisions",
+    "city": "San Francisco",
+    "reason": "not-for-a-date",
+    "note": "Its domain is for sale; it now trades as a weekday lunch counter (Sweet and Sowers) on Toast.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Breadbelly (Dogpatch)",
+    "city": "San Francisco",
+    "reason": "duplicate",
+    "note": "Its first room is on Clement Street in the Richmond; the Dogpatch cafe is a second room in the same city.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Arsicault Bakery (Civic Center and Mission Bay)",
+    "city": "San Francisco",
+    "reason": "duplicate",
+    "note": "Its main room is on Arguello in the Inner Richmond; these are second rooms in the same city.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Rooh",
+    "city": "San Francisco",
+    "reason": "refused",
+    "note": "roohsf.com answered 403 and rooh.com is a parked domain.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Hamburguesa Bar",
+    "city": "San Francisco",
+    "reason": "unverifiable",
+    "note": "Its Wix site shows no text, even in a browser; worth a person checking by hand.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Radio Africa & Kitchen",
+    "city": "San Francisco",
+    "reason": "no-official-site",
+    "note": "Its domain no longer resolves.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Hai Ky Mi Gia",
+    "city": "San Francisco",
+    "reason": "no-official-site",
+    "note": "Its domain is parked and for sale.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Yvonne's Southern Sweets",
+    "city": "San Francisco",
+    "reason": "no-official-site",
+    "note": "No site of its own found; Mission Local reports it reopened Wednesdays and Thursdays only.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Tú Lan",
+    "city": "San Francisco",
+    "reason": "refused",
+    "note": "Its site's robots.txt answered 403.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Tato",
+    "city": "San Francisco",
+    "reason": "refused",
+    "note": "Its robots.txt shuts out Claude crawlers.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Dumpling Time",
+    "city": "San Francisco",
+    "reason": "refused",
+    "note": "Its site answered 403.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Tropisueño",
+    "city": "San Francisco",
+    "reason": "refused",
+    "note": "Its site answered 403.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Smoke Soul Kitchen",
+    "city": "San Francisco",
+    "reason": "unverifiable",
+    "note": "Its site says it is being updated and gives no hours.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Mr. & Mrs. Miscellaneous",
+    "city": "San Francisco",
+    "reason": "no-official-site",
+    "note": "Its domain is parked; likely closed.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Chantal Guillon",
+    "city": "San Francisco",
+    "reason": "refused",
+    "note": "Its robots.txt shuts out Claude crawlers.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Delancey Street Restaurant",
+    "city": "San Francisco",
+    "reason": "unverifiable",
+    "note": "The foundation page gives hours, but nothing current shows it open; listings disagree.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "SF Hometown Creamery (Hayes Valley)",
+    "city": "San Francisco",
+    "reason": "duplicate",
+    "note": "Its original shop is in the Inner Sunset; the Patricia's Green scoop shop is a second room in the same city.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Smuggler's Cove",
+    "city": "San Francisco",
+    "reason": "refused",
+    "note": "Its robots.txt shuts out Claude crawlers.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Miette (Hayes Valley)",
+    "city": "San Francisco",
+    "reason": "closed",
+    "note": "Its locations page no longer lists a Hayes Valley shop.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Smitten Ice Cream (Hayes Valley)",
+    "city": "San Francisco",
+    "reason": "closed",
+    "note": "Its only San Francisco shop listed is on Valencia Street in the Mission.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Robin",
+    "city": "San Francisco",
+    "reason": "refused",
+    "note": "Its robots.txt shuts out all crawlers.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Lers Ros Thai",
+    "city": "San Francisco",
+    "reason": "refused",
+    "note": "Its robots.txt shuts out Claude crawlers.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Dumpling Home",
+    "city": "San Francisco",
+    "reason": "refused",
+    "note": "Its site forwards to a Toast ordering page that answered 403.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Chez Maman West and East",
+    "city": "San Francisco",
+    "reason": "refused",
+    "note": "Its robots.txt (chezmaman.com) shuts out all crawlers.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Swan Oyster Depot",
+    "city": "San Francisco",
+    "reason": "no-official-site",
+    "note": "No site of its own found; hours seen only on third-party listings.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "The Empress by Boon",
+    "city": "San Francisco",
+    "reason": "unverifiable",
+    "note": "Its own site answered 500.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "China Live",
+    "city": "San Francisco",
+    "reason": "refused",
+    "note": "Its site answered 403.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Bodega",
+    "city": "San Francisco",
+    "reason": "unverifiable",
+    "note": "Its site shows only an address and logos, no hours or menu.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Le Marais Bakery (Marina)",
+    "city": "San Francisco",
+    "reason": "closed",
+    "note": "Its own site no longer lists a Marina shop.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "The Hornet",
+    "city": "San Francisco",
+    "reason": "unverifiable",
+    "note": "London Market's own site does not mention the sandwich counter or its hours.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Kiss Seafood",
+    "city": "San Francisco",
+    "reason": "no-official-site",
+    "note": "Its domain is parked for sale.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Akiko's",
+    "city": "San Francisco",
+    "reason": "unverifiable",
+    "note": "Its site gives no address, hours or menu text on its home page.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Hang Ah Tea Room",
+    "city": "San Francisco",
+    "reason": "unverifiable",
+    "note": "Its site gives one day's hours only, no weekly schedule.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Uji Time",
+    "city": "San Francisco",
+    "reason": "unverifiable",
+    "note": "Uji Time's own site lists no San Francisco address or hours on its home page.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Swensen's Ice Cream",
+    "city": "San Francisco",
+    "reason": "chain",
+    "note": "Its site is the brand's franchise site, over 350 stores worldwide, with nothing on the Hyde Street shop.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Leopold's",
+    "city": "San Francisco",
+    "reason": "no-official-site",
+    "note": "Its domain now forwards to another restaurant's site.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Saru Handroll Bar",
+    "city": "San Francisco",
+    "reason": "no-official-site",
+    "note": "No site of its own found, only an ordering page.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Keiko a Nob Hill",
+    "city": "San Francisco",
+    "reason": "no-official-site",
+    "note": "Its domain now forwards to an unrelated company.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Tommaso's",
+    "city": "San Francisco",
+    "reason": "refused",
+    "note": "Its own site answered 403. Old-school North Beach pizzeria: worth a person checking by hand.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Good Mong Kok Bakery",
+    "city": "San Francisco",
+    "reason": "no-official-site",
+    "note": "goodmongkok.com is an ad-supported listing page, not the bakery's own.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Napizza",
+    "city": "San Francisco",
+    "reason": "no-official-site",
+    "note": "Its domain shows a bare server file listing.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Norcina",
+    "city": "San Francisco",
+    "reason": "no-official-site",
+    "note": "No site of its own found.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Sasa",
+    "city": "San Francisco",
+    "reason": "unverifiable",
+    "note": "Its site shows a title and nothing else.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Loveski Deli (Jackson Square)",
+    "city": "San Francisco",
+    "reason": "not-for-a-date",
+    "note": "A daytime bagel and sandwich deli, the third of its name.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Monami",
+    "city": "San Francisco",
+    "reason": "unverifiable",
+    "note": "Not open yet: The Infatuation says it opens this winter in the old Noosh space.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "A16",
+    "city": "San Francisco",
+    "reason": "chain",
+    "note": "Four rooms under the name, including Oakland and Napa.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Atelier Crenn",
+    "city": "San Francisco",
+    "reason": "no-address",
+    "note": "Its own site gives no street address or hours.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Gamine",
+    "city": "San Francisco",
+    "reason": "unverifiable",
+    "note": "Its own site fails with an expired certificate.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Kaiyo (Cow Hollow)",
+    "city": "San Francisco",
+    "reason": "unverifiable",
+    "note": "Its site now lists only a restaurant and rooftop elsewhere, not the Union Street room.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Flores",
+    "city": "San Francisco",
+    "reason": "chain",
+    "note": "Four rooms: San Francisco, San Mateo, Emeryville and Corte Madera.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Sweet Maple",
+    "city": "San Francisco",
+    "reason": "refused",
+    "note": "Its own site answered 403.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Jane on Fillmore",
+    "city": "San Francisco",
+    "reason": "not-for-a-date",
+    "note": "Its own site calls it a coffee shop and bakery; seven Jane cafes.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Copra",
+    "city": "San Francisco",
+    "reason": "refused",
+    "note": "Its own site answered 403. Michelin-listed South Indian on Fillmore: worth a person checking by hand.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Noosh",
+    "city": "San Francisco",
+    "reason": "closed",
+    "note": "Its domain no longer answers; The Infatuation reports the space becoming Monami, a Korean steakhouse, this winter.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Caffe Sociale",
+    "city": "San Francisco",
+    "reason": "unverifiable",
+    "note": "Its own site refused the connection.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Lorella",
+    "city": "San Francisco",
+    "reason": "unverifiable",
+    "note": "Its own site still says coming soon, with no opening date.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Mario's Bohemian Cigar Store Cafe",
+    "city": "San Francisco",
+    "reason": "no-official-site",
+    "note": "No site of its own found, only an ordering page.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Stella Pastry & Cafe",
+    "city": "San Francisco",
+    "reason": "no-official-site",
+    "note": "Its old domain now shows unrelated gambling pages.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Liguria Bakery",
+    "city": "San Francisco",
+    "reason": "no-official-site",
+    "note": "No site of its own found; hours seen only on third-party listings.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Molinari Delicatessen",
+    "city": "San Francisco",
+    "reason": "no-official-site",
+    "note": "No site of its own found; hours seen only on third-party listings.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Cafe Jacqueline",
+    "city": "San Francisco",
+    "reason": "no-official-site",
+    "note": "No site of its own found, and some guide pages call it temporarily closed.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Osmanthus Dim Sum Lounge",
+    "city": "San Francisco",
+    "reason": "no-official-site",
+    "note": "No site of its own found.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Firenze By Night",
+    "city": "San Francisco",
+    "reason": "no-official-site",
+    "note": "Its domain is parked on a search-ads page.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "The Italian Homemade Company",
+    "city": "San Francisco",
+    "reason": "chain",
+    "note": "Six locations, including Long Beach and Chicago.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Cassava",
+    "city": "San Francisco",
+    "reason": "not-for-a-date",
+    "note": "Now a weekday lunch and coffee cafe in a Jackson Square courtyard, closing at 3 pm.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Hog Island Oyster Co.",
+    "city": "San Francisco",
+    "reason": "chain",
+    "note": "Oyster bars in San Francisco, Napa, Larkspur and Marshall plus a Petaluma window.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Mama's on Washington Square",
+    "city": "San Francisco",
+    "reason": "unverifiable",
+    "note": "Its own site answered 503 twice.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Tosca Cafe",
+    "city": "San Francisco",
+    "reason": "unverifiable",
+    "note": "Its own site fails with a certificate error (it answers with its web host's name). Worth a person checking by hand.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Kokkari Estiatorio",
+    "city": "San Francisco",
+    "reason": "refused",
+    "note": "Its own site answered 403 twice. Michelin-listed Greek in the Financial District: worth a person checking by hand.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Fiorella (Polk Street)",
+    "city": "San Francisco",
+    "reason": "duplicate",
+    "note": "A second room of Fiorella; its Inner Sunset room is in.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Yuzuki Japanese Eatery",
+    "city": "San Francisco",
+    "reason": "no-official-site",
+    "note": "Its domain now serves casino spam; likely closed.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Regalito Rosticeria",
+    "city": "San Francisco",
+    "reason": "closed",
+    "note": "Its domain now serves a gambling site; Mission Local reported a new restaurant in its space in 2025.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Gola",
+    "city": "San Francisco",
+    "reason": "closed",
+    "note": "Its own site says the 819 Valencia Street room has closed and a new location will open later.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Tartine Bakery",
+    "city": "San Francisco",
+    "reason": "chain",
+    "note": "Its own site lists 19 locations across the Bay Area, Los Angeles and Korea.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Tartine Manufactory",
+    "city": "San Francisco",
+    "reason": "chain",
+    "note": "Part of Tartine, which has 19 locations in three regions.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Humphry Slocombe",
+    "city": "San Francisco",
+    "reason": "chain",
+    "note": "Its own site lists scoop shops in Oakland, Berkeley, Emeryville, Redwood City, Campbell and more.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Mission Chinese Food",
+    "city": "San Francisco",
+    "reason": "unverifiable",
+    "note": "Its own site lists only the New York location.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "La Vaca Birria",
+    "city": "San Francisco",
+    "reason": "refused",
+    "note": "robots.txt disallows all agents.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "The Blind Butcher",
+    "city": "San Francisco",
+    "reason": "no-official-site",
+    "note": "Its domain is listed for sale.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Anchor Oyster Bar",
+    "city": "San Francisco",
+    "reason": "no-address",
+    "note": "Its site shows no street address or hours as text, only an image map and a menu PDF.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Tacos Oscar (Lower Haight)",
+    "city": "San Francisco",
+    "reason": "no-address",
+    "note": "Its site gives an address and hours only for Oakland, none for San Francisco.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Shuggie's Trash Pie",
+    "city": "San Francisco",
+    "reason": "closed",
+    "note": "Resy's 2026 roundup reports it closed.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Pancho Villa Taqueria",
+    "city": "San Francisco",
+    "reason": "no-official-site",
+    "note": "Its old domain now hosts an unrelated home improvement blog.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Kitchen Story",
+    "city": "San Francisco",
+    "reason": "no-official-site",
+    "note": "Its site did not resolve (Cloudflare DNS error) on the day checked.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "La Taqueria",
+    "city": "San Francisco",
+    "reason": "refused",
+    "note": "robots.txt on lataqueriasf.com disallows AI agents.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Fable",
+    "city": "San Francisco",
+    "reason": "refused",
+    "note": "Its site answered 403.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Kantine",
+    "city": "San Francisco",
+    "reason": "refused",
+    "note": "robots.txt disallows AI agents.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Kahnfections",
+    "city": "San Francisco",
+    "reason": "refused",
+    "note": "Its site answered 403.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Destination Baking Company",
+    "city": "San Francisco",
+    "reason": "closed",
+    "note": "Its own site thanks Glen Park for 25 years; the Glen Park Association reported it closed in December 2025.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Stonemill Matcha",
+    "city": "San Francisco",
+    "reason": "not-for-a-date",
+    "note": "A matcha café, closer to a coffee shop.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Baklava Story",
+    "city": "San Francisco",
+    "reason": "unverifiable",
+    "note": "Its site gives an address but no opening hours.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Donaji",
+    "city": "San Francisco",
+    "reason": "closed",
+    "note": "Its own site says it is closed for the rest of 2026 to renovate its kitchen.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Side A",
+    "city": "San Francisco",
+    "reason": "no-address",
+    "note": "Its site gives hours but no street address.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Gentilly",
+    "city": "San Francisco",
+    "reason": "refused",
+    "note": "robots.txt disallows all agents.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Al Carajo",
+    "city": "San Francisco",
+    "reason": "unverifiable",
+    "note": "Its site gives an address but no hours; the posted menu image is from 2022.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Papalote Mexican Grill",
+    "city": "San Francisco",
+    "reason": "refused",
+    "note": "Its site answered 403.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Taqueria La Cumbre",
+    "city": "San Francisco",
+    "reason": "no-official-site",
+    "note": "Its site has an expired security certificate and would not load.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Cubita (El Techo)",
+    "city": "San Francisco",
+    "reason": "duplicate",
+    "note": "El Techo, the rooftop above Lolinda, is now Cubita; listed under that name.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Cinderella Bakery (24th Street)",
+    "city": "San Francisco",
+    "reason": "duplicate",
+    "note": "A second room; the Balboa Street bakery is in.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Pasta Supply Co",
+    "city": "San Francisco",
+    "reason": "refused",
+    "note": "Its site answers scripts with 403. It runs on Clement St and opened a Cole Valley room at 919 Cole St in December 2026.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Lily",
+    "city": "San Francisco",
+    "reason": "refused",
+    "note": "lilyonclement.com answers scripts with 403.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Um.ma",
+    "city": "San Francisco",
+    "reason": "refused",
+    "note": "ummasf.com answers scripts with 403.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Kingdom of Dumpling",
+    "city": "San Francisco",
+    "reason": "refused",
+    "note": "kingdomofdumpling.com answered 429 to a single request.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Nippon Curry",
+    "city": "San Francisco",
+    "reason": "refused",
+    "note": "nipponcurry.com answers 403; not confirmed to be the Irving St shop's own site.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "InoVino",
+    "city": "San Francisco",
+    "reason": "refused",
+    "note": "inovinosf.com resets every connection from a script.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Toyose",
+    "city": "San Francisco",
+    "reason": "no-official-site",
+    "note": "No site of its own found; toyose.com answers 403 and may not be theirs.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Aziza",
+    "city": "San Francisco",
+    "reason": "unverifiable",
+    "note": "Its site returned a server error (500) on the day of checking.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Hong Kong Lounge",
+    "city": "San Francisco",
+    "reason": "unverifiable",
+    "note": "hongkonglounge.net timed out (522) on the day of checking.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Maillards",
+    "city": "San Francisco",
+    "reason": "no-official-site",
+    "note": "maillards.com shows only placeholder text, with no hours or address.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Alembic",
+    "city": "San Francisco",
+    "reason": "no-official-site",
+    "note": "alembicbar.com is for sale at a domain auction; the bar may have closed.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Gold Mirror",
+    "city": "San Francisco",
+    "reason": "no-official-site",
+    "note": "goldmirrorsf.com now shows an unrelated gambling site.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Damnfine",
+    "city": "San Francisco",
+    "reason": "no-official-site",
+    "note": "damnfinepizza.com redirects to an unrelated site.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "San Tung",
+    "city": "San Francisco",
+    "reason": "no-official-site",
+    "note": "santungrestaurant.com now shows an unrelated real estate blog.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Louis' Restaurant",
+    "city": "San Francisco",
+    "reason": "no-official-site",
+    "note": "louisrestaurant.com is parked and for sale.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Manna",
+    "city": "San Francisco",
+    "reason": "no-official-site",
+    "note": "The only site found is a generated listing page with review stars, not the restaurant's own.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Sichuan Home",
+    "city": "San Francisco",
+    "reason": "no-official-site",
+    "note": "The only site found is a generated listing page with review stars, not the restaurant's own.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Cache",
+    "city": "San Francisco",
+    "reason": "no-official-site",
+    "note": "No site of its own found for the 9th Ave French bistro.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Zentarou",
+    "city": "San Francisco",
+    "reason": "no-official-site",
+    "note": "No site of its own found.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Moku Yakitori-Ya",
+    "city": "San Francisco",
+    "reason": "no-official-site",
+    "note": "No site of its own found.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "New Eritrea Restaurant",
+    "city": "San Francisco",
+    "reason": "no-official-site",
+    "note": "Only a site-builder page of uncertain ownership was found.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "The Cat's Whiskers",
+    "city": "San Francisco",
+    "reason": "no-official-site",
+    "note": "New in November 2026 on Balboa St; only an Instagram account.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Good Luck Dim Sum",
+    "city": "San Francisco",
+    "reason": "no-official-site",
+    "note": "goodluckdimsum.com has expired.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Yuanbao Jiaozi",
+    "city": "San Francisco",
+    "reason": "no-official-site",
+    "note": "yuanbaojiaozi.com has a broken certificate and may not be theirs.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Nopalito (Inner Sunset)",
+    "city": "San Francisco",
+    "reason": "closed",
+    "note": "Its site lists only the Broderick St restaurant now.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Tartine Inner Sunset",
+    "city": "San Francisco",
+    "reason": "chain",
+    "note": "Tartine runs bakeries well beyond San Francisco.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Arizmendi Bakery",
+    "city": "San Francisco",
+    "reason": "chain",
+    "note": "Several bakeries share the name across the Bay Area.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Marnee Thai",
+    "city": "San Francisco",
+    "reason": "unverifiable",
+    "note": "Its site gives two Sunset addresses but no hours.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Pineapple King Bakery",
+    "city": "San Francisco",
+    "reason": "unverifiable",
+    "note": "Its site gives no hours; it now has a second shop in Fremont.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Kevin's Noodle House",
+    "city": "San Francisco",
+    "reason": "unverifiable",
+    "note": "Its site shows a name and nothing else.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Nabe",
+    "city": "San Francisco",
+    "reason": "unverifiable",
+    "note": "Its site gives hours, but no current independent coverage and listings disagree on whether it is open.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Gaspare's Pizza House",
+    "city": "San Francisco",
+    "reason": "unverifiable",
+    "note": "Its site mixes the San Francisco and San Rafael hours so they cannot be told apart.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Escape From New York Pizza",
+    "city": "San Francisco",
+    "reason": "not-for-a-date",
+    "note": "A slice and delivery shop.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Lou's Cafe",
+    "city": "San Francisco",
+    "reason": "not-for-a-date",
+    "note": "A daytime sandwich shop with four rooms in the city.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Tadaima",
+    "city": "San Francisco",
+    "reason": "not-for-a-date",
+    "note": "Daytime Japanese cafe with four rooms in the city; closes by 5:30 pm.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Marin County Parks (Ring Mountain, Dawn Falls, Old St. Hilary's, Bothin Marsh, Mill Valley-Sausalito Path, Paradise Beach Park)",
+    "city": "Marin County",
+    "reason": "refused",
+    "note": "parks.marincounty.gov answered 403 (Cloudflare) on the first request today, as it did last time; no pages read.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Marin Municipal Water District lands (Cataract Falls, Phoenix Lake, Lake Lagunitas)",
+    "city": "Marin County",
+    "reason": "refused",
+    "note": "marinwater.org reset the connection on robots.txt and on the first page; not retried.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Point Bonita Lighthouse Trail",
+    "city": "Sausalito",
+    "reason": "not-for-a-date",
+    "note": "Open only the third Saturday of each month, 12:30 to 3:30, and the bridge to the lighthouse is closed: a calendar item, not a walk-in place.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Coastal Trail from Baker Beach",
+    "city": "San Francisco",
+    "reason": "duplicate",
+    "note": "In the city, which belongs to the other researcher.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Pedro Point Headlands",
+    "city": "Pacifica",
+    "reason": "no-official-site",
+    "note": "No agency visitor page; the Coastal Conservancy page covers a trail still being designed.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Sausalito waterfront (Gabrielson Park, Dunphy Park)",
+    "city": "Sausalito",
+    "reason": "unverifiable",
+    "note": "The city's parks page draws its list with scripts and showed no text to a plain read; worth a hand check.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Mill Valley-Sausalito Path",
+    "city": "Mill Valley",
+    "reason": "unverifiable",
+    "note": "The Bay Trail page describes it but gives no length, and its manager (Marin County Parks) refused.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Pedro Mountain Trail and Montara Mountain (McNee Ranch, Montara State Beach)",
+    "city": "Montara",
+    "reason": "unverifiable",
+    "note": "State Parks gives only that the trail is two miles long, not a route or start from a parking lot.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Rancho Corral de Tierra loops",
+    "city": "Montara",
+    "reason": "unverifiable",
+    "note": "The park page names loops but gives no distances and warns many trails are steep and eroded.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Milagra Ridge",
+    "city": "Pacifica",
+    "reason": "unverifiable",
+    "note": "No route lengths or described views on the park page or its map.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Muir Woods to Muir Beach by the Redwood Creek Trail",
+    "city": "Mill Valley",
+    "reason": "not-for-a-date",
+    "note": "Six miles on a road-edge trail with poison oak and no redwoods, by the park's own description.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Fern Creek to Camp Alice Eastwood loop (Muir Woods)",
+    "city": "Mill Valley",
+    "reason": "duplicate",
+    "note": "Close to the Canopy View loop already written; the park pitches it to families with kids.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Corona Heights Park",
+    "city": "San Francisco",
+    "reason": "closed",
+    "note": "Rec and Park's trail page says the North and Peak trails are closed for storm damage, so the summit view cannot be reached.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Pacific Overlook (Presidio)",
+    "city": "San Francisco",
+    "reason": "duplicate",
+    "note": "No parking of its own and a short walk from Golden Gate Overlook, which is written; named in that entry's tip.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Phil Arnold Trail (Golden Gate Park Oak Woodlands)",
+    "city": "San Francisco",
+    "reason": "not-for-a-date",
+    "note": "Pleasant but under a mile of woodland path; the page gives no exact length.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Kite Hill",
+    "city": "San Francisco",
+    "reason": "unverifiable",
+    "note": "Rec and Park's page gives only an address and hours, nothing about the view.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Ina Coolbrith Park",
+    "city": "San Francisco",
+    "reason": "unverifiable",
+    "note": "No Rec and Park page for the park could be found to read.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Mount Davidson",
+    "city": "San Francisco",
+    "reason": "unverifiable",
+    "note": "Only a Rec and Park trail-project page was found, with no address, route or hours; the park's own page could not be found.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "China Beach",
+    "city": "San Francisco",
+    "reason": "unverifiable",
+    "note": "The NPS page says a major construction project has parts of the site closed and very little parking, with no end date.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Aquatic Park Municipal Pier",
+    "city": "San Francisco",
+    "reason": "closed",
+    "note": "NPS says the pier is closed permanently because it is unsafe.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Coit Tower",
+    "city": "San Francisco",
+    "reason": "duplicate",
+    "note": "Written by the culture researcher (sf-coit-tower); the Filbert Street stairs walk up to it is written here.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Signal Point Park (Yerba Buena Island)",
+    "city": "San Francisco",
+    "reason": "duplicate",
+    "note": "A two-acre hilltop next to Panorama Park, which is written and has the full 360-degree view.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Clipper Cove Beach (Yerba Buena Island)",
+    "city": "San Francisco",
+    "reason": "unverifiable",
+    "note": "Rec and Park's page still says it opens in fall 2026; no opening is confirmed.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "15th Avenue Steps",
+    "city": "San Francisco",
+    "reason": "not-for-a-date",
+    "note": "A short natural-area stairway; the nearby 16th Avenue Tiled Steps and Grandview Park are written.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Fort Mason Great Meadow",
+    "city": "San Francisco",
+    "reason": "unverifiable",
+    "note": "The NPS Fort Mason visitor page returned not found.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Rincon Park (Cupid's Span)",
+    "city": "San Francisco",
+    "reason": "unverifiable",
+    "note": "The Port of San Francisco's page for the park returned not found.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Battery East Vista (Presidio)",
+    "city": "San Francisco",
+    "reason": "unverifiable",
+    "note": "The Presidio's page for the overlook returned not found.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Golden Gate Promenade (Presidio)",
+    "city": "San Francisco",
+    "reason": "duplicate",
+    "note": "The Crissy Field waterfront route, already in the catalog as Crissy Field.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Barebottle Brewing Co.",
+    "city": "San Francisco",
+    "reason": "chain",
+    "note": "Six rooms under one name, three of them outside the area (Santa Clara, Menlo Park, Walnut Creek).",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Laughing Monk Brewing",
+    "city": "San Francisco",
+    "reason": "chain",
+    "note": "Four rooms under one name (two in SF, plus Sunnyvale and Scotts Valley); its old laughingmonkbrewing.com domain is parked.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Rec Room by East Brother Beer Co.",
+    "city": "San Francisco",
+    "reason": "not-for-a-date",
+    "note": "A sports-driven taproom with TVs inside the Metreon, and its page gives two different schedules; East Brother's Tam Tavern in Mill Valley is written.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Black Hammer Brewing",
+    "city": "San Francisco",
+    "reason": "closed",
+    "note": "Reported closed in April 2026.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "21st Amendment Brewery (South Park brewpub)",
+    "city": "San Francisco",
+    "reason": "closed",
+    "note": "Reported closing after 25 years; its site is now a beer shop with no brewpub.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Anchor Brewing",
+    "city": "San Francisco",
+    "reason": "closed",
+    "note": "Closed in 2023; its site still reads Work In Progress, no taproom open.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Harmonic Brewing (Dogpatch)",
+    "city": "San Francisco",
+    "reason": "closed",
+    "note": "Original Dogpatch room closed; the Thrive City room is written.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Seven Stills (Mission Bay)",
+    "city": "San Francisco",
+    "reason": "closed",
+    "note": "San Francisco Brewing Co. took over its 100 Hooper St space in 2026; seven stills domain does not answer.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Speakeasy Ales & Lagers",
+    "city": "San Francisco",
+    "reason": "unverifiable",
+    "note": "Its taproom page says only Updated info coming soon; no current hours.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Holy Craft Brewery Taproom",
+    "city": "San Francisco",
+    "reason": "refused",
+    "note": "Its site answered 403 (Cloudflare block).",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Humble Sea Brewing (Pier 39 and Pacifica)",
+    "city": "San Francisco",
+    "reason": "chain",
+    "note": "Six rooms under one name, from Santa Cruz to Alameda.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Fieldwork Brewing (Mission Rock)",
+    "city": "San Francisco",
+    "reason": "chain",
+    "note": "About ten rooms across Northern California.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Mikkeller Bar San Francisco",
+    "city": "San Francisco",
+    "reason": "chain",
+    "note": "An outpost of a Danish brewery with bars worldwide.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Dogpatch WineWorks",
+    "city": "San Francisco",
+    "reason": "no-official-site",
+    "note": "Its store site fails to load (broken secure connection).",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "The Winery SF",
+    "city": "San Francisco",
+    "reason": "no-official-site",
+    "note": "Its domain no longer resolves; its wines pour at Winery Collective, which is written.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "VIE Winery and Sol Rouge (San Francisco rooms)",
+    "city": "San Francisco",
+    "reason": "duplicate",
+    "note": "Both pour only at Winery Collective, 485 Jefferson St, which is written.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Sottomarino Winery",
+    "city": "San Francisco",
+    "reason": "unverifiable",
+    "note": "Its Treasure Island page gives two addresses and says both Open Daily and Saturdays only; site looks long unchanged. Its wines pour at Winery Collective.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Fat Grape Winery",
+    "city": "San Francisco",
+    "reason": "no-official-site",
+    "note": "Its domain no longer resolves.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Bluxome Street Winery",
+    "city": "San Francisco",
+    "reason": "no-official-site",
+    "note": "Its site shows only Under Construction.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Harrington Wines",
+    "city": "San Francisco",
+    "reason": "no-official-site",
+    "note": "Its domain does not answer.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "August West and Betwixt",
+    "city": "San Francisco",
+    "reason": "unverifiable",
+    "note": "No public tasting hours on its site.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Raff Distillerie",
+    "city": "San Francisco",
+    "reason": "closed",
+    "note": "Its domain now carries unrelated spam.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Distillery No. 209",
+    "city": "San Francisco",
+    "reason": "not-for-a-date",
+    "note": "Its site shows no public tasting room.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Bar Brucato",
+    "city": "San Francisco",
+    "reason": "closed",
+    "note": "Bar and restaurant closed; the distillery tours are written instead.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Upcider",
+    "city": "San Francisco",
+    "reason": "no-official-site",
+    "note": "Its domain is for sale.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "San Francisco Mead Company",
+    "city": "San Francisco",
+    "reason": "no-official-site",
+    "note": "Its domain is for sale.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Press Club",
+    "city": "San Francisco",
+    "reason": "not-for-a-date",
+    "note": "A wine lounge with no house wines or posted flights; not a tasting room under this brief.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Bin 415 (Fairmont)",
+    "city": "San Francisco",
+    "reason": "unverifiable",
+    "note": "Hours vary and tastings are by booking; a hotel wine shop rather than a producer's room.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Real Napa (Fotsch Vineyards)",
+    "city": "Sausalito",
+    "reason": "unverifiable",
+    "note": "Its one-page site gives the address but no hours or tasting details.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Madrigal Family Winery (Sausalito room)",
+    "city": "Sausalito",
+    "reason": "closed",
+    "note": "Local guide says the room closed in the pandemic and will not reopen.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Mill Valley Beerworks",
+    "city": "Mill Valley",
+    "reason": "closed",
+    "note": "Its domain forwards to Fort Point, whose locations no longer list it.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "The Junction Beer Garden & Bottle Shop",
+    "city": "Mill Valley",
+    "reason": "unverifiable",
+    "note": "A guest-tap beer garden, not a producer; its Wix site shows no text to a plain fetch.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "In Good Taste (Tiburon tasting room)",
+    "city": "Tiburon",
+    "reason": "unverifiable",
+    "note": "Its tasting-room page now returns 404 and the site no longer mentions Tiburon.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Couloir Wines (Straight Line Wine)",
+    "city": "Tiburon",
+    "reason": "no-official-site",
+    "note": "Its domain redirects to a parking lander.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Squalo Vino",
+    "city": "Tiburon",
+    "reason": "not-for-a-date",
+    "note": "A wine bar pouring by the glass, not a producer's tasting room.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Pacifica Brewery",
+    "city": "Pacifica",
+    "reason": "no-official-site",
+    "note": "Its domain redirects to a parking lander.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Seahorse Brewing",
+    "city": "Pacifica",
+    "reason": "no-official-site",
+    "note": "Its domain redirects to a parking lander.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Pedro Point Brewing",
+    "city": "Pacifica",
+    "reason": "no-official-site",
+    "note": "Its domain now carries a domain seller's links and placeholder text; no hours.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Rockaway Beach Brewery",
+    "city": "Pacifica",
+    "reason": "no-official-site",
+    "note": "Only Facebook and Instagram; no website of its own.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Sharp Park Taproom",
+    "city": "Pacifica",
+    "reason": "no-official-site",
+    "note": "Its domain is a parking lander; only Instagram.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Sunset Reservoir Brewing Co.",
+    "city": "San Francisco",
+    "reason": "no-official-site",
+    "note": "Its domain no longer resolves.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Olfactory Brewing & Blending",
+    "city": "San Francisco",
+    "reason": "no-official-site",
+    "note": "Its site fails to load (broken secure connection, 404 without it); no current hours to read.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Standard Deviant Brewing (14th St)",
+    "city": "San Francisco",
+    "reason": "duplicate",
+    "note": "Second room of the same brewery in the same city; the Pier 70 room is written.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Fort Point Ferry Building",
+    "city": "San Francisco",
+    "reason": "duplicate",
+    "note": "Second room of Fort Point in the same city; the Valencia beer hall is written.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Woods Outbound, Polk Station, Lowside and Cole Valley",
+    "city": "San Francisco",
+    "reason": "duplicate",
+    "note": "Other Woods rooms in the same city; the original Cerveceria is written.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "San Francisco Brewing Co. (Ghirardelli Square and Mission Bay)",
+    "city": "San Francisco",
+    "reason": "not-for-a-date",
+    "note": "Sports-bar brewpubs with pub fare; nothing that sets an evening for two apart.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "A Festival of Nine Lessons and Carols (Grace Cathedral)",
+    "city": "San Francisco",
+    "reason": "refused",
+    "note": "Grace Cathedral's site answers scripts with 403, so its pages cannot be read or checked.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "SF State Observatory public nights",
+    "city": "San Francisco",
+    "reason": "refused",
+    "note": "sfsu.edu answers scripts with 403 (December 2026), so the page cannot be kept fresh.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Angel Island Ferry from Tiburon",
+    "city": "Tiburon",
+    "reason": "duplicate",
+    "note": "The Angel Island entry in the outdoors already takes the Tiburon ferry.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Pacifica State Beach (Linda Mar)",
+    "city": "Pacifica",
+    "reason": "refused",
+    "note": "The City of Pacifica's site answers scripts with 403 (December 2026).",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Legion of Honor Free Saturdays (Bay Area residents)",
+    "city": "San Francisco",
+    "reason": "refused",
+    "note": "famsf.org answers scripts with 403 (December 2026), so the page cannot be kept fresh.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Punch Line Comedy Club",
+    "city": "San Francisco",
+    "reason": "refused",
+    "note": "Its site answers scripts with 429 twice (December 2026), so it cannot be kept fresh. Its shows still reach What's on through the venue list.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Sutton Cellars",
+    "city": "San Francisco",
+    "reason": "unverifiable",
+    "note": "Its site breaks the connection for automated readers, so the monthly link check cannot confirm it.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Northern California Cherry Blossom Festival",
+    "city": "San Francisco",
+    "reason": "unverifiable",
+    "note": "Its site answered 500 twice on 2026-12-14; add it back when next year's dates are posted.",
+    "checked": "2026-12-14"
+  }
+]

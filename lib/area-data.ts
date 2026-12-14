@@ -4,7 +4,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { z } from "zod";
-import { AREA_FILES, DATA_DIR, areaFile, readArea, readSources, shown, spotFiles } from "./areas";
+import { AREA_FILES, DATA_DIR, areaFile, feedsFor, readArea, readSources, shown, spotFiles } from "./areas";
 import {
   AnnualSchema,
   DroppedSchema,
@@ -52,7 +52,7 @@ export function readAreaData(id: string): AreaData {
     recurring: load(areaFile(id, AREA_FILES.recurring), z.array(RecurringSchema), []),
     annual: load(areaFile(id, AREA_FILES.annual), z.array(AnnualSchema), []),
     events: load(areaFile(id, AREA_FILES.events), EventsFileSchema, { generatedAt: null, events: [] }).events,
-    feeds: readSources(id),
+    feeds: feedsFor(id),
     dropped: load(areaFile(id, AREA_FILES.dropped), z.array(DroppedSchema), []),
     quality: load(areaFile(id, AREA_FILES.quality), QualityFileSchema, {}),
   };

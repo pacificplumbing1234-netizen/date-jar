@@ -1,0 +1,3702 @@
+[
+  {
+    "id": "sf-lazy-bear",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Lazy Bear",
+    "city": "San Francisco",
+    "neighborhood": "Mission",
+    "address": "3416 19th Street",
+    "cuisine": "Modern American tasting menu",
+    "cuisineFamily": "american",
+    "costForTwo": [
+      640,
+      640
+    ],
+    "setting": "inside",
+    "vibes": [
+      "romantic",
+      "social"
+    ],
+    "minutes": 150,
+    "bestTime": "night",
+    "bookingNeeded": true,
+    "tips": "Next month's tickets go on sale the 15th at 10am; dinner takes about 2.5 hours.",
+    "url": "https://www.lazybearsf.com/tickets/",
+    "sourceUrl": "https://www.sfchronicle.com/projects/2026/top-100-best-restaurants-san-francisco-bay-area/",
+    "hours": {
+      "week": [
+        [],
+        [],
+        [
+          [
+            "17:00",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "23:00"
+          ]
+        ]
+      ],
+      "note": "Prepaid tickets only, $320 a person before drinks, service and tax; seatings 5 to 9 pm.",
+      "source": "https://www.lazybearsf.com/contact-info/"
+    },
+    "geocodeQuery": "3416 19th Street, San Francisco, California",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.76035,
+    "lng": -122.4197
+  },
+  {
+    "id": "sf-flour-and-water",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Flour + Water",
+    "city": "San Francisco",
+    "neighborhood": "Mission",
+    "address": "2401 Harrison St",
+    "cuisine": "Handmade pasta, menu inspired by regions across Italy",
+    "cuisineFamily": "pizza-italian",
+    "costForTwo": [
+      60,
+      96
+    ],
+    "setting": "inside",
+    "vibes": [
+      "romantic",
+      "social"
+    ],
+    "minutes": 105,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Part of the room is kept for walk-ins every night; Resy books 28 days out.",
+    "url": "https://www.flourandwater.com/menus/",
+    "sourceUrl": "https://www.sfchronicle.com/projects/2026/top-100-best-restaurants-san-francisco-bay-area/",
+    "hours": {
+      "week": [
+        [
+          [
+            "17:00",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:30"
+          ]
+        ]
+      ]
+    },
+    "geocodeQuery": "2401 Harrison St, San Francisco, California",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.75893,
+    "lng": -122.41238
+  },
+  {
+    "id": "sf-delfina",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Delfina",
+    "city": "San Francisco",
+    "neighborhood": "Mission",
+    "address": "3621 18th Street",
+    "cuisine": "Neighborhood Italian trattoria, daily-changing menu",
+    "cuisineFamily": "pizza-italian",
+    "costForTwo": [
+      54,
+      98
+    ],
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "romantic"
+    ],
+    "minutes": 105,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "A block from Dolores Park; the menu is posted fresh each day online.",
+    "url": "https://www.delfinasf.com/",
+    "sourceUrl": "https://www.sfchronicle.com/projects/2026/top-100-best-restaurants-san-francisco-bay-area/",
+    "hours": {
+      "week": [
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:15",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "17:15",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "17:15",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "17:15",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "17:15",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "17:15",
+            "22:00"
+          ]
+        ]
+      ],
+      "note": "A 7% surcharge is added to every check."
+    },
+    "geocodeQuery": "3621 18th Street, San Francisco, California",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.76141,
+    "lng": -122.42434
+  },
+  {
+    "id": "sf-foreign-cinema",
+    "kinds": [
+      "dinner-out",
+      "brunch"
+    ],
+    "name": "Foreign Cinema",
+    "city": "San Francisco",
+    "neighborhood": "Mission",
+    "address": "2534 Mission Street",
+    "cuisine": "Californian-Mediterranean",
+    "cuisineFamily": "mediterranean",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "romantic",
+      "social"
+    ],
+    "minutes": 120,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "A film plays in the heated courtyard from dusk; ask for a courtyard table.",
+    "url": "https://foreigncinema.com/",
+    "sourceUrl": "https://www.timeout.com/san-francisco/restaurants/romantic-restaurants-in-san-francisco",
+    "hours": {
+      "week": [
+        [
+          [
+            "10:30",
+            "14:00"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "10:30",
+            "14:00"
+          ],
+          [
+            "17:00",
+            "22:00"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-24",
+          "to": "2026-12-26"
+        },
+        {
+          "from": "2026-12-31",
+          "to": "2026-12-31"
+        }
+      ],
+      "note": "Closed December 31 for a private event; open for dinner New Year's Day. Sunday dinner on January 10 is fully booked."
+    },
+    "geocodeQuery": "2534 Mission Street, San Francisco, California",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.75646,
+    "lng": -122.41913
+  },
+  {
+    "id": "sf-sons-and-daughters",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Sons & Daughters",
+    "city": "San Francisco",
+    "neighborhood": "Mission",
+    "address": "2875 18th Street",
+    "cuisine": "Seasonal tasting menu in the spirit of New Nordic cuisine",
+    "cuisineFamily": "american",
+    "costForTwo": [
+      660,
+      660
+    ],
+    "setting": "inside",
+    "vibes": [
+      "romantic"
+    ],
+    "minutes": 180,
+    "bestTime": "night",
+    "closedDays": [
+      0,
+      1
+    ],
+    "bookingNeeded": true,
+    "tips": "Bookings open on the 1st for the next month and cannot be refunded.",
+    "url": "https://www.sonsanddaughterssf.com/faqs",
+    "sourceUrl": "https://blog.resy.com/best-of-the-hit-list/san-francisco-restaurants-2026/",
+    "hours": {
+      "week": [
+        [],
+        [],
+        [
+          [
+            "17:30",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "17:30",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "17:30",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "17:30",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "17:30",
+            "20:30"
+          ]
+        ]
+      ],
+      "note": "Tasting menu $330 a person; a 20% service charge is added."
+    },
+    "geocodeQuery": "2875 18th Street, San Francisco, California",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.76167,
+    "lng": -122.41075
+  },
+  {
+    "id": "sf-prubechu",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Prubechu",
+    "city": "San Francisco",
+    "neighborhood": "Mission",
+    "address": "2224 Mission St",
+    "cuisine": "Chamorro food from Guam and the Mariana Islands",
+    "costForTwo": [
+      54,
+      93
+    ],
+    "setting": "either",
+    "vibes": [
+      "social",
+      "adventurous"
+    ],
+    "minutes": 105,
+    "bestTime": "night",
+    "closedDays": [
+      1,
+      2
+    ],
+    "bookingNeeded": false,
+    "tips": "The Fiesta Table is the chef's choice tasting menu for the whole table.",
+    "url": "https://www.prubechu.com/",
+    "sourceUrl": "https://www.sfchronicle.com/projects/2026/top-100-best-restaurants-san-francisco-bay-area/",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "15:00"
+          ]
+        ],
+        [],
+        [],
+        [
+          [
+            "12:00",
+            "15:00"
+          ],
+          [
+            "17:00",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "15:00"
+          ],
+          [
+            "17:00",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "15:00"
+          ],
+          [
+            "17:00",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "15:00"
+          ],
+          [
+            "17:00",
+            "21:30"
+          ]
+        ]
+      ]
+    },
+    "geocodeQuery": "2224 Mission St, San Francisco, California",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.76133,
+    "lng": -122.4195
+  },
+  {
+    "id": "sf-rintaro",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Rintaro",
+    "city": "San Francisco",
+    "neighborhood": "Mission",
+    "address": "82 14th Street",
+    "cuisine": "Japanese izakaya by way of California, charcoal yakitori and hand-rolled udon",
+    "cuisineFamily": "japanese",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "cozy",
+      "social"
+    ],
+    "minutes": 105,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Resy opens 28 days ahead at 10am; walk-in seats are very limited.",
+    "url": "https://izakayarintaro.com/",
+    "sourceUrl": "https://www.sfchronicle.com/projects/2026/top-100-best-restaurants-san-francisco-bay-area/",
+    "hours": {
+      "week": [
+        [
+          [
+            "17:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "22:00"
+          ]
+        ]
+      ],
+      "note": "Opens 5 pm daily; last seating 10 pm."
+    },
+    "geocodeQuery": "82 14th Street, San Francisco, California",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.76889,
+    "lng": -122.41513
+  },
+  {
+    "id": "sf-itria",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Itria",
+    "city": "San Francisco",
+    "neighborhood": "Mission",
+    "address": "3266 24th Street",
+    "cuisine": "Modern Italian, handmade pasta and crudo",
+    "cuisineFamily": "pizza-italian",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "romantic",
+      "cozy"
+    ],
+    "minutes": 105,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": null,
+    "url": "https://www.itriasf.com/location/itria/",
+    "sourceUrl": "https://www.sfchronicle.com/projects/2026/top-100-best-restaurants-san-francisco-bay-area/",
+    "hours": {
+      "week": [
+        [
+          [
+            "17:00",
+            "21:30"
+          ]
+        ],
+        [],
+        [],
+        [
+          [
+            "17:30",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "17:30",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:30"
+          ]
+        ]
+      ]
+    },
+    "geocodeQuery": "3266 24th Street, San Francisco, California",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.75247,
+    "lng": -122.41783
+  },
+  {
+    "id": "sf-mijote",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Mijoté",
+    "city": "San Francisco",
+    "neighborhood": "Mission",
+    "address": "2400 Harrison St",
+    "cuisine": "French technique, local farm ingredients and natural wines",
+    "cuisineFamily": "french",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "romantic",
+      "cozy"
+    ],
+    "minutes": 120,
+    "bestTime": "night",
+    "closedDays": [
+      2,
+      3
+    ],
+    "bookingNeeded": false,
+    "tips": "Reservations recommended on Resy; walk-ins taken as room allows.",
+    "url": "https://www.mijotesf.com/reservations",
+    "sourceUrl": "https://www.sfchronicle.com/projects/2026/top-100-best-restaurants-san-francisco-bay-area/",
+    "hours": {
+      "week": [
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [],
+        [],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ]
+      ],
+      "source": "https://www.mijotesf.com/"
+    },
+    "geocodeQuery": "2400 Harrison St, San Francisco, California",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.75891,
+    "lng": -122.4127
+  },
+  {
+    "id": "sf-ernest",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Ernest",
+    "city": "San Francisco",
+    "neighborhood": "Mission",
+    "address": "1890 Bryant Street, Suite 100",
+    "geocodeQuery": "1890 Bryant Street, San Francisco, California",
+    "cuisine": "Chef Brandon Rice's market-driven menu, changes often",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "romantic"
+    ],
+    "minutes": 105,
+    "bestTime": "night",
+    "closedDays": [
+      1,
+      2
+    ],
+    "bookingNeeded": false,
+    "tips": "Enter at the corner of Florida and Mariposa.",
+    "url": "https://www.ernestsf.com/",
+    "sourceUrl": "https://www.sfchronicle.com/projects/2026/top-100-best-restaurants-san-francisco-bay-area/",
+    "hours": {
+      "week": [
+        [
+          [
+            "17:00",
+            "21:30"
+          ]
+        ],
+        [],
+        [],
+        [
+          [
+            "17:30",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "17:30",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:30"
+          ]
+        ]
+      ]
+    },
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.76316,
+    "lng": -122.41099
+  },
+  {
+    "id": "sf-san-ho-won",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "San Ho Won",
+    "city": "San Francisco",
+    "neighborhood": "Mission",
+    "address": "2170 Bryant Street",
+    "cuisine": "Korean food and charcoal barbecue",
+    "cuisineFamily": "korean",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "cozy"
+    ],
+    "minutes": 105,
+    "bestTime": "night",
+    "closedDays": [
+      1
+    ],
+    "bookingNeeded": false,
+    "tips": "The prix fixe house menu is $118 a person, for two or more.",
+    "url": "https://www.sanhowon.com/visit",
+    "sourceUrl": "https://www.sfchronicle.com/projects/2026/top-100-best-restaurants-san-francisco-bay-area/",
+    "hours": {
+      "week": [
+        [
+          [
+            "16:30",
+            "22:00"
+          ]
+        ],
+        [],
+        [
+          [
+            "17:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "16:30",
+            "22:00"
+          ]
+        ]
+      ],
+      "note": "The site says holiday hours differ in November and December; check before going."
+    },
+    "geocodeQuery": "2170 Bryant Street, San Francisco, California",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.75958,
+    "lng": -122.41021
+  },
+  {
+    "id": "sf-shizen",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Shizen",
+    "city": "San Francisco",
+    "neighborhood": "Mission",
+    "address": "370 14th Street",
+    "cuisine": "Vegan sushi bar and izakaya",
+    "cuisineFamily": "japanese",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "adventurous"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": true,
+    "tips": "Dining room by reservation, up to a week ahead; sushi bar takes some walk-ins.",
+    "url": "https://www.shizensf.com/",
+    "sourceUrl": "https://www.sfchronicle.com/projects/2026/top-100-best-restaurants-san-francisco-bay-area/",
+    "hours": {
+      "week": [
+        [
+          [
+            "16:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "21:30"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-24",
+          "to": "2026-12-26"
+        }
+      ],
+      "note": "Tables are held to 90 minutes."
+    },
+    "geocodeQuery": "370 14th Street, San Francisco, California",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.76828,
+    "lng": -122.42167
+  },
+  {
+    "id": "sf-fu-hui-hua",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Fù Huì Huá",
+    "city": "San Francisco",
+    "neighborhood": "Mission",
+    "address": "2809 24th Street",
+    "cuisine": "Chinese and Japanese omakase with a touch of French",
+    "cuisineFamily": "chinese",
+    "costForTwo": [
+      516,
+      516
+    ],
+    "setting": "inside",
+    "vibes": [
+      "romantic",
+      "adventurous"
+    ],
+    "minutes": 180,
+    "bestTime": "night",
+    "bookingNeeded": true,
+    "tips": "Eight seats at a bar; prepaid on Tock, no dietary changes possible.",
+    "url": "https://www.fuhuihua.com/reservation",
+    "sourceUrl": "https://www.sfchronicle.com/projects/2026/top-100-best-restaurants-san-francisco-bay-area/",
+    "hours": {
+      "week": [
+        [
+          [
+            "17:00",
+            "23:00"
+          ]
+        ],
+        [],
+        [],
+        [
+          [
+            "18:30",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "18:30",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "23:00"
+          ]
+        ]
+      ],
+      "note": "Set seatings only: 6:30 pm Wednesday and Thursday, 5 and 8 pm Friday to Sunday; about 3 hours. $258 a person plus 20% service and tax."
+    },
+    "geocodeQuery": "2809 24th Street, San Francisco, California",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.75272,
+    "lng": -122.40846
+  },
+  {
+    "id": "sf-lolinda",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Lolinda",
+    "city": "San Francisco",
+    "neighborhood": "Mission",
+    "address": "2518 Mission St",
+    "cuisine": "Argentine parrilla steakhouse, meant for sharing",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social"
+    ],
+    "minutes": 105,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Steaks come off the wood-fired asador sliced to share.",
+    "url": "https://www.lolindasf.com/location/location/",
+    "sourceUrl": "https://www.timeout.com/usa/restaurants/best-restaurants-in-san-francisco",
+    "hours": {
+      "week": [
+        [
+          [
+            "17:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "23:00"
+          ]
+        ]
+      ]
+    },
+    "geocodeQuery": "2518 Mission St, San Francisco, California",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.75665,
+    "lng": -122.41922
+  },
+  {
+    "id": "sf-beretta-valencia",
+    "kinds": [
+      "dinner-out",
+      "brunch"
+    ],
+    "name": "Beretta",
+    "city": "San Francisco",
+    "neighborhood": "Mission",
+    "address": "1199 Valencia Street",
+    "cuisine": "Italian, wood-fired pizza and cocktails",
+    "cuisineFamily": "pizza-italian",
+    "costForTwo": [
+      36,
+      58
+    ],
+    "setting": "inside",
+    "vibes": [
+      "social"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Open late: until 11:30 on Friday and Saturday nights.",
+    "url": "https://www.berettasf.com/location/valencia/",
+    "sourceUrl": "https://www.timeout.com/san-francisco/restaurants/best-brunch-in-san-francisco",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "23:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "23:30"
+          ]
+        ]
+      ],
+      "note": "Brunch Saturday and Sunday 11 am to 3 pm. A 5% surcharge is added."
+    },
+    "geocodeQuery": "1199 Valencia Street, San Francisco, California",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.75387,
+    "lng": -122.42058
+  },
+  {
+    "id": "sf-penny-roma",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Penny Roma",
+    "city": "San Francisco",
+    "neighborhood": "Mission",
+    "address": "3000 20th Street",
+    "cuisine": "Traditional Italian, pasta at the heart of the menu",
+    "cuisineFamily": "pizza-italian",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "romantic",
+      "social"
+    ],
+    "minutes": 105,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Walk-ins put their name down from 5:30; wait at Trick Dog next door.",
+    "url": "https://pennyroma.com/",
+    "sourceUrl": "https://www.timeout.com/san-francisco/restaurants/romantic-restaurants-in-san-francisco",
+    "hours": {
+      "week": [
+        [
+          [
+            "17:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:30",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "17:30",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "17:30",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "17:30",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "17:30",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "17:30",
+            "22:00"
+          ]
+        ]
+      ]
+    },
+    "geocodeQuery": "3000 20th Street, San Francisco, California",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.75925,
+    "lng": -122.41105
+  },
+  {
+    "id": "sf-lolo",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Loló",
+    "city": "San Francisco",
+    "neighborhood": "Mission",
+    "address": "974 Valencia Street",
+    "cuisine": "Jaliscan-Californian inspired Mexican",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "social",
+      "adventurous"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "A deep agave list and natural wines.",
+    "url": "https://www.lolosf.com/",
+    "sourceUrl": "https://blog.resy.com/the-hit-list/sf-restaurants-oct-2026/",
+    "hours": {
+      "week": [
+        [],
+        [
+          [
+            "17:30",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "17:30",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "17:30",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "17:30",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "17:30",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "17:30",
+            "23:00"
+          ]
+        ]
+      ],
+      "note": "The site lists Monday to Saturday only."
+    },
+    "geocodeQuery": "974 Valencia Street, San Francisco, California",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.75737,
+    "lng": -122.42147
+  },
+  {
+    "id": "sf-the-morris",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "The Morris",
+    "city": "San Francisco",
+    "neighborhood": "Mission",
+    "address": "2501 Mariposa Street",
+    "cuisine": "Unpretentious bistro, straightforward cooking and a deep wine list",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "romantic"
+    ],
+    "minutes": 105,
+    "bestTime": "night",
+    "closedDays": [
+      0
+    ],
+    "bookingNeeded": false,
+    "tips": "The 15-seat bar serves the full dinner menu to walk-ins.",
+    "url": "https://www.themorris-sf.com/",
+    "sourceUrl": "https://www.timeout.com/san-francisco/restaurants/best-mission-district-restaurants",
+    "hours": {
+      "week": [
+        [],
+        [
+          [
+            "17:00",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:30"
+          ]
+        ]
+      ],
+      "note": "New Year's Eve is served in two seatings, booked ahead."
+    },
+    "geocodeQuery": "2501 Mariposa Street, San Francisco, California",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.76296,
+    "lng": -122.40853
+  },
+  {
+    "id": "sf-frances",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Frances",
+    "city": "San Francisco",
+    "neighborhood": "Castro",
+    "address": "3870 17th Street",
+    "cuisine": "Seasonal Californian, a rotating menu from the region's farms",
+    "cuisineFamily": "american",
+    "costForTwo": [
+      54,
+      104
+    ],
+    "setting": "inside",
+    "vibes": [
+      "romantic",
+      "cozy"
+    ],
+    "minutes": 105,
+    "bestTime": "night",
+    "closedDays": [
+      0,
+      1
+    ],
+    "bookingNeeded": false,
+    "tips": "Order the bacon beignets and the lumberjack cake.",
+    "url": "https://www.frances-sf.com/",
+    "sourceUrl": "https://www.7x7.com/neighborhood-guide-castro-san-francisco-1787173850/the-best-restaurants-in-the-castro",
+    "hours": {
+      "week": [
+        [],
+        [],
+        [
+          [
+            "17:00",
+            "21:15"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:15"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:15"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:15"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:15"
+          ]
+        ]
+      ],
+      "note": "December 24 and 31 are a $150 set menu only. A 7% surcharge is added."
+    },
+    "geocodeQuery": "3870 17th Street, San Francisco, California",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.7628,
+    "lng": -122.43225
+  },
+  {
+    "id": "sf-starbelly",
+    "kinds": [
+      "dinner-out",
+      "brunch"
+    ],
+    "name": "Starbelly",
+    "city": "San Francisco",
+    "neighborhood": "Castro",
+    "address": "3583 16th St",
+    "cuisine": "Forward-thinking California comfort food",
+    "cuisineFamily": "american",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "There is an outdoor patio, and a monthly drag brunch.",
+    "url": "https://www.starbellysf.com/",
+    "sourceUrl": "https://www.7x7.com/restaurants-with-outdoor-seating-san-francisco-1891033214.html",
+    "hours": {
+      "week": [
+        [
+          [
+            "10:00",
+            "15:00"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "15:00"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "15:00"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "15:00"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "15:00"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "15:00"
+          ],
+          [
+            "17:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "15:00"
+          ],
+          [
+            "17:00",
+            "22:00"
+          ]
+        ]
+      ],
+      "note": "Brunch Saturday and Sunday, lunch on weekdays, dinner nightly."
+    },
+    "geocodeQuery": "3583 16th St, San Francisco, California",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.76405,
+    "lng": -122.43256
+  },
+  {
+    "id": "sf-thorough-bread-and-pastry",
+    "kinds": [
+      "dessert-crawl"
+    ],
+    "name": "Thorough Bread and Pastry",
+    "city": "San Francisco",
+    "neighborhood": "Duboce Triangle",
+    "address": "248 Church St",
+    "cuisine": "French-style breads, viennoiseries and cakes",
+    "cuisineFamily": "bakery-dessert",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "chill",
+      "cozy"
+    ],
+    "minutes": 40,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "tips": "Everything is made from scratch in house; croissants are the draw.",
+    "url": "https://www.thoroughbreadandpastry.com/",
+    "sourceUrl": "https://www.7x7.com/neighborhood-guide-castro-san-francisco-1787173850/the-best-restaurants-in-the-castro",
+    "hours": {
+      "week": [
+        [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        [],
+        [],
+        [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ]
+      ],
+      "note": "The site lists Wednesday to Sunday only."
+    },
+    "geocodeQuery": "248 Church St, San Francisco, California",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.76662,
+    "lng": -122.42911
+  },
+  {
+    "id": "sf-jules-pizza",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Jules",
+    "city": "San Francisco",
+    "neighborhood": "Lower Haight",
+    "address": "237 Fillmore St",
+    "cuisine": "Pizza",
+    "cuisineFamily": "pizza-italian",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 75,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": null,
+    "url": "https://www.julespizza.co/",
+    "sourceUrl": "https://www.sfchronicle.com/projects/2026/top-100-best-restaurants-san-francisco-bay-area/",
+    "hours": {
+      "week": [
+        [],
+        [],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "22:00"
+          ]
+        ]
+      ],
+      "note": "The site lists Tuesday to Saturday only."
+    },
+    "geocodeQuery": "237 Fillmore St, San Francisco, California",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.77178,
+    "lng": -122.43052
+  },
+  {
+    "id": "sf-bi-rite-creamery",
+    "kinds": [
+      "dessert-crawl",
+      "takeout-park-picnic"
+    ],
+    "name": "Bi-Rite Creamery",
+    "city": "San Francisco",
+    "neighborhood": "Mission",
+    "address": "3692 18th St",
+    "cuisine": "Small-batch ice cream from local ingredients",
+    "cuisineFamily": "bakery-dessert",
+    "costForTwo": null,
+    "setting": "outside",
+    "vibes": [
+      "chill",
+      "social"
+    ],
+    "minutes": 30,
+    "bestTime": "sunset",
+    "bookingNeeded": false,
+    "tips": "Take your cones a block to Dolores Park.",
+    "url": "https://biritemarket.com/locations/",
+    "sourceUrl": "https://www.7x7.com/the-big-sweet-2026-2678664036.html",
+    "hours": {
+      "week": [
+        [
+          [
+            "12:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "21:00"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-25",
+          "to": "2026-12-25"
+        }
+      ],
+      "note": "Closes 6 pm on December 24 and 8 pm on December 31."
+    },
+    "geocodeQuery": "3692 18th St, San Francisco, California",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.76157,
+    "lng": -122.42566
+  },
+  {
+    "id": "sf-mitchells-ice-cream",
+    "kinds": [
+      "dessert-crawl"
+    ],
+    "name": "Mitchell's Ice Cream",
+    "city": "San Francisco",
+    "neighborhood": "Bernal Heights",
+    "address": "688 San Jose Ave",
+    "cuisine": "Ice cream, known for tropical flavors",
+    "cuisineFamily": "bakery-dessert",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "chill",
+      "social"
+    ],
+    "minutes": 30,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Open until 11 every night, so it works after any dinner.",
+    "url": "https://mitchellsicecream.com/",
+    "sourceUrl": "https://www.7x7.com/the-big-sweet-2026-2678664036.html",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:30",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "23:00"
+          ]
+        ]
+      ]
+    },
+    "geocodeQuery": "688 San Jose Ave, San Francisco, California",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.74417,
+    "lng": -122.42283
+  },
+  {
+    "id": "sf-pizzahacker",
+    "kinds": [
+      "takeout-park-picnic",
+      "cheap-eats-crawl"
+    ],
+    "name": "PizzaHacker",
+    "city": "San Francisco",
+    "neighborhood": "Bernal Heights",
+    "address": "3299 Mission St",
+    "cuisine": "Pizza",
+    "cuisineFamily": "pizza-italian",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "chill",
+      "social"
+    ],
+    "minutes": 60,
+    "bestTime": "sunset",
+    "closedDays": [
+      1
+    ],
+    "bookingNeeded": false,
+    "tips": "Carry a pie up to Bernal Heights Park for the skyline view.",
+    "url": "https://www.pizzahacker.com/",
+    "sourceUrl": "https://7x7.com/san-francisco-parks-plus-food-nearby-2646248979.html",
+    "hours": {
+      "week": [
+        [
+          [
+            "12:00",
+            "20:30"
+          ]
+        ],
+        [],
+        [
+          [
+            "16:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "16:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "16:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "16:30",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "21:00"
+          ]
+        ]
+      ]
+    },
+    "geocodeQuery": "3299 Mission St, San Francisco, California",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.74408,
+    "lng": -122.42057
+  },
+  {
+    "id": "sf-el-buen-comer",
+    "kinds": [
+      "dinner-out",
+      "takeout-park-picnic",
+      "brunch"
+    ],
+    "name": "El Buen Comer",
+    "city": "San Francisco",
+    "neighborhood": "Bernal Heights",
+    "address": "3435 Mission Street",
+    "cuisine": "Mexico City home cooking: guisados and handmade tortillas",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "minutes": 75,
+    "bestTime": "night",
+    "closedDays": [
+      1,
+      2
+    ],
+    "bookingNeeded": false,
+    "tips": "Order guisados to go and climb to Bernal Heights Park.",
+    "url": "https://www.elbuencomersf.com/",
+    "sourceUrl": "https://7x7.com/san-francisco-parks-plus-food-nearby-2646248979.html",
+    "hours": {
+      "week": [
+        [
+          [
+            "10:00",
+            "15:00"
+          ]
+        ],
+        [],
+        [],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "21:00"
+          ]
+        ]
+      ],
+      "note": "Last food orders 8:45 pm, 2:45 pm on Sunday."
+    },
+    "geocodeQuery": "3435 Mission Street, San Francisco, California",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.74176,
+    "lng": -122.42207
+  },
+  {
+    "id": "sf-3rd-cousin",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "3rd Cousin",
+    "city": "San Francisco",
+    "neighborhood": "Bernal Heights",
+    "address": "919 Cortland Ave",
+    "cuisine": "Chef Greg Lutes' global flavors with foraged and local ingredients; tasting menus and à la carte",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "romantic",
+      "cozy"
+    ],
+    "minutes": 120,
+    "bestTime": "night",
+    "closedDays": [
+      0,
+      1
+    ],
+    "bookingNeeded": false,
+    "tips": "Try the uni crème brûlée, or book the chef's counter tasting.",
+    "url": "https://www.3rdcousinsf.com/location/3rd-cousin/",
+    "sourceUrl": "https://7x7.com/san-francisco-parks-plus-food-nearby-2646248979.html",
+    "hours": {
+      "week": [
+        [],
+        [],
+        [
+          [
+            "17:00",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "22:00"
+          ]
+        ]
+      ]
+    },
+    "geocodeQuery": "919 Cortland Ave, San Francisco, California",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.73914,
+    "lng": -122.41368
+  },
+  {
+    "id": "sf-precita-social",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Precita Social",
+    "city": "San Francisco",
+    "neighborhood": "Bernal Heights",
+    "address": "300 Precita Avenue",
+    "cuisine": "Neighborhood bistro, classic American with French, Japanese and Italian twists",
+    "cuisineFamily": "american",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "romantic"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "closedDays": [
+      1
+    ],
+    "bookingNeeded": false,
+    "tips": "Faces Precita Park; open Sunday nights too.",
+    "url": "https://www.precitasocial.com/location/precita-social/",
+    "sourceUrl": "https://www.7x7.com/the-big-sweet-2026-2678664036.html",
+    "hours": {
+      "week": [
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "22:00"
+          ]
+        ]
+      ]
+    },
+    "geocodeQuery": "300 Precita Avenue, San Francisco, California",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.74661,
+    "lng": -122.41335
+  },
+  {
+    "id": "sf-chisai-sushi-club",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Chisai Sushi Club",
+    "city": "San Francisco",
+    "neighborhood": "Bernal Heights",
+    "address": "3369 Mission Street",
+    "cuisine": "Omakase sushi",
+    "cuisineFamily": "japanese",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "romantic",
+      "adventurous"
+    ],
+    "minutes": 105,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Book the omakase on Resy.",
+    "url": "https://chisaisushiclub.com/hours-location/",
+    "sourceUrl": "https://www.7x7.com/big-eat-sf-2026-2677917552.html",
+    "hours": {
+      "week": [
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:45"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:45"
+          ]
+        ]
+      ]
+    },
+    "geocodeQuery": "3369 Mission Street, San Francisco, California",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.74262,
+    "lng": -122.42157
+  },
+  {
+    "id": "sf-fat-cat-and-the-mantis",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Fat Cat & The Mantis",
+    "city": "San Francisco",
+    "neighborhood": "Bernal Heights",
+    "address": "3215 Mission St",
+    "cuisine": "Wine bar with Vietnamese American plates from Bay Area produce",
+    "cuisineFamily": "vietnamese",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Walk-in only, no reservations; open Thursday to Monday.",
+    "url": "https://www.fatmantis.com/",
+    "sourceUrl": "https://www.theinfatuation.com/san-francisco/guides/best-new-restaurants-san-francisco-2026",
+    "hours": {
+      "week": [
+        [
+          [
+            "17:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "22:00"
+          ]
+        ],
+        [],
+        [],
+        [
+          [
+            "17:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "22:00"
+          ]
+        ]
+      ]
+    },
+    "geocodeQuery": "3215 Mission St, San Francisco, California",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.74527,
+    "lng": -122.41994
+  },
+  {
+    "id": "sf-gialina",
+    "kinds": [
+      "dinner-out",
+      "takeout-park-picnic"
+    ],
+    "name": "Gialina",
+    "city": "San Francisco",
+    "neighborhood": "Glen Park",
+    "address": "2842 Diamond Street",
+    "cuisine": "Pizzeria",
+    "cuisineFamily": "pizza-italian",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "minutes": 75,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Order a pie to go for a picnic in Glen Canyon Park nearby.",
+    "url": "https://www.gialina.com/contact-us",
+    "sourceUrl": "https://7x7.com/san-francisco-parks-plus-food-nearby-2646248979.html",
+    "hours": {
+      "week": [
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-24",
+          "to": "2027-01-01"
+        }
+      ],
+      "note": "Reopens January 2 at 5 pm. Some tables are kept for walk-ins.",
+      "source": "https://www.gialina.com/"
+    },
+    "geocodeQuery": "2842 Diamond Street, San Francisco, California",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.73405,
+    "lng": -122.43427
+  },
+  {
+    "id": "sf-la-ciccia",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "La Ciccia",
+    "city": "San Francisco",
+    "neighborhood": "Noe Valley",
+    "address": "291 30th St",
+    "cuisine": "Sardinian Italian",
+    "cuisineFamily": "pizza-italian",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "romantic",
+      "cozy"
+    ],
+    "minutes": 105,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "A small room with a devoted following; book ahead.",
+    "url": "https://laciccia.com/",
+    "sourceUrl": "https://www.timeout.com/san-francisco/restaurants/la-ciccia",
+    "hours": {
+      "week": [
+        [],
+        [],
+        [
+          [
+            "17:30",
+            "21:45"
+          ]
+        ],
+        [
+          [
+            "17:30",
+            "21:45"
+          ]
+        ],
+        [
+          [
+            "17:30",
+            "21:45"
+          ]
+        ],
+        [
+          [
+            "17:30",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "17:30",
+            "22:00"
+          ]
+        ]
+      ],
+      "note": "Open on New Year's Eve."
+    },
+    "geocodeQuery": "291 30th St, San Francisco, California",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.742,
+    "lng": -122.42666
+  },
+  {
+    "id": "sf-grand-lake-kitchen-noe-valley",
+    "kinds": [
+      "brunch",
+      "dinner-out"
+    ],
+    "name": "Grand Lake Kitchen (Noe Valley)",
+    "city": "San Francisco",
+    "neighborhood": "Noe Valley",
+    "address": "1199 Church Street",
+    "cuisine": "All-day café and neighborhood bistro with a full bar",
+    "cuisineFamily": "american",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "chill",
+      "social"
+    ],
+    "minutes": 75,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "tips": "Brunch until 3 pm; dog-friendly patio and parklet.",
+    "url": "https://www.grandlakekitchen.com/location/noe-valley/",
+    "sourceUrl": "https://www.7x7.com/big-eat-sf-2026-2677917552.html",
+    "hours": {
+      "week": [
+        [
+          [
+            "09:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "22:00"
+          ]
+        ]
+      ],
+      "note": "The kitchen closes at 9 pm on Friday and Saturday."
+    },
+    "geocodeQuery": "1199 Church Street, San Francisco, California",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.75184,
+    "lng": -122.42737
+  },
+  {
+    "id": "sf-firefly",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Firefly",
+    "city": "San Francisco",
+    "neighborhood": "Noe Valley",
+    "address": "4288 24th Street",
+    "cuisine": "Comfort food made from carefully sourced ingredients",
+    "cuisineFamily": "american",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "cozy",
+      "romantic"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Ask for the small heated parklet out front.",
+    "url": "https://www.fireflysf.com/",
+    "sourceUrl": "https://www.timeout.com/san-francisco/restaurants/romantic-restaurants-in-san-francisco",
+    "hours": {
+      "week": [
+        [],
+        [],
+        [
+          [
+            "17:30",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "17:30",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "17:30",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "17:30",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "17:30",
+            "20:30"
+          ]
+        ]
+      ]
+    },
+    "geocodeQuery": "4288 24th Street, San Francisco, California",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.75115,
+    "lng": -122.43824
+  },
+  {
+    "id": "sf-gigis-wine-bar",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "GiGi's",
+    "city": "San Francisco",
+    "neighborhood": "Lower Haight",
+    "address": "299 Divisadero St.",
+    "cuisine": "Wine bar with Vietnamese-inspired dishes",
+    "cuisineFamily": "vietnamese",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "romantic",
+      "social"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "closedDays": [
+      0,
+      1
+    ],
+    "bookingNeeded": false,
+    "tips": "Low lights and playful pours, by the glass or the bottle.",
+    "url": "https://www.meetatgigis.com/",
+    "sourceUrl": "https://www.7x7.com/big-eat-sf-2026-2677917552.html",
+    "hours": {
+      "week": [
+        [],
+        [],
+        [
+          [
+            "16:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "22:00"
+          ]
+        ]
+      ],
+      "note": "New Year's Eve is a set Champagne and seafood dinner, 5 to 10 pm."
+    },
+    "geocodeQuery": "299 Divisadero St., San Francisco, California",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.77209,
+    "lng": -122.43737
+  },
+  {
+    "id": "sf-little-chihuahua-lower-haight",
+    "kinds": [
+      "cheap-eats-crawl"
+    ],
+    "name": "The Little Chihuahua (Lower Haight)",
+    "city": "San Francisco",
+    "neighborhood": "Lower Haight",
+    "address": "292 Divisadero St.",
+    "cuisine": "Wholesome Mexican made from scratch: tacos, burritos, enchiladas",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "chill"
+    ],
+    "minutes": 45,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "The fried plantain and black bean burrito is a house signature.",
+    "url": "https://www.thelittlechihuahua.com/",
+    "sourceUrl": "https://www.7x7.com/big-eat-sf-2026-2677917552.html",
+    "hours": {
+      "week": [
+        [
+          [
+            "10:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "22:00"
+          ]
+        ]
+      ]
+    },
+    "geocodeQuery": "292 Divisadero St., San Francisco, California",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.77204,
+    "lng": -122.43698
+  },
+  {
+    "id": "sf-la-mediterranee-castro",
+    "kinds": [
+      "dinner-out",
+      "cheap-eats-crawl"
+    ],
+    "name": "La Méditerranée (Castro)",
+    "city": "San Francisco",
+    "neighborhood": "Duboce Triangle",
+    "address": "288 Noe Street",
+    "cuisine": "Mediterranean and Middle Eastern, Armenian and Lebanese family recipes",
+    "cuisineFamily": "mediterranean",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "social"
+    ],
+    "minutes": 75,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Armenian and Lebanese family recipes, served here since 1981.",
+    "url": "https://lamednoe.com/locations",
+    "sourceUrl": "https://www.7x7.com/neighborhood-guide-castro-san-francisco-1787173850/the-best-restaurants-in-the-castro",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:30"
+          ]
+        ]
+      ],
+      "note": "The site lists no Monday hours."
+    },
+    "geocodeQuery": "288 Noe Street, San Francisco, California",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.76449,
+    "lng": -122.4334
+  },
+  {
+    "id": "sf-garden-creamery",
+    "kinds": [
+      "dessert-crawl"
+    ],
+    "name": "Garden Creamery",
+    "city": "San Francisco",
+    "neighborhood": "Mission",
+    "address": "3566 20th Street",
+    "cuisine": "Ice cream and vegan sorbet from local farm produce",
+    "cuisineFamily": "bakery-dessert",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "chill"
+    ],
+    "minutes": 30,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Open until 11 on Friday and Saturday nights.",
+    "url": "https://gardencreamery.com/locations/",
+    "sourceUrl": "https://www.7x7.com/the-big-sweet-2026-2678664036.html",
+    "hours": {
+      "week": [
+        [
+          [
+            "12:00",
+            "21:00"
+          ]
+        ],
+        [],
+        [],
+        [
+          [
+            "18:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "18:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "18:00",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "23:00"
+          ]
+        ]
+      ],
+      "note": "The site lists Wednesday to Sunday only."
+    },
+    "geocodeQuery": "3566 20th Street, San Francisco, California",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.75874,
+    "lng": -122.42041
+  },
+  {
+    "id": "sf-canela",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Canela Bistro & Wine Bar",
+    "city": "San Francisco",
+    "neighborhood": "Castro",
+    "address": "2272 Market St.",
+    "cuisine": "Spanish tapas, paella and wine",
+    "cuisineFamily": "mediterranean",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "social",
+      "cozy"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "closedDays": [
+      1
+    ],
+    "bookingNeeded": false,
+    "tips": "Happy hour at the bar 5:30 to 7, and all night on the patio.",
+    "url": "https://canelasf.com/",
+    "sourceUrl": "https://www.7x7.com/the-big-sweet-2026-2678664036.html",
+    "geocodeQuery": "2272 Market St., San Francisco, California",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.76501,
+    "lng": -122.4326
+  },
+  {
+    "id": "sf-esme",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Esme",
+    "city": "San Francisco",
+    "neighborhood": "Lower Haight",
+    "address": "311 Divisadero",
+    "cuisine": "Modern neighborhood bistro rooted in French tradition, California produce",
+    "cuisineFamily": "french",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "romantic",
+      "cozy"
+    ],
+    "minutes": 105,
+    "bestTime": "night",
+    "closedDays": [
+      1
+    ],
+    "bookingNeeded": false,
+    "tips": "Inside the historic Metro Hotel; book on Resy.",
+    "url": "https://www.esmerestaurantsf.com/",
+    "sourceUrl": "https://www.theinfatuation.com/san-francisco/guides/best-new-restaurants-san-francisco-2026",
+    "hours": {
+      "week": [
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-21",
+          "to": "2026-12-28"
+        }
+      ]
+    },
+    "geocodeQuery": "311 Divisadero, San Francisco, California",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.77244,
+    "lng": -122.43744
+  },
+  {
+    "id": "sf-good-good-culture-club",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Good Good Culture Club",
+    "city": "San Francisco",
+    "neighborhood": "Mission",
+    "address": "3560 18th St.",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "social",
+      "adventurous"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "closedDays": [
+      0
+    ],
+    "bookingNeeded": false,
+    "tips": "Happy hour 5 to 6 pm; walk-ins are taken.",
+    "url": "https://goodgoodcultureclub.com/pages/good-info",
+    "sourceUrl": "https://www.7x7.com/restaurants-with-outdoor-seating-san-francisco-1891033214.html",
+    "hours": {
+      "week": [
+        [],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:30"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-24",
+          "to": "2026-12-25"
+        },
+        {
+          "from": "2027-01-01",
+          "to": "2027-01-01"
+        }
+      ],
+      "note": "Times are the last seating; the kitchen keeps cooking after."
+    },
+    "geocodeQuery": "3560 18th St., San Francisco, California",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.76183,
+    "lng": -122.42294
+  },
+  {
+    "id": "sf-true-laurel",
+    "kinds": [
+      "dinner-out",
+      "brunch"
+    ],
+    "name": "True Laurel",
+    "city": "San Francisco",
+    "neighborhood": "Mission",
+    "address": "753 Alabama St",
+    "cuisine": "Cocktail bar with a kitchen; daily menus",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "social",
+      "romantic"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Open until midnight Friday and Saturday; there is a patio.",
+    "url": "https://www.truelaurelsf.com/",
+    "sourceUrl": "https://www.sfchronicle.com/projects/2026/top-100-best-restaurants-san-francisco-bay-area/",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ],
+        [],
+        [
+          [
+            "16:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "24:00"
+          ]
+        ]
+      ],
+      "note": "Brunch Saturday and Sunday 11 am to 3 pm."
+    },
+    "geocodeQuery": "753 Alabama St, San Francisco, California",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.75949,
+    "lng": -122.41146
+  },
+  {
+    "id": "sf-la-palma-mexicatessen",
+    "kinds": [
+      "cheap-eats-crawl",
+      "takeout-park-picnic"
+    ],
+    "name": "La Palma",
+    "city": "San Francisco",
+    "neighborhood": "Mission",
+    "address": "2884 24th Street",
+    "cuisine": "Mexicatessen: fresh masa, handmade tortillas, tamales, carnitas",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "chill"
+    ],
+    "minutes": 40,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "tips": "Masa made daily since 1953; take tamales to Garfield Square park nearby.",
+    "url": "https://lapalmasf.com/",
+    "sourceUrl": "https://www.timeout.com/san-francisco/restaurants/best-burritos-in-san-francisco",
+    "hours": {
+      "week": [
+        [
+          [
+            "09:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        [],
+        [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-25",
+          "to": "2026-12-25"
+        },
+        {
+          "from": "2027-01-01",
+          "to": "2027-01-01"
+        }
+      ],
+      "note": "Open seven days in December; December 23 until 6 pm, December 24 until 2 pm, December 31 until 1:30 pm."
+    },
+    "geocodeQuery": "2884 24th Street, San Francisco, California",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.75299,
+    "lng": -122.40996
+  },
+  {
+    "id": "sf-anthonys-cookies",
+    "kinds": [
+      "dessert-crawl"
+    ],
+    "name": "Anthony's Cookies",
+    "city": "San Francisco",
+    "neighborhood": "Mission",
+    "address": "1417 Valencia Street",
+    "cuisine": "Cookies and ice cream",
+    "cuisineFamily": "bakery-dessert",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "chill"
+    ],
+    "minutes": 20,
+    "bookingNeeded": false,
+    "tips": null,
+    "url": "https://www.anthonyscookies.com/",
+    "sourceUrl": "https://www.7x7.com/the-big-sweet-2026-2678664036.html",
+    "hours": {
+      "week": [
+        [
+          [
+            "12:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "19:00"
+          ]
+        ]
+      ]
+    },
+    "geocodeQuery": "1417 Valencia Street, San Francisco, California",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.75022,
+    "lng": -122.42017
+  },
+  {
+    "id": "sf-choux-bakery",
+    "kinds": [
+      "dessert-crawl"
+    ],
+    "name": "Choux Bakery",
+    "city": "San Francisco",
+    "neighborhood": "Lower Haight",
+    "address": "248 Fillmore Street",
+    "cuisine": "French bakery: choux cream puffs, canelés, financiers",
+    "cuisineFamily": "bakery-dessert",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "chill",
+      "cozy"
+    ],
+    "minutes": 30,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "tips": "Bite-sized pastries made for sharing.",
+    "url": "https://chouxsf.com/",
+    "sourceUrl": "https://www.7x7.com/the-big-sweet-2026-2678664036.html",
+    "hours": {
+      "week": [
+        [
+          [
+            "10:00",
+            "18:00"
+          ]
+        ],
+        [],
+        [
+          [
+            "10:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "18:00"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-25",
+          "to": "2026-12-25"
+        },
+        {
+          "from": "2027-01-01",
+          "to": "2027-01-01"
+        }
+      ],
+      "note": "Closes at 3 pm on December 24 and 31."
+    },
+    "geocodeQuery": "248 Fillmore Street, San Francisco, California",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.77184,
+    "lng": -122.43029
+  },
+  {
+    "id": "sf-u-dessert-story",
+    "kinds": [
+      "dessert-crawl"
+    ],
+    "name": "U :Dessert Story",
+    "city": "San Francisco",
+    "neighborhood": "Mission",
+    "address": "3489 16th St",
+    "cuisine": "Asian dessert café, Korean bingsu",
+    "cuisineFamily": "bakery-dessert",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "chill",
+      "social"
+    ],
+    "minutes": 45,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Open past midnight Thursday to Saturday.",
+    "url": "https://www.udessertstory.com/",
+    "sourceUrl": "https://www.7x7.com/big-eat-sf-2026-2677917552.html",
+    "hours": {
+      "week": [
+        [
+          [
+            "13:00",
+            "23:59"
+          ]
+        ],
+        [
+          [
+            "15:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "15:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "15:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "15:00",
+            "01:00"
+          ]
+        ],
+        [
+          [
+            "15:00",
+            "01:00"
+          ]
+        ],
+        [
+          [
+            "13:00",
+            "01:00"
+          ]
+        ]
+      ],
+      "note": "Hours are from the site's own listing data; check before a late visit."
+    },
+    "geocodeQuery": "3489 16th St, San Francisco, California",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.76425,
+    "lng": -122.4306
+  },
+  {
+    "id": "sf-cubita",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Cubita",
+    "city": "San Francisco",
+    "neighborhood": "Mission",
+    "address": "2516 Mission Street",
+    "cuisine": "Cuban-inspired rooftop bar and restaurant",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": null,
+    "setting": "outside",
+    "vibes": [
+      "social",
+      "romantic"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "closedDays": [
+      1,
+      2
+    ],
+    "bookingNeeded": false,
+    "tips": "A rooftop above Lolinda with city views.",
+    "url": "https://www.cubitasf.com/location/cubita/",
+    "sourceUrl": "https://www.cubitasf.com/",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ],
+        [],
+        [],
+        [
+          [
+            "17:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ]
+      ],
+      "note": "Happy hour Wednesday to Friday, 5 to 6:30 pm."
+    },
+    "geocodeQuery": "2516 Mission Street, San Francisco, California",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.75665,
+    "lng": -122.41922
+  },
+  {
+    "id": "sf-reems-mission",
+    "kinds": [
+      "cheap-eats-crawl",
+      "dessert-crawl"
+    ],
+    "name": "Reem's California (Mission)",
+    "city": "San Francisco",
+    "neighborhood": "Mission",
+    "address": "2901 Mission St.",
+    "cuisine": "Arab street food and bakery, fresh bread daily",
+    "cuisineFamily": "mediterranean",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 45,
+    "bestTime": "morning",
+    "closedDays": [
+      2
+    ],
+    "bookingNeeded": false,
+    "tips": "Bread is baked fresh every day; open until 8 pm Wednesday to Saturday.",
+    "url": "https://www.reemscalifornia.com/visit",
+    "sourceUrl": "https://www.sfchronicle.com/projects/2026/top-100-best-restaurants-san-francisco-bay-area/",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "15:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "15:00"
+          ]
+        ],
+        [],
+        [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ]
+      ]
+    },
+    "geocodeQuery": "2901 Mission St., San Francisco, California",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.75054,
+    "lng": -122.41814
+  },
+  {
+    "id": "sf-black-jet-baking",
+    "kinds": [
+      "dessert-crawl",
+      "takeout-park-picnic"
+    ],
+    "name": "Black Jet Baking Co.",
+    "city": "San Francisco",
+    "neighborhood": "Bernal Heights",
+    "address": "833 Cortland Ave",
+    "cuisine": "Bakery: pies, cakes, cupcakes, pastries and sandwiches",
+    "cuisineFamily": "bakery-dessert",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "minutes": 30,
+    "bestTime": "morning",
+    "closedDays": [
+      1,
+      2
+    ],
+    "bookingNeeded": false,
+    "tips": "Pick up pastries and sandwiches, then walk up to Bernal Heights Park.",
+    "url": "https://www.blackjetbakery.com/",
+    "sourceUrl": "https://www.7x7.com/the-big-sweet-2026-2678664036.html",
+    "hours": {
+      "week": [
+        [
+          [
+            "07:00",
+            "15:00"
+          ]
+        ],
+        [],
+        [],
+        [
+          [
+            "07:00",
+            "15:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "15:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "15:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "15:00"
+          ]
+        ]
+      ],
+      "note": "Christmas week it opens Tuesday to Thursday, December 22 to 24, 7 am to 3 pm."
+    },
+    "geocodeQuery": "833 Cortland Ave, San Francisco, California",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.73909,
+    "lng": -122.41414
+  },
+  {
+    "id": "sf-bravo-pizza-excelsior",
+    "kinds": [
+      "cheap-eats-crawl",
+      "takeout-park-picnic"
+    ],
+    "name": "Bravo Pizza",
+    "city": "San Francisco",
+    "neighborhood": "Excelsior",
+    "address": "5145 Mission St",
+    "cuisine": "Pizza",
+    "cuisineFamily": "pizza-italian",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "chill"
+    ],
+    "minutes": 45,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "An Excelsior pizzeria since 1963; take a pie to McLaren Park.",
+    "url": "https://www.bravopizzaofsanfrancisco.com/",
+    "sourceUrl": "https://missionlocal.org/2026/01/excelsior-buzz-bravo-pizza-los-olivos-claudios-auto-repair/",
+    "geocodeQuery": "5145 Mission St, San Francisco, California",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.71655,
+    "lng": -122.44076
+  },
+  {
+    "id": "sf-bissap-baobab",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Bissap Baobab",
+    "city": "San Francisco",
+    "neighborhood": "Mission",
+    "address": "2243 Mission St",
+    "cuisine": "Senegalese",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "adventurous"
+    ],
+    "minutes": 120,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Live music Wednesday to Sunday; DJ nights run late on weekends.",
+    "url": "https://www.bissapbaobab.com/",
+    "sourceUrl": "https://missionlocal.org/2023/06/review-bissap-baobab-whats-old-is-new-again/",
+    "hours": {
+      "week": [
+        [
+          [
+            "17:30",
+            "22:00"
+          ]
+        ],
+        [],
+        [],
+        [],
+        [
+          [
+            "17:30",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "17:30",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "17:30",
+            "22:00"
+          ]
+        ]
+      ],
+      "note": "The regular menu is served Thursday to Sunday; Monday to Wednesday is private dining by reservation."
+    },
+    "geocodeQuery": "2243 Mission St, San Francisco, California",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.76112,
+    "lng": -122.41915
+  }
+]

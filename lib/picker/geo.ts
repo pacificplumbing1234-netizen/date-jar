@@ -73,8 +73,13 @@ export function estimateDrive(from: Point, to: Point, pace: DrivePace = CITY_PAC
   const km = kmBetween(from, to);
   const a = regionOf(from);
   const b = regionOf(to);
-  const crossesBay = Boolean(pace.bay) && (a === "eastbay") !== (b === "eastbay");
-  const minutes = Math.round(km * pace.minutesPerKm + pace.plusMinutes + (crossesBay ? BRIDGE_MINUTES : 0));
+  // Over the water between the east side and the west (the Bay Bridge, the San Mateo, the Richmond):
+  // a toll, and the bridge's own minutes. The Golden Gate, between the city or the Peninsula and
+  // Marin: a toll too, but the straight line already covers its drive.
+  const overWater = (a === "eastbay") !== (b === "eastbay");
+  const goldenGate = !overWater && a !== "eastbay" && (a === "marin") !== (b === "marin");
+  const crossesBay = Boolean(pace.bay) && (overWater || goldenGate);
+  const minutes = Math.round(km * pace.minutesPerKm + pace.plusMinutes + (pace.bay && overWater ? BRIDGE_MINUTES : 0));
   return { km, minutes, crossesBay, from: a, to: b };
 }
 

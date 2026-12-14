@@ -1,0 +1,2999 @@
+[
+  {
+    "city": "San Francisco",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "sf-burma-superstar",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Burma Superstar",
+    "neighborhood": "Inner Richmond",
+    "address": "309 Clement St",
+    "geocodeQuery": "309 Clement Street, San Francisco, California",
+    "cuisine": "Burmese homestyle cooking",
+    "costForTwo": [
+      33,
+      57
+    ],
+    "setting": "either",
+    "vibes": [
+      "social",
+      "cozy"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Book through the site, or join its online waitlist when tables are full.",
+    "url": "https://www.burmasuperstar.com/",
+    "sourceUrl": "https://www.theinfatuation.com/san-francisco/reviews/burma-superstar",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:30",
+            "15:00"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "14:30"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "14:30"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "14:30"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "14:30"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "15:00"
+          ],
+          [
+            "17:00",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "15:00"
+          ],
+          [
+            "17:00",
+            "21:30"
+          ]
+        ]
+      ],
+      "note": "Dine-in hours. A 5.5% charge for the city health care ordinance is added to every bill."
+    },
+    "lat": 37.78291,
+    "lng": -122.46257
+  },
+  {
+    "city": "San Francisco",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "sf-chapeau",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Chapeau!",
+    "neighborhood": "Inner Richmond",
+    "address": "126 Clement Street",
+    "geocodeQuery": "126 Clement Street, San Francisco, California",
+    "cuisine": "Traditional French cuisine",
+    "cuisineFamily": "french",
+    "costForTwo": [
+      76,
+      108
+    ],
+    "setting": "inside",
+    "vibes": [
+      "romantic",
+      "cozy"
+    ],
+    "minutes": 120,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Three courses for $75 or four for $90 from the regular menu.",
+    "url": "https://www.chapeausf.com/",
+    "sourceUrl": "https://www.theinfatuation.com/san-francisco/reviews/chapeau",
+    "hours": {
+      "week": [
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [],
+        [],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ]
+      ],
+      "note": "Times are the reservation hours the site gives. A 6% surcharge is added to the bill.",
+      "closed": [
+        {
+          "from": "2026-12-25",
+          "to": "2026-12-25"
+        },
+        {
+          "from": "2027-01-01",
+          "to": "2027-01-01"
+        }
+      ]
+    },
+    "lat": 37.78338,
+    "lng": -122.4607
+  },
+  {
+    "city": "San Francisco",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "sf-kitchen-istanbul",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Kitchen Istanbul",
+    "neighborhood": "Inner Richmond",
+    "address": "349 Clement St",
+    "geocodeQuery": "349 Clement Street, San Francisco, California",
+    "cuisine": "Flavors of Turkey: mezzes, charcoal-grilled kebaps and hearty entrees",
+    "cuisineFamily": "mediterranean",
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "romantic"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Order mezzes to share; the wine list runs to hundreds of bottles.",
+    "url": "https://www.kitchenistanbulsf.com/",
+    "sourceUrl": "https://guide.michelin.com/us/en/california/san-francisco/restaurants/page/2",
+    "costForTwo": null,
+    "hours": {
+      "week": [
+        [
+          [
+            "17:00",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:30"
+          ]
+        ],
+        [],
+        [],
+        [
+          [
+            "17:00",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:30"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.78289,
+    "lng": -122.4632
+  },
+  {
+    "city": "San Francisco",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "sf-mandalay",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Mandalay",
+    "neighborhood": "Inner Richmond",
+    "address": "4348 California St",
+    "geocodeQuery": "4348 California Street, San Francisco, California",
+    "cuisine": "Burmese cuisine",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "cozy"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Closed Tuesdays; lunch is only Friday to Sunday.",
+    "url": "https://mandalaysf.com/",
+    "sourceUrl": "https://www.theinfatuation.com/san-francisco/guides/best-richmond-restaurants-sf",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:30",
+            "15:00"
+          ],
+          [
+            "16:30",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "16:30",
+            "20:30"
+          ]
+        ],
+        [],
+        [
+          [
+            "16:30",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "16:30",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "15:00"
+          ],
+          [
+            "16:30",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "15:00"
+          ],
+          [
+            "16:30",
+            "20:30"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.78522,
+    "lng": -122.46433
+  },
+  {
+    "city": "San Francisco",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "sf-wako",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Wako",
+    "neighborhood": "Inner Richmond",
+    "address": "211 Clement Street",
+    "geocodeQuery": "211 Clement Street, San Francisco, California",
+    "cuisine": "Sushi omakase and sushi tasting",
+    "cuisineFamily": "japanese",
+    "costForTwo": [
+      250,
+      330
+    ],
+    "setting": "inside",
+    "vibes": [
+      "romantic"
+    ],
+    "minutes": 120,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Twenty seats and two-hour seatings; late cancellations are charged, so book with care.",
+    "url": "https://www.sushiwakosf.com/",
+    "sourceUrl": "https://www.theinfatuation.com/san-francisco/guides/best-richmond-restaurants-sf",
+    "hours": {
+      "week": [
+        [
+          [
+            "17:30",
+            "22:00"
+          ]
+        ],
+        [],
+        [],
+        [
+          [
+            "17:30",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "17:30",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "17:30",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "17:30",
+            "22:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.78299,
+    "lng": -122.46144
+  },
+  {
+    "city": "San Francisco",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "sf-rose-pizzeria",
+    "kinds": [
+      "new-restaurant"
+    ],
+    "name": "Rose Pizzeria",
+    "neighborhood": "Inner Richmond",
+    "address": "1 Clement St",
+    "geocodeQuery": "1 Clement Street, San Francisco, California",
+    "cuisine": "Pizza with old-school flavors, and wine",
+    "cuisineFamily": "pizza-italian",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "cozy"
+    ],
+    "minutes": 75,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "opened": "2026-04",
+    "tips": "Book on Resy; walk-ins may wait up to an hour from 5 to 7:30 pm.",
+    "url": "https://www.rosepizzeria.com/location-sanfrancisco",
+    "sourceUrl": "https://www.theinfatuation.com/san-francisco/guides/best-new-restaurants-san-francisco-2026",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.78306,
+    "lng": -122.45922
+  },
+  {
+    "city": "San Francisco",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "sf-cantina-los-mayas",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Cantina Los Mayas",
+    "neighborhood": "Inner Richmond",
+    "address": "431 Balboa St",
+    "geocodeQuery": "431 Balboa Street, San Francisco, California",
+    "cuisine": "Yucatecan-Mexican cuisine with an all-Mexican wine list",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "romantic"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "The city's first all-Mexican wine bar; ask for a Valle de Guadalupe bottle.",
+    "url": "https://www.cantinalosmayas.com/",
+    "sourceUrl": "https://www.theinfatuation.com/san-francisco/guides/best-richmond-restaurants-sf",
+    "hours": {
+      "week": [
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [],
+        [],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "22:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.777,
+    "lng": -122.4635
+  },
+  {
+    "city": "San Francisco",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "sf-lokma",
+    "kinds": [
+      "brunch",
+      "dinner-out"
+    ],
+    "name": "Lokma",
+    "neighborhood": "Outer Richmond",
+    "address": "1801 Clement Street",
+    "geocodeQuery": "1801 Clement Street, San Francisco, California",
+    "cuisine": "Turkish and Mediterranean",
+    "cuisineFamily": "mediterranean",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "minutes": 75,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "tips": "Brunch runs Thursday to Sunday; the Turkish breakfast for two is $42.",
+    "url": "https://www.lokmasf.com/visit",
+    "sourceUrl": "https://www.theinfatuation.com/san-francisco/guides/best-richmond-restaurants-sf",
+    "hours": {
+      "week": [
+        [
+          [
+            "09:30",
+            "14:30"
+          ],
+          [
+            "16:00",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "14:00"
+          ],
+          [
+            "16:00",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "14:00"
+          ],
+          [
+            "16:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "09:30",
+            "14:30"
+          ],
+          [
+            "16:00",
+            "21:00"
+          ]
+        ]
+      ],
+      "note": "The site shows two schedules; these are the shorter ones. Reservations are for dinner only; brunch has an online waitlist."
+    },
+    "lat": 37.78218,
+    "lng": -122.47861
+  },
+  {
+    "city": "San Francisco",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "sf-breadbelly",
+    "kinds": [
+      "brunch",
+      "dessert-crawl"
+    ],
+    "name": "Breadbelly",
+    "neighborhood": "Inner Richmond",
+    "address": "1408 Clement St",
+    "geocodeQuery": "1408 Clement Street, San Francisco, California",
+    "cuisine": "Asian and American bakery and cafe",
+    "cuisineFamily": "bakery-dessert",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "minutes": 45,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "tips": "Go for the kaya toast and an egg coffee.",
+    "url": "https://www.breadbellysf.com/",
+    "sourceUrl": "https://www.theinfatuation.com/san-francisco/guides/best-richmond-restaurants-sf",
+    "hours": {
+      "week": [
+        [
+          [
+            "08:00",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "14:00"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-25",
+          "to": "2026-12-25"
+        }
+      ],
+      "note": "Open Dec 24, Dec 31 and Jan 1."
+    },
+    "lat": 37.78271,
+    "lng": -122.47441
+  },
+  {
+    "city": "San Francisco",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "sf-cinderella-bakery",
+    "kinds": [
+      "cheap-eats-crawl",
+      "dessert-crawl"
+    ],
+    "name": "Cinderella Bakery & Cafe",
+    "neighborhood": "Inner Richmond",
+    "address": "436 Balboa Street",
+    "geocodeQuery": "436 Balboa Street, San Francisco, California",
+    "cuisine": "Russian bakery and cafe",
+    "cuisineFamily": "bakery-dessert",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "minutes": 45,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "tips": "Piroshki and pelmeni at the street-side tables, a honey cake to take home.",
+    "url": "https://cinderellabakery.com/",
+    "sourceUrl": "https://www.theinfatuation.com/san-francisco/guides/where-to-eat-near-golden-gate-park",
+    "hours": {
+      "week": [
+        [
+          [
+            "07:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "20:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.77737,
+    "lng": -122.46372
+  },
+  {
+    "city": "San Francisco",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "sf-dragon-beaux",
+    "kinds": [
+      "brunch",
+      "dinner-out"
+    ],
+    "name": "Dragon Beaux",
+    "neighborhood": "Outer Richmond",
+    "address": "5700 Geary Blvd",
+    "geocodeQuery": "5700 Geary Boulevard, San Francisco, California",
+    "cuisine": "Dim sum, tea and hot pot",
+    "cuisineFamily": "chinese",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social"
+    ],
+    "minutes": 90,
+    "bookingNeeded": false,
+    "tips": "Dim sum is the draw; weekends open at 10 am.",
+    "url": "https://dragonbeaux.com/",
+    "sourceUrl": "https://www.theinfatuation.com/san-francisco/guides/best-richmond-restaurants-sf",
+    "hours": {
+      "week": [
+        [
+          [
+            "10:00",
+            "15:00"
+          ],
+          [
+            "17:00",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "15:00"
+          ],
+          [
+            "17:00",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "15:00"
+          ],
+          [
+            "17:00",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "15:00"
+          ],
+          [
+            "17:00",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "15:00"
+          ],
+          [
+            "17:00",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "15:00"
+          ],
+          [
+            "17:00",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "15:00"
+          ],
+          [
+            "17:00",
+            "20:30"
+          ]
+        ]
+      ],
+      "note": "The site shows three schedules; these are the shortest. Open Dec 24, 25, 31 and Jan 1, with lunch ending at 2:45 pm."
+    },
+    "lat": 37.7805,
+    "lng": -122.48071
+  },
+  {
+    "city": "San Francisco",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "sf-pizzetta-211",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Pizzetta 211",
+    "neighborhood": "Outer Richmond",
+    "address": "211 23rd Ave.",
+    "geocodeQuery": "211 23rd Avenue, San Francisco, California",
+    "cuisine": "Pizzas with biweekly specials, salads and housemade desserts",
+    "cuisineFamily": "pizza-italian",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy"
+    ],
+    "minutes": 60,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Walk-ins welcome; the specials change every two weeks.",
+    "url": "https://www.pizzetta211.com/",
+    "sourceUrl": "https://www.theinfatuation.com/san-francisco/guides/best-richmond-restaurants-sf",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "14:30"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "14:30"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "14:30"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "14:30"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "14:30"
+          ],
+          [
+            "17:00",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:30"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.78371,
+    "lng": -122.483
+  },
+  {
+    "city": "San Francisco",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "sf-the-laundromat",
+    "kinds": [
+      "dinner-out",
+      "cheap-eats-crawl"
+    ],
+    "name": "The Laundromat",
+    "neighborhood": "Outer Richmond",
+    "address": "3725 Balboa Street",
+    "geocodeQuery": "3725 Balboa Street, San Francisco, California",
+    "cuisine": "Bagels, pizza, beer, wine",
+    "cuisineFamily": "pizza-italian",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 75,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "No reservations; pizza and wine at night, bagels to go by day.",
+    "url": "https://www.thelaundromatsf.com/hours",
+    "sourceUrl": "https://www.theinfatuation.com/san-francisco/guides/best-richmond-restaurants-sf",
+    "hours": {
+      "week": [
+        [
+          [
+            "09:00",
+            "14:00"
+          ],
+          [
+            "17:00",
+            "20:00"
+          ]
+        ],
+        [],
+        [],
+        [
+          [
+            "08:00",
+            "14:00"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "14:00"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "14:00"
+          ],
+          [
+            "17:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "14:00"
+          ],
+          [
+            "17:00",
+            "22:00"
+          ]
+        ]
+      ],
+      "note": "Mornings are bagels to go; dinner is from 5 pm."
+    },
+    "lat": 37.77545,
+    "lng": -122.49888
+  },
+  {
+    "city": "San Francisco",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "sf-pearl-6101",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Pearl 6101",
+    "neighborhood": "Outer Richmond",
+    "address": "6101 California Street",
+    "geocodeQuery": "6101 California Street, San Francisco, California",
+    "cuisine": "California inspired Mediterranean cooking",
+    "cuisineFamily": "mediterranean",
+    "costForTwo": [
+      54,
+      70
+    ],
+    "setting": "inside",
+    "vibes": [
+      "romantic",
+      "cozy"
+    ],
+    "minutes": 120,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Open every night; book on Resy through the site.",
+    "url": "https://www.pearl6101.com/",
+    "sourceUrl": "https://guide.michelin.com/us/en/california/san-francisco/restaurants/page/3",
+    "hours": {
+      "week": [
+        [
+          [
+            "17:00",
+            "21:15"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:15"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:15"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:15"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:15"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:15"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:15"
+          ]
+        ]
+      ],
+      "note": "A 4.5% surcharge for employee health benefits is added to all items."
+    },
+    "lat": 37.78386,
+    "lng": -122.483
+  },
+  {
+    "city": "San Francisco",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "sf-thanh-long",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Thanh Long",
+    "neighborhood": "Outer Sunset",
+    "address": "4101 Judah St",
+    "geocodeQuery": "4101 Judah Street, San Francisco, California",
+    "cuisine": "Vietnamese-American, known for garlic noodles and roasted crab",
+    "cuisineFamily": "vietnamese",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "romantic"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Roasted crab and garlic noodles are the reason to come; book on OpenTable.",
+    "url": "https://www.thanhlongsf.com/",
+    "sourceUrl": "https://www.theinfatuation.com/san-francisco/guides/best-restaurants-in-the-sunset",
+    "hours": {
+      "week": [
+        [
+          [
+            "16:30",
+            "20:00"
+          ]
+        ],
+        [],
+        [],
+        [
+          [
+            "16:30",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "16:30",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "16:30",
+            "20:45"
+          ]
+        ],
+        [
+          [
+            "16:30",
+            "20:45"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.76018,
+    "lng": -122.5061
+  },
+  {
+    "city": "San Francisco",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "sf-outerlands",
+    "kinds": [
+      "dinner-out",
+      "brunch"
+    ],
+    "name": "Outerlands",
+    "neighborhood": "Outer Sunset",
+    "address": "4001 Judah Street",
+    "geocodeQuery": "4001 Judah Street, San Francisco, California",
+    "cuisine": "Locally sourced, organic fare",
+    "cuisineFamily": "american",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "cozy",
+      "romantic"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Boules from 5 pm Wednesday to Sunday; Wednesday is burger night.",
+    "url": "https://www.outerlandssf.com/",
+    "sourceUrl": "https://guide.michelin.com/us/en/california/san-francisco/restaurants/page/3",
+    "hours": {
+      "week": [
+        [
+          [
+            "09:30",
+            "14:00"
+          ],
+          [
+            "16:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "09:30",
+            "14:00"
+          ],
+          [
+            "16:30",
+            "21:30"
+          ]
+        ]
+      ],
+      "note": "Brunch is first come, first served; dinner takes reservations. Mondays bring a smaller menu."
+    },
+    "lat": 37.76025,
+    "lng": -122.50503
+  },
+  {
+    "city": "San Francisco",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "sf-hook-fish-co",
+    "kinds": [
+      "cheap-eats-crawl",
+      "takeout-park-picnic"
+    ],
+    "name": "Hook Fish Co.",
+    "neighborhood": "Outer Sunset",
+    "address": "4542 Irving St.",
+    "geocodeQuery": "4542 Irving Street, San Francisco, California",
+    "cuisine": "Seafood, with the story of where each fish was caught",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "chill",
+      "social"
+    ],
+    "minutes": 45,
+    "bookingNeeded": false,
+    "tips": "Order to go and eat in Golden Gate Park, a block north.",
+    "url": "https://www.hookfishco.com/",
+    "sourceUrl": "https://www.theinfatuation.com/san-francisco/guides/best-restaurants-in-the-sunset",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.76239,
+    "lng": -122.50686
+  },
+  {
+    "city": "San Francisco",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "sf-palm-city",
+    "kinds": [
+      "cheap-eats-crawl",
+      "takeout-park-picnic"
+    ],
+    "name": "Palm City",
+    "neighborhood": "Outer Sunset",
+    "address": "4055 Irving Street",
+    "geocodeQuery": "4055 Irving Street, San Francisco, California",
+    "cuisine": "Hoagies and natural wine",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "chill",
+      "social"
+    ],
+    "minutes": 60,
+    "bookingNeeded": false,
+    "tips": "Take a hoagie and a bottle to Golden Gate Park, a block north.",
+    "url": "https://www.palmcitywines.com/",
+    "sourceUrl": "https://www.theinfatuation.com/san-francisco/guides/where-to-eat-near-golden-gate-park",
+    "hours": {
+      "week": [
+        [
+          [
+            "12:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "21:00"
+          ]
+        ]
+      ],
+      "note": "Wednesday to Sunday food is served until 8 pm and wine until 9; Monday and Tuesday the kitchen runs until 9."
+    },
+    "lat": 37.76233,
+    "lng": -122.5016
+  },
+  {
+    "city": "San Francisco",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "sf-devils-teeth-baking",
+    "kinds": [
+      "brunch",
+      "dessert-crawl"
+    ],
+    "name": "Devil's Teeth Baking Company",
+    "neighborhood": "Outer Sunset",
+    "address": "3876 Noriega St.",
+    "geocodeQuery": "3876 Noriega Street, San Francisco, California",
+    "cuisine": "Bakery, breakfast sandwiches and pastries",
+    "cuisineFamily": "bakery-dessert",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "chill"
+    ],
+    "minutes": 30,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "tips": "Breakfast sandwiches to go, then a walk to Ocean Beach.",
+    "url": "https://www.devilsteethbakingcompany.com/",
+    "sourceUrl": "https://www.theinfatuation.com/san-francisco/guides/best-restaurants-in-the-sunset",
+    "hours": {
+      "week": [
+        [
+          [
+            "07:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "16:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.75313,
+    "lng": -122.50503
+  },
+  {
+    "city": "San Francisco",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "sf-zazie",
+    "kinds": [
+      "brunch",
+      "dinner-out"
+    ],
+    "name": "Zazie",
+    "neighborhood": "Cole Valley",
+    "address": "941 Cole Street",
+    "geocodeQuery": "941 Cole Street, San Francisco, California",
+    "cuisine": "Neighborhood bistro: American brunches, Provencal dinners",
+    "cuisineFamily": "french",
+    "costForTwo": [
+      74,
+      108
+    ],
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "romantic"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Tip free: menu prices include the staff's pay. Dinner takes reservations, brunch does not.",
+    "url": "https://www.zaziesf.com/hours.html",
+    "sourceUrl": "https://www.theinfatuation.com/san-francisco/guides/best-restaurants-cole-valley",
+    "hours": {
+      "week": [
+        [
+          [
+            "09:00",
+            "15:00"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "14:00"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "14:00"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "14:00"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "14:00"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "14:00"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "15:00"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ]
+      ],
+      "note": "Brunch on holidays runs 9 am to 3 pm. A special Christmas Eve dinner is listed."
+    },
+    "lat": 37.76531,
+    "lng": -122.45011
+  },
+  {
+    "city": "San Francisco",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "sf-ice-cream-bar-cole-valley",
+    "kinds": [
+      "dessert-crawl"
+    ],
+    "name": "The Ice Cream Bar",
+    "neighborhood": "Cole Valley",
+    "address": "815 Cole Street",
+    "geocodeQuery": "815 Cole Street, San Francisco, California",
+    "cuisine": "1930s-style soda fountain: ice cream and baked goods made in house",
+    "cuisineFamily": "bakery-dessert",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "romantic"
+    ],
+    "minutes": 45,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "A full-service 1930s-style soda fountain, everything made in house. Closed Monday and Tuesday.",
+    "url": "https://www.theicecreambarsf.com/",
+    "sourceUrl": "https://www.theinfatuation.com/san-francisco/reviews/the-ice-cream-bar-soda-fountain",
+    "hours": {
+      "week": [
+        [
+          [
+            "13:00",
+            "22:00"
+          ]
+        ],
+        [],
+        [],
+        [
+          [
+            "14:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "14:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "14:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "13:00",
+            "22:00"
+          ]
+        ]
+      ],
+      "note": "The site asks you to check back for updated hours."
+    },
+    "lat": 37.76645,
+    "lng": -122.45035
+  },
+  {
+    "city": "San Francisco",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "sf-cha-cha-cha",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Cha Cha Cha",
+    "neighborhood": "Haight-Ashbury",
+    "address": "1801 Haight Street",
+    "geocodeQuery": "1801 Haight Street, San Francisco, California",
+    "cuisine": "Caribbean tapas and full bar",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "adventurous"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Share Caribbean tapas and sangria; open until 10:30 pm or later every night.",
+    "url": "https://www.chachachasf.com/",
+    "sourceUrl": "https://www.sf.gov/perfect-legacy-business-day-around-haight-ashbury-and-cole-valley",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:30",
+            "22:30"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "22:30"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "22:30"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "22:30"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "23:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.76918,
+    "lng": -122.45205
+  },
+  {
+    "city": "San Francisco",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "sf-sandys-haight",
+    "kinds": [
+      "cheap-eats-crawl",
+      "takeout-park-picnic"
+    ],
+    "name": "Sandy's",
+    "neighborhood": "Haight-Ashbury",
+    "address": "1457 Haight Street",
+    "geocodeQuery": "1457 Haight Street, San Francisco, California",
+    "cuisine": "Muffulettas and New Orleans-inspired comfort food",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "chill"
+    ],
+    "minutes": 45,
+    "bookingNeeded": false,
+    "tips": "Take muffulettas up to Buena Vista Park, a few blocks east.",
+    "url": "https://www.sandysmuffs.com/",
+    "sourceUrl": "https://www.theinfatuation.com/san-francisco/guides/where-to-eat-near-golden-gate-park",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.76991,
+    "lng": -122.44632
+  },
+  {
+    "city": "San Francisco",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "sf-ebisu",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Ebisu",
+    "neighborhood": "Inner Sunset",
+    "address": "1283 9th Ave",
+    "geocodeQuery": "1283 9th Avenue, San Francisco, California",
+    "cuisine": "Authentic Japanese and sushi",
+    "cuisineFamily": "japanese",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "cozy"
+    ],
+    "minutes": 75,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "No reservations; family run for 40 years. Closed Sunday and Monday.",
+    "url": "https://ebisusushi.com/",
+    "sourceUrl": "https://www.theinfatuation.com/san-francisco/guides/where-to-eat-near-golden-gate-park",
+    "hours": {
+      "week": [
+        [],
+        [],
+        [
+          [
+            "11:30",
+            "14:00"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "14:00"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "14:00"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "14:00"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "14:00"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.76446,
+    "lng": -122.46659
+  },
+  {
+    "city": "San Francisco",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "sf-arsicault-bakery",
+    "kinds": [
+      "dessert-crawl",
+      "brunch"
+    ],
+    "name": "Arsicault Bakery",
+    "neighborhood": "Inner Richmond",
+    "address": "397 Arguello Blvd",
+    "geocodeQuery": "397 Arguello Boulevard, San Francisco, California",
+    "cuisine": "French bakery",
+    "cuisineFamily": "bakery-dessert",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "minutes": 30,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "tips": "Croissants to take into Golden Gate Park, a short walk south.",
+    "url": "https://arsicault-bakery.com/locations/",
+    "sourceUrl": "https://www.theinfatuation.com/san-francisco/guides/where-to-eat-near-golden-gate-park",
+    "hours": {
+      "week": [
+        [
+          [
+            "08:00",
+            "15:30"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "15:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "15:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "15:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "15:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "15:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "15:30"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-25",
+          "to": "2026-12-25"
+        },
+        {
+          "from": "2027-01-01",
+          "to": "2027-01-01"
+        }
+      ]
+    },
+    "lat": 37.78341,
+    "lng": -122.45923
+  },
+  {
+    "city": "San Francisco",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "sf-joes-ice-cream",
+    "kinds": [
+      "dessert-crawl"
+    ],
+    "name": "Joe's Ice Cream",
+    "neighborhood": "Outer Richmond",
+    "address": "5420 Geary Blvd",
+    "geocodeQuery": "5420 Geary Boulevard, San Francisco, California",
+    "cuisine": "Ice cream parlor with a grill",
+    "cuisineFamily": "bakery-dessert",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "chill",
+      "cozy"
+    ],
+    "minutes": 30,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Ice cream until 9 or 10 pm; the grill closes at 8, Sundays at 7.",
+    "url": "https://www.joesicecream.com/",
+    "sourceUrl": "https://www.theinfatuation.com/san-francisco/reviews/joes-ice-cream",
+    "hours": {
+      "week": [
+        [
+          [
+            "12:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ]
+      ],
+      "note": "The grill keeps shorter hours: 11 am to 8 pm, Sunday noon to 7 pm."
+    },
+    "lat": 37.78082,
+    "lng": -122.47783
+  },
+  {
+    "city": "San Francisco",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "sf-black-jet-luncheonette",
+    "kinds": [
+      "new-restaurant",
+      "brunch"
+    ],
+    "name": "Black Jet Luncheonette",
+    "neighborhood": "Outer Sunset",
+    "address": "4033 Judah St",
+    "geocodeQuery": "4033 Judah Street, San Francisco, California",
+    "cuisine": "Sandwiches, pastries, coffee, cake and pie",
+    "cuisineFamily": "bakery-dessert",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "chill",
+      "cozy"
+    ],
+    "minutes": 45,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "opened": "2026-10-23",
+    "tips": "The Outer Sunset outpost of Black Jet Baking; open Thursday to Sunday only.",
+    "url": "https://www.blackjetluncheonette.com/",
+    "sourceUrl": "https://missionlocal.org/2026/10/sf-sunset-buzz-inle-vincenzo-capuano-pizza/",
+    "hours": {
+      "week": [
+        [
+          [
+            "07:00",
+            "15:00"
+          ]
+        ],
+        [],
+        [],
+        [],
+        [
+          [
+            "07:00",
+            "15:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "15:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "15:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.76025,
+    "lng": -122.50539
+  },
+  {
+    "city": "San Francisco",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "sf-clementina",
+    "kinds": [
+      "new-restaurant"
+    ],
+    "name": "Clementina",
+    "neighborhood": "Inner Richmond",
+    "address": "343 Clement St",
+    "geocodeQuery": "343 Clement Street, San Francisco, California",
+    "cuisine": "Italian-inspired, with a naturally gluten-free menu",
+    "cuisineFamily": "pizza-italian",
+    "costForTwo": [
+      54,
+      98
+    ],
+    "setting": "inside",
+    "vibes": [
+      "romantic",
+      "cozy"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "opened": "2026-03-12",
+    "tips": "Everything is gluten free, pizza and pasta included. Happy hour is 4 to 5 pm.",
+    "url": "https://www.clementinasf.com/",
+    "sourceUrl": "https://richmondsunsetnews.com/2026/04/09/everything-nice-new-openings-in-the-richmond/",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:30",
+            "14:30"
+          ],
+          [
+            "16:00",
+            "21:00"
+          ]
+        ],
+        [],
+        [],
+        [
+          [
+            "16:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "14:30"
+          ],
+          [
+            "16:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "14:30"
+          ],
+          [
+            "16:00",
+            "22:00"
+          ]
+        ]
+      ],
+      "note": "Dinner from 5 pm after a 4 to 5 pm happy hour; lunch Friday to Sunday. A Christmas Eve menu is offered."
+    },
+    "lat": 37.78283,
+    "lng": -122.46273
+  },
+  {
+    "city": "San Francisco",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "sf-muukata-6395",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Muu Ka Ta 6395",
+    "neighborhood": "Inner Richmond",
+    "address": "4217 Geary Blvd",
+    "geocodeQuery": "4217 Geary Boulevard, San Francisco, California",
+    "cuisine": "Mu kratha: Thai tabletop grill with soup around the pan",
+    "cuisineFamily": "lao-thai",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "adventurous"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Grill pork at the table while the broth cooks around it; open until midnight nightly.",
+    "url": "https://www.muukata6395.com/",
+    "sourceUrl": "https://www.theinfatuation.com/san-francisco/guides/best-richmond-restaurants-sf",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "15:00"
+          ],
+          [
+            "17:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "15:00"
+          ],
+          [
+            "17:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "15:00"
+          ],
+          [
+            "17:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "15:00"
+          ],
+          [
+            "17:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "15:00"
+          ],
+          [
+            "17:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "15:00"
+          ],
+          [
+            "17:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "15:00"
+          ],
+          [
+            "17:00",
+            "24:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.7807,
+    "lng": -122.46463
+  },
+  {
+    "city": "San Francisco",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "sf-tommys-mexican",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Tommy's Mexican Restaurant",
+    "neighborhood": "Outer Richmond",
+    "address": "5929 Geary Blvd",
+    "geocodeQuery": "5929 Geary Boulevard, San Francisco, California",
+    "cuisine": "Yucatan cuisine, with the original Tommy's margarita and a deep tequila list",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Family run since 1965 and home of the original Tommy's margarita; call to reserve.",
+    "url": "https://www.tommysmexican.com/",
+    "sourceUrl": "https://www.theinfatuation.com/san-francisco/reviews/tommys-mexican-restaurant",
+    "hours": {
+      "week": [
+        [
+          [
+            "13:00",
+            "20:30"
+          ]
+        ],
+        [],
+        [],
+        [
+          [
+            "17:00",
+            "20:30"
+          ]
+        ],
+        [],
+        [
+          [
+            "17:00",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "13:00",
+            "20:30"
+          ]
+        ]
+      ],
+      "note": "The site lists \"Wednesday/Friday\" 5 to 8:30 pm, so Thursday is not clear; call before a Thursday visit."
+    },
+    "lat": 37.7799,
+    "lng": -122.48312
+  },
+  {
+    "city": "San Francisco",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "sf-pacific-cafe",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Pacific Cafe",
+    "neighborhood": "Outer Richmond",
+    "address": "7000 Geary Blvd",
+    "geocodeQuery": "7000 Geary Boulevard, San Francisco, California",
+    "cuisine": "Fresh fish and seafood, since 1974",
+    "costForTwo": [
+      62,
+      84
+    ],
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "romantic"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "No reservations, but a free glass of wine while you wait.",
+    "url": "https://pacificcafesf.com/",
+    "sourceUrl": "https://www.kqed.org/checkplease/176/pacific-cafe-restaurant-info",
+    "hours": {
+      "week": [
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [],
+        [],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.77984,
+    "lng": -122.49459
+  },
+  {
+    "city": "San Francisco",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "sf-b-star",
+    "kinds": [
+      "dinner-out",
+      "brunch"
+    ],
+    "name": "B Star",
+    "neighborhood": "Inner Richmond",
+    "address": "127 Clement St.",
+    "geocodeQuery": "127 Clement Street, San Francisco, California",
+    "cuisine": "Pan-Asian restaurant and bar",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Burma Superstar's sister restaurant, down Clement; weekend brunch opens at 10 am.",
+    "url": "https://www.bstarbar.com/",
+    "sourceUrl": "https://www.theinfatuation.com/san-francisco/reviews/b-star-bar",
+    "hours": {
+      "week": [
+        [
+          [
+            "10:00",
+            "15:00"
+          ],
+          [
+            "17:00",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "15:00"
+          ],
+          [
+            "17:00",
+            "21:30"
+          ]
+        ],
+        [],
+        [
+          [
+            "11:30",
+            "15:00"
+          ],
+          [
+            "17:00",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "15:00"
+          ],
+          [
+            "17:00",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "15:00"
+          ],
+          [
+            "17:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "15:00"
+          ],
+          [
+            "17:00",
+            "22:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.783,
+    "lng": -122.46068
+  },
+  {
+    "city": "San Francisco",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "sf-fiorella-sunset",
+    "kinds": [
+      "dinner-out",
+      "brunch"
+    ],
+    "name": "Fiorella (Sunset)",
+    "neighborhood": "Inner Sunset",
+    "address": "1240 9th Ave.",
+    "geocodeQuery": "1240 9th Avenue, San Francisco, California",
+    "cuisine": "Neighborhood Italian: wood-fired pizza, handmade pasta, spritz cocktails",
+    "cuisineFamily": "pizza-italian",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "cozy"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Book ahead; a few tables are kept for walk-ins.",
+    "url": "https://www.fiorella-sf.com/",
+    "sourceUrl": "https://www.theinfatuation.com/san-francisco/reviews/fiorella-sunset",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "14:30"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "14:30"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.76517,
+    "lng": -122.46609
+  },
+  {
+    "city": "San Francisco",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "sf-bare-bones",
+    "kinds": [
+      "new-restaurant"
+    ],
+    "name": "Bare Bones",
+    "neighborhood": "Parkside",
+    "address": "2325 Taraval St",
+    "geocodeQuery": "2325 Taraval Street, San Francisco, California",
+    "cuisine": "Rotisserie chicken and porchetta",
+    "cuisineFamily": "american",
+    "costForTwo": [
+      36,
+      60
+    ],
+    "setting": "inside",
+    "vibes": [
+      "chill",
+      "social"
+    ],
+    "minutes": 60,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "opened": "2026-10",
+    "tips": "A whole achiote-roasted chicken is $32 with two sauces; a half is $18.",
+    "url": "https://www.barebones-sf.com/",
+    "sourceUrl": "https://sfstandard.com/2026/10/25/bare-bones-rotisserie-sunset-porchetta/",
+    "hours": {
+      "week": [
+        [
+          [
+            "16:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [],
+        [],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "21:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.74215,
+    "lng": -122.49122
+  },
+  {
+    "city": "San Francisco",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "sf-pork-store-cafe",
+    "kinds": [
+      "brunch"
+    ],
+    "name": "Pork Store Cafe",
+    "neighborhood": "Haight-Ashbury",
+    "address": "1451 Haight St",
+    "geocodeQuery": "1451 Haight Street, San Francisco, California",
+    "cuisine": "American comfort food for breakfast and lunch",
+    "cuisineFamily": "american",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "minutes": 60,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "tips": "A breakfast spot since 1916; reservations are accepted.",
+    "url": "https://www.porkstorecafe.com/",
+    "sourceUrl": "https://www.theinfatuation.com/san-francisco/reviews/pork-store-cafe",
+    "hours": {
+      "week": [
+        [
+          [
+            "08:00",
+            "15:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "15:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.77002,
+    "lng": -122.44626
+  },
+  {
+    "city": "San Francisco",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "sf-parada-22",
+    "kinds": [
+      "cheap-eats-crawl",
+      "dinner-out"
+    ],
+    "name": "Parada 22",
+    "neighborhood": "Haight-Ashbury",
+    "address": "1805 Haight St",
+    "geocodeQuery": "1805 Haight Street, San Francisco, California",
+    "cuisine": "Puerto Rican, with a modern twist",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "cozy"
+    ],
+    "minutes": 75,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Try the mofongo or the popular pastelon.",
+    "url": "https://www.parada22.com/",
+    "sourceUrl": "https://www.theinfatuation.com/san-francisco/reviews/parada-22",
+    "lat": 37.76918,
+    "lng": -122.45205
+  },
+  {
+    "city": "San Francisco",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "sf-beit-rima-cole-valley",
+    "kinds": [
+      "cheap-eats-crawl"
+    ],
+    "name": "Beit Rima (Cole Valley)",
+    "neighborhood": "Cole Valley",
+    "address": "86 Carl St.",
+    "geocodeQuery": "86 Carl Street, San Francisco, California",
+    "cuisine": "Arabic comfort food",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "minutes": 60,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Counter service, no reservations; join the online waitlist from the site.",
+    "url": "https://www.beitrimasf.com/locations/",
+    "sourceUrl": "https://www.theinfatuation.com/san-francisco/guides/best-restaurants-cole-valley",
+    "lat": 37.76595,
+    "lng": -122.44967
+  },
+  {
+    "city": "San Francisco",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "sf-izakaya-sozai",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Izakaya Sozai",
+    "neighborhood": "Inner Sunset",
+    "address": "1500 Irving Street",
+    "geocodeQuery": "1500 Irving Street, San Francisco, California",
+    "cuisine": "Japanese izakaya and ramen: tonkotsu ramen, charcoal-grilled yakitori, small plates",
+    "cuisineFamily": "japanese",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "social"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Order yakitori and small plates to share, then finish with tonkotsu ramen.",
+    "url": "https://www.izakayasozai.com/about-us/",
+    "sourceUrl": "https://www.theinfatuation.com/san-francisco/reviews/izakaya-sozai",
+    "hours": {
+      "week": [
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "22:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.76383,
+    "lng": -122.47416
+  },
+  {
+    "city": "San Francisco",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "sf-hokkaido-sashimi-marketplace",
+    "kinds": [
+      "takeout-park-picnic"
+    ],
+    "name": "Hokkaido Sashimi Marketplace",
+    "neighborhood": "Outer Richmond",
+    "address": "5423 Geary Boulevard",
+    "geocodeQuery": "5423 Geary Boulevard, San Francisco, California",
+    "cuisine": "Japanese seafood market: sashimi, nigiri and platters to go",
+    "cuisineFamily": "japanese",
+    "costForTwo": null,
+    "setting": "outside",
+    "vibes": [
+      "chill"
+    ],
+    "minutes": 60,
+    "bookingNeeded": false,
+    "tips": "Pick up sashimi and nigiri, then walk south to Golden Gate Park.",
+    "url": "https://hokkaidosashimi.co/",
+    "sourceUrl": "https://www.theinfatuation.com/san-francisco/guides/where-to-eat-near-golden-gate-park",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "18:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "18:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "18:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "18:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "18:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "18:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "18:30"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.78011,
+    "lng": -122.47767
+  }
+]

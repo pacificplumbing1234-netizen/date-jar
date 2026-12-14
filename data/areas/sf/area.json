@@ -1,0 +1,40 @@
+{
+  "id": "sf",
+  "name": "San Francisco",
+  "covers": "San Francisco, Sausalito, Mill Valley and Pacifica",
+  "wideName": "Bay Area",
+  "nameSaid": "San Francisco",
+  "wideSaid": "the Bay Area",
+  "status": "open",
+  "timeZone": "America/Los_Angeles",
+  "start": {
+    "label": "Union Square",
+    "lat": 37.7879,
+    "lng": -122.4075
+  },
+  "box": {
+    "south": 37.38,
+    "west": -122.92,
+    "north": 38.19,
+    "east": -121.89
+  },
+  "neighbors": [
+    "eastbay"
+  ],
+  "rules": "bay",
+  "drive": {
+    "minutesPerKm": 1.7,
+    "plusMinutes": 6
+  },
+  "press": [
+    "sfgate.com",
+    "sfstandard.com",
+    "missionlocal.org",
+    "7x7.com",
+    "kqed.org",
+    "sfist.com",
+    "marinij.com",
+    "sfweekly.com",
+    "richmondsunsetnews.com"
+  ]
+}

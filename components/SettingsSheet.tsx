@@ -10,6 +10,7 @@ import { useState } from "react";
 import { toast } from "sonner";
 import { inBox, said, type AreaChoice } from "@/lib/area";
 import { currentPosition, geocodeAddress } from "@/lib/geocode-home";
+import { regionOf } from "@/lib/picker/geo";
 import type { Settings } from "@/lib/picker/types";
 import { APP_NAME } from "@/lib/site";
 import { CUISINE_LABEL, type Area, type CuisineFamily } from "@/lib/schema";
@@ -306,7 +307,7 @@ export function SettingsSheet({
         </div>
       )}
 
-      {area.rules === "bay" && (
+      {area.rules === "bay" && regionOf(area.start) !== "sf" && (
       <div className="field">
         <div className="field-label">Crossing the bay</div>
         <button

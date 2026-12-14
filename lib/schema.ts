@@ -483,6 +483,12 @@ export const SourceSchema = z.object({
   drop: z.array(z.string()).optional(),
   maxItems: z.number().int().positive().optional(),
   lookaheadDays: z.number().int().positive().optional(),
+  /**
+   * Other areas this feed also serves. One fetch, and each of those areas reads the listings for
+   * itself, keeping what is near it and placing it among its own zones (Funcheap covers the whole
+   * bay: the East Bay lists it, and San Francisco is served by it too).
+   */
+  alsoFor: z.array(id).optional(),
 });
 
 export const HiddenSchema = z.object({ ids: z.array(z.string()), urls: z.array(z.string()) });
@@ -518,6 +524,11 @@ export interface Catalog {
   recurring: Recurring[];
   annual: Annual[];
   places: Place[];
+  /**
+   * Ids of the spots, rules and events that come from a neighbor area (`neighbors` in area.json).
+   * They are offered as longer drives and weigh less in a draw, so a neighbor stays the exception.
+   */
+  away: string[];
   /** YYYY-MM-DD the site was built (Pacific), shown on the About page */
   builtOn: string;
 }

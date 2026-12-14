@@ -81,10 +81,10 @@ npm run area:new -- chico --name "Chico" --covers "Chico, Paradise and Oroville"
 
 Then open `area.json` and set anything else that is local:
 
-- `neighbors`: areas whose places should also be offered here, as longer drives. Read "Not built yet" below before using it.
+- `neighbors`: areas whose places, calendar and events are also offered here, as longer drives. A neighbor's ideas weigh less in a draw (`AWAY_WEIGHT` in `lib/picker/pick.ts`, 0.3 of an own idea's score), so they stay the exception (measured December 2026 with `.cache/sim/draws.ts`-style runs: at "up to an hour" the East Bay drew San Francisco about a third of the time, against 58% unweighted; at the usual half hour, never), and a draft neighbor is left out until it is opened. Name each other both ways where people really cross between two areas (the East Bay and San Francisco, December 2026). The same show listed by both areas' feeds is shown once, this area's copy first (same title, same day: `eventKey` in `lib/catalog.ts`). Each daily run places listings among its own zones and venues and its neighbors'. When a new area takes over places another area held (San Francisco took the East Bay's 17 places in the city and Marin, with its calendar, venues and zones), move them with their ids unchanged, because a saved date names a place by id.
 - `transit`: the local rail by name, if places are tagged easy by it.
 - `foodBar`: only to ask for fewer reviews in a small town (see "The food bar").
-- `rules`: leave it out. The only value is `"bay"`, for San Francisco Bay's bridges and tolls (an area near enough to drive over them sets it too, as Livermore does).
+- `rules`: leave it out. The only value is `"bay"`, for San Francisco Bay's bridges and tolls (an area near enough to drive over them sets it too, as Livermore does). Over the water between the east side and the west, a trip costs the toll and 15 minutes; over the Golden Gate (the city or the Peninsula to Marin) it costs the toll, and the straight line already covers the drive. "Include San Francisco" is only offered where the area's square is outside the city.
 - `drive`: how fast a straight-line km goes by car here, for the "about 20 min drive" on a card: minutes = km x `minutesPerKm` + `plusMinutes`. Left out it is a city's pace (1.6 and 5). Towns joined by freeways are quicker per km: Livermore is 0.85 and 7. Fit it to six or eight drives a local would know (the next town over, the far edge of the area), and check that the 30 minute reach takes in the towns people really think of as close.
 
 ### 2. Zones
@@ -95,7 +95,7 @@ Fill `places.json`: the town itself, each neighborhood a listing might name, and
 npm run geocode -- chico
 ```
 
-It fills the map points, inside the area's box, one request a second, cached. Read its "To review" list.
+It fills the map points, inside the area's box, one request a second, cached, and waits a minute when OpenStreetMap is busy. Read its "To review" list. While researchers are still writing, `-- <id> --zones-only` places only the zones and venues, and `--spots-only` leaves the calendar files alone, so no file is written under a researcher. A fallback answer can be far off (in San Francisco, "30 Pier" found Pier 45, and an address for Grace Cathedral found another hill): check each against its neighborhood, and try a named query ("Red's Java House") before an address.
 
 ### 3. Event feeds
 
@@ -107,13 +107,13 @@ Where to look, in the order that has paid off: the performing arts center, the c
 
 Addresses worth trying on a calendar page (all seen working in December 2026):
 
-- WordPress with The Events Calendar: `/events/?ical=1`. Full entries with times and venues.
+- WordPress with The Events Calendar: `/events/?ical=1`. Full entries with times and venues. The same calendar also answers at `/?post_type=tribe_events&ical=1`; where robots.txt keeps us out of `/events/`, that other door is a way around it and is not used (`events:discover` skips it).
 - The same sites' `/events/feed/` is usually titles and links with no date. Not usable: a listing without a date is dropped.
 - Bibliocommons libraries: `https://gateway.bibliocommons.com/v2/libraries/<library>/rss/events?locations=<branch>`, with `"dates": "fields"`: each item carries its own day, hours and branch.
 - CivicPlus city sites: `/RSSFeed.aspx?ModID=58&CID=All-calendar.xml`, also `"dates": "fields"`. Mostly meetings, which triage drops.
 - Trumba: `https://www.trumba.com/calendars/<name>.ics`. Localist and CampusGroups: `/events.ics`.
 
-Add each to `sources.json` (fields are explained in `pipeline/sources.ts`), with `place` set for a one-venue or one-town source, then:
+Add each to `sources.json` (fields are explained in `pipeline/sources.ts`), with `place` set for a one-venue or one-town source. A feed that covers more than one area (Funcheap covers the whole bay) is listed once, where it started, with `alsoFor` naming the other areas: it is fetched once, and each of those areas reads its listings for itself, with its own triage (what is near it) and its own record in `seen.json` (keys after the front door's start with the area's id). Then:
 
 ```
 npm run feeds:check
@@ -233,7 +233,7 @@ What Google's terms say, as read on 2026-12-13: place ids may be kept indefinite
 Say so plainly when one of these would matter, and build it before promising the area.
 
 - **Pacific time only.** `timeZone` accepts only `America/Los_Angeles`, and the clock code (`lib/picker/time.ts`, the calendar files, the pipeline's dates) assumes it. An area in another zone needs that work first.
-- **Joining areas both ways.** What's on keeps to a reach (30 minutes, an hour, anywhere), so an area can name a neighbor and get its places as longer drives without being flooded: Livermore names the East Bay. The East Bay does not name Livermore back yet. Do that when Livermore is open, and look at the East Bay's draws afterwards: a neighbor's places must stay the exception in the jar, not the rule.
+- **The East Bay and Livermore both ways.** Livermore names the East Bay; the East Bay names San Francisco but not Livermore yet. Naming it is one line in area.json now (a neighbor's ideas weigh less, see step 1); look at the East Bay's draws afterwards, as was done for San Francisco.
 - **Paid ticketing listings.** Ticketmaster's and SeatGeek's free developer programs list big-venue shows with dates, but need a key Blake makes and their terms read for keeping and showing listings. Not built.
 - **Quotes for each fact.** The guidance on AI research is to keep a short quote from the source beside every fact. The catalog is public, so quotes are kept out of it; the independent sample check stands in for them, and the checker's quotes stay in `.cache/factcheck/`.
 - **Kinds tied to one town.** A kind can carry `areas` in `kinds.json` (the BART ride is East Bay only). A new town's own thing (a tram, a river tube run) is a new kind with its `areas` set.

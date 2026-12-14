@@ -1,0 +1,1690 @@
+[
+  {
+    "id": "sf-fort-point-valencia",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "Fort Point Valencia",
+    "city": "San Francisco",
+    "neighborhood": "Mission",
+    "address": "742 Valencia St",
+    "geocodeQuery": "742 Valencia Street, San Francisco, California",
+    "cuisine": "Fort Point beer and cider, with a casual SF-style seafood menu",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Open until 11 pm Fridays and Saturdays; no reservations, and dogs welcome outside.",
+    "url": "https://fortpointbeer.com/pages/fort-point-valencia",
+    "sourceUrl": "https://www.insidehook.com/beer/best-breweries-san-francisco",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "12:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "23:00"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-25",
+          "to": "2026-12-25"
+        }
+      ]
+    },
+    "lat": 37.76096,
+    "lng": -122.42182
+  },
+  {
+    "id": "sf-cellarmaker-house-of-pizza",
+    "kinds": [
+      "wine-cider-tasting",
+      "dinner-out"
+    ],
+    "name": "Cellarmaker House of Pizza",
+    "city": "San Francisco",
+    "neighborhood": "Bernal Heights",
+    "address": "3193 Mission St",
+    "geocodeQuery": "3193 Mission Street, San Francisco, California",
+    "cuisine": "Hoppy IPAs and barrel-aged beers on tap, with Detroit-style pizza",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "cozy"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Open until 10 pm Fridays and Saturdays; reservations are taken through Toast.",
+    "url": "https://cellarmakerbrewing.com/san-francisco/",
+    "sourceUrl": "https://www.insidehook.com/beer/best-breweries-san-francisco",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "15:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "15:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "15:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "15:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "15:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "22:00"
+          ]
+        ]
+      ],
+      "note": "The kitchen closes 30 minutes before the bar."
+    },
+    "lat": 37.7457,
+    "lng": -122.41951
+  },
+  {
+    "id": "sf-standard-deviant-pier-70",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "Standard Deviant Brewing (Pier 70)",
+    "city": "San Francisco",
+    "neighborhood": "Dogpatch",
+    "address": "1070 Maryland Street",
+    "geocodeQuery": "1070 Maryland Street, San Francisco, California",
+    "cuisine": "Diverse house beers brewed true to style",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Open every day, Mondays included; accordion doors open the bayfront brewery to the breeze.",
+    "url": "https://www.standarddeviantbrewing.com/pier70",
+    "sourceUrl": "https://www.insidehook.com/beer/best-breweries-san-francisco",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "15:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "15:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "15:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "15:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "14:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "22:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.75873,
+    "lng": -122.38428
+  },
+  {
+    "id": "sf-enterprise-brewing",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "Enterprise Brewing Co.",
+    "city": "San Francisco",
+    "neighborhood": "SoMa",
+    "address": "1150 Howard Street",
+    "geocodeQuery": "1150 Howard Street, San Francisco, California",
+    "cuisine": "Pilsner, copper ale, black lager and West Coast pale ales",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 75,
+    "bestTime": "night",
+    "closedDays": [
+      1
+    ],
+    "bookingNeeded": false,
+    "tips": "Open until 10 pm Fridays and Saturdays; a small SoMa taproom, closed Mondays.",
+    "url": "https://www.enterprisebeer.com/",
+    "sourceUrl": "https://www.insidehook.com/beer/best-breweries-san-francisco",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "16:00"
+          ]
+        ],
+        [],
+        [
+          [
+            "16:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "15:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "13:00",
+            "22:00"
+          ]
+        ]
+      ],
+      "note": "The site's hidden listing data gives shorter hours than the hours printed on the page; these are the printed ones."
+    },
+    "lat": 37.77723,
+    "lng": -122.41078
+  },
+  {
+    "id": "sf-otherwise-brewing",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "Otherwise Brewing",
+    "city": "San Francisco",
+    "neighborhood": "North Beach",
+    "address": "1402 Grant Ave",
+    "geocodeQuery": "1402 Grant Avenue, San Francisco, California",
+    "cuisine": "Gluten-free beers brewed from ancient grains, plus wine and bites",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "social"
+    ],
+    "minutes": 75,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "San Francisco's first gluten-free taproom; open until midnight Wednesday to Saturday, 21 and over inside.",
+    "url": "https://www.otherwisebrewing.com/taproom",
+    "sourceUrl": "https://www.insidehook.com/beer/best-breweries-san-francisco",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "12:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "24:00"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-25",
+          "to": "2026-12-25"
+        }
+      ]
+    },
+    "lat": 37.79987,
+    "lng": -122.40734
+  },
+  {
+    "id": "sf-harmonic-brewing-thrive-city",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "Harmonic Brewing Thrive City",
+    "city": "San Francisco",
+    "neighborhood": "Mission Bay",
+    "address": "7 Warriors Way",
+    "geocodeQuery": "7 Warriors Way, San Francisco, California",
+    "cuisine": "Harmonic Kolsch, Czech pilsner and West Coast IPAs, with local wines",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 60,
+    "closedDays": [
+      1
+    ],
+    "bookingNeeded": false,
+    "tips": "On the plaza at Chase Center; also open before and after games and concerts.",
+    "url": "http://harmonicbrewing.com/",
+    "sourceUrl": "https://projects.sfchronicle.com/guides/brewery-map/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "12:00",
+            "20:00"
+          ]
+        ],
+        [],
+        [
+          [
+            "15:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "15:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "15:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "15:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "21:00"
+          ]
+        ]
+      ],
+      "note": "Also open before and after Chase Center events. The site's hidden listing data gives other hours; these are the ones printed on the page."
+    },
+    "lat": 37.76874,
+    "lng": -122.3869
+  },
+  {
+    "id": "sf-beach-chalet",
+    "kinds": [
+      "wine-cider-tasting",
+      "dinner-out"
+    ],
+    "name": "Beach Chalet Brewery & Restaurant",
+    "city": "San Francisco",
+    "neighborhood": "Ocean Beach",
+    "address": "1000 Great Highway",
+    "geocodeQuery": "1000 Great Highway, San Francisco, California",
+    "cuisine": "House-brewed Chalet Ales & Lagers, with coastal seafood",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": [
+      36,
+      36
+    ],
+    "setting": "inside",
+    "vibes": [
+      "romantic",
+      "chill"
+    ],
+    "minutes": 90,
+    "bestTime": "sunset",
+    "bookingNeeded": false,
+    "tips": "Order the $18 sampler of eight house beers, with views over Ocean Beach.",
+    "url": "https://www.beachchalet.com/",
+    "sourceUrl": "https://projects.sfchronicle.com/guides/brewery-map/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "10:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "21:00"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-25",
+          "to": "2026-12-25"
+        }
+      ],
+      "note": "The site's listing data marks December 25 closed."
+    },
+    "lat": 37.76947,
+    "lng": -122.50998
+  },
+  {
+    "id": "sf-magnolia-haight",
+    "kinds": [
+      "wine-cider-tasting",
+      "dinner-out"
+    ],
+    "name": "Magnolia Haight",
+    "city": "San Francisco",
+    "neighborhood": "Haight-Ashbury",
+    "address": "1398 Haight Street",
+    "geocodeQuery": "1398 Haight Street, San Francisco, California",
+    "cuisine": "House beers brewed in the basement, craft cocktails and small plates",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "cozy"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "The historic brewpub at Haight and Masonic, open until 1 am Fridays and Saturdays.",
+    "url": "https://www.magnoliahaight.com/",
+    "sourceUrl": "https://projects.sfchronicle.com/guides/brewery-map/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "01:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "01:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.77034,
+    "lng": -122.44519
+  },
+  {
+    "id": "sf-woods-cerveceria",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "Woods Cerveceria",
+    "city": "San Francisco",
+    "neighborhood": "Mission",
+    "address": "3801 18th Street",
+    "geocodeQuery": "3801 18th Street, San Francisco, California",
+    "cuisine": "Small-batch experimental beers and wines, home of MateVeza IPA",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "minutes": 75,
+    "bookingNeeded": false,
+    "tips": "Woods' original small brewery, styled like an Argentine estancia; no table reservations.",
+    "url": "https://www.woodsbeer.com/cerveceria",
+    "sourceUrl": "https://www.insidehook.com/beer/best-breweries-san-francisco",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "12:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "15:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "15:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "15:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "15:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "15:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "21:00"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-24",
+          "to": "2026-12-24"
+        },
+        {
+          "from": "2026-12-25",
+          "to": "2026-12-25"
+        }
+      ],
+      "note": "New Year's Day it opens 1 pm to 8 pm."
+    },
+    "lat": 37.76118,
+    "lng": -122.42852
+  },
+  {
+    "id": "sf-gold-bar-whiskey-distillery",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "Gold Bar Whiskey Distillery",
+    "city": "San Francisco",
+    "neighborhood": "Treasure Island",
+    "address": "1 Avenue of the Palms #167",
+    "geocodeQuery": "1 Avenue of the Palms, Treasure Island, San Francisco, California",
+    "cuisine": "Napa wine cask finished whiskies, Pacific House Gin and cocktails",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "romantic",
+      "adventurous"
+    ],
+    "minutes": 90,
+    "bestTime": "sunset",
+    "closedDays": [
+      1,
+      2
+    ],
+    "bookingNeeded": false,
+    "tips": "Art Deco tasting room in the old Pan Am terminal, facing the skyline at sunset.",
+    "url": "https://goldbarwhiskey.com/pages/visitus",
+    "sourceUrl": "https://www.sf.gov/information--eat-and-drink-treasure-island",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "12:00",
+            "20:00"
+          ]
+        ],
+        [],
+        [],
+        [
+          [
+            "12:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "21:00"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-25",
+          "to": "2026-12-25"
+        },
+        {
+          "from": "2026-12-31",
+          "to": "2026-12-31"
+        },
+        {
+          "from": "2027-01-01",
+          "to": "2027-01-01"
+        }
+      ],
+      "note": "Christmas Eve it closes at 4 pm."
+    },
+    "lat": 37.81751,
+    "lng": -122.37138
+  },
+  {
+    "id": "sf-treasure-island-wines",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "Treasure Island Wines",
+    "city": "San Francisco",
+    "neighborhood": "Treasure Island",
+    "address": "995 9th St #201",
+    "geocodeQuery": "995 9th Street, Treasure Island, San Francisco, California",
+    "cuisine": "Small-lot California wines made on the island",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "chill",
+      "cozy"
+    ],
+    "minutes": 75,
+    "closedDays": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "bookingNeeded": false,
+    "tips": "Weekend afternoons only; bring a picnic, and well-behaved dogs are welcome.",
+    "url": "https://tiwines.net/",
+    "sourceUrl": "https://www.sf.gov/information--eat-and-drink-treasure-island",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "13:00",
+            "17:00"
+          ]
+        ],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [
+          [
+            "13:00",
+            "17:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.82546,
+    "lng": -122.36991
+  },
+  {
+    "id": "sf-sequoia-sake",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "Sequoia Sake",
+    "city": "San Francisco",
+    "neighborhood": "Bayview",
+    "address": "50 Apparel Way",
+    "geocodeQuery": "50 Apparel Way, San Francisco, California",
+    "cuisine": "Sake brewed in San Francisco from locally grown organic rice",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": [
+      30,
+      30
+    ],
+    "setting": "inside",
+    "vibes": [
+      "adventurous",
+      "cozy"
+    ],
+    "minutes": 75,
+    "closedDays": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "bookingNeeded": false,
+    "tips": "Saturdays only, first come first served; $15 flights, and dress warm inside.",
+    "url": "https://sequoiasake.com/pages/public-tasting",
+    "sourceUrl": "https://www.7x7.com/bay-area-sake-breweries-shops-2526436315.html",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [
+          [
+            "14:00",
+            "19:00"
+          ]
+        ]
+      ],
+      "note": "Last call 6:30 pm."
+    },
+    "lat": 37.74044,
+    "lng": -122.40315
+  },
+  {
+    "id": "sf-winery-collective",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "Winery Collective",
+    "city": "San Francisco",
+    "neighborhood": "Fisherman's Wharf",
+    "address": "485 Jefferson Street",
+    "geocodeQuery": "485 Jefferson Street, San Francisco, California",
+    "cuisine": "Boutique California wines, including San Francisco urban wineries VIE and The Winery SF",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "social"
+    ],
+    "minutes": 75,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Open nightly until 8 pm (Saturdays 9 pm), near the Hyde Street cable car turnaround.",
+    "url": "https://www.winerycollective.com/",
+    "sourceUrl": "https://www.timeout.com/san-francisco/restaurants/winery-collective",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "13:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "13:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "13:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "13:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "13:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "13:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "21:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.80752,
+    "lng": -122.42033
+  },
+  {
+    "id": "sf-brucato-amaro-distillery",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "Brucato Amaro Distillery",
+    "city": "San Francisco",
+    "neighborhood": "Mission",
+    "address": "275 South Van Ness",
+    "geocodeQuery": "275 South Van Ness Avenue, San Francisco, California",
+    "cuisine": "California amaros, liqueurs and craft spirits",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "adventurous",
+      "cozy"
+    ],
+    "minutes": 90,
+    "bookingNeeded": true,
+    "noFixedHours": true,
+    "tips": "Book the 90-minute distillery tour; it ends with a seated amaro tasting.",
+    "url": "https://brucatospirits.com/pages/brucato-amaro-distillery",
+    "sourceUrl": "https://www.7x7.com/amaro-bar-restaurant-brucato-2671670437.html",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.76882,
+    "lng": -122.41754
+  },
+  {
+    "id": "bacchus-and-venus-sausalito",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "Bacchus & Venus",
+    "city": "Sausalito",
+    "neighborhood": "Downtown",
+    "address": "769 Bridgeway",
+    "geocodeQuery": "769 Bridgeway, Sausalito, California",
+    "cuisine": "Flights and glasses of California boutique wines",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "minutes": 60,
+    "bookingNeeded": false,
+    "tips": "No reservations needed for a glass or a flight; open daily until 7 pm.",
+    "url": "https://bacchusandvenus.com/",
+    "sourceUrl": "https://www.oursausalito.com/wine-tasting-in-sausalito.html",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "19:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.85676,
+    "lng": -122.48046
+  },
+  {
+    "id": "hanson-gallery-tasting-room-sausalito",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "Hanson Tasting Room at Hanson Gallery",
+    "city": "Sausalito",
+    "neighborhood": "Downtown",
+    "address": "669 Bridgeway",
+    "geocodeQuery": "669 Bridgeway, Sausalito, California",
+    "cuisine": "Hanson of Sonoma organic grape-based vodkas and spirits",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "romantic",
+      "cozy"
+    ],
+    "minutes": 75,
+    "bookingNeeded": true,
+    "noFixedHours": true,
+    "tips": "Book a tasting (from $25 each) in an art gallery with views of the city.",
+    "url": "https://hansonofsonoma.com/pages/tasting-room",
+    "sourceUrl": "https://www.oursausalito.com/wine-tasting-in-sausalito.html",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.85535,
+    "lng": -122.47936
+  },
+  {
+    "id": "tam-tavern-mill-valley",
+    "kinds": [
+      "wine-cider-tasting",
+      "dinner-out"
+    ],
+    "name": "Tam Tavern (East Brother Beer Co.)",
+    "city": "Mill Valley",
+    "neighborhood": "Tam Junction",
+    "address": "152 Shoreline Highway",
+    "geocodeQuery": "152 Shoreline Highway, Mill Valley, California",
+    "cuisine": "East Brother beers with a chef's menu of smashburgers, schnitzel and fish and chips",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "cozy",
+      "social"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Fire pits in the beer garden at the foot of Mount Tam; dogs welcome.",
+    "url": "https://www.eastbrotherbeer.com/east-brother-beer-co-mill-valley",
+    "sourceUrl": "https://marinmagazine.com/food-drink/the-best-breweries-and-taprooms-in-marin",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "10:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "22:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.88136,
+    "lng": -122.51928
+  },
+  {
+    "id": "sf-eristavi-winery",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "Eristavi Winery",
+    "city": "San Francisco",
+    "neighborhood": "Mission",
+    "address": "1300 Potrero Ave",
+    "geocodeQuery": "1300 Potrero Avenue, San Francisco, California",
+    "cuisine": "California wines made with Georgian family winemaking traditions",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "adventurous"
+    ],
+    "minutes": 60,
+    "closedDays": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "bookingNeeded": false,
+    "tips": "Open only Friday evenings (4 to 8 pm) and Saturday afternoons.",
+    "url": "https://eristaviwinery.com/",
+    "sourceUrl": "https://www.7x7.com/7-urban-wineries-along-san-franciscos-wine-trail-2116489528.html",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [
+          [
+            "16:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "13:00",
+            "16:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.75103,
+    "lng": -122.40636
+  },
+  {
+    "id": "sf-bartlett-hall",
+    "kinds": [
+      "wine-cider-tasting",
+      "dinner-out"
+    ],
+    "name": "Bartlett Hall",
+    "city": "San Francisco",
+    "neighborhood": "Union Square",
+    "address": "242 O'Farrell Street",
+    "geocodeQuery": "242 O'Farrell Street, San Francisco, California",
+    "cuisine": "Award-winning house-brewed beers with a seasonal gastropub menu",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "cozy"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Order 5 oz pours of the house beers to build your own tasting.",
+    "url": "https://www.bartletthall.com/hours-and-location/",
+    "sourceUrl": "https://projects.sfchronicle.com/guides/brewery-map/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "10:00",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "15:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "15:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "15:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "22:00"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-25",
+          "to": "2026-12-25"
+        },
+        {
+          "from": "2026-12-31",
+          "to": "2026-12-31"
+        },
+        {
+          "from": "2027-01-12",
+          "to": "2027-01-12"
+        }
+      ],
+      "note": "Christmas Eve it is open for lunch only, noon to 3 pm."
+    },
+    "lat": 37.78654,
+    "lng": -122.40876
+  },
+  {
+    "id": "sf-fifty-vara",
+    "kinds": [
+      "wine-cider-tasting",
+      "dinner-out"
+    ],
+    "name": "Fifty Vara",
+    "city": "San Francisco",
+    "neighborhood": "Outer Sunset",
+    "address": "1735 Noriega St.",
+    "geocodeQuery": "1735 Noriega Street, San Francisco, California",
+    "cuisine": "House-brewed beers, crafted cocktails and California dishes",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "minutes": 90,
+    "bookingNeeded": false,
+    "tips": "An Outer Sunset restaurant with its own brewery; weekday happy hour 3:30 to 5:30 pm.",
+    "url": "https://www.fiftyvarasf.com/brewery",
+    "sourceUrl": "https://www.thebolditalic.com/there-s-a-big-new-brewery-to-love-in-the-outer-sunset-the-bold-italic-san-francisco/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:30",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.75373,
+    "lng": -122.48239
+  },
+  {
+    "id": "sf-two-pitchers-ocean-beach",
+    "kinds": [
+      "wine-cider-tasting",
+      "new-restaurant"
+    ],
+    "name": "Two Pitchers Ocean Beach",
+    "city": "San Francisco",
+    "neighborhood": "Outer Sunset",
+    "address": "3821 Noriega Street",
+    "geocodeQuery": "3821 Noriega Street, San Francisco, California",
+    "cuisine": "Radlers and easy-drinking lagers plus 30 local drafts, with Maillards smashburgers",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 75,
+    "closedDays": [
+      1,
+      2
+    ],
+    "bookingNeeded": false,
+    "opened": "2026-04",
+    "tips": "Baseline Lager pints are $3 all day, a few blocks from the beach.",
+    "url": "https://www.twopitchers.com/oceanbeach",
+    "sourceUrl": "https://richmondsunsetnews.com/2026/06/18/newly-opened-maillards-and-two-pitchers-taproom-become-neighborhood-hit/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "12:00",
+            "21:00"
+          ]
+        ],
+        [],
+        [],
+        [
+          [
+            "16:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "23:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.75274,
+    "lng": -122.50485
+  },
+  {
+    "id": "sf-jax-vineyards-tasting-room",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "JAX Vineyards Tasting Room",
+    "city": "San Francisco",
+    "neighborhood": "SoMa",
+    "address": "326 Brannan Street",
+    "geocodeQuery": "326 Brannan Street, San Francisco, California",
+    "cuisine": "Napa Valley wines from JAX's Calistoga estate",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "romantic",
+      "social"
+    ],
+    "minutes": 75,
+    "bestTime": "night",
+    "closedDays": [
+      0,
+      1
+    ],
+    "bookingNeeded": false,
+    "tips": "An evening tasting room, open until 9 pm Fridays and Saturdays; walk-ins welcome.",
+    "url": "https://jaxvineyards.com/san-francisco-tasting-room/",
+    "sourceUrl": "https://www.thebolditalic.com/the-ultimate-guide-to-the-bay-areas-urban-wineries/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [],
+        [],
+        [
+          [
+            "16:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "21:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.78154,
+    "lng": -122.39295
+  },
+  {
+    "id": "sf-eco-terreno-tasting-room",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "Eco Terreno Urban Tasting Room",
+    "city": "San Francisco",
+    "neighborhood": "Jackson Square",
+    "address": "140 Columbus Ave.",
+    "geocodeQuery": "140 Columbus Avenue, San Francisco, California",
+    "cuisine": "Organic estate wines from Alexander Valley",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "romantic",
+      "chill"
+    ],
+    "minutes": 75,
+    "closedDays": [
+      1,
+      2,
+      3
+    ],
+    "bookingNeeded": false,
+    "tips": "Walk in for a glass, or book a guided side-by-side tasting of the estate wines.",
+    "url": "https://ecoterreno.com/tasting-room-sf/",
+    "sourceUrl": "https://ecoterreno.com/tasting-room-sf/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "12:00",
+            "20:00"
+          ]
+        ],
+        [],
+        [],
+        [],
+        [
+          [
+            "12:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "20:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.79663,
+    "lng": -122.40472
+  },
+  {
+    "id": "sf-california-wine-merchant",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "California Wine Merchant",
+    "city": "San Francisco",
+    "neighborhood": "Marina",
+    "address": "2113 Chestnut Street",
+    "geocodeQuery": "2113 Chestnut Street, San Francisco, California",
+    "cuisine": "Small-production California wines by the half glass, glass or flight",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "social"
+    ],
+    "minutes": 75,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Build your own flight from half-glass pours; open until midnight Fridays and Saturdays.",
+    "url": "https://www.californiawinemerchant.com/wine-bar",
+    "sourceUrl": "https://www.7x7.com/marina-district-san-francisco-guide-2638972965.html",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "14:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "14:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "13:00",
+            "24:00"
+          ]
+        ]
+      ],
+      "note": "Closing times may vary with the crowd. The site's hidden listing data shows longer hours; these are the ones printed on the page."
+    },
+    "lat": 37.80046,
+    "lng": -122.43827
+  }
+]

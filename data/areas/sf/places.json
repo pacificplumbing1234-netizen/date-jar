@@ -1,0 +1,636 @@
+[
+  {
+    "id": "san-francisco",
+    "name": "San Francisco",
+    "aliases": [
+      "san francisco",
+      "sf"
+    ],
+    "wide": true,
+    "geocodeQuery": "San Francisco, California",
+    "lat": 37.78794,
+    "lng": -122.40752
+  },
+  {
+    "id": "sf-union-square",
+    "name": "Union Square, SF",
+    "aliases": [
+      "union square",
+      "downtown san francisco",
+      "downtown sf"
+    ],
+    "geocodeQuery": "Union Square, San Francisco, California",
+    "lat": 37.78794,
+    "lng": -122.40752
+  },
+  {
+    "id": "sf-soma",
+    "name": "SoMa, SF",
+    "aliases": [
+      "soma",
+      "south of market",
+      "yerba buena"
+    ],
+    "geocodeQuery": "South of Market, San Francisco, California",
+    "lat": 37.78089,
+    "lng": -122.40095
+  },
+  {
+    "id": "sf-mission",
+    "name": "Mission District, SF",
+    "aliases": [
+      "mission district",
+      "the mission"
+    ],
+    "geocodeQuery": "Mission District, San Francisco, California",
+    "lat": 37.76786,
+    "lng": -122.4006
+  },
+  {
+    "id": "sf-castro",
+    "name": "Castro, SF",
+    "aliases": [
+      "castro"
+    ],
+    "geocodeQuery": "Castro District, San Francisco, California",
+    "lat": 37.76086,
+    "lng": -122.43496
+  },
+  {
+    "id": "sf-haight",
+    "name": "Haight-Ashbury, SF",
+    "aliases": [
+      "haight"
+    ],
+    "geocodeQuery": "Haight-Ashbury, San Francisco, California",
+    "lat": 37.77003,
+    "lng": -122.44698
+  },
+  {
+    "id": "sf-golden-gate-park",
+    "name": "Golden Gate Park",
+    "aliases": [
+      "golden gate park"
+    ],
+    "wide": true,
+    "geocodeQuery": "Golden Gate Park, San Francisco, California",
+    "lat": 37.76937,
+    "lng": -122.48218
+  },
+  {
+    "id": "sf-richmond-district",
+    "name": "Richmond District, SF",
+    "aliases": [
+      "richmond district",
+      "the richmond"
+    ],
+    "wide": true,
+    "geocodeQuery": "Richmond District, San Francisco, California",
+    "lat": 37.78064,
+    "lng": -122.4726
+  },
+  {
+    "id": "sf-sunset",
+    "name": "Sunset District, SF",
+    "aliases": [
+      "sunset district",
+      "the sunset"
+    ],
+    "wide": true,
+    "geocodeQuery": "Sunset District, San Francisco, California",
+    "lat": 37.75354,
+    "lng": -122.49525
+  },
+  {
+    "id": "sf-north-beach",
+    "name": "North Beach, SF",
+    "aliases": [
+      "north beach"
+    ],
+    "geocodeQuery": "North Beach, San Francisco, California",
+    "lat": 37.80117,
+    "lng": -122.409
+  },
+  {
+    "id": "sf-chinatown",
+    "name": "Chinatown, SF",
+    "aliases": [
+      "sf chinatown",
+      "san francisco chinatown"
+    ],
+    "geocodeQuery": "Chinatown, San Francisco, California",
+    "lat": 37.7943,
+    "lng": -122.40638
+  },
+  {
+    "id": "sf-fishermans-wharf",
+    "name": "Fisherman's Wharf, SF",
+    "aliases": [
+      "fisherman's wharf",
+      "pier 39"
+    ],
+    "geocodeQuery": "Fisherman's Wharf, San Francisco, California",
+    "lat": 37.80813,
+    "lng": -122.41659
+  },
+  {
+    "id": "sf-embarcadero",
+    "name": "Embarcadero, SF",
+    "aliases": [
+      "embarcadero",
+      "ferry building"
+    ],
+    "geocodeQuery": "Ferry Building, San Francisco, California",
+    "lat": 37.79555,
+    "lng": -122.39347
+  },
+  {
+    "id": "sf-marina",
+    "name": "Marina District, SF",
+    "aliases": [
+      "marina district",
+      "fort mason"
+    ],
+    "geocodeQuery": "Marina District, San Francisco, California",
+    "lat": 37.80298,
+    "lng": -122.43747
+  },
+  {
+    "id": "sf-presidio",
+    "name": "Presidio, SF",
+    "aliases": [
+      "presidio"
+    ],
+    "wide": true,
+    "geocodeQuery": "Presidio of San Francisco, California",
+    "lat": 37.79879,
+    "lng": -122.46458
+  },
+  {
+    "id": "sf-hayes-valley",
+    "name": "Hayes Valley, SF",
+    "aliases": [
+      "hayes valley"
+    ],
+    "geocodeQuery": "Hayes Valley, San Francisco, California",
+    "lat": 37.77669,
+    "lng": -122.42294
+  },
+  {
+    "id": "sf-civic-center",
+    "name": "Civic Center, SF",
+    "aliases": [
+      "civic center"
+    ],
+    "geocodeQuery": "Civic Center, San Francisco, California",
+    "lat": 37.77959,
+    "lng": -122.41679
+  },
+  {
+    "id": "sf-dogpatch",
+    "name": "Dogpatch, SF",
+    "aliases": [
+      "dogpatch"
+    ],
+    "geocodeQuery": "Dogpatch, San Francisco, California",
+    "lat": 37.7607,
+    "lng": -122.3892
+  },
+  {
+    "id": "sf-potrero-hill",
+    "name": "Potrero Hill, SF",
+    "aliases": [
+      "potrero hill"
+    ],
+    "geocodeQuery": "Potrero Hill, San Francisco, California",
+    "lat": 37.75658,
+    "lng": -122.39914
+  },
+  {
+    "id": "sf-japantown",
+    "name": "Japantown, SF",
+    "aliases": [
+      "japantown"
+    ],
+    "geocodeQuery": "Japantown, San Francisco, California",
+    "lat": 37.78558,
+    "lng": -122.42981
+  },
+  {
+    "id": "sf-nob-hill",
+    "name": "Nob Hill, SF",
+    "aliases": [
+      "nob hill"
+    ],
+    "geocodeQuery": "Nob Hill, San Francisco, California",
+    "lat": 37.79448,
+    "lng": -122.41559
+  },
+  {
+    "id": "sf-bayview",
+    "name": "Bayview, SF",
+    "aliases": [
+      "bayview"
+    ],
+    "wide": true,
+    "geocodeQuery": "Bayview, San Francisco, California",
+    "lat": 37.71529,
+    "lng": -122.39348
+  },
+  {
+    "id": "treasure-island",
+    "name": "Treasure Island",
+    "aliases": [
+      "treasure island"
+    ],
+    "geocodeQuery": "Treasure Island, San Francisco, California",
+    "lat": 37.82381,
+    "lng": -122.37041
+  },
+  {
+    "id": "sausalito",
+    "name": "Sausalito",
+    "aliases": [
+      "sausalito"
+    ],
+    "geocodeQuery": "Sausalito, California",
+    "lat": 37.85903,
+    "lng": -122.48547
+  },
+  {
+    "id": "mill-valley",
+    "name": "Mill Valley",
+    "aliases": [
+      "mill valley"
+    ],
+    "geocodeQuery": "Mill Valley, California",
+    "lat": 37.90604,
+    "lng": -122.54498
+  },
+  {
+    "id": "san-rafael",
+    "name": "San Rafael",
+    "aliases": [
+      "san rafael"
+    ],
+    "wide": true,
+    "geocodeQuery": "San Rafael, California",
+    "lat": 37.97478,
+    "lng": -122.53167
+  },
+  {
+    "id": "tiburon",
+    "name": "Tiburon",
+    "aliases": [
+      "tiburon"
+    ],
+    "geocodeQuery": "Tiburon, California",
+    "lat": 37.87753,
+    "lng": -122.46081
+  },
+  {
+    "id": "daly-city",
+    "name": "Daly City",
+    "aliases": [
+      "daly city"
+    ],
+    "wide": true,
+    "geocodeQuery": "Daly City, California",
+    "lat": 37.69048,
+    "lng": -122.47267
+  },
+  {
+    "id": "south-san-francisco",
+    "name": "South San Francisco",
+    "aliases": [
+      "south san francisco"
+    ],
+    "wide": true,
+    "geocodeQuery": "South San Francisco, California",
+    "lat": 37.65354,
+    "lng": -122.41687
+  },
+  {
+    "id": "pacifica",
+    "name": "Pacifica",
+    "aliases": [
+      "pacifica"
+    ],
+    "wide": true,
+    "geocodeQuery": "Pacifica, California",
+    "lat": 37.59804,
+    "lng": -122.49952
+  },
+  {
+    "id": "half-moon-bay",
+    "name": "Half Moon Bay",
+    "aliases": [
+      "half moon bay"
+    ],
+    "wide": true,
+    "geocodeQuery": "Half Moon Bay, California",
+    "lat": 37.46355,
+    "lng": -122.42859
+  },
+  {
+    "id": "sf-inner-richmond",
+    "name": "Inner Richmond, SF",
+    "aliases": [
+      "inner richmond"
+    ],
+    "geocodeQuery": "Inner Richmond, San Francisco, California",
+    "lat": 37.77862,
+    "lng": -122.46419
+  },
+  {
+    "id": "sf-outer-richmond",
+    "name": "Outer Richmond, SF",
+    "aliases": [
+      "outer richmond"
+    ],
+    "geocodeQuery": "Outer Richmond, San Francisco, California",
+    "lat": 37.77533,
+    "lng": -122.49779
+  },
+  {
+    "id": "sf-inner-sunset",
+    "name": "Inner Sunset, SF",
+    "aliases": [
+      "inner sunset"
+    ],
+    "geocodeQuery": "Inner Sunset, San Francisco, California",
+    "lat": 37.76145,
+    "lng": -122.46764
+  },
+  {
+    "id": "sf-outer-sunset",
+    "name": "Outer Sunset, SF",
+    "aliases": [
+      "outer sunset"
+    ],
+    "geocodeQuery": "Outer Sunset, San Francisco, California",
+    "lat": 37.75415,
+    "lng": -122.50615
+  },
+  {
+    "id": "sf-noe-valley",
+    "name": "Noe Valley, SF",
+    "aliases": [
+      "noe valley"
+    ],
+    "geocodeQuery": "Noe Valley, San Francisco, California",
+    "lat": 37.75159,
+    "lng": -122.43208
+  },
+  {
+    "id": "sf-bernal-heights",
+    "name": "Bernal Heights, SF",
+    "aliases": [
+      "bernal heights"
+    ],
+    "geocodeQuery": "Bernal Heights, San Francisco, California",
+    "lat": 37.741,
+    "lng": -122.41421
+  },
+  {
+    "id": "sf-glen-park",
+    "name": "Glen Park, SF",
+    "aliases": [
+      "glen park"
+    ],
+    "geocodeQuery": "Glen Park, San Francisco, California",
+    "lat": 37.73428,
+    "lng": -122.43447
+  },
+  {
+    "id": "sf-cole-valley",
+    "name": "Cole Valley, SF",
+    "aliases": [
+      "cole valley"
+    ],
+    "geocodeQuery": "Cole Valley, San Francisco, California",
+    "lat": 37.76581,
+    "lng": -122.44996
+  },
+  {
+    "id": "sf-lower-haight",
+    "name": "Lower Haight, SF",
+    "aliases": [
+      "lower haight"
+    ],
+    "geocodeQuery": "Lower Haight, San Francisco, California",
+    "lat": 37.77226,
+    "lng": -122.43302
+  },
+  {
+    "id": "sf-duboce-triangle",
+    "name": "Duboce Triangle, SF",
+    "aliases": [
+      "duboce triangle"
+    ],
+    "geocodeQuery": "Duboce Triangle, San Francisco, California",
+    "lat": 37.76714,
+    "lng": -122.43223
+  },
+  {
+    "id": "sf-russian-hill",
+    "name": "Russian Hill, SF",
+    "aliases": [
+      "russian hill"
+    ],
+    "geocodeQuery": "Russian Hill, San Francisco, California",
+    "lat": 37.80007,
+    "lng": -122.41709
+  },
+  {
+    "id": "sf-pacific-heights",
+    "name": "Pacific Heights, SF",
+    "aliases": [
+      "pacific heights",
+      "pac heights"
+    ],
+    "geocodeQuery": "Pacific Heights, San Francisco, California",
+    "lat": 37.79272,
+    "lng": -122.43564
+  },
+  {
+    "id": "sf-cow-hollow",
+    "name": "Cow Hollow, SF",
+    "aliases": [
+      "cow hollow"
+    ],
+    "geocodeQuery": "Cow Hollow, San Francisco, California",
+    "lat": 37.79726,
+    "lng": -122.43625
+  },
+  {
+    "id": "sf-fillmore",
+    "name": "Fillmore District, SF",
+    "aliases": [
+      "fillmore district",
+      "lower fillmore",
+      "western addition"
+    ],
+    "geocodeQuery": "Western Addition, San Francisco, California",
+    "lat": 37.77956,
+    "lng": -122.42981
+  },
+  {
+    "id": "sf-tenderloin",
+    "name": "Tenderloin, SF",
+    "aliases": [
+      "tenderloin"
+    ],
+    "geocodeQuery": "Tenderloin, San Francisco, California",
+    "lat": 37.78425,
+    "lng": -122.41399
+  },
+  {
+    "id": "sf-financial-district",
+    "name": "Financial District, SF",
+    "aliases": [
+      "financial district",
+      "fidi"
+    ],
+    "geocodeQuery": "Financial District, San Francisco, California",
+    "lat": 37.79365,
+    "lng": -122.39894
+  },
+  {
+    "id": "sf-jackson-square",
+    "name": "Jackson Square, SF",
+    "aliases": [
+      "jackson square"
+    ],
+    "geocodeQuery": "Jackson Square, San Francisco, California",
+    "lat": 37.79676,
+    "lng": -122.40385
+  },
+  {
+    "id": "sf-polk-gulch",
+    "name": "Polk Gulch, SF",
+    "aliases": [
+      "polk gulch",
+      "lower polk"
+    ],
+    "geocodeQuery": "Polk Gulch, San Francisco, California",
+    "lat": 37.79081,
+    "lng": -122.42078
+  },
+  {
+    "id": "sf-mission-bay",
+    "name": "Mission Bay, SF",
+    "aliases": [
+      "mission bay",
+      "chase center"
+    ],
+    "geocodeQuery": "Mission Bay, San Francisco, California",
+    "lat": 37.77077,
+    "lng": -122.39117
+  },
+  {
+    "id": "sf-south-beach",
+    "name": "South Beach, SF",
+    "aliases": [
+      "south beach",
+      "oracle park"
+    ],
+    "geocodeQuery": "South Beach, San Francisco, California",
+    "lat": 37.77981,
+    "lng": -122.39115
+  },
+  {
+    "id": "sf-excelsior",
+    "name": "Excelsior, SF",
+    "aliases": [
+      "excelsior district",
+      "the excelsior"
+    ],
+    "geocodeQuery": "Excelsior, San Francisco, California",
+    "lat": 37.72179,
+    "lng": -122.43538
+  },
+  {
+    "id": "sf-west-portal",
+    "name": "West Portal, SF",
+    "aliases": [
+      "west portal"
+    ],
+    "geocodeQuery": "West Portal, San Francisco, California",
+    "lat": 37.74114,
+    "lng": -122.46563
+  },
+  {
+    "id": "sf-ocean-beach",
+    "name": "Ocean Beach, SF",
+    "aliases": [
+      "ocean beach"
+    ],
+    "geocodeQuery": "Ocean Beach, San Francisco, California",
+    "wide": true,
+    "lat": 37.75615,
+    "lng": -122.51019
+  },
+  {
+    "id": "sf-lake-merced",
+    "name": "Lake Merced, SF",
+    "aliases": [
+      "lake merced"
+    ],
+    "geocodeQuery": "Lake Merced, San Francisco, California",
+    "wide": true,
+    "lat": 37.72754,
+    "lng": -122.49777
+  },
+  {
+    "id": "muir-beach",
+    "name": "Muir Beach",
+    "aliases": [
+      "muir beach"
+    ],
+    "geocodeQuery": "Muir Beach, Marin County, California",
+    "lat": 37.86612,
+    "lng": -122.58986
+  },
+  {
+    "id": "stinson-beach",
+    "name": "Stinson Beach",
+    "aliases": [
+      "stinson beach"
+    ],
+    "geocodeQuery": "Stinson Beach, Marin County, California",
+    "lat": 37.89721,
+    "lng": -122.63981
+  },
+  {
+    "id": "montara",
+    "name": "Montara",
+    "aliases": [
+      "montara"
+    ],
+    "geocodeQuery": "Montara, San Mateo County, California",
+    "lat": 37.54942,
+    "lng": -122.49354
+  },
+  {
+    "id": "moss-beach",
+    "name": "Moss Beach",
+    "aliases": [
+      "moss beach"
+    ],
+    "geocodeQuery": "Moss Beach, San Mateo County, California",
+    "lat": 37.52012,
+    "lng": -122.50967
+  },
+  {
+    "id": "angel-island",
+    "name": "Angel Island",
+    "aliases": [
+      "angel island"
+    ],
+    "geocodeQuery": "Angel Island State Park, California",
+    "wide": true,
+    "lat": 37.86293,
+    "lng": -122.43034
+  }
+]

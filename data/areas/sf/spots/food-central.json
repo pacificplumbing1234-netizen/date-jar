@@ -1,0 +1,3454 @@
+[
+  {
+    "city": "San Francisco",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "sf-rich-table",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Rich Table",
+    "neighborhood": "Hayes Valley",
+    "address": "199 Gough St",
+    "geocodeQuery": "199 Gough Street, San Francisco, California",
+    "cuisine": "Seasonal cooking from what is good at the market",
+    "cuisineFamily": "american",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "romantic",
+      "social"
+    ],
+    "minutes": 105,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Book ahead; the 11 bar seats are reserved online too, walk-ins only when free.",
+    "url": "https://www.richtablesf.com/location/rich-table/",
+    "sourceUrl": "https://www.theinfatuation.com/san-francisco/guides/hayes-valley-restaurants",
+    "hours": {
+      "week": [
+        [
+          [
+            "17:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "22:00"
+          ]
+        ]
+      ],
+      "note": "Doors open at 5 pm; final seating is at 10 pm.",
+      "closed": [
+        {
+          "from": "2026-12-25",
+          "to": "2026-12-25"
+        },
+        {
+          "from": "2027-01-01",
+          "to": "2027-01-01"
+        }
+      ]
+    },
+    "lat": 37.77489,
+    "lng": -122.42274
+  },
+  {
+    "city": "San Francisco",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "sf-rt-bistro",
+    "kinds": [
+      "new-restaurant"
+    ],
+    "opened": "2026-01-09",
+    "name": "RT Bistro",
+    "neighborhood": "Hayes Valley",
+    "address": "205 Oak St",
+    "geocodeQuery": "205 Oak Street, San Francisco, California",
+    "cuisine": "Seasonal bistro from the Rich Table chefs",
+    "cuisineFamily": "american",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "social"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "The Rich Table team's newer, looser room; open every night from 4:45 pm.",
+    "url": "https://www.rt-bistro.com/location/rtbistrosf/",
+    "sourceUrl": "https://www.theinfatuation.com/san-francisco/guides/best-new-restaurants-san-francisco-2026",
+    "hours": {
+      "week": [
+        [
+          [
+            "16:45",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "16:45",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "16:45",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "16:45",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "16:45",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "16:45",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "16:45",
+            "22:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.77485,
+    "lng": -122.42297
+  },
+  {
+    "city": "San Francisco",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "sf-kiln",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Kiln",
+    "neighborhood": "Hayes Valley",
+    "address": "149 Fell St",
+    "geocodeQuery": "149 Fell Street, San Francisco, California",
+    "cuisine": "Protein-driven tasting menu of 18 to 20 courses",
+    "costForTwo": [
+      630,
+      630
+    ],
+    "setting": "inside",
+    "vibes": [
+      "romantic",
+      "adventurous"
+    ],
+    "minutes": 180,
+    "bestTime": "night",
+    "bookingNeeded": true,
+    "tips": "Prepaid seats open at noon on the 1st for the next month; no walk-ins.",
+    "url": "https://www.kilnsf.com/information",
+    "sourceUrl": "https://guide.michelin.com/us/en/california/san-francisco/restaurants",
+    "hours": {
+      "week": [
+        [],
+        [],
+        [
+          [
+            "18:00",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "18:00",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "18:00",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "20:30"
+          ]
+        ]
+      ],
+      "note": "Times are when seatings run; the meal lasts 2.5 to 3 hours. A 20% service charge is added."
+    },
+    "lat": 37.77601,
+    "lng": -122.42038
+  },
+  {
+    "city": "San Francisco",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "sf-zuni-cafe",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Zuni Café",
+    "neighborhood": "Hayes Valley",
+    "address": "1658 Market Street",
+    "geocodeQuery": "1658 Market Street, San Francisco, California",
+    "cuisine": "Seasonal French, Italian and Mediterranean cooking, raw bar and wood oven",
+    "cuisineFamily": "mediterranean",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "romantic",
+      "social"
+    ],
+    "minutes": 105,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Reservations open 60 days ahead; the menu changes daily.",
+    "url": "https://www.zunicafe.com/",
+    "sourceUrl": "https://guide.michelin.com/us/en/california/san-francisco/restaurants",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "15:00"
+          ],
+          [
+            "17:00",
+            "21:30"
+          ]
+        ],
+        [],
+        [
+          [
+            "17:00",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "15:00"
+          ],
+          [
+            "17:00",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "15:00"
+          ],
+          [
+            "17:00",
+            "21:30"
+          ]
+        ]
+      ],
+      "note": "Last dinner seating is at 9:30 pm. January 1, 2027 is not yet listed; Zuni closed on New Year's Day in 2026.",
+      "closed": [
+        {
+          "from": "2026-12-24",
+          "to": "2026-12-25"
+        },
+        {
+          "from": "2026-12-31",
+          "to": "2026-12-31"
+        }
+      ]
+    },
+    "closedDays": [
+      1
+    ],
+    "lat": 37.77356,
+    "lng": -122.42165
+  },
+  {
+    "city": "San Francisco",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "sf-nightbird",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Nightbird",
+    "neighborhood": "Hayes Valley",
+    "address": "330 Gough St.",
+    "geocodeQuery": "330 Gough Street, San Francisco, California",
+    "cuisine": "California tasting menu",
+    "cuisineFamily": "american",
+    "costForTwo": [
+      350,
+      450
+    ],
+    "setting": "inside",
+    "vibes": [
+      "romantic"
+    ],
+    "minutes": 150,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Pescatarian and vegetarian menus cost less; 18% service is added.",
+    "url": "https://www.nightbirdrestaurant.com/location/nightbird/",
+    "sourceUrl": "https://guide.michelin.com/us/en/california/san-francisco/restaurants",
+    "hours": {
+      "week": [
+        [],
+        [],
+        [
+          [
+            "17:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "22:00"
+          ]
+        ]
+      ]
+    },
+    "closedDays": [
+      0,
+      1
+    ],
+    "lat": 37.77637,
+    "lng": -122.42273
+  },
+  {
+    "city": "San Francisco",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "sf-the-happy-crane",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "The Happy Crane",
+    "neighborhood": "Hayes Valley",
+    "address": "451 Gough Street",
+    "geocodeQuery": "451 Gough Street, San Francisco, California",
+    "cuisine": "Modern Chinese, rooted flavors",
+    "cuisineFamily": "chinese",
+    "costForTwo": [
+      240,
+      240
+    ],
+    "setting": "inside",
+    "vibes": [
+      "romantic",
+      "social"
+    ],
+    "minutes": 105,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "The $120 tasting menu needs the whole table to order it.",
+    "url": "https://thehappycranesf.com/",
+    "sourceUrl": "https://www.theinfatuation.com/san-francisco/guides/hayes-valley-restaurants",
+    "hours": {
+      "week": [
+        [],
+        [],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ]
+      ]
+    },
+    "closedDays": [
+      0,
+      1
+    ],
+    "lat": 37.77746,
+    "lng": -122.42323
+  },
+  {
+    "city": "San Francisco",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "sf-dingles-public-house",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Dingles Public House",
+    "neighborhood": "Hayes Valley",
+    "address": "333 Fulton St",
+    "geocodeQuery": "333 Fulton Street, San Francisco, California",
+    "cuisine": "British gastropub with a Sunday roast",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "social"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Sunday has its own roast menu and shorter hours: 12:30 to 2, 5:30 to 8.",
+    "url": "https://www.dinglespublichouse.com/",
+    "sourceUrl": "https://sfstandard.com/food-drink/best-new-restaurants-san-francisco-2026/",
+    "hours": {
+      "week": [
+        [
+          [
+            "12:30",
+            "14:00"
+          ],
+          [
+            "17:30",
+            "20:00"
+          ]
+        ],
+        [],
+        [],
+        [
+          [
+            "17:00",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "22:00"
+          ]
+        ]
+      ],
+      "note": "The site lists no Monday or Tuesday hours."
+    },
+    "lat": 37.77864,
+    "lng": -122.42222
+  },
+  {
+    "city": "San Francisco",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "sf-absinthe",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Absinthe Brasserie & Bar",
+    "neighborhood": "Hayes Valley",
+    "address": "398 Hayes St",
+    "geocodeQuery": "398 Hayes Street, San Francisco, California",
+    "cuisine": "French brasserie fare and classic cocktails",
+    "cuisineFamily": "french",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "romantic",
+      "social"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Open late Thursday to Saturday; the bar menu runs 10 to 11 pm.",
+    "url": "https://www.absinthe.com/",
+    "sourceUrl": "https://www.theinfatuation.com/san-francisco/guides/hayes-valley-restaurants",
+    "hours": {
+      "week": [
+        [
+          [
+            "16:00",
+            "21:00"
+          ]
+        ],
+        [],
+        [
+          [
+            "16:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "23:00"
+          ]
+        ]
+      ],
+      "note": "Dinner runs 5 to 9 pm (to 10 pm Thursday to Saturday); the bar menu covers the other hours.",
+      "closed": [
+        {
+          "from": "2026-12-24",
+          "to": "2026-12-25"
+        },
+        {
+          "from": "2027-01-01",
+          "to": "2027-01-06"
+        }
+      ]
+    },
+    "closedDays": [
+      1
+    ],
+    "lat": 37.77704,
+    "lng": -122.42285
+  },
+  {
+    "city": "San Francisco",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "sf-hayes-street-grill",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Hayes Street Grill",
+    "neighborhood": "Civic Center",
+    "address": "320 Hayes Street",
+    "geocodeQuery": "320 Hayes Street, San Francisco, California",
+    "cuisine": "San Francisco seafood restaurant, menu changes daily",
+    "cuisineFamily": "american",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "minutes": 75,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Opens extra evenings before Nutcracker performances at the nearby Opera House.",
+    "url": "https://www.hayesstreetgrill.com/",
+    "sourceUrl": "https://www.7x7.com/hayes-valley-san-francisco-guide-2450988297/the-best-restaurants-in-hayes-valley",
+    "hours": {
+      "week": [
+        [
+          [
+            "12:00",
+            "18:00"
+          ]
+        ],
+        [],
+        [],
+        [],
+        [
+          [
+            "11:30",
+            "14:00"
+          ],
+          [
+            "17:00",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "20:30"
+          ]
+        ]
+      ],
+      "note": "Also opens before Nutcracker performances at the Opera House.",
+      "closed": [
+        {
+          "from": "2026-12-28",
+          "to": "2027-01-06"
+        }
+      ]
+    },
+    "lat": 37.77714,
+    "lng": -122.42187
+  },
+  {
+    "city": "San Francisco",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "sf-suppenkuche",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Suppenküche",
+    "neighborhood": "Hayes Valley",
+    "address": "525 Laguna St",
+    "geocodeQuery": "525 Laguna Street, San Francisco, California",
+    "cuisine": "German food with German beers on tap and German and Austrian wines",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "cozy"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Walk-ins welcome under six; open every night, from 3 pm on weekends.",
+    "url": "https://www.suppenkuche.com/",
+    "sourceUrl": "https://www.theinfatuation.com/san-francisco/guides/hayes-valley-restaurants",
+    "hours": {
+      "week": [
+        [
+          [
+            "15:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "15:00",
+            "22:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.77635,
+    "lng": -122.42637
+  },
+  {
+    "city": "San Francisco",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "sf-sforno-pizzeria-napoletana",
+    "kinds": [
+      "new-restaurant",
+      "cheap-eats-crawl",
+      "takeout-park-picnic"
+    ],
+    "name": "Sforno Pizzeria Napoletana",
+    "neighborhood": "Hayes Valley",
+    "address": "514 Octavia Street",
+    "geocodeQuery": "514 Octavia Street, San Francisco, California",
+    "cuisine": "Neapolitan pizza",
+    "cuisineFamily": "pizza-italian",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "chill",
+      "social"
+    ],
+    "minutes": 45,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "opened": "2026-01",
+    "tips": "Order online for pickup, then eat on Patricia's Green half a block north.",
+    "url": "https://www.sfornosf.com/",
+    "sourceUrl": "https://sfstandard.com/food-drink/best-new-restaurants-san-francisco-2026/",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.77689,
+    "lng": -122.42454
+  },
+  {
+    "city": "San Francisco",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "sf-loquat",
+    "kinds": [
+      "dessert-crawl"
+    ],
+    "name": "Loquat",
+    "neighborhood": "Hayes Valley",
+    "address": "198 Gough Street",
+    "geocodeQuery": "198 Gough Street, San Francisco, California",
+    "cuisine": "Bakery and cafe",
+    "cuisineFamily": "bakery-dessert",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "minutes": 40,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "tips": "Opens at 8 am; pastries can be preordered online.",
+    "url": "https://loquatsf.square.site/contact",
+    "sourceUrl": "https://www.theinfatuation.com/san-francisco/guides/hayes-valley-restaurants",
+    "hours": {
+      "week": [
+        [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ]
+      ],
+      "note": "The site says open 8 to 5 without naming days."
+    },
+    "lat": 37.77488,
+    "lng": -122.42239
+  },
+  {
+    "city": "San Francisco",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "sf-buoy-bar",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Buoy Bar",
+    "neighborhood": "Hayes Valley",
+    "address": "22 Franklin St",
+    "geocodeQuery": "22 Franklin Street, San Francisco, California",
+    "cuisine": "Korean small bites and shareable plates with traditional drinks",
+    "cuisineFamily": "korean",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "romantic",
+      "social"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Open late, to 11 pm; by day the room is a rice-flour roll cake cafe.",
+    "url": "https://www.thebuoysf.com/",
+    "sourceUrl": "https://www.theinfatuation.com/san-francisco/guides/hayes-valley-restaurants",
+    "hours": {
+      "week": [
+        [
+          [
+            "17:00",
+            "23:00"
+          ]
+        ],
+        [],
+        [],
+        [
+          [
+            "17:00",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "23:00"
+          ]
+        ]
+      ],
+      "note": "Bar hours; the same room runs as a cafe 11 am to 3 pm daily."
+    },
+    "closedDays": [
+      1,
+      2
+    ],
+    "lat": 37.77474,
+    "lng": -122.42066
+  },
+  {
+    "city": "San Francisco",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "sf-domo-sushi",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Domo Sushi",
+    "neighborhood": "Hayes Valley",
+    "address": "511 Laguna Street",
+    "geocodeQuery": "511 Laguna Street, San Francisco, California",
+    "cuisine": "Fresh sushi and modern Japanese cuisine",
+    "cuisineFamily": "japanese",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "minutes": 75,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Tiny room, no reservations: walk in early, dinner every night.",
+    "url": "https://www.domosf.com/restaurant.htm",
+    "sourceUrl": "https://www.theinfatuation.com/san-francisco/guides/hayes-valley-restaurants",
+    "hours": {
+      "week": [
+        [
+          [
+            "17:00",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "14:30"
+          ],
+          [
+            "17:00",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "14:30"
+          ],
+          [
+            "17:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "14:30"
+          ],
+          [
+            "17:00",
+            "22:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.7758,
+    "lng": -122.42623
+  },
+  {
+    "city": "San Francisco",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "sf-a-mano",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "A Mano",
+    "neighborhood": "Hayes Valley",
+    "address": "450 Hayes Street",
+    "geocodeQuery": "450 Hayes Street, San Francisco, California",
+    "cuisine": "Italian, pasta made fresh by hand each morning",
+    "cuisineFamily": "pizza-italian",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "social"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Open every day from lunch through dinner, to 10:30 pm on Friday and Saturday.",
+    "url": "https://www.amanosf.com/",
+    "sourceUrl": "https://www.7x7.com/hayes-valley-san-francisco-guide-2450988297/the-best-restaurants-in-hayes-valley",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "22:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "22:30"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.77703,
+    "lng": -122.42388
+  },
+  {
+    "city": "San Francisco",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "sf-kin-khao",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Kin Khao",
+    "neighborhood": "Union Square",
+    "address": "55 Cyril Magnin St.",
+    "geocodeQuery": "55 Cyril Magnin Street, San Francisco, California",
+    "cuisine": "Thai",
+    "cuisineFamily": "lao-thai",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "adventurous"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "The door is really at Mason and Ellis; last seating is the closing time.",
+    "url": "https://www.kinkhao.com/impotant-info",
+    "sourceUrl": "https://guide.michelin.com/us/en/california/san-francisco/restaurants",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:30",
+            "14:00"
+          ],
+          [
+            "17:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "14:00"
+          ],
+          [
+            "17:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "14:00"
+          ],
+          [
+            "17:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "14:00"
+          ],
+          [
+            "17:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "14:00"
+          ],
+          [
+            "17:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "14:00"
+          ],
+          [
+            "17:30",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "14:00"
+          ],
+          [
+            "17:30",
+            "22:00"
+          ]
+        ]
+      ],
+      "note": "The closing times are when the last tables are seated."
+    },
+    "lat": 37.78488,
+    "lng": -122.40886
+  },
+  {
+    "city": "San Francisco",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "sf-brendas-french-soul-food",
+    "kinds": [
+      "brunch"
+    ],
+    "name": "Brenda's French Soul Food",
+    "neighborhood": "Tenderloin",
+    "address": "652 Polk Street",
+    "geocodeQuery": "652 Polk Street, San Francisco, California",
+    "cuisine": "French-style New Orleans soul food",
+    "costForTwo": [
+      34,
+      54
+    ],
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "cozy"
+    ],
+    "minutes": 60,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "tips": "Reservations taken, walk-ins welcome; open to 8 pm Thursday to Sunday.",
+    "url": "https://www.frenchsoulfood.com/",
+    "sourceUrl": "https://www.theinfatuation.com/san-francisco/neighborhoods/tenderloin",
+    "hours": {
+      "week": [
+        [
+          [
+            "08:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "15:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "15:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "15:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "20:00"
+          ]
+        ]
+      ],
+      "note": "December 24, 25 and 31 it closes at 3 pm; January 1 it keeps its usual 8 am to 8 pm."
+    },
+    "lat": 37.78291,
+    "lng": -122.4189
+  },
+  {
+    "city": "San Francisco",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "sf-saigon-sandwich",
+    "kinds": [
+      "cheap-eats-crawl"
+    ],
+    "name": "Saigon Sandwich",
+    "neighborhood": "Tenderloin",
+    "address": "560 Larkin St",
+    "geocodeQuery": "560 Larkin Street, San Francisco, California",
+    "cuisine": "Vietnamese sandwiches",
+    "cuisineFamily": "vietnamese",
+    "costForTwo": [
+      11,
+      14
+    ],
+    "setting": "outside",
+    "vibes": [
+      "chill"
+    ],
+    "minutes": 20,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "tips": "Banh mi from $5.50, made in the Tenderloin for over 40 years.",
+    "url": "https://saigonsandwich.com/",
+    "sourceUrl": "https://www.theinfatuation.com/san-francisco/guides/the-san-francisco-greatest-hits-list",
+    "hours": {
+      "week": [
+        [
+          [
+            "07:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "17:30"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "17:30"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "18:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.78293,
+    "lng": -122.41722
+  },
+  {
+    "city": "San Francisco",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "sf-saison",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Saison",
+    "neighborhood": "SoMa",
+    "address": "178 Townsend Street",
+    "geocodeQuery": "178 Townsend Street, San Francisco, California",
+    "cuisine": "Open woodfire cooking from California's terroir",
+    "cuisineFamily": "american",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "romantic"
+    ],
+    "minutes": 180,
+    "bestTime": "night",
+    "bookingNeeded": true,
+    "noFixedHours": true,
+    "closedDays": [
+      0,
+      1
+    ],
+    "tips": "Dinner from 5 pm; closed Dec 24 and 25 and Jan 1 to 7.",
+    "url": "https://saisonsf.com/about/",
+    "sourceUrl": "https://guide.michelin.com/us/en/california/san-francisco/restaurants/page/2",
+    "lat": 37.78125,
+    "lng": -122.38975
+  },
+  {
+    "city": "San Francisco",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "sf-birdsong",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Birdsong",
+    "neighborhood": "SoMa",
+    "address": "1085 Mission Street",
+    "geocodeQuery": "1085 Mission Street, San Francisco, California",
+    "cuisine": "Heritage cuisine from Bay Area producers, tasting menus",
+    "cuisineFamily": "american",
+    "costForTwo": [
+      580,
+      700
+    ],
+    "setting": "inside",
+    "vibes": [
+      "romantic"
+    ],
+    "minutes": 180,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "noFixedHours": true,
+    "tips": "The shorter $290 menu runs Tuesday to Thursday; seats open on the 1st.",
+    "url": "https://www.birdsongsf.com/experience",
+    "sourceUrl": "https://guide.michelin.com/us/en/california/san-francisco/restaurants",
+    "lat": 37.77938,
+    "lng": -122.41034
+  },
+  {
+    "city": "San Francisco",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "sf-niku-steakhouse",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Niku Steakhouse",
+    "neighborhood": "SoMa",
+    "address": "61 Division Street",
+    "geocodeQuery": "61 Division Street, San Francisco, California",
+    "cuisine": "Steakhouse with Japanese wagyu",
+    "cuisineFamily": "japanese",
+    "costForTwo": [
+      126,
+      300
+    ],
+    "setting": "inside",
+    "vibes": [
+      "romantic",
+      "social"
+    ],
+    "minutes": 120,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "There is also a Japanese wagyu tasting, from $275 each.",
+    "url": "https://www.nikusteakhouse.com/",
+    "sourceUrl": "https://www.theinfatuation.com/san-francisco/guides/best-soma-restaurants-sf",
+    "hours": {
+      "week": [
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "22:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.7697,
+    "lng": -122.4035
+  },
+  {
+    "city": "San Francisco",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "sf-californios",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Californios",
+    "neighborhood": "SoMa",
+    "address": "355 11th St",
+    "geocodeQuery": "355 11th Street, San Francisco, California",
+    "cuisine": "Mexican tasting menu",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "romantic",
+      "adventurous"
+    ],
+    "minutes": 180,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": null,
+    "url": "https://www.californiossf.com/",
+    "sourceUrl": "https://www.theinfatuation.com/san-francisco/guides/best-soma-restaurants-sf",
+    "lat": 37.77128,
+    "lng": -122.41305
+  },
+  {
+    "city": "San Francisco",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "sf-merchant-roots",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Merchant Roots",
+    "neighborhood": "SoMa",
+    "address": "1148 Mission St.",
+    "geocodeQuery": "1148 Mission Street, San Francisco, California",
+    "cuisine": "Theme-driven, immersive tasting menus that change every three months",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "adventurous",
+      "romantic"
+    ],
+    "minutes": 150,
+    "bestTime": "night",
+    "bookingNeeded": true,
+    "noFixedHours": true,
+    "closedDays": [
+      0,
+      1
+    ],
+    "tips": "Two seatings, 5:30 and 8 pm, Tuesday to Saturday; book on Tock.",
+    "url": "https://merchantroots.com/",
+    "sourceUrl": "https://www.theinfatuation.com/san-francisco/guides/best-soma-restaurants-sf",
+    "lat": 37.77847,
+    "lng": -122.41213
+  },
+  {
+    "city": "San Francisco",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "sf-okane",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Okane",
+    "neighborhood": "SoMa",
+    "address": "669 Townsend Street",
+    "geocodeQuery": "669 Townsend Street, San Francisco, California",
+    "cuisine": "Shareable izakaya dishes and sushi bar favorites",
+    "cuisineFamily": "japanese",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Reservations recommended; open every night, the easy sibling of Omakase next door.",
+    "url": "https://www.okanesf.com/contact",
+    "sourceUrl": "https://guide.michelin.com/us/en/california/san-francisco/restaurants",
+    "hours": {
+      "week": [
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "14:30"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "14:30"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "14:30"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "14:30"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "14:30"
+          ],
+          [
+            "17:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "22:00"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-25",
+          "to": "2026-12-25"
+        }
+      ]
+    },
+    "lat": 37.77061,
+    "lng": -122.40296
+  },
+  {
+    "city": "San Francisco",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "sf-omakase",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Omakase",
+    "neighborhood": "SoMa",
+    "address": "665 Townsend Street",
+    "geocodeQuery": "665 Townsend Street, San Francisco, California",
+    "cuisine": "Edomae-style sushi omakase",
+    "cuisineFamily": "japanese",
+    "costForTwo": [
+      540,
+      540
+    ],
+    "setting": "inside",
+    "vibes": [
+      "romantic"
+    ],
+    "minutes": 120,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "noFixedHours": true,
+    "closedDays": [
+      3
+    ],
+    "tips": "Two seatings, 5 and 7:45 pm; 20% service is already included.",
+    "url": "https://www.omakasesf.com/",
+    "sourceUrl": "https://guide.michelin.com/us/en/california/san-francisco/restaurants",
+    "lat": 37.77066,
+    "lng": -122.40289
+  },
+  {
+    "city": "San Francisco",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "sf-taksim",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Taksim",
+    "neighborhood": "SoMa",
+    "address": "564 4th Street",
+    "geocodeQuery": "564 4th Street, San Francisco, California",
+    "cuisine": "Modern Mediterranean from the Balkans and Anatolia, wood-fired",
+    "cuisineFamily": "mediterranean",
+    "costForTwo": [
+      54,
+      98
+    ],
+    "setting": "inside",
+    "vibes": [
+      "romantic",
+      "social"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "A seven-course tasting menu runs $65 a person.",
+    "url": "https://www.taksimsf.com/",
+    "sourceUrl": "https://www.theinfatuation.com/san-francisco/guides/best-soma-restaurants-sf",
+    "hours": {
+      "week": [
+        [
+          [
+            "17:00",
+            "20:45"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "20:45"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "20:45"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "20:45"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "20:45"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:30"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.77867,
+    "lng": -122.39737
+  },
+  {
+    "city": "San Francisco",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "sf-benu",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Benu",
+    "neighborhood": "SoMa",
+    "address": "22 Hawthorne Street",
+    "geocodeQuery": "22 Hawthorne Street, San Francisco, California",
+    "cuisine": null,
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "romantic"
+    ],
+    "minutes": 180,
+    "bestTime": "night",
+    "tips": null,
+    "url": "https://www.benusf.com/",
+    "sourceUrl": "https://www.theinfatuation.com/san-francisco/guides/best-soma-restaurants-sf",
+    "lat": 37.78546,
+    "lng": -122.39908
+  },
+  {
+    "city": "San Francisco",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "sf-hk-lounge-bistro",
+    "kinds": [
+      "dinner-out",
+      "cheap-eats-crawl"
+    ],
+    "name": "HK Lounge Bistro",
+    "neighborhood": "SoMa",
+    "address": "1136 Folsom Street",
+    "geocodeQuery": "1136 Folsom Street, San Francisco, California",
+    "cuisine": "Dim sum, with beer and wine",
+    "cuisineFamily": "chinese",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 75,
+    "bookingNeeded": false,
+    "tips": "Dim sum at lunch from 10 am on weekends; closed every Tuesday.",
+    "url": "https://www.hkloungebistro.com/",
+    "sourceUrl": "https://guide.michelin.com/us/en/california/san-francisco/restaurants",
+    "hours": {
+      "week": [
+        [
+          [
+            "10:00",
+            "14:30"
+          ],
+          [
+            "17:00",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "14:30"
+          ],
+          [
+            "17:00",
+            "20:30"
+          ]
+        ],
+        [],
+        [
+          [
+            "11:00",
+            "14:30"
+          ],
+          [
+            "17:00",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "14:30"
+          ],
+          [
+            "17:00",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "14:30"
+          ],
+          [
+            "17:00",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "14:30"
+          ],
+          [
+            "17:00",
+            "20:30"
+          ]
+        ]
+      ],
+      "note": "Open Christmas Day, from 10 am."
+    },
+    "closedDays": [
+      2
+    ],
+    "lat": 37.77617,
+    "lng": -122.40886
+  },
+  {
+    "city": "San Francisco",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "sf-little-skillet",
+    "kinds": [
+      "cheap-eats-crawl"
+    ],
+    "name": "Little Skillet",
+    "neighborhood": "SoMa",
+    "address": "360 Ritch St.",
+    "geocodeQuery": "360 Ritch Street, San Francisco, California",
+    "cuisine": "Soul food: fried chicken and waffles",
+    "cuisineFamily": "american",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 45,
+    "bookingNeeded": false,
+    "tips": "The Ritch Street window has served chicken and waffles since 2008.",
+    "url": "https://littleskilletsf.com/",
+    "sourceUrl": "https://www.theinfatuation.com/san-francisco/guides/bars-restaurants-near-chase-center",
+    "hours": {
+      "week": [
+        [
+          [
+            "10:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "10:30",
+            "21:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.77883,
+    "lng": -122.39408
+  },
+  {
+    "city": "San Francisco",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "sf-deli-board",
+    "kinds": [
+      "cheap-eats-crawl"
+    ],
+    "name": "Deli Board",
+    "neighborhood": "SoMa",
+    "address": "1058 Folsom Street",
+    "geocodeQuery": "1058 Folsom Street, San Francisco, California",
+    "cuisine": "East Coast deli with a West Coast twist, oversized sandwiches",
+    "cuisineFamily": "american",
+    "costForTwo": null,
+    "setting": "outside",
+    "vibes": [
+      "chill"
+    ],
+    "minutes": 30,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "tips": "Carry out only; last order 2:50 pm, earlier if it gets busy.",
+    "url": "https://www.deliboardsf.com/",
+    "sourceUrl": "https://www.theinfatuation.com/san-francisco/guides/best-soma-restaurants-sf",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "15:00"
+          ]
+        ],
+        [],
+        [
+          [
+            "11:00",
+            "15:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "15:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "15:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "15:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "15:00"
+          ]
+        ]
+      ],
+      "note": "The site lists no Monday hours."
+    },
+    "lat": 37.77756,
+    "lng": -122.40703
+  },
+  {
+    "city": "San Francisco",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "sf-prospect",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Prospect",
+    "neighborhood": "SoMa",
+    "address": "300 Spear St",
+    "geocodeQuery": "300 Spear Street, San Francisco, California",
+    "cuisine": "Contemporary California cuisine from local farms and markets",
+    "cuisineFamily": "american",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "romantic",
+      "social"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Weeknights only; happy hour runs 4 to 6 pm before dinner.",
+    "url": "https://www.prospectsf.com/location/prospect/",
+    "sourceUrl": "https://www.theinfatuation.com/san-francisco/guides/best-soma-restaurants-sf",
+    "hours": {
+      "week": [
+        [],
+        [
+          [
+            "16:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "21:00"
+          ]
+        ],
+        []
+      ],
+      "note": "Dinner 5 to 9 pm. December 24 a holiday menu from $110 a person; December 31 dinner 6 to 10 pm from $135."
+    },
+    "closedDays": [
+      0,
+      6
+    ],
+    "lat": 37.78983,
+    "lng": -122.39096
+  },
+  {
+    "city": "San Francisco",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "sf-yank-sing",
+    "kinds": [
+      "brunch"
+    ],
+    "name": "Yank Sing",
+    "neighborhood": "SoMa",
+    "address": "49 Stevenson Street",
+    "geocodeQuery": "49 Stevenson Street, San Francisco, California",
+    "cuisine": "Dim sum from pushcarts, family-owned since 1958",
+    "cuisineFamily": "chinese",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "social"
+    ],
+    "minutes": 75,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "tips": "Weekend dim sum from 10 am, over 100 dishes rolling past on carts.",
+    "url": "https://www.yanksing.com/",
+    "sourceUrl": "https://www.theinfatuation.com/san-francisco/guides/the-first-timers-guide-to-eating-in-san-francisco-essential-must-visit-restaurants",
+    "hours": {
+      "week": [
+        [
+          [
+            "10:00",
+            "15:00"
+          ]
+        ],
+        [],
+        [
+          [
+            "11:00",
+            "15:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "15:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "15:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "15:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "15:00"
+          ]
+        ]
+      ],
+      "note": "The site lists no Monday hours."
+    },
+    "lat": 37.78971,
+    "lng": -122.39939
+  },
+  {
+    "city": "San Francisco",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "sf-marlowe",
+    "kinds": [
+      "dinner-out",
+      "brunch"
+    ],
+    "name": "Marlowe",
+    "neighborhood": "SoMa",
+    "address": "500 Brannan St",
+    "geocodeQuery": "500 Brannan Street, San Francisco, California",
+    "cuisine": "Classic New American bistro, comfort food with twists",
+    "cuisineFamily": "american",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "cozy"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Weekend brunch from 10:30 am; open every night, to 10 pm on weekends.",
+    "url": "https://www.marlowesf.com/location/marlowe-sf/",
+    "sourceUrl": "https://sfist.com/2022/03/09/marlowe-reopens-in-soma-burger-and-all",
+    "hours": {
+      "week": [
+        [
+          [
+            "10:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "10:30",
+            "22:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.77835,
+    "lng": -122.3968
+  },
+  {
+    "city": "San Francisco",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "sf-sergeant-ma",
+    "kinds": [
+      "new-restaurant"
+    ],
+    "name": "Sergeant Ma",
+    "neighborhood": "Mission Bay",
+    "address": "185 Berry Street",
+    "geocodeQuery": "185 Berry Street, San Francisco, California",
+    "cuisine": "Northern California seasonality with an infusion of Asian tradition",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "social",
+      "romantic"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "opened": "2026-09",
+    "tips": "Enter from the Mission Creek path under yellow awnings; happy hour at the fire pits.",
+    "url": "https://www.sergeantma.com/visit",
+    "sourceUrl": "https://sfstandard.com/food-drink/best-new-restaurants-san-francisco-2026/",
+    "hours": {
+      "week": [
+        [],
+        [
+          [
+            "16:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "21:00"
+          ]
+        ]
+      ]
+    },
+    "closedDays": [
+      0
+    ],
+    "lat": 37.77624,
+    "lng": -122.3917
+  },
+  {
+    "city": "San Francisco",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "sf-fikscue",
+    "kinds": [
+      "cheap-eats-crawl"
+    ],
+    "name": "Fikscue",
+    "neighborhood": "Mission Bay",
+    "address": "7 Warriors Way Ste 208",
+    "geocodeQuery": "7 Warriors Way, San Francisco, California",
+    "cuisine": "Halal Texas-style barbecue and Indonesian fusion",
+    "cuisineFamily": "american",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "chill",
+      "social"
+    ],
+    "minutes": 60,
+    "bookingNeeded": false,
+    "tips": "Beside Chase Center; hours shift on game and concert days.",
+    "url": "https://www.fikscue.com/sanfrancisco",
+    "sourceUrl": "https://www.theinfatuation.com/san-francisco/guides/bars-restaurants-near-chase-center",
+    "hours": {
+      "week": [
+        [
+          [
+            "12:00",
+            "20:00"
+          ]
+        ],
+        [],
+        [],
+        [],
+        [
+          [
+            "12:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "20:00"
+          ]
+        ]
+      ]
+    },
+    "closedDays": [
+      1,
+      2,
+      3
+    ],
+    "lat": 37.76874,
+    "lng": -122.3869
+  },
+  {
+    "city": "San Francisco",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "sf-reds-java-house",
+    "kinds": [
+      "cheap-eats-crawl"
+    ],
+    "name": "Red's Java House",
+    "neighborhood": "South Beach",
+    "address": "30 Pier",
+    "geocodeQuery": "Red's Java House",
+    "cuisine": "Waterfront counter on Pier 30, serving since 1955",
+    "cuisineFamily": "american",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "chill",
+      "social"
+    ],
+    "minutes": 45,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "tips": "Nothing flashy: a counter on the pier with a view of the Bay.",
+    "url": "https://www.redsjavahouse.com/contact",
+    "sourceUrl": "https://www.timeout.com/san-francisco/restaurants/reds-java-house",
+    "hours": {
+      "week": [
+        [
+          [
+            "09:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "17:00"
+          ]
+        ]
+      ],
+      "note": "Winter hours; it stays open to 6 pm for day games and 8 pm for Giants night games."
+    },
+    "lat": 37.78721,
+    "lng": -122.38732
+  },
+  {
+    "city": "San Francisco",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "sf-via-aurelia",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Via Aurelia",
+    "neighborhood": "Mission Bay",
+    "address": "300 Toni Stone Xing",
+    "geocodeQuery": "300 Toni Stone Crossing, San Francisco, California",
+    "cuisine": "Rustic Italian, heritage ingredients and seasonal cooking",
+    "cuisineFamily": "pizza-italian",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "romantic",
+      "social"
+    ],
+    "minutes": 105,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Reservations recommended, but walk-ins are welcome; check in with the host.",
+    "url": "https://www.viaaureliasf.com/contact",
+    "sourceUrl": "https://www.7x7.com/modern-guide-mission-bay-sf-2675257089.html",
+    "hours": {
+      "week": [
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "22:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.77577,
+    "lng": -122.38867
+  },
+  {
+    "city": "San Francisco",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "sf-mission-rock-resort",
+    "kinds": [
+      "dinner-out",
+      "brunch"
+    ],
+    "name": "Mission Rock Resort",
+    "neighborhood": "Mission Bay",
+    "address": "817 Terry A Francois Blvd",
+    "geocodeQuery": "817 Terry A Francois Boulevard, San Francisco, California",
+    "cuisine": "Simply prepared, pristinely sourced seafood",
+    "cuisineFamily": "american",
+    "costForTwo": [
+      52,
+      76
+    ],
+    "setting": "either",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 90,
+    "bestTime": "sunset",
+    "bookingNeeded": false,
+    "tips": "Weekend brunch runs 10 am to 3 pm; closed most Mondays.",
+    "url": "https://www.missionrockresort.com/location/mission-rock-resort/",
+    "sourceUrl": "https://www.7x7.com/modern-guide-mission-bay-sf-2675257089.html",
+    "hours": {
+      "week": [
+        [
+          [
+            "10:00",
+            "19:30"
+          ]
+        ],
+        [],
+        [
+          [
+            "11:30",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "20:30"
+          ]
+        ]
+      ],
+      "note": "Closed Mondays except on Chase Center event nights."
+    },
+    "lat": 37.76544,
+    "lng": -122.3866
+  },
+  {
+    "city": "San Francisco",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "sf-miller-and-lux",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Miller & Lux",
+    "neighborhood": "Mission Bay",
+    "address": "700 Terry A Francois Blvd.",
+    "geocodeQuery": "700 Terry A Francois Boulevard, San Francisco, California",
+    "cuisine": "Modern American steakhouse",
+    "cuisineFamily": "american",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "romantic",
+      "social"
+    ],
+    "minutes": 105,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "A steakhouse beside Chase Center; dinner every night, 5 to 9 pm.",
+    "url": "https://www.millerandluxrestaurant.com/",
+    "sourceUrl": "https://guide.michelin.com/us/en/california/san-francisco/restaurants/page/2",
+    "hours": {
+      "week": [
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.76753,
+    "lng": -122.38629
+  },
+  {
+    "city": "San Francisco",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "sf-cavana",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Cavaña",
+    "neighborhood": "Mission Bay",
+    "address": "100 Channel St., 17th Floor",
+    "geocodeQuery": "100 Channel Street, San Francisco, California",
+    "cuisine": "Latin American flavors and cocktails on a rooftop",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "social",
+      "romantic"
+    ],
+    "minutes": 90,
+    "bestTime": "sunset",
+    "bookingNeeded": false,
+    "tips": "Seventeen floors up; walk-ins welcome and the kitchen cooks until 11 pm or later.",
+    "url": "https://www.cavanasf.com/",
+    "sourceUrl": "https://www.7x7.com/modern-guide-mission-bay-sf-2675257089.html",
+    "hours": {
+      "week": [
+        [
+          [
+            "16:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "01:00"
+          ]
+        ],
+        [
+          [
+            "14:00",
+            "01:00"
+          ]
+        ]
+      ],
+      "note": "Kitchen closes an hour before the bar: 11 pm Sunday to Thursday, midnight Friday and Saturday."
+    },
+    "lat": 37.77481,
+    "lng": -122.39023
+  },
+  {
+    "city": "San Francisco",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "sf-wolfsbane",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Wolfsbane",
+    "neighborhood": "Dogpatch",
+    "address": "2495 Third Street",
+    "geocodeQuery": "2495 3rd Street, San Francisco, California",
+    "cuisine": "Multi-course tasting menu from the Bay Area's bounty",
+    "cuisineFamily": "american",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "romantic"
+    ],
+    "minutes": 150,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "No booking? The bar table takes walk-ins nightly for an a la carte menu.",
+    "url": "https://www.wolfsbanesf.com/",
+    "sourceUrl": "https://guide.michelin.com/us/en/california/san-francisco/restaurants/page/2",
+    "hours": {
+      "week": [
+        [],
+        [],
+        [
+          [
+            "17:30",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "17:30",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "17:30",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "17:30",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "17:30",
+            "22:00"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-15",
+          "to": "2026-12-15"
+        },
+        {
+          "from": "2026-12-22",
+          "to": "2026-12-26"
+        }
+      ]
+    },
+    "lat": 37.75806,
+    "lng": -122.38816
+  },
+  {
+    "city": "San Francisco",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "sf-besharam",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Besharam",
+    "neighborhood": "Dogpatch",
+    "address": "1275 Minnesota St",
+    "geocodeQuery": "1275 Minnesota Street, San Francisco, California",
+    "cuisine": "Gujarati vegetarian cuisine with seasonal California ingredients",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "adventurous"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Walk-ins get the full menu at the bar; tables for two are held 90 minutes.",
+    "url": "https://www.besharamrestaurant.com/",
+    "sourceUrl": "https://www.theinfatuation.com/san-francisco/guides/best-restaurants-in-dogpatch-sf",
+    "hours": {
+      "week": [
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [],
+        [],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ]
+      ]
+    },
+    "closedDays": [
+      1,
+      2
+    ],
+    "lat": 37.75425,
+    "lng": -122.38939
+  },
+  {
+    "city": "San Francisco",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "sf-piccino",
+    "kinds": [
+      "dinner-out",
+      "brunch"
+    ],
+    "name": "Piccino",
+    "neighborhood": "Dogpatch",
+    "address": "1001 Minnesota St.",
+    "geocodeQuery": "1001 Minnesota Street, San Francisco, California",
+    "cuisine": "Italian-inspired California cuisine: antipasti, pizza, pasta",
+    "cuisineFamily": "pizza-italian",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Weekend brunch 11 am to 2 pm; dinner Wednesday to Sunday.",
+    "url": "https://piccino.com/",
+    "sourceUrl": "https://www.theinfatuation.com/san-francisco/guides/best-restaurants-in-dogpatch-sf",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "14:00"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [],
+        [],
+        [
+          [
+            "11:00",
+            "14:00"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "14:00"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "14:00"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "14:00"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ]
+      ]
+    },
+    "closedDays": [
+      1,
+      2
+    ],
+    "lat": 37.75771,
+    "lng": -122.39009
+  },
+  {
+    "city": "San Francisco",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "sf-long-bridge-pizza",
+    "kinds": [
+      "cheap-eats-crawl"
+    ],
+    "name": "Long Bridge Pizza Co.",
+    "neighborhood": "Dogpatch",
+    "address": "2347 3rd Street",
+    "geocodeQuery": "2347 3rd Street, San Francisco, California",
+    "cuisine": "Thin-crust sourdough pizza",
+    "cuisineFamily": "pizza-italian",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "chill",
+      "social"
+    ],
+    "minutes": 60,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Open every day but Monday, 11 am to 9 pm.",
+    "url": "https://www.longbridgepizza.com/",
+    "sourceUrl": "https://www.theinfatuation.com/san-francisco/guides/best-restaurants-in-dogpatch-sf",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ]
+      ],
+      "note": "The site lists no Monday hours."
+    },
+    "lat": 37.75948,
+    "lng": -122.38828
+  },
+  {
+    "city": "San Francisco",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "sf-plow",
+    "kinds": [
+      "brunch"
+    ],
+    "name": "Plow",
+    "neighborhood": "Potrero Hill",
+    "address": "1299 18th Street",
+    "geocodeQuery": "1299 18th Street, San Francisco, California",
+    "cuisine": "Breakfast and lunch",
+    "cuisineFamily": "american",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "minutes": 60,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "tips": "Open New Year's Day; go early on weekends, it opens at 8 am.",
+    "url": "https://www.eatatplow.com/",
+    "sourceUrl": "https://www.theinfatuation.com/san-francisco/guides/best-restaurants-in-potrero-hill-sf",
+    "hours": {
+      "week": [
+        [
+          [
+            "08:00",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "14:00"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-25",
+          "to": "2026-12-25"
+        }
+      ]
+    },
+    "lat": 37.76253,
+    "lng": -122.39539
+  },
+  {
+    "city": "San Francisco",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "sf-goat-hill-pizza",
+    "kinds": [
+      "cheap-eats-crawl"
+    ],
+    "name": "Goat Hill Pizza",
+    "neighborhood": "Potrero Hill",
+    "address": "300 Connecticut St.",
+    "geocodeQuery": "300 Connecticut Street, San Francisco, California",
+    "cuisine": "Sourdough pizza since 1975",
+    "cuisineFamily": "pizza-italian",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 60,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Monday 5 to 9 pm is all-you-can-eat pizza at the Potrero Hill room.",
+    "url": "https://www.goathillpizza.com/",
+    "sourceUrl": "https://www.theinfatuation.com/san-francisco/guides/best-restaurants-in-potrero-hill-sf",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.76241,
+    "lng": -122.39765
+  },
+  {
+    "city": "San Francisco",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "sf-milkbomb",
+    "kinds": [
+      "dessert-crawl"
+    ],
+    "name": "Milkbomb",
+    "neighborhood": "Potrero Hill",
+    "address": "1717 17th Street Ste 105A",
+    "geocodeQuery": "1717 17th Street, San Francisco, California",
+    "cuisine": "Small-batch ice cream",
+    "cuisineFamily": "bakery-dessert",
+    "costForTwo": null,
+    "setting": "outside",
+    "vibes": [
+      "chill"
+    ],
+    "minutes": 20,
+    "bookingNeeded": false,
+    "tips": "Dense, small-batch ice cream to go; its site posts no opening hours.",
+    "url": "https://www.milkbombicecream.com/contactus",
+    "sourceUrl": "https://www.theinfatuation.com/san-francisco/guides/best-restaurants-in-potrero-hill-sf",
+    "lat": 37.76461,
+    "lng": -122.4012
+  },
+  {
+    "city": "San Francisco",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "sf-gumbo-social",
+    "kinds": [
+      "cheap-eats-crawl"
+    ],
+    "name": "Gumbo Social",
+    "neighborhood": "Bayview",
+    "address": "5176 3rd St",
+    "geocodeQuery": "5176 3rd Street, San Francisco, California",
+    "cuisine": "Gumbo and Louisiana soul food",
+    "cuisineFamily": "american",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "chill",
+      "social"
+    ],
+    "minutes": 45,
+    "bookingNeeded": false,
+    "tips": "Come at lunch: from 6 pm it is takeout and delivery only.",
+    "url": "https://www.gumbosocial.com/locations",
+    "sourceUrl": "https://www.theinfatuation.com/san-francisco/guides/best-restaurants-bayview",
+    "hours": {
+      "week": [
+        [],
+        [],
+        [
+          [
+            "11:00",
+            "15:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "18:00"
+          ]
+        ]
+      ],
+      "note": "Takeout and delivery continue to 10 pm Wednesday to Friday and 8 pm Saturday.",
+      "closed": [
+        {
+          "from": "2026-12-24",
+          "to": "2027-01-04"
+        }
+      ]
+    },
+    "lat": 37.73113,
+    "lng": -122.39222
+  },
+  {
+    "city": "San Francisco",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "sf-old-skool-cafe",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Old Skool Cafe",
+    "neighborhood": "Bayview",
+    "address": "1429 Mendell St",
+    "geocodeQuery": "1429 Mendell Street, San Francisco, California",
+    "cuisine": "Global comfort food in a youth-run jazz supper club",
+    "cuisineFamily": "american",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "cozy"
+    ],
+    "minutes": 105,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Youth musicians play jazz every night it is open, 5:45 to 9 pm.",
+    "url": "https://www.oldskoolcafe.org/",
+    "sourceUrl": "https://www.theinfatuation.com/san-francisco/guides/best-restaurants-bayview",
+    "hours": {
+      "week": [
+        [],
+        [],
+        [],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-16",
+          "to": "2026-12-16"
+        }
+      ],
+      "note": "Closed December 16 for a private event."
+    },
+    "lat": 37.73423,
+    "lng": -122.39044
+  }
+]

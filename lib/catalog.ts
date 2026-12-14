@@ -16,6 +16,7 @@ import {
   RecurringSchema,
   SpotSchema,
   type Catalog,
+  type DatedEvent,
   type Spot,
 } from "./schema";
 
@@ -45,13 +46,26 @@ function pacificToday(): string {
   }).format(new Date());
 }
 
+/** The day an occurrence starts on, Pacific. */
+function pacificDay(iso: string): string {
+  return new Intl.DateTimeFormat("en-CA", { timeZone: "America/Los_Angeles", year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date(iso));
+}
+
+/** One event as two feeds would both describe it: its title in plain letters and the day it starts. */
+export function eventKey(e: Pick<DatedEvent, "title" | "occurrences">): string {
+  const title = e.title.toLowerCase().normalize("NFKD").replace(/[^a-z0-9]+/g, " ").trim();
+  return `${title}|${e.occurrences[0] ? pacificDay(e.occurrences[0].start) : ""}`;
+}
+
 /**
- * The catalog for one area: its own folder, plus the folders of the areas it names as
- * neighbors (their places are simply longer drives). With no id, the area at the front door.
+ * The catalog for one area: its own folder, plus the folders of the open areas it names as
+ * neighbors (their places are simply longer drives, and weigh less in a draw: `away`). With no
+ * id, the area at the front door. A draft neighbor is left out until it is opened.
  */
 export function loadCatalog(areaId?: string): Catalog {
   const area = areaId ? readArea(areaId) : defaultArea();
-  const from = [area.id, ...area.neighbors.filter((n) => n !== area.id)];
+  const neighbors = area.neighbors.filter((n) => n !== area.id && readArea(n).status === "open");
+  const from = [area.id, ...neighbors];
   const hidden = read(path.join(DATA_DIR, "hidden.json"), HiddenSchema, { ids: [], urls: [] });
   const gone = (id: string, url?: string | null) => hidden.ids.includes(id) || (url ? hidden.urls.includes(url) : false);
   // A kind tied to one town's own thing (its rail line) is only offered there.
@@ -59,7 +73,8 @@ export function loadCatalog(areaId?: string): Catalog {
 
   const spots: Spot[] = [];
   const seen = new Set<string>();
-  for (const file of from.flatMap(spotFiles)) {
+  const away = new Set<string>();
+  for (const [file, home] of from.flatMap((id) => spotFiles(id).map((f) => [f, id === area.id] as const))) {
     // A spot that has not been through `npm run geocode` yet is left out rather than
     // breaking the build (`npm run validate` in CI still insists on coordinates).
     const located = (json: unknown) =>
@@ -71,10 +86,47 @@ export function loadCatalog(areaId?: string): Catalog {
       if (isFoodPlace(spot, kinds) && !clearsBar(spot)) continue;
       seen.add(spot.id);
       spots.push(spot);
+      if (!home) away.add(spot.id);
     }
   }
 
-  const each = <T,>(file: string, load: (full: string) => T[]): T[] => from.flatMap((id) => load(areaFile(id, file)));
+  // Each file of every area in `from`, own area first; what a neighbor brings is marked away.
+  const each = <T extends { id: string }>(file: string, load: (full: string) => T[]): T[] =>
+    from.flatMap((id) =>
+      load(areaFile(id, file)).map((x) => {
+        if (id !== area.id) away.add(x.id);
+        return x;
+      }),
+    );
+
+  // Two areas' feeds can list the same show (Funcheap and the venue's own calendar): the first,
+  // this area's own, is kept.
+  const listed = new Set<string>();
+  const events = each(AREA_FILES.events, (f) => read(f, EventsFileSchema, { generatedAt: null, events: [] }).events).filter((e) => {
+    if (gone(e.id, e.url)) return false;
+    const key = eventKey(e);
+    if (listed.has(key)) return false;
+    listed.add(key);
+    return true;
+  });
+
+  // Zones: this area's and its neighbors', and any other zone an event names (a neighbor's feed
+  // can place a listing in a third area), so no event loses its place on the way to the phone.
+  // A zone not yet through `npm run geocode` is left out, as a spot is (validate still insists).
+  const located = (json: unknown) => (Array.isArray(json) ? json.filter((p) => typeof p?.lat === "number" && typeof p?.lng === "number") : json);
+  const places = from.flatMap((id) => read(areaFile(id, AREA_FILES.places), z.array(PlaceSchema), [], located));
+  const known = new Set(places.map((p) => p.id));
+  const missing = new Set(events.map((e) => e.zone).filter((z) => z !== "unknown" && !known.has(z)));
+  if (missing.size > 0) {
+    for (const other of listAreas()) {
+      if (from.includes(other.id)) continue;
+      for (const p of read(areaFile(other.id, AREA_FILES.places), z.array(PlaceSchema), [], located)) if (missing.has(p.id)) places.push(p);
+    }
+  }
+
+  const recurring = each(AREA_FILES.recurring, (f) => read(f, z.array(RecurringSchema), [])).filter((r) => r.status === "active" && !gone(r.id, r.url));
+  const annual = each(AREA_FILES.annual, (f) => read(f, z.array(AnnualSchema), [])).filter((r) => r.status === "active" && r.nextDates && !gone(r.id, r.url));
+  const offered = new Set([...spots.map((s) => s.id), ...events.map((e) => e.id), ...recurring.map((r) => r.id), ...annual.map((r) => r.id)]);
   return {
     area,
     areas: listAreas()
@@ -82,10 +134,11 @@ export function loadCatalog(areaId?: string): Catalog {
       .map((a) => ({ id: a.id, name: a.name, covers: a.covers, href: areaHref(a) })),
     kinds,
     spots,
-    events: each(AREA_FILES.events, (f) => read(f, EventsFileSchema, { generatedAt: null, events: [] }).events).filter((e) => !gone(e.id, e.url)),
-    recurring: each(AREA_FILES.recurring, (f) => read(f, z.array(RecurringSchema), [])).filter((r) => r.status === "active" && !gone(r.id, r.url)),
-    annual: each(AREA_FILES.annual, (f) => read(f, z.array(AnnualSchema), [])).filter((r) => r.status === "active" && r.nextDates && !gone(r.id, r.url)),
-    places: each(AREA_FILES.places, (f) => read(f, z.array(PlaceSchema), [])),
+    events,
+    recurring,
+    annual,
+    places,
+    away: [...away].filter((id) => offered.has(id)),
     builtOn: pacificToday(),
   };
 }

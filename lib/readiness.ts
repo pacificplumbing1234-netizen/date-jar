@@ -4,9 +4,9 @@
 // `npm run area:check` prints the same list with what is still missing.
 import fs from "node:fs";
 import { z } from "zod";
-import { AREA_FILES, areaFile, inBox, readArea, spotFiles } from "./areas";
+import { AREA_FILES, areaFile, feedsFor, inBox, readArea, spotFiles } from "./areas";
 import { clearsBar, isFoodPlace } from "./quality";
-import { EventsFileSchema, KindSchema, PlaceSchema, RecurringSchema, AnnualSchema, SourceSchema, SpotSchema, type Kind } from "./schema";
+import { EventsFileSchema, KindSchema, PlaceSchema, RecurringSchema, AnnualSchema, SpotSchema, type Kind } from "./schema";
 import path from "node:path";
 import { DATA_DIR } from "./areas";
 
@@ -78,7 +78,7 @@ export function readiness(id: string): Readiness {
     hikesWithRoute: spots.filter((s) => s.kinds.some((k) => k === "hike-short" || k === "hike-big") && s.trail).length,
     views: spots.filter((s) => s.kinds.some((k) => k === "sunset-spot" || k === "sunrise-spot")).length,
     rules,
-    feeds: load(areaFile(id, AREA_FILES.sources), z.array(SourceSchema), []).filter((s) => s.enabled && s.use === "events").length,
+    feeds: feedsFor(id).filter((s) => s.enabled && s.use === "events").length,
     zones: load(areaFile(id, AREA_FILES.places), z.array(PlaceSchema), []).length,
     events: load(areaFile(id, AREA_FILES.events), EventsFileSchema, { generatedAt: null, events: [] }).events.length,
   };

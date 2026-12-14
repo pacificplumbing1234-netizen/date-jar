@@ -1,0 +1,1100 @@
+[
+  {
+    "id": "union-square-ice-rink",
+    "kind": "seasonal",
+    "name": "Union Square Ice Rink",
+    "venue": "Union Square Ice Rink",
+    "address": "333 Post St",
+    "city": "San Francisco",
+    "neighborhood": "Union Square",
+    "geocodeQuery": "333 Post Street, San Francisco, California",
+    "lat": 37.78812,
+    "lng": -122.40749,
+    "cost": {
+      "free": false,
+      "minPerPerson": 17,
+      "maxPerPerson": 22,
+      "note": "$22 adult including skates, $17 age 8 and under; lockers, gloves, socks extra"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "active",
+      "romantic",
+      "social"
+    ],
+    "minutes": 75,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-10",
+    "confirmPattern": "union square ice rink",
+    "summary": "Outdoor ice rink above Union Square with 60-minute skate sessions.",
+    "note": "Sessions are 60 minutes starting every 1.5 hours. Closes 9:30 PM on Dec 31, 2026. Private parties Nov 23 to 25 and Dec 21 to Jan 3. Check the events calendar for closed sessions.",
+    "url": "https://unionsquareicerink.com",
+    "sourceUrl": "https://unionsquareicerink.com/plan-your-visit/",
+    "status": "active",
+    "usualMonths": [
+      11,
+      12,
+      1
+    ],
+    "usualTiming": "early November to mid January",
+    "nextDates": {
+      "start": "2026-11-04",
+      "end": "2027-01-18"
+    },
+    "dailyStart": "10:00",
+    "dailyEnd": "23:00",
+    "daysOfWeek": null
+  },
+  {
+    "id": "union-square-winter-walk",
+    "kind": "holiday-market-lights",
+    "name": "Winter Walk at Union Square",
+    "venue": "Maiden Lane",
+    "address": "Maiden Lane between Stockton and Kearny",
+    "city": "San Francisco",
+    "neighborhood": "Union Square",
+    "geocodeQuery": "Maiden Lane, San Francisco, California",
+    "lat": 37.78834,
+    "lng": -122.40437,
+    "cost": {
+      "free": true,
+      "minPerPerson": 0,
+      "maxPerPerson": 0,
+      "note": null
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "romantic",
+      "cozy",
+      "social"
+    ],
+    "minutes": 75,
+    "exceptions": [
+      "2026-12-24",
+      "2026-12-25"
+    ],
+    "lastConfirmed": "2026-12-10",
+    "confirmPattern": "winter walk",
+    "summary": "Arctic-themed holiday pop-up with wooden chalets and vendors on two blocks of Maiden Lane.",
+    "note": "Hours: Mon to Wed 11 AM to 7 PM, Thu to Sun 11 AM to 8 PM. Christmas Eve closes 5 PM, Christmas Day closed. Rain or shine. Two pages disagree slightly on how the run is described (12-day vs Dec 9 to 27), dates used are from both pages.",
+    "url": "https://www.goldengate.org/events/winter-walk---union-square/",
+    "sourceUrl": "https://www.visitunionsquaresf.com/winter-walk",
+    "status": "active",
+    "usualMonths": [
+      12
+    ],
+    "usualTiming": "much of December on Maiden Lane",
+    "nextDates": {
+      "start": "2026-12-09",
+      "end": "2026-12-27"
+    },
+    "dailyStart": "11:00",
+    "dailyEnd": "19:00",
+    "daysOfWeek": null,
+    "confirmedDates": [
+      "2026-12-13",
+      "2026-12-18",
+      "2026-12-19",
+      "2026-12-20",
+      "2026-12-21",
+      "2026-12-26"
+    ]
+  },
+  {
+    "id": "great-dickens-christmas-fair",
+    "kind": "festival",
+    "name": "The Great Dickens Christmas Fair",
+    "venue": "Cow Palace",
+    "address": "2600 Geneva Ave",
+    "city": "Daly City",
+    "neighborhood": null,
+    "geocodeQuery": "Cow Palace, 2600 Geneva Avenue, Daly City, California",
+    "lat": 37.70676,
+    "lng": -122.41869,
+    "cost": {
+      "free": false,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Prices not shown on the official page; tickets sold online only (page links to its ticket page, which showed no prices)"
+    },
+    "rsvpRequired": true,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "adventurous",
+      "cozy"
+    ],
+    "minutes": 240,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-10",
+    "confirmPattern": "dickens christmas fair",
+    "summary": "Victorian London recreated at the Cow Palace with costumed performers, shops, pubs and shows.",
+    "note": "Five weekends Nov 21 to Dec 20 plus the Friday after Thanksgiving (Nov 27). Remaining dates: Dec 12 and 13, Dec 19 and 20. Day event, not an evening one. Ends Dec 20.",
+    "url": "https://www.dickensfair.com/",
+    "sourceUrl": "https://www.dickensfair.com/",
+    "status": "active",
+    "usualMonths": [
+      11,
+      12
+    ],
+    "usualTiming": "five weekends from late November to just before Christmas",
+    "nextDates": {
+      "start": "2026-11-21",
+      "end": "2026-12-20"
+    },
+    "dailyStart": "10:00",
+    "dailyEnd": "18:00",
+    "daysOfWeek": [
+      0,
+      6
+    ]
+  },
+  {
+    "id": "filoli-holiday-lights",
+    "kind": "holiday-market-lights",
+    "name": "Holiday Lights at Filoli",
+    "venue": "Filoli Historic House and Garden",
+    "address": "86 Canada Rd",
+    "city": "Woodside",
+    "neighborhood": null,
+    "geocodeQuery": "Filoli, 86 Canada Road, Woodside, California",
+    "lat": 37.46992,
+    "lng": -122.31135,
+    "cost": {
+      "free": false,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Page does not list prices; advance tickets required for all guests"
+    },
+    "rsvpRequired": true,
+    "setting": "outside",
+    "vibes": [
+      "romantic",
+      "cozy"
+    ],
+    "minutes": 120,
+    "exceptions": [
+      "2026-12-24",
+      "2026-12-25"
+    ],
+    "lastConfirmed": "2026-12-14",
+    "confirmPattern": "holiday lights filoli",
+    "summary": "Evening holiday light experience in the historic Filoli gardens on the Peninsula.",
+    "note": "The event page gives December 13 to January 10, and its calendar shows no Holiday Lights on December 24 or 25. Check opening times and prices at filoli.org. About an hour from Oakland.",
+    "url": "https://filoli.org/?p=19757",
+    "sourceUrl": "https://filoli.org/?p=19757",
+    "status": "active",
+    "usualMonths": [
+      11,
+      12,
+      1
+    ],
+    "usualTiming": "mid November to about January 10",
+    "nextDates": {
+      "start": "2026-12-13",
+      "end": "2027-01-10"
+    },
+    "dailyStart": "16:00",
+    "dailyEnd": "22:00",
+    "daysOfWeek": null
+  },
+  {
+    "id": "lets-glow-sf",
+    "kind": "holiday-market-lights",
+    "name": "Let's Glow SF",
+    "venue": "Downtown San Francisco (Ferry Building, 101 California, Pacific Exchange, Hobart Building, Yerba Buena Lane, Salesforce Tower)",
+    "address": null,
+    "city": "San Francisco",
+    "neighborhood": "Financial District",
+    "geocodeQuery": "Ferry Building, San Francisco, California",
+    "lat": 37.79555,
+    "lng": -122.39347,
+    "cost": {
+      "free": null,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Admission not stated on the page"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "romantic",
+      "adventurous",
+      "social"
+    ],
+    "minutes": 90,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-10",
+    "confirmPattern": "let's glow sf",
+    "summary": "Light projections and glowing installations at landmark buildings around downtown San Francisco.",
+    "note": "Ends Sunday Dec 13, so only three nights left (Dec 11 to 13). Nightly hours are not on the page, see downtownsf.org. One other listing gave Dec 6 to 15 for the projection series, so dates are not fully settled.",
+    "url": "https://downtownsf.org",
+    "sourceUrl": "https://www.sftravel.com/article/your-guide-to-lets-glow-sf",
+    "status": "active",
+    "usualMonths": [
+      12
+    ],
+    "usualTiming": "ten nights in early December",
+    "nextDates": null,
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": null
+  },
+  {
+    "id": "sf-chinese-new-year-parade",
+    "kind": "festival",
+    "name": "San Francisco Chinese New Year Parade",
+    "venue": "Second and Market Streets (parade start)",
+    "address": "2nd St at Market St",
+    "city": "San Francisco",
+    "neighborhood": "Downtown",
+    "geocodeQuery": "Second Street and Market Street, San Francisco, California",
+    "lat": 37.78524,
+    "lng": -122.3953,
+    "cost": {
+      "free": true,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Free to watch; bleacher seats need tickets (prices not listed on the page)"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "social",
+      "adventurous"
+    ],
+    "minutes": 150,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-10",
+    "confirmPattern": "chinese new year parade",
+    "summary": "Night parade with lion dancers, floats and the long Golden Dragon through downtown and Chinatown.",
+    "note": "Official page gives Saturday Feb 20, 2027, 5:15 PM step-off. Flower fair dates were not confirmed on an official page.",
+    "url": "https://chineseparade.com",
+    "sourceUrl": "https://chineseparade.com/tickets/",
+    "status": "active",
+    "usualMonths": [
+      2
+    ],
+    "usualTiming": "a Saturday evening in February after Lunar New Year",
+    "nextDates": {
+      "start": "2027-02-20"
+    },
+    "dailyStart": "17:15",
+    "dailyEnd": null,
+    "daysOfWeek": null
+  },
+  {
+    "id": "hardly-strictly-bluegrass",
+    "kind": "festival",
+    "name": "Hardly Strictly Bluegrass",
+    "venue": "Golden Gate Park",
+    "address": null,
+    "city": "San Francisco",
+    "neighborhood": "Golden Gate Park",
+    "geocodeQuery": "Speedway Meadow, Golden Gate Park, San Francisco, California",
+    "lat": 37.76937,
+    "lng": -122.48218,
+    "cost": {
+      "free": true,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Free per the site banner"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "social",
+      "chill",
+      "adventurous"
+    ],
+    "minutes": 240,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-10",
+    "confirmPattern": "hardly strictly bluegrass",
+    "summary": "Free three-day music festival across several stages in Golden Gate Park.",
+    "note": "The site banner shows Oct 8 to 10, 2027, Golden Gate Park, free. Daily hours are on the site's FAQ page, not opened.",
+    "url": "https://www.hardlystrictlybluegrass.com",
+    "sourceUrl": "https://www.hardlystrictlybluegrass.com",
+    "status": "active",
+    "usualMonths": [
+      10
+    ],
+    "usualTiming": "a Friday to Sunday in early October",
+    "nextDates": {
+      "start": "2027-10-08",
+      "end": "2027-10-10"
+    },
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": null
+  },
+  {
+    "id": "stern-grove-festival",
+    "kind": "live-music-free",
+    "name": "Stern Grove Festival",
+    "venue": "Sigmund Stern Grove",
+    "address": "19th Ave at Sloat Blvd",
+    "city": "San Francisco",
+    "neighborhood": "Sunset",
+    "geocodeQuery": "Sigmund Stern Grove, 19th Avenue and Sloat Boulevard, San Francisco, California",
+    "lat": 37.73609,
+    "lng": -122.4786,
+    "cost": {
+      "free": true,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Page says free music for all"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "chill",
+      "romantic",
+      "social"
+    ],
+    "minutes": 180,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-10",
+    "confirmPattern": "stern grove festival",
+    "summary": "Free summer concerts in a eucalyptus grove amphitheater in San Francisco.",
+    "note": "Page only says see you next summer for the 90th season. No 2027 dates, weekday or start time posted yet.",
+    "url": "https://www.sterngrove.org",
+    "sourceUrl": "https://www.sterngrove.org",
+    "status": "active",
+    "usualMonths": [
+      6,
+      7,
+      8
+    ],
+    "usualTiming": "summer concert season",
+    "nextDates": null,
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": null
+  },
+  {
+    "id": "sf-fort-mason-night-market",
+    "kind": "street-fair",
+    "name": "Fort Mason Night Market",
+    "venue": "Fort Mason Center for Arts & Culture",
+    "address": "2 Marina Blvd",
+    "city": "San Francisco",
+    "neighborhood": "Marina",
+    "geocodeQuery": "2 Marina Boulevard, San Francisco, California",
+    "cost": {
+      "free": true,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Free and open to the public; food and shopping extra"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "social",
+      "romantic"
+    ],
+    "minutes": 150,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-14",
+    "confirmPattern": "fort mason night market",
+    "summary": "One Friday a month on the waterfront: 60 plus craft makers, nearly 30 food vendors, live music and DJs.",
+    "note": "Runs one Friday each month, April to December, 5 to 10 PM. Dec 18 is the season finale with DJ HGMNY and Mitch Polzak and The Royal Deuces. 2027 dates are not posted yet.",
+    "url": "https://fortmason.org/event/fort-mason-night-market-2026-3/",
+    "sourceUrl": "https://fortmason.org/",
+    "status": "active",
+    "usualMonths": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "usualTiming": "One Friday a month, April to December",
+    "nextDates": {
+      "start": "2026-12-18",
+      "end": null
+    },
+    "dailyStart": "17:00",
+    "dailyEnd": "22:00",
+    "daysOfWeek": null,
+    "lat": 37.80689,
+    "lng": -122.43221
+  },
+  {
+    "id": "sf-lightscape-botanical-garden",
+    "kind": "holiday-market-lights",
+    "name": "Lightscape at San Francisco Botanical Garden",
+    "venue": "San Francisco Botanical Garden",
+    "address": "1199 9th Ave",
+    "city": "San Francisco",
+    "neighborhood": "Golden Gate Park",
+    "geocodeQuery": "1199 9th Avenue, San Francisco, California",
+    "cost": {
+      "free": false,
+      "minPerPerson": 32,
+      "maxPerPerson": 60,
+      "note": "Adult tickets from $32 including a $4 booking fee; flex tickets from $60; $5 more bought the same day"
+    },
+    "rsvpRequired": true,
+    "setting": "outside",
+    "vibes": [
+      "romantic",
+      "adventurous"
+    ],
+    "minutes": 90,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-14",
+    "confirmPattern": "lightscape",
+    "summary": "A one-mile trail of a million lights, light art and sound through the Botanical Garden after dark.",
+    "note": "The page says now to January 3; the opening night is not stated. Entry is by 15-minute timed windows, last entry 8:30 PM. Most nights sell out ahead. Allow at least 45 minutes on the trail; dress in layers.",
+    "url": "https://gggp.org/lightscape/",
+    "sourceUrl": "https://gggp.org/",
+    "status": "active",
+    "usualMonths": [
+      11,
+      12,
+      1
+    ],
+    "usualTiming": "Late fall to early January",
+    "nextDates": {
+      "start": "2026-12-14",
+      "end": "2027-01-03"
+    },
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 37.76659,
+    "lng": -122.46728
+  },
+  {
+    "id": "sf-zoolights",
+    "kind": "holiday-market-lights",
+    "name": "ZooLights at the San Francisco Zoo",
+    "venue": "San Francisco Zoo & Gardens",
+    "address": "Sloat Blvd at the Great Highway",
+    "city": "San Francisco",
+    "neighborhood": "Sunset",
+    "geocodeQuery": "San Francisco Zoo, Sloat Boulevard, San Francisco, California",
+    "cost": {
+      "free": false,
+      "minPerPerson": 30,
+      "maxPerPerson": 30,
+      "note": "Adult $30, child (2 to 11) $21; parking extra"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "romantic",
+      "social"
+    ],
+    "minutes": 90,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-14",
+    "confirmPattern": "zoolights",
+    "summary": "Over a million lights in 14 zones across the zoo at night, with glowing animals and hot cider carts.",
+    "note": "Runs now to January 3, 2027, Wednesday to Sunday, 5:30 to 9 PM (to 10 PM Fridays and Saturdays); also open Monday Dec 14. Last entry 8 PM (9 PM Fri and Sat). Weather closures are announced 24 hours ahead. The page does not say whether it opens Dec 24 or 25.",
+    "url": "https://www.sfzoo.org/zoolights/",
+    "sourceUrl": "https://www.sfzoo.org/",
+    "status": "active",
+    "usualMonths": [
+      11,
+      12,
+      1
+    ],
+    "usualTiming": "Late fall to early January, Wednesday to Sunday nights",
+    "nextDates": {
+      "start": "2026-12-14",
+      "end": "2027-01-03"
+    },
+    "dailyStart": "17:30",
+    "dailyEnd": "21:00",
+    "daysOfWeek": [
+      0,
+      3,
+      4,
+      5,
+      6
+    ],
+    "lat": 37.73531,
+    "lng": -122.50514
+  },
+  {
+    "id": "sf-ballet-nutcracker",
+    "kind": "theater",
+    "name": "San Francisco Ballet's Nutcracker",
+    "venue": "War Memorial Opera House",
+    "address": null,
+    "city": "San Francisco",
+    "neighborhood": "Civic Center",
+    "geocodeQuery": "War Memorial Opera House, San Francisco, California",
+    "cost": {
+      "free": false,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Ticket prices are on the ticket pages; promo codes are listed for some performances"
+    },
+    "rsvpRequired": true,
+    "setting": "inside",
+    "vibes": [
+      "romantic",
+      "cozy"
+    ],
+    "minutes": 150,
+    "exceptions": [
+      "2026-12-14",
+      "2026-12-21",
+      "2026-12-25"
+    ],
+    "lastConfirmed": "2026-12-14",
+    "confirmPattern": "nutcracker san francisco ballet",
+    "summary": "San Francisco Ballet's holiday Nutcracker at the Opera House, with Tchaikovsky's score played live by its orchestra.",
+    "note": "Remaining shows: Dec 15 at 7 PM; Dec 16 to 20, 22 and 23 at 2 and 7 PM; Dec 24 at 11 AM and 4 PM; Dec 26 at 2 and 7 PM; Dec 27 at 11 AM and 4 PM. About two hours with intermission.",
+    "url": "https://www.sfballet.org/productions/nutcracker/",
+    "sourceUrl": "https://www.sfballet.org/",
+    "status": "active",
+    "usualMonths": [
+      12
+    ],
+    "usualTiming": "Most of December",
+    "nextDates": {
+      "start": "2026-12-04",
+      "end": "2026-12-27"
+    },
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 37.77854,
+    "lng": -122.42093
+  },
+  {
+    "id": "sf-chinese-new-year-flower-market-fair",
+    "kind": "street-fair",
+    "name": "Chinese New Year Flower Market Fair",
+    "venue": "Grant Ave between Clay and Broadway",
+    "address": "Grant Ave between Clay St and Broadway",
+    "city": "San Francisco",
+    "neighborhood": "Chinatown",
+    "geocodeQuery": "Grant Avenue, Chinatown, San Francisco",
+    "cost": {
+      "free": true,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Street fair; the page lists no admission"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "social",
+      "adventurous"
+    ],
+    "minutes": 90,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-14",
+    "confirmPattern": "flower market fair",
+    "summary": "Chinatown's Lunar New Year flower market along Grant Avenue.",
+    "note": "Daily hours are not on the page.",
+    "url": "https://chineseparade.com/flowermarketfair/",
+    "sourceUrl": "https://chineseparade.com/",
+    "status": "active",
+    "usualMonths": [
+      1,
+      2
+    ],
+    "usualTiming": "A weekend before Lunar New Year",
+    "nextDates": {
+      "start": "2027-01-30",
+      "end": "2027-01-31"
+    },
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": [
+      0,
+      6
+    ],
+    "lat": 37.79198,
+    "lng": -122.40586
+  },
+  {
+    "id": "sf-chinese-new-year-community-street-fair",
+    "kind": "street-fair",
+    "name": "Chinese New Year Community Street Fair",
+    "venue": "Grant Ave between California and Broadway",
+    "address": "Grant Ave between California St and Broadway",
+    "city": "San Francisco",
+    "neighborhood": "Chinatown",
+    "geocodeQuery": "Grant Avenue, Chinatown, San Francisco",
+    "cost": {
+      "free": true,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Street fair; the page lists no admission"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "social",
+      "adventurous"
+    ],
+    "minutes": 120,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-14",
+    "confirmPattern": "community street fair chinatown",
+    "summary": "Over 120 booths on Grant Avenue with folk dance, opera and drumming on a stage on Pacific Street.",
+    "note": "Same weekend as the night parade (Saturday Feb 20). Daily hours are not on the page.",
+    "url": "https://chineseparade.com/communityfair/",
+    "sourceUrl": "https://chineseparade.com/",
+    "status": "active",
+    "usualMonths": [
+      2
+    ],
+    "usualTiming": "Parade weekend in February",
+    "nextDates": {
+      "start": "2027-02-20",
+      "end": "2027-02-21"
+    },
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": [
+      0,
+      6
+    ],
+    "lat": 37.79198,
+    "lng": -122.40586
+  },
+  {
+    "id": "sf-bay-to-breakers",
+    "kind": "festival",
+    "name": "Bay to Breakers",
+    "venue": "Howard St at Fremont St (start) to the Great Highway (finish)",
+    "address": "Howard St at Fremont St",
+    "city": "San Francisco",
+    "neighborhood": "SoMa",
+    "geocodeQuery": "Howard Street and Fremont Street, San Francisco, California",
+    "cost": {
+      "free": false,
+      "minPerPerson": 79,
+      "maxPerPerson": 109,
+      "note": "12K entry $79 now, rising to $89 then $109 (fees included); watching is free"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "active",
+      "social",
+      "adventurous"
+    ],
+    "minutes": 240,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-14",
+    "confirmPattern": "bay to breakers",
+    "summary": "The city's costumed 12K run from the Embarcadero across nine neighborhoods to Ocean Beach.",
+    "note": "First wave 8 AM, last wave 8:45 AM. The finish line at 1000 Great Highway closes at 1 PM.",
+    "url": "https://www.baytobreakers.com/12k",
+    "sourceUrl": "https://www.baytobreakers.com/",
+    "status": "active",
+    "usualMonths": [
+      5
+    ],
+    "usualTiming": "A Sunday in mid May",
+    "nextDates": {
+      "start": "2027-05-16",
+      "end": null
+    },
+    "dailyStart": "08:00",
+    "dailyEnd": "13:00",
+    "daysOfWeek": null,
+    "lat": 37.78885,
+    "lng": -122.3945
+  },
+  {
+    "id": "sf-carnaval",
+    "kind": "festival",
+    "name": "Carnaval San Francisco",
+    "venue": "Mission District",
+    "address": null,
+    "city": "San Francisco",
+    "neighborhood": "Mission",
+    "geocodeQuery": "24th Street and Mission Street, San Francisco, California",
+    "cost": {
+      "free": true,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Free festival and parade; grandstand seats are ticketed"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "social",
+      "adventurous"
+    ],
+    "minutes": 180,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-14",
+    "confirmPattern": "carnaval san francisco",
+    "summary": "A free two-day festival and Grand Parade of Latin American and Caribbean music and dance in the Mission.",
+    "note": "The Grand Parade is Sunday May 30, starting at 24th and Bryant, then west to Mission Street and north to 15th Street. The 2027 theme is Souls in Motion.",
+    "url": "https://carnavalsanfrancisco.org/",
+    "sourceUrl": "https://carnavalsanfrancisco.org/",
+    "status": "active",
+    "usualMonths": [
+      5
+    ],
+    "usualTiming": "Memorial Day weekend",
+    "nextDates": {
+      "start": "2027-05-29",
+      "end": "2027-05-30"
+    },
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 37.75155,
+    "lng": -122.42742
+  },
+  {
+    "id": "sf-pride-celebration-and-parade",
+    "kind": "festival",
+    "name": "San Francisco Pride Celebration & Parade",
+    "venue": "Market Street and Civic Center",
+    "address": null,
+    "city": "San Francisco",
+    "neighborhood": "Civic Center",
+    "geocodeQuery": "Civic Center Plaza, San Francisco, California",
+    "cost": {
+      "free": true,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Free to attend; grandstand seats are sold"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "social",
+      "adventurous"
+    ],
+    "minutes": 240,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-14",
+    "confirmPattern": "sf pride",
+    "summary": "The 57th Pride weekend: a celebration and the parade down Market Street.",
+    "note": "2027 dates are June 26 to 27. The 2026 parade stepped off at 10:30 AM on Market Street on the Sunday; the 2027 parade time is not posted yet.",
+    "url": "https://sfpride.org/parade/",
+    "sourceUrl": "https://sfpride.org/",
+    "status": "active",
+    "usualMonths": [
+      6
+    ],
+    "usualTiming": "The last weekend of June",
+    "nextDates": {
+      "start": "2027-06-26",
+      "end": "2027-06-27"
+    },
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 37.77925,
+    "lng": -122.41757
+  },
+  {
+    "id": "sf-outside-lands",
+    "kind": "festival",
+    "name": "Outside Lands",
+    "venue": "Golden Gate Park",
+    "address": null,
+    "city": "San Francisco",
+    "neighborhood": "Golden Gate Park",
+    "geocodeQuery": "Golden Gate Park, San Francisco, California",
+    "cost": {
+      "free": false,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Ticket prices are on the ticket page"
+    },
+    "rsvpRequired": true,
+    "setting": "outside",
+    "vibes": [
+      "social",
+      "adventurous"
+    ],
+    "minutes": 480,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-14",
+    "confirmPattern": "outside lands",
+    "summary": "Three-day music, food and wine festival in Golden Gate Park.",
+    "note": "Save the date: August 6 to 8, 2027. Lineup and tickets not out yet.",
+    "url": "https://www.sfoutsidelands.com/",
+    "sourceUrl": "https://www.sfoutsidelands.com/",
+    "status": "active",
+    "usualMonths": [
+      8
+    ],
+    "usualTiming": "A weekend in early August",
+    "nextDates": {
+      "start": "2027-08-06",
+      "end": "2027-08-08"
+    },
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 37.76937,
+    "lng": -122.48218
+  },
+  {
+    "id": "sf-fleet-week",
+    "kind": "festival",
+    "name": "San Francisco Fleet Week",
+    "venue": "Northern waterfront (Fisherman's Wharf, Pier 27 and the bay)",
+    "address": null,
+    "city": "San Francisco",
+    "neighborhood": "Fisherman's Wharf",
+    "geocodeQuery": "Fisherman's Wharf, San Francisco, California",
+    "cost": {
+      "free": null,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Air show seats are ticketed; prices are not on the front page"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "social",
+      "adventurous"
+    ],
+    "minutes": 240,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-14",
+    "confirmPattern": "fleet week",
+    "summary": "A week of ship tours, Fleet Fest on the waterfront and the air show over the bay.",
+    "note": "The site gives October 3 to 11, 2027. Air show days and times for 2027 are not posted yet.",
+    "url": "https://fleetweeksf.org/",
+    "sourceUrl": "https://fleetweeksf.org/",
+    "status": "active",
+    "usualMonths": [
+      10
+    ],
+    "usualTiming": "The first or second week of October",
+    "nextDates": {
+      "start": "2027-10-03",
+      "end": "2027-10-11"
+    },
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 37.80813,
+    "lng": -122.41659
+  },
+  {
+    "id": "mill-valley-fall-arts-festival",
+    "kind": "festival",
+    "name": "Mill Valley Fall Arts Festival",
+    "venue": "Old Mill Park",
+    "address": null,
+    "city": "Mill Valley",
+    "neighborhood": null,
+    "geocodeQuery": "Old Mill Park, Mill Valley, California",
+    "cost": {
+      "free": false,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Admission is charged; the price is not on the front page"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "chill",
+      "romantic"
+    ],
+    "minutes": 150,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-14",
+    "confirmPattern": "mill valley fall arts festival",
+    "summary": "Art festival under the redwoods of Old Mill Park, with two days of live music.",
+    "note": "September 18 to 19, 2027, 10 AM to 5 PM.",
+    "url": "https://www.mvfaf.org/",
+    "sourceUrl": "https://www.mvfaf.org/",
+    "status": "active",
+    "usualMonths": [
+      9
+    ],
+    "usualTiming": "A weekend in mid September",
+    "nextDates": {
+      "start": "2027-09-18",
+      "end": "2027-09-19"
+    },
+    "dailyStart": "10:00",
+    "dailyEnd": "17:00",
+    "daysOfWeek": null,
+    "lat": 37.90507,
+    "lng": -122.55297
+  },
+  {
+    "id": "sf-flower-piano",
+    "kind": "festival",
+    "name": "Flower Piano",
+    "venue": "San Francisco Botanical Garden",
+    "address": "1199 9th Ave",
+    "city": "San Francisco",
+    "neighborhood": "Golden Gate Park",
+    "geocodeQuery": "1199 9th Avenue, San Francisco, California",
+    "cost": {
+      "free": null,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Admission for 2027 not posted"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "romantic",
+      "chill"
+    ],
+    "minutes": 120,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-14",
+    "confirmPattern": "flower piano",
+    "summary": "Eleven days of pianos hidden through the Botanical Garden, open to anyone to play, with scheduled performances.",
+    "note": "2026 ran September 10 to 20 with 12 pianos. 2027 dates are not posted yet.",
+    "url": "https://gggp.org/flowerpiano",
+    "sourceUrl": "https://gggp.org/",
+    "status": "active",
+    "usualMonths": [
+      9
+    ],
+    "usualTiming": "Eleven days in September",
+    "nextDates": null,
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 37.76659,
+    "lng": -122.46728
+  },
+  {
+    "id": "sf-castro-street-fair",
+    "kind": "street-fair",
+    "name": "Castro Street Fair",
+    "venue": "Castro District",
+    "address": null,
+    "city": "San Francisco",
+    "neighborhood": "Castro",
+    "geocodeQuery": "Castro Street and Market Street, San Francisco, California",
+    "cost": {
+      "free": null,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Donations requested; 2027 details not posted"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "social"
+    ],
+    "minutes": 150,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-14",
+    "confirmPattern": "castro street fair",
+    "summary": "The Castro's yearly neighborhood street fair in early October.",
+    "note": "The 2026 fair was Sunday October 4. 2027 date not posted yet.",
+    "url": "https://www.castrostreetfair.org/",
+    "sourceUrl": "https://www.castrostreetfair.org/",
+    "status": "active",
+    "usualMonths": [
+      10
+    ],
+    "usualTiming": "A Sunday in early October",
+    "nextDates": null,
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 37.7626,
+    "lng": -122.43529
+  },
+  {
+    "id": "sausalito-toast-to-sausalito",
+    "kind": "festival",
+    "name": "A Toast to Sausalito: Beer, Wine & Spirits Festival",
+    "venue": "Sausalito waterfront",
+    "address": null,
+    "city": "Sausalito",
+    "neighborhood": null,
+    "geocodeQuery": "Gabrielson Park, Sausalito, California",
+    "cost": {
+      "free": false,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Ticketed; 2027 prices not posted"
+    },
+    "rsvpRequired": true,
+    "setting": "outside",
+    "vibes": [
+      "social",
+      "romantic"
+    ],
+    "minutes": 180,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-14",
+    "confirmPattern": "toast to sausalito",
+    "summary": "The city's tasting festival of beer, wine and spirits by the bay in October.",
+    "note": "The 2026 festival was October 17. 2027 date not posted yet.",
+    "url": "https://www.sausalito.gov/departments/parks_and_recreation/city_special_events/index.php",
+    "sourceUrl": "https://www.sausalito.gov/departments/parks_and_recreation/city_special_events/index.php",
+    "status": "active",
+    "usualMonths": [
+      10
+    ],
+    "usualTiming": "A Saturday in mid October",
+    "nextDates": null,
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 37.85718,
+    "lng": -122.47901
+  },
+  {
+    "id": "sf-free-shakespeare-in-the-park",
+    "kind": "theater",
+    "name": "Free Shakespeare in the Park (SF Shakes)",
+    "venue": "A San Francisco park (McLaren Park in 2026)",
+    "address": null,
+    "city": "San Francisco",
+    "neighborhood": null,
+    "geocodeQuery": "McLaren Park, San Francisco, California",
+    "cost": {
+      "free": true,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Free"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "romantic",
+      "chill"
+    ],
+    "minutes": 150,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-14",
+    "confirmPattern": "free shakespeare in the park",
+    "summary": "Free outdoor Shakespeare on summer weekends; bring a blanket and a picnic.",
+    "note": "The 2026 San Francisco run was A Midsummer Night's Dream in McLaren Park. 2027 dates and park not posted yet.",
+    "url": "https://www.sfshakes.org/",
+    "sourceUrl": "https://www.sfshakes.org/",
+    "status": "active",
+    "usualMonths": [
+      7,
+      8,
+      9
+    ],
+    "usualTiming": "Summer weekends",
+    "nextDates": null,
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 37.71745,
+    "lng": -122.41754
+  }
+]

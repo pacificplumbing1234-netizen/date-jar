@@ -12,13 +12,14 @@ import { addressCity, locate, locateListing } from "./locate";
 import { parseFeed } from "./normalize";
 import { parseListingTitle, parsePrice, titleKey } from "./parse-title";
 import { parseRobots, robotsAllow } from "./robots";
-import { SOURCES, type Source } from "./sources";
+import { SOURCES, servesArea, type Source } from "./sources";
 import type { DatedEvent } from "../lib/schema";
 import { applyFacts, enrichEvents, findKnown, knownPlaces, missing } from "./enrich";
 import { factsFromHtml, pageDates, parsePriceText, parseTimeText, visibleText, type PageFacts } from "./pagefacts";
 
 // Made-up listings are placed among the East Bay zones and venues, the first area the app had.
-const data = (f: string) => JSON.parse(fs.readFileSync(path.join(process.cwd(), "data", "areas", "eastbay", f), "utf8"));
+// As the daily run does, the East Bay's own and its neighbor San Francisco's.
+const data = (f: string) => ["eastbay", "sf"].flatMap((a) => JSON.parse(fs.readFileSync(path.join(process.cwd(), "data", "areas", a, f), "utf8")));
 const places = z.array(PlaceSchema).parse(data("places.json"));
 const venues = z.array(VenueSchema).parse(data("venues.json"));
 
@@ -597,4 +598,12 @@ test("an event's own page gives its days, from structured data or a labelled lin
   // A date mentioned in passing is not the event's date.
   assert.deepEqual(pageDates("<html><body><p>Founded on March 3, 1998, the theater seats 500.</p></body></html>"), []);
   assert.deepEqual(pageDates("<html><body><p>No dates here.</p></body></html>"), []);
+});
+
+test("a feed can serve a second area, which reads its listings for itself", () => {
+  assert.equal(servesArea({ area: "eastbay" }, "eastbay"), true);
+  assert.equal(servesArea({ area: "eastbay" }, "sf"), false);
+  assert.equal(servesArea({ area: "eastbay", alsoFor: ["sf"] }, "sf"), true);
+  const funcheap = SOURCES.find((s) => s.id === "funcheap");
+  assert.ok(funcheap && servesArea(funcheap, "sf"), "Funcheap covers the whole bay and should serve San Francisco");
 });

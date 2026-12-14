@@ -78,6 +78,9 @@ load(path.join(DATA_DIR, "hidden.json"), HiddenSchema);
 
 const areas: Area[] = [];
 const summary: string[] = [];
+// Every zone in the app: a feed that serves two areas, or a neighbor's, can place an event in
+// another area's zone, and the catalog finds it there (lib/catalog.ts).
+const everyZone = new Set(ids.flatMap((a) => (JSON.parse(fs.existsSync(areaFile(a, AREA_FILES.places)) ? fs.readFileSync(areaFile(a, AREA_FILES.places), "utf8") : "[]") as { id: string }[]).map((p) => p.id)));
 
 for (const id of ids) {
   const area = load(areaFile(id, AREA_FILES.area), AreaSchema);
@@ -135,7 +138,7 @@ for (const id of ids) {
   unique("events", at, events.map((e) => e.id));
   for (const e of events) {
     if (!kindIds.has(e.kind)) problems.push(`${at}/events.json: ${e.id} uses unknown kind "${e.kind}"`);
-    if (e.zone !== "unknown" && !placeIds.has(e.zone)) problems.push(`${at}/events.json: ${e.id} points at unknown zone "${e.zone}"`);
+    if (e.zone !== "unknown" && !everyZone.has(e.zone)) problems.push(`${at}/events.json: ${e.id} points at unknown zone "${e.zone}"`);
   }
 
   // The ledger of places left out, and the last measurements (lib/schema.ts explains both).
@@ -145,6 +148,7 @@ for (const id of ids) {
   const sources = load(areaFile(id, AREA_FILES.sources), z.array(SourceSchema), true) ?? [];
   unique("feeds", at, sources.map((s) => s.id));
   for (const s of sources) if (s.place?.zone && !placeIds.has(s.place.zone)) problems.push(`${at}/sources.json: ${s.id} points at unknown zone "${s.place.zone}"`);
+  for (const s of sources) for (const a of s.alsoFor ?? []) if (!ids.includes(a) || a === id) problems.push(`${at}/sources.json: ${s.id} also serves "${a}", which is not another area`);
 
   // An open area has to be full enough to hand to someone (lib/readiness.ts).
   const ready = readiness(id);

@@ -76,6 +76,14 @@ export function readSources(id: string): z.infer<typeof SourceSchema>[] {
   return parsed.data;
 }
 
+/** The feeds an area's events come from: its own, then any other area's that also serves it (`alsoFor`). */
+export function feedsFor(id: string): z.infer<typeof SourceSchema>[] {
+  const others = areaIds()
+    .filter((a) => a !== id)
+    .flatMap((a) => readSources(a).filter((s) => s.alsoFor?.includes(id)));
+  return [...readSources(id), ...others];
+}
+
 /** The spot files of one area, as full paths, in a fixed order. */
 export function spotFiles(id: string): string[] {
   const dir = areaFile(id, AREA_FILES.spots);

@@ -8,7 +8,7 @@ You change no file in the repository. You write one file: the answers, at `{{RES
 
 1. Open the **official page** given for each entry (and the hours page when one is given). You may follow links within the same site (a "Visit", "Hours", "Menu" or "Contact" page). Facts come from those pages only.
 2. Never open Google Maps, Google Search result pages, Yelp, Tripadvisor, OpenTable, Facebook or Instagram to check a fact.
-3. Read robots.txt rules as the site states them and never work around a refusal (403, 429, a bot wall). A refused page is `"page": "refused"` with every claim `not-stated`. A page that no longer exists, or now belongs to someone else, is `"page": "gone"`.
+3. Read robots.txt rules as the site states them and never work around a refusal (403, 429, a bot wall). A group for `Claude-User` (Anthropic's agent for pages a person asks Claude to read) applies to you, even when a script you run sends another User-Agent. A refused page is `"page": "refused"` with every claim `not-stated`. A page that no longer exists, or now belongs to someone else, is `"page": "gone"`.
 4. A few requests per site, spaced out. No personal details in any request.
 5. Be exact and literal. A claim is **confirmed** only when the page states it (small rounding of prices or an equivalent wording is fine; a different day, time, price, address or distance is not). It is **wrong** when the page states something different: give the page's own value in `correct` and a short quote (under 25 words) in `quote`. It is **not-stated** when the page says nothing either way.
 6. For hours, check every day. One day different is `wrong`, with the page's full week in `correct`.

@@ -7,6 +7,9 @@
     "use": "events",
     "originality": 1,
     "enabled": true,
+    "alsoFor": [
+      "sf"
+    ],
     "notes": "Recently added events, the backbone for this week. Only 10 items per fetch and they can arrive in bursts, so the collector polls every 2 hours. Titles carry the date and price ('12/11/26: Name - FREE'). Multi-day events appear once per date."
   },
   {

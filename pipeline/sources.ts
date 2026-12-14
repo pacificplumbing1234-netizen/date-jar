@@ -46,6 +46,13 @@ export interface Source {
   maxItems?: number;
   /** How far ahead a calendar entry may be, in days. */
   lookaheadDays?: number;
+  /** Other areas this feed also serves; each reads its listings for itself (SourceSchema in lib/schema.ts). */
+  alsoFor?: string[];
+}
+
+/** Whether an area reads a source's listings: its own source, or one that also serves it. */
+export function servesArea(source: Pick<Source, "area" | "alsoFor">, area: string): boolean {
+  return source.area === area || Boolean(source.alsoFor?.includes(area));
 }
 
 export const MAX_ITEMS_PER_FEED = 40;

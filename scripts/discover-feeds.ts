@@ -195,9 +195,14 @@ async function look(o: Organizer): Promise<{ found: Found[]; refused: boolean }>
     }
   }
   candidates.push(...COMMON.map((c) => ({ url: o.origin + c, how: "a common calendar address" })));
+  // The Events Calendar answers at /?post_type=tribe_events too: the same calendar by another door.
+  // Where robots.txt keeps us out of /events/ or /event/, that door is a way around it, so it is not tried
+  // (San Francisco City Guides, December 2026).
+  const eventsRefused = !(await allowedByRobots(o.origin + "/events/")) || !(await allowedByRobots(o.origin + "/event/"));
   for (const c of candidates) {
     if (tried.has(c.url)) continue;
     tried.add(c.url);
+    if (eventsRefused && c.url.includes("post_type=tribe_events")) continue;
     const res = await polite(c.url, "text/calendar, application/rss+xml, application/xml;q=0.9, */*;q=0.5");
     if (!res.ok || !res.text) continue;
     const body = res.text.trimStart();

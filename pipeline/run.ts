@@ -37,7 +37,7 @@ import { jaccard, titleTokens } from "./dedupe";
 import { describeError, getUsage, MODEL } from "./llm";
 import { locateListing } from "./locate";
 import { parseListingTitle, plainPunctuation, titleKey, type ParsedPrice } from "./parse-title";
-import { sourceById } from "./sources";
+import { servesArea, sourceById } from "./sources";
 import {
   DATA_DIR,
   loadHidden,
@@ -124,20 +124,26 @@ async function runArea(area: Area, shared: { now: Date; today: string; seen: See
   const eventsFile = areaFile(area.id, AREA_FILES.events);
 
   const kinds = load(path.join(DATA_DIR, "kinds.json"), z.array(KindSchema)).filter((k) => !k.areas || k.areas.includes(area.id));
-  const places = loadOr(areaFile(area.id, AREA_FILES.places), z.array(PlaceSchema), []);
-  const venues = loadOr(areaFile(area.id, AREA_FILES.venues), z.array(VenueSchema), []);
+  // Listings are placed among this area's zones and venues and its neighbors' (a feed that serves
+  // two areas names places in both), so an event is never left unplaced for want of a zone next door.
+  const nearby = [area.id, ...area.neighbors.filter((n) => n !== area.id)];
+  const places = nearby.flatMap((id) => loadOr(areaFile(id, AREA_FILES.places), z.array(PlaceSchema), []));
+  const venues = nearby.flatMap((id) => loadOr(areaFile(id, AREA_FILES.venues), z.array(VenueSchema), []));
   const recurring = loadOr(areaFile(area.id, AREA_FILES.recurring), z.array(RecurringSchema), []);
   const annual = loadOr(areaFile(area.id, AREA_FILES.annual), z.array(AnnualSchema), []);
   const hidden = loadHidden();
   const existing = readJson<{ events: DatedEvent[] }>(eventsFile, { events: [] }).events ?? [];
+  // Each area keeps its own record of what it has read, because a feed can serve two areas and each
+  // decides for itself (the front door's keys stay as they were, so its history carries on).
+  const seenKey = (id: string) => (area.default ? id : `${area.id}|${id}`);
   const mark = (id: string, r: SeenEntry["r"], t: string) => {
-    seen.items[id] = { date: today, r, t: t.slice(0, 90) };
+    seen.items[seenKey(id)] = { date: today, r, t: t.slice(0, 90) };
   };
 
   // 1. New inbox items from this area's event sources.
   const inbox = shared.inbox.filter((i) => {
     const src = sourceById(i.sourceId);
-    return src?.area === area.id && src.use === "events" && !seen.items[i.id];
+    return src !== undefined && servesArea(src, area.id) && src.use === "events" && !seen.items[seenKey(i.id)];
   });
   // An area with nothing listed and nothing new has nothing to do (a draft with no feeds yet).
   if (inbox.length === 0 && existing.length === 0) return {};

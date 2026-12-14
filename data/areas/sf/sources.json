@@ -1,0 +1,150 @@
+[
+  {
+    "id": "fort-mason-center",
+    "name": "Fort Mason Center for Arts and Culture",
+    "url": "https://fortmason.org/events/?ical=1",
+    "homepage": "https://fortmason.org",
+    "use": "events",
+    "originality": 3,
+    "enabled": true,
+    "format": "ics",
+    "dates": "event",
+    "place": {
+      "venue": "Fort Mason Center",
+      "city": "San Francisco",
+      "zone": "sf-marina"
+    },
+    "notes": "Found by events:discover on 2026-12-14: a common calendar address (The Events Calendar). 26 upcoming when found."
+  },
+  {
+    "id": "gardens-of-golden-gate-park",
+    "name": "Gardens of Golden Gate Park",
+    "url": "https://gggp.org/events-calendar/?ical=1",
+    "homepage": "https://gggp.org",
+    "use": "events",
+    "originality": 3,
+    "enabled": true,
+    "format": "ics",
+    "dates": "event",
+    "place": {
+      "city": "San Francisco",
+      "zone": "sf-golden-gate-park"
+    },
+    "notes": "Found by events:discover on 2026-12-14: a common calendar address (The Events Calendar). 25 upcoming when found. The Botanical Garden, the Japanese Tea Garden and the Conservatory of Flowers. sfbg.org serves the same calendar, so it is not listed twice."
+  },
+  {
+    "id": "verdi-club",
+    "name": "Verdi Club",
+    "url": "https://www.verdiclub.net/calendar/?ical=1",
+    "homepage": "https://www.verdiclub.net",
+    "use": "events",
+    "originality": 3,
+    "enabled": true,
+    "format": "ics",
+    "dates": "event",
+    "place": {
+      "venue": "Verdi Club",
+      "city": "San Francisco",
+      "zone": "sf-mission"
+    },
+    "notes": "Found by events:discover on 2026-12-14: offered by the page. 11 upcoming when found. Swing, tango and other social dance nights."
+  },
+  {
+    "id": "sfmoma",
+    "name": "SFMOMA",
+    "url": "https://www.sfmoma.org/event/rss/",
+    "homepage": "https://www.sfmoma.org",
+    "use": "events",
+    "originality": 3,
+    "enabled": true,
+    "dates": "page",
+    "place": {
+      "venue": "SFMOMA",
+      "city": "San Francisco",
+      "zone": "sf-soma"
+    },
+    "notes": "Found by events:discover on 2026-12-14: a common calendar address (names and links; dates on each item's own page). 10 upcoming when found."
+  },
+  {
+    "id": "magic-theatre",
+    "name": "Magic Theatre",
+    "url": "https://www.magictheatre.org/calendar?format=rss",
+    "homepage": "https://www.magictheatre.org",
+    "use": "events",
+    "originality": 3,
+    "enabled": true,
+    "dates": "page",
+    "place": {
+      "venue": "Magic Theatre",
+      "city": "San Francisco",
+      "zone": "sf-marina"
+    },
+    "notes": "Found by events:discover on 2026-12-14: a Squarespace calendar (names and links; dates on each item's own page). 28 upcoming when found."
+  },
+  {
+    "id": "sf-rec-park",
+    "name": "San Francisco Recreation and Parks",
+    "url": "https://sfrecpark.org/RSSFeed.aspx?ModID=58&CID=All-calendar.xml",
+    "homepage": "https://sfrecpark.org",
+    "use": "events",
+    "originality": 3,
+    "enabled": true,
+    "dates": "fields",
+    "place": {
+      "city": "San Francisco"
+    },
+    "notes": "Found by events:discover on 2026-12-14: a CivicPlus city calendar (dates in its own fields). 6 upcoming when found. Mostly meetings, which triage drops."
+  },
+  {
+    "id": "madrone-art-bar",
+    "name": "Madrone Art Bar",
+    "url": "https://madroneartbar.com/calendar/?ical=1",
+    "homepage": "https://madroneartbar.com",
+    "use": "events",
+    "originality": 3,
+    "enabled": true,
+    "format": "ics",
+    "dates": "event",
+    "place": {
+      "venue": "Madrone Art Bar",
+      "city": "San Francisco",
+      "zone": "sf-fillmore"
+    },
+    "notes": "Found by the calendar researcher on 2026-12-14: The Events Calendar export. 27 upcoming when found. Live music, DJ nights and talks in a small art bar on Divisadero."
+  },
+  {
+    "id": "bird-and-beckett",
+    "name": "Bird and Beckett Books and Records",
+    "url": "https://birdbeckett.com/events-calendar/?ical=1",
+    "homepage": "https://birdbeckett.com",
+    "use": "events",
+    "originality": 3,
+    "enabled": true,
+    "format": "ics",
+    "dates": "event",
+    "place": {
+      "venue": "Bird and Beckett",
+      "city": "San Francisco",
+      "zone": "sf-glen-park"
+    },
+    "notes": "Found by a researcher on 2026-12-14: The Events Calendar export. 13 upcoming when found. Jazz nights, readings and poetry in a Glen Park bookstore."
+  },
+  {
+    "id": "mill-valley-library",
+    "name": "Mill Valley Public Library",
+    "url": "https://millvalleylibrary.libcal.com/ical_subscribe.php?src=p&cid=17002",
+    "homepage": "https://www.millvalleylibrary.org",
+    "use": "events",
+    "originality": 3,
+    "enabled": true,
+    "format": "ics",
+    "dates": "event",
+    "place": {
+      "city": "Mill Valley",
+      "zone": "mill-valley"
+    },
+    "maxItems": 30,
+    "lookaheadDays": 21,
+    "notes": "Found by the calendar researcher on 2026-12-14: a LibCal calendar export. Author talks and concerts among many children's events, which triage drops."
+  }
+]

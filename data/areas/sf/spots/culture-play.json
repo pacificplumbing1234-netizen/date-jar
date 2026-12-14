@@ -1,0 +1,2312 @@
+[
+  {
+    "id": "sf-sfmoma",
+    "kinds": [
+      "tourists-at-home"
+    ],
+    "name": "SFMOMA (San Francisco Museum of Modern Art)",
+    "city": "San Francisco",
+    "neighborhood": "SoMa",
+    "address": "151 Third St",
+    "geocodeQuery": "151 3rd Street, San Francisco, California",
+    "costForTwo": [
+      60,
+      60
+    ],
+    "setting": "inside",
+    "vibes": [
+      "chill",
+      "romantic"
+    ],
+    "minutes": 150,
+    "closedDays": [
+      3
+    ],
+    "bookingNeeded": false,
+    "tips": "Open Thursdays noon to 8pm, the one late night; closed Wednesdays.",
+    "url": "https://www.sfmoma.org/visit/",
+    "sourceUrl": "https://www.timeout.com/san-francisco/things-to-do/best-san-francisco-museums",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [],
+        [
+          [
+            "12:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-25",
+          "to": "2026-12-25"
+        }
+      ],
+      "note": "Also open Wednesday Dec 23, 10am to 5pm. Closes at 3pm on Dec 24; noon to 5pm on Dec 31, so no late night that Thursday."
+    },
+    "lat": 37.78592,
+    "lng": -122.40074
+  },
+  {
+    "id": "sf-asian-art-museum",
+    "kinds": [
+      "tourists-at-home"
+    ],
+    "name": "Asian Art Museum",
+    "city": "San Francisco",
+    "neighborhood": "Civic Center",
+    "address": "200 Larkin Street",
+    "geocodeQuery": "200 Larkin Street, San Francisco, California",
+    "costForTwo": [
+      40,
+      40
+    ],
+    "setting": "inside",
+    "vibes": [
+      "chill",
+      "romantic"
+    ],
+    "minutes": 120,
+    "closedDays": [
+      2,
+      3
+    ],
+    "bookingNeeded": false,
+    "tips": "Closed Tuesdays and Wednesdays; late Thursday nights return in January.",
+    "url": "https://about.asianart.org/plan-your-visit/",
+    "sourceUrl": "https://www.timeout.com/san-francisco/things-to-do/best-san-francisco-museums",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [],
+        [],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-25",
+          "to": "2026-12-25"
+        },
+        {
+          "from": "2027-01-01",
+          "to": "2027-01-01"
+        }
+      ],
+      "note": "The page says late Thursday nights resume in January but gives no closing time yet."
+    },
+    "lat": 37.78032,
+    "lng": -122.41599
+  },
+  {
+    "id": "sf-california-academy-of-sciences",
+    "kinds": [
+      "tourists-at-home"
+    ],
+    "name": "California Academy of Sciences",
+    "city": "San Francisco",
+    "neighborhood": "Golden Gate Park",
+    "address": "55 Music Concourse Drive",
+    "geocodeQuery": "55 Music Concourse Drive, San Francisco, California",
+    "costForTwo": [
+      98,
+      110
+    ],
+    "setting": "inside",
+    "vibes": [
+      "adventurous",
+      "chill"
+    ],
+    "minutes": 180,
+    "bookingNeeded": false,
+    "tips": "Planetarium shows need a reservation; check the daily calendar on arrival.",
+    "url": "https://www.calacademy.org/hours-admission",
+    "sourceUrl": "https://www.timeout.com/san-francisco/things-to-do/best-san-francisco-attractions",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "09:30",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "09:30",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "09:30",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "09:30",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "09:30",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "09:30",
+            "17:00"
+          ]
+        ]
+      ],
+      "note": "Last entry 4pm. Christmas Day 11am to 5pm; open until 6pm Dec 26 to 30. Peak pricing in the December holidays."
+    },
+    "lat": 37.76982,
+    "lng": -122.4661
+  },
+  {
+    "id": "sf-exploratorium",
+    "kinds": [
+      "tourists-at-home"
+    ],
+    "name": "Exploratorium",
+    "city": "San Francisco",
+    "neighborhood": "Embarcadero",
+    "address": "Pier 15 (Embarcadero at Green Street)",
+    "geocodeQuery": "Pier 15, The Embarcadero, San Francisco, California",
+    "costForTwo": [
+      45.9,
+      79.9
+    ],
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "adventurous"
+    ],
+    "minutes": 150,
+    "bestTime": "night",
+    "closedDays": [
+      1
+    ],
+    "bookingNeeded": false,
+    "tips": "Thursday 6 to 10pm is ages 18 and up, and cheaper than daytime.",
+    "url": "https://www.exploratorium.edu/visit",
+    "sourceUrl": "https://www.timeout.com/san-francisco/things-to-do/best-san-francisco-museums",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "12:00",
+            "17:00"
+          ]
+        ],
+        [],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ],
+          [
+            "18:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-25",
+          "to": "2026-12-25"
+        },
+        {
+          "from": "2027-01-05",
+          "to": "2027-01-06"
+        },
+        {
+          "from": "2027-01-31",
+          "to": "2027-01-31"
+        }
+      ],
+      "source": "https://www.exploratorium.edu/hours",
+      "note": "Thursday evening is 18+. Closes 4pm Dec 16 and 3pm Dec 24; no Thursday evening Dec 24 or 31. Open Mondays Dec 21, Dec 28 and Jan 18; open Jan 1."
+    },
+    "lat": 37.80162,
+    "lng": -122.39737
+  },
+  {
+    "id": "sf-walt-disney-family-museum",
+    "kinds": [
+      "tourists-at-home"
+    ],
+    "name": "The Walt Disney Family Museum",
+    "city": "San Francisco",
+    "neighborhood": "Presidio",
+    "address": "104 Montgomery Street",
+    "geocodeQuery": "104 Montgomery Street, Presidio, San Francisco, California",
+    "costForTwo": [
+      60,
+      60
+    ],
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "minutes": 150,
+    "closedDays": [
+      1,
+      2,
+      3
+    ],
+    "bookingNeeded": false,
+    "tips": "Timed tickets with limited slots; reserving ahead is encouraged. Last entry 4:30pm.",
+    "url": "https://www.waltdisney.org/visit/admission",
+    "sourceUrl": "https://www.timeout.com/san-francisco/things-to-do/best-san-francisco-museums",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "10:00",
+            "17:30"
+          ]
+        ],
+        [],
+        [],
+        [],
+        [
+          [
+            "10:00",
+            "17:30"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:30"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:30"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-25",
+          "to": "2026-12-25"
+        },
+        {
+          "from": "2027-01-01",
+          "to": "2027-01-01"
+        }
+      ],
+      "note": "Last entry 4:30pm. Closes at 4pm (last entry 3pm) on Dec 24 and Dec 31."
+    },
+    "lat": 37.80136,
+    "lng": -122.45872
+  },
+  {
+    "id": "sf-museum-of-the-african-diaspora",
+    "kinds": [
+      "tourists-at-home"
+    ],
+    "name": "Museum of the African Diaspora (MoAD)",
+    "city": "San Francisco",
+    "neighborhood": "SoMa",
+    "address": "685 Mission St",
+    "geocodeQuery": "685 Mission Street, San Francisco, California",
+    "costForTwo": [
+      30,
+      30
+    ],
+    "setting": "inside",
+    "vibes": [
+      "chill",
+      "romantic"
+    ],
+    "minutes": 90,
+    "closedDays": [
+      1
+    ],
+    "bookingNeeded": false,
+    "tips": "Open Thursdays until 8pm; walk-in tickets welcome.",
+    "url": "https://www.moadsf.org/visit",
+    "sourceUrl": "https://www.timeout.com/san-francisco/things-to-do/best-san-francisco-museums",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ],
+        [],
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-24",
+          "to": "2026-12-25"
+        },
+        {
+          "from": "2026-12-31",
+          "to": "2026-12-31"
+        }
+      ]
+    },
+    "lat": 37.78647,
+    "lng": -122.40147
+  },
+  {
+    "id": "sf-cable-car-museum",
+    "kinds": [
+      "tourists-at-home"
+    ],
+    "name": "Cable Car Museum",
+    "city": "San Francisco",
+    "neighborhood": "Nob Hill",
+    "address": "1201 Mason Street",
+    "geocodeQuery": "1201 Mason Street, San Francisco, California",
+    "costForTwo": "free",
+    "setting": "inside",
+    "vibes": [
+      "chill",
+      "cozy"
+    ],
+    "minutes": 45,
+    "closedDays": [
+      1
+    ],
+    "bookingNeeded": false,
+    "tips": "Free. The deck overlooks the engines and wheels that pull the cables.",
+    "url": "https://www.cablecarmuseum.org/info.html",
+    "sourceUrl": "https://www.timeout.com/san-francisco/things-to-do/best-san-francisco-museums",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [],
+        [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-25",
+          "to": "2026-12-25"
+        },
+        {
+          "from": "2027-01-01",
+          "to": "2027-01-01"
+        }
+      ]
+    },
+    "lat": 37.79476,
+    "lng": -122.41185
+  },
+  {
+    "id": "sf-coit-tower",
+    "kinds": [
+      "tourists-at-home"
+    ],
+    "name": "Coit Tower",
+    "city": "San Francisco",
+    "neighborhood": "Telegraph Hill",
+    "address": "1 Telegraph Hill Boulevard",
+    "geocodeQuery": "1 Telegraph Hill Boulevard, San Francisco, California",
+    "costForTwo": [
+      16,
+      22
+    ],
+    "setting": "either",
+    "vibes": [
+      "romantic",
+      "adventurous"
+    ],
+    "minutes": 60,
+    "bookingNeeded": false,
+    "tips": "Elevator tickets sold until an hour before closing; mural tours $10 each.",
+    "view": "The city and the bay, all the way around",
+    "url": "https://recpark.sf.gov/Facilities/Facility/Details/Coit-Tower-290",
+    "sourceUrl": "https://www.timeout.com/san-francisco/things-to-do/best-san-francisco-attractions",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ]
+      ],
+      "until": "2027-03-31",
+      "closed": [
+        {
+          "from": "2026-12-25",
+          "to": "2026-12-25"
+        },
+        {
+          "from": "2027-01-01",
+          "to": "2027-01-01"
+        }
+      ],
+      "note": "Winter hours, November to March. Elevator tickets $8 for SF residents, $11 otherwise."
+    },
+    "lat": 37.80292,
+    "lng": -122.40605
+  },
+  {
+    "id": "sf-fort-point",
+    "kinds": [
+      "tourists-at-home"
+    ],
+    "name": "Fort Point National Historic Site",
+    "city": "San Francisco",
+    "neighborhood": "Presidio",
+    "address": "Long Ave & Marine Dr",
+    "geocodeQuery": "Fort Point, Marine Drive, San Francisco, California",
+    "costForTwo": "free",
+    "setting": "either",
+    "vibes": [
+      "adventurous",
+      "romantic"
+    ],
+    "minutes": 60,
+    "closedDays": [
+      2,
+      3
+    ],
+    "bookingNeeded": false,
+    "tips": "Free. The fort sits at the bridge's south anchorage; roof access closes 4:30pm.",
+    "url": "https://www.nps.gov/fopo/planyourvisit/hours.htm",
+    "sourceUrl": "https://www.timeout.com/san-francisco/things-to-do/fort-point",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [],
+        [],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-25",
+          "to": "2026-12-25"
+        },
+        {
+          "from": "2027-01-01",
+          "to": "2027-01-01"
+        }
+      ],
+      "note": "Roof access closes at 4:30pm."
+    },
+    "lat": 37.80547,
+    "lng": -122.46677
+  },
+  {
+    "id": "sf-mission-dolores",
+    "kinds": [
+      "tourists-at-home"
+    ],
+    "name": "Mission Dolores (Old Mission and Basilica)",
+    "city": "San Francisco",
+    "neighborhood": "Mission Dolores",
+    "address": "3321 16th Street",
+    "geocodeQuery": "3321 16th Street, San Francisco, California",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "chill",
+      "romantic"
+    ],
+    "minutes": 60,
+    "bookingNeeded": false,
+    "tips": "The city's oldest building; self-guided visit includes the cemetery and 1791-period gardens.",
+    "url": "https://www.missiondolores.org/old-mission",
+    "sourceUrl": "https://www.timeout.com/san-francisco/things-to-do/best-san-francisco-attractions",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ]
+      ],
+      "note": "The site posts its Christmas 2026 schedule only as an image; check it before going in late December.",
+      "source": "https://www.missiondolores.org/"
+    },
+    "lat": 37.76435,
+    "lng": -122.42695
+  },
+  {
+    "id": "sf-alcatraz-island",
+    "kinds": [
+      "tourists-at-home",
+      "ferry-ride"
+    ],
+    "name": "Alcatraz Island (Alcatraz City Cruises from Pier 33)",
+    "city": "San Francisco",
+    "neighborhood": "Embarcadero",
+    "address": "Pier 33, Alcatraz Landing",
+    "geocodeQuery": "Pier 33, The Embarcadero, San Francisco, California",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "adventurous",
+      "romantic"
+    ],
+    "minutes": 210,
+    "bookingNeeded": true,
+    "noFixedHours": true,
+    "tips": "Ferries leave Pier 33 about every half hour from 8:45am; evening tours run too.",
+    "url": "https://www.nps.gov/alca/planyourvisit/hours.htm",
+    "sourceUrl": "https://www.timeout.com/san-francisco/things-to-do/best-san-francisco-attractions",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.8079,
+    "lng": -122.40459
+  },
+  {
+    "id": "sf-powell-hyde-cable-car",
+    "kinds": [
+      "steam-train-carousel"
+    ],
+    "name": "Powell/Hyde Cable Car",
+    "city": "San Francisco",
+    "neighborhood": "Union Square to Fisherman's Wharf",
+    "address": "Powell and Market turntable",
+    "geocodeQuery": "Powell Street and Market Street, San Francisco, California",
+    "costForTwo": [
+      18,
+      36
+    ],
+    "setting": "outside",
+    "vibes": [
+      "romantic",
+      "adventurous"
+    ],
+    "minutes": 60,
+    "bookingNeeded": false,
+    "tips": "$9 a ride, exact change if cash; prepay on MuniMobile or Clipper to skip lines.",
+    "url": "https://www.sfmta.com/routes/powell-hyde-cable-car",
+    "sourceUrl": "https://www.timeout.com/san-francisco/things-to-do/best-san-francisco-attractions",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "07:00",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "23:00"
+          ]
+        ]
+      ],
+      "note": "Runs Powell and Market to Hyde and Beach. Select Muni fares rise Jan 4, 2027."
+    },
+    "lat": 37.78471,
+    "lng": -122.4072
+  },
+  {
+    "id": "sf-f-market-wharves-streetcar",
+    "kinds": [
+      "steam-train-carousel"
+    ],
+    "name": "F Market & Wharves historic streetcar",
+    "city": "San Francisco",
+    "neighborhood": "Castro to Fisherman's Wharf",
+    "address": "17th and Castro at Market",
+    "geocodeQuery": "Harvey Milk Plaza, San Francisco",
+    "costForTwo": [
+      5.7,
+      6
+    ],
+    "setting": "inside",
+    "vibes": [
+      "chill",
+      "cozy"
+    ],
+    "minutes": 60,
+    "bookingNeeded": false,
+    "tips": "Vintage streetcars down Market, past the Ferry Building, to Jones and Beach.",
+    "url": "https://www.sfmta.com/routes/f-market-wharves",
+    "sourceUrl": "https://www.sfmta.com/getting-around/muni/historic-streetcars",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "07:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "24:00"
+          ]
+        ]
+      ],
+      "note": "Regular Muni fare ($2.85 by Clipper, $3 cash); select fares rise Jan 4, 2027."
+    },
+    "lat": 37.76228,
+    "lng": -122.43561
+  },
+  {
+    "id": "sf-golden-gate-park-carousel",
+    "kinds": [
+      "steam-train-carousel"
+    ],
+    "name": "Golden Gate Park Carousel (Koret Children's Quarter)",
+    "city": "San Francisco",
+    "neighborhood": "Golden Gate Park",
+    "address": "320 Bowling Green Drive",
+    "geocodeQuery": "320 Bowling Green Drive, San Francisco, California",
+    "costForTwo": [
+      5,
+      5
+    ],
+    "setting": "outside",
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "minutes": 30,
+    "bookingNeeded": false,
+    "tips": "A 1914 Herschell-Spillman carousel, $2.50 a ride; hours vary with weather and season.",
+    "url": "https://recpark.sf.gov/Facilities/Facility/Details/Koret-Childrens-Quarter-and-Carousel-414",
+    "sourceUrl": "https://recpark.sf.gov/Facilities/Facility/Details/Koret-Childrens-Quarter-and-Carousel-414",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.76922,
+    "lng": -122.45964
+  },
+  {
+    "id": "sf-golden-gate-ferry-sausalito",
+    "kinds": [
+      "ferry-ride"
+    ],
+    "name": "Golden Gate Ferry to Sausalito",
+    "city": "San Francisco",
+    "neighborhood": "Ferry Building",
+    "address": "Foot of Market Street & Embarcadero (Gates B and C behind the Ferry Building)",
+    "geocodeQuery": "Ferry Building, San Francisco, California",
+    "costForTwo": [
+      34,
+      56
+    ],
+    "setting": "either",
+    "vibes": [
+      "romantic",
+      "chill"
+    ],
+    "minutes": 180,
+    "bestTime": "sunset",
+    "bookingNeeded": false,
+    "tips": "Last boat back from Sausalito: 6:30pm weekdays, 6:55pm weekends.",
+    "url": "https://www.goldengate.org/ferry/ferry-fares-payment/",
+    "sourceUrl": "https://www.timeout.com/san-francisco/things-to-do/best-things-to-do-in-san-francisco",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "10:15",
+            "19:25"
+          ]
+        ],
+        [
+          [
+            "07:40",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "07:40",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "07:40",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "07:40",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "07:40",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "10:15",
+            "19:25"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-25",
+          "to": "2026-12-25"
+        },
+        {
+          "from": "2027-01-01",
+          "to": "2027-01-01"
+        }
+      ],
+      "note": "First boat from SF to the last boat back into SF. About 30 minutes each way. Adult fare $8.50 by Clipper, $14 paper ticket.",
+      "source": "https://www.goldengate.org/assets/1/6/2026_ferry_card_final.pdf"
+    },
+    "lat": 37.79555,
+    "lng": -122.39347
+  },
+  {
+    "id": "sf-city-guides-walking-tours",
+    "kinds": [
+      "guided-walk"
+    ],
+    "name": "San Francisco City Guides walking tours",
+    "city": "San Francisco",
+    "address": null,
+    "geocodeQuery": "San Francisco, California",
+    "costForTwo": "free",
+    "setting": "outside",
+    "vibes": [
+      "active",
+      "social"
+    ],
+    "minutes": 120,
+    "bestTime": "morning",
+    "noFixedHours": true,
+    "bookingNeeded": true,
+    "tips": "Free 1.5 to 2 hour walks daily; register ahead on the site. $20 donation suggested.",
+    "url": "https://www.sfcityguides.org/about-us/faqs/",
+    "sourceUrl": "https://www.sfcityguides.org/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.78794,
+    "lng": -122.40752
+  },
+  {
+    "id": "sf-presidio-bowl",
+    "kinds": [
+      "bowling-arcade"
+    ],
+    "name": "Presidio Bowl",
+    "city": "San Francisco",
+    "neighborhood": "Presidio",
+    "address": "93 Moraga Avenue",
+    "geocodeQuery": "93 Moraga Avenue, San Francisco, California",
+    "costForTwo": [
+      75,
+      105
+    ],
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "active"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Reservations highly suggested; lanes aren't held for walk-ins. Open until 1am Fridays and Saturdays.",
+    "url": "https://www.presidiobowl.com/hours-and-closures/",
+    "sourceUrl": "https://sfstandard.com/2023/11/15/play-dates-san-francisco-adults/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "12:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "15:00",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "15:00",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "15:00",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "13:00",
+            "01:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "01:00"
+          ]
+        ]
+      ],
+      "note": "Dec 24 11am to 5pm; Dec 25 and Dec 31 1pm to 9pm; Jan 1 1pm to 1am. Closed for private events Dec 16 from 6pm, Dec 18 3pm to 8:30pm, Dec 19 until 2:30pm. Lanes $60 to $90 an hour plus $7.50 shoes each."
+    },
+    "lat": 37.79868,
+    "lng": -122.45988
+  },
+  {
+    "id": "sf-mission-bowling-club",
+    "kinds": [
+      "bowling-arcade"
+    ],
+    "name": "Mission Bowling Club",
+    "city": "San Francisco",
+    "neighborhood": "Mission",
+    "address": "3176 17th Street",
+    "geocodeQuery": "3176 17th Street, San Francisco, California",
+    "costForTwo": [
+      58,
+      78
+    ],
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "active"
+    ],
+    "minutes": 120,
+    "bestTime": "night",
+    "closedDays": [
+      1
+    ],
+    "bookingNeeded": false,
+    "tips": "21+ after 6pm (not Sundays); the kitchen serves dinner, including the Mission Burger.",
+    "url": "https://www.missionbowlingclub.com/hours-info",
+    "sourceUrl": "https://sfstandard.com/2023/11/15/play-dates-san-francisco-adults/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        [],
+        [
+          [
+            "16:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "15:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "15:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "24:00"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-24",
+          "to": "2026-12-26"
+        },
+        {
+          "from": "2027-01-01",
+          "to": "2027-01-01"
+        }
+      ],
+      "note": "Mondays only for its monthly special nights. Dec 18 open 2 to 5pm only. A lane is $58 to $78 a session.",
+      "source": "https://www.missionbowlingclub.com/calendar"
+    },
+    "lat": 37.76392,
+    "lng": -122.4167
+  },
+  {
+    "id": "sf-subpar-miniature-golf",
+    "kinds": [
+      "bowling-arcade"
+    ],
+    "name": "Subpar Miniature Golf",
+    "city": "San Francisco",
+    "address": "900 North Point St",
+    "geocodeQuery": "900 North Point Street, San Francisco, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 60,
+    "bookingNeeded": false,
+    "tips": "Tee times strongly recommended; last tee is an hour before closing.",
+    "url": "https://www.subparminigolf.com/",
+    "sourceUrl": "https://sfstandard.com/2023/11/15/play-dates-san-francisco-adults/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "10:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "23:00"
+          ]
+        ]
+      ],
+      "note": "Last tee 8pm, 10pm on Fridays and Saturdays."
+    },
+    "lat": 37.80616,
+    "lng": -122.42253
+  },
+  {
+    "id": "sf-the-game-parlour",
+    "kinds": [
+      "game-cafe"
+    ],
+    "name": "The Game Parlour",
+    "city": "San Francisco",
+    "neighborhood": "Inner Sunset",
+    "address": "1342 Irving St.",
+    "geocodeQuery": "1342 Irving Street, San Francisco, California",
+    "costForTwo": [
+      14,
+      14
+    ],
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "social"
+    ],
+    "minutes": 150,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "$7 a person to play as long as you like; waffles, beer and wine.",
+    "url": "https://www.thegameparlour.com/",
+    "sourceUrl": "https://sfstandard.com/2023/11/15/play-dates-san-francisco-adults/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "23:00"
+          ]
+        ]
+      ],
+      "note": "The site shows two schedules; these are the shorter ones, from its Locations section. Kitchen and espresso bar close an hour before the store."
+    },
+    "lat": 37.76399,
+    "lng": -122.47246
+  },
+  {
+    "id": "sf-benchmark-climbing",
+    "kinds": [
+      "climbing-gym"
+    ],
+    "name": "Benchmark Climbing",
+    "city": "San Francisco",
+    "neighborhood": "Lower Nob Hill",
+    "address": "1414 Van Ness Ave.",
+    "geocodeQuery": "1414 Van Ness Avenue, San Francisco, California",
+    "costForTwo": [
+      60,
+      70
+    ],
+    "setting": "inside",
+    "vibes": [
+      "active",
+      "adventurous"
+    ],
+    "minutes": 120,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Day pass $30 plus $5 for shoes and chalk; open weeknights until 10pm.",
+    "url": "https://www.benchmarkclimbing.com/passes",
+    "sourceUrl": "https://sfstandard.com/2023/11/15/play-dates-san-francisco-adults/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "10:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "20:00"
+          ]
+        ]
+      ],
+      "source": "https://www.benchmarkclimbing.com/"
+    },
+    "lat": 37.78886,
+    "lng": -122.4216
+  },
+  {
+    "id": "sf-18-reasons",
+    "kinds": [
+      "cooking-class"
+    ],
+    "name": "18 Reasons",
+    "city": "San Francisco",
+    "neighborhood": "Mission",
+    "address": "3674 18th St",
+    "geocodeQuery": "3674 18th Street, San Francisco, California",
+    "costForTwo": [
+      350,
+      390
+    ],
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "cozy"
+    ],
+    "minutes": 210,
+    "bestTime": "night",
+    "noFixedHours": true,
+    "bookingNeeded": true,
+    "tips": "Hands-on evening classes in small groups, about $175 to $195 each; they sell out.",
+    "url": "https://18reasons.org/",
+    "sourceUrl": "https://www.timeout.com/san-francisco/things-to-do/best-cooking-classes-in-san-francisco",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.76167,
+    "lng": -122.42542
+  },
+  {
+    "id": "sf-civic-kitchen",
+    "kinds": [
+      "cooking-class"
+    ],
+    "name": "The Civic Kitchen",
+    "city": "San Francisco",
+    "neighborhood": "Mission",
+    "address": "2961 Mission Street",
+    "geocodeQuery": "2961 Mission Street, San Francisco, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "cozy"
+    ],
+    "minutes": 180,
+    "bestTime": "night",
+    "noFixedHours": true,
+    "bookingNeeded": true,
+    "tips": "Weeknight classes start at 6pm; look for the Date Night classes in February and March.",
+    "url": "https://www.civickitchensf.com/",
+    "sourceUrl": "https://www.timeout.com/san-francisco/things-to-do/best-cooking-classes-in-san-francisco",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.74973,
+    "lng": -122.41808
+  },
+  {
+    "id": "marine-mammal-center-sausalito",
+    "kinds": [
+      "tourists-at-home"
+    ],
+    "name": "The Marine Mammal Center",
+    "city": "Sausalito",
+    "neighborhood": "Marin Headlands",
+    "address": "2000 Bunker Road, Fort Cronkhite",
+    "geocodeQuery": "2000 Bunker Road, Sausalito, California",
+    "costForTwo": "free",
+    "setting": "either",
+    "vibes": [
+      "chill",
+      "adventurous"
+    ],
+    "minutes": 90,
+    "bestTime": "morning",
+    "closedDays": [
+      2,
+      3,
+      4
+    ],
+    "bookingNeeded": true,
+    "tips": "Free, but tickets must be reserved online ahead. Walk Rodeo Beach after.",
+    "url": "https://www.marinemammalcenter.org/visit/getting-here",
+    "sourceUrl": "https://www.timeout.com/san-francisco/things-to-do/marine-mammal-center",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ],
+        [],
+        [],
+        [],
+        [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-25",
+          "to": "2026-12-25"
+        },
+        {
+          "from": "2027-01-01",
+          "to": "2027-01-01"
+        }
+      ],
+      "note": "The patients on view change by day and season."
+    },
+    "lat": 37.83518,
+    "lng": -122.53105
+  },
+  {
+    "id": "sf-san-francisco-railway-museum",
+    "kinds": [
+      "tourists-at-home"
+    ],
+    "name": "San Francisco Railway Museum",
+    "city": "San Francisco",
+    "neighborhood": "Embarcadero",
+    "address": "77 Steuart Street",
+    "geocodeQuery": "77 Steuart Street, San Francisco, California",
+    "costForTwo": "free",
+    "setting": "inside",
+    "vibes": [
+      "chill",
+      "cozy"
+    ],
+    "minutes": 30,
+    "closedDays": [
+      1
+    ],
+    "bookingNeeded": false,
+    "tips": "Free. Take the controls of a 1911 streetcar platform replica, across from the Ferry Building.",
+    "url": "https://www.streetcar.org/museum/",
+    "sourceUrl": "https://www.sfmta.com/getting-around/muni/historic-streetcars",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "12:00",
+            "17:00"
+          ]
+        ],
+        [],
+        [
+          [
+            "12:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "17:00"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-25",
+          "to": "2026-12-25"
+        },
+        {
+          "from": "2027-01-01",
+          "to": "2027-01-01"
+        }
+      ]
+    },
+    "lat": 37.7938,
+    "lng": -122.39367
+  },
+  {
+    "id": "sf-glbt-historical-society-museum",
+    "kinds": [
+      "tourists-at-home"
+    ],
+    "name": "GLBT Historical Society Museum",
+    "city": "San Francisco",
+    "neighborhood": "Castro",
+    "address": "4127 18th Street",
+    "geocodeQuery": "4127 18th Street, San Francisco, California",
+    "costForTwo": [
+      20,
+      20
+    ],
+    "setting": "inside",
+    "vibes": [
+      "chill",
+      "romantic"
+    ],
+    "minutes": 60,
+    "closedDays": [
+      1
+    ],
+    "bookingNeeded": false,
+    "tips": "$10 each; it shuts for half an hour at 1pm.",
+    "url": "https://www.glbthistory.org/museum-about-visitor-info",
+    "sourceUrl": "https://www.glbthistory.org/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "13:00"
+          ],
+          [
+            "13:30",
+            "17:00"
+          ]
+        ],
+        [],
+        [
+          [
+            "11:00",
+            "13:00"
+          ],
+          [
+            "13:30",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "13:00"
+          ],
+          [
+            "13:30",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "13:00"
+          ],
+          [
+            "13:30",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "13:00"
+          ],
+          [
+            "13:30",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "13:00"
+          ],
+          [
+            "13:30",
+            "17:00"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-25",
+          "to": "2026-12-25"
+        }
+      ]
+    },
+    "lat": 37.76077,
+    "lng": -122.43561
+  },
+  {
+    "id": "sf-palace-of-fine-arts",
+    "kinds": [
+      "tourists-at-home"
+    ],
+    "name": "Palace of Fine Arts",
+    "city": "San Francisco",
+    "neighborhood": "Marina",
+    "address": "3601 Lyon Street",
+    "geocodeQuery": "3601 Lyon Street, San Francisco, California",
+    "costForTwo": "free",
+    "setting": "outside",
+    "vibes": [
+      "romantic",
+      "chill"
+    ],
+    "minutes": 45,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Open until midnight. Intermittent closures Jan 2 to Mar 31 for dome statue repairs.",
+    "url": "https://recpark.sf.gov/Facilities/Facility/Details/Palace-of-Fine-Arts-423",
+    "sourceUrl": "https://www.timeout.com/san-francisco/things-to-do/palace-of-fine-arts",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "05:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "05:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "05:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "05:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "05:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "05:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "05:00",
+            "24:00"
+          ]
+        ]
+      ],
+      "note": "Park hours. Intermittent closures Jan 2 to Mar 31 while the angel statues in the rotunda dome are cleaned and repaired."
+    },
+    "lat": 37.80456,
+    "lng": -122.44815
+  },
+  {
+    "id": "sf-uss-pampanito",
+    "kinds": [
+      "tourists-at-home"
+    ],
+    "name": "USS Pampanito (WWII submarine)",
+    "city": "San Francisco",
+    "neighborhood": "Fisherman's Wharf",
+    "address": "Pier 45",
+    "geocodeQuery": "Pier 45, Fisherman's Wharf, San Francisco, California",
+    "costForTwo": [
+      50,
+      50
+    ],
+    "setting": "inside",
+    "vibes": [
+      "adventurous",
+      "chill"
+    ],
+    "minutes": 60,
+    "bookingNeeded": false,
+    "tips": "Walk through a WWII submarine; last boarding 5pm. A 30-minute audio guide is offered.",
+    "url": "https://maritime.org/uss-pampanito",
+    "sourceUrl": "https://maritime.org/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "09:30",
+            "17:30"
+          ]
+        ],
+        [
+          [
+            "09:30",
+            "17:30"
+          ]
+        ],
+        [
+          [
+            "09:30",
+            "17:30"
+          ]
+        ],
+        [
+          [
+            "09:30",
+            "17:30"
+          ]
+        ],
+        [
+          [
+            "09:30",
+            "17:30"
+          ]
+        ],
+        [
+          [
+            "09:30",
+            "17:30"
+          ]
+        ],
+        [
+          [
+            "09:30",
+            "17:30"
+          ]
+        ]
+      ],
+      "note": "Last boarding 5pm. Call ahead in bad weather. No holiday hours posted.",
+      "source": "https://maritime.org/"
+    },
+    "lat": 37.81012,
+    "lng": -122.41772
+  },
+  {
+    "id": "sf-counterculture-museum",
+    "kinds": [
+      "tourists-at-home"
+    ],
+    "name": "Counterculture Museum (The Beat Museum)",
+    "city": "San Francisco",
+    "neighborhood": "Haight-Ashbury",
+    "address": "1485 Haight St",
+    "geocodeQuery": "1485 Haight Street, San Francisco, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "chill",
+      "cozy"
+    ],
+    "minutes": 60,
+    "closedDays": [
+      1,
+      2
+    ],
+    "bookingNeeded": false,
+    "tips": "The Beat Museum's stand-in at Haight and Ashbury while its Broadway home is retrofitted.",
+    "url": "https://counterculturemuseum.org/",
+    "sourceUrl": "https://www.kerouac.com/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "18:00"
+          ]
+        ],
+        [],
+        [],
+        [
+          [
+            "11:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "18:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.76994,
+    "lng": -122.44677
+  },
+  {
+    "id": "sf-dogpatch-boulders",
+    "kinds": [
+      "climbing-gym"
+    ],
+    "name": "Dogpatch Boulders",
+    "city": "San Francisco",
+    "neighborhood": "Dogpatch",
+    "address": "2573 3rd Street",
+    "geocodeQuery": "2573 3rd Street, San Francisco, California",
+    "costForTwo": [
+      60,
+      70
+    ],
+    "setting": "inside",
+    "vibes": [
+      "active",
+      "adventurous"
+    ],
+    "minutes": 120,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Open until 11pm Tuesdays and Thursdays; day pass $35 after 3pm, $30 before.",
+    "url": "https://touchstoneclimbing.com/dogpatch-boulders/",
+    "sourceUrl": "https://www.7x7.com/best-bouldering-bay-area-2403048187.html",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "10:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "19:00"
+          ]
+        ]
+      ],
+      "note": "The $30 early-bird pass is weekdays before 3pm, not holidays. No holiday hours posted."
+    },
+    "lat": 37.75663,
+    "lng": -122.38777
+  },
+  {
+    "id": "sf-thriller-social-club",
+    "kinds": [
+      "bowling-arcade"
+    ],
+    "name": "Thriller Social Club",
+    "city": "San Francisco",
+    "neighborhood": "SoMa",
+    "address": "508 4th Street",
+    "geocodeQuery": "508 4th Street, San Francisco, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "active"
+    ],
+    "minutes": 120,
+    "bestTime": "night",
+    "closedDays": [
+      0,
+      1
+    ],
+    "bookingNeeded": false,
+    "tips": "Skee-ball, air hockey and arcade games with a kitchen; often bought out, so call first.",
+    "url": "https://www.thrillersocialclub.com/",
+    "sourceUrl": "https://sfist.com/2021/10/29/former-coin-op-game-bar-orson-space-reopens-as-thriller-social-club/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [],
+        [],
+        [
+          [
+            "16:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "01:30"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "01:30"
+          ]
+        ]
+      ],
+      "note": "Often bought out for private events; the site asks you to call ahead. No holiday hours posted."
+    },
+    "lat": 37.77922,
+    "lng": -122.39806
+  },
+  {
+    "id": "sf-san-francisco-zoo",
+    "kinds": [
+      "tourists-at-home"
+    ],
+    "name": "San Francisco Zoo & Gardens",
+    "city": "San Francisco",
+    "neighborhood": "Sloat and the Great Highway",
+    "address": "Sloat Blvd at The Great Highway",
+    "geocodeQuery": "San Francisco Zoo, Sloat Boulevard, San Francisco, California",
+    "costForTwo": [
+      58,
+      68
+    ],
+    "setting": "outside",
+    "vibes": [
+      "chill",
+      "adventurous"
+    ],
+    "minutes": 180,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "tips": "Last entry 3:30pm; buy tickets online to skip the line.",
+    "url": "https://www.sfzoo.org/visit-the-zoo/tickets-hours/",
+    "sourceUrl": "https://www.timeout.com/san-francisco/things-to-do/best-san-francisco-attractions",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "09:30",
+            "16:30"
+          ]
+        ],
+        [
+          [
+            "09:30",
+            "16:30"
+          ]
+        ],
+        [
+          [
+            "09:30",
+            "16:30"
+          ]
+        ],
+        [
+          [
+            "09:30",
+            "16:30"
+          ]
+        ],
+        [
+          [
+            "09:30",
+            "16:30"
+          ]
+        ],
+        [
+          [
+            "09:30",
+            "16:30"
+          ]
+        ],
+        [
+          [
+            "09:30",
+            "16:30"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-15",
+          "to": "2026-12-15"
+        }
+      ],
+      "note": "Last entry 3:30pm. Closed Tuesday Dec 15 for a private event. Adults $32 weekdays, $34 weekends (SF residents $29 and $31)."
+    },
+    "lat": 37.73531,
+    "lng": -122.50514
+  },
+  {
+    "id": "sf-haunted-haight-walking-tour",
+    "kinds": [
+      "guided-walk"
+    ],
+    "name": "Haunted Haight Walking Tour",
+    "city": "San Francisco",
+    "neighborhood": "Haight-Ashbury",
+    "address": "1398 Haight Street",
+    "geocodeQuery": "1398 Haight Street, San Francisco, California",
+    "costForTwo": null,
+    "setting": "outside",
+    "vibes": [
+      "adventurous",
+      "social"
+    ],
+    "minutes": 120,
+    "bestTime": "night",
+    "noFixedHours": true,
+    "bookingNeeded": true,
+    "tips": "Two-hour ghost walk through the Haight, usually 7pm; book ahead. Pub crawl version is 21+.",
+    "url": "https://hauntedhaight.com/faq-san-francisco-ghost-tour",
+    "sourceUrl": "https://www.sfgate.com/sf-culture/article/in-defense-of-corny-San-Francisco-ghost-tours-16568411.php",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.77034,
+    "lng": -122.44519
+  }
+]

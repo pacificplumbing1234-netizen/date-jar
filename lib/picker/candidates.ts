@@ -241,7 +241,9 @@ function fitOpenEnded(
   // A natural time to start within that part of the day, never earlier than we could get there.
   const usual = kind.group === "food" && main.tag === "evening" ? 18 * 60 + 30 : USUAL_START[main.tag];
   const latest = Math.max(main.from, main.to - 45);
-  const start = roundUp(Math.min(Math.max(usual, main.from), latest), 15);
+  // Rounded to the quarter hour, but never past the latest start (a ferry whose last boat back is at 7:25).
+  let start = roundUp(Math.min(Math.max(usual, main.from), latest), 15);
+  if (start > latest) start = Math.max(main.from, Math.floor(latest / 15) * 15);
   return { suggestedStart: start, part: main.tag, timeNote: morningOnly ? "Best in the morning." : null };
 }
 
@@ -414,7 +416,9 @@ export function buildCandidates(catalog: Catalog, windows: DayWindow[], env: Env
     if (never.has(refId) || never.has(`kind:${kindId}`) || recent.has(refId)) return null;
     return kinds.get(kindId) ?? null;
   };
-  const allowed = (p: Point): boolean => settings.includeSf || regionOf(p) !== "sf";
+  // "Include San Francisco" is a choice for people across the water; from the city itself it means nothing.
+  const inSf = regionOf(start) === "sf";
+  const allowed = (p: Point): boolean => inSf || settings.includeSf || regionOf(p) !== "sf";
 
   for (const w of windows) {
     const isToday = w.ymd === now.ymd;
