@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T21:13:50.974Z",
+  "generatedAt": "2026-12-14T03:47:33.536Z",
   "events": [
     {
       "id": "ev-fda85f779d",
@@ -67,41 +67,6 @@
       "summary": "A December cookie swap at a Redding bookstore, where you trade homemade cookies and browse the shelves.",
       "url": "https://visitredding.com/events-in-redding-ca/cookie-swap-at-baileys-book-nook/",
       "source": "visitredding",
-      "sponsored": false,
-      "firstSeen": "2026-12-13"
-    },
-    {
-      "id": "ev-6a819af730",
-      "kind": "holiday-market-lights",
-      "title": "Grange Craft Market",
-      "occurrences": [
-        {
-          "start": "2026-12-13T19:00:00.000Z",
-          "end": "2026-12-14T00:00:00.000Z"
-        }
-      ],
-      "venue": "8085 Airport",
-      "address": "8085 Airport Road, Redding",
-      "city": "Redding",
-      "neighborhood": null,
-      "zone": "rd-redding",
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "either",
-      "vibes": [
-        "cozy",
-        "social"
-      ],
-      "minutes": null,
-      "dateScore": 6,
-      "summary": "A holiday craft market in Redding on December 13 with handmade goods.",
-      "url": "https://shastascout.org/event/grange-craft-market/2026-12-13/",
-      "source": "shastascout",
       "sponsored": false,
       "firstSeen": "2026-12-13"
     },
@@ -280,6 +245,41 @@
       "summary": "A monthly ukulele meetup in Shasta Lake where ukuleles can be borrowed on site.",
       "url": "https://www.cityofshastalake.gov/Calendar.aspx?EID=2118",
       "source": "cityofshastalake",
+      "sponsored": false,
+      "firstSeen": "2026-12-13"
+    },
+    {
+      "id": "ev-3dd01fe9a1",
+      "kind": "guided-walk",
+      "title": "'Top of the World' Hike 2027",
+      "occurrences": [
+        {
+          "start": "2027-01-01T17:30:00.000Z",
+          "end": "2027-01-01T20:00:00.000Z"
+        }
+      ],
+      "venue": "Westside Trail",
+      "address": "4619 Kilkee Drive, Redding",
+      "city": "Redding",
+      "neighborhood": "West Redding",
+      "zone": "rd-redding",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "outside",
+      "vibes": [
+        "active",
+        "adventurous"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "A New Year's Day guided hike up the Westside Trail to a Top of the World lookout with big mountain",
+      "url": "https://shastascout.org/event/top-of-the-world-hike-2027/",
+      "source": "shastascout",
       "sponsored": false,
       "firstSeen": "2026-12-13"
     }

@@ -1,55 +1,6 @@
 {
-  "generatedAt": "2026-12-13T21:13:50.974Z",
+  "generatedAt": "2026-12-14T03:47:33.536Z",
   "events": [
-    {
-      "id": "ev-d33f93404b",
-      "kind": "brunch",
-      "title": "Brunch with Live Music",
-      "occurrences": [
-        {
-          "start": "2026-12-13T19:00:00.000Z",
-          "end": "2026-12-13T22:00:00.000Z"
-        },
-        {
-          "start": "2026-12-20T19:00:00.000Z",
-          "end": "2026-12-20T22:00:00.000Z"
-        },
-        {
-          "start": "2026-12-27T19:00:00.000Z",
-          "end": "2026-12-27T22:00:00.000Z"
-        },
-        {
-          "start": "2027-01-03T19:00:00.000Z",
-          "end": "2027-01-03T22:00:00.000Z"
-        }
-      ],
-      "venue": "Golden Beaver Distillery, Park Avenue Still House",
-      "address": "2420 Park Ave., Chico",
-      "city": "Chico",
-      "neighborhood": null,
-      "zone": "ch-chico",
-      "lat": 39.71727,
-      "lng": -121.81968,
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "cozy"
-      ],
-      "minutes": null,
-      "dateScore": 6,
-      "summary": "Late brunch with live music at the Golden Beaver Distillery's Park Avenue Still House in Chico.",
-      "url": "https://goldenbeaverdistillery.com/event/brunch-with-live-music-63/",
-      "source": "goldenbeaverdistillery",
-      "sponsored": false,
-      "firstSeen": "2026-12-13"
-    },
     {
       "id": "ev-54e3591e82",
       "kind": "theater",
@@ -418,6 +369,51 @@
       "summary": "Free dance party with DJ UNeK in the Bow and Arrow Lounge at Feather Falls Brewing Co.",
       "url": "https://featherfallscasino.com/events/dj-unek-98/",
       "source": "featherfallscasino",
+      "sponsored": false,
+      "firstSeen": "2026-12-13"
+    },
+    {
+      "id": "ev-d33f93404b",
+      "kind": "brunch",
+      "title": "Brunch with Live Music",
+      "occurrences": [
+        {
+          "start": "2026-12-20T19:00:00.000Z",
+          "end": "2026-12-20T22:00:00.000Z"
+        },
+        {
+          "start": "2026-12-27T19:00:00.000Z",
+          "end": "2026-12-27T22:00:00.000Z"
+        },
+        {
+          "start": "2027-01-03T19:00:00.000Z",
+          "end": "2027-01-03T22:00:00.000Z"
+        }
+      ],
+      "venue": "Golden Beaver Distillery, Park Avenue Still House",
+      "address": "2420 Park Ave., Chico",
+      "city": "Chico",
+      "neighborhood": null,
+      "zone": "ch-chico",
+      "lat": 39.71727,
+      "lng": -121.81968,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "cozy"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "Late brunch with live music at the Golden Beaver Distillery's Park Avenue Still House in Chico.",
+      "url": "https://goldenbeaverdistillery.com/event/brunch-with-live-music-63/",
+      "source": "goldenbeaverdistillery",
       "sponsored": false,
       "firstSeen": "2026-12-13"
     },
