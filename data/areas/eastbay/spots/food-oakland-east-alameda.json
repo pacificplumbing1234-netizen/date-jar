@@ -1,0 +1,2578 @@
+[
+  {
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "bombera-oakland",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Bombera",
+    "city": "Oakland",
+    "neighborhood": "Dimond",
+    "address": "3459 Champion St",
+    "geocodeQuery": "3459 Champion St, Oakland, California",
+    "cuisine": "The culinary ways of Mexico and California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "romantic",
+      "social"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "closedDays": [
+      0,
+      2
+    ],
+    "bookingNeeded": false,
+    "tips": "Book on Resy or walk in; dinner only, closed Sunday and Tuesday.",
+    "url": "https://www.bomberaoakland.com/",
+    "sourceUrl": "https://guide.michelin.com/us/en/california/oakland/restaurants",
+    "hours": {
+      "week": [
+        [],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.79948,
+    "lng": -122.21535,
+    "cuisineFamily": "mexican-latin"
+  },
+  {
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "jos-modern-thai-oakland",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Jo's Modern Thai",
+    "city": "Oakland",
+    "neighborhood": "Laurel",
+    "address": "3725 MacArthur Boulevard",
+    "geocodeQuery": "3725 MacArthur Boulevard, Oakland, California",
+    "cuisine": "Modern Thai with California ingredients",
+    "cuisineFamily": "lao-thai",
+    "costForTwo": [
+      48,
+      108
+    ],
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "romantic"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "closedDays": [
+      1,
+      2
+    ],
+    "bookingNeeded": false,
+    "tips": "Dinner runs to 9:30 on Friday and Saturday; book through the site.",
+    "url": "https://www.josmodernthai.com/location/jos-modern-thai/",
+    "sourceUrl": "https://guide.michelin.com/us/en/california/oakland/restaurants",
+    "hours": {
+      "week": [
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [],
+        [],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:30"
+          ]
+        ]
+      ],
+      "note": "Dinner hours only. The site also lists lunch Wednesday to Sunday, but its start time is misprinted, so check before a midday visit."
+    },
+    "lat": 37.7917,
+    "lng": -122.19907
+  },
+  {
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "vientian-cafe-oakland",
+    "kinds": [
+      "dinner-out",
+      "cheap-eats-crawl"
+    ],
+    "name": "Vientian Cafe",
+    "city": "Oakland",
+    "neighborhood": "Allendale",
+    "address": "3801 Allendale Ave",
+    "geocodeQuery": "3801 Allendale Ave, Oakland, California",
+    "cuisine": "Lao, Thai and Vietnamese",
+    "cuisineFamily": "lao-thai",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "minutes": 75,
+    "bestTime": "night",
+    "closedDays": [
+      2
+    ],
+    "bookingNeeded": false,
+    "tips": "Order from the Lao Specialties menu; closed Tuesdays.",
+    "url": "https://www.vientiancafe.com/",
+    "sourceUrl": "https://www.theinfatuation.com/san-francisco/guides/the-best-oakland-restaurants-and-bars",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "16:00"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "16:00"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [],
+        [
+          [
+            "11:00",
+            "16:00"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "16:00"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "16:00"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "16:00"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.78609,
+    "lng": -122.20584
+  },
+  {
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "montclair-egg-shop-oakland",
+    "kinds": [
+      "brunch"
+    ],
+    "name": "Montclair Egg Shop",
+    "city": "Oakland",
+    "neighborhood": "Montclair",
+    "address": "6126 Medau Place",
+    "geocodeQuery": "6126 Medau Place, Oakland, California",
+    "cuisine": "Classic breakfast",
+    "cuisineFamily": "american",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "minutes": 60,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "tips": "Join the online weekend waitlist before you leave home.",
+    "url": "https://www.montclaireggshop.com/directions-hours",
+    "sourceUrl": "https://www.theinfatuation.com/san-francisco/guides/best-brunch-oakland",
+    "hours": {
+      "week": [
+        [
+          [
+            "08:00",
+            "15:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "15:00"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-25",
+          "to": "2026-12-25"
+        },
+        {
+          "from": "2027-01-01",
+          "to": "2027-01-01"
+        }
+      ]
+    },
+    "lat": 37.82694,
+    "lng": -122.21029
+  },
+  {
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "phnom-penh-house-oakland",
+    "kinds": [
+      "dinner-out",
+      "cheap-eats-crawl"
+    ],
+    "name": "Phnom Penh House",
+    "city": "Oakland",
+    "neighborhood": "Laurel",
+    "address": "3912 MacArthur Boulevard",
+    "geocodeQuery": "3912 MacArthur Boulevard, Oakland, California",
+    "cuisine": "Cambodian, family-run since 1986",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "minutes": 75,
+    "closedDays": [
+      0
+    ],
+    "bookingNeeded": false,
+    "tips": "Reservations only for parties of four or more; closed Sundays.",
+    "url": "https://www.phnompenhhouse.com/hours-and-locations.html",
+    "sourceUrl": "https://www.theinfatuation.com/san-francisco/guides/best-restaurants-alameda",
+    "hours": {
+      "week": [
+        [],
+        [
+          [
+            "11:30",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "20:30"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.79101,
+    "lng": -122.1978,
+    "cuisineFamily": "southeast-asian"
+  },
+  {
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "spinning-bones-alameda",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Spinning Bones",
+    "city": "Alameda",
+    "neighborhood": "Park Street",
+    "address": "1205 Park Street",
+    "geocodeQuery": "1205 Park Street, Alameda, California",
+    "cuisine": "California rotisserie",
+    "cuisineFamily": "american",
+    "costForTwo": [
+      56,
+      68
+    ],
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "closedDays": [
+      1,
+      2
+    ],
+    "bookingNeeded": false,
+    "tips": "Walk-ins are always welcome; weekends bring brunch.",
+    "url": "https://spinningbones.com/",
+    "sourceUrl": "https://guide.michelin.com/us/en/california/alameda/restaurants",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:30",
+            "20:00"
+          ]
+        ],
+        [],
+        [],
+        [
+          [
+            "11:30",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.76101,
+    "lng": -122.24533
+  },
+  {
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "bhan-mae-vane-alameda",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Bhan Mae Vane",
+    "city": "Alameda",
+    "neighborhood": "Webster Street",
+    "address": "1511 Webster Street",
+    "geocodeQuery": "1511 Webster Street, Alameda, California",
+    "cuisine": "Lao and Thai",
+    "cuisineFamily": "lao-thai",
+    "costForTwo": [
+      40,
+      52
+    ],
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "cozy"
+    ],
+    "minutes": 75,
+    "bestTime": "night",
+    "closedDays": [
+      1
+    ],
+    "bookingNeeded": false,
+    "tips": "Last dinner seating is 8:30; corkage is $20 a bottle.",
+    "url": "https://www.bhanmaevane.com/visit",
+    "sourceUrl": "https://www.theinfatuation.com/san-francisco/guides/best-restaurants-alameda",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "15:00"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [],
+        [
+          [
+            "11:00",
+            "15:00"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "15:00"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "15:00"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "15:00"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "15:00"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ]
+      ],
+      "note": "Last seating 2:30pm at lunch and 8:30pm at dinner."
+    },
+    "lat": 37.77384,
+    "lng": -122.27706
+  },
+  {
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "phnom-penh-house-alameda",
+    "kinds": [
+      "dinner-out",
+      "cheap-eats-crawl"
+    ],
+    "name": "Phnom Penh House",
+    "city": "Alameda",
+    "neighborhood": "Webster Street",
+    "address": "1514 Webster Street",
+    "geocodeQuery": "1514 Webster Street, Alameda, California",
+    "cuisine": "Cambodian, family-run since 1986",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "minutes": 75,
+    "closedDays": [
+      0,
+      3
+    ],
+    "bookingNeeded": false,
+    "tips": "No reservations here for now; closed Wednesdays and Sundays.",
+    "url": "https://www.phnompenhhouse.com/hours-and-locations.html",
+    "sourceUrl": "https://www.theinfatuation.com/san-francisco/guides/best-restaurants-alameda",
+    "hours": {
+      "week": [
+        [],
+        [
+          [
+            "11:00",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "20:30"
+          ]
+        ],
+        [],
+        [
+          [
+            "11:00",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "20:30"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.77385,
+    "lng": -122.27656,
+    "cuisineFamily": "southeast-asian"
+  },
+  {
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "trabocco-alameda",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Trabocco Kitchen and Cocktails",
+    "city": "Alameda",
+    "neighborhood": "South Shore",
+    "address": "2213 South Shore Center",
+    "geocodeQuery": "2213 South Shore Center, Alameda, California",
+    "cuisine": "Regional Italian",
+    "cuisineFamily": "pizza-italian",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "romantic",
+      "cozy"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "closedDays": [
+      1
+    ],
+    "bookingNeeded": false,
+    "tips": "Reservations recommended; the enclosed patio is heated year-round.",
+    "url": "https://trabocco.com/contact-us/",
+    "sourceUrl": "https://www.theinfatuation.com/san-francisco/guides/best-restaurants-alameda",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ],
+        [],
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "22:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.75733,
+    "lng": -122.25168
+  },
+  {
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "juxi-alameda",
+    "kinds": [
+      "new-restaurant",
+      "dinner-out"
+    ],
+    "name": "JuXi",
+    "city": "Alameda",
+    "neighborhood": "Park Street",
+    "address": "1231 Park Street",
+    "geocodeQuery": "1231 Park Street, Alameda, California",
+    "cuisine": "Cantonese and American cooking",
+    "cuisineFamily": "chinese",
+    "opened": "2026-12-08",
+    "costForTwo": [
+      44,
+      106
+    ],
+    "setting": "inside",
+    "vibes": [
+      "romantic",
+      "social"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "closedDays": [
+      1
+    ],
+    "bookingNeeded": false,
+    "tips": "Reserve on Resy; dinner only, Tuesday to Sunday.",
+    "url": "https://www.juxialameda.com/",
+    "sourceUrl": "https://eastbayexpress.com/juxi-brings-a-new-generation-of-cantonese-cooking-to-alameda/",
+    "hours": {
+      "week": [
+        [
+          [
+            "17:00",
+            "21:30"
+          ]
+        ],
+        [],
+        [
+          [
+            "17:00",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:30"
+          ]
+        ]
+      ],
+      "note": "Officially opened December 8, 2026, after two months of soft opening."
+    },
+    "lat": 37.76196,
+    "lng": -122.24511
+  },
+  {
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "speisekammer-alameda",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Speisekammer",
+    "city": "Alameda",
+    "address": "2424 Lincoln Ave.",
+    "geocodeQuery": "2424 Lincoln Ave, Alameda, California",
+    "cuisine": "Traditional German restaurant and bar",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "cozy"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Open every night, Monday and Tuesday included; known for schnitzel.",
+    "url": "https://www.speisekammer.com/",
+    "sourceUrl": "https://www.speisekammer.com/",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "16:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "16:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "16:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "16:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "22:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.76593,
+    "lng": -122.2402,
+    "cuisineFamily": "european"
+  },
+  {
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "saltbreaker-alameda",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Saltbreaker",
+    "city": "Alameda",
+    "address": "2350 Saratoga St",
+    "geocodeQuery": "2350 Saratoga St, Alameda, California",
+    "cuisine": "Neighborhood bistro with seasonal California produce",
+    "cuisineFamily": "american",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "chill",
+      "social"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "closedDays": [
+      1,
+      2
+    ],
+    "bookingNeeded": false,
+    "tips": "Dinner only, Wednesday to Sunday; book a table on the site.",
+    "url": "https://saltbreakeralameda.com/",
+    "sourceUrl": "https://www.theinfatuation.com/san-francisco/guides/best-restaurants-alameda",
+    "hours": {
+      "week": [
+        [
+          [
+            "17:00",
+            "20:30"
+          ]
+        ],
+        [],
+        [],
+        [
+          [
+            "17:00",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.78413,
+    "lng": -122.30111
+  },
+  {
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "cafe-jolie-alameda",
+    "kinds": [
+      "brunch"
+    ],
+    "name": "Cafe Jolie",
+    "city": "Alameda",
+    "neighborhood": "Webster Street",
+    "address": "1500 Webster St",
+    "geocodeQuery": "1500 Webster St, Alameda, California",
+    "cuisine": "Brunch served all day",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "minutes": 60,
+    "bestTime": "morning",
+    "closedDays": [
+      1
+    ],
+    "bookingNeeded": false,
+    "tips": "No reservations; first come, first served, with patio and parklet seats.",
+    "url": "http://www.cafejolies.com/",
+    "sourceUrl": "https://alamedapost.com/features/alameda-life/five-alameda-brunch-spots-worthy-your-weekend-plans/",
+    "hours": {
+      "week": [
+        [
+          [
+            "08:00",
+            "14:00"
+          ]
+        ],
+        [],
+        [
+          [
+            "09:00",
+            "13:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "13:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "13:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "13:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "14:00"
+          ]
+        ]
+      ],
+      "note": "The site shows two schedules; it also says brunch is served seven days a week. These are the shorter posted hours."
+    },
+    "lat": 37.77348,
+    "lng": -122.27653,
+    "cuisineFamily": "american"
+  },
+  {
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "neptunes-alameda",
+    "kinds": [
+      "brunch"
+    ],
+    "name": "Neptune's",
+    "city": "Alameda",
+    "address": "630 Central Ave",
+    "geocodeQuery": "630 Central Ave, Alameda, California",
+    "cuisine": "Brunch, coffee and drinks",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "chill"
+    ],
+    "minutes": 60,
+    "bestTime": "morning",
+    "closedDays": [
+      2
+    ],
+    "bookingNeeded": false,
+    "tips": "Dine in or take out; closed Tuesdays.",
+    "url": "https://www.neptunesalameda.com/",
+    "sourceUrl": "https://www.theinfatuation.com/san-francisco/guides/best-restaurants-alameda",
+    "hours": {
+      "week": [
+        [
+          [
+            "08:30",
+            "14:30"
+          ]
+        ],
+        [
+          [
+            "08:30",
+            "14:30"
+          ]
+        ],
+        [],
+        [
+          [
+            "08:30",
+            "14:30"
+          ]
+        ],
+        [
+          [
+            "08:30",
+            "14:30"
+          ]
+        ],
+        [
+          [
+            "08:30",
+            "14:30"
+          ]
+        ],
+        [
+          [
+            "08:30",
+            "14:30"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.77131,
+    "lng": -122.27814,
+    "cuisineFamily": "american"
+  },
+  {
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "crispian-bakery-alameda",
+    "kinds": [
+      "dessert-crawl"
+    ],
+    "name": "Crispian Bakery",
+    "city": "Alameda",
+    "neighborhood": "Park Street",
+    "address": "1700 Park St #120",
+    "geocodeQuery": "Crispian Bakery, Alameda",
+    "cuisine": "Artisan French-American bakery",
+    "cuisineFamily": "bakery-dessert",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "minutes": 30,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "tips": "Bread is baked Wednesday to Sunday; Monday and Tuesday are pastry only.",
+    "url": "https://www.crispianbakery.com/",
+    "sourceUrl": "https://www.theinfatuation.com/san-francisco/guides/best-restaurants-alameda",
+    "hours": {
+      "week": [
+        [
+          [
+            "07:30",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "07:30",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "07:30",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "07:30",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "07:30",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "07:30",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "07:30",
+            "17:00"
+          ]
+        ]
+      ],
+      "note": "On Christmas Eve (December 24) the shop hands out holiday preorders from 7:30am to 3:30pm; check its hours that day."
+    },
+    "lat": 37.76824,
+    "lng": -122.23925
+  },
+  {
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "firebrand-artisan-breads-alameda",
+    "kinds": [
+      "dessert-crawl"
+    ],
+    "name": "Firebrand Artisan Breads",
+    "city": "Alameda",
+    "neighborhood": "Alameda Point",
+    "address": "707 W. Tower Ave.",
+    "geocodeQuery": "707 West Tower Avenue, Alameda, California",
+    "cuisine": "Wood-fired bakery: pastries and naturally leavened sourdough",
+    "cuisineFamily": "bakery-dessert",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "chill"
+    ],
+    "minutes": 30,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "tips": "The Alameda cafe is open daily until 6pm, later than most bakeries.",
+    "url": "https://www.firebrandbread.com/",
+    "sourceUrl": "https://www.theinfatuation.com/san-francisco/guides/best-restaurants-alameda",
+    "hours": {
+      "week": [
+        [
+          [
+            "07:30",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "07:30",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "07:30",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "07:30",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "07:30",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "07:30",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "07:30",
+            "18:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.78348,
+    "lng": -122.30092
+  },
+  {
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "tuckers-ice-cream-alameda",
+    "kinds": [
+      "dessert-crawl"
+    ],
+    "name": "Tucker's Ice Cream",
+    "city": "Alameda",
+    "neighborhood": "Park Street",
+    "address": "1349 Park Street",
+    "geocodeQuery": "1349 Park Street, Alameda, California",
+    "cuisine": "Old-fashioned Super Creamed Ice Cream, since 1941",
+    "cuisineFamily": "bakery-dessert",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "chill",
+      "cozy"
+    ],
+    "minutes": 30,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Get a scoop in one of their waffle cones, or a three-scoop shake.",
+    "url": "https://tuckersicecream.com/",
+    "sourceUrl": "https://www.theinfatuation.com/san-francisco/guides/best-restaurants-alameda",
+    "lat": 37.76383,
+    "lng": -122.24335
+  },
+  {
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "moxie-steak-house-alameda",
+    "kinds": [
+      "dinner-out",
+      "brunch"
+    ],
+    "name": "Moxie Steak House",
+    "city": "Alameda",
+    "neighborhood": "Park Street",
+    "address": "1640 Park Street",
+    "geocodeQuery": "1640 Park Street, Alameda, California",
+    "cuisine": "Steak house with classic French technique",
+    "cuisineFamily": "american",
+    "costForTwo": [
+      56,
+      144
+    ],
+    "setting": "inside",
+    "vibes": [
+      "romantic",
+      "social"
+    ],
+    "minutes": 105,
+    "bestTime": "night",
+    "closedDays": [
+      1,
+      2
+    ],
+    "bookingNeeded": false,
+    "tips": "Order the tableside Caesar for two; book through the site.",
+    "url": "https://www.moxiealameda.com/",
+    "sourceUrl": "https://alamedapost.com/features/alameda-life/five-alameda-brunch-spots-worthy-your-weekend-plans/",
+    "hours": {
+      "week": [
+        [
+          [
+            "10:00",
+            "14:00"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [],
+        [],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "14:00"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ]
+      ],
+      "note": "Happy hour 2pm to 5pm, Wednesday to Sunday."
+    },
+    "lat": 37.76734,
+    "lng": -122.2399
+  },
+  {
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "bacogai-alameda",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Bacogai",
+    "city": "Alameda",
+    "address": "2651 Blanding Ave.",
+    "geocodeQuery": "2651 Blanding Avenue, Alameda, California",
+    "cuisine": "Vietnamese, with banh hoi and hot pot",
+    "cuisineFamily": "vietnamese",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "cozy"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "closedDays": [
+      3
+    ],
+    "bookingNeeded": false,
+    "tips": "Closed Wednesdays; weekday lunch is not served.",
+    "url": "https://bacogai.com/",
+    "sourceUrl": "https://www.theinfatuation.com/san-francisco/guides/best-restaurants-alameda",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:30",
+            "14:30"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "14:30"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ]
+      ],
+      "note": "The site shows two schedules; the other has lunch daily and dinner to 9:30pm. These are the shorter hours."
+    },
+    "lat": 37.76898,
+    "lng": -122.23253
+  },
+  {
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "fikscue-alameda",
+    "kinds": [
+      "cheap-eats-crawl"
+    ],
+    "name": "Fikscue",
+    "city": "Alameda",
+    "neighborhood": "Park Street",
+    "address": "1708 Park St Ste 120",
+    "geocodeQuery": "1708 Park Street, Alameda, California",
+    "cuisine": "Halal Texas-style barbecue and Indonesian fusion",
+    "cuisineFamily": "american",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 60,
+    "closedDays": [
+      1,
+      2
+    ],
+    "bookingNeeded": false,
+    "tips": "Weekday hours start at 4pm; weekends close at 5pm. Items sell out.",
+    "url": "https://www.fikscue.com/alameda",
+    "sourceUrl": "https://www.theinfatuation.com/san-francisco/guides/best-restaurants-alameda",
+    "hours": {
+      "week": [
+        [
+          [
+            "12:00",
+            "17:00"
+          ]
+        ],
+        [],
+        [],
+        [
+          [
+            "16:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "17:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.76844,
+    "lng": -122.23905
+  },
+  {
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "scolaris-good-eats-alameda",
+    "kinds": [
+      "cheap-eats-crawl"
+    ],
+    "name": "Scolari's Good Eats",
+    "city": "Alameda",
+    "neighborhood": "Park Street",
+    "address": "1303 Park Street",
+    "geocodeQuery": "1303 Park Street, Alameda, California",
+    "cuisine": "Made-from-scratch comfort food with an East Coast edge",
+    "cuisineFamily": "american",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "chill",
+      "social"
+    ],
+    "minutes": 60,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Open until 11pm Thursday to Saturday, late for Park Street.",
+    "url": "https://www.scolarisgoodeats.com/",
+    "sourceUrl": "https://www.theinfatuation.com/san-francisco/guides/best-restaurants-alameda",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "23:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.76277,
+    "lng": -122.24437
+  },
+  {
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "marley-gs-pizza-alameda",
+    "kinds": [
+      "cheap-eats-crawl"
+    ],
+    "name": "Marley G's",
+    "city": "Alameda",
+    "neighborhood": "Park Street",
+    "address": "1330 Park Street",
+    "geocodeQuery": "1330 Park Street, Alameda, California",
+    "cuisine": "North Jersey-style pizza by the slice",
+    "cuisineFamily": "pizza-italian",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "chill"
+    ],
+    "minutes": 45,
+    "bookingNeeded": false,
+    "tips": "Grab slices, then walk Park Street; Sunday closes at 8pm.",
+    "url": "https://www.marleygspizza.com/",
+    "sourceUrl": "https://www.theinfatuation.com/san-francisco/guides/best-restaurants-alameda",
+    "hours": {
+      "week": [
+        [
+          [
+            "12:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.76323,
+    "lng": -122.24347
+  },
+  {
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "hang-ten-boiler-alameda",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Hang Ten Boiler",
+    "city": "Alameda",
+    "address": "2315 Santa Clara Avenue",
+    "geocodeQuery": "2315 Santa Clara Avenue, Alameda, California",
+    "cuisine": "Hawaiian food and seafood boil",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 75,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Open every day until 9pm, including Monday and Tuesday.",
+    "url": "https://hangtenboiler.com/",
+    "sourceUrl": "https://www.theinfatuation.com/san-francisco/guides/best-restaurants-alameda",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.76597,
+    "lng": -122.24252,
+    "cuisineFamily": "seafood"
+  },
+  {
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "bake-sum-alameda",
+    "kinds": [
+      "dessert-crawl"
+    ],
+    "name": "Bake Sum (Alameda Marketplace)",
+    "city": "Alameda",
+    "neighborhood": "Park Street",
+    "address": "1650 Park St",
+    "geocodeQuery": "1650 Park St, Alameda, California",
+    "cuisine": "Nostalgic, fun pastries made from scratch",
+    "cuisineFamily": "bakery-dessert",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "chill",
+      "cozy"
+    ],
+    "minutes": 30,
+    "bestTime": "morning",
+    "closedDays": [
+      2,
+      3
+    ],
+    "bookingNeeded": false,
+    "tips": "The counter inside Alameda Marketplace closes at 2pm.",
+    "url": "https://www.bakesum.com/",
+    "sourceUrl": "https://alamedapost.com/features/alameda-life/bake-sum-opens-a-second-location-at-alameda-marketplace/",
+    "hours": {
+      "week": [
+        [
+          [
+            "09:00",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "14:00"
+          ]
+        ],
+        [],
+        [],
+        [
+          [
+            "09:00",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "14:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.76772,
+    "lng": -122.23946
+  },
+  {
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "payakk-oakland",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Payakk",
+    "city": "Oakland",
+    "neighborhood": "Oakland Hills",
+    "address": "5761 Thornhill Drive",
+    "geocodeQuery": "5761 Thornhill Drive, Oakland, California",
+    "cuisine": "Traditional Thai techniques with Bay Area-grown ingredients",
+    "cuisineFamily": "lao-thai",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "romantic",
+      "cozy"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "closedDays": [
+      2,
+      3
+    ],
+    "bookingNeeded": false,
+    "tips": "Reservations encouraged; dishes come together to share, Thai style.",
+    "url": "https://www.payakk.com/findus",
+    "sourceUrl": "https://eastbayexpress.com/payakk-enchants-in-merriewood/",
+    "hours": {
+      "week": [
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [],
+        [],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ]
+      ],
+      "note": "The site shows two schedules, one closing at 10pm; these are the shorter dinner hours."
+    },
+    "lat": 37.8347,
+    "lng": -122.21228
+  },
+  {
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "marzano-oakland",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Marzano",
+    "city": "Oakland",
+    "neighborhood": "Glenview",
+    "address": "4214 Park Boulevard",
+    "geocodeQuery": "4214 Park Boulevard, Oakland, California",
+    "cuisine": "Italian: wood-fired pizza, handmade pasta, craft cocktails",
+    "cuisineFamily": "pizza-italian",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "cozy",
+      "social"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Open every night; the parklet and sidewalk tables have heat lamps.",
+    "url": "https://www.marzanorestaurant.com/home/hoursandlocation-rxpln",
+    "sourceUrl": "https://www.visitoakland.com/listing/marzano/3291/",
+    "hours": {
+      "week": [
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:30"
+          ]
+        ]
+      ],
+      "note": "Last seating 9:15pm Monday to Saturday, 8:45pm Sunday."
+    },
+    "lat": 37.80729,
+    "lng": -122.22201
+  },
+  {
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "italian-colors-oakland",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Italian Colors",
+    "city": "Oakland",
+    "neighborhood": "Montclair",
+    "address": "2220 Mountain Boulevard",
+    "geocodeQuery": "2220 Mountain Boulevard, Oakland, California",
+    "cuisine": "Italian",
+    "cuisineFamily": "pizza-italian",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "romantic",
+      "cozy"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Reserve by phone; walk-ins are easier midweek.",
+    "url": "https://italiancolorsrestaurant.com/",
+    "sourceUrl": "https://www.visitoakland.com/blog/post/a-day-in-montclair/",
+    "hours": {
+      "week": [
+        [
+          [
+            "16:30",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "16:30",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "16:30",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "16:30",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "16:30",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "16:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "16:30",
+            "21:00"
+          ]
+        ]
+      ],
+      "note": "Hours from the site's Hours panel; the same page still carries an old curbside pickup notice."
+    },
+    "lat": 37.82348,
+    "lng": -122.20757
+  },
+  {
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "champa-garden-oakland",
+    "kinds": [
+      "dinner-out",
+      "cheap-eats-crawl"
+    ],
+    "name": "Champa Garden",
+    "city": "Oakland",
+    "neighborhood": "Eastlake",
+    "address": "2102 8th Ave",
+    "geocodeQuery": "2102 8th Ave, Oakland, California",
+    "cuisine": "Thai and Lao",
+    "cuisineFamily": "lao-thai",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "cozy"
+    ],
+    "minutes": 75,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Open every day for lunch and dinner, except the third Monday of the month.",
+    "url": "https://champagardenoakland.com/",
+    "sourceUrl": "https://www.theinfatuation.com/san-francisco/guides/the-best-oakland-restaurants-and-bars",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "15:00"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "15:00"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "15:00"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "15:00"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "15:00"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "15:00"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "15:00"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-21",
+          "to": "2026-12-21"
+        },
+        {
+          "from": "2027-01-18",
+          "to": "2027-01-18"
+        }
+      ],
+      "note": "Closed every third Monday of the month."
+    },
+    "lat": 37.79813,
+    "lng": -122.24466
+  },
+  {
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "portal-oakland",
+    "kinds": [
+      "dinner-out",
+      "brunch"
+    ],
+    "name": "Portal",
+    "city": "Oakland",
+    "neighborhood": "Lake Merritt",
+    "address": "1611 2nd Avenue",
+    "geocodeQuery": "1611 2nd Avenue, Oakland, California",
+    "cuisine": "Afghan, Lebanese and Belizean flavors",
+    "cuisineFamily": "mediterranean",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Open every night; trivia Mondays at 7, comedy Thursdays at 8.",
+    "url": "https://portaloakland.com/",
+    "sourceUrl": "https://www.theinfatuation.com/san-francisco/guides/best-brunch-oakland",
+    "hours": {
+      "week": [
+        [
+          [
+            "10:00",
+            "15:00"
+          ],
+          [
+            "16:00",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "15:00"
+          ],
+          [
+            "16:00",
+            "21:30"
+          ]
+        ]
+      ],
+      "note": "Weekday brunch 11am to 4pm, happy hour 4 to 6pm, dinner 5 to 9pm. Weekends: brunch 10am to 3pm (last seating 2:30pm), happy hour 4 to 6pm, dinner to 9:30pm."
+    },
+    "lat": 37.79936,
+    "lng": -122.25463
+  },
+  {
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "tacos-mi-rancho-oakland",
+    "kinds": [
+      "cheap-eats-crawl"
+    ],
+    "name": "Tacos Mi Rancho",
+    "city": "Oakland",
+    "neighborhood": "Eastlake",
+    "address": "1434 1st Ave",
+    "geocodeQuery": "1434 1st Ave, Oakland, California",
+    "cuisine": "Tacos",
+    "costForTwo": null,
+    "setting": "outside",
+    "vibes": [
+      "chill",
+      "adventurous"
+    ],
+    "minutes": 30,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Open until midnight every night, a late bite after a show.",
+    "url": "https://www.tacosmirancho.com/",
+    "sourceUrl": "https://www.theinfatuation.com/san-francisco/guides/best-places-to-eat-drink-near-lake-merritt-oakland",
+    "hours": {
+      "week": [
+        [
+          [
+            "09:30",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "09:30",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "09:30",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "09:30",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "09:30",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "09:30",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "09:30",
+            "24:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.79897,
+    "lng": -122.25651,
+    "cuisineFamily": "mexican-latin"
+  },
+  {
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "otaez-mexican-restaurant-oakland",
+    "kinds": [
+      "dinner-out",
+      "brunch"
+    ],
+    "name": "Otaez Mexican Restaurant",
+    "city": "Oakland",
+    "neighborhood": "Fruitvale",
+    "address": "3872 International Boulevard",
+    "geocodeQuery": "3872 International Boulevard, Oakland, California",
+    "cuisine": "Mexican, Jalisco roots",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 75,
+    "bookingNeeded": false,
+    "tips": "Mezcal and tequila cocktails; Wednesday closes at 3pm.",
+    "url": "https://otaezrestaurant.com/",
+    "sourceUrl": "https://www.visitoakland.com/listing/otaez-mexican-restaurant/2907/",
+    "hours": {
+      "week": [
+        [
+          [
+            "08:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "15:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "21:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.77463,
+    "lng": -122.21902,
+    "cuisineFamily": "mexican-latin"
+  },
+  {
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "understory-oakland",
+    "kinds": [
+      "brunch"
+    ],
+    "name": "Understory",
+    "city": "Oakland",
+    "neighborhood": "Fruitvale",
+    "address": "3340 International Blvd.",
+    "geocodeQuery": "3340 International Blvd, Oakland, California",
+    "cuisine": "Worker-owned kitchen: Thai, Mexican, Filipino, Vietnamese, Salvadorean, Turkish",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 60,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "tips": "Weekend brunch 11am to 3pm; plenty of vegan and gluten-free dishes.",
+    "url": "https://understoryoakland.com/",
+    "sourceUrl": "https://eastbayexpress.com/best-of-food-drink-2026/",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "15:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "15:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.77688,
+    "lng": -122.2239,
+    "cuisineFamily": "southeast-asian"
+  },
+  {
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "angelas-eatery-alameda",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Angela's Eatery",
+    "city": "Alameda",
+    "neighborhood": "Webster Street",
+    "address": "1427 Webster St",
+    "geocodeQuery": "1427 Webster St, Alameda, California",
+    "cuisine": "Californian, Afghan and Mediterranean",
+    "cuisineFamily": "mediterranean",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "romantic"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "closedDays": [
+      1
+    ],
+    "bookingNeeded": false,
+    "tips": "Book online; try the three-mushroom mantu or the duck strudel.",
+    "url": "https://angelaseatery.com/",
+    "sourceUrl": "https://alamedapost.com/features/alameda-life/bears-eye-view-alameda-january-25-2026/",
+    "hours": {
+      "week": [
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.77228,
+    "lng": -122.2771
+  },
+  {
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "ceron-kitchen-alameda",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Ceron Kitchen",
+    "city": "Alameda",
+    "neighborhood": "Webster Street",
+    "address": "1619 Webster Street",
+    "geocodeQuery": "1619 Webster Street, Alameda, California",
+    "cuisine": "Chef-driven New American",
+    "cuisineFamily": "american",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "romantic",
+      "social"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Open every night; parking lot at Pacific and Webster.",
+    "url": "https://ceronkitchen.com/",
+    "sourceUrl": "https://ceronkitchen.com/",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ]
+      ],
+      "note": "Breakfast and lunch 11am to 3pm daily, then dinner."
+    },
+    "lat": 37.80494,
+    "lng": -122.26795
+  }
+]

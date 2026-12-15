@@ -148,7 +148,8 @@
     "lastVerified": "2026-12-14",
     "status": "active",
     "lat": 37.76114,
-    "lng": -121.12506
+    "lng": -121.12506,
+    "cuisineFamily": "mexican-latin"
   },
   {
     "id": "retro-pie-manteca",
@@ -546,7 +547,8 @@
     "lastVerified": "2026-12-14",
     "status": "active",
     "lat": 37.78738,
-    "lng": -121.21576
+    "lng": -121.21576,
+    "cuisineFamily": "mexican-latin"
   },
   {
     "id": "the-cajun-spot-manteca",
@@ -642,6 +644,7 @@
     "lastVerified": "2026-12-14",
     "status": "active",
     "lat": 37.81184,
-    "lng": -121.24724
+    "lng": -121.24724,
+    "cuisineFamily": "seafood"
   }
 ]

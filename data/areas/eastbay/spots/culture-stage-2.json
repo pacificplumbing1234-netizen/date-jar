@@ -1,0 +1,972 @@
+[
+  {
+    "setting": "inside",
+    "bestTime": "night",
+    "noFixedHours": true,
+    "id": "fox-theater-oakland",
+    "kinds": [
+      "live-music"
+    ],
+    "name": "Fox Theater",
+    "city": "Oakland",
+    "neighborhood": "Uptown",
+    "address": "1807 Telegraph Avenue",
+    "geocodeQuery": "1807 Telegraph Avenue, Oakland, California",
+    "costForTwo": null,
+    "vibes": [
+      "social",
+      "romantic"
+    ],
+    "minutes": 180,
+    "bookingNeeded": true,
+    "tips": "A 1928 movie palace, now a concert hall; The Den bar opens before doors.",
+    "url": "https://thefoxoakland.com/venue-info/",
+    "sourceUrl": "https://www.timeout.com/oakland/things-to-do/best-things-to-do-in-oakland",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.80799,
+    "lng": -122.27016
+  },
+  {
+    "setting": "outside",
+    "bestTime": "night",
+    "noFixedHours": true,
+    "id": "greek-theatre-berkeley",
+    "kinds": [
+      "live-music"
+    ],
+    "name": "Greek Theatre",
+    "city": "Berkeley",
+    "neighborhood": "UC Berkeley",
+    "address": "2001 Gayley Rd",
+    "geocodeQuery": "Hearst Greek Theatre, Gayley Road, Berkeley, California",
+    "costForTwo": null,
+    "vibes": [
+      "social",
+      "romantic"
+    ],
+    "minutes": 210,
+    "seasons": [
+      "spring",
+      "summer",
+      "fall"
+    ],
+    "bookingNeeded": true,
+    "tips": "Open-air amphitheater from 1903; concerts run spring into early fall.",
+    "url": "https://thegreekberkeley.com/venue-info/",
+    "sourceUrl": "https://www.timeout.com/berkeley/things-to-do/best-things-to-do-in-berkeley",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.87367,
+    "lng": -122.25424
+  },
+  {
+    "setting": "inside",
+    "bestTime": "night",
+    "noFixedHours": true,
+    "id": "cal-performances-zellerbach-berkeley",
+    "kinds": [
+      "theater",
+      "live-music"
+    ],
+    "name": "Cal Performances (Zellerbach Hall)",
+    "city": "Berkeley",
+    "neighborhood": "UC Berkeley",
+    "address": "101 Zellerbach Hall",
+    "geocodeQuery": "Zellerbach Hall, Berkeley, California",
+    "costForTwo": null,
+    "vibes": [
+      "romantic",
+      "chill"
+    ],
+    "minutes": 150,
+    "bookingNeeded": true,
+    "tips": "Orchestras, recitals, dance and theater; check which campus hall your night is in.",
+    "url": "https://calperformances.org/visit/venues/",
+    "sourceUrl": "https://calperformances.org/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.86905,
+    "lng": -122.26079
+  },
+  {
+    "setting": "inside",
+    "bestTime": "night",
+    "noFixedHours": true,
+    "id": "oakland-theater-project-oakland",
+    "kinds": [
+      "theater"
+    ],
+    "name": "Oakland Theater Project",
+    "city": "Oakland",
+    "neighborhood": "Downtown",
+    "address": "1501 Martin Luther King Jr Way",
+    "geocodeQuery": "1501 Martin Luther King Jr Way, Oakland, California",
+    "costForTwo": null,
+    "vibes": [
+      "cozy",
+      "romantic"
+    ],
+    "minutes": 150,
+    "bookingNeeded": true,
+    "tips": "2027 opens here in March; from June, shows move to 1743 San Pablo Ave.",
+    "url": "https://oaklandtheaterproject.org/2027-season",
+    "sourceUrl": "https://eastbayexpress.com/best-of-the-east-bay/best-of-arts-and-entertainment/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.80722,
+    "lng": -122.27572
+  },
+  {
+    "setting": "inside",
+    "bestTime": "night",
+    "noFixedHours": true,
+    "id": "central-works-berkeley",
+    "kinds": [
+      "theater"
+    ],
+    "name": "Central Works",
+    "city": "Berkeley",
+    "neighborhood": "Southside",
+    "address": "2315 Durant",
+    "geocodeQuery": "Berkeley City Club, 2315 Durant Avenue, Berkeley, California",
+    "costForTwo": null,
+    "vibes": [
+      "cozy",
+      "romantic"
+    ],
+    "minutes": 120,
+    "bookingNeeded": true,
+    "tips": "Plays in the Berkeley City Club; the 2026 season ran late February to September.",
+    "url": "https://centralworks.org/season-2025/",
+    "sourceUrl": "https://centralworks.org/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.86765,
+    "lng": -122.26285
+  },
+  {
+    "setting": "inside",
+    "bestTime": "night",
+    "noFixedHours": true,
+    "id": "altarena-playhouse-alameda",
+    "kinds": [
+      "theater"
+    ],
+    "name": "Altarena Playhouse",
+    "city": "Alameda",
+    "neighborhood": "High Street",
+    "address": "1409 High Street",
+    "geocodeQuery": "1409 High Street, Alameda, California",
+    "costForTwo": null,
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "minutes": 150,
+    "bookingNeeded": true,
+    "tips": "Community theater since 1938; Looped runs January 22 to February 21.",
+    "url": "https://www.altarena.org/2027-season-announcement/",
+    "sourceUrl": "https://www.altarena.org/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.75867,
+    "lng": -122.23181
+  },
+  {
+    "setting": "inside",
+    "bestTime": "night",
+    "noFixedHours": true,
+    "id": "bal-theatre-san-leandro",
+    "kinds": [
+      "live-music"
+    ],
+    "name": "Historic BAL Theatre",
+    "city": "San Leandro",
+    "neighborhood": "East 14th Street",
+    "address": "14808 East 14th Street",
+    "geocodeQuery": "14808 East 14th Street, San Leandro, California",
+    "costForTwo": null,
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 150,
+    "bookingNeeded": true,
+    "tips": "A 1946 theater with mostly tribute-band concerts, usually at 8 pm.",
+    "url": "https://www.baltheatre.com/",
+    "sourceUrl": "https://www.baltheatre.com/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.70878,
+    "lng": -122.13291
+  },
+  {
+    "setting": "inside",
+    "bestTime": "night",
+    "noFixedHours": true,
+    "id": "rialto-cinemas-elmwood-berkeley",
+    "kinds": [
+      "theater"
+    ],
+    "name": "Rialto Cinemas Elmwood",
+    "city": "Berkeley",
+    "neighborhood": "Elmwood",
+    "address": "2966 College Ave",
+    "geocodeQuery": "2966 College Avenue, Berkeley, California",
+    "costForTwo": [
+      31,
+      35
+    ],
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "minutes": 150,
+    "bookingNeeded": false,
+    "tips": "Arthouse films in a building that opened as the Strand in 1919.",
+    "url": "https://rialtocinemas.com/about-us-elm/admission-box-office/",
+    "sourceUrl": "https://rialtocinemas.com/about-us-elm/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.85668,
+    "lng": -122.25331
+  },
+  {
+    "setting": "inside",
+    "bestTime": "night",
+    "noFixedHours": true,
+    "id": "rialto-cinemas-cerrito-el-cerrito",
+    "kinds": [
+      "theater"
+    ],
+    "name": "Rialto Cinemas Cerrito",
+    "city": "El Cerrito",
+    "neighborhood": "San Pablo Avenue",
+    "address": "10070 San Pablo Avenue",
+    "geocodeQuery": "10070 San Pablo Avenue, El Cerrito, California",
+    "costForTwo": [
+      30,
+      34
+    ],
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "minutes": 150,
+    "bookingNeeded": false,
+    "tips": "First-run, foreign and classic films; food, beer and wine are brought to your seat.",
+    "url": "https://rialtocinemas.com/about-us-cer/box-office-cer/",
+    "sourceUrl": "https://rialtocinemas.com/about-us-cer/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.90193,
+    "lng": -122.30274
+  },
+  {
+    "setting": "inside",
+    "bestTime": "night",
+    "noFixedHours": true,
+    "id": "contra-costa-civic-theatre-el-cerrito",
+    "kinds": [
+      "theater"
+    ],
+    "name": "Contra Costa Civic Theatre",
+    "city": "El Cerrito",
+    "neighborhood": "Cerrito Vista Park",
+    "address": "951 Pomona Avenue",
+    "geocodeQuery": "951 Pomona Avenue, El Cerrito, California",
+    "costForTwo": [
+      90,
+      120
+    ],
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "minutes": 150,
+    "bookingNeeded": true,
+    "tips": "Frost/Nixon runs February 12 to 28; A Chorus Line in June.",
+    "url": "https://www.ccct.org/season",
+    "sourceUrl": "https://www.ccct.org/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.91401,
+    "lng": -122.3016
+  },
+  {
+    "setting": "inside",
+    "bestTime": "night",
+    "noFixedHours": true,
+    "id": "masquers-playhouse-richmond",
+    "kinds": [
+      "theater"
+    ],
+    "name": "Masquers Playhouse",
+    "city": "Richmond",
+    "neighborhood": "Point Richmond",
+    "address": "105 Park Place",
+    "geocodeQuery": "105 Park Place, Richmond, California",
+    "costForTwo": null,
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "minutes": 150,
+    "bookingNeeded": true,
+    "tips": "A Point Richmond playhouse 70 years running; the next show opens February 5.",
+    "url": "https://masquers.org/",
+    "sourceUrl": "https://masquers.org/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.9269,
+    "lng": -122.38476
+  },
+  {
+    "setting": "inside",
+    "bestTime": "night",
+    "noFixedHours": true,
+    "id": "black-repertory-group-berkeley",
+    "kinds": [
+      "theater"
+    ],
+    "name": "Black Repertory Group",
+    "city": "Berkeley",
+    "neighborhood": "South Berkeley",
+    "address": "3201 Adeline Street",
+    "geocodeQuery": "3201 Adeline Street, Berkeley, California",
+    "costForTwo": null,
+    "vibes": [
+      "cozy",
+      "social"
+    ],
+    "minutes": 150,
+    "bookingNeeded": true,
+    "tips": "African American theater company founded in 1964; shows run Friday to Sunday.",
+    "url": "https://www.blackrepertorygroup.com/",
+    "sourceUrl": "https://www.blackrepertorygroup.com/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.85043,
+    "lng": -122.27042
+  },
+  {
+    "setting": "outside",
+    "bestTime": "night",
+    "noFixedHours": true,
+    "id": "woodminster-summer-musicals-oakland",
+    "kinds": [
+      "theater"
+    ],
+    "name": "Woodminster Summer Musicals (Woodminster Amphitheater)",
+    "city": "Oakland",
+    "neighborhood": "Joaquin Miller Park",
+    "address": "3540 Sanborn Drive",
+    "geocodeQuery": "Woodminster Amphitheater, Joaquin Miller Park, Oakland, California",
+    "costForTwo": null,
+    "vibes": [
+      "romantic",
+      "social"
+    ],
+    "minutes": 180,
+    "seasons": [
+      "summer"
+    ],
+    "bookingNeeded": true,
+    "tips": "Musicals under the stars at 8 pm; bring a jacket, the hills get chilly.",
+    "url": "https://www.woodminster.com/tickets",
+    "sourceUrl": "https://www.woodminster.com/woodminster-amphitheater",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.81291,
+    "lng": -122.1936
+  },
+  {
+    "id": "the-bistro-hayward",
+    "kinds": [
+      "live-music-free"
+    ],
+    "name": "The Bistro",
+    "city": "Hayward",
+    "neighborhood": "Downtown",
+    "address": "1001 B Street",
+    "geocodeQuery": "1001 B Street, Hayward, California",
+    "costForTwo": "free",
+    "setting": "either",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 120,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Live music every day with no cover, 20 craft beers on tap and a patio.",
+    "url": "https://the-bistro.com/",
+    "sourceUrl": "https://the-bistro.com/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "12:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "15:30",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "15:30",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "15:30",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "15:30",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "23:30"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "23:30"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-25",
+          "to": "2026-12-25"
+        },
+        {
+          "from": "2027-01-01",
+          "to": "2027-01-01"
+        }
+      ],
+      "note": "Its calendar lists Christmas Eve music from noon to 5 pm only; check before going that evening."
+    },
+    "lat": 37.67288,
+    "lng": -122.08249
+  },
+  {
+    "id": "dark-carnival-berkeley",
+    "kinds": [
+      "bookstore-cafe"
+    ],
+    "name": "Dark Carnival",
+    "city": "Berkeley",
+    "neighborhood": "Claremont",
+    "address": "3086 Claremont Ave",
+    "geocodeQuery": "3086 Claremont Avenue, Berkeley, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "minutes": 60,
+    "bookingNeeded": false,
+    "tips": "Science fiction, fantasy and mystery books, 50 years on; Escapist Comics is next door.",
+    "url": "https://www.darkcarnival.com/main.html",
+    "sourceUrl": "https://www.darkcarnival.com/directions.html",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "12:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "10:30",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "10:30",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "10:30",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "10:30",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "10:30",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "10:30",
+            "19:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.85449,
+    "lng": -122.24855
+  },
+  {
+    "setting": "inside",
+    "bestTime": "night",
+    "noFixedHours": true,
+    "id": "rhythmix-cultural-works-alameda",
+    "kinds": [
+      "live-music"
+    ],
+    "name": "Rhythmix Cultural Works",
+    "city": "Alameda",
+    "neighborhood": "Blanding Avenue",
+    "address": "2513 Blanding Avenue",
+    "geocodeQuery": "2513 Blanding Avenue, Alameda, California",
+    "costForTwo": null,
+    "vibes": [
+      "cozy",
+      "social"
+    ],
+    "minutes": 120,
+    "bookingNeeded": true,
+    "tips": "Arts center with a gallery and concerts; a flamenco night is set for January 22.",
+    "url": "https://www.rhythmix.org/",
+    "sourceUrl": "https://www.rhythmix.org/contact/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.76945,
+    "lng": -122.23513
+  },
+  {
+    "setting": "outside",
+    "bestTime": null,
+    "noFixedHours": true,
+    "id": "actors-ensemble-john-hinkel-park-berkeley",
+    "kinds": [
+      "theater"
+    ],
+    "name": "Actors Ensemble of Berkeley (John Hinkel Park Amphitheatre)",
+    "city": "Berkeley",
+    "neighborhood": "Berkeley Hills",
+    "address": "41 Somerset Place",
+    "geocodeQuery": "John Hinkel Park, 41 Somerset Place, Berkeley, California",
+    "costForTwo": null,
+    "vibes": [
+      "romantic",
+      "chill"
+    ],
+    "minutes": 150,
+    "seasons": [
+      "summer"
+    ],
+    "bookingNeeded": false,
+    "tips": "Summer plays on stone steps in the park; bring cushions. 2026's shows were free.",
+    "url": "https://aeofberkeley.org/directions/john-hinkel-park",
+    "sourceUrl": "https://aeofberkeley.org/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.89477,
+    "lng": -122.27361
+  },
+  {
+    "setting": "inside",
+    "bestTime": "night",
+    "noFixedHours": true,
+    "id": "the-chabot-castro-valley",
+    "kinds": [
+      "theater"
+    ],
+    "name": "The Chabot",
+    "city": "Castro Valley",
+    "neighborhood": "Castro Valley Boulevard",
+    "address": "2853 Castro Valley Blvd.",
+    "geocodeQuery": "2853 Castro Valley Boulevard, Castro Valley, California",
+    "costForTwo": null,
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "minutes": 150,
+    "bookingNeeded": false,
+    "tips": "A single-screen neighborhood theater open since 1950, showing first-run films.",
+    "url": "https://www.thechabot.com/",
+    "sourceUrl": "https://thechabot.squarespace.com/about",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.69499,
+    "lng": -122.08313
+  },
+  {
+    "setting": "inside",
+    "bestTime": "night",
+    "noFixedHours": true,
+    "id": "hillside-club-berkeley",
+    "kinds": [
+      "live-music"
+    ],
+    "name": "Hillside Club",
+    "city": "Berkeley",
+    "address": "2286 Cedar St.",
+    "geocodeQuery": "2286 Cedar Street, Berkeley, California",
+    "costForTwo": null,
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "minutes": 120,
+    "bookingNeeded": true,
+    "tips": "Club founded in the late 1800s; several concerts a month, open to the public.",
+    "url": "https://www.hillsideclub.org/livemusic",
+    "sourceUrl": "https://www.visitberkeley.com/things-to-do/arts-culture/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.87877,
+    "lng": -122.26493
+  },
+  {
+    "setting": "inside",
+    "bestTime": null,
+    "noFixedHours": true,
+    "id": "west-edge-opera-oakland",
+    "kinds": [
+      "theater"
+    ],
+    "name": "West Edge Opera (Oakland Scottish Rite Center)",
+    "city": "Oakland",
+    "neighborhood": "Lake Merritt",
+    "address": "1547 Lakeside Drive",
+    "geocodeQuery": "1547 Lakeside Drive, Oakland, California",
+    "costForTwo": null,
+    "vibes": [
+      "romantic",
+      "cozy"
+    ],
+    "minutes": 180,
+    "seasons": [
+      "summer"
+    ],
+    "bookingNeeded": true,
+    "tips": "A summer opera festival staged in a 1926 hall on Lake Merritt.",
+    "url": "https://westedgeopera.org/venue",
+    "sourceUrl": "https://eastbayexpress.com/best-of-the-east-bay/best-of-arts-and-entertainment/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.80302,
+    "lng": -122.26225
+  },
+  {
+    "setting": "inside",
+    "bestTime": "night",
+    "noFixedHours": true,
+    "id": "just-dance-ballroom-oakland",
+    "kinds": [
+      "dance"
+    ],
+    "name": "Just Dance Ballroom",
+    "city": "Oakland",
+    "neighborhood": "Embarcadero",
+    "address": "2500 Embarcadero",
+    "geocodeQuery": "2500 Embarcadero, Oakland, California",
+    "costForTwo": [
+      30,
+      30
+    ],
+    "vibes": [
+      "active",
+      "social"
+    ],
+    "minutes": 120,
+    "bookingNeeded": false,
+    "tips": "Ballroom dance parties at $15 a person, plus group classes; see the monthly schedule.",
+    "url": "https://www.justdanceballroom.com/general-fees",
+    "sourceUrl": "https://www.justdanceballroom.com/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.77566,
+    "lng": -122.24043
+  },
+  {
+    "id": "elbo-room-jack-london-oakland",
+    "kinds": [
+      "live-music"
+    ],
+    "name": "Elbo Room Jack London",
+    "city": "Oakland",
+    "neighborhood": "Jack London District",
+    "address": "311 Broadway",
+    "geocodeQuery": "311 Broadway, Oakland, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "active"
+    ],
+    "minutes": 150,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Reopened December 11, 2026; bands and DJs play upstairs. 21 and over.",
+    "url": "https://www.elboroomjacklondon.com/",
+    "sourceUrl": "https://www.elboroomjacklondon.com/about",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "17:00",
+            "02:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "02:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "02:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "02:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "02:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "02:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "02:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.79718,
+    "lng": -122.27603
+  },
+  {
+    "id": "east-bay-booksellers-oakland",
+    "kinds": [
+      "bookstore-cafe"
+    ],
+    "name": "East Bay Booksellers",
+    "city": "Oakland",
+    "neighborhood": "Rockridge",
+    "address": "6022 College Ave",
+    "geocodeQuery": "6022 College Avenue, Oakland, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "minutes": 60,
+    "bookingNeeded": false,
+    "tips": "Rockridge neighborhood bookstore with staff picks, signed books and a stationery club.",
+    "url": "https://www.ebbooksellers.com/contact-hours",
+    "sourceUrl": "https://www.ebbooksellers.com/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "19:00"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-25",
+          "to": "2026-12-25"
+        },
+        {
+          "from": "2027-01-01",
+          "to": "2027-01-01"
+        }
+      ]
+    },
+    "lat": 37.84857,
+    "lng": -122.25206
+  },
+  {
+    "id": "spectator-books-oakland",
+    "kinds": [
+      "bookstore-cafe"
+    ],
+    "name": "Spectator Books",
+    "city": "Oakland",
+    "neighborhood": "Piedmont Avenue",
+    "address": "4163 Piedmont Ave",
+    "geocodeQuery": "4163 Piedmont Avenue, Oakland, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "minutes": 60,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "New and used books, open until 8 pm or later every night.",
+    "url": "https://spectatorbooks.com/contact-hours",
+    "sourceUrl": "https://spectatorbooks.com/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "10:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "20:30"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.82734,
+    "lng": -122.25162
+  },
+  {
+    "setting": "inside",
+    "bestTime": "night",
+    "noFixedHours": true,
+    "id": "edison-theater-niles-fremont",
+    "kinds": [
+      "theater"
+    ],
+    "name": "Edison Theater (Niles Essanay Silent Film Museum)",
+    "city": "Fremont",
+    "neighborhood": "Niles",
+    "address": "37417 Niles Boulevard",
+    "geocodeQuery": "37417 Niles Boulevard, Fremont, California",
+    "costForTwo": null,
+    "vibes": [
+      "cozy",
+      "romantic"
+    ],
+    "minutes": 150,
+    "bookingNeeded": null,
+    "tips": "100-seat nickelodeon showing silent films with live music every Saturday night.",
+    "url": "https://nilesfilmmuseum.org/",
+    "sourceUrl": "https://nilesfilmmuseum.org/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.57705,
+    "lng": -121.98011
+  }
+]

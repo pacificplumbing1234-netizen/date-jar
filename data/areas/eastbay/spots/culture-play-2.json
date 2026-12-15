@@ -1,0 +1,1167 @@
+[
+  {
+    "id": "chabot-space-science-center-oakland",
+    "kinds": [
+      "tourists-at-home"
+    ],
+    "name": "Chabot Space and Science Center",
+    "city": "Oakland",
+    "neighborhood": "Oakland Hills",
+    "address": "10000 Skyline Blvd",
+    "geocodeQuery": "10000 Skyline Blvd, Oakland, California",
+    "costForTwo": [
+      48,
+      48
+    ],
+    "setting": "inside",
+    "vibes": [
+      "adventurous",
+      "chill"
+    ],
+    "minutes": 150,
+    "bestTime": null,
+    "closedDays": [
+      1,
+      2
+    ],
+    "bookingNeeded": false,
+    "tips": "Free telescope viewings Friday and Saturday, 7:30 to 10:30 pm. Parking is free.",
+    "url": "https://chabotspace.org/visit/plan-your-visit/",
+    "sourceUrl": "https://chabotspace.org/visit/plan-your-visit/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [],
+        [],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-24",
+          "to": "2026-12-25"
+        },
+        {
+          "from": "2027-01-01",
+          "to": "2027-01-01"
+        }
+      ],
+      "note": "Extra holiday opening Dec 16 to 23 and Dec 26 to 31; the site does not give those hours."
+    },
+    "lat": 37.81846,
+    "lng": -122.18069
+  },
+  {
+    "id": "oakland-zoo",
+    "kinds": [
+      "tourists-at-home"
+    ],
+    "name": "Oakland Zoo",
+    "city": "Oakland",
+    "neighborhood": "Oakland Hills",
+    "address": "9777 Golf Links Road",
+    "geocodeQuery": "9777 Golf Links Road, Oakland, California",
+    "costForTwo": null,
+    "setting": "outside",
+    "vibes": [
+      "active",
+      "chill"
+    ],
+    "minutes": 180,
+    "bestTime": "morning",
+    "bookingNeeded": true,
+    "tips": "The gondola ride is included with admission; advance tickets are required.",
+    "url": "https://www.oaklandzoo.org/hours-and-pricing/",
+    "sourceUrl": "https://www.oaklandzoo.org/hours-and-pricing/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "09:30",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "09:30",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "09:30",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "09:30",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "09:30",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "09:30",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "09:30",
+            "16:00"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-25",
+          "to": "2026-12-25"
+        }
+      ],
+      "note": "Last ticket sold 1:30pm. Dec 24: last entry 12:30pm, closes 2pm. Ticket prices vary by day; parking $15 ahead."
+    },
+    "lat": 37.75079,
+    "lng": -122.14515
+  },
+  {
+    "id": "oakland-aviation-museum",
+    "kinds": [
+      "tourists-at-home"
+    ],
+    "name": "Oakland Aviation Museum",
+    "city": "Oakland",
+    "neighborhood": "North Field, Oakland Airport",
+    "address": "8252 Earhart Rd",
+    "geocodeQuery": "8252 Earhart Road, Oakland, California",
+    "costForTwo": [
+      36,
+      36
+    ],
+    "setting": "either",
+    "vibes": [
+      "adventurous",
+      "chill"
+    ],
+    "minutes": 120,
+    "bestTime": null,
+    "closedDays": [
+      1,
+      2
+    ],
+    "bookingNeeded": false,
+    "tips": "Historic aircraft, military jets and a Short Solent Mk III flying boat.",
+    "url": "https://www.oaklandaviationmuseum.org/visit-us",
+    "sourceUrl": "https://www.oaklandaviationmuseum.org/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ],
+        [],
+        [],
+        [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.73128,
+    "lng": -122.21197
+  },
+  {
+    "id": "uss-potomac-oakland",
+    "kinds": [
+      "tourists-at-home"
+    ],
+    "name": "USS Potomac (FDR's Presidential Yacht)",
+    "city": "Oakland",
+    "neighborhood": "Jack London Square",
+    "address": "540 Water St",
+    "geocodeQuery": "540 Water Street, Oakland, California",
+    "costForTwo": [
+      40,
+      40
+    ],
+    "setting": "either",
+    "vibes": [
+      "chill",
+      "romantic"
+    ],
+    "minutes": 90,
+    "bestTime": null,
+    "noFixedHours": true,
+    "tips": "Docent-led dockside tours most Wednesdays and Sundays; check the calendar for dates.",
+    "url": "https://usspotomac.org/dockside-tours/",
+    "sourceUrl": "https://usspotomac.org/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.79534,
+    "lng": -122.2801
+  },
+  {
+    "id": "the-made-oakland",
+    "kinds": [
+      "bowling-arcade",
+      "tourists-at-home"
+    ],
+    "name": "The MADE (Museum of Art and Digital Entertainment)",
+    "city": "Oakland",
+    "neighborhood": "Old Oakland",
+    "address": "921 Washington Street",
+    "geocodeQuery": "921 Washington Street, Oakland, California",
+    "costForTwo": [
+      40,
+      40
+    ],
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 120,
+    "bestTime": "night",
+    "closedDays": [
+      1,
+      2
+    ],
+    "bookingNeeded": false,
+    "tips": "A playable video game museum; open until 9pm Friday and Saturday.",
+    "url": "https://themade.org/en/",
+    "sourceUrl": "https://sfstandard.com/2023/03/19/fly-spaceships-battle-aliens-and-drive-a-crazy-taxi-at-this-oakland-museum/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "19:00"
+          ]
+        ],
+        [],
+        [],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-24",
+          "to": "2026-12-25"
+        },
+        {
+          "from": "2026-12-31",
+          "to": "2027-01-01"
+        }
+      ]
+    },
+    "lat": 37.80198,
+    "lng": -122.27441
+  },
+  {
+    "id": "black-panther-party-museum-oakland",
+    "kinds": [
+      "tourists-at-home"
+    ],
+    "name": "Black Panther Party Museum",
+    "city": "Oakland",
+    "neighborhood": "Downtown",
+    "address": "1427 Broadway",
+    "geocodeQuery": "1427 Broadway, Oakland, California",
+    "costForTwo": "free",
+    "setting": "inside",
+    "vibes": [
+      "chill"
+    ],
+    "minutes": 60,
+    "bestTime": null,
+    "closedDays": [
+      0,
+      1,
+      2
+    ],
+    "bookingNeeded": false,
+    "tips": "Free to the community; a 60-minute guided museum experience can be booked.",
+    "url": "https://www.blackpantherpartymuseum.org/",
+    "sourceUrl": "https://www.visitoakland.com/things-to-do/100-things-to-do/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [],
+        [],
+        [],
+        [
+          [
+            "10:00",
+            "15:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "15:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "15:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "15:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.80515,
+    "lng": -122.27089
+  },
+  {
+    "id": "aamlo-oakland",
+    "kinds": [
+      "tourists-at-home"
+    ],
+    "name": "African American Museum and Library at Oakland (AAMLO)",
+    "city": "Oakland",
+    "neighborhood": "Downtown",
+    "address": "659 14th Street",
+    "geocodeQuery": "659 14th Street, Oakland, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "chill"
+    ],
+    "minutes": 60,
+    "bestTime": null,
+    "closedDays": [
+      0
+    ],
+    "bookingNeeded": false,
+    "tips": "Self-guided visits need no reservation.",
+    "url": "https://oaklandlibrary.org/aamlo/",
+    "sourceUrl": "https://www.visitoakland.com/things-to-do/100-things-to-do/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [],
+        [
+          [
+            "10:00",
+            "17:30"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:30"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:30"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:30"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "17:30"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:30"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-24",
+          "to": "2026-12-25"
+        },
+        {
+          "from": "2027-01-01",
+          "to": "2027-01-01"
+        },
+        {
+          "from": "2027-01-18",
+          "to": "2027-01-18"
+        }
+      ],
+      "note": "Library holiday closures, from oaklandlibrary.org/holiday-closures."
+    },
+    "lat": 37.80611,
+    "lng": -122.27645
+  },
+  {
+    "id": "preserved-oakland",
+    "kinds": [
+      "cooking-class"
+    ],
+    "name": "Preserved",
+    "city": "Oakland",
+    "neighborhood": "Rockridge",
+    "address": "5540 College Ave",
+    "geocodeQuery": "5540 College Avenue, Oakland, California",
+    "costForTwo": [
+      290,
+      290
+    ],
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "social"
+    ],
+    "minutes": 180,
+    "bestTime": null,
+    "noFixedHours": true,
+    "bookingNeeded": true,
+    "tips": "Hands-on workshops: dumplings, pasta, cheese, sourdough, kimchi. Popular ones sell out.",
+    "url": "https://preservedgoods.com/collections/events-classes",
+    "sourceUrl": "https://www.visitoakland.com/things-to-do/100-things-to-do/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.84279,
+    "lng": -122.25178
+  },
+  {
+    "id": "the-game-parlour-oakland",
+    "kinds": [
+      "game-cafe"
+    ],
+    "name": "The Game Parlour",
+    "city": "Oakland",
+    "neighborhood": "Uptown",
+    "address": "2300 Valdez St, Suite B",
+    "geocodeQuery": "2300 Valdez Street, Oakland, California",
+    "costForTwo": [
+      14,
+      14
+    ],
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "cozy"
+    ],
+    "minutes": 150,
+    "bestTime": "night",
+    "closedDays": [
+      1
+    ],
+    "bookingNeeded": false,
+    "tips": "A $7 gaming fee each lets you stay and play as long as you like.",
+    "url": "https://www.thegameparlour.com/",
+    "sourceUrl": "https://www.thegameparlour.com/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ],
+        [],
+        [
+          [
+            "16:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.81231,
+    "lng": -122.26358
+  },
+  {
+    "id": "escape-oakland",
+    "kinds": [
+      "game-cafe"
+    ],
+    "name": "Escape Oakland",
+    "city": "Oakland",
+    "neighborhood": "Old Oakland",
+    "address": "522 7th Street",
+    "geocodeQuery": "522 7th Street, Oakland, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "adventurous",
+      "social"
+    ],
+    "minutes": 75,
+    "bestTime": "night",
+    "noFixedHours": true,
+    "bookingNeeded": true,
+    "tips": "60-minute escape rooms booked online for 2 to 6; you are not paired with strangers.",
+    "url": "https://www.escapeoakland.com/",
+    "sourceUrl": "https://www.escapeoakland.com/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.8004,
+    "lng": -122.27582
+  },
+  {
+    "id": "the-magnes-collection-berkeley",
+    "kinds": [
+      "tourists-at-home"
+    ],
+    "name": "The Magnes Collection of Jewish Art and Life",
+    "city": "Berkeley",
+    "neighborhood": "Downtown",
+    "address": "2121 Allston Way",
+    "geocodeQuery": "2121 Allston Way, Berkeley, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "chill"
+    ],
+    "minutes": 60,
+    "bestTime": null,
+    "closedDays": [
+      1,
+      5,
+      6
+    ],
+    "bookingNeeded": false,
+    "tips": "Open late, until 7pm, on Thursdays during the semester.",
+    "url": "https://magnes.berkeley.edu/visit/",
+    "sourceUrl": "https://magnes.berkeley.edu/visit/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "16:00"
+          ]
+        ],
+        [],
+        [
+          [
+            "11:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "19:00"
+          ]
+        ],
+        [],
+        []
+      ],
+      "closed": [
+        {
+          "from": "2026-12-18",
+          "to": "2027-01-18"
+        }
+      ],
+      "note": "Open during UC Berkeley semesters only. The page lists both a suggested $10 donation and free admission."
+    },
+    "lat": 37.86976,
+    "lng": -122.26689
+  },
+  {
+    "id": "mills-college-art-museum-oakland",
+    "kinds": [
+      "tourists-at-home"
+    ],
+    "name": "Mills College Art Museum",
+    "city": "Oakland",
+    "neighborhood": "Mills College at Northeastern",
+    "address": "5000 MacArthur Blvd",
+    "geocodeQuery": "5000 MacArthur Boulevard, Oakland, California",
+    "costForTwo": "free",
+    "setting": "inside",
+    "vibes": [
+      "chill"
+    ],
+    "minutes": 60,
+    "bestTime": null,
+    "closedDays": [
+      1,
+      2
+    ],
+    "bookingNeeded": false,
+    "tips": "Free; open until 7:30pm Wednesdays. Bring a government ID for the campus gate.",
+    "url": "https://mcam.oakland.northeastern.edu/visit/",
+    "sourceUrl": "https://mcam.oakland.northeastern.edu/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "16:00"
+          ]
+        ],
+        [],
+        [],
+        [
+          [
+            "11:00",
+            "19:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "16:00"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-07",
+          "to": "2027-01-18"
+        }
+      ],
+      "note": "Closed for installation until it reopens January 19. Closed on university holidays and in summer."
+    },
+    "lat": 37.77991,
+    "lng": -122.18347
+  },
+  {
+    "id": "mission-san-jose-fremont",
+    "kinds": [
+      "tourists-at-home"
+    ],
+    "name": "Mission San Jose",
+    "city": "Fremont",
+    "neighborhood": "Mission San Jose",
+    "address": "43148 Mission Boulevard",
+    "geocodeQuery": "43148 Mission Boulevard, Fremont, California",
+    "costForTwo": [
+      30,
+      30
+    ],
+    "setting": "either",
+    "vibes": [
+      "chill",
+      "romantic"
+    ],
+    "minutes": 90,
+    "bestTime": null,
+    "closedDays": [
+      1,
+      2
+    ],
+    "bookingNeeded": false,
+    "tips": "Self-guided visit takes in the museum, mission church, old cemetery and patio garden.",
+    "url": "https://www.saintjosephmsj.org/mission-visit/",
+    "sourceUrl": "https://www.saintjosephmsj.org/mission/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "10:00",
+            "16:30"
+          ]
+        ],
+        [],
+        [],
+        [
+          [
+            "10:00",
+            "15:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "15:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "15:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "16:30"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-24",
+          "to": "2026-12-25"
+        },
+        {
+          "from": "2027-01-01",
+          "to": "2027-01-01"
+        }
+      ],
+      "note": "Visitors sit quietly at the back during services. Self-guided tour $15 per adult.",
+      "source": "https://www.saintjosephmsj.org/mission-self-guided-tour/"
+    },
+    "lat": 37.53477,
+    "lng": -121.92028
+  },
+  {
+    "id": "the-local-butcher-shop-berkeley",
+    "kinds": [
+      "cooking-class"
+    ],
+    "name": "The Local Butcher Shop (in-shop classes)",
+    "city": "Berkeley",
+    "neighborhood": "North Shattuck",
+    "address": "1600 Shattuck Ave, Suite 120",
+    "geocodeQuery": "1600 Shattuck Avenue, Berkeley, California",
+    "costForTwo": [
+      180,
+      300
+    ],
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "cozy"
+    ],
+    "minutes": 150,
+    "bestTime": null,
+    "noFixedHours": true,
+    "bookingNeeded": true,
+    "tips": "In-shop sausage making and poultry butchery classes; some sell out.",
+    "url": "https://thelocalbutchershop.com/collections/classes",
+    "sourceUrl": "https://thelocalbutchershop.com/collections/classes",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.87811,
+    "lng": -122.26939
+  },
+  {
+    "id": "dolce-vita-gondola-oakland",
+    "kinds": [
+      "tourists-at-home"
+    ],
+    "name": "Dolce Vita Gondola (Lake Merritt)",
+    "city": "Oakland",
+    "neighborhood": "Lake Merritt",
+    "address": "1520 Lakeside Drive",
+    "geocodeQuery": "1520 Lakeside Drive, Oakland, California",
+    "costForTwo": [
+      175,
+      175
+    ],
+    "setting": "outside",
+    "vibes": [
+      "romantic"
+    ],
+    "minutes": 60,
+    "bestTime": "sunset",
+    "noFixedHours": true,
+    "bookingNeeded": true,
+    "tips": "A Venetian gondola cruise for two on Lake Merritt; cruises return for Valentine's Day.",
+    "url": "https://www.dolcevitagondola.com/",
+    "sourceUrl": "https://www.visitoakland.com/blog/post/romantic-date-ideas-in-oakland-ca/",
+    "lastVerified": "2026-12-14",
+    "status": "seasonal-closed",
+    "lat": 37.80222,
+    "lng": -122.26158
+  },
+  {
+    "id": "tabletop-library-berkeley",
+    "kinds": [
+      "game-cafe"
+    ],
+    "name": "Tabletop Library",
+    "city": "Berkeley",
+    "neighborhood": "South Berkeley (Claremont Ave)",
+    "address": "3048 Claremont Ave",
+    "geocodeQuery": "3048 Claremont Avenue, Berkeley, California",
+    "costForTwo": "free",
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "cozy"
+    ],
+    "minutes": 150,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Your first visit is free; after that it is members only. Open until 11pm.",
+    "url": "https://www.tabletoplibrary.com/visit",
+    "sourceUrl": "https://www.tabletoplibrary.com/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "10:00",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "15:00",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "23:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.85481,
+    "lng": -122.24815
+  },
+  {
+    "id": "mosaic-boulders-berkeley",
+    "kinds": [
+      "climbing-gym"
+    ],
+    "name": "Mosaic Boulders",
+    "city": "Berkeley",
+    "neighborhood": "Telegraph Avenue",
+    "address": "2369 Telegraph Ave",
+    "geocodeQuery": "2369 Telegraph Avenue, Berkeley, California",
+    "costForTwo": [
+      34,
+      34
+    ],
+    "setting": "inside",
+    "vibes": [
+      "active",
+      "social"
+    ],
+    "minutes": 120,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "First visit $17 each with rentals; sign the waiver online before you arrive.",
+    "url": "https://www.mosaicboulders.com/visit.html",
+    "sourceUrl": "https://www.mosaicboulders.com/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "13:00",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "13:00",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "13:00",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "13:00",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "13:00",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "23:00"
+          ]
+        ]
+      ],
+      "note": "Weekday mornings 9am to 1pm are for members only."
+    },
+    "lat": 37.86744,
+    "lng": -122.25864
+  },
+  {
+    "id": "game-on-berkeley",
+    "kinds": [
+      "game-cafe"
+    ],
+    "name": "Game On",
+    "city": "Berkeley",
+    "neighborhood": "West Berkeley",
+    "address": "1235 Tenth Street",
+    "geocodeQuery": "1235 Tenth Street, Berkeley, California",
+    "costForTwo": [
+      90,
+      90
+    ],
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "adventurous"
+    ],
+    "minutes": 105,
+    "bestTime": "night",
+    "noFixedHours": true,
+    "bookingNeeded": false,
+    "tips": "Seven original hands-on game rooms for teams of 2 to 6, with craft beer.",
+    "url": "https://www.gameonberkeley.com/",
+    "sourceUrl": "https://www.visitberkeley.com/things-to-do/family-fun/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.88118,
+    "lng": -122.29692
+  },
+  {
+    "id": "the-breakroom-berkeley",
+    "kinds": [
+      "bowling-arcade"
+    ],
+    "name": "The BreakRoom",
+    "city": "Berkeley",
+    "neighborhood": "Downtown",
+    "address": "2021 Shattuck Ave, Suite C",
+    "geocodeQuery": "2021 Shattuck Avenue, Berkeley, California",
+    "costForTwo": [
+      15,
+      20
+    ],
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Twelve pool tables at $15 an hour, $20 after 8pm Friday and Saturday.",
+    "url": "https://www.breakroomberkeley.com/",
+    "sourceUrl": "https://www.visitberkeley.com/things-to-do/family-fun/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "14:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "02:00"
+          ]
+        ],
+        [
+          [
+            "14:00",
+            "02:00"
+          ]
+        ]
+      ],
+      "note": "Open to all ages before 6pm daily. Bar and pool hall; one block from Downtown Berkeley BART."
+    },
+    "lat": 37.87176,
+    "lng": -122.26816
+  }
+]

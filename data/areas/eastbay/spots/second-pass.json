@@ -74,34 +74,6 @@
     }
   },
   {
-    "id": "pegasus-books-downtown-berkeley",
-    "kinds": [
-      "bookstore-cafe"
-    ],
-    "name": "Pegasus Books Downtown",
-    "city": "Berkeley",
-    "neighborhood": "Downtown",
-    "address": "2349 Shattuck Ave",
-    "geocodeQuery": "2349 Shattuck Avenue, Berkeley, California",
-    "costForTwo": null,
-    "setting": "inside",
-    "vibes": [
-      "cozy",
-      "chill"
-    ],
-    "minutes": 60,
-    "bestTime": null,
-    "bookingNeeded": false,
-    "bartFriendly": true,
-    "tips": "New, used and sale books plus LPs and DVDs, a short walk from BART.",
-    "url": "https://pegasusbooks.com/",
-    "sourceUrl": "http://www.visitberkeley.com/directory/pegasus-books-downtown",
-    "lastVerified": "2026-12-10",
-    "status": "active",
-    "lat": 37.86654,
-    "lng": -122.2672
-  },
-  {
     "id": "bookmark-bookstore-oakland",
     "kinds": [
       "bookstore-cafe"
@@ -685,34 +657,6 @@
     "status": "active",
     "lat": 37.86925,
     "lng": -122.26717
-  },
-  {
-    "id": "berkeley-rep-berkeley",
-    "kinds": [
-      "theater"
-    ],
-    "name": "Berkeley Repertory Theatre",
-    "city": "Berkeley",
-    "neighborhood": "Downtown",
-    "address": "2025 Addison Street",
-    "geocodeQuery": "2025 Addison Street, Berkeley, California",
-    "costForTwo": null,
-    "setting": "inside",
-    "vibes": [
-      "romantic",
-      "cozy"
-    ],
-    "minutes": 150,
-    "bestTime": "night",
-    "bookingNeeded": true,
-    "bartFriendly": true,
-    "tips": "Check the calendar before you go, there can be weeks between shows.",
-    "url": "https://www.berkeleyrep.org/",
-    "sourceUrl": "https://www.broadwayworld.com/san-francisco/article/LIBERATION-LEOPOLDSTADT-and-More-Set-for-Berkeley-Repertory-Theatre-2627-Season-20260415",
-    "lastVerified": "2026-12-10",
-    "status": "active",
-    "lat": 37.87128,
-    "lng": -122.26971
   },
   {
     "id": "new-parkway-theater-oakland",

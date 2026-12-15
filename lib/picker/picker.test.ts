@@ -122,7 +122,7 @@ test("regions and bridge crossings", () => {
 });
 
 test("recurring and annual rules land on the right days", () => {
-  const firstSunday = catalog.recurring.find((r) => r.id === "omca-free-first-sundays");
+  const firstSunday = catalog.recurring.find((r) => r.id === "alameda-point-antiques-faire");
   assert.ok(firstSunday);
   assert.equal(recurringOccursOn(firstSunday, "2027-01-03"), true);
   assert.equal(recurringOccursOn(firstSunday, "2027-01-10"), false);
@@ -584,11 +584,13 @@ test("food and time preferences shape what is offered", () => {
   assert.ok(mornings.candidates.length > 10);
   assert.ok(mornings.candidates.every((c) => c.date >= "2026-12-12" && c.suggestedStart < 13 * 60), "weekend mornings only");
 
-  // Every East Bay food place with a cuisine has a family, so the preference can reach it. (A
-  // neighbor's places are its own area's business: Mexican, Burmese and others have no family yet.)
+  // Every East Bay food place whose cuisine names a cooking tradition has a family, so the preference
+  // can reach it. One described only by its style (vegan, seasonal, a tasting menu) has none to have.
+  // (A neighbor's places are their own area's business.)
   const foodKinds = new Set(catalog.kinds.filter((k) => k.group === "food" && k.id !== "cooking-class").map((k) => k.id));
   const away = new Set(catalog.away);
-  for (const s of catalog.spots.filter((x) => x.status === "active" && !away.has(x.id) && x.cuisine && x.kinds.some((k) => foodKinds.has(k)))) {
+  const styleOnly = /^(innovative |seasonal |plant-based |modern )*(vegan|vegetarian|seasonal|tasting menu|plant-based)\b/i;
+  for (const s of catalog.spots.filter((x) => x.status === "active" && !away.has(x.id) && x.cuisine && !styleOnly.test(x.cuisine) && x.kinds.some((k) => foodKinds.has(k)))) {
     assert.ok(s.cuisineFamily, `${s.id} has a cuisine but no family`);
     assert.ok(CUISINE_LABEL[s.cuisineFamily], `${s.cuisineFamily} has no label`);
   }

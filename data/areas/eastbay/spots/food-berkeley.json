@@ -1,0 +1,3411 @@
+[
+  {
+    "id": "chez-panisse-cafe-berkeley",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Chez Panisse Café",
+    "city": "Berkeley",
+    "neighborhood": "Gourmet Ghetto",
+    "address": "1517 Shattuck Avenue",
+    "geocodeQuery": "1517 Shattuck Avenue, Berkeley, California",
+    "cuisine": "Seasonal à la carte, farm-to-table",
+    "cuisineFamily": "american",
+    "costForTwo": [
+      58,
+      98
+    ],
+    "setting": "inside",
+    "vibes": [
+      "romantic",
+      "cozy"
+    ],
+    "minutes": 105,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Downstairs is the prix fixe restaurant; walk-in Bar Panisse opens nightly at 4.",
+    "url": "https://www.chezpanisse.com/information/",
+    "sourceUrl": "https://www.theinfatuation.com/san-francisco/guides/berkeley-restaurants",
+    "closedDays": [
+      0
+    ],
+    "hours": {
+      "week": [
+        [],
+        [
+          [
+            "17:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "15:00"
+          ],
+          [
+            "17:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "15:00"
+          ],
+          [
+            "17:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "15:00"
+          ],
+          [
+            "17:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "15:00"
+          ],
+          [
+            "17:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "15:00"
+          ],
+          [
+            "17:00",
+            "22:00"
+          ]
+        ]
+      ],
+      "note": "Open on New Year's Eve with a festive à la carte menu and live music.",
+      "closed": [
+        {
+          "from": "2026-12-24",
+          "to": "2026-12-25"
+        },
+        {
+          "from": "2027-01-01",
+          "to": "2027-01-01"
+        }
+      ]
+    },
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.8796,
+    "lng": -122.26897
+  },
+  {
+    "id": "comal-berkeley",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Comal",
+    "city": "Berkeley",
+    "neighborhood": "Downtown",
+    "address": "2020 Shattuck Ave",
+    "geocodeQuery": "2020 Shattuck Ave, Berkeley, California",
+    "cuisine": "Mexican",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "social",
+      "romantic"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Ask for the secluded rear patio with its fire pit.",
+    "url": "https://www.comalberkeley.com/location/comal/",
+    "sourceUrl": "https://guide.michelin.com/us/en/california/berkeley/restaurants",
+    "hours": {
+      "week": [
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "22:00"
+          ]
+        ]
+      ]
+    },
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.87156,
+    "lng": -122.26852,
+    "cuisineFamily": "mexican-latin"
+  },
+  {
+    "id": "great-china-berkeley",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Great China",
+    "city": "Berkeley",
+    "neighborhood": "Downtown",
+    "address": "2190 Bancroft Way",
+    "geocodeQuery": "2190 Bancroft Way, Berkeley, California",
+    "cuisine": "Northern Chinese, served family-style",
+    "cuisineFamily": "chinese",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "adventurous"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Reservations are only for parties of six or more, so a couple walks in.",
+    "url": "https://greatchinaberkeley.squarespace.com/",
+    "sourceUrl": "https://guide.michelin.com/us/en/california/berkeley/restaurants",
+    "closedDays": [
+      2
+    ],
+    "hours": {
+      "week": [
+        [
+          [
+            "11:30",
+            "14:30"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "20:30"
+          ]
+        ],
+        [],
+        [
+          [
+            "17:00",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "14:30"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ]
+      ]
+    },
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.86764,
+    "lng": -122.26619
+  },
+  {
+    "id": "ippuku-berkeley",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Ippuku",
+    "city": "Berkeley",
+    "neighborhood": "Downtown",
+    "address": "2130 Center Street",
+    "geocodeQuery": "2130 Center Street, Berkeley, California",
+    "cuisine": "Yakitori, soba and shochu, izakaya style",
+    "cuisineFamily": "japanese",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "romantic",
+      "adventurous"
+    ],
+    "minutes": 105,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Across from Downtown Berkeley BART; last call is about half an hour before close.",
+    "url": "https://ippukuberkeley.com/",
+    "sourceUrl": "https://guide.michelin.com/us/en/california/berkeley/restaurants",
+    "hours": {
+      "week": [
+        [
+          [
+            "17:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "23:00"
+          ]
+        ]
+      ]
+    },
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.87015,
+    "lng": -122.26705
+  },
+  {
+    "id": "la-marcha-berkeley",
+    "kinds": [
+      "dinner-out",
+      "brunch"
+    ],
+    "name": "La Marcha",
+    "city": "Berkeley",
+    "neighborhood": "San Pablo Avenue",
+    "address": "2026 San Pablo Ave",
+    "geocodeQuery": "2026 San Pablo Ave, Berkeley, California",
+    "cuisine": "Spanish tapas and paella",
+    "cuisineFamily": "mediterranean",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "romantic"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Paella is made for sharing; late-night happy hour runs Friday and Saturday 10 to midnight.",
+    "url": "https://www.lamarchaberkeley.com/",
+    "sourceUrl": "https://guide.michelin.com/us/en/california/berkeley/restaurants",
+    "hours": {
+      "week": [
+        [
+          [
+            "10:00",
+            "15:00"
+          ],
+          [
+            "16:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "15:00"
+          ],
+          [
+            "16:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "15:00"
+          ],
+          [
+            "16:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "15:00"
+          ],
+          [
+            "16:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "15:00"
+          ],
+          [
+            "16:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "15:00"
+          ],
+          [
+            "16:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "15:00"
+          ],
+          [
+            "16:00",
+            "24:00"
+          ]
+        ]
+      ]
+    },
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.8686,
+    "lng": -122.29236
+  },
+  {
+    "id": "tacubaya-berkeley",
+    "kinds": [
+      "cheap-eats-crawl",
+      "brunch"
+    ],
+    "name": "Tacubaya",
+    "city": "Berkeley",
+    "neighborhood": "Fourth Street",
+    "address": "1782 Fourth St.",
+    "geocodeQuery": "1782 4th Street, Berkeley, California",
+    "cuisine": "Taqueria",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "chill",
+      "social"
+    ],
+    "minutes": 60,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Order at the counter; brunch is served every day until early afternoon.",
+    "url": "https://www.tacubaya.net/",
+    "sourceUrl": "https://guide.michelin.com/us/en/california/berkeley/restaurants",
+    "hours": {
+      "week": [
+        [
+          [
+            "10:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "21:00"
+          ]
+        ]
+      ],
+      "note": "Christmas Eve and New Year's Eve 11 a.m. to 4 p.m.",
+      "closed": [
+        {
+          "from": "2026-12-25",
+          "to": "2026-12-25"
+        },
+        {
+          "from": "2027-01-01",
+          "to": "2027-01-01"
+        }
+      ],
+      "source": "https://www.tacubaya.net/contact"
+    },
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.87032,
+    "lng": -122.30127,
+    "cuisineFamily": "mexican-latin"
+  },
+  {
+    "id": "viks-chaat-berkeley",
+    "kinds": [
+      "cheap-eats-crawl"
+    ],
+    "name": "Viks Chaat",
+    "city": "Berkeley",
+    "neighborhood": "West Berkeley",
+    "address": "2390 4th St.",
+    "geocodeQuery": "2390 4th Street, Berkeley, California",
+    "cuisine": "Regional Indian chaat",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 60,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Order at the counter; each dish is made as it is ordered.",
+    "url": "https://vikschaat.com/",
+    "sourceUrl": "https://guide.michelin.com/us/en/california/berkeley/restaurants",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "19:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "19:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "19:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "19:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "19:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "19:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "19:30"
+          ]
+        ]
+      ],
+      "note": "Christmas Eve and New Year's Eve 11 a.m. to 6 p.m.",
+      "closed": [
+        {
+          "from": "2026-12-25",
+          "to": "2026-12-25"
+        }
+      ]
+    },
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.86135,
+    "lng": -122.29857,
+    "cuisineFamily": "indian"
+  },
+  {
+    "id": "rose-pizzeria-berkeley",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Rose Pizzeria",
+    "city": "Berkeley",
+    "neighborhood": "Downtown",
+    "address": "1960 University Ave",
+    "geocodeQuery": "1960 University Ave, Berkeley, California",
+    "cuisine": "Pizza and natural wine",
+    "cuisineFamily": "pizza-italian",
+    "costForTwo": [
+      40,
+      52
+    ],
+    "setting": "either",
+    "vibes": [
+      "romantic",
+      "cozy",
+      "chill"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Ask for the rose garden patio out back, wrapped to stay cozy on cool nights.",
+    "url": "https://www.rosepizzeria.com/location-berkeley",
+    "sourceUrl": "https://www.theinfatuation.com/san-francisco/guides/berkeley-restaurants",
+    "closedDays": [
+      1,
+      2
+    ],
+    "hours": {
+      "week": [
+        [
+          [
+            "12:00",
+            "21:00"
+          ]
+        ],
+        [],
+        [],
+        [
+          [
+            "12:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "21:00"
+          ]
+        ]
+      ]
+    },
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.87154,
+    "lng": -122.27144
+  },
+  {
+    "id": "lucias-berkeley",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Lucia's",
+    "city": "Berkeley",
+    "neighborhood": "Downtown",
+    "address": "2016 Shattuck Avenue",
+    "geocodeQuery": "2016 Shattuck Avenue, Berkeley, California",
+    "cuisine": "Italian, Neapolitan pizza",
+    "cuisineFamily": "pizza-italian",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "social"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": null,
+    "url": "https://www.luciasberkeley.com/hours",
+    "sourceUrl": "https://www.timeout.com/berkeley/restaurants/best-restaurants-in-berkeley",
+    "closedDays": [
+      1
+    ],
+    "hours": {
+      "week": [
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:45"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:45"
+          ]
+        ]
+      ]
+    },
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.87164,
+    "lng": -122.26871
+  },
+  {
+    "id": "pizzeria-da-laura-berkeley",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Pizzeria da Laura",
+    "city": "Berkeley",
+    "neighborhood": "Downtown",
+    "address": "2049 Shattuck Avenue",
+    "geocodeQuery": "2049 Shattuck Avenue, Berkeley, California",
+    "cuisine": "New York style and Sicilian style pizza",
+    "cuisineFamily": "pizza-italian",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 75,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Chef Laura Meyer is a three-time world pizza champion; tables can be booked online.",
+    "url": "https://www.pizzeriadalaura.com/",
+    "sourceUrl": "https://www.theinfatuation.com/san-francisco/guides/berkeley-restaurants",
+    "closedDays": [
+      1,
+      2
+    ],
+    "hours": {
+      "week": [
+        [
+          [
+            "11:30",
+            "20:30"
+          ]
+        ],
+        [],
+        [],
+        [
+          [
+            "11:30",
+            "14:30"
+          ],
+          [
+            "16:30",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "14:30"
+          ],
+          [
+            "16:30",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "14:30"
+          ],
+          [
+            "16:30",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "22:00"
+          ]
+        ]
+      ]
+    },
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.87244,
+    "lng": -122.26822
+  },
+  {
+    "id": "angelines-louisiana-kitchen-berkeley",
+    "kinds": [
+      "dinner-out",
+      "brunch"
+    ],
+    "name": "Angeline's Louisiana Kitchen",
+    "city": "Berkeley",
+    "neighborhood": "Downtown",
+    "address": "2261 Shattuck Ave",
+    "geocodeQuery": "2261 Shattuck Ave, Berkeley, California",
+    "cuisine": "Louisiana classics from the Big Easy",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "cozy"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": null,
+    "url": "https://angelineskitchen.com/index.html",
+    "sourceUrl": "https://www.timeout.com/berkeley/restaurants/best-restaurants-in-berkeley",
+    "closedDays": [
+      1
+    ],
+    "hours": {
+      "week": [
+        [
+          [
+            "10:00",
+            "21:00"
+          ]
+        ],
+        [],
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "21:00"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-24",
+          "to": "2026-12-25"
+        },
+        {
+          "from": "2027-01-01",
+          "to": "2027-01-01"
+        }
+      ]
+    },
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.86824,
+    "lng": -122.26754,
+    "cuisineFamily": "american"
+  },
+  {
+    "id": "funky-elephant-berkeley",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Funky Elephant",
+    "city": "Berkeley",
+    "neighborhood": "West Berkeley",
+    "address": "1313 Ninth Street, Suite 120",
+    "geocodeQuery": "1313 9th Street, Berkeley, California",
+    "cuisine": "Thai",
+    "cuisineFamily": "lao-thai",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "adventurous",
+      "social"
+    ],
+    "minutes": 75,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Dinner ends at 8:30 every night, so go early.",
+    "url": "https://www.funkyelephantthai.com/",
+    "sourceUrl": "https://www.theinfatuation.com/san-francisco/guides/berkeley-restaurants",
+    "closedDays": [
+      1
+    ],
+    "hours": {
+      "week": [
+        [
+          [
+            "12:00",
+            "15:00"
+          ],
+          [
+            "17:00",
+            "20:30"
+          ]
+        ],
+        [],
+        [
+          [
+            "11:30",
+            "14:30"
+          ],
+          [
+            "17:00",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "14:30"
+          ],
+          [
+            "17:00",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "14:30"
+          ],
+          [
+            "17:00",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "14:30"
+          ],
+          [
+            "17:00",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "15:00"
+          ],
+          [
+            "17:00",
+            "20:30"
+          ]
+        ]
+      ]
+    },
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.87963,
+    "lng": -122.29771
+  },
+  {
+    "id": "state-flour-pizza-berkeley",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "State Flour Pizza Company",
+    "city": "Berkeley",
+    "neighborhood": "Elmwood",
+    "address": "2985 College Avenue",
+    "geocodeQuery": "2985 College Avenue, Berkeley, California",
+    "cuisine": "Pizza",
+    "cuisineFamily": "pizza-italian",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "chill",
+      "cozy"
+    ],
+    "minutes": 60,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "A small restaurant: slices from noon to 3, dinner from 5.",
+    "url": "https://stateflourpizza.com/",
+    "sourceUrl": "https://www.theinfatuation.com/san-francisco/guides/berkeley-restaurants",
+    "closedDays": [
+      0
+    ],
+    "hours": {
+      "week": [
+        [],
+        [
+          [
+            "12:00",
+            "15:00"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "15:00"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "15:00"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "15:00"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "15:00"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "15:00"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ]
+      ]
+    },
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.85642,
+    "lng": -122.25279
+  },
+  {
+    "id": "donato-and-co-berkeley",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Donato & Co.",
+    "city": "Berkeley",
+    "neighborhood": "Elmwood",
+    "address": "2635 Ashby Avenue",
+    "geocodeQuery": "2635 Ashby Avenue, Berkeley, California",
+    "cuisine": "Contemporary Italian",
+    "cuisineFamily": "pizza-italian",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "romantic",
+      "cozy"
+    ],
+    "minutes": 105,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Special Christmas Eve and New Year's Eve dinners; reservations recommended.",
+    "url": "https://www.donatoandco.com/",
+    "sourceUrl": "https://www.timeout.com/berkeley/restaurants/best-restaurants-in-berkeley",
+    "closedDays": [
+      1
+    ],
+    "hours": {
+      "week": [
+        [
+          [
+            "12:00",
+            "14:30"
+          ],
+          [
+            "17:00",
+            "20:30"
+          ]
+        ],
+        [],
+        [
+          [
+            "12:00",
+            "14:30"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "14:30"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "14:30"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "14:30"
+          ],
+          [
+            "17:00",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "14:30"
+          ],
+          [
+            "17:00",
+            "21:30"
+          ]
+        ]
+      ],
+      "note": "The site shows two schedules; the other starts dinner at 4:30 p.m."
+    },
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.85722,
+    "lng": -122.25366
+  },
+  {
+    "id": "lemat-berkeley",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Lemat Ethiopian Restaurant & Café",
+    "city": "Berkeley",
+    "neighborhood": "South Berkeley",
+    "address": "3212 Adeline Street",
+    "geocodeQuery": "3212 Adeline Street, Berkeley, California",
+    "cuisine": "Ethiopian, with 100% teff injera",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "adventurous"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Vegetarian, vegan and meat dishes; the injera is 100% teff.",
+    "url": "https://www.lemateats.com/reservations/",
+    "sourceUrl": "https://www.theinfatuation.com/san-francisco/guides/berkeley-restaurants",
+    "closedDays": [
+      0
+    ],
+    "hours": {
+      "week": [
+        [],
+        [
+          [
+            "17:00",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:30"
+          ]
+        ]
+      ]
+    },
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.85029,
+    "lng": -122.27132,
+    "cuisineFamily": "african"
+  },
+  {
+    "id": "korean-superette-berkeley",
+    "kinds": [
+      "dinner-out",
+      "cheap-eats-crawl"
+    ],
+    "name": "Korean Superette",
+    "city": "Berkeley",
+    "neighborhood": "Solano Avenue",
+    "address": "1539 Solano Avenue",
+    "geocodeQuery": "1539 Solano Avenue, Berkeley, California",
+    "cuisine": "Korean warm bowls and cold noodles, with a market",
+    "cuisineFamily": "korean",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "chill",
+      "social"
+    ],
+    "minutes": 60,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Open every night; browse the market shelves after dinner.",
+    "url": "https://korean-superette.com/",
+    "sourceUrl": "https://www.theinfatuation.com/san-francisco/guides/berkeley-restaurants",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ]
+      ]
+    },
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.89118,
+    "lng": -122.28631
+  },
+  {
+    "id": "juanita-and-maude-albany",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Juanita & Maude",
+    "city": "Albany",
+    "neighborhood": "San Pablo Avenue",
+    "address": "825 San Pablo Ave",
+    "geocodeQuery": "825 San Pablo Ave, Albany, California",
+    "cuisine": "Seasonal dinner menu, from cassoulet to chili relleno",
+    "costForTwo": [
+      72,
+      110
+    ],
+    "setting": "inside",
+    "vibes": [
+      "romantic",
+      "cozy"
+    ],
+    "minutes": 105,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Book by phone before opening time; dinner only, Tuesday to Saturday.",
+    "url": "https://www.juanitaandmaude.com/",
+    "sourceUrl": "https://eastbayexpress.com/best-of-restaurants-2026/",
+    "closedDays": [
+      0,
+      1
+    ],
+    "hours": {
+      "week": [
+        [],
+        [],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ]
+      ]
+    },
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.89099,
+    "lng": -122.29889,
+    "cuisineFamily": "american"
+  },
+  {
+    "id": "zaytoon-albany",
+    "kinds": [
+      "dinner-out",
+      "brunch"
+    ],
+    "name": "Zaytoon",
+    "city": "Albany",
+    "neighborhood": "Solano Avenue",
+    "address": "1133 Solano Avenue",
+    "geocodeQuery": "1133 Solano Avenue, Albany, California",
+    "cuisine": "Mediterranean restaurant and bar",
+    "cuisineFamily": "mediterranean",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "romantic"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Reservations highly recommended for dinner; happy hour runs 3 to 6.",
+    "url": "https://zaytoon510.com",
+    "sourceUrl": "https://www.theinfatuation.com/san-francisco/guides/best-restaurants-albany",
+    "closedDays": [
+      1
+    ],
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [],
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:30"
+          ]
+        ]
+      ],
+      "note": "A holiday menu runs December 20 to 22, 24, 27 to 29 and 31; two of those days are Mondays."
+    },
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.89054,
+    "lng": -122.29783
+  },
+  {
+    "id": "yonsei-handrolls-albany",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Yonsei Handrolls",
+    "city": "Albany",
+    "neighborhood": "San Pablo Avenue",
+    "address": "905 San Pablo Ave.",
+    "geocodeQuery": "905 San Pablo Ave, Albany, California",
+    "cuisine": "Handrolls",
+    "cuisineFamily": "japanese",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 75,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Reservations recommended, walk-ins welcome; open for dinner every night.",
+    "url": "https://www.yonseihandrolls.com/albany",
+    "sourceUrl": "https://www.theinfatuation.com/san-francisco/guides/best-restaurants-albany",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:30",
+            "15:00"
+          ],
+          [
+            "17:00",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "15:00"
+          ],
+          [
+            "17:00",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "15:00"
+          ],
+          [
+            "17:00",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "15:00"
+          ],
+          [
+            "17:00",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "15:00"
+          ],
+          [
+            "17:00",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "15:00"
+          ],
+          [
+            "17:00",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "15:00"
+          ],
+          [
+            "17:00",
+            "21:30"
+          ]
+        ]
+      ],
+      "note": "Christmas Eve dinner is a $90 per person seven-course prix fixe; the bar takes walk-ins.",
+      "closed": [
+        {
+          "from": "2027-01-01",
+          "to": "2027-01-01"
+        }
+      ],
+      "source": "https://www.yonseihandrolls.com/holidays"
+    },
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.88997,
+    "lng": -122.29873
+  },
+  {
+    "id": "cafe-raj-albany",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Café Raj",
+    "city": "Albany",
+    "neighborhood": "Solano Avenue",
+    "address": "1158 Solano Ave",
+    "geocodeQuery": "1158 Solano Ave, Albany, California",
+    "cuisine": "Curries, spiced to order, with basmati rice or naan",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "minutes": 75,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Open until 11 every night; on Sunday it opens at 4.",
+    "url": "https://caferajonline.com",
+    "sourceUrl": "https://www.theinfatuation.com/san-francisco/guides/best-restaurants-albany",
+    "hours": {
+      "week": [
+        [
+          [
+            "16:00",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "23:00"
+          ]
+        ]
+      ]
+    },
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.89024,
+    "lng": -122.29691,
+    "cuisineFamily": "indian"
+  },
+  {
+    "id": "kims-cafe-albany",
+    "kinds": [
+      "cheap-eats-crawl"
+    ],
+    "name": "Kim's Cafe & Sandwiches",
+    "city": "Albany",
+    "neighborhood": "Solano Avenue",
+    "address": "1309 Solano Ave",
+    "geocodeQuery": "1309 Solano Ave, Albany, California",
+    "cuisine": "Vietnamese banh mi and cafe dishes",
+    "cuisineFamily": "vietnamese",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "chill"
+    ],
+    "minutes": 45,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "tips": "Daytime only; closes at 6:30, 5:30 on Sunday.",
+    "url": "https://kimscafevietnamese.com/",
+    "sourceUrl": "https://eastbayexpress.com/best-of-restaurants-2026/",
+    "closedDays": [
+      1
+    ],
+    "hours": {
+      "week": [
+        [
+          [
+            "10:00",
+            "17:30"
+          ]
+        ],
+        [],
+        [
+          [
+            "10:30",
+            "18:30"
+          ]
+        ],
+        [
+          [
+            "10:30",
+            "18:30"
+          ]
+        ],
+        [
+          [
+            "10:30",
+            "18:30"
+          ]
+        ],
+        [
+          [
+            "10:30",
+            "18:30"
+          ]
+        ],
+        [
+          [
+            "10:30",
+            "18:30"
+          ]
+        ]
+      ]
+    },
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.89086,
+    "lng": -122.29232
+  },
+  {
+    "id": "picnic-albany",
+    "kinds": [
+      "cheap-eats-crawl"
+    ],
+    "name": "Picnic",
+    "city": "Albany",
+    "neighborhood": "San Pablo Avenue",
+    "address": "862 San Pablo Avenue",
+    "geocodeQuery": "862 San Pablo Avenue, Albany, California",
+    "cuisine": "Rotisserie with local, pasture-raised meat",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "chill"
+    ],
+    "minutes": 45,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": null,
+    "url": "https://www.picnicrotisserie.com",
+    "sourceUrl": "https://www.theinfatuation.com/san-francisco/guides/best-restaurants-albany",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "18:00"
+          ]
+        ]
+      ]
+    },
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.89038,
+    "lng": -122.2992,
+    "cuisineFamily": "american"
+  },
+  {
+    "id": "patisserie-rotha-albany",
+    "kinds": [
+      "dessert-crawl"
+    ],
+    "name": "Pâtisserie Rotha",
+    "city": "Albany",
+    "neighborhood": "San Pablo Avenue",
+    "address": "1051 San Pablo Ave.",
+    "geocodeQuery": "1051 San Pablo Ave, Albany, California",
+    "cuisine": "Artisan French pastry",
+    "cuisineFamily": "bakery-dessert",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "minutes": 30,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "tips": "Open only four mornings a week, and only until 11.",
+    "url": "https://www.patisserierotha.com/contact/",
+    "sourceUrl": "https://www.theinfatuation.com/san-francisco/guides/best-restaurants-albany",
+    "closedDays": [
+      1,
+      2,
+      3
+    ],
+    "hours": {
+      "week": [
+        [
+          [
+            "08:00",
+            "11:00"
+          ]
+        ],
+        [],
+        [],
+        [],
+        [
+          [
+            "07:30",
+            "11:00"
+          ]
+        ],
+        [
+          [
+            "07:30",
+            "11:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "11:00"
+          ]
+        ]
+      ]
+    },
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.88485,
+    "lng": -122.29695
+  },
+  {
+    "id": "hella-bagels-albany",
+    "kinds": [
+      "brunch"
+    ],
+    "name": "Hella Bagels",
+    "city": "Albany",
+    "neighborhood": "San Pablo Avenue",
+    "address": "1019 San Pablo Avenue",
+    "geocodeQuery": "1019 San Pablo Avenue, Albany, California",
+    "cuisine": "Bagels",
+    "cuisineFamily": "bakery-dessert",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "chill"
+    ],
+    "minutes": 30,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "tips": null,
+    "url": "https://www.hella-bagels.com/",
+    "sourceUrl": "https://www.theinfatuation.com/san-francisco/guides/best-restaurants-albany",
+    "closedDays": [
+      1,
+      2
+    ],
+    "hours": {
+      "week": [
+        [
+          [
+            "07:30",
+            "13:30"
+          ]
+        ],
+        [],
+        [],
+        [
+          [
+            "07:30",
+            "13:30"
+          ]
+        ],
+        [
+          [
+            "07:30",
+            "13:30"
+          ]
+        ],
+        [
+          [
+            "07:30",
+            "13:30"
+          ]
+        ],
+        [
+          [
+            "07:30",
+            "13:30"
+          ]
+        ]
+      ],
+      "note": "Hours are from the site's own business listing data, not its visible text."
+    },
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.88572,
+    "lng": -122.29722
+  },
+  {
+    "id": "new-dumplings-el-cerrito",
+    "kinds": [
+      "cheap-eats-crawl"
+    ],
+    "name": "New Dumplings",
+    "city": "El Cerrito",
+    "neighborhood": "San Pablo Avenue",
+    "address": "10064 San Pablo Ave",
+    "geocodeQuery": "10064 San Pablo Ave, El Cerrito, California",
+    "cuisine": "Dumplings",
+    "cuisineFamily": "chinese",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "chill",
+      "social"
+    ],
+    "minutes": 60,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Dinner runs 4:30 to 8, so plan an early evening.",
+    "url": "https://www.newdumplingfood.com/",
+    "sourceUrl": "https://guide.michelin.com/us/en/california/el-cerrito/restaurant/new-dumpling",
+    "closedDays": [
+      1
+    ],
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "14:30"
+          ],
+          [
+            "16:30",
+            "20:00"
+          ]
+        ],
+        [],
+        [
+          [
+            "11:00",
+            "14:30"
+          ],
+          [
+            "16:30",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "14:30"
+          ],
+          [
+            "16:30",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "14:30"
+          ],
+          [
+            "16:30",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "14:30"
+          ],
+          [
+            "16:30",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "14:30"
+          ],
+          [
+            "16:30",
+            "20:00"
+          ]
+        ]
+      ]
+    },
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.90177,
+    "lng": -122.30283
+  },
+  {
+    "id": "evergreen-cafe-berkeley",
+    "kinds": [
+      "brunch"
+    ],
+    "name": "Evergreen Cafe",
+    "city": "Berkeley",
+    "neighborhood": "San Pablo Avenue",
+    "address": "1621 San Pablo Ave",
+    "geocodeQuery": "1621 San Pablo Ave, Berkeley, California",
+    "cuisine": "Neighborhood cafe with house-made bakes",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "minutes": 60,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "tips": "A neighborhood cafe that feels like a friend's house; closed Monday and Tuesday.",
+    "url": "https://www.evergreenberkeley.com/",
+    "sourceUrl": "https://www.7x7.com/west-berkeley-restaurants-2677599001.html",
+    "closedDays": [
+      1,
+      2
+    ],
+    "hours": {
+      "week": [
+        [
+          [
+            "08:30",
+            "14:00"
+          ]
+        ],
+        [],
+        [],
+        [
+          [
+            "08:00",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "14:00"
+          ]
+        ]
+      ]
+    },
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.8744,
+    "lng": -122.29352,
+    "cuisineFamily": "bakery-dessert"
+  },
+  {
+    "id": "cafe-bolita-berkeley",
+    "kinds": [
+      "dinner-out",
+      "brunch"
+    ],
+    "name": "Café Bolita",
+    "city": "Berkeley",
+    "neighborhood": "West Berkeley",
+    "address": "2701 Eighth Street #118",
+    "geocodeQuery": "2701 8th Street, Berkeley, California",
+    "cuisine": "Masa and tamales",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "cozy",
+      "adventurous"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Dinner is only Friday and Saturday; book it on Resy.",
+    "url": "https://www.cafebolita.com",
+    "sourceUrl": "https://www.theinfatuation.com/san-francisco/guides/berkeley-restaurants",
+    "closedDays": [
+      0,
+      1,
+      2
+    ],
+    "hours": {
+      "week": [
+        [],
+        [],
+        [],
+        [
+          [
+            "10:30",
+            "14:30"
+          ]
+        ],
+        [
+          [
+            "10:30",
+            "14:30"
+          ]
+        ],
+        [
+          [
+            "10:30",
+            "14:30"
+          ],
+          [
+            "17:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "14:30"
+          ],
+          [
+            "17:30",
+            "21:00"
+          ]
+        ]
+      ]
+    },
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.85698,
+    "lng": -122.29154,
+    "cuisineFamily": "mexican-latin"
+  },
+  {
+    "id": "tanzies-berkeley",
+    "kinds": [
+      "brunch"
+    ],
+    "name": "Tanzie's",
+    "city": "Berkeley",
+    "neighborhood": "West Berkeley",
+    "address": "1453 Dwight Way",
+    "geocodeQuery": "1453 Dwight Way, Berkeley, California",
+    "cuisine": "Chiang Mai-inspired Thai brunch",
+    "cuisineFamily": "lao-thai",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "adventurous"
+    ],
+    "minutes": 75,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "tips": "Reservations are on Tock; closed Tuesday and Wednesday.",
+    "url": "https://www.tanziescafe.com/info",
+    "sourceUrl": "https://www.theinfatuation.com/san-francisco/guides/berkeley-restaurants",
+    "closedDays": [
+      2,
+      3
+    ],
+    "hours": {
+      "week": [
+        [
+          [
+            "08:30",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "14:00"
+          ]
+        ],
+        [],
+        [],
+        [
+          [
+            "10:00",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "08:30",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "08:30",
+            "14:00"
+          ]
+        ]
+      ],
+      "note": "The site also posts a dinner menu but lists only these daytime hours."
+    },
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.86224,
+    "lng": -122.28155
+  },
+  {
+    "id": "900-grayson-berkeley",
+    "kinds": [
+      "brunch"
+    ],
+    "name": "900 Grayson",
+    "city": "Berkeley",
+    "neighborhood": "West Berkeley",
+    "address": "900 Grayson Street",
+    "geocodeQuery": "900 Grayson Street, Berkeley, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "chill",
+      "cozy"
+    ],
+    "minutes": 60,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "tips": "Weekday breakfast and lunch, Saturday brunch; closed Sunday.",
+    "url": "https://www.900grayson.com/location-hours",
+    "sourceUrl": "https://www.7x7.com/west-berkeley-restaurants-2677599001.html",
+    "closedDays": [
+      0
+    ],
+    "hours": {
+      "week": [
+        [],
+        [
+          [
+            "08:00",
+            "10:45"
+          ],
+          [
+            "11:30",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "10:45"
+          ],
+          [
+            "11:30",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "10:45"
+          ],
+          [
+            "11:30",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "10:45"
+          ],
+          [
+            "11:30",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "10:45"
+          ],
+          [
+            "11:30",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "14:00"
+          ]
+        ]
+      ],
+      "note": "The site shows two schedules; its menus page says weekday breakfast runs to 11."
+    },
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.85517,
+    "lng": -122.2923
+  },
+  {
+    "id": "top-dog-berkeley",
+    "kinds": [
+      "cheap-eats-crawl"
+    ],
+    "name": "Top Dog",
+    "city": "Berkeley",
+    "neighborhood": "Southside",
+    "address": "2534 Durant Avenue",
+    "geocodeQuery": "2534 Durant Avenue, Berkeley, California",
+    "cuisine": "Sausages and franks off the griddle",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "chill",
+      "social"
+    ],
+    "minutes": 20,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Open until 2 a.m. every day: the late stop after a show.",
+    "url": "http://www.topdoghotdogs.com",
+    "sourceUrl": "https://www.kqed.org/arts/13989331/best-cheap-affordable-restaurant-meals-bay-area-oakland-sf",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "02:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "02:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "02:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "02:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "02:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "02:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "02:00"
+          ]
+        ]
+      ],
+      "note": "The site says it is open every day from at least 11 a.m. to 2 a.m."
+    },
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.86777,
+    "lng": -122.25743,
+    "cuisineFamily": "american"
+  },
+  {
+    "id": "hoagies-world-of-hoagies-berkeley",
+    "kinds": [
+      "cheap-eats-crawl"
+    ],
+    "name": "Hoagie's World of Hoagies",
+    "city": "Berkeley",
+    "neighborhood": "Southside",
+    "address": "2618 Telegraph Ave",
+    "geocodeQuery": "2618 Telegraph Ave, Berkeley, California",
+    "cuisine": "Hoagies and cheesesteaks",
+    "cuisineFamily": "american",
+    "costForTwo": [
+      32,
+      36
+    ],
+    "setting": "inside",
+    "vibes": [
+      "chill"
+    ],
+    "minutes": 30,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "A gluten-free roll is available on any hoagie at no extra charge.",
+    "url": "https://www.worldofhoagies.com",
+    "sourceUrl": "https://www.theinfatuation.com/san-francisco/guides/best-new-oakland-berkeley-east-bay-restaurants-hit-list",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "19:00"
+          ]
+        ]
+      ]
+    },
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.86252,
+    "lng": -122.25914
+  },
+  {
+    "id": "fava-on-vine-berkeley",
+    "kinds": [
+      "takeout-park-picnic"
+    ],
+    "name": "Fava",
+    "city": "Berkeley",
+    "neighborhood": "Gourmet Ghetto",
+    "address": "2114 Vine St.",
+    "geocodeQuery": "2114 Vine Street, Berkeley, California",
+    "cuisine": "Lunch takeout window",
+    "cuisineFamily": "mediterranean",
+    "costForTwo": null,
+    "setting": "outside",
+    "vibes": [
+      "chill"
+    ],
+    "minutes": 60,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "tips": "Lunch only; carry it a few blocks north to Live Oak Park.",
+    "url": "https://www.favaonvine.com/",
+    "sourceUrl": "https://www.theinfatuation.com/san-francisco/guides/berkeley-restaurants",
+    "closedDays": [
+      0,
+      1
+    ],
+    "hours": {
+      "week": [
+        [],
+        [],
+        [
+          [
+            "11:00",
+            "15:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "15:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "15:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "15:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "15:00"
+          ]
+        ]
+      ]
+    },
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.88021,
+    "lng": -122.26863
+  },
+  {
+    "id": "fournee-bakery-berkeley",
+    "kinds": [
+      "dessert-crawl"
+    ],
+    "name": "Fournée Bakery",
+    "city": "Berkeley",
+    "neighborhood": "Claremont",
+    "address": "2912 Domingo Avenue",
+    "geocodeQuery": "2912 Domingo Avenue, Berkeley, California",
+    "cuisine": "Bakery",
+    "cuisineFamily": "bakery-dessert",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "minutes": 30,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "tips": "Closed for its holiday break December 25 to January 1.",
+    "url": "https://www.fourneebakery.com/",
+    "sourceUrl": "https://www.theinfatuation.com/san-francisco/reviews/fournee-bakery",
+    "closedDays": [
+      1,
+      2
+    ],
+    "hours": {
+      "week": [
+        [
+          [
+            "08:00",
+            "15:00"
+          ]
+        ],
+        [],
+        [],
+        [
+          [
+            "07:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "16:00"
+          ]
+        ]
+      ],
+      "note": "Extra holiday days: Tuesday December 22 7 a.m. to 4 p.m.; Christmas Eve 9 a.m. to 3 p.m. Normal hours resume January 2.",
+      "closed": [
+        {
+          "from": "2026-12-25",
+          "to": "2027-01-01"
+        }
+      ]
+    },
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.85872,
+    "lng": -122.24418
+  },
+  {
+    "id": "masses-pastries-berkeley",
+    "kinds": [
+      "dessert-crawl"
+    ],
+    "name": "Masse's Pastries",
+    "city": "Berkeley",
+    "neighborhood": "Gourmet Ghetto",
+    "address": "1469 Shattuck Ave.",
+    "geocodeQuery": "1469 Shattuck Avenue, Berkeley, California",
+    "cuisine": "Pastries and cakes",
+    "cuisineFamily": "bakery-dessert",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "romantic"
+    ],
+    "minutes": 30,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "tips": "Cafe service ends 30 minutes before closing.",
+    "url": "https://www.massespastries.com/hours",
+    "sourceUrl": "https://www.kqed.org/bayareabites/120534/for-a-sweet-jewish-new-year-10-bay-area-bakeries-with-honey-cake-round-challah-and-more-gf-too",
+    "closedDays": [
+      1,
+      2
+    ],
+    "hours": {
+      "week": [
+        [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ],
+        [],
+        [],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ]
+      ],
+      "note": "Monday 10 to 1 is pickup of pre-ordered cakes only. December 23 and 24 open 10 to 4.",
+      "closed": [
+        {
+          "from": "2026-12-25",
+          "to": "2026-12-27"
+        }
+      ],
+      "source": "https://www.massespastries.com/"
+    },
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.88089,
+    "lng": -122.26898
+  },
+  {
+    "id": "gather-berkeley",
+    "kinds": [
+      "dinner-out",
+      "brunch"
+    ],
+    "name": "Gather",
+    "city": "Berkeley",
+    "neighborhood": "Downtown",
+    "address": "2200 Oxford Street",
+    "geocodeQuery": "2200 Oxford Street, Berkeley, California",
+    "cuisine": "Organic East Bay restaurant",
+    "cuisineFamily": "american",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "social",
+      "cozy"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Garage parking at 2165 Kittredge Street has special pricing after 5.",
+    "url": "https://gatherberkeley.com/",
+    "sourceUrl": "https://www.timeout.com/berkeley/restaurants/best-restaurants-in-berkeley",
+    "hours": {
+      "week": [
+        [
+          [
+            "10:00",
+            "14:00"
+          ],
+          [
+            "16:00",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "14:00"
+          ],
+          [
+            "16:00",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "14:00"
+          ],
+          [
+            "16:00",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "14:00"
+          ],
+          [
+            "16:00",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "14:00"
+          ],
+          [
+            "16:00",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "14:00"
+          ],
+          [
+            "16:00",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "14:00"
+          ],
+          [
+            "16:00",
+            "20:30"
+          ]
+        ]
+      ]
+    },
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.86947,
+    "lng": -122.26611
+  },
+  {
+    "id": "ajanta-berkeley",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Ajanta",
+    "city": "Berkeley",
+    "neighborhood": "Solano Avenue",
+    "address": "1888 Solano Ave",
+    "geocodeQuery": "1888 Solano Ave, Berkeley, California",
+    "cuisine": "Creative Indian",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "romantic"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Named one of Alice Waters' favorite places; closed Mondays.",
+    "url": "https://www.ajantarestaurant.com/",
+    "sourceUrl": "https://eastbayexpress.com/best-of-restaurants-2026/",
+    "closedDays": [
+      1
+    ],
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "14:30"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [],
+        [
+          [
+            "11:00",
+            "14:30"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "14:30"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "14:30"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "14:30"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "14:30"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ]
+      ]
+    },
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.89132,
+    "lng": -122.27753,
+    "cuisineFamily": "indian"
+  },
+  {
+    "id": "kirala-berkeley",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Kirala",
+    "city": "Berkeley",
+    "neighborhood": "South Berkeley",
+    "address": "2100 Ward St",
+    "geocodeQuery": "2100 Ward Street, Berkeley, California",
+    "cuisine": "Sushi and robata",
+    "cuisineFamily": "japanese",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Serving sushi and robata since 1989; lunch only Thursday and Friday.",
+    "url": "https://kiralaberkeley.com/",
+    "sourceUrl": "https://eastbayexpress.com/best-of-restaurants-2026/",
+    "closedDays": [
+      1
+    ],
+    "hours": {
+      "week": [
+        [
+          [
+            "17:00",
+            "20:45"
+          ]
+        ],
+        [],
+        [
+          [
+            "17:00",
+            "20:45"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "20:45"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "14:00"
+          ],
+          [
+            "17:00",
+            "20:45"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "14:00"
+          ],
+          [
+            "17:00",
+            "21:15"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:15"
+          ]
+        ]
+      ]
+    },
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.85933,
+    "lng": -122.26667
+  },
+  {
+    "id": "wojia-hunan-cuisine-albany",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Wojia Hunan Cuisine",
+    "city": "Albany",
+    "neighborhood": "San Pablo Avenue",
+    "address": "917 San Pablo Ave",
+    "geocodeQuery": "917 San Pablo Ave, Albany, California",
+    "cuisine": "Hunan",
+    "cuisineFamily": "chinese",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "adventurous",
+      "social"
+    ],
+    "minutes": 75,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Open every day until 9:30, 10 on Friday and Saturday.",
+    "url": "https://www.hunancuisineonline.com",
+    "sourceUrl": "https://www.theinfatuation.com/san-francisco/guides/best-restaurants-albany",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ]
+      ]
+    },
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.88956,
+    "lng": -122.29837
+  },
+  {
+    "id": "almare-gelato-berkeley",
+    "kinds": [
+      "dessert-crawl"
+    ],
+    "name": "Almare Gelato",
+    "city": "Berkeley",
+    "neighborhood": "Downtown",
+    "address": "2170 Shattuck Ave",
+    "geocodeQuery": "2170 Shattuck Ave, Berkeley, California",
+    "cuisine": "Traditional Italian gelato",
+    "cuisineFamily": "bakery-dessert",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "chill",
+      "romantic"
+    ],
+    "minutes": 30,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Open until 10, 11 on weekends; in winter try the Northern Italian hot chocolate.",
+    "url": "https://www.almaregelato.com/",
+    "sourceUrl": "https://www.timeout.com/san-francisco/restaurants/best-gelato-in-bay-area",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "23:00"
+          ]
+        ]
+      ]
+    },
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.86976,
+    "lng": -122.26847
+  },
+  {
+    "id": "cafe-leila-berkeley",
+    "kinds": [
+      "brunch"
+    ],
+    "name": "Cafe Leila",
+    "city": "Berkeley",
+    "neighborhood": "San Pablo Avenue",
+    "address": "1724 San Pablo Ave",
+    "geocodeQuery": "1724 San Pablo Ave, Berkeley, California",
+    "cuisine": "Seasonal breakfast and lunch",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "chill",
+      "romantic"
+    ],
+    "minutes": 75,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "tips": "Ask for the garden patio; a glass of wine is on offer with brunch.",
+    "url": "https://cafeleila.com/",
+    "sourceUrl": "https://eastbayexpress.com/best-of-restaurants-2026/",
+    "hours": {
+      "week": [
+        [
+          [
+            "08:00",
+            "15:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "15:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "15:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "15:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "15:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "15:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "15:00"
+          ]
+        ]
+      ]
+    },
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.87258,
+    "lng": -122.29356,
+    "cuisineFamily": "american"
+  },
+  {
+    "id": "smokehouse-berkeley",
+    "kinds": [
+      "cheap-eats-crawl"
+    ],
+    "name": "Smokehouse",
+    "city": "Berkeley",
+    "neighborhood": "Telegraph Avenue",
+    "address": "3115 Telegraph Ave",
+    "geocodeQuery": "3115 Telegraph Ave, Berkeley, California",
+    "cuisine": "Burgers",
+    "cuisineFamily": "american",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "chill"
+    ],
+    "minutes": 30,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Open until midnight on Friday and Saturday.",
+    "url": "https://www.eatsmokehouse.com/",
+    "sourceUrl": "https://eastbayexpress.com/best-of-restaurants-2026/",
+    "hours": {
+      "week": [
+        [
+          [
+            "10:30",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "10:30",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "10:30",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "10:30",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "10:30",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "10:30",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "10:30",
+            "24:00"
+          ]
+        ]
+      ]
+    },
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.85314,
+    "lng": -122.25985
+  },
+  {
+    "id": "the-butchers-son-berkeley",
+    "kinds": [
+      "cheap-eats-crawl"
+    ],
+    "name": "The Butcher's Son Vegan Deli & Bakery",
+    "city": "Berkeley",
+    "neighborhood": "Downtown",
+    "address": "1954 University Ave",
+    "geocodeQuery": "1954 University Ave, Berkeley, California",
+    "cuisine": "Vegan deli and bakery",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "chill"
+    ],
+    "minutes": 45,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": null,
+    "url": "https://www.thebutchersveganson.com/",
+    "sourceUrl": "https://eastbayexpress.com/best-of-food-drink-2026/",
+    "hours": {
+      "week": [
+        [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "20:00"
+          ]
+        ]
+      ]
+    },
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.87154,
+    "lng": -122.27144,
+    "cuisineFamily": "american"
+  }
+]

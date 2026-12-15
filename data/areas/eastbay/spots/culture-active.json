@@ -191,84 +191,6 @@
     }
   },
   {
-    "id": "uss-hornet-museum-alameda",
-    "kinds": [
-      "tourists-at-home"
-    ],
-    "name": "USS Hornet Sea, Air and Space Museum",
-    "city": "Alameda",
-    "neighborhood": "Alameda Point",
-    "address": "707 W Hornet Ave",
-    "geocodeQuery": "707 W Hornet Ave, Alameda, California",
-    "costForTwo": [
-      50,
-      50
-    ],
-    "setting": "either",
-    "vibes": [
-      "adventurous",
-      "active"
-    ],
-    "minutes": 150,
-    "bestTime": "morning",
-    "closedDays": [
-      2,
-      3,
-      4
-    ],
-    "bookingNeeded": false,
-    "bartFriendly": false,
-    "tips": "Last entry is 4pm.",
-    "url": "https://uss-hornet.org",
-    "sourceUrl": "https://uss-hornet.org",
-    "lastVerified": "2026-12-11",
-    "status": "active",
-    "lat": 37.77274,
-    "lng": -122.30288,
-    "hours": {
-      "week": [
-        [
-          [
-            "10:00",
-            "17:00"
-          ]
-        ],
-        [
-          [
-            "10:00",
-            "17:00"
-          ]
-        ],
-        [],
-        [],
-        [],
-        [
-          [
-            "10:00",
-            "17:00"
-          ]
-        ],
-        [
-          [
-            "10:00",
-            "17:00"
-          ]
-        ]
-      ],
-      "closed": [
-        {
-          "from": "2026-12-24",
-          "to": "2026-12-25"
-        },
-        {
-          "from": "2027-01-01",
-          "to": "2027-01-01"
-        }
-      ],
-      "note": "Last entry is 4pm."
-    }
-  },
-  {
     "id": "rosie-the-riveter-visitor-center-richmond",
     "kinds": [
       "tourists-at-home"
@@ -647,11 +569,11 @@
     "bestTime": "morning",
     "bookingNeeded": true,
     "bartFriendly": false,
-    "tips": "Open by appointment for now; email first to book a self-guided visit.",
+    "tips": "Closed since an April 2026 fire; its own page says reopening is months away.",
     "url": "https://www.cshouse.org/visit-1",
     "sourceUrl": "https://www.cshouse.org/visit-1",
-    "lastVerified": "2026-12-11",
-    "status": "active",
+    "lastVerified": "2026-12-14",
+    "status": "seasonal-closed",
     "lat": 37.80145,
     "lng": -122.2622,
     "noFixedHours": true

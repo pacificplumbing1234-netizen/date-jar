@@ -535,7 +535,8 @@
       "note": "The site lists no Monday or Tuesday hours."
     },
     "lat": 37.77864,
-    "lng": -122.42222
+    "lng": -122.42222,
+    "cuisineFamily": "european"
   },
   {
     "city": "San Francisco",
@@ -764,7 +765,8 @@
       ]
     },
     "lat": 37.77635,
-    "lng": -122.42637
+    "lng": -122.42637,
+    "cuisineFamily": "european"
   },
   {
     "city": "San Francisco",
@@ -1332,7 +1334,8 @@
       "note": "December 24, 25 and 31 it closes at 3 pm; January 1 it keeps its usual 8 am to 8 pm."
     },
     "lat": 37.78291,
-    "lng": -122.4189
+    "lng": -122.4189,
+    "cuisineFamily": "american"
   },
   {
     "city": "San Francisco",
@@ -1580,7 +1583,8 @@
     "url": "https://www.californiossf.com/",
     "sourceUrl": "https://www.theinfatuation.com/san-francisco/guides/best-soma-restaurants-sf",
     "lat": 37.77128,
-    "lng": -122.41305
+    "lng": -122.41305,
+    "cuisineFamily": "mexican-latin"
   },
   {
     "city": "San Francisco",
@@ -2967,7 +2971,8 @@
       2
     ],
     "lat": 37.75425,
-    "lng": -122.38939
+    "lng": -122.38939,
+    "cuisineFamily": "indian"
   },
   {
     "city": "San Francisco",

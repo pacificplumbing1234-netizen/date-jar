@@ -439,10 +439,10 @@
     "lat": 37.83599,
     "lng": -122.2626,
     "cost": {
-      "free": null,
+      "free": true,
       "minPerPerson": null,
       "maxPerPerson": null,
-      "note": "Not on the page (other listings call it free)"
+      "note": "Admission free per the organizer's page"
     },
     "rsvpRequired": false,
     "setting": "outside",
@@ -452,18 +452,21 @@
     ],
     "minutes": 150,
     "exceptions": [],
-    "lastConfirmed": "2026-12-10",
+    "lastConfirmed": "2026-12-14",
     "confirmPattern": "temescal street fair",
     "summary": "Summer street fair on Telegraph in Temescal with food, music and vendors.",
-    "note": "2027 date not announced. 2026 was Saturday July 11, 11 AM to 7 PM per Visit Oakland (a tourism site; no organizer site was found).",
-    "url": "https://www.visitoakland.com/events/annual-events/temescal-street-fair/",
+    "note": "The Temescal Telegraph Business Improvement District's page says the fair returns Saturday, July 10, 2027, 11 AM to 7 PM. The street address is from Visit Oakland.",
+    "url": "https://temescaldistrict.org/temescal-street-fair/",
     "sourceUrl": "https://www.visitoakland.com/events/annual-events/temescal-street-fair/",
     "status": "active",
     "usualMonths": [
       7
     ],
     "usualTiming": "a Saturday in July",
-    "nextDates": null,
+    "nextDates": {
+      "start": "2027-07-10",
+      "end": null
+    },
     "dailyStart": "11:00",
     "dailyEnd": "19:00",
     "daysOfWeek": null
@@ -521,10 +524,10 @@
     "lat": 37.79978,
     "lng": -122.21458,
     "cost": {
-      "free": null,
+      "free": true,
       "minPerPerson": null,
       "maxPerPerson": null,
-      "note": "Entry price not on the page; drink packages sold separately"
+      "note": "Admission is free per the page; discounted drink packages are sold separately"
     },
     "rsvpRequired": false,
     "setting": "outside",
@@ -534,7 +537,7 @@
     ],
     "minutes": 150,
     "exceptions": [],
-    "lastConfirmed": "2026-12-10",
+    "lastConfirmed": "2026-12-14",
     "confirmPattern": "oaktoberfest",
     "summary": "Neighborhood beer and music festival in the Dimond with dozens of craft breweries.",
     "note": "2027 date not announced. 2026 was Sat Oct 3 (11 AM to 7 PM) and Sun Oct 4 (10 AM to 5 PM).",
@@ -639,5 +642,800 @@
     "dailyStart": null,
     "dailyEnd": null,
     "daysOfWeek": null
+  },
+  {
+    "id": "oakland-ballet-nutcracker-oakland",
+    "kind": "theater",
+    "name": "Oakland Ballet's The Nutcracker",
+    "venue": "Paramount Theatre",
+    "address": "2025 Broadway",
+    "city": "Oakland",
+    "neighborhood": null,
+    "geocodeQuery": "2025 Broadway, Oakland, California",
+    "cost": {
+      "free": false,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Prices not on the page; tickets through the ballet's own links"
+    },
+    "rsvpRequired": true,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "romantic"
+    ],
+    "minutes": 150,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-14",
+    "confirmPattern": "nutcracker",
+    "summary": "Graham Lustig's Nutcracker with the Oakland Symphony playing live, at the Paramount Theatre.",
+    "note": "Two matinees, Saturday Dec 19 and Sunday Dec 20, 2026, at 1:00 PM. Paramount box office is open Fridays noon to 5 PM.",
+    "url": "https://oaklandballet.org/performances-events/graham-lustigs-the-nutcracker/",
+    "sourceUrl": "https://oaklandballet.org/",
+    "status": "active",
+    "usualMonths": [
+      12
+    ],
+    "usualTiming": "a weekend in mid December",
+    "nextDates": {
+      "start": "2026-12-19",
+      "end": "2026-12-20"
+    },
+    "dailyStart": "13:00",
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 37.80987,
+    "lng": -122.26867
+  },
+  {
+    "id": "paramount-theatre-public-tours-oakland",
+    "kind": "guided-walk",
+    "name": "Paramount Theatre public tour",
+    "venue": "Paramount Theatre",
+    "address": "2025 Broadway",
+    "city": "Oakland",
+    "neighborhood": null,
+    "geocodeQuery": "2025 Broadway, Oakland, California",
+    "cost": {
+      "free": false,
+      "minPerPerson": 10,
+      "maxPerPerson": 10,
+      "note": "$10 adults, $5 ages 8 to 17, 7 and under free"
+    },
+    "rsvpRequired": false,
+    "setting": "inside",
+    "vibes": [
+      "romantic",
+      "chill"
+    ],
+    "minutes": 90,
+    "exceptions": [
+      "2027-02-06",
+      "2027-02-13",
+      "2027-02-27",
+      "2027-03-20"
+    ],
+    "lastConfirmed": "2026-12-14",
+    "confirmPattern": "paramount theatre tour",
+    "summary": "A guided tour of about 90 minutes inside and around the Paramount Theatre, on select Saturday mornings.",
+    "note": "Tours on Saturdays Jan 16, 23 and 30, Feb 20, and Mar 6, 13 and 27 (the page gives the dates without a year; as Saturdays they fall in 2027). Starts promptly at 10 AM at the Box Office entrance on 21st Street near Broadway. Reservations encouraged, not required: tours@paramountoakland.org.",
+    "url": "https://www.paramountoakland.org/about/tours",
+    "sourceUrl": "https://oaklandballet.org/performances-events/graham-lustigs-the-nutcracker/",
+    "status": "active",
+    "usualMonths": [
+      1,
+      2,
+      3,
+      11,
+      12
+    ],
+    "usualTiming": "some Saturday mornings, about twice a month",
+    "nextDates": {
+      "start": "2027-01-16",
+      "end": "2027-03-27"
+    },
+    "dailyStart": "10:00",
+    "dailyEnd": null,
+    "daysOfWeek": [
+      6
+    ],
+    "lat": 37.80987,
+    "lng": -122.26867
+  },
+  {
+    "id": "midwinter-revels-hayward",
+    "kind": "theater",
+    "name": "California Revels' Midwinter Revels",
+    "venue": "Douglas Morrisson Theatre",
+    "address": "22311 N 3rd St.",
+    "city": "Hayward",
+    "neighborhood": null,
+    "geocodeQuery": "22311 North 3rd Street, Hayward, California",
+    "cost": {
+      "free": false,
+      "minPerPerson": 55,
+      "maxPerPerson": 80,
+      "note": "Standard $55 adult, $35 youth; VIP $80 adult, $60 youth"
+    },
+    "rsvpRequired": true,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "social"
+    ],
+    "minutes": 150,
+    "exceptions": [
+      "2026-12-14",
+      "2026-12-15",
+      "2026-12-16"
+    ],
+    "lastConfirmed": "2026-12-14",
+    "confirmPattern": "midwinter revels",
+    "summary": "A 40-year Bay Area tradition of winter songs, dances and stories; this year a 1933 American journey.",
+    "note": "Shows Dec 11 to 13 and 17 to 20, 2026: 7:30 PM on weekday evenings, 1:00 and 6:00 PM on weekends. Tickets often sell out. Venue address from the park district's page for the theatre.",
+    "url": "https://californiarevels.org/wheel-of-the-year/2026-midwinter-revels-american-crossroads",
+    "sourceUrl": "https://www.haywardrec.org/m/calendar/event/detail/2744",
+    "status": "active",
+    "usualMonths": [
+      12
+    ],
+    "usualTiming": "two weekends in mid December",
+    "nextDates": {
+      "start": "2026-12-11",
+      "end": "2026-12-20"
+    },
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 37.68058,
+    "lng": -122.07982
+  },
+  {
+    "id": "juneteenth-festival-berkeley",
+    "kind": "festival",
+    "name": "Berkeley Juneteenth Festival",
+    "venue": "Alcatraz Ave at Adeline St",
+    "address": "Alcatraz @ Adeline",
+    "city": "Berkeley",
+    "neighborhood": null,
+    "geocodeQuery": "Alcatraz Avenue and Adeline Street, Berkeley, California",
+    "cost": {
+      "free": null,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Admission not stated on the page"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "social",
+      "adventurous"
+    ],
+    "minutes": 150,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-14",
+    "confirmPattern": "juneteenth",
+    "summary": "Street festival at Alcatraz and Adeline commemorating the emancipation of enslaved African Americans.",
+    "note": "2027 date not posted. The page still shows 2026: Sunday, June 21, 11 AM to 7 PM, at Alcatraz and Adeline.",
+    "url": "https://berkeleyjuneteenth.org/",
+    "sourceUrl": "https://www.visitberkeley.com/events/berkeley-festivals-and-annual-events/",
+    "status": "active",
+    "usualMonths": [
+      6
+    ],
+    "usualTiming": "a Sunday in June",
+    "nextDates": null,
+    "dailyStart": "11:00",
+    "dailyEnd": "19:00",
+    "daysOfWeek": null,
+    "lat": 37.84912,
+    "lng": -122.27109
+  },
+  {
+    "id": "chinatown-lunar-new-year-bazaar-oakland",
+    "kind": "festival",
+    "name": "Oakland Chinatown Lunar New Year Bazaar",
+    "venue": "Oakland Chinatown",
+    "address": null,
+    "city": "Oakland",
+    "neighborhood": "Chinatown",
+    "geocodeQuery": "Pacific Renaissance Plaza, Oakland, California",
+    "cost": {
+      "free": null,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Admission not stated on the page"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "social",
+      "adventurous"
+    ],
+    "minutes": 120,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-14",
+    "confirmPattern": "lunar new year bazaar",
+    "summary": "Oakland Chinatown's weekend bazaar for the Lunar New Year, a short walk from 12th St BART.",
+    "note": "Saturday Jan 23 and Sunday Jan 24, 2027. The page gives no hours or street address. Parking is limited: BART to 12th St (exit at 11th St) is suggested, with parking at Pacific Renaissance Plaza (Webster entrance).",
+    "url": "https://www.oaklandchinatownchamber.org/lunar-new-year-bazaar",
+    "sourceUrl": "https://www.oaklandchinatownchamber.org/",
+    "status": "active",
+    "usualMonths": [
+      1,
+      2
+    ],
+    "usualTiming": "a weekend before the Lunar New Year",
+    "nextDates": {
+      "start": "2027-01-23",
+      "end": "2027-01-24"
+    },
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 37.8007,
+    "lng": -122.27088
+  },
+  {
+    "id": "taste-of-temescal-oakland",
+    "kind": "festival",
+    "name": "Taste of Temescal",
+    "venue": "Temescal district restaurants and shops",
+    "address": null,
+    "city": "Oakland",
+    "neighborhood": "Temescal",
+    "geocodeQuery": "Temescal, Oakland",
+    "cost": {
+      "free": false,
+      "minPerPerson": 60,
+      "maxPerPerson": 60,
+      "note": "2026 adult passport was $60 plus fees; it sold out ahead and there were no day-of tickets"
+    },
+    "rsvpRequired": true,
+    "setting": "either",
+    "vibes": [
+      "social",
+      "adventurous"
+    ],
+    "minutes": 180,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-14",
+    "confirmPattern": "taste of temescal",
+    "summary": "An evening tasting passport through dozens of Temescal restaurants, bars and shops, with food, beer and wine.",
+    "note": "2027 date not posted. 2026 was Wednesday, April 29, 5:30 to 8:30 PM, with a free after-party from 8 PM at 51&Tel (21 and over).",
+    "url": "https://temescaldistrict.org/temescal-events/tasteoftemescal/",
+    "sourceUrl": "https://temescaldistrict.org/",
+    "status": "active",
+    "usualMonths": [
+      4
+    ],
+    "usualTiming": "a weekday evening in late April",
+    "nextDates": null,
+    "dailyStart": "17:30",
+    "dailyEnd": "20:30",
+    "daysOfWeek": null,
+    "lat": 37.83599,
+    "lng": -122.2626
+  },
+  {
+    "id": "living-jazz-mlk-tribute-oakland",
+    "kind": "live-music",
+    "name": "Living Jazz MLK Tribute Concert",
+    "venue": "Paramount Theatre",
+    "address": "2025 Broadway",
+    "city": "Oakland",
+    "neighborhood": null,
+    "geocodeQuery": "2025 Broadway, Oakland, California",
+    "cost": {
+      "free": false,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Ticket prices not on the page"
+    },
+    "rsvpRequired": true,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "cozy"
+    ],
+    "minutes": 150,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-14",
+    "confirmPattern": "mlk tribute",
+    "summary": "Oakland's largest tribute to Martin Luther King Jr., a concert at the Paramount with the Oakland Interfaith Gospel Choir.",
+    "note": "The 23rd annual concert is Sunday, Jan 17, 2027, at 4 PM, led by guitarist Terrence Brewer; theme: The Rhythm of Resistance.",
+    "url": "https://www.livingjazz.org/mlk-tribute",
+    "sourceUrl": "https://www.oigc.org/",
+    "status": "active",
+    "usualMonths": [
+      1
+    ],
+    "usualTiming": "a Sunday in mid January",
+    "nextDates": {
+      "start": "2027-01-17",
+      "end": null
+    },
+    "dailyStart": "16:00",
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 37.80987,
+    "lng": -122.26867
+  },
+  {
+    "id": "whiskey-stroll-alameda",
+    "kind": "festival",
+    "name": "Alameda Whiskey Stroll",
+    "venue": "Downtown Alameda (Park Street district)",
+    "address": null,
+    "city": "Alameda",
+    "neighborhood": "Downtown Alameda",
+    "geocodeQuery": "Alameda Theatre, Alameda",
+    "cost": {
+      "free": false,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Single-stroll price not on the page; a pass to all three 2027 strolls is $145, or $225 with the VIP sessions"
+    },
+    "rsvpRequired": true,
+    "setting": "either",
+    "vibes": [
+      "social",
+      "adventurous"
+    ],
+    "minutes": 180,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-14",
+    "confirmPattern": "whiskey stroll",
+    "summary": "A Friday evening tasting walk through downtown Alameda: whiskey pours and small bites at local businesses.",
+    "note": "Tickets include a wristband, tastings, small bites at downtown businesses and a guide. VIP sessions start an hour before the general stroll. Run by the Downtown Alameda Business Association.",
+    "url": "https://www.alamedastrolls.com/",
+    "sourceUrl": "https://downtownalameda.com/news/introducing-alameda-strolls-season-pass/",
+    "status": "active",
+    "usualMonths": [
+      3
+    ],
+    "usualTiming": "a Friday evening in late March",
+    "nextDates": {
+      "start": "2027-03-26",
+      "end": null
+    },
+    "dailyStart": "18:00",
+    "dailyEnd": "21:00",
+    "daysOfWeek": null,
+    "lat": 37.76477,
+    "lng": -122.24328
+  },
+  {
+    "id": "rock-and-roll-beer-stroll-alameda",
+    "kind": "festival",
+    "name": "Alameda Rock & Roll Beer Stroll",
+    "venue": "Downtown Alameda (Park Street district)",
+    "address": null,
+    "city": "Alameda",
+    "neighborhood": "Downtown Alameda",
+    "geocodeQuery": "Alameda Theatre, Alameda",
+    "cost": {
+      "free": false,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Single-stroll price not on the page; a pass to all three 2027 strolls is $145, or $225 with the VIP sessions"
+    },
+    "rsvpRequired": true,
+    "setting": "either",
+    "vibes": [
+      "social",
+      "adventurous"
+    ],
+    "minutes": 180,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-14",
+    "confirmPattern": "beer stroll",
+    "summary": "A Saturday afternoon beer-tasting walk through downtown Alameda's shops and restaurants.",
+    "note": "Tickets include a wristband, tastings, small bites at downtown businesses and a guide. VIP sessions start an hour before the general stroll. Run by the Downtown Alameda Business Association.",
+    "url": "https://www.alamedastrolls.com/",
+    "sourceUrl": "https://downtownalameda.com/news/introducing-alameda-strolls-season-pass/",
+    "status": "active",
+    "usualMonths": [
+      6
+    ],
+    "usualTiming": "a Saturday afternoon in June",
+    "nextDates": {
+      "start": "2027-06-12",
+      "end": null
+    },
+    "dailyStart": "13:00",
+    "dailyEnd": "17:00",
+    "daysOfWeek": null,
+    "lat": 37.76477,
+    "lng": -122.24328
+  },
+  {
+    "id": "tequila-and-mezcal-stroll-alameda",
+    "kind": "festival",
+    "name": "Alameda Tequila & Mezcal Stroll",
+    "venue": "Downtown Alameda (Park Street district)",
+    "address": null,
+    "city": "Alameda",
+    "neighborhood": "Downtown Alameda",
+    "geocodeQuery": "Alameda Theatre, Alameda",
+    "cost": {
+      "free": false,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Single-stroll price not on the page; a pass to all three 2027 strolls is $145, or $225 with the VIP sessions"
+    },
+    "rsvpRequired": true,
+    "setting": "either",
+    "vibes": [
+      "social",
+      "adventurous"
+    ],
+    "minutes": 180,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-14",
+    "confirmPattern": "mezcal stroll",
+    "summary": "A Friday evening tequila and mezcal tasting walk through downtown Alameda, with small bites along the way.",
+    "note": "Tickets include a wristband, tastings, small bites at downtown businesses and a guide. VIP sessions start an hour before the general stroll. Run by the Downtown Alameda Business Association.",
+    "url": "https://www.alamedastrolls.com/",
+    "sourceUrl": "https://downtownalameda.com/news/introducing-alameda-strolls-season-pass/",
+    "status": "active",
+    "usualMonths": [
+      9
+    ],
+    "usualTiming": "a Friday evening in late September",
+    "nextDates": {
+      "start": "2027-09-24",
+      "end": null
+    },
+    "dailyStart": "18:00",
+    "dailyEnd": "21:00",
+    "daysOfWeek": null,
+    "lat": 37.76477,
+    "lng": -122.24328
+  },
+  {
+    "id": "art-and-wine-faire-alameda",
+    "kind": "street-fair",
+    "name": "Downtown Alameda Art & Wine Faire",
+    "venue": "Park Street district",
+    "address": null,
+    "city": "Alameda",
+    "neighborhood": "Downtown Alameda",
+    "geocodeQuery": "Park Street and Central Avenue, Alameda, California",
+    "cost": {
+      "free": true,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Always free to attend; beer and wine sold"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 180,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-14",
+    "confirmPattern": "art and wine faire",
+    "summary": "Alameda's biggest free street festival: 250 artisans, local beer and wine, and live music on three stages.",
+    "note": "The Downtown Alameda home page gives July 24 and 25, 2027, 10 AM to 6 PM. Free valet bike parking; AC Transit runs from Fruitvale BART.",
+    "url": "https://downtownalameda.com/",
+    "sourceUrl": "https://downtownalameda.com/artandwine/",
+    "status": "active",
+    "usualMonths": [
+      7
+    ],
+    "usualTiming": "the last full weekend in July",
+    "nextDates": {
+      "start": "2027-07-24",
+      "end": "2027-07-25"
+    },
+    "dailyStart": "10:00",
+    "dailyEnd": "18:00",
+    "daysOfWeek": null,
+    "lat": 37.76417,
+    "lng": -122.24264
+  },
+  {
+    "id": "black-joy-parade-oakland",
+    "kind": "festival",
+    "name": "Black Joy Parade and Festival",
+    "venue": "Downtown Oakland (parade starts at 14th Street and Broadway)",
+    "address": null,
+    "city": "Oakland",
+    "neighborhood": "Downtown Oakland",
+    "geocodeQuery": "Frank H. Ogawa Plaza",
+    "cost": {
+      "free": true,
+      "minPerPerson": 0,
+      "maxPerPerson": 7,
+      "note": "Watching the parade is free; the gated festival is $7 general admission, $5 ages 65 and up"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "social",
+      "adventurous"
+    ],
+    "minutes": 240,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-14",
+    "confirmPattern": "black joy parade",
+    "summary": "Downtown Oakland's parade celebrating Black joy, followed by a ticketed festival with re-entry.",
+    "note": "Sunday, Feb 28, 2027: parade at noon from 14th Street and Broadway, festival 12:30 to 7 PM. BART to 12th Street or 19th Street is suggested; the final route and festival map are still to come.",
+    "url": "https://www.blackjoyparade.org/faq-2027",
+    "sourceUrl": "https://www.blackjoyparade.org/",
+    "status": "active",
+    "usualMonths": [
+      2
+    ],
+    "usualTiming": "a Sunday in late February",
+    "nextDates": {
+      "start": "2027-02-28",
+      "end": null
+    },
+    "dailyStart": "12:00",
+    "dailyEnd": "19:00",
+    "daysOfWeek": null,
+    "lat": 37.80517,
+    "lng": -122.27188
+  },
+  {
+    "id": "rowell-ranch-rodeo-castro-valley",
+    "kind": "festival",
+    "name": "Rowell Ranch Pro Rodeo",
+    "venue": "Rowell Ranch",
+    "address": "9725 Dublin Canyon Rd",
+    "city": "Castro Valley",
+    "neighborhood": null,
+    "geocodeQuery": "9725 Dublin Canyon Road, Alameda County, California",
+    "cost": {
+      "free": false,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Tickets through RodeoTicket.com; prices not on the page"
+    },
+    "rsvpRequired": true,
+    "setting": "outside",
+    "vibes": [
+      "adventurous",
+      "social"
+    ],
+    "minutes": 180,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-14",
+    "confirmPattern": "rowell ranch",
+    "summary": "One of America's longest-running rodeos: a Friday bull-riding night, then two days of PRCA pro rodeo.",
+    "note": "2027: Rockin' Bull Bash Friday May 14 at 7 PM, PRCA rodeo Saturday May 15 at 3 PM and Sunday May 16 at 1:30 PM. The parade and Castro Valley History Festival are Saturday May 8.",
+    "url": "https://rowellranchrodeo.com/",
+    "sourceUrl": "https://rowellranchrodeo.com/tickets/",
+    "status": "active",
+    "usualMonths": [
+      5
+    ],
+    "usualTiming": "a weekend in mid May",
+    "nextDates": {
+      "start": "2027-05-14",
+      "end": "2027-05-16"
+    },
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 37.69739,
+    "lng": -121.97523
+  },
+  {
+    "id": "east-bay-open-studios-oakland",
+    "kind": "art-walk",
+    "name": "East Bay Open Studios",
+    "venue": "Artists' studios across the East Bay",
+    "address": null,
+    "city": "Oakland",
+    "neighborhood": null,
+    "geocodeQuery": "Oakland, California",
+    "cost": {
+      "free": true,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Free admission"
+    },
+    "rsvpRequired": false,
+    "setting": "inside",
+    "vibes": [
+      "adventurous",
+      "chill"
+    ],
+    "minutes": 180,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-14",
+    "confirmPattern": "east bay open studios",
+    "summary": "Artists across the East Bay open their working studios to visitors for two weekends.",
+    "note": "The 2026 edition ran December 5 to 6 and 12 to 13; next dates not posted. A program of Oakland Art Murmur, with an online artist directory to plan a route.",
+    "url": "https://www.eastbayopenstudios.com/",
+    "sourceUrl": "https://jacklondonoakland.org/events/first-saturday",
+    "status": "active",
+    "usualMonths": [
+      12
+    ],
+    "usualTiming": "two weekends in early December",
+    "nextDates": null,
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 37.80446,
+    "lng": -122.27136
+  },
+  {
+    "id": "restaurant-month-hayward",
+    "kind": "seasonal",
+    "name": "Hayward Restaurant Month",
+    "venue": "Participating restaurants across Hayward",
+    "address": null,
+    "city": "Hayward",
+    "neighborhood": null,
+    "geocodeQuery": "Hayward, California",
+    "cost": {
+      "free": false,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Specials vary by restaurant, for example a $17.99 rice plate combo or a $43 whole fried branzino"
+    },
+    "rsvpRequired": false,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "cozy"
+    ],
+    "minutes": 90,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-14",
+    "confirmPattern": "hayward restaurant month",
+    "summary": "A month of specials, prix fixe menus and deals at restaurants across Hayward, with a passport to win gift cards.",
+    "note": "Jan 1 to 31, 2027. The city says the full restaurant list goes up by mid December; a kickoff event, the Hayward Restaurant Rush, is still to be announced.",
+    "url": "https://www.hayward-ca.gov/community-events/hayward-restaurant-month",
+    "sourceUrl": "https://www.hayward-ca.gov/community-events",
+    "status": "active",
+    "usualMonths": [
+      1
+    ],
+    "usualTiming": "all of January",
+    "nextDates": {
+      "start": "2027-01-01",
+      "end": "2027-01-31"
+    },
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 37.66882,
+    "lng": -122.0808
+  },
+  {
+    "id": "greek-festival-oakland",
+    "kind": "festival",
+    "name": "Oakland Greek Festival",
+    "venue": "Greek Orthodox Cathedral of the Ascension",
+    "address": "4700 Lincoln Avenue",
+    "city": "Oakland",
+    "neighborhood": null,
+    "geocodeQuery": "4700 Lincoln Avenue, Oakland, California",
+    "cost": {
+      "free": null,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Admission not stated on the page"
+    },
+    "rsvpRequired": false,
+    "setting": "either",
+    "vibes": [
+      "social",
+      "cozy"
+    ],
+    "minutes": 150,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-14",
+    "confirmPattern": "greek festival",
+    "summary": "Three days of Greek food, music and traditional dancing at the Greek Orthodox Cathedral of the Ascension.",
+    "note": "The page gives May 14 to 16, 2027, but lists hours under last year's dates: Friday 4 to 10 PM, Saturday 11 AM to 10 PM, Sunday 11 AM to 9 PM. Check before going.",
+    "url": "https://www.oaklandgreekfestival.com/",
+    "sourceUrl": "https://www.oaklandgreekfestival.com/",
+    "status": "active",
+    "usualMonths": [
+      5
+    ],
+    "usualTiming": "a Friday to Sunday in mid May",
+    "nextDates": {
+      "start": "2027-05-14",
+      "end": "2027-05-16"
+    },
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 37.80962,
+    "lng": -122.20135
+  },
+  {
+    "id": "montclair-village-movie-nights-oakland",
+    "kind": "outdoor-movie",
+    "name": "Montclair Village Movie Nights",
+    "venue": "Montclair Village (parking lot off Medau Place)",
+    "address": null,
+    "city": "Oakland",
+    "neighborhood": "Montclair",
+    "geocodeQuery": "Medau Place, Oakland, California",
+    "cost": {
+      "free": true,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Free movies"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "cozy",
+      "chill",
+      "social"
+    ],
+    "minutes": 150,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-14",
+    "confirmPattern": "montclair movie night",
+    "summary": "Free outdoor movies on summer Saturday nights in Montclair Village; bring beach chairs and a blanket.",
+    "note": "2027 dates not posted. In 2026 there were two, Saturday Aug 22 and Saturday Sept 12, at 7 PM, with food and lawn games.",
+    "url": "https://www.montclairvillage.com/cinema",
+    "sourceUrl": "https://www.montclairvillage.com/",
+    "status": "active",
+    "usualMonths": [
+      8,
+      9
+    ],
+    "usualTiming": "two Saturday nights in late summer",
+    "nextDates": null,
+    "dailyStart": "19:00",
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 37.82709,
+    "lng": -122.21056
+  },
+  {
+    "id": "taste-of-montclair-village-oakland",
+    "kind": "festival",
+    "name": "Taste of Montclair Village",
+    "venue": "Montclair Village",
+    "address": null,
+    "city": "Oakland",
+    "neighborhood": "Montclair",
+    "geocodeQuery": "La Salle Avenue and Moraga Avenue, Oakland, California",
+    "cost": {
+      "free": false,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Tasting passport required; in 2026 a package of four adult passports was $200"
+    },
+    "rsvpRequired": true,
+    "setting": "either",
+    "vibes": [
+      "social",
+      "cozy"
+    ],
+    "minutes": 180,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-14",
+    "confirmPattern": "taste of montclair",
+    "summary": "An evening tasting stroll through over 30 Montclair restaurants and shops, with craft beer, wine and live jazz.",
+    "note": "2027 date not posted. 2026 was Tuesday, April 7, 5 to 8 PM. Parking garage at 6235 La Salle Avenue.",
+    "url": "https://www.montclairvillage.com/taste",
+    "sourceUrl": "https://www.montclairvillage.com/",
+    "status": "active",
+    "usualMonths": [
+      4
+    ],
+    "usualTiming": "a weekday evening in early April",
+    "nextDates": null,
+    "dailyStart": "17:00",
+    "dailyEnd": "20:00",
+    "daysOfWeek": null,
+    "lat": 37.82648,
+    "lng": -122.21005
   }
 ]

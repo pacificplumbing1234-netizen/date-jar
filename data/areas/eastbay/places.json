@@ -546,5 +546,86 @@
     "geocodeQuery": "San Jose, California",
     "lat": 37.33617,
     "lng": -121.89059
+  },
+  {
+    "id": "downtown-hayward",
+    "name": "Downtown Hayward",
+    "aliases": [
+      "downtown hayward"
+    ],
+    "geocodeQuery": "Hayward City Hall, Hayward, California",
+    "lat": 37.6709,
+    "lng": -122.08577
+  },
+  {
+    "id": "san-lorenzo",
+    "name": "San Lorenzo",
+    "aliases": [
+      "san lorenzo"
+    ],
+    "geocodeQuery": "San Lorenzo, Alameda County, California",
+    "lat": 37.67359,
+    "lng": -122.13186
+  },
+  {
+    "id": "union-city",
+    "name": "Union City",
+    "aliases": [
+      "union city"
+    ],
+    "geocodeQuery": "Union City, California",
+    "wide": true,
+    "lat": 37.58726,
+    "lng": -122.02157
+  },
+  {
+    "id": "park-street-alameda",
+    "name": "Park Street, Alameda",
+    "aliases": [
+      "park street alameda"
+    ],
+    "geocodeQuery": "Alameda Theatre, Alameda, California",
+    "lat": 37.76477,
+    "lng": -122.24328
+  },
+  {
+    "id": "alameda-point",
+    "name": "Alameda Point",
+    "aliases": [
+      "alameda point"
+    ],
+    "geocodeQuery": "Alameda Point, Alameda, California",
+    "lat": 37.81158,
+    "lng": -122.30205
+  },
+  {
+    "id": "downtown-san-leandro",
+    "name": "Downtown San Leandro",
+    "aliases": [
+      "downtown san leandro"
+    ],
+    "geocodeQuery": "San Leandro City Hall, San Leandro, California",
+    "lat": 37.72854,
+    "lng": -122.15913
+  },
+  {
+    "id": "glenview-oakland",
+    "name": "Glenview, Oakland",
+    "aliases": [
+      "glenview"
+    ],
+    "geocodeQuery": "Glenview, Oakland, California",
+    "lat": 37.80724,
+    "lng": -122.22144
+  },
+  {
+    "id": "emeryville-public-market",
+    "name": "Emeryville Public Market",
+    "aliases": [
+      "public market emeryville"
+    ],
+    "geocodeQuery": "Public Market Emeryville, Emeryville, California",
+    "lat": 37.84049,
+    "lng": -122.2934
   }
 ]

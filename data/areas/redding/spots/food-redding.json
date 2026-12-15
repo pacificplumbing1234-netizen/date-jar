@@ -911,7 +911,8 @@
       ]
     },
     "lat": 40.58547,
-    "lng": -122.3901
+    "lng": -122.3901,
+    "cuisineFamily": "mexican-latin"
   },
   {
     "lastVerified": "2026-12-13",
@@ -1290,7 +1291,8 @@
       ]
     },
     "lat": 40.56549,
-    "lng": -122.35235
+    "lng": -122.35235,
+    "cuisineFamily": "indian"
   },
   {
     "lastVerified": "2026-12-13",
@@ -2306,7 +2308,8 @@
       "note": "The site shows two schedules; the header and footer say 8 am to 10 pm (9 pm Sunday), the Visit text says 7 am to 10 pm daily. Each stall keeps its own hours."
     },
     "lat": 40.5843,
-    "lng": -122.3905
+    "lng": -122.3905,
+    "cuisineFamily": "american"
   },
   {
     "lastVerified": "2026-12-13",
@@ -2378,6 +2381,7 @@
       ]
     },
     "lat": 40.61153,
-    "lng": -122.37899
+    "lng": -122.37899,
+    "cuisineFamily": "american"
   }
 ]

@@ -261,5 +261,84 @@
       "zone": "lake-merritt"
     },
     "notes": "Found by events:discover on 2026-12-13: offered by the page. 7 upcoming when found. Mostly for children; triage keeps the evenings for adults."
+  },
+  {
+    "id": "hayward-rec",
+    "name": "Hayward Area Recreation and Park District",
+    "url": "https://www.haywardrec.org/RSSFeed.aspx?ModID=58&CID=All-calendar.xml",
+    "homepage": "https://www.haywardrec.org",
+    "use": "events",
+    "originality": 2,
+    "enabled": true,
+    "dates": "fields",
+    "place": {
+      "city": "Hayward",
+      "zone": "hayward"
+    },
+    "notes": "Found by the calendar researcher on 2026-12-14: a CivicPlus calendar (dates in its own fields). 7 upcoming when found. Concerts and park events; office notices are dropped by triage."
+  },
+  {
+    "id": "bacds-berkeley-contra",
+    "name": "Bay Area Country Dance Society: Berkeley contra",
+    "url": "https://www.bacds.org/ical-series/BERK-CONTRA",
+    "homepage": "https://www.bacds.org/series/contra/berkeley_wed/",
+    "use": "events",
+    "originality": 3,
+    "enabled": true,
+    "format": "ics",
+    "dates": "event",
+    "place": {
+      "city": "Berkeley",
+      "zone": "berkeley"
+    },
+    "notes": "Found by the calendar researcher on 2026-12-14: the series' own iCalendar export. 10 upcoming when found. Wednesday contra dances with live music; beginners welcome."
+  },
+  {
+    "id": "bacds-east-bay-square",
+    "name": "Bay Area Country Dance Society: East Bay square dance",
+    "url": "https://www.bacds.org/ical-series/EB-SQUARE",
+    "homepage": "https://www.bacds.org/series/square/east-bay/",
+    "use": "events",
+    "originality": 3,
+    "enabled": true,
+    "format": "ics",
+    "dates": "event",
+    "place": {
+      "city": "Berkeley",
+      "zone": "berkeley"
+    },
+    "notes": "Found by the calendar researcher on 2026-12-14: the series' own iCalendar export. 4 upcoming when found."
+  },
+  {
+    "id": "temescal-district",
+    "name": "Temescal Telegraph Business Improvement District",
+    "url": "https://temescaldistrict.org/?ical=1",
+    "homepage": "https://temescaldistrict.org",
+    "use": "events",
+    "originality": 2,
+    "enabled": true,
+    "format": "ics",
+    "dates": "event",
+    "place": {
+      "city": "Oakland",
+      "zone": "temescal"
+    },
+    "notes": "Found by the calendar researcher on 2026-12-14: The Events Calendar export. 5 upcoming when found. Art shows and neighborhood events in Temescal."
+  },
+  {
+    "id": "downtown-alameda",
+    "name": "Downtown Alameda Business Association",
+    "url": "https://downtownalameda.com/calendar/?ical=1",
+    "homepage": "https://downtownalameda.com",
+    "use": "events",
+    "originality": 2,
+    "enabled": true,
+    "format": "ics",
+    "dates": "event",
+    "place": {
+      "city": "Alameda",
+      "zone": "park-street-alameda"
+    },
+    "notes": "Found by the calendar researcher on 2026-12-14: The Events Calendar export. 4 upcoming when found. Park Street events, the Alameda Theatre and holiday nights."
   }
 ]

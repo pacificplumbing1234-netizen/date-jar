@@ -217,7 +217,7 @@ An area may lower `minReviews` in its `area.json` (`"foodBar": { "minReviews": 3
 
 ## The rating key
 
-The checks need a Google Maps Platform key, which only Blake can make (it needs his Google account and a billing account). Until it exists nothing is asked and nothing changes.
+The checks need a Google Maps Platform key, which only Blake can make (it needs his Google account and a billing account). Until it exists nothing is asked and nothing changes. Blake decided on 2026-12-14 not to set one up ("I dont want to pay for google api"): food is chosen from independent press and guides that allow Claude-User, and from official pages, and the key is not offered again. The steps below stay for the record.
 
 1. In Google Cloud Console: make a project, set up billing, and switch on "Places API (New)".
 2. Make an API key and restrict it to Places API (New).

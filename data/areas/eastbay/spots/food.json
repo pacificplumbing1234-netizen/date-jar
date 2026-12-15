@@ -26,7 +26,7 @@
     "bestTime": "morning",
     "bookingNeeded": false,
     "bartFriendly": true,
-    "tips": "Brunch mains run $16 to $24.",
+    "tips": "Brunch mains run $18 to $24; lighter bites from $16.",
     "url": "https://oaklandchix.com",
     "sourceUrl": "https://www.berkeleyside.org/2026/11/19/chix-new-brunch-restaurant-old-oakland",
     "lastVerified": "2026-12-11",
@@ -1574,36 +1574,6 @@
     "lat": 37.78025,
     "lng": -122.31004,
     "noFixedHours": true
-  },
-  {
-    "id": "spirits-alley-alameda",
-    "kinds": [
-      "wine-cider-tasting"
-    ],
-    "name": "Spirits Alley (Alameda Point)",
-    "city": "Alameda",
-    "neighborhood": "Alameda Point",
-    "address": null,
-    "geocodeQuery": "Monarch Street, Alameda, California",
-    "cuisine": "Distilleries, wineries and breweries",
-    "cuisineFamily": "wine-drinks",
-    "costForTwo": null,
-    "setting": "either",
-    "vibes": [
-      "social",
-      "adventurous"
-    ],
-    "minutes": 150,
-    "bestTime": "sunset",
-    "bookingNeeded": false,
-    "bartFriendly": false,
-    "tips": "Check each tasting room's hours; some are reservation only.",
-    "url": "https://www.alamedaca.gov/RESIDENTS/Visiting-Alameda/Attractions-in-Alameda/Spirits-Alley",
-    "sourceUrl": "https://www.alamedaca.gov/RESIDENTS/Visiting-Alameda/Attractions-in-Alameda/Spirits-Alley",
-    "lastVerified": "2026-12-10",
-    "status": "active",
-    "lat": 37.78484,
-    "lng": -122.30847
   },
   {
     "id": "kitchen-on-fire-berkeley",

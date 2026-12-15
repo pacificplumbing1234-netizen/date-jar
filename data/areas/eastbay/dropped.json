@@ -1,0 +1,2015 @@
+[
+  {
+    "name": "Pegasus Books Downtown",
+    "city": "Berkeley",
+    "reason": "refused",
+    "note": "Its link pointed at pegasusbooks.com, a New York publisher; the store's own site (pegasusbookstore.com) refuses scripts, so it cannot be kept fresh.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Downtown Alameda Farmers' Market (Thursday)",
+    "city": "Alameda",
+    "reason": "unverifiable",
+    "note": "Listed on the association's market list (Thursdays 3 to 7 PM), but its own page returned a server error on both tries, so season and address could not be read.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Alameda Farmers' Market (Tuesday)",
+    "city": "Alameda",
+    "reason": "not-for-a-date",
+    "note": "Tuesday 9 AM to 1 PM; the Saturday edition of the same market is written instead.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Fruitvale Farmers Market",
+    "city": "Oakland",
+    "reason": "no-official-site",
+    "note": "The Unity Council's site has no page for a farmers market.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Mountain View Cemetery docent tours",
+    "city": "Oakland",
+    "reason": "refused",
+    "note": "mountainviewcemetery.org answered 403.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "OMCA White Elephant Sale and other OMCA programs",
+    "city": "Oakland",
+    "reason": "refused",
+    "note": "museumca.org answered 403 to a plain fetch; the existing OMCA rules were left unchanged.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "City of Oakland events and walking tours",
+    "city": "Oakland",
+    "reason": "refused",
+    "note": "oaklandca.gov answers 403, even for robots.txt.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "City of Alameda summer concerts and movies",
+    "city": "Alameda",
+    "reason": "refused",
+    "note": "alamedaca.gov answers 403, even for robots.txt.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "San Leandro Cherry Festival and city summer concerts",
+    "city": "San Leandro",
+    "reason": "refused",
+    "note": "sanleandro.org answers 403, even for robots.txt; no other official page found.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Cal Day",
+    "city": "Berkeley",
+    "reason": "not-for-a-date",
+    "note": "UC Berkeley's page now presents it as an event for newly admitted students and their families.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Dunsmuir Hellman Historic Estate holiday events",
+    "city": "Oakland",
+    "reason": "no-official-site",
+    "note": "dunsmuir.org now shows unrelated legal-advertising text.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Twinkle Tour at Meek Mansion (Hayward Area Historical Society)",
+    "city": "Hayward",
+    "reason": "unverifiable",
+    "note": "The holiday page gives its details only in images; worth a person checking by hand.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Santa on Solano",
+    "city": "Berkeley",
+    "reason": "not-for-a-date",
+    "note": "Free photos with Santa, Dec 19 and 20 at 1758 Solano Avenue; a family outing.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Sunday Irish Music Session at the Starry Plough",
+    "city": "Berkeley",
+    "reason": "unverifiable",
+    "note": "The pub's page gives no start time for the weekly session (its Monday ceili and Thursday funk night are written).",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Garden tours at the Alameda County Agricultural History Center",
+    "city": "Hayward",
+    "reason": "not-for-a-date",
+    "note": "Antique farm equipment and a demonstration garden in Meek Park; dates in a flyer.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Russell City Blues Festival",
+    "city": "Hayward",
+    "reason": "unverifiable",
+    "note": "No official page found; the address tried did not answer.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Castro Valley Fall Festival",
+    "city": "Castro Valley",
+    "reason": "unverifiable",
+    "note": "No official page found; the address tried did not answer.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Oakland Museum of California (OMCA)",
+    "city": "Oakland",
+    "reason": "refused",
+    "note": "museumca.org answered 403 with a bot check to a plain fetch and to WebFetch.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Phoebe A. Hearst Museum of Anthropology",
+    "city": "Berkeley",
+    "reason": "unverifiable",
+    "note": "Visit page says the gallery is currently closed and will reopen September 4, Fridays 12 to 4 only; no year given.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Gondola Servizio (Lake Merritt gondola)",
+    "city": "Oakland",
+    "reason": "stale",
+    "note": "Site still says it is closed for bookings due to Covid-19 and carries gambling spam; treat as closed.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Mountain View Cemetery",
+    "city": "Oakland",
+    "reason": "refused",
+    "note": "mountainviewcemetery.org answered 403 with a bot check.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "City of Oakland free walking tours",
+    "city": "Oakland",
+    "reason": "refused",
+    "note": "oaklandca.gov answered Access Denied (403) to the walking tours page.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Great Western Power Company (Touchstone climbing gym)",
+    "city": "Oakland",
+    "reason": "refused",
+    "note": "touchstoneclimbing.com answered 403 with a crawler check.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Cathedral of Christ the Light",
+    "city": "Oakland",
+    "reason": "refused",
+    "note": "ctlcathedral.org answered 403 with a bot check.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Oakland Fortune Factory",
+    "city": "Oakland",
+    "reason": "not-for-a-date",
+    "note": "Tours only for K-12 schools and youth groups; no walk-in tours.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Albany Bowl",
+    "city": "Albany",
+    "reason": "no-official-site",
+    "note": "albanybowl.com redirects to a domain seller (HugeDomains); no newspaper check made.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Plank (Jack London Square)",
+    "city": "Oakland",
+    "reason": "no-official-site",
+    "note": "plankoakland.com does not resolve; Visit Oakland still lists its bowling and bocce.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Peralta Hacienda Historical Park",
+    "city": "Oakland",
+    "reason": "no-official-site",
+    "note": "peraltahacienda.org did not resolve on two tries.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Black Liberation Walking Tour",
+    "city": "Oakland",
+    "reason": "unverifiable",
+    "note": "Own site (blwt.org) sells tickets but publishes no tour dates; footer dated 2022 to 2023.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Hayward Area Historical Society Museum of History and Culture",
+    "city": "Hayward",
+    "reason": "not-for-a-date",
+    "note": "Small second-floor gallery open Thursday to Saturday 11 to 3; fine, not a date.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Alameda Museum",
+    "city": "Alameda",
+    "reason": "not-for-a-date",
+    "note": "Small local history museum open Friday to Sunday afternoons only.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Alameda Naval Air Museum",
+    "city": "Alameda",
+    "reason": "no-official-site",
+    "note": "alamedanavalairmuseum.org did not resolve on two tries.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "UC Berkeley free guided campus walking tours",
+    "city": "Berkeley",
+    "reason": "not-for-a-date",
+    "note": "Student-led 9:30am admissions tours, registration required, none Dec 19 to Jan 3; aimed at prospective students.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Clockwise Escape Room",
+    "city": "Oakland",
+    "reason": "no-official-site",
+    "note": "No own site found; clockwiseescape.com is a Boise business.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Oakland California Temple Visitors' Center",
+    "city": "Oakland",
+    "reason": "refused",
+    "note": "churchofjesuschrist.org answered with a security block (471).",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Dave & Buster's Jack London Square",
+    "city": "Oakland",
+    "reason": "chain",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Emporium Oakland",
+    "city": "Oakland",
+    "reason": "chain",
+    "note": "Arcade bar chain with rooms in several states.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Dunsmuir Hellman Historic Estate",
+    "city": "Oakland",
+    "reason": "no-official-site",
+    "note": "dunsmuir.org now serves unrelated spam articles.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Chapel of the Chimes",
+    "city": "Oakland",
+    "reason": "no-official-site",
+    "note": "chapelofthechimes.com did not resolve on two tries.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Ardenwood Historic Farm",
+    "city": "Fremont",
+    "reason": "not-for-a-date",
+    "note": "Winter season: Patterson House and train closed; a children's farm outing until April.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Museum for Black Girls (Oakland)",
+    "city": "Oakland",
+    "reason": "not-for-a-date",
+    "note": "Multi-city photo-op pop-up at Jack London Square, open through summer 2027.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Five & Dime",
+    "city": "Oakland",
+    "reason": "not-for-a-date",
+    "note": "A sports pub with a few free arcade games; a bar, not a play pick.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Lightship Relief",
+    "city": "Oakland",
+    "reason": "closed",
+    "note": "Jack London Square says it has been a mariner training facility since 2012, not a public museum.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Endgame",
+    "city": "Oakland",
+    "reason": "no-official-site",
+    "note": "endgameoakland.com shows Squarespace Domain Not Claimed.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Tipsy Putt",
+    "city": "Emeryville",
+    "reason": "chain",
+    "note": "Mini golf bar with rooms in Sacramento, Monterey, South Lake Tahoe and Denver.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "AxeVentures",
+    "city": "Berkeley",
+    "reason": "chain",
+    "note": "Own site lists rooms in Berkeley, San Jose, San Diego, Oceanside, Los Angeles and Nashville.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "OCSC Sailing",
+    "city": "Berkeley",
+    "reason": "no-official-site",
+    "note": "ocsc.com redirects to a GoDaddy for-sale page; may have closed.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "kin (board game cafe, 1019 B St)",
+    "city": "Hayward",
+    "reason": "no-official-site",
+    "note": "No own site found by search or likely domains; directories disagree on whether it is open.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Pacific Pipe and The Oaks (Touchstone climbing gyms)",
+    "city": "Oakland",
+    "reason": "refused",
+    "note": "touchstoneclimbing.com answered 403 with a crawler check.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Aurora Theatre Company",
+    "city": "Berkeley",
+    "reason": "no-address",
+    "note": "Its site says it has no permanent home for now and has not announced shows.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "The New Parish",
+    "city": "Oakland",
+    "reason": "closed",
+    "note": "Its calendar lists no shows, and Oakland Theater Project calls 1743 San Pablo Ave the former home of The New Parish.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Cornerstone",
+    "city": "Berkeley",
+    "reason": "unverifiable",
+    "note": "Its own calendar lists nothing after November 12, 2026.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Freight & Salvage",
+    "city": "Berkeley",
+    "reason": "refused",
+    "note": "robots.txt answered 403 to a script.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "La Pena Cultural Center",
+    "city": "Berkeley",
+    "reason": "refused",
+    "note": "robots.txt answered 403 to a script.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Alameda Theatre & Cineplex",
+    "city": "Alameda",
+    "reason": "refused",
+    "note": "robots.txt disallows all but named search engines.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Douglas Morrisson Theatre",
+    "city": "Hayward",
+    "reason": "no-official-site",
+    "note": "Its old domain, dmtonline.org, is now an unrelated blog.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Books on B",
+    "city": "Hayward",
+    "reason": "refused",
+    "note": "Bot check (403).",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Mrs. Dalloway's Books",
+    "city": "Berkeley",
+    "reason": "refused",
+    "note": "Bot check (403).",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Marcus Books",
+    "city": "Oakland",
+    "reason": "refused",
+    "note": "Bot check (403).",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Laurel Book Store",
+    "city": "Oakland",
+    "reason": "no-official-site",
+    "note": "Its domain shows a registrar's expired-domain page.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Shawl-Anderson Dance Center",
+    "city": "Berkeley",
+    "reason": "not-for-a-date",
+    "note": "Technique classes; its beginning level asks for 1 to 3 years of dance or an intro course first.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Berkeley Playhouse",
+    "city": "Berkeley",
+    "reason": "not-for-a-date",
+    "note": "Family musicals and youth productions.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Octopus Literary Salon",
+    "city": "Oakland",
+    "reason": "closed",
+    "note": "Bay City News reported it closing in August 2019; no site found.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Allegro Ballroom",
+    "city": "Emeryville",
+    "reason": "no-official-site",
+    "note": "allegroballroom.net redirects to an unrelated site.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Eli's Mile High Club",
+    "city": "Oakland",
+    "reason": "unverifiable",
+    "note": "Its home page lists no upcoming shows and says the club is in danger of closing.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Chanticleers Theatre",
+    "city": "Castro Valley",
+    "reason": "no-address",
+    "note": "Its site (a ticketing page) gives no street address.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "The Stork Club",
+    "city": "Oakland",
+    "reason": "no-official-site",
+    "note": "storkcluboakland.com is a parked domain.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Geoffrey's Inner Circle",
+    "city": "Oakland",
+    "reason": "refused",
+    "note": "robots.txt disallows all.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Zocalo Coffeehouse",
+    "city": "San Leandro",
+    "reason": "refused",
+    "note": "Bot check (403).",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Made Up Theatre",
+    "city": "Fremont",
+    "reason": "refused",
+    "note": "The server closes the connection on a script.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "California Jazz Conservatory",
+    "city": "Berkeley",
+    "reason": "refused",
+    "note": "The server closes the connection on a script.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Crybaby",
+    "city": "Oakland",
+    "reason": "unverifiable",
+    "note": "No official site found; its Visit Oakland listing is gone (404).",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Kingfish Pub & Cafe",
+    "city": "Oakland",
+    "reason": "not-for-a-date",
+    "note": "A shuffleboard bar; its site lists no live music.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "University Press Books",
+    "city": "Berkeley",
+    "reason": "closed",
+    "note": "Its site says UPB closed after 49 years.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Era Art Bar",
+    "city": "Oakland",
+    "reason": "no-official-site",
+    "note": "eraartbar.com now belongs to an unrelated company.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "TheatreFirst",
+    "city": "Berkeley",
+    "reason": "no-official-site",
+    "note": "theatrefirst.com redirects to an unrelated gambling site.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Ragged Wing Ensemble",
+    "city": "Oakland",
+    "reason": "closed",
+    "note": "Its site says the company ran from 2004 to 2021.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Impact Theatre",
+    "city": "Berkeley",
+    "reason": "no-official-site",
+    "note": "impacttheatre.com is a parked domain.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "California Shakespeare Theater",
+    "city": "Orinda",
+    "reason": "no-official-site",
+    "note": "calshakes.org now serves an unrelated casino page.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Malonga Casquelourd Center for the Arts",
+    "city": "Oakland",
+    "reason": "refused",
+    "note": "oaklandca.gov robots.txt answered 403.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Builders Booksource",
+    "city": "Berkeley",
+    "reason": "refused",
+    "note": "429 on the first request.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Pegasus Books (Oakland)",
+    "city": "Oakland",
+    "reason": "refused",
+    "note": "pegasusbookstore.com shows a bot check (403).",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Starline Social Club",
+    "city": "Oakland",
+    "reason": "unverifiable",
+    "note": "Its calendar says there are no upcoming events.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "BrasArte",
+    "city": "Berkeley",
+    "reason": "refused",
+    "note": "The server closes the connection on a script.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "924 Gilman",
+    "city": "Berkeley",
+    "reason": "no-address",
+    "note": "Its home page gives only a P.O. box.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "The Night Light",
+    "city": "Oakland",
+    "reason": "unverifiable",
+    "note": "Its site answered with a server error (522).",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "A Great Good Place for Books",
+    "city": "Oakland",
+    "reason": "no-official-site",
+    "note": "No working site found; agreatgoodplace.com is parked.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Book Zoo",
+    "city": "Oakland",
+    "reason": "no-official-site",
+    "note": "No working site found; bookzoo.com is parked.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Jupiter",
+    "city": "Berkeley",
+    "reason": "duplicate",
+    "note": "A brewpub (food); its Wednesday jazz jam is already in the calendar.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Berkeley Piano Club",
+    "city": "Berkeley",
+    "reason": "not-for-a-date",
+    "note": "Its performances are for members and their guests.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "The Flight Deck",
+    "city": "Oakland",
+    "reason": "no-official-site",
+    "note": "theflightdeck.org redirects to an unrelated gambling site.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "East Bay Center for the Performing Arts",
+    "city": "Richmond",
+    "reason": "not-for-a-date",
+    "note": "Mainly youth classes and student performances.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Live Oak Laughs (Live Oak Theater)",
+    "city": "Berkeley",
+    "reason": "refused",
+    "note": "berkeleyca.gov answered 403.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Legionnaire Karaoke Saloon",
+    "city": "Oakland",
+    "reason": "not-for-a-date",
+    "note": "Karaoke bar; no kind in the catalog fits it.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Lulu's Little Kitchen",
+    "city": "Albany",
+    "reason": "refused",
+    "note": "Its site answered 403 with a bot check. New in 2025 and picked by The Infatuation and the East Bay Express: worth a person checking by hand.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Lao Thai Kitchen",
+    "city": "Albany",
+    "reason": "refused",
+    "note": "Its site closes the connection on our research client.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Iyasare",
+    "city": "Berkeley",
+    "reason": "refused",
+    "note": "Its site closes the connection on our research client. Michelin-listed: worth a person checking by hand.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Tigerlily",
+    "city": "Berkeley",
+    "reason": "unverifiable",
+    "note": "Its official site's security certificate has expired, so the page could not be opened.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Pho Ao Sen",
+    "city": "Albany",
+    "reason": "unverifiable",
+    "note": "Its site is drawn entirely by scripts and shows no text; not checked in a browser.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Boichik Bagels",
+    "city": "Berkeley",
+    "reason": "refused",
+    "note": "Its site answered 403 with a connection check.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Corso",
+    "city": "Berkeley",
+    "reason": "unverifiable",
+    "note": "Its official site would not complete a secure connection.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Liaison Bistro",
+    "city": "Berkeley",
+    "reason": "unverifiable",
+    "note": "Its official site would not complete a secure connection.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Rivoli",
+    "city": "Berkeley",
+    "reason": "no-official-site",
+    "note": "Its domain now shows a blank WordPress starter page with no hours or menu.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Crixa Cakes",
+    "city": "Berkeley",
+    "reason": "no-official-site",
+    "note": "Its old address now leads to a baking blog, not a shop page with hours.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "La Méditerranée",
+    "city": "Berkeley",
+    "reason": "chain",
+    "note": "Four locations under one name, three of them in San Francisco.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "5 Tacos & Beers",
+    "city": "Albany",
+    "reason": "chain",
+    "note": "Four locations under one name, reaching Walnut Creek and Sacramento.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Antojitos Guatemaltecos",
+    "city": "El Cerrito",
+    "reason": "no-official-site",
+    "note": "KQED's write-up links no site of its own; not searched further.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Lush Gelato",
+    "city": "Berkeley",
+    "reason": "closed",
+    "note": "Its own site now lists only a North Beach, San Francisco shop.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "China Village",
+    "city": "Albany",
+    "reason": "no-official-site",
+    "note": "Its domain now redirects to an unrelated spam site.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Best Friends",
+    "city": "Albany",
+    "reason": "duplicate",
+    "note": "A wine bar and bottle shop: left to the tasting-room slice.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Denica's Real Food Kitchen",
+    "city": "Castro Valley",
+    "reason": "chain",
+    "note": "Four kitchens under one name (Pleasanton, Dublin, Livermore, Castro Valley); breakfast and lunch only.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Kendejah Restaurant",
+    "city": "San Leandro",
+    "reason": "refused",
+    "note": "kendejahrestaurant.com answered 403; the older kendejahsanleandro.com is a parked domain for sale.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Storybook Bar & Kitchen",
+    "city": "Hayward",
+    "reason": "no-official-site",
+    "note": "storybookrestaurant.com, linked from the downtown directory, now serves gambling spam. Listed for Hayward Restaurant Month 2027; worth a person checking.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Noodles Pho Me",
+    "city": "San Leandro",
+    "reason": "closed",
+    "note": "KQED's Check, Please! index marks it closed.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Blue Crown Bar and Bistro",
+    "city": "Hayward",
+    "reason": "unverifiable",
+    "note": "Its site is a generated template page with only Monday to Wednesday hours and no menu.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Sourdough & Co.",
+    "city": "Hayward",
+    "reason": "chain",
+    "note": "Eleven locations.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Golden Safari",
+    "city": "Hayward",
+    "reason": "stale",
+    "note": "West African restaurant downtown; its site gives no hours and its newest post is from 2021.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Metro Taquero",
+    "city": "Hayward",
+    "reason": "not-for-a-date",
+    "note": "Fast-casual taqueria with five rooms in Hayward and San Leandro.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Mad Butter Bakery",
+    "city": "Hayward",
+    "reason": "no-official-site",
+    "note": "madbutterbakery.com shows only a private-site page.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "HL Peninsula",
+    "city": "Castro Valley",
+    "reason": "chain",
+    "note": "Five restaurants and a bakery under one name (South San Francisco, Burlingame, Milpitas, Castro Valley).",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Aama Kitchen",
+    "city": "Hayward",
+    "reason": "no-official-site",
+    "note": "aamakitchen.com has expired. Listed for Hayward Restaurant Month 2027.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "The Gurkha Kitchen",
+    "city": "Hayward",
+    "reason": "refused",
+    "note": "thegurkhaskitchen.com answered 403. Nepali; listed for Hayward Restaurant Month 2027.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Southern Comfort Kitchen",
+    "city": "Castro Valley",
+    "reason": "chain",
+    "note": "Four restaurants under one name (Castro Valley, Pleasant Hill, Alameda, San Jose) plus a food truck.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Bar Bay Grill",
+    "city": "Union City",
+    "reason": "no-official-site",
+    "note": "KQED Check, Please! (2022) links only Yelp; only delivery-app pages turn up. A sports bar with Asian fusion bites.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Macs By Icky Cafe",
+    "city": "Union City",
+    "reason": "no-official-site",
+    "note": "macsbyicky.com is a parked domain. Filipino dessert cafe KQED covered in 2024.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "The Grill by Miss G",
+    "city": "Hayward",
+    "reason": "no-official-site",
+    "note": "KQED (Feb 2025) calls it the Bay's rowdiest late-night Filipino barbecue, but it has only an Instagram page. Worth a person checking: open late Thursday to Saturday.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Castro Village Bowl (Lao and Thai kitchen)",
+    "city": "Castro Valley",
+    "reason": "no-official-site",
+    "note": "castrovillagebowl.com is a parked domain; KQED (Jan 2026) named its concession stand's Lao and Thai food.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Khao Hom",
+    "city": "Hayward",
+    "reason": "no-official-site",
+    "note": "Only a Toast ordering page; khaohom.com is for sale. Thai, listed for Hayward Restaurant Month 2027 with a $43 branzino. Worth a person checking.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Pupuseria Las Cabanas #2",
+    "city": "Hayward",
+    "reason": "duplicate",
+    "note": "Second room at 20501 Hesperian Blvd; the main room on Mission Blvd is written.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Pampas Cafe",
+    "city": "Castro Valley",
+    "reason": "unverifiable",
+    "note": "Argentine cafe at 22222 Redwood Rd; its Square site draws its hours with scripts and was not read. Worth a person checking.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Cordial Cellar and Lounge",
+    "city": "Castro Valley",
+    "reason": "unverifiable",
+    "note": "Wine bar and bottle shop; its site shows no text to a plain fetch. Worth a person checking.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Rigatoni's",
+    "city": "Castro Valley",
+    "reason": "not-for-a-date",
+    "note": "Family Italian with party-pan catering, sister to the Strizzi's restaurants.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Emil Villa's California BBQ",
+    "city": "Hayward",
+    "reason": "not-for-a-date",
+    "note": "Long-running BBQ, pies and breakfast house (daily 8 am to 9 pm); casual rather than a date.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Rolla Cabin",
+    "city": "Hayward",
+    "reason": "not-for-a-date",
+    "note": "Ramen and rolls aimed at takeout; dinner ends at 8 pm most nights.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Tribu Grill",
+    "city": "Union City",
+    "reason": "refused",
+    "note": "tribugrill.com answered 403.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Con Azucar Cafe",
+    "city": "Hayward",
+    "reason": "chain",
+    "note": "A franchise with branches beyond the area.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Obento",
+    "city": "Hayward",
+    "reason": "not-for-a-date",
+    "note": "Grab-and-go sushi and bento, closes at 6 pm.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Joaquin Deli",
+    "city": "San Leandro",
+    "reason": "not-for-a-date",
+    "note": "Sandwich and catering deli.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Chef's Experience China Bistro",
+    "city": "Hayward",
+    "reason": "unverifiable",
+    "note": "Its site gives only an address and phone, no hours or menu.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Neumanali",
+    "city": "Hayward",
+    "reason": "refused",
+    "note": "neumanali.com answered 403.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Tasty Szechuan",
+    "city": "Hayward",
+    "reason": "refused",
+    "note": "tastyszechuan.com answered 429. Listed for Hayward Restaurant Month 2027.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Da Good Vibes",
+    "city": "Union City",
+    "reason": "no-official-site",
+    "note": "KQED (Nov 2026) links only an Instagram page; the Birdhaus Beer Garden site next door shows no text. Closes by 8 pm.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Cholita Linda",
+    "city": "Alameda",
+    "reason": "chain",
+    "note": "Its site lists five locations, in Alameda, San Francisco, Walnut Creek, Berkeley and Mill Valley.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Burma Superstar (Alameda)",
+    "city": "Alameda",
+    "reason": "chain",
+    "note": "Several locations beyond the East Bay.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Ark",
+    "city": "Alameda",
+    "reason": "refused",
+    "note": "Its site answered with a 429 bot checkpoint.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "East Ocean Seafood Restaurant",
+    "city": "Alameda",
+    "reason": "refused",
+    "note": "Its site answered with a 403 bot check.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Sidestreet Pho",
+    "city": "Alameda",
+    "reason": "refused",
+    "note": "Its site answered with a 403 bot check.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Ole's Waffle Shop",
+    "city": "Alameda",
+    "reason": "unverifiable",
+    "note": "Its site says it is a website concept whose business information is still to be verified, and it gives no hours.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Julie's Coffee & Tea Garden",
+    "city": "Alameda",
+    "reason": "not-for-a-date",
+    "note": "A coffee and tea house; the brief leaves coffee shops out.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Puerto Rican Street Cuisine",
+    "city": "Oakland",
+    "reason": "no-official-site",
+    "note": "Its domain shows a Wix connect-your-domain error page.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Cocobreeze",
+    "city": "Oakland",
+    "reason": "no-official-site",
+    "note": "Its site did not answer.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Lucky Three Seven",
+    "city": "Oakland",
+    "reason": "no-official-site",
+    "note": "The only site is a user-generated page that says it is not the restaurant.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Taqueria El Paisa",
+    "city": "Oakland",
+    "reason": "no-official-site",
+    "note": "Michelin and The Infatuation pick it, but no site of its own was found (only Yelp and social pages). Worth a person checking.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Banh Mi Ba Le",
+    "city": "Oakland",
+    "reason": "no-official-site",
+    "note": "Only a third-party listing site.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Aguachiles El Tamarindo",
+    "city": "Oakland",
+    "reason": "no-official-site",
+    "note": "Facebook page only.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Nieves Cinco de Mayo",
+    "city": "Oakland",
+    "reason": "no-official-site",
+    "note": "Fruitvale ice cream shop; no site of its own found.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Dixon's Restaurant",
+    "city": "Oakland",
+    "reason": "no-official-site",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "La Grana Fish",
+    "city": "Oakland",
+    "reason": "no-official-site",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "El Huarache Azteca",
+    "city": "Oakland",
+    "reason": "no-official-site",
+    "note": "The matching domain belongs to a restaurant in Mexico.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "La Torta Loca",
+    "city": "Oakland",
+    "reason": "no-official-site",
+    "note": "Its domain is parked.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Blackberry Bistro",
+    "city": "Oakland",
+    "reason": "no-official-site",
+    "note": "Its domain is parked at GoDaddy; may have closed.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Bellanico",
+    "city": "Oakland",
+    "reason": "no-official-site",
+    "note": "No site found; bellanico.com belongs to an unrelated frozen-vegetable company.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Perle",
+    "city": "Oakland",
+    "reason": "no-official-site",
+    "note": "Montclair wine bar; one domain redirects to a spam site and the other does not answer.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Kotobuki",
+    "city": "Oakland",
+    "reason": "no-official-site",
+    "note": "Montclair; its site did not answer.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Daughter Thai Kitchen (Montclair)",
+    "city": "Oakland",
+    "reason": "refused",
+    "note": "Its site answered with a 403 bot check.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Gokakui Sushi",
+    "city": "Oakland",
+    "reason": "refused",
+    "note": "Its site answered with a 403 bot check.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Himalayan Curry House",
+    "city": "Oakland",
+    "reason": "refused",
+    "note": "Its site answered with a 429 bot checkpoint.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "5 Spiced Kitchen",
+    "city": "Oakland",
+    "reason": "refused",
+    "note": "Its site answered with a 429 bot checkpoint.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Golondrinas Mexican Grill",
+    "city": "Oakland",
+    "reason": "refused",
+    "note": "Laurel; its site answered with a 403 bot check.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Mom's Bun Mi",
+    "city": "Oakland",
+    "reason": "refused",
+    "note": "Its site answered with a 403 bot check.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Bun Bo Hue An Nam",
+    "city": "Oakland",
+    "reason": "refused",
+    "note": "Its robots.txt disallows all agents.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "La Farine (Dimond)",
+    "city": "Oakland",
+    "reason": "unverifiable",
+    "note": "Its site returned a server error.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Full Belly Bakery",
+    "city": "Oakland",
+    "reason": "not-for-a-date",
+    "note": "A designer cake studio, mostly preorders; the shop posts days but no hours.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Utzutzu",
+    "city": "Alameda",
+    "reason": "no-official-site",
+    "note": "Michelin-listed sushi counter; only a Resy page, no site of its own. Worth a person checking.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Ones Cafe and Bakery",
+    "city": "Alameda",
+    "reason": "no-official-site",
+    "note": "On The Infatuation hit list; no site found and onescafe.com is parked.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Leña",
+    "city": "Alameda",
+    "reason": "no-address",
+    "note": "New Mexican restaurant (East Bay Express, May 2026); its site shows no address, hours or menu yet.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Macondo Colombian Fusion",
+    "city": "Alameda",
+    "reason": "unverifiable",
+    "note": "Its site still carries template text and placeholder hours; it calls itself pick-up and takeout.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Bangkok Rush Thai Kitchen",
+    "city": "Alameda",
+    "reason": "not-for-a-date",
+    "note": "A home kitchen taking preorders for next-day pickup.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "C'era Una Volta",
+    "city": "Alameda",
+    "reason": "not-for-a-date",
+    "note": "Now a take-out and catering kitchen at a soccer center.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Pizzeria Pappo",
+    "city": "Alameda",
+    "reason": "refused",
+    "note": "Its site answered with a 403 bot check.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Mama Papa Lithuania",
+    "city": "Alameda",
+    "reason": "refused",
+    "note": "Its site answered with a 403 bot check.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Feel Good Bakery",
+    "city": "Alameda",
+    "reason": "refused",
+    "note": "Its robots.txt disallows all agents and the store page is unavailable.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Wescafe",
+    "city": "Alameda",
+    "reason": "not-for-a-date",
+    "note": "A neighborhood coffee cafe and diner.",
+    "checked": "2026-12-14"
+  },
+  {
+    "city": "Oakland",
+    "checked": "2026-12-14",
+    "name": "Pomet",
+    "reason": "refused",
+    "note": "Its site answered robots.txt with a 403. Michelin and Time Out pick on Piedmont Ave; worth a person checking."
+  },
+  {
+    "city": "Oakland",
+    "checked": "2026-12-14",
+    "name": "Tacos Oscar",
+    "reason": "refused",
+    "note": "Its site answered robots.txt with a 403. Michelin Bib Gourmand; worth a person checking."
+  },
+  {
+    "city": "Oakland",
+    "checked": "2026-12-14",
+    "name": "Wood Tavern",
+    "reason": "closed",
+    "note": "Its own site says it is closing at the end of 2026 after nearly 20 years."
+  },
+  {
+    "city": "Oakland",
+    "checked": "2026-12-14",
+    "name": "Smelly's Creole Catering",
+    "reason": "refused",
+    "note": "Its robots.txt disallows all paths."
+  },
+  {
+    "city": "Oakland",
+    "checked": "2026-12-14",
+    "name": "Cafe Colucci",
+    "reason": "refused",
+    "note": "Its site returned a 403 bot check."
+  },
+  {
+    "city": "Oakland",
+    "checked": "2026-12-14",
+    "name": "Cenaduria Elvira",
+    "reason": "refused",
+    "note": "Its site returned a 403 bot check. New in Jack London Square; worth a person checking."
+  },
+  {
+    "city": "Oakland",
+    "checked": "2026-12-14",
+    "name": "World Famous HotBoys",
+    "reason": "chain",
+    "note": "Its own site lists locations across California and Indiana."
+  },
+  {
+    "city": "Oakland",
+    "checked": "2026-12-14",
+    "name": "Mensho Oakland",
+    "reason": "chain",
+    "note": "Its own site lists Tokyo, San Francisco and Oakland shops."
+  },
+  {
+    "city": "Oakland",
+    "checked": "2026-12-14",
+    "name": "Pomella",
+    "reason": "no-official-site",
+    "note": "Its domain now shows an unrelated site."
+  },
+  {
+    "city": "Oakland",
+    "checked": "2026-12-14",
+    "name": "alaMar Dominican Kitchen",
+    "reason": "no-official-site",
+    "note": "Its domain does not resolve."
+  },
+  {
+    "city": "Oakland",
+    "checked": "2026-12-14",
+    "name": "Lovely's",
+    "reason": "unverifiable",
+    "note": "Its site refused connections twice. Infatuation and East Bay Express pick in Uptown; worth a person checking."
+  },
+  {
+    "city": "Oakland",
+    "checked": "2026-12-14",
+    "name": "Peony Seafood Restaurant",
+    "reason": "no-official-site",
+    "note": "Its domain redirects to an unrelated gambling site."
+  },
+  {
+    "city": "Oakland",
+    "checked": "2026-12-14",
+    "name": "Aburaya",
+    "reason": "refused",
+    "note": "Its site answered robots.txt with a 403."
+  },
+  {
+    "city": "Oakland",
+    "checked": "2026-12-14",
+    "name": "Sideshow Kitchen",
+    "reason": "refused",
+    "note": "Its site answered robots.txt with a 403."
+  },
+  {
+    "city": "Oakland",
+    "checked": "2026-12-14",
+    "name": "Colonial Donuts",
+    "reason": "no-official-site",
+    "note": "Its domain is a parked page, though East Bay Express readers named it in 2026."
+  },
+  {
+    "city": "Oakland",
+    "checked": "2026-12-14",
+    "name": "Grand Opening",
+    "reason": "not-for-a-date",
+    "note": "West Oakland bakery that sells by pre-order pickup only."
+  },
+  {
+    "city": "Oakland",
+    "checked": "2026-12-14",
+    "name": "Studio Estepan",
+    "reason": "not-for-a-date",
+    "note": "Bakery that opens only on certain Saturdays announced on Instagram."
+  },
+  {
+    "city": "Oakland",
+    "checked": "2026-12-14",
+    "name": "Horn Barbecue",
+    "reason": "unverifiable",
+    "note": "Its site now shows catering and holiday preorders, with no restaurant hours."
+  },
+  {
+    "city": "Oakland",
+    "checked": "2026-12-14",
+    "name": "Lion Dance Cafe",
+    "reason": "unverifiable",
+    "note": "Its site shows events and a cookbook, with no restaurant hours."
+  },
+  {
+    "city": "Oakland",
+    "checked": "2026-12-14",
+    "name": "Daytrip Counter",
+    "reason": "not-for-a-date",
+    "note": "Daytrip reopened as a fast-casual salad and chicken counter."
+  },
+  {
+    "city": "Oakland",
+    "checked": "2026-12-14",
+    "name": "Cholita Linda",
+    "reason": "chain",
+    "note": "Its own site lists Oakland, Alameda, San Francisco and Walnut Creek."
+  },
+  {
+    "city": "Oakland",
+    "checked": "2026-12-14",
+    "name": "Square Pie Guys",
+    "reason": "chain",
+    "note": "Its own site lists five shops across SF, Oakland, Walnut Creek and Campbell."
+  },
+  {
+    "city": "Oakland",
+    "checked": "2026-12-14",
+    "name": "Rico Rico Taco",
+    "reason": "refused",
+    "note": "Its site returned a 403 bot check."
+  },
+  {
+    "city": "Oakland",
+    "checked": "2026-12-14",
+    "name": "Gregoire",
+    "reason": "refused",
+    "note": "Its site returned a 403 bot check."
+  },
+  {
+    "city": "Oakland",
+    "checked": "2026-12-14",
+    "name": "Pyeong Chang Tofu",
+    "reason": "no-official-site",
+    "note": "Its domain is for sale."
+  },
+  {
+    "city": "Oakland",
+    "checked": "2026-12-14",
+    "name": "Doughnut Dolly",
+    "reason": "no-official-site",
+    "note": "Its domain redirects to an unrelated gambling site."
+  },
+  {
+    "city": "Oakland",
+    "checked": "2026-12-14",
+    "name": "Curbside Creamery",
+    "reason": "no-official-site",
+    "note": "Its domain is for sale."
+  },
+  {
+    "city": "Oakland",
+    "checked": "2026-12-14",
+    "name": "Xolo Taqueria",
+    "reason": "unverifiable",
+    "note": "Its site gives the address but no hours."
+  },
+  {
+    "city": "Emeryville",
+    "checked": "2026-12-14",
+    "name": "Rotten City Pizza",
+    "reason": "unverifiable",
+    "note": "Only an online ordering page with hours that disagree with themselves."
+  },
+  {
+    "city": "Emeryville",
+    "checked": "2026-12-14",
+    "name": "Honor Kitchen & Cocktails",
+    "reason": "no-official-site",
+    "note": "Only third-party ordering pages found."
+  },
+  {
+    "city": "Emeryville",
+    "checked": "2026-12-14",
+    "name": "Comeback Cafe",
+    "reason": "not-for-a-date",
+    "note": "Takeout-focused counter; its site did not answer."
+  },
+  {
+    "city": "Emeryville",
+    "checked": "2026-12-14",
+    "name": "The Sunday",
+    "reason": "no-official-site",
+    "note": "The only site found looks generated by a third party."
+  },
+  {
+    "city": "Emeryville",
+    "checked": "2026-12-14",
+    "name": "Minnie Bell's Soul Movement",
+    "reason": "not-for-a-date",
+    "note": "A stall in the Emeryville Public Market food hall."
+  },
+  {
+    "city": "Oakland",
+    "checked": "2026-12-14",
+    "name": "Bakesale Betty",
+    "reason": "unverifiable",
+    "note": "Closed for winter break until January 7; its site shows no regular hours meanwhile."
+  },
+  {
+    "city": "Oakland",
+    "checked": "2026-12-14",
+    "name": "Poppy Bagels",
+    "reason": "unverifiable",
+    "note": "Its site gives no hours."
+  },
+  {
+    "city": "Oakland",
+    "checked": "2026-12-14",
+    "name": "Mujiri",
+    "reason": "refused",
+    "note": "Its site returned a 403 bot check."
+  },
+  {
+    "city": "Oakland",
+    "checked": "2026-12-14",
+    "name": "La Santa Torta",
+    "reason": "refused",
+    "note": "Its site returned a 403."
+  },
+  {
+    "city": "Oakland",
+    "checked": "2026-12-14",
+    "name": "Ain't Normal Cafe",
+    "reason": "not-for-a-date",
+    "note": "A coffee and espresso bar."
+  },
+  {
+    "city": "Oakland",
+    "checked": "2026-12-14",
+    "name": "TrueBurger",
+    "reason": "not-for-a-date",
+    "note": "Family burger counter."
+  },
+  {
+    "city": "Oakland",
+    "checked": "2026-12-14",
+    "name": "Violetta Pizzeria",
+    "reason": "unverifiable",
+    "note": "No official site found; its Visit Oakland listing is gone."
+  },
+  {
+    "city": "Oakland",
+    "checked": "2026-12-14",
+    "name": "Delage",
+    "reason": "no-official-site",
+    "note": "No official site found for Delage in Old Oakland."
+  },
+  {
+    "city": "Oakland",
+    "checked": "2026-12-14",
+    "name": "Tao Yuen Pastry",
+    "reason": "no-official-site",
+    "note": "No official site found for the Chinatown bakery."
+  },
+  {
+    "name": "Redtail, Brandon and Loggers Loop (Anthony Chabot Regional Park)",
+    "city": "Castro Valley",
+    "reason": "unverifiable",
+    "note": "Park page lists Redtail Trail closed between Brandon and Grass Valley trails after storms; could not confirm the route avoids it.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Dotson Family Marsh and Bay Trail route (Point Pinole Regional Shoreline)",
+    "city": "Richmond",
+    "reason": "unverifiable",
+    "note": "The 2025 guidebook page prints two overlapping versions with different fees and extensions.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Temescal lake loop (Temescal Regional Recreation Area)",
+    "city": "Oakland",
+    "reason": "duplicate",
+    "note": "Trails Challenge lake loop is the same outing as the catalog's Lake Temescal.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "McKay sidewalk to Bay Trail (Crown Memorial State Beach)",
+    "city": "Alameda",
+    "reason": "duplicate",
+    "note": "A 1.1 mile stretch of the beach path already in the catalog.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Albany Beach to Gilman Street and Brickyard Cove (McLaughlin Eastshore State Park)",
+    "city": "Berkeley",
+    "reason": "duplicate",
+    "note": "Both are stretches of the Eastshore Bay Trail already in the catalog.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Wildcat Creek and North Richmond trails easy loop (Wildcat Canyon Regional Park)",
+    "city": "Richmond",
+    "reason": "duplicate",
+    "note": "A one mile loop around Alvarado Park, already in the catalog.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Chabot-to-Garin Regional Trail from Cull Canyon",
+    "city": "Castro Valley",
+    "reason": "not-for-a-date",
+    "note": "14 miles, crosses private land and needs an EBMUD permit.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Leona Canyon Regional Open Space Preserve",
+    "city": "Oakland",
+    "reason": "not-for-a-date",
+    "note": "No facilities; the only stated route is a one mile educators' walk.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Shady Canyon and Newt Pond Trail (Five Canyons Open Space)",
+    "city": "Castro Valley",
+    "reason": "not-for-a-date",
+    "note": "A short neighborhood open space loop; merely fine.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Dry Creek Garden (Dry Creek Pioneer Regional Park)",
+    "city": "Union City",
+    "reason": "closed",
+    "note": "Closed for storm damage until further notice.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Tidewater Boating Center",
+    "city": "Oakland",
+    "reason": "not-for-a-date",
+    "note": "A launch dock for your own boat; no rentals listed.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Lake Chabot bicycle loop",
+    "city": "Castro Valley",
+    "reason": "not-for-a-date",
+    "note": "12.42 miles on fire roads, not a paved ride.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Albany Hill",
+    "city": "Albany",
+    "reason": "no-address",
+    "note": "City page gives no address, hours or trail details.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Kaiser Center Roof Garden",
+    "city": "Oakland",
+    "reason": "no-official-site",
+    "note": "Only wikis and old listings; no current official page.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Marina Park (San Leandro)",
+    "city": "San Leandro",
+    "reason": "refused",
+    "note": "sanleandro.org refuses robots.txt with 403.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "UC Aquatic Center kayak and paddleboard rentals",
+    "city": "Berkeley",
+    "reason": "unverifiable",
+    "note": "Closed for winter; its pages give two addresses and a stale reopening date.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Hangar 1 Distillery",
+    "city": "Alameda",
+    "reason": "refused",
+    "note": "hangarone.com answered 403 to a plain request and to robots.txt.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Almanac Beer Co. (West Oakland Clubhouse)",
+    "city": "Oakland",
+    "reason": "duplicate",
+    "note": "Second room of Almanac, at 1640-A 18th Street; the Alameda brewery and beer garden is written.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Alameda Island Brewing Company",
+    "city": "Alameda",
+    "reason": "not-for-a-date",
+    "note": "A Park Street taproom built around game-day screenings and trivia, with no kitchen and no independent pick.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "The Rake at Admiral Maltings",
+    "city": "Alameda",
+    "reason": "closed",
+    "note": "Its site now shows only a 'Thank You' page with the logo: no hours, menu or address.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Cellarmaker Brewing (Berkeley taproom)",
+    "city": "Berkeley",
+    "reason": "duplicate",
+    "note": "Same brewery as the Oakland House of Pizza, which is written; the Berkeley room at 940 Parker St is open Wednesday to Sunday.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Ghost Town Brewing (Laurel Biergarten and Kitchen)",
+    "city": "Oakland",
+    "reason": "duplicate",
+    "note": "Second room in the same town; the West Oakland brewery is written.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Den Sake Brewery",
+    "city": "Oakland",
+    "reason": "not-for-a-date",
+    "note": "Its site lists only the brewery address and says no tours are offered; no tasting room or hours.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Les Lunes Wine",
+    "city": "Richmond",
+    "reason": "unverifiable",
+    "note": "Its site gives the cellar address but no public tasting room or hours.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Armistice Brewing",
+    "city": "Richmond",
+    "reason": "not-for-a-date",
+    "note": "A burger-and-game-day taproom (opens early for NFL Sundays) with no independent pick found; East Brother and Windchaser cover Richmond.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Fieldwork Brewing",
+    "city": "Berkeley",
+    "reason": "chain",
+    "note": "Eleven locations in nine towns, from Santa Rosa to Sacramento.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "The Rare Barrel",
+    "city": "Berkeley",
+    "reason": "no-official-site",
+    "note": "therarebarrel.com fails its secure connection; no working official page.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Linden Street Brewery",
+    "city": "Oakland",
+    "reason": "no-official-site",
+    "note": "lindenstreetbrewery.com redirects to a parked lander page.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Original Pattern Brewing",
+    "city": "Oakland",
+    "reason": "no-official-site",
+    "note": "originalpattern.com is listed for sale.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Campovida",
+    "city": "Oakland",
+    "reason": "refused",
+    "note": "campovida.com answered 403.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Takara Sake USA",
+    "city": "Berkeley",
+    "reason": "refused",
+    "note": "takarasake.com answered 403 to the page and to robots.txt.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Two Mile Wines",
+    "city": "Oakland",
+    "reason": "no-official-site",
+    "note": "twomilewines.com answers 402 (store unavailable).",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Tintype Winery",
+    "city": "Oakland",
+    "reason": "no-official-site",
+    "note": "tintypewinery.com answers 404 on its home page.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Cote West Winery",
+    "city": "Oakland",
+    "reason": "no-official-site",
+    "note": "cotewest.com resets the connection; no working official page.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Blue Ox Wine Co.",
+    "city": "Berkeley",
+    "reason": "no-official-site",
+    "note": "blueoxwine.com does not resolve, and blueoxwineco.com points to an unrelated page.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Lusu Cellars",
+    "city": "Berkeley",
+    "reason": "closed",
+    "note": "Its visit page says it is currently closed for tastings.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Vinca Minor",
+    "city": "Berkeley",
+    "reason": "not-for-a-date",
+    "note": "Sold to a mailing list and restaurants; its site shows no tasting room, and vincaminor.com is for sale.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Rock Wall Wine Co.",
+    "city": "Alameda",
+    "reason": "no-official-site",
+    "note": "rockwallwines.com no longer resolves.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Building 43 Winery",
+    "city": "Alameda",
+    "reason": "no-official-site",
+    "note": "building43winery.com fails its secure connection; no working official page found.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Periscope Cellars",
+    "city": "Emeryville",
+    "reason": "no-official-site",
+    "note": "periscopecellars.com does not resolve.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Cleophus Quealy Beer Co.",
+    "city": "San Leandro",
+    "reason": "no-official-site",
+    "note": "cleophusquealy.com does not resolve and cqbeer.com is for sale.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Novel Brewing Co.",
+    "city": "Oakland",
+    "reason": "no-official-site",
+    "note": "novelbrewing.com does not resolve.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Federation Brewing",
+    "city": "Oakland",
+    "reason": "no-official-site",
+    "note": "federationbrewing.com timed out; no working official page.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Riggers Loft Wine Company (R&B Cellars)",
+    "city": "Richmond",
+    "reason": "no-official-site",
+    "note": "rbcellars.com shows only 'Website currently on hold'.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Elevation 66 Brewing",
+    "city": "El Cerrito",
+    "reason": "no-official-site",
+    "note": "elevation66.com now serves another business's certificate.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Oakland Spirits Company",
+    "city": "Oakland",
+    "reason": "no-official-site",
+    "note": "oaklandspirits.com serves a certificate for another name; no working official page.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "TwiningVine Winery",
+    "city": "Castro Valley",
+    "reason": "closed",
+    "note": "Open only on set weekends from March to September (a calendar item); its site says closed until 2027.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "21st Amendment Brewery (San Leandro taproom)",
+    "city": "San Leandro",
+    "reason": "closed",
+    "note": "Its taproom page now answers 404 and the site lists no taproom.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "CoCo Noir Wine Shop & Bar",
+    "city": "Oakland",
+    "reason": "unverifiable",
+    "note": "coconoirwineshop.com is an unfilled template with no address or hours; coconoirwine.com is a dead Wix domain.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Vinyl Wine Bar & Shop",
+    "city": "Alameda",
+    "reason": "no-official-site",
+    "note": "vinylwinebar.com redirects to a parked lander page.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "SideTrack Mead",
+    "city": "Richmond",
+    "reason": "unverifiable",
+    "note": "The East Bay Express (August 2026) says its meads are sold on tap and in markets; no tasting room named.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Palomares Winery",
+    "city": "Castro Valley",
+    "reason": "no-official-site",
+    "note": "No working site found at palomareswinery.com.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Maitre de Chai",
+    "city": "Berkeley",
+    "reason": "no-official-site",
+    "note": "maitredechai.com redirects to a parked lander page.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "JC Cellars",
+    "city": "Oakland",
+    "reason": "no-official-site",
+    "note": "jccellars.com redirects to a parked lander page.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Cafe Jolie Petit",
+    "city": "Alameda",
+    "reason": "duplicate",
+    "note": "A second room of Cafe Jolie in the same town; the main cafe is in.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Spirits Alley (Alameda Point)",
+    "city": "Alameda",
+    "reason": "refused",
+    "note": "The City of Alameda's page refuses Claude-User, and several of the distilleries it lists have closed (December 2026); the ones still pouring are their own entries.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "USS Hornet Sea, Air and Space Museum",
+    "city": "Alameda",
+    "reason": "refused",
+    "note": "Its site answers scripts with 403 (December 2026), so it cannot be kept fresh.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Grégoire",
+    "city": "Berkeley",
+    "reason": "refused",
+    "note": "Its site answers scripts with 403 (December 2026).",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Berkeley Repertory Theatre",
+    "city": "Berkeley",
+    "reason": "refused",
+    "note": "Its site puts scripts behind a bot check (December 2026); its shows can still reach What's on through listings.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Friday Nights at OMCA with Off the Grid",
+    "city": "Oakland",
+    "reason": "refused",
+    "note": "The Oakland Museum's site answers scripts with 403 (December 2026).",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "OMCA Free First Sundays",
+    "city": "Oakland",
+    "reason": "refused",
+    "note": "The Oakland Museum's site answers scripts with 403 (December 2026).",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Chez Panisse (downstairs Restaurant)",
+    "city": "Berkeley",
+    "reason": "duplicate",
+    "note": "One place under the Chez Panisse roof is listed (the café); its tip names the downstairs restaurant and Bar Panisse.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Bar Panisse",
+    "city": "Berkeley",
+    "reason": "duplicate",
+    "note": "One place under the Chez Panisse roof is listed (the café); its tip names the downstairs restaurant and Bar Panisse.",
+    "checked": "2026-12-14"
+  }
+]

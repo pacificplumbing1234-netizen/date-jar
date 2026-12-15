@@ -1,0 +1,1498 @@
+[
+  {
+    "id": "st-george-spirits-alameda",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "St. George Spirits",
+    "city": "Alameda",
+    "neighborhood": "Alameda Point (Spirits Alley)",
+    "address": "2601 Monarch Street",
+    "geocodeQuery": "2601 Monarch Street, Alameda, California",
+    "cuisine": "Distillery tasting room and bottle shop",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "adventurous",
+      "social"
+    ],
+    "minutes": 75,
+    "bestTime": null,
+    "bookingNeeded": false,
+    "tips": "Walk-ins only when space allows; reserve a tasting or tour on their site.",
+    "url": "https://stgeorgespirits.com/visit",
+    "sourceUrl": "https://eastbayexpress.com/brews-with-a-view-in-alameda-plentiful-parking-and-hundreds-of-outdoor-seats/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "12:00",
+            "18:00"
+          ]
+        ],
+        [],
+        [],
+        [
+          [
+            "14:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "14:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "14:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "18:00"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-24",
+          "to": "2026-12-25"
+        },
+        {
+          "from": "2027-01-01",
+          "to": "2027-01-01"
+        },
+        {
+          "from": "2027-01-04",
+          "to": "2027-01-08"
+        }
+      ],
+      "note": "Extra holiday days on Monday December 21 and Tuesday December 22; see the site for those hours."
+    },
+    "lat": 37.78764,
+    "lng": -122.30926
+  },
+  {
+    "id": "faction-brewing-alameda",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "Faction Brewing",
+    "city": "Alameda",
+    "neighborhood": "Alameda Point (Spirits Alley)",
+    "address": "2501 Monarch St.",
+    "geocodeQuery": "2501 Monarch Street, Alameda, California",
+    "cuisine": "Brewery taproom",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 90,
+    "bestTime": "sunset",
+    "bookingNeeded": false,
+    "tips": "Skyline-view patio facing San Francisco; bring your own food; open until 9 pm except Sundays.",
+    "url": "https://www.factionbrewing.com/visit",
+    "sourceUrl": "https://eastbayexpress.com/brews-with-a-view-in-alameda-plentiful-parking-and-hundreds-of-outdoor-seats/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "12:00",
+            "20:00"
+          ]
+        ],
+        [],
+        [],
+        [
+          [
+            "14:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "14:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "21:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.78639,
+    "lng": -122.30936
+  },
+  {
+    "id": "ghost-town-brewing-oakland",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "Ghost Town Brewing (West Oakland Brewery and Taproom)",
+    "city": "Oakland",
+    "neighborhood": "West Oakland",
+    "address": "1960 Adeline St",
+    "geocodeQuery": "1960 Adeline Street, Oakland, California",
+    "cuisine": "Brewery and taproom",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Open until 10 pm every night, with food trucks; dogs welcome.",
+    "url": "https://www.ghosttownbrewing.com/",
+    "sourceUrl": "https://eastbayexpress.com/best-of-food-drink-2026/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "12:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "15:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "15:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "15:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "15:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "22:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.81418,
+    "lng": -122.28416
+  },
+  {
+    "id": "headlands-brewing-berkeley",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "Headlands Brewing Berkeley Beer Garden",
+    "city": "Berkeley",
+    "neighborhood": "Westbrae",
+    "address": "1280 Gilman St",
+    "geocodeQuery": "1280 Gilman Street, Berkeley, California",
+    "cuisine": "Headlands beer, guest taps, local wine and cider, with an in-house menu",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": null,
+    "setting": "outside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 90,
+    "bestTime": null,
+    "bookingNeeded": false,
+    "tips": "A beer garden with fire pits, open weather permitting; dogs welcome.",
+    "url": "https://www.headlandsbrewing.com/berkeley",
+    "sourceUrl": "https://www.theinfatuation.com/san-francisco/cuisines/brewery",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "19:30"
+          ]
+        ],
+        [],
+        [
+          [
+            "12:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ]
+      ],
+      "note": "Open weather permitting.",
+      "closed": [
+        {
+          "from": "2026-12-24",
+          "to": "2026-12-25"
+        }
+      ],
+      "source": "https://www.headlandsbrewing.com/events/special-hours-holidays"
+    },
+    "lat": 37.88134,
+    "lng": -122.29032
+  },
+  {
+    "id": "temescal-brewing-oakland",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "Temescal Brewing",
+    "city": "Oakland",
+    "neighborhood": "Temescal",
+    "address": "4115 Telegraph Ave.",
+    "geocodeQuery": "4115 Telegraph Avenue, Oakland, California",
+    "cuisine": "Taproom and beer garden",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 75,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Open every evening, to 10 pm most nights, with daily rotating food trucks.",
+    "url": "https://www.temescalbrewing.com/temescal-taproom",
+    "sourceUrl": "https://www.kqed.org/bayareabites/117246/the-bay-area-bites-guide-to-the-best-places-to-drink-beer-this-summer",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "12:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "22:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.83021,
+    "lng": -122.26437
+  },
+  {
+    "id": "cellarmaker-house-of-pizza-oakland",
+    "kinds": [
+      "wine-cider-tasting",
+      "dinner-out"
+    ],
+    "name": "Cellarmaker House of Pizza (Oakland)",
+    "city": "Oakland",
+    "neighborhood": "Jack London",
+    "address": "300 Webster St",
+    "geocodeQuery": "300 Webster Street, Oakland, California",
+    "cuisine": "Cellarmaker beer with Detroit-style and bar-style pizza",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "social",
+      "cozy"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Detroit-style pies and house beers; reservations only for six or more.",
+    "url": "https://cellarmakerbrewing.com/oakland/",
+    "sourceUrl": "https://www.theinfatuation.com/san-francisco/cuisines/brewery",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "12:00",
+            "20:00"
+          ]
+        ],
+        [],
+        [
+          [
+            "12:00",
+            "15:00"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "15:00"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "15:00"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "21:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.79594,
+    "lng": -122.27315
+  },
+  {
+    "id": "drakes-dealership-oakland",
+    "kinds": [
+      "wine-cider-tasting",
+      "dinner-out"
+    ],
+    "name": "Drake's Dealership",
+    "city": "Oakland",
+    "neighborhood": "Uptown",
+    "address": "2325 Broadway",
+    "geocodeQuery": "2325 Broadway, Oakland, California",
+    "cuisine": "Drake's beer on 32 taps, a full bar, wood-fired pizza and shareable plates",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "A big beer garden with wood-fired pizza; reservations taken online.",
+    "url": "https://drinkdrakes.com/visit/dealership/",
+    "sourceUrl": "https://www.theinfatuation.com/san-francisco/cuisines/brewery",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ]
+      ],
+      "note": "Winter hours."
+    },
+    "lat": 37.81273,
+    "lng": -122.26669
+  },
+  {
+    "id": "drakes-barrel-house-san-leandro",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "Drake's Barrel House",
+    "city": "San Leandro",
+    "address": "1933 Davis Street",
+    "geocodeQuery": "1933 Davis Street, San Leandro, California",
+    "cuisine": "Small-batch and pilot Drake's beers, with a kitchen serving burgers and sandwiches",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 90,
+    "bestTime": null,
+    "bookingNeeded": false,
+    "tips": "Small-batch and pilot beers in an outdoor beer garden; card only, no cash.",
+    "url": "https://drinkdrakes.com/visit/barrel-house/",
+    "sourceUrl": "https://eastbayexpress.com/best-of-food-drink-2026/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "12:00",
+            "20:00"
+          ]
+        ],
+        [],
+        [
+          [
+            "12:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "21:00"
+          ]
+        ]
+      ],
+      "note": "Winter hours."
+    },
+    "lat": 37.71669,
+    "lng": -122.17974
+  },
+  {
+    "id": "wright-and-brown-distilling-oakland",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "Wright & Brown Distilling Co.",
+    "city": "Oakland",
+    "neighborhood": "West Oakland",
+    "address": "2715 Magnolia St",
+    "geocodeQuery": "2715 Magnolia Street, Oakland, California",
+    "cuisine": "Small-batch grain-to-glass spirits from a copper pot still",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": [
+      50,
+      50
+    ],
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "adventurous"
+    ],
+    "minutes": 60,
+    "bestTime": null,
+    "bookingNeeded": false,
+    "tips": "Friday happy hour cocktails until 7 pm; tours of the copper still book online.",
+    "url": "https://www.wbdistilling.com/visit",
+    "sourceUrl": "https://www.visitoakland.com/listing/wright-&-brown-distilling-co/8086/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [
+          [
+            "14:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "13:00",
+            "18:00"
+          ]
+        ]
+      ],
+      "note": "Tasting room hours; the bottle shop is also open Wednesday to Saturday, 1 to 6 pm."
+    },
+    "lat": 37.82021,
+    "lng": -122.28394
+  },
+  {
+    "id": "almanac-beer-alameda",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "Almanac Beer Co. (Alameda Adventureland)",
+    "city": "Alameda",
+    "neighborhood": "Alameda Point",
+    "address": "651 W. Tower Ave.",
+    "geocodeQuery": "651 West Tower Avenue, Alameda, California",
+    "cuisine": "Brewery taproom and beer garden",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "social",
+      "active"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Open until 10 pm most nights, 11 Fridays and Saturdays; pizza on site daily.",
+    "url": "https://www.almanacbeer.com/alameda",
+    "sourceUrl": "https://eastbayexpress.com/brews-with-a-view-in-alameda-plentiful-parking-and-hundreds-of-outdoor-seats/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "23:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.78346,
+    "lng": -122.29904
+  },
+  {
+    "id": "windchaser-wine-richmond",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "Windchaser Wine Co.",
+    "city": "Richmond",
+    "address": "1352 S 49th Street",
+    "geocodeQuery": "1352 South 49th Street, Richmond, California",
+    "cuisine": "Family-owned urban winery making California wines",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "minutes": 75,
+    "bestTime": null,
+    "bookingNeeded": false,
+    "tips": "Friday tastings run until 8 pm.",
+    "url": "https://www.windchaserwine.com/contact_us.html",
+    "sourceUrl": "https://eastbayexpress.com/best-of-food-drink-2026/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "13:00",
+            "18:00"
+          ]
+        ],
+        [],
+        [],
+        [],
+        [],
+        [
+          [
+            "16:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "13:00",
+            "18:00"
+          ]
+        ]
+      ],
+      "source": "https://www.windchaserwine.com/tasting_events.html"
+    },
+    "lat": 37.91302,
+    "lng": -122.32806
+  },
+  {
+    "id": "redfield-cider-bar-oakland",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "Redfield Cider Bar & Bottle Shop",
+    "city": "Oakland",
+    "neighborhood": "Rockridge",
+    "address": "5815 College Ave.",
+    "geocodeQuery": "5815 College Avenue, Oakland, California",
+    "cuisine": "Cider from around the world, plus natural wine and beer",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "minutes": 75,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Open every evening, until 11 pm Fridays and Saturdays; dogs welcome on the parklet.",
+    "url": "https://www.redfieldcider.com/",
+    "sourceUrl": "https://eastbayexpress.com/best-of-food-drink-2026/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "12:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "16:30",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "16:30",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "14:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "14:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "14:00",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "23:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.8448,
+    "lng": -122.25182
+  },
+  {
+    "id": "brooklyn-west-winery-oakland",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "Brooklyn West Winery",
+    "city": "Oakland",
+    "neighborhood": "Jack London Square",
+    "address": "200 2nd Street",
+    "geocodeQuery": "200 2nd Street, Oakland, California",
+    "cuisine": "Urban winery tasting lounge pouring California wines",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "minutes": 75,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Thursday and Friday evenings until 9 pm; walk-ins and leashed dogs welcome.",
+    "url": "https://www.brooklynwestwinery.com/visit-us",
+    "sourceUrl": "https://www.timeout.com/oakland/bars/best-oakland-wineries",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "14:00",
+            "19:00"
+          ]
+        ],
+        [],
+        [],
+        [],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "14:00",
+            "19:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.79385,
+    "lng": -122.27053
+  },
+  {
+    "id": "jupiter-berkeley",
+    "kinds": [
+      "wine-cider-tasting",
+      "dinner-out"
+    ],
+    "name": "Jupiter",
+    "city": "Berkeley",
+    "neighborhood": "Downtown",
+    "address": "2181 Shattuck Avenue",
+    "geocodeQuery": "2181 Shattuck Avenue, Berkeley, California",
+    "cuisine": "Handcrafted beer and wood-fired pizza",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "social",
+      "cozy"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Patio with fire pits, heaters and string lights; open until 10 pm or later nightly.",
+    "url": "https://www.jupiterbeer.com/",
+    "sourceUrl": "https://www.kqed.org/bayareabites/83967/14-top-notch-spots-to-drink-beer-outdoors-in-the-east-bay",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:30",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "23:00"
+          ]
+        ]
+      ],
+      "note": "Closes at 3 pm on Monday, December 14.",
+      "closed": [
+        {
+          "from": "2026-12-25",
+          "to": "2026-12-25"
+        }
+      ]
+    },
+    "lat": 37.86984,
+    "lng": -122.2676
+  },
+  {
+    "id": "oakland-united-beerworks-oakland",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "Oakland United Beerworks",
+    "city": "Oakland",
+    "neighborhood": "Jack London District",
+    "address": "262 Second Street",
+    "geocodeQuery": "262 2nd Street, Oakland, California",
+    "cuisine": "Brewery taproom with pub fare and rotating food vendors",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 75,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Outdoor patio with two fire pits; family and dog friendly.",
+    "url": "https://oaklandunitedbeerworks.com/taproom",
+    "sourceUrl": "https://www.kqed.org/bayareabites/117246/the-bay-area-bites-guide-to-the-best-places-to-drink-beer-this-summer",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "12:00",
+            "20:00"
+          ]
+        ],
+        [],
+        [
+          [
+            "15:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "15:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "15:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "21:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.79407,
+    "lng": -122.2711
+  },
+  {
+    "id": "urban-legend-cellars-alameda",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "Urban Legend Cellars",
+    "city": "Alameda",
+    "neighborhood": "Alameda Point (Spirits Alley)",
+    "address": "1951 Monarch St.",
+    "geocodeQuery": "1951 Monarch Street, Alameda, California",
+    "cuisine": "Urban winery: wine studio and outdoor wine garden",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": [
+      50,
+      50
+    ],
+    "setting": "either",
+    "vibes": [
+      "romantic",
+      "chill"
+    ],
+    "minutes": 75,
+    "bestTime": "sunset",
+    "bookingNeeded": true,
+    "tips": "The Wine Garden looks across the Bay to San Francisco; reserve ahead.",
+    "url": "https://ulcellars.com/visit/",
+    "sourceUrl": "https://www.timeout.com/oakland/bars/best-oakland-wineries",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "12:00",
+            "17:30"
+          ]
+        ],
+        [],
+        [],
+        [],
+        [],
+        [
+          [
+            "16:00",
+            "19:30"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "17:30"
+          ]
+        ]
+      ],
+      "until": "2027-05-08",
+      "note": "Winter hours. Tastings are by reservation; walk-ins as space allows.",
+      "closed": [
+        {
+          "from": "2026-12-25",
+          "to": "2026-12-27"
+        },
+        {
+          "from": "2027-01-01",
+          "to": "2027-01-03"
+        },
+        {
+          "from": "2027-01-08",
+          "to": "2027-01-10"
+        },
+        {
+          "from": "2027-01-15",
+          "to": "2027-01-15"
+        }
+      ]
+    },
+    "lat": 37.78025,
+    "lng": -122.31004
+  },
+  {
+    "id": "east-brother-beer-richmond",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "East Brother Beer Co.",
+    "city": "Richmond",
+    "address": "1001 Canal Blvd",
+    "geocodeQuery": "1001 Canal Boulevard, Richmond, California",
+    "cuisine": "Brewery taproom",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 75,
+    "bestTime": null,
+    "bookingNeeded": false,
+    "tips": "A food truck is usually on site whenever the taproom is open; leashed dogs welcome.",
+    "url": "https://www.eastbrotherbeer.com/taproom",
+    "sourceUrl": "https://eastbayexpress.com/best-of-food-drink-2026/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "12:00",
+            "20:00"
+          ]
+        ],
+        [],
+        [],
+        [
+          [
+            "15:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "15:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "15:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.91731,
+    "lng": -122.37519
+  },
+  {
+    "id": "banter-wine-el-cerrito",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "Banter Wine",
+    "city": "El Cerrito",
+    "address": "10368 San Pablo Avenue",
+    "geocodeQuery": "10368 San Pablo Avenue, El Cerrito, California",
+    "cuisine": "Wine bar and bottle shop",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "social"
+    ],
+    "minutes": 75,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Open until about 10 pm Fridays and Saturdays; closing times are approximate.",
+    "url": "https://www.banterwine.com/",
+    "sourceUrl": "https://eastbayexpress.com/best-of-food-drink-2026/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "09:00",
+            "20:00"
+          ]
+        ],
+        [],
+        [
+          [
+            "16:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "22:00"
+          ]
+        ]
+      ],
+      "note": "The site gives closing times as approximate (9ish, 10ish). Weekend mornings open for coffee."
+    },
+    "lat": 37.90736,
+    "lng": -122.30557
+  },
+  {
+    "id": "two-pitchers-brewing-oakland",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "Two Pitchers Brewing Company (Oakland)",
+    "city": "Oakland",
+    "neighborhood": "Uptown",
+    "address": "2344 Webster Street",
+    "geocodeQuery": "2344 Webster Street, Oakland, California",
+    "cuisine": "Two Pitchers beer and 40-plus drafts, with burgers and fried chicken from Lovely's",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 75,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Heated patios; Lovely's burgers on site; dogs welcome inside and out.",
+    "url": "https://www.twopitchers.com/oakland",
+    "sourceUrl": "https://www.theinfatuation.com/san-francisco/guides/best-restaurant-patios-oakland",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "12:00",
+            "20:00"
+          ]
+        ],
+        [],
+        [
+          [
+            "16:00",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "14:00",
+            "23:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.81279,
+    "lng": -122.26446
+  },
+  {
+    "id": "alta-vina-oakland",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "Alta Vina",
+    "city": "Oakland",
+    "neighborhood": "Jack London Square",
+    "address": "420 3rd St Ste 105",
+    "geocodeQuery": "420 3rd Street, Oakland, California",
+    "cuisine": "California wine bar with a rotating list",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "romantic"
+    ],
+    "minutes": 75,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Open every evening, including Mondays, until 11 pm Fridays and Saturdays.",
+    "url": "https://www.altavinawine.com/",
+    "sourceUrl": "https://eastbayexpress.com/alta-vina-tastes-like-california/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "14:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "16:30",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "16:30",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "14:00",
+            "23:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.79664,
+    "lng": -122.27527
+  },
+  {
+    "id": "best-friends-albany",
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "name": "Best Friends",
+    "city": "Albany",
+    "address": "901 San Pablo Ave.",
+    "geocodeQuery": "901 San Pablo Avenue, Albany, California",
+    "cuisine": "Wine bar and bottle shop: wine, suds, bites",
+    "cuisineFamily": "wine-drinks",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "cozy"
+    ],
+    "minutes": 75,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Open until 11 pm Fridays and Saturdays; closed Mondays and Tuesdays.",
+    "url": "https://www.bestfriendswine.co/",
+    "sourceUrl": "https://www.theinfatuation.com/san-francisco/reviews/best-friends",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "12:00",
+            "21:00"
+          ]
+        ],
+        [],
+        [],
+        [
+          [
+            "12:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "23:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.89044,
+    "lng": -122.29921
+  }
+]
