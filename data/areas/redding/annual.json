@@ -655,6 +655,8 @@
     "city": "Red Bluff",
     "neighborhood": null,
     "geocodeQuery": "Tehama District Fairgrounds, Red Bluff, California",
+    "lat": 40.18225,
+    "lng": -122.22159,
     "cost": {
       "free": false,
       "minPerPerson": null,
@@ -686,9 +688,7 @@
     },
     "dailyStart": null,
     "dailyEnd": null,
-    "daysOfWeek": null,
-    "lat": 40.18225,
-    "lng": -122.22159
+    "daysOfWeek": null
   },
   {
     "id": "dark-skies-at-lassen",
@@ -699,6 +699,8 @@
     "city": "Mineral",
     "neighborhood": null,
     "geocodeQuery": "Kohm Yah-mah-nee Visitor Center",
+    "lat": 40.43778,
+    "lng": -121.53383,
     "cost": {
       "free": false,
       "minPerPerson": null,
@@ -727,9 +729,7 @@
     "nextDates": null,
     "dailyStart": null,
     "dailyEnd": null,
-    "daysOfWeek": null,
-    "lat": 40.43778,
-    "lng": -121.53383
+    "daysOfWeek": null
   },
   {
     "id": "burnsini-barrel-tasting-cottonwood",
@@ -740,6 +740,8 @@
     "city": "Cottonwood",
     "neighborhood": null,
     "geocodeQuery": "19535 Hammers Lane, Shasta County, California",
+    "lat": 40.35401,
+    "lng": -122.31189,
     "cost": {
       "free": false,
       "minPerPerson": null,
@@ -768,9 +770,7 @@
     "nextDates": null,
     "dailyStart": null,
     "dailyEnd": null,
-    "daysOfWeek": null,
-    "lat": 40.35401,
-    "lng": -122.31189
+    "daysOfWeek": null
   },
   {
     "id": "lake-shasta-dinner-cruises-lakehead",
@@ -781,6 +781,8 @@
     "city": "Lakehead",
     "neighborhood": null,
     "geocodeQuery": "20359 Shasta Caverns Road, Lakehead, California",
+    "lat": 40.80232,
+    "lng": -122.3152,
     "cost": {
       "free": false,
       "minPerPerson": 104.95,
@@ -816,9 +818,7 @@
     "daysOfWeek": [
       5,
       6
-    ],
-    "lat": 40.80232,
-    "lng": -122.3152
+    ]
   },
   {
     "id": "weaverville-joss-house-lunar-new-year",
@@ -829,6 +829,8 @@
     "city": "Weaverville",
     "neighborhood": null,
     "geocodeQuery": "630 Main Street, Weaverville, California",
+    "lat": 40.73064,
+    "lng": -122.93984,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -857,9 +859,7 @@
     "nextDates": null,
     "dailyStart": null,
     "dailyEnd": null,
-    "daysOfWeek": null,
-    "lat": 40.73064,
-    "lng": -122.93984
+    "daysOfWeek": null
   },
   {
     "id": "viva-downtown-santa-pub-crawl-redding",
@@ -870,6 +870,8 @@
     "city": "Redding",
     "neighborhood": "Downtown",
     "geocodeQuery": "1504 Market Street, Redding, California",
+    "lat": 40.58413,
+    "lng": -122.39108,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -897,9 +899,7 @@
     "nextDates": null,
     "dailyStart": null,
     "dailyEnd": null,
-    "daysOfWeek": null,
-    "lat": 40.58413,
-    "lng": -122.39108
+    "daysOfWeek": null
   },
   {
     "id": "jack-o-lanterns-downtown-redding",
@@ -910,6 +910,8 @@
     "city": "Redding",
     "neighborhood": "Downtown",
     "geocodeQuery": "1500 Market Street, Redding, California",
+    "lat": 40.58425,
+    "lng": -122.39093,
     "cost": {
       "free": null,
       "minPerPerson": null,
@@ -938,9 +940,7 @@
     "nextDates": null,
     "dailyStart": null,
     "dailyEnd": null,
-    "daysOfWeek": null,
-    "lat": 40.58425,
-    "lng": -122.39093
+    "daysOfWeek": null
   },
   {
     "id": "redding-rodeo-parade",
@@ -951,6 +951,8 @@
     "city": "Redding",
     "neighborhood": "Downtown",
     "geocodeQuery": "Market Street & Placer Street, Redding, California",
+    "lat": 40.57466,
+    "lng": -122.41522,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -978,8 +980,6 @@
     "nextDates": null,
     "dailyStart": null,
     "dailyEnd": null,
-    "daysOfWeek": null,
-    "lat": 40.57466,
-    "lng": -122.41522
+    "daysOfWeek": null
   }
 ]

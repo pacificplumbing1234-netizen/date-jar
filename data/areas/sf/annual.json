@@ -75,7 +75,7 @@
       "2026-12-24",
       "2026-12-25"
     ],
-    "lastConfirmed": "2026-12-10",
+    "lastConfirmed": "2026-12-15",
     "confirmPattern": "winter walk",
     "summary": "Arctic-themed holiday pop-up with wooden chalets and vendors on two blocks of Maiden Lane.",
     "note": "Hours: Mon to Wed 11 AM to 7 PM, Thu to Sun 11 AM to 8 PM. Christmas Eve closes 5 PM, Christmas Day closed. Rain or shine. Two pages disagree slightly on how the run is described (12-day vs Dec 9 to 27), dates used are from both pages.",
@@ -94,7 +94,6 @@
     "dailyEnd": "19:00",
     "daysOfWeek": null,
     "confirmedDates": [
-      "2026-12-13",
       "2026-12-18",
       "2026-12-19",
       "2026-12-20",
@@ -383,6 +382,8 @@
     "city": "San Francisco",
     "neighborhood": "Marina",
     "geocodeQuery": "2 Marina Boulevard, San Francisco, California",
+    "lat": 37.80689,
+    "lng": -122.43221,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -397,7 +398,7 @@
     ],
     "minutes": 150,
     "exceptions": [],
-    "lastConfirmed": "2026-12-14",
+    "lastConfirmed": "2026-12-15",
     "confirmPattern": "fort mason night market",
     "summary": "One Friday a month on the waterfront: 60 plus craft makers, nearly 30 food vendors, live music and DJs.",
     "note": "Runs one Friday each month, April to December, 5 to 10 PM. Dec 18 is the season finale with DJ HGMNY and Mitch Polzak and The Royal Deuces. 2027 dates are not posted yet.",
@@ -423,8 +424,9 @@
     "dailyStart": "17:00",
     "dailyEnd": "22:00",
     "daysOfWeek": null,
-    "lat": 37.80689,
-    "lng": -122.43221
+    "confirmedDates": [
+      "2026-12-18"
+    ]
   },
   {
     "id": "sf-lightscape-botanical-garden",
@@ -435,6 +437,8 @@
     "city": "San Francisco",
     "neighborhood": "Golden Gate Park",
     "geocodeQuery": "1199 9th Avenue, San Francisco, California",
+    "lat": 37.76659,
+    "lng": -122.46728,
     "cost": {
       "free": false,
       "minPerPerson": 32,
@@ -468,9 +472,7 @@
     },
     "dailyStart": null,
     "dailyEnd": null,
-    "daysOfWeek": null,
-    "lat": 37.76659,
-    "lng": -122.46728
+    "daysOfWeek": null
   },
   {
     "id": "sf-zoolights",
@@ -481,6 +483,8 @@
     "city": "San Francisco",
     "neighborhood": "Sunset",
     "geocodeQuery": "San Francisco Zoo, Sloat Boulevard, San Francisco, California",
+    "lat": 37.73531,
+    "lng": -122.50514,
     "cost": {
       "free": false,
       "minPerPerson": 30,
@@ -520,9 +524,7 @@
       4,
       5,
       6
-    ],
-    "lat": 37.73531,
-    "lng": -122.50514
+    ]
   },
   {
     "id": "sf-ballet-nutcracker",
@@ -533,6 +535,8 @@
     "city": "San Francisco",
     "neighborhood": "Civic Center",
     "geocodeQuery": "War Memorial Opera House, San Francisco, California",
+    "lat": 37.77854,
+    "lng": -122.42093,
     "cost": {
       "free": false,
       "minPerPerson": null,
@@ -568,9 +572,7 @@
     },
     "dailyStart": null,
     "dailyEnd": null,
-    "daysOfWeek": null,
-    "lat": 37.77854,
-    "lng": -122.42093
+    "daysOfWeek": null
   },
   {
     "id": "sf-chinese-new-year-flower-market-fair",
@@ -581,6 +583,8 @@
     "city": "San Francisco",
     "neighborhood": "Chinatown",
     "geocodeQuery": "Grant Avenue, Chinatown, San Francisco",
+    "lat": 37.79198,
+    "lng": -122.40586,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -616,9 +620,7 @@
     "daysOfWeek": [
       0,
       6
-    ],
-    "lat": 37.79198,
-    "lng": -122.40586
+    ]
   },
   {
     "id": "sf-chinese-new-year-community-street-fair",
@@ -629,6 +631,8 @@
     "city": "San Francisco",
     "neighborhood": "Chinatown",
     "geocodeQuery": "Grant Avenue, Chinatown, San Francisco",
+    "lat": 37.79198,
+    "lng": -122.40586,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -663,9 +667,7 @@
     "daysOfWeek": [
       0,
       6
-    ],
-    "lat": 37.79198,
-    "lng": -122.40586
+    ]
   },
   {
     "id": "sf-bay-to-breakers",
@@ -676,6 +678,8 @@
     "city": "San Francisco",
     "neighborhood": "SoMa",
     "geocodeQuery": "Howard Street and Fremont Street, San Francisco, California",
+    "lat": 37.78885,
+    "lng": -122.3945,
     "cost": {
       "free": false,
       "minPerPerson": 79,
@@ -708,9 +712,7 @@
     },
     "dailyStart": "08:00",
     "dailyEnd": "13:00",
-    "daysOfWeek": null,
-    "lat": 37.78885,
-    "lng": -122.3945
+    "daysOfWeek": null
   },
   {
     "id": "sf-carnaval",
@@ -721,6 +723,8 @@
     "city": "San Francisco",
     "neighborhood": "Mission",
     "geocodeQuery": "24th Street and Mission Street, San Francisco, California",
+    "lat": 37.75155,
+    "lng": -122.42742,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -752,9 +756,7 @@
     },
     "dailyStart": null,
     "dailyEnd": null,
-    "daysOfWeek": null,
-    "lat": 37.75155,
-    "lng": -122.42742
+    "daysOfWeek": null
   },
   {
     "id": "sf-pride-celebration-and-parade",
@@ -765,6 +767,8 @@
     "city": "San Francisco",
     "neighborhood": "Civic Center",
     "geocodeQuery": "Civic Center Plaza, San Francisco, California",
+    "lat": 37.77925,
+    "lng": -122.41757,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -796,9 +800,7 @@
     },
     "dailyStart": null,
     "dailyEnd": null,
-    "daysOfWeek": null,
-    "lat": 37.77925,
-    "lng": -122.41757
+    "daysOfWeek": null
   },
   {
     "id": "sf-outside-lands",
@@ -809,6 +811,8 @@
     "city": "San Francisco",
     "neighborhood": "Golden Gate Park",
     "geocodeQuery": "Golden Gate Park, San Francisco, California",
+    "lat": 37.76937,
+    "lng": -122.48218,
     "cost": {
       "free": false,
       "minPerPerson": null,
@@ -840,9 +844,7 @@
     },
     "dailyStart": null,
     "dailyEnd": null,
-    "daysOfWeek": null,
-    "lat": 37.76937,
-    "lng": -122.48218
+    "daysOfWeek": null
   },
   {
     "id": "sf-fleet-week",
@@ -853,6 +855,8 @@
     "city": "San Francisco",
     "neighborhood": "Fisherman's Wharf",
     "geocodeQuery": "Fisherman's Wharf, San Francisco, California",
+    "lat": 37.80813,
+    "lng": -122.41659,
     "cost": {
       "free": null,
       "minPerPerson": null,
@@ -884,9 +888,7 @@
     },
     "dailyStart": null,
     "dailyEnd": null,
-    "daysOfWeek": null,
-    "lat": 37.80813,
-    "lng": -122.41659
+    "daysOfWeek": null
   },
   {
     "id": "mill-valley-fall-arts-festival",
@@ -897,6 +899,8 @@
     "city": "Mill Valley",
     "neighborhood": null,
     "geocodeQuery": "Old Mill Park, Mill Valley, California",
+    "lat": 37.90507,
+    "lng": -122.55297,
     "cost": {
       "free": false,
       "minPerPerson": null,
@@ -928,9 +932,7 @@
     },
     "dailyStart": "10:00",
     "dailyEnd": "17:00",
-    "daysOfWeek": null,
-    "lat": 37.90507,
-    "lng": -122.55297
+    "daysOfWeek": null
   },
   {
     "id": "sf-flower-piano",
@@ -941,6 +943,8 @@
     "city": "San Francisco",
     "neighborhood": "Golden Gate Park",
     "geocodeQuery": "1199 9th Avenue, San Francisco, California",
+    "lat": 37.76659,
+    "lng": -122.46728,
     "cost": {
       "free": null,
       "minPerPerson": null,
@@ -969,9 +973,7 @@
     "nextDates": null,
     "dailyStart": null,
     "dailyEnd": null,
-    "daysOfWeek": null,
-    "lat": 37.76659,
-    "lng": -122.46728
+    "daysOfWeek": null
   },
   {
     "id": "sf-castro-street-fair",
@@ -982,6 +984,8 @@
     "city": "San Francisco",
     "neighborhood": "Castro",
     "geocodeQuery": "Castro Street and Market Street, San Francisco, California",
+    "lat": 37.7626,
+    "lng": -122.43529,
     "cost": {
       "free": null,
       "minPerPerson": null,
@@ -1009,9 +1013,7 @@
     "nextDates": null,
     "dailyStart": null,
     "dailyEnd": null,
-    "daysOfWeek": null,
-    "lat": 37.7626,
-    "lng": -122.43529
+    "daysOfWeek": null
   },
   {
     "id": "sausalito-toast-to-sausalito",
@@ -1022,6 +1024,8 @@
     "city": "Sausalito",
     "neighborhood": null,
     "geocodeQuery": "Gabrielson Park, Sausalito, California",
+    "lat": 37.85718,
+    "lng": -122.47901,
     "cost": {
       "free": false,
       "minPerPerson": null,
@@ -1050,9 +1054,7 @@
     "nextDates": null,
     "dailyStart": null,
     "dailyEnd": null,
-    "daysOfWeek": null,
-    "lat": 37.85718,
-    "lng": -122.47901
+    "daysOfWeek": null
   },
   {
     "id": "sf-free-shakespeare-in-the-park",
@@ -1063,6 +1065,8 @@
     "city": "San Francisco",
     "neighborhood": null,
     "geocodeQuery": "McLaren Park, San Francisco, California",
+    "lat": 37.71745,
+    "lng": -122.41754,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -1093,8 +1097,6 @@
     "nextDates": null,
     "dailyStart": null,
     "dailyEnd": null,
-    "daysOfWeek": null,
-    "lat": 37.71745,
-    "lng": -122.41754
+    "daysOfWeek": null
   }
 ]

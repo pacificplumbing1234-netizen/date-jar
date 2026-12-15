@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T03:47:33.536Z",
+  "generatedAt": "2026-12-15T10:06:00.332Z",
   "events": [
     {
       "id": "ev-40f0529a34",
@@ -180,6 +180,40 @@
       "firstSeen": "2026-12-13"
     },
     {
+      "id": "ev-68a79b5fd5",
+      "kind": "wine-cider-tasting",
+      "title": "Cuda Ridge Spotlight Pouring at First Street Wine Company",
+      "occurrences": [
+        {
+          "start": "2026-12-18T02:00:00.000Z",
+          "end": "2026-12-18T04:30:00.000Z"
+        }
+      ],
+      "venue": "First Street Wine Company",
+      "city": "Livermore",
+      "neighborhood": "Downtown Livermore",
+      "zone": "tv-livermore-wine-country",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "cozy",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "A paid evening pouring Bordeaux-style wines with the winemakers, Larry and Margie Dino, downtown.",
+      "url": "https://cudaridgewines.com/event/cuda-ridge-spotlight-pouring-at-first-street-wine-company/",
+      "source": "cuda-ridge-wines",
+      "sponsored": false,
+      "firstSeen": "2026-12-15"
+    },
+    {
       "id": "ev-317dc63d7c",
       "kind": "outdoor-movie",
       "title": "Dive-In Movie: Grinch",
@@ -261,6 +295,10 @@
         {
           "start": "2026-12-26T19:00:00.000Z",
           "end": "2026-12-26T20:00:00.000Z"
+        },
+        {
+          "start": "2027-01-02T19:00:00.000Z",
+          "end": "2027-01-02T20:00:00.000Z"
         }
       ],
       "venue": "San Ramon Library",
@@ -541,6 +579,42 @@
       "firstSeen": "2026-12-13"
     },
     {
+      "id": "ev-6f073dba22",
+      "kind": "talk-lecture",
+      "title": "Intro to Meditation",
+      "occurrences": [
+        {
+          "start": "2026-12-22T20:15:00.000Z",
+          "end": "2026-12-22T21:15:00.000Z"
+        }
+      ],
+      "venue": "San Ramon Library",
+      "address": "100 Montgomery Street, San Ramon",
+      "city": "San Ramon",
+      "neighborhood": null,
+      "zone": "tv-san-ramon",
+      "lat": 37.76437,
+      "lng": -121.95329,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": true,
+      "setting": "inside",
+      "vibes": [
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "Intro meditation session exploring seated techniques, their history and benefits, with guided practice.",
+      "url": "https://ccclib.bibliocommons.com/events/6a613099f494c55649ead436",
+      "source": "san-ramon-library-events",
+      "sponsored": false,
+      "firstSeen": "2026-12-15"
+    },
+    {
       "id": "ev-7d8de4f5ca",
       "kind": "dinner-out",
       "title": "Cabernet Franc Feast at Locanda Wine Bar",
@@ -735,6 +809,77 @@
       "firstSeen": "2026-12-13"
     },
     {
+      "id": "ev-5c7d069eae",
+      "kind": "live-music",
+      "title": "Midnight at Concannon: Battle of the Decades | New Year's Eve Party",
+      "occurrences": [
+        {
+          "start": "2027-01-01T04:00:00.000Z"
+        }
+      ],
+      "venue": "The Barrel Room at Concannon Vineyard",
+      "address": "4596 Tesla Road, Livermore",
+      "city": "Livermore",
+      "neighborhood": null,
+      "zone": "tv-livermore-wine-country",
+      "cost": {
+        "free": false,
+        "minPerPerson": 125,
+        "maxPerPerson": 125,
+        "note": null
+      },
+      "rsvpRequired": true,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "active"
+      ],
+      "minutes": null,
+      "dateScore": 9,
+      "summary": "A New Year's Eve party in a historic barrel room with dueling pianos, dancing and requests.",
+      "url": "https://concannon.wine/event/midnight-at-concannon-new-years-eve-party/",
+      "source": "concannon-vineyard",
+      "sponsored": false,
+      "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "ev-66a1d1295e",
+      "kind": "wine-cider-tasting",
+      "title": "$5 Fridays at Concannon Vineyard",
+      "occurrences": [
+        {
+          "start": "2027-01-01T19:30:00.000Z",
+          "end": "2027-01-02T01:00:00.000Z"
+        }
+      ],
+      "venue": "Concannon Vineyard",
+      "address": "4590 Tesla Road, Livermore",
+      "city": "Livermore",
+      "neighborhood": null,
+      "zone": "tv-livermore-wine-country",
+      "lat": 37.66709,
+      "lng": -121.73979,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "either",
+      "vibes": [
+        "chill",
+        "romantic"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "Friday seated tasting of Concannon wines for $5 on the terrace or inside, with small bites.",
+      "url": "https://concannon.wine/event/5-fridays-at-concannon-vineyard-4/",
+      "source": "concannon-vineyard",
+      "sponsored": false,
+      "firstSeen": "2026-12-15"
+    },
+    {
       "id": "ev-07544e8332",
       "kind": "live-music",
       "title": "Mads Tolling & John R. Burr Ramblin' AND Matt Finders & Friends",
@@ -768,6 +913,41 @@
       "source": "bankhead-theater",
       "sponsored": false,
       "firstSeen": "2026-12-13"
+    },
+    {
+      "id": "ev-04f8139411",
+      "kind": "cooking-class",
+      "title": "Introduction to Clay",
+      "occurrences": [
+        {
+          "start": "2027-01-09T18:00:00.000Z"
+        }
+      ],
+      "venue": "Bankhead Theater",
+      "city": "Livermore",
+      "neighborhood": null,
+      "zone": "tv-livermore",
+      "lat": 37.68338,
+      "lng": -121.76831,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "cozy",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "A single introductory clay session at the Bankhead Theater, hands-on and new to both of you.",
+      "url": "https://livermorearts.org/events/introduction-to-clay/",
+      "source": "bankhead-theater",
+      "sponsored": false,
+      "firstSeen": "2026-12-15"
     },
     {
       "id": "ev-264101b687",
@@ -1433,6 +1613,41 @@
       "source": "bankhead-theater",
       "sponsored": false,
       "firstSeen": "2026-12-13"
+    },
+    {
+      "id": "ev-e8ca49e1fb",
+      "kind": "live-music",
+      "title": "YAMATO: The Drummers of Japan",
+      "occurrences": [
+        {
+          "start": "2027-04-15T02:30:00.000Z"
+        }
+      ],
+      "venue": "Bankhead Theater",
+      "city": "Livermore",
+      "neighborhood": null,
+      "zone": "tv-livermore",
+      "lat": 37.68338,
+      "lng": -121.76831,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "adventurous",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "The Drummers of Japan perform a thundering taiko concert at the Bankhead Theater in April.",
+      "url": "https://livermorearts.org/events/yamato/",
+      "source": "bankhead-theater",
+      "sponsored": false,
+      "firstSeen": "2026-12-15"
     }
   ]
 }

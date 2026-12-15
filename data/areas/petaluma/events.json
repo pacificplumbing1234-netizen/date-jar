@@ -1,77 +1,6 @@
 {
-  "generatedAt": "2026-12-14T03:47:33.536Z",
+  "generatedAt": "2026-12-15T10:06:00.332Z",
   "events": [
-    {
-      "id": "ev-125b59a319",
-      "kind": "holiday-market-lights",
-      "title": "Petaluma's 5th Annual Holiday Maker's Fair",
-      "occurrences": [
-        {
-          "start": "2026-12-13T23:00:00.000Z",
-          "end": "2026-12-14T04:00:00.000Z"
-        }
-      ],
-      "venue": "Barber Lee Spirits",
-      "address": "120 Washington St, Petaluma",
-      "city": "Petaluma",
-      "neighborhood": "Downtown",
-      "zone": "pt-petaluma",
-      "lat": 38.23547,
-      "lng": -122.64227,
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "cozy"
-      ],
-      "minutes": null,
-      "dateScore": 6,
-      "summary": "Local artisans sell handmade gifts at a holiday fair inside a downtown distillery.",
-      "url": "https://www.barberleespirits.com/events/yf0730u51cxqc0exwjpmeca0hw3sfx",
-      "source": "barberleespirits",
-      "sponsored": false,
-      "firstSeen": "2026-12-13"
-    },
-    {
-      "id": "ev-590ae4dcd1",
-      "kind": "comedy-show",
-      "title": "Murray & Peter Present A Drag Queen Christmas",
-      "occurrences": [
-        {
-          "start": "2026-12-14T03:30:00.000Z"
-        }
-      ],
-      "venue": "Luther Burbank Center for the Arts",
-      "city": "Santa Rosa",
-      "neighborhood": null,
-      "zone": "pt-santa-rosa",
-      "lat": 38.49304,
-      "lng": -122.74931,
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social"
-      ],
-      "minutes": null,
-      "dateScore": 8,
-      "summary": "A drag queen holiday comedy show with two hosts at the Luther Burbank Center.",
-      "url": "https://lutherburbankcenter.org/event/drag-queen-christmas26/",
-      "source": "lutherburbankcenter",
-      "sponsored": false,
-      "firstSeen": "2026-12-13"
-    },
     {
       "id": "ev-a6ec095b9c",
       "kind": "dinner-out",
@@ -123,12 +52,12 @@
       "lat": 38.23448,
       "lng": -122.63697,
       "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
         "note": null
       },
-      "rsvpRequired": false,
+      "rsvpRequired": true,
       "setting": "inside",
       "vibes": [
         "social",
@@ -152,6 +81,7 @@
         }
       ],
       "venue": "Luther Burbank Center for the Arts",
+      "address": "50 Mark West Springs Road, Santa Rosa",
       "city": "Santa Rosa",
       "neighborhood": null,
       "zone": "pt-santa-rosa",
@@ -280,6 +210,42 @@
       "source": "lutherburbankcenter",
       "sponsored": false,
       "firstSeen": "2026-12-13"
+    },
+    {
+      "id": "ev-0c3793b460",
+      "kind": "wine-cider-tasting",
+      "title": "Gold Rush Tasting",
+      "occurrences": [
+        {
+          "start": "2026-12-19T08:00:00.000Z"
+        }
+      ],
+      "venue": "Mayo Family Winery Tasting Room",
+      "address": "13101 Arnold Drive, Glen Ellen",
+      "city": "Glen Ellen",
+      "neighborhood": null,
+      "zone": "pt-glen-ellen",
+      "lat": 38.37047,
+      "lng": -122.5167,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": true,
+      "setting": "inside",
+      "vibes": [
+        "romantic",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "Weekend tasting pouring award-winning Harvest Fair medal wines at the Mayo Family Winery tasting room.",
+      "url": "https://mayofamilywinery.com/event/gold-rush-tasting/",
+      "source": "mayofamilywinery",
+      "sponsored": false,
+      "firstSeen": "2026-12-15"
     },
     {
       "id": "ev-c95bd49d90",
