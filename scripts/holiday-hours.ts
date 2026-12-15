@@ -1,11 +1,15 @@
 /**
- * npm run hours:holidays -- petaluma
+ * npm run hours:holidays -- petaluma [--recorded]
  *
  * Opens the page each place's hours came from and lists the ones that speak of a holiday (closed on
  * Christmas Day, an early close on December 24, a winter break) while the entry records no closure.
  * The fact check found the same slip in the East Bay and again in Petaluma (December 2026), and a
  * closed door on December 25 is a ruined night. Run it in mid November and again in mid December,
  * and on a new area before it opens.
+ *
+ * With --recorded it reads the other half instead: places that do record a closure, to catch the day
+ * that was missed beside it (New Year's Day next to Christmas, a 2 pm close on December 24). San
+ * Francisco's second fact check found three of those (2026-12-15).
  *
  * It only points: a person reads each line and writes `hours.closed`. Many lines are about something
  * else (a visitor center, last year's notice), so check the weekday against the date. The same manners
@@ -18,6 +22,7 @@ import { fetchText } from "../pipeline/fetch";
 import { parseRobots, robotsAllow } from "../pipeline/robots";
 
 const id = process.argv.slice(2).find((a) => !a.startsWith("-"));
+const RECORDED = process.argv.includes("--recorded");
 if (!id) {
   console.error("say which area: npm run hours:holidays -- <area id>");
   process.exit(1);
@@ -39,7 +44,7 @@ const textOf = (html: string) =>
 async function main() {
   const places = spotFiles(id!)
     .flatMap((f) => JSON.parse(fs.readFileSync(f, "utf8")) as Spot[])
-    .filter((s) => s.hours?.week && !s.hours.closed?.length && s.status === "active");
+    .filter((s) => s.hours?.week && Boolean(s.hours.closed?.length) === RECORDED && s.status === "active");
   const bySite = new Map<string, { s: Spot; url: string }[]>();
   for (const s of places) {
     const url = s.hours?.source ?? s.url;
@@ -59,17 +64,17 @@ async function main() {
         if (!read.has(url)) {
           if (read.size) await new Promise((r) => setTimeout(r, 1000));
           const page = await fetchText(url, { timeoutMs: 15_000 });
-          read.set(url, page.ok ? [...textOf(page.text).matchAll(HOLIDAY)].map((m) => m[0].trim()).filter((t) => ABOUT_HOURS.test(t)).slice(0, 3) : []);
+          read.set(url, page.ok ? [...textOf(page.text).matchAll(HOLIDAY)].map((m) => m[0].trim()).filter((t) => ABOUT_HOURS.test(t)).slice(0, RECORDED ? 6 : 3) : []);
         }
         const lines = read.get(url)!;
         if (!lines.length) continue;
         found++;
-        console.log(`\n${s.id}  ${url}${s.hours?.note ? `\n  our note: ${s.hours.note}` : ""}\n${lines.map((l) => `  > ${l}`).join("\n")}`);
+        console.log(`\n${s.id}  ${url}${s.hours?.closed?.length ? `\n  closed: ${s.hours.closed.map((c) => (c.from === c.to ? c.from : `${c.from} to ${c.to}`)).join(", ")}` : ""}${s.hours?.note ? `\n  our note: ${s.hours.note}` : ""}\n${lines.map((l) => `  > ${l}`).join("\n")}`);
       }
     }
   };
   await Promise.all(Array.from({ length: 6 }, worker));
-  console.log(`\n[holidays] ${places.length} place(s) in ${id} have hours and no closure recorded; ${found} page(s) to read above`);
+  console.log(`\n[holidays] ${places.length} place(s) in ${id} have hours and ${RECORDED ? "a closure" : "no closure"} recorded; ${found} page(s) to read above`);
 }
 
 void main();

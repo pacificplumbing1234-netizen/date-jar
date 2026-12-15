@@ -1,0 +1,3214 @@
+[
+  {
+    "id": "dawn-club-sf",
+    "kinds": [
+      "live-music-free"
+    ],
+    "name": "The Dawn Club",
+    "city": "San Francisco",
+    "neighborhood": "Downtown",
+    "address": "10 Annie St",
+    "geocodeQuery": "10 Annie Street, San Francisco, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "romantic",
+      "social"
+    ],
+    "minutes": 120,
+    "bestTime": "night",
+    "closedDays": [
+      0
+    ],
+    "bookingNeeded": false,
+    "tips": "Jazz starts about 8pm; bar seating is open, tables after 7pm carry a fee.",
+    "url": "https://www.dawnclub.com/",
+    "sourceUrl": "https://www.theinfatuation.com/san-francisco/guides/live-music-bars-restaurants-san-francisco",
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "hours": {
+      "week": [
+        [],
+        [
+          [
+            "17:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "02:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "02:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "02:00"
+          ]
+        ],
+        [
+          [
+            "18:00",
+            "02:00"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-16",
+          "to": "2026-12-17"
+        },
+        {
+          "from": "2026-12-30",
+          "to": "2026-12-30"
+        },
+        {
+          "from": "2027-01-12",
+          "to": "2027-01-12"
+        },
+        {
+          "from": "2027-01-30",
+          "to": "2027-01-30"
+        }
+      ],
+      "note": "The dates marked closed are private events on its music calendar. New Year's Eve is a ticketed party. Drinks only, no food."
+    },
+    "lat": 37.78788,
+    "lng": -122.40277
+  },
+  {
+    "id": "local-edition-sf",
+    "kinds": [
+      "live-music"
+    ],
+    "name": "Local Edition",
+    "city": "San Francisco",
+    "neighborhood": "Downtown",
+    "address": "691 Market St",
+    "geocodeQuery": "691 Market Street, San Francisco, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "romantic",
+      "social"
+    ],
+    "minutes": 120,
+    "bestTime": "night",
+    "closedDays": [
+      0
+    ],
+    "bookingNeeded": false,
+    "tips": "Basement cocktail bar; its jazz orchestra plays most Tuesdays. Walk-ins welcome, 21 and over.",
+    "url": "https://www.localeditionsf.com/",
+    "sourceUrl": "https://www.localeditionsf.com/music-calendar",
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "hours": {
+      "week": [
+        [],
+        [
+          [
+            "16:30",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "16:30",
+            "01:00"
+          ]
+        ],
+        [
+          [
+            "16:30",
+            "01:00"
+          ]
+        ],
+        [
+          [
+            "16:30",
+            "02:00"
+          ]
+        ],
+        [
+          [
+            "16:30",
+            "02:00"
+          ]
+        ],
+        [
+          [
+            "18:00",
+            "02:00"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-15",
+          "to": "2026-12-15"
+        },
+        {
+          "from": "2026-12-24",
+          "to": "2026-12-25"
+        },
+        {
+          "from": "2027-01-01",
+          "to": "2027-01-01"
+        }
+      ],
+      "note": "Sometimes closed for private events, shown on its music calendar."
+    },
+    "lat": 37.78757,
+    "lng": -122.4032
+  },
+  {
+    "id": "interval-at-long-now-sf",
+    "kinds": [
+      "tourists-at-home"
+    ],
+    "name": "The Interval at Long Now",
+    "city": "San Francisco",
+    "neighborhood": "Fort Mason",
+    "address": "2 Marina Boulevard",
+    "geocodeQuery": "Fort Mason Center, 2 Marina Boulevard, San Francisco, California",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "cozy",
+      "romantic"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Cocktail bar and small museum of long-term thinking; no reservations, beside Greens Restaurant.",
+    "url": "https://longnow.org/interval/",
+    "sourceUrl": "https://longnow.org/interval/",
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "15:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "23:00"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-24",
+          "to": "2027-01-01"
+        }
+      ]
+    },
+    "lat": 37.80672,
+    "lng": -122.43181
+  },
+  {
+    "id": "medicine-for-nightmares-sf",
+    "kinds": [
+      "bookstore-cafe"
+    ],
+    "name": "Medicine for Nightmares Bookstore & Gallery",
+    "city": "San Francisco",
+    "neighborhood": "Mission",
+    "address": "3036 24th Street",
+    "geocodeQuery": "3036 24th Street, San Francisco, California",
+    "costForTwo": "free",
+    "setting": "inside",
+    "vibes": [
+      "chill",
+      "social"
+    ],
+    "minutes": 60,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Bookstore and gallery open late; readings and other events many evenings, often 7pm.",
+    "url": "https://medicinefornightmares.com/",
+    "sourceUrl": "https://medicinefornightmares.com/events",
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "12:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "12:30",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "12:30",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "12:30",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "12:30",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "12:30",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "22:00"
+          ]
+        ]
+      ],
+      "note": "The site shows two schedules; these are the hours both agree on. The other one runs an hour or two later most nights."
+    },
+    "lat": 37.75279,
+    "lng": -122.4127
+  },
+  {
+    "id": "boom-boom-room-sf",
+    "kinds": [
+      "live-music-free",
+      "live-music"
+    ],
+    "name": "Boom Boom Room",
+    "city": "San Francisco",
+    "neighborhood": "Fillmore",
+    "address": "1601 Fillmore Street",
+    "geocodeQuery": "1601 Fillmore Street, San Francisco, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "active"
+    ],
+    "minutes": 120,
+    "bestTime": "night",
+    "noFixedHours": true,
+    "bookingNeeded": false,
+    "tips": "Many weeknights have no cover, including Tuesday karaoke; big weekend shows are ticketed. 21+.",
+    "url": "https://boomboomroom.com/events/",
+    "sourceUrl": "https://boomboomroom.com/",
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "lat": 37.7846,
+    "lng": -122.43314
+  },
+  {
+    "id": "neck-of-the-woods-sf",
+    "kinds": [
+      "dance",
+      "live-music",
+      "comedy-show"
+    ],
+    "name": "Neck of the Woods",
+    "city": "San Francisco",
+    "neighborhood": "Inner Richmond",
+    "address": "406 Clement St",
+    "geocodeQuery": "406 Clement Street, San Francisco, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "active"
+    ],
+    "minutes": 120,
+    "bestTime": "night",
+    "noFixedHours": true,
+    "bookingNeeded": false,
+    "tips": "Mondays salsa, Tuesdays free karaoke; free open mic and comedy some midweek nights.",
+    "url": "https://www.neckofthewoodssf.com/",
+    "sourceUrl": "https://www.neckofthewoodssf.com/calendar/",
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "lat": 37.78319,
+    "lng": -122.46378
+  },
+  {
+    "id": "the-detour-sf",
+    "kinds": [
+      "bowling-arcade",
+      "game-cafe"
+    ],
+    "name": "The Detour",
+    "city": "San Francisco",
+    "neighborhood": "Castro",
+    "address": "2200 Market St, Suite A",
+    "geocodeQuery": "2200 Market Street, San Francisco, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "active"
+    ],
+    "minutes": 120,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Arcade bar with a kitchen; hosted board games Tuesdays from 7:30pm. 21 and over.",
+    "url": "https://www.detoursf.com/location/the-detour/",
+    "sourceUrl": "https://sfstandard.com/2023/11/15/play-dates-san-francisco-adults/",
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "13:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "23:30"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "23:30"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "23:30"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "23:30"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "01:00"
+          ]
+        ],
+        [
+          [
+            "14:00",
+            "01:00"
+          ]
+        ]
+      ],
+      "note": "21 and over with ID, except all ages Saturdays 2 to 6pm."
+    },
+    "lat": 37.76572,
+    "lng": -122.43163
+  },
+  {
+    "id": "first-class-cooking-sf",
+    "kinds": [
+      "cooking-class"
+    ],
+    "name": "First Class Cooking",
+    "city": "San Francisco",
+    "neighborhood": "SoMa",
+    "address": "1 Bluxome Street",
+    "geocodeQuery": "1 Bluxome Street, San Francisco, California",
+    "costForTwo": [
+      218,
+      300
+    ],
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "cozy"
+    ],
+    "minutes": 180,
+    "bestTime": "night",
+    "noFixedHours": true,
+    "bookingNeeded": true,
+    "tips": "Cook a three or four course meal, then sit down to it; bring wine.",
+    "url": "https://emilydellas.com/public-group-cooking-classes.html",
+    "sourceUrl": "https://emilydellas.com/",
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "lat": 37.77755,
+    "lng": -122.39578
+  },
+  {
+    "id": "yerba-buena-ice-rink-sf",
+    "kinds": [
+      "roller-skating"
+    ],
+    "name": "Yerba Buena Ice Arena",
+    "city": "San Francisco",
+    "neighborhood": "Yerba Buena",
+    "address": "750 Howard Street",
+    "geocodeQuery": "Yerba Buena Ice Skating and Bowling Center, Folsom Street, San Francisco, California",
+    "costForTwo": [
+      46,
+      46
+    ],
+    "setting": "inside",
+    "vibes": [
+      "active",
+      "romantic"
+    ],
+    "minutes": 90,
+    "bookingNeeded": false,
+    "tips": "Monday 7:30 to 9pm includes free skate rental; a glass wall faces the gardens.",
+    "url": "https://yerbabuenagardens.org/skate-bowl/",
+    "sourceUrl": "https://yerbabuenagardens.org/calendar/ice-skating-calendar/",
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "12:30",
+            "15:30"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "16:45"
+          ],
+          [
+            "19:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "13:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "13:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "12:30",
+            "15:30"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-20",
+          "to": "2026-12-20"
+        }
+      ],
+      "note": "Public skating sessions. December 22 to 31 runs much longer, to 8pm most days; see the rink's calendar. December 20 is sold out. The first Monday hour is a sensory session and Wednesday 11am is adults only.",
+      "source": "https://yerbabuenagardens.org/calendar/ice-skating-calendar/"
+    },
+    "lat": 37.78465,
+    "lng": -122.40234
+  },
+  {
+    "id": "yerba-buena-bowling-center-sf",
+    "kinds": [
+      "bowling-arcade"
+    ],
+    "name": "Yerba Buena Bowling Center",
+    "city": "San Francisco",
+    "neighborhood": "Yerba Buena",
+    "address": "750 Howard Street",
+    "geocodeQuery": "Yerba Buena Ice Skating and Bowling Center, Folsom Street, San Francisco, California",
+    "costForTwo": [
+      40,
+      40
+    ],
+    "setting": "inside",
+    "vibes": [
+      "active",
+      "social"
+    ],
+    "minutes": 60,
+    "closedDays": [
+      1,
+      2
+    ],
+    "bookingNeeded": false,
+    "tips": "Twelve lanes; $14 a person an hour plus $6 shoes; pizza delivered to your lane.",
+    "url": "https://yerbabuenagardens.org/skate-bowl/",
+    "sourceUrl": "https://yerbabuenagardens.org/skate-bowl/",
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "12:00",
+            "19:00"
+          ]
+        ],
+        [],
+        [],
+        [
+          [
+            "13:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "13:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "13:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "13:00",
+            "21:00"
+          ]
+        ]
+      ],
+      "note": "The posted schedule says it can change for holidays and special events.",
+      "source": "https://yerbabuenagardens.org/wp-content/uploads/2026/11/Bowling-Hours-Regular-2026-11-30.png"
+    },
+    "lat": 37.78465,
+    "lng": -122.40234
+  },
+  {
+    "id": "leroy-king-carousel-sf",
+    "kinds": [
+      "steam-train-carousel"
+    ],
+    "name": "LeRoy King Carousel (Yerba Buena Gardens)",
+    "city": "San Francisco",
+    "neighborhood": "Yerba Buena",
+    "address": "221 Fourth Street",
+    "geocodeQuery": "LeRoy King Carousel, San Francisco, California",
+    "costForTwo": [
+      6,
+      6
+    ],
+    "setting": "either",
+    "vibes": [
+      "romantic",
+      "chill"
+    ],
+    "minutes": 20,
+    "closedDays": [
+      1,
+      2
+    ],
+    "bookingNeeded": false,
+    "tips": "A 1906 Looff carousel, $3 a ride, beside the Yerba Buena gardens.",
+    "url": "https://yerbabuenagardens.org/explore/fun-zone-carousel/",
+    "sourceUrl": "https://creativity.org/",
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ],
+        [],
+        [],
+        [
+          [
+            "12:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.78334,
+    "lng": -122.40212
+  },
+  {
+    "id": "lore-escape-room-sf",
+    "kinds": [
+      "game-cafe"
+    ],
+    "name": "Lore (speakeasy and escape room)",
+    "city": "San Francisco",
+    "neighborhood": "Mission",
+    "address": "3065 16th St",
+    "geocodeQuery": "3065 16th Street, San Francisco, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "adventurous"
+    ],
+    "minutes": 120,
+    "bestTime": "night",
+    "noFixedHours": true,
+    "bookingNeeded": true,
+    "tips": "Private Wonderland escape room with a live actor and three drinks each; suits couples.",
+    "url": "https://loresf.com/escaperoom",
+    "sourceUrl": "https://loresf.com/",
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "lat": 37.76475,
+    "lng": -122.42101
+  },
+  {
+    "id": "the-function-sf",
+    "kinds": [
+      "comedy-show"
+    ],
+    "name": "The Function SF",
+    "city": "San Francisco",
+    "neighborhood": "Mid-Market",
+    "address": "1414 Market St",
+    "geocodeQuery": "1414 Market Street, San Francisco, California",
+    "costForTwo": [
+      40,
+      50
+    ],
+    "setting": "inside",
+    "vibes": [
+      "social"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "noFixedHours": true,
+    "bookingNeeded": true,
+    "tips": "Stand-up every night, 7 or 7:30pm; two-drink minimum, 21 and over.",
+    "url": "https://thefunctionsf.com/faq",
+    "sourceUrl": "https://thefunctionsf.com/about",
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "lat": 37.77627,
+    "lng": -122.4182
+  },
+  {
+    "id": "endgames-improv-sf",
+    "kinds": [
+      "comedy-show"
+    ],
+    "name": "Endgames Improv",
+    "city": "San Francisco",
+    "neighborhood": "Mission",
+    "address": "2965 Mission St",
+    "geocodeQuery": "2965 Mission Street, San Francisco, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social"
+    ],
+    "minutes": 75,
+    "bestTime": "night",
+    "noFixedHours": true,
+    "bookingNeeded": true,
+    "tips": "Short improv shows, often at 7 and 8pm; check the listing for which theater.",
+    "url": "https://endgamesimprov.com/shows/",
+    "sourceUrl": "https://endgamesimprov.com/info/",
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "lat": 37.74968,
+    "lng": -122.41788
+  },
+  {
+    "id": "top-of-the-mark-sf",
+    "kinds": [
+      "tourists-at-home"
+    ],
+    "name": "Top of the Mark",
+    "city": "San Francisco",
+    "neighborhood": "Nob Hill",
+    "address": "999 California Street",
+    "geocodeQuery": "999 California Street, San Francisco, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "romantic"
+    ],
+    "minutes": 90,
+    "bestTime": "sunset",
+    "bookingNeeded": false,
+    "tips": "1939 penthouse cocktail lounge; Saturday live music carries a $15 cover.",
+    "view": "The San Francisco skyline from the penthouse of the Mark Hopkins",
+    "url": "https://www.topofthemark.com/",
+    "sourceUrl": "https://www.topofthemark.com/top-of-the-mark-events",
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "16:00",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "15:00",
+            "00:30"
+          ]
+        ],
+        [
+          [
+            "15:00",
+            "00:30"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2027-01-10",
+          "to": "2027-01-11"
+        }
+      ],
+      "note": "Christmas Eve, Christmas Day, New Year's Eve and New Year's Day are booked holiday seatings."
+    },
+    "lat": 37.79142,
+    "lng": -122.41023
+  },
+  {
+    "id": "skystar-wheel-sf",
+    "kinds": [
+      "steam-train-carousel",
+      "tourists-at-home"
+    ],
+    "name": "SkyStar Wheel",
+    "city": "San Francisco",
+    "neighborhood": "Fisherman's Wharf",
+    "address": "2860 Taylor Street",
+    "geocodeQuery": "2860 Taylor Street, San Francisco, California",
+    "costForTwo": [
+      38,
+      38
+    ],
+    "setting": "outside",
+    "vibes": [
+      "romantic"
+    ],
+    "minutes": 30,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Enclosed gondolas, 9 to 12 minutes a ride; tickets online or at the booth.",
+    "view": "San Francisco Bay from an enclosed Ferris wheel gondola",
+    "url": "https://www.skystarwheel.com/tickets/",
+    "sourceUrl": "https://www.skystarwheel.com/faq/",
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "10:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "22:00"
+          ]
+        ]
+      ],
+      "note": "Hours can change for special events, holidays or severe weather.",
+      "source": "https://www.skystarwheel.com/"
+    },
+    "lat": 37.80873,
+    "lng": -122.41341
+  },
+  {
+    "id": "red-and-white-city-lights-cruise-sf",
+    "kinds": [
+      "tourists-at-home"
+    ],
+    "name": "San Francisco City Lights Cruise (Red and White Fleet)",
+    "city": "San Francisco",
+    "neighborhood": "Fisherman's Wharf",
+    "address": "Pier 43 1/2",
+    "geocodeQuery": "Pier 43, San Francisco, California",
+    "costForTwo": [
+      116,
+      116
+    ],
+    "setting": "either",
+    "vibes": [
+      "romantic"
+    ],
+    "minutes": 120,
+    "bestTime": "night",
+    "noFixedHours": true,
+    "bookingNeeded": true,
+    "tips": "Two-hour winter evening cruise; in summer it becomes the later California Sunset Cruise.",
+    "view": "The lit skyline, Alcatraz and the Golden Gate from the water",
+    "url": "https://www.redandwhite.com/citylights",
+    "sourceUrl": "https://www.redandwhite.com/schedule",
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "lat": 37.80969,
+    "lng": -122.41673
+  },
+  {
+    "id": "adventure-cat-sunset-sail-sf",
+    "kinds": [
+      "tourists-at-home"
+    ],
+    "name": "Sunset Sail (Adventure Cat Sailing Charters)",
+    "city": "San Francisco",
+    "neighborhood": "Fisherman's Wharf",
+    "address": "Pier 39, Gate J",
+    "geocodeQuery": "Pier 39, San Francisco, California",
+    "costForTwo": [
+      160,
+      180
+    ],
+    "setting": "outside",
+    "vibes": [
+      "romantic",
+      "adventurous"
+    ],
+    "minutes": 120,
+    "bestTime": "sunset",
+    "noFixedHours": true,
+    "bookingNeeded": true,
+    "tips": "A 90-minute catamaran sail with one drink each; arrive 30 minutes early, bring jackets.",
+    "view": "Alcatraz, the skyline and the Golden Gate Bridge at sunset",
+    "url": "https://www.adventurecat.com/sunset-sail-san-francisco-bay/",
+    "sourceUrl": "https://www.adventurecat.com/",
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "lat": 37.81001,
+    "lng": -122.41048
+  },
+  {
+    "id": "salesforce-park-sf",
+    "kinds": [
+      "tourists-at-home",
+      "picnic"
+    ],
+    "name": "Salesforce Park",
+    "city": "San Francisco",
+    "neighborhood": "SoMa",
+    "address": "425 Mission Street",
+    "geocodeQuery": "Salesforce Park, San Francisco, California",
+    "costForTwo": "free",
+    "setting": "outside",
+    "vibes": [
+      "chill",
+      "romantic"
+    ],
+    "minutes": 45,
+    "bookingNeeded": false,
+    "tips": "Half-mile garden loop on the transit center roof, 70 feet up; elevators at street level.",
+    "url": "https://www.tjpa.org/salesforce-transit-center/salesforce-park",
+    "sourceUrl": "https://www.tjpa.org/salesforce-transit-center/activities",
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "06:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "06:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "06:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "06:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "06:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "06:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "06:00",
+            "20:00"
+          ]
+        ]
+      ],
+      "until": "2027-04-30",
+      "note": "From May 1 to October 31 it stays open until 9pm."
+    },
+    "lat": 37.78912,
+    "lng": -122.39665
+  },
+  {
+    "id": "sf-public-library-main-sf",
+    "kinds": [
+      "tourists-at-home"
+    ],
+    "name": "San Francisco Public Library, Main Library",
+    "city": "San Francisco",
+    "neighborhood": "Civic Center",
+    "address": "100 Larkin Street",
+    "geocodeQuery": "100 Larkin Street, San Francisco, California",
+    "costForTwo": "free",
+    "setting": "inside",
+    "vibes": [
+      "chill"
+    ],
+    "minutes": 60,
+    "bookingNeeded": false,
+    "tips": "Free exhibits on several floors, plus the San Francisco History Center on the sixth.",
+    "url": "https://sfpl.org/locations/main-library",
+    "sourceUrl": "https://sfpl.org/",
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "12:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "18:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.77919,
+    "lng": -122.41578
+  },
+  {
+    "id": "ybca-sf",
+    "kinds": [
+      "tourists-at-home"
+    ],
+    "name": "Yerba Buena Center for the Arts",
+    "city": "San Francisco",
+    "neighborhood": "Yerba Buena",
+    "address": "701 Mission Street",
+    "geocodeQuery": "701 Mission Street, San Francisco, California",
+    "costForTwo": [
+      20,
+      20
+    ],
+    "setting": "inside",
+    "vibes": [
+      "chill"
+    ],
+    "minutes": 75,
+    "closedDays": [
+      1,
+      2
+    ],
+    "bookingNeeded": false,
+    "tips": "Contemporary art galleries, free every Wednesday, when they stay open until 8pm.",
+    "url": "https://ybca.org/visit/",
+    "sourceUrl": "https://ybca.org/",
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ],
+        [],
+        [],
+        [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.78623,
+    "lng": -122.40219
+  },
+  {
+    "id": "letterform-archive-sf",
+    "kinds": [
+      "tourists-at-home"
+    ],
+    "name": "Letterform Archive",
+    "city": "San Francisco",
+    "neighborhood": "Dogpatch",
+    "address": "2325 Third St, Floor 4R",
+    "geocodeQuery": "2325 3rd Street, San Francisco, California",
+    "costForTwo": [
+      20,
+      20
+    ],
+    "setting": "inside",
+    "vibes": [
+      "chill"
+    ],
+    "minutes": 60,
+    "closedDays": [
+      1,
+      2,
+      3
+    ],
+    "bookingNeeded": false,
+    "tips": "Lettering and graphic design exhibitions; free Thursdays, when it stays open until 8pm.",
+    "url": "https://letterformarchive.org/visit/",
+    "sourceUrl": "https://letterformarchive.org/",
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "13:30"
+          ],
+          [
+            "14:00",
+            "18:00"
+          ]
+        ],
+        [],
+        [],
+        [],
+        [
+          [
+            "13:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "13:30"
+          ],
+          [
+            "14:00",
+            "18:00"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-25",
+          "to": "2026-12-25"
+        },
+        {
+          "from": "2027-01-01",
+          "to": "2027-01-01"
+        }
+      ]
+    },
+    "lat": 37.75982,
+    "lng": -122.38824
+  },
+  {
+    "id": "museum-of-craft-and-design-sf",
+    "kinds": [
+      "tourists-at-home"
+    ],
+    "name": "Museum of Craft and Design",
+    "city": "San Francisco",
+    "neighborhood": "Dogpatch",
+    "address": "2569 Third Street",
+    "geocodeQuery": "2569 3rd Street, San Francisco, California",
+    "costForTwo": [
+      20,
+      20
+    ],
+    "setting": "inside",
+    "vibes": [
+      "chill"
+    ],
+    "minutes": 60,
+    "closedDays": [
+      1,
+      2,
+      3
+    ],
+    "bookingNeeded": false,
+    "tips": "Free on the first Thursday of the month; other days $10 at the desk.",
+    "url": "https://sfmcd.org/visit/",
+    "sourceUrl": "https://sfmcd.org/",
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "12:00",
+            "17:00"
+          ]
+        ],
+        [],
+        [],
+        [],
+        [
+          [
+            "12:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "17:00"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-24",
+          "to": "2026-12-25"
+        },
+        {
+          "from": "2027-01-01",
+          "to": "2027-01-01"
+        }
+      ]
+    },
+    "lat": 37.757,
+    "lng": -122.38839
+  },
+  {
+    "id": "minnesota-street-project-sf",
+    "kinds": [
+      "tourists-at-home"
+    ],
+    "name": "Minnesota Street Project",
+    "city": "San Francisco",
+    "neighborhood": "Dogpatch",
+    "address": "1275 Minnesota St",
+    "geocodeQuery": "1275 Minnesota Street, San Francisco, California",
+    "costForTwo": "free",
+    "setting": "inside",
+    "vibes": [
+      "chill"
+    ],
+    "minutes": 60,
+    "closedDays": [
+      0,
+      1
+    ],
+    "bookingNeeded": false,
+    "tips": "Many galleries around one atrium, all free; several close at 5pm.",
+    "url": "https://minnesotastreetproject.com/visit",
+    "sourceUrl": "https://minnesotastreetproject.com/",
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "hours": {
+      "week": [
+        [],
+        [],
+        [
+          [
+            "11:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "18:00"
+          ]
+        ]
+      ],
+      "note": "These are the atrium's hours; each gallery keeps its own."
+    },
+    "lat": 37.75425,
+    "lng": -122.38939
+  },
+  {
+    "id": "haight-street-art-center-sf",
+    "kinds": [
+      "tourists-at-home"
+    ],
+    "name": "Haight Street Art Center",
+    "city": "San Francisco",
+    "neighborhood": "Lower Haight",
+    "address": "215 Haight St",
+    "geocodeQuery": "215 Haight Street, San Francisco, California",
+    "costForTwo": "free",
+    "setting": "inside",
+    "vibes": [
+      "chill"
+    ],
+    "minutes": 45,
+    "closedDays": [
+      1,
+      2,
+      3
+    ],
+    "bookingNeeded": false,
+    "tips": "Free shows of rock and poster art, Thursday to Sunday afternoons.",
+    "url": "https://haightstreetart.org/",
+    "sourceUrl": "https://haightstreetart.org/pages/about-us",
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "12:00",
+            "18:00"
+          ]
+        ],
+        [],
+        [],
+        [],
+        [
+          [
+            "12:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "18:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.77258,
+    "lng": -122.42601
+  },
+  {
+    "id": "san-francisco-center-for-the-book-sf",
+    "kinds": [
+      "tourists-at-home"
+    ],
+    "name": "San Francisco Center for the Book",
+    "city": "San Francisco",
+    "neighborhood": "Potrero Hill",
+    "address": "375 Rhode Island Street",
+    "geocodeQuery": "375 Rhode Island Street, San Francisco, California",
+    "costForTwo": "free",
+    "setting": "inside",
+    "vibes": [
+      "chill"
+    ],
+    "minutes": 45,
+    "closedDays": [
+      1,
+      2
+    ],
+    "bookingNeeded": false,
+    "tips": "Free exhibitions on book arts; printing and bookbinding workshops need booking ahead.",
+    "url": "https://www.sfcb.org/",
+    "sourceUrl": "https://www.sfcb.org/about-us/faq",
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [],
+        [],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ]
+      ],
+      "source": "https://sfcb.org/about-us/plan-your-visit"
+    },
+    "lat": 37.76537,
+    "lng": -122.40241
+  },
+  {
+    "id": "museum-of-the-eye-sf",
+    "kinds": [
+      "tourists-at-home"
+    ],
+    "name": "Truhlsen-Marmor Museum of the Eye",
+    "city": "San Francisco",
+    "neighborhood": "Fisherman's Wharf",
+    "address": "645 Beach Street",
+    "geocodeQuery": "645 Beach Street, San Francisco, California",
+    "costForTwo": "free",
+    "setting": "inside",
+    "vibes": [
+      "chill"
+    ],
+    "minutes": 60,
+    "closedDays": [
+      1,
+      2
+    ],
+    "bookingNeeded": false,
+    "tips": "Free museum about sight, across from the Hyde Street cable car turnaround.",
+    "url": "https://www.aao.org/museum/visit",
+    "sourceUrl": "https://www.aao.org/museum-of-the-eye",
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "16:30"
+          ]
+        ],
+        [],
+        [],
+        [
+          [
+            "11:00",
+            "16:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "16:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "16:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "16:30"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-25",
+          "to": "2026-12-25"
+        },
+        {
+          "from": "2027-01-01",
+          "to": "2027-01-12"
+        }
+      ],
+      "note": "Opens an hour earlier, at 10am, from Memorial Day to Labor Day."
+    },
+    "lat": 37.8066,
+    "lng": -122.42025
+  },
+  {
+    "id": "maritime-museum-aquatic-park-sf",
+    "kinds": [
+      "tourists-at-home"
+    ],
+    "name": "Maritime Museum (Aquatic Park Bathhouse)",
+    "city": "San Francisco",
+    "neighborhood": "Fisherman's Wharf",
+    "address": "900 Beach Street",
+    "geocodeQuery": "900 Beach Street, San Francisco, California",
+    "costForTwo": "free",
+    "setting": "inside",
+    "vibes": [
+      "chill",
+      "romantic"
+    ],
+    "minutes": 45,
+    "closedDays": [
+      1,
+      2
+    ],
+    "bookingNeeded": false,
+    "tips": "A 1939 bathhouse shaped like an ocean liner, with underwater murals and a veranda.",
+    "view": "Aquatic Park Cove from the veranda",
+    "url": "https://www.nps.gov/safr/planyourvisit/maritime-museum.htm",
+    "sourceUrl": "https://www.nps.gov/safr/planyourvisit/basicinfo.htm",
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ],
+        [],
+        [],
+        [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-25",
+          "to": "2026-12-25"
+        },
+        {
+          "from": "2027-01-01",
+          "to": "2027-01-01"
+        }
+      ]
+    },
+    "lat": 37.80738,
+    "lng": -122.41481
+  },
+  {
+    "id": "ss-jeremiah-obrien-sf",
+    "kinds": [
+      "tourists-at-home"
+    ],
+    "name": "SS Jeremiah O'Brien",
+    "city": "San Francisco",
+    "neighborhood": "Fisherman's Wharf",
+    "address": "Pier 35, The Embarcadero",
+    "geocodeQuery": "Pier 35, The Embarcadero, San Francisco, California",
+    "costForTwo": [
+      40,
+      40
+    ],
+    "setting": "either",
+    "vibes": [
+      "adventurous"
+    ],
+    "minutes": 75,
+    "bookingNeeded": false,
+    "tips": "Roam a working WWII Liberty ship, engine room to flying bridge, at your own pace.",
+    "url": "https://ssjeremiahobrien.org/visit-us/",
+    "sourceUrl": "https://ssjeremiahobrien.org/",
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ]
+      ],
+      "note": "The site says open every day of the year; on cruise dates tours may be afternoon only."
+    },
+    "lat": 37.80865,
+    "lng": -122.40638
+  },
+  {
+    "id": "treasure-island-museum-sf",
+    "kinds": [
+      "tourists-at-home"
+    ],
+    "name": "Treasure Island Museum",
+    "city": "San Francisco",
+    "neighborhood": "Treasure Island",
+    "address": "Building One, Avenue of the Palms",
+    "geocodeQuery": "Treasure Island Museum, Avenue of the Palms, San Francisco, California",
+    "costForTwo": "free",
+    "setting": "inside",
+    "vibes": [
+      "chill"
+    ],
+    "minutes": 45,
+    "bookingNeeded": false,
+    "tips": "Free gallery in the lobby of historic Building One; open until 7pm on weekends.",
+    "url": "https://www.treasureislandmuseum.org/visit",
+    "sourceUrl": "https://www.treasureislandmuseum.org/location",
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "12:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "19:00"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-25",
+          "to": "2026-12-25"
+        },
+        {
+          "from": "2027-01-01",
+          "to": "2027-01-01"
+        }
+      ],
+      "note": "Closed on holidays."
+    },
+    "lat": 37.8171,
+    "lng": -122.37081
+  },
+  {
+    "id": "500-capp-street-sf",
+    "kinds": [
+      "tourists-at-home"
+    ],
+    "name": "500 Capp Street (The David Ireland House)",
+    "city": "San Francisco",
+    "neighborhood": "Mission",
+    "address": "500 Capp Street",
+    "geocodeQuery": "500 Capp Street, San Francisco, California",
+    "costForTwo": "free",
+    "setting": "inside",
+    "vibes": [
+      "chill"
+    ],
+    "minutes": 45,
+    "closedDays": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "bookingNeeded": false,
+    "tips": "An artist's house turned artwork; free self-guided visits, or a $30 tour Fridays at 4pm.",
+    "url": "https://500cappstreet.org/visit/",
+    "sourceUrl": "https://500cappstreet.org/",
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "hours": {
+      "week": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [
+          [
+            "12:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "17:00"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-15",
+          "to": "2027-01-07"
+        }
+      ],
+      "note": "Closed until January 8, 2027, apart from its small Accordion Shop on December 18."
+    },
+    "lat": 37.75859,
+    "lng": -122.41818
+  },
+  {
+    "id": "center-for-the-arts-sausalito",
+    "kinds": [
+      "tourists-at-home"
+    ],
+    "name": "Sausalito Center for the Arts",
+    "city": "Sausalito",
+    "address": "750 Bridgeway",
+    "geocodeQuery": "750 Bridgeway, Sausalito, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "chill"
+    ],
+    "minutes": 45,
+    "closedDays": [
+      1,
+      2
+    ],
+    "bookingNeeded": false,
+    "tips": "Changing art shows Wednesday to Sunday, plus some ticketed evening concerts.",
+    "url": "https://www.sausalitocenterforthearts.org/",
+    "sourceUrl": "https://www.sausalitocenterforthearts.org/calendar",
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ],
+        [],
+        [],
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.85683,
+    "lng": -122.47982
+  },
+  {
+    "id": "wave-organ-sf",
+    "kinds": [
+      "tourists-at-home"
+    ],
+    "name": "The Wave Organ",
+    "city": "San Francisco",
+    "neighborhood": "Marina",
+    "address": "83 Marina Green Drive",
+    "geocodeQuery": "Wave Organ, San Francisco, California",
+    "costForTwo": "free",
+    "setting": "outside",
+    "vibes": [
+      "romantic",
+      "adventurous"
+    ],
+    "minutes": 40,
+    "bookingNeeded": false,
+    "tips": "Sea-powered sculpture on a jetty; go at high tide and sit still to listen.",
+    "url": "https://www.exploratorium.edu/visit/wave-organ",
+    "sourceUrl": "https://www.exploratorium.edu/visit/wave-organ",
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "lat": 37.80849,
+    "lng": -122.44021
+  },
+  {
+    "id": "clarion-alley-murals-sf",
+    "kinds": [
+      "tourists-at-home"
+    ],
+    "name": "Clarion Alley Mural Project",
+    "city": "San Francisco",
+    "neighborhood": "Mission",
+    "address": "Clarion Alley, between 17th and 18th and Mission and Valencia streets",
+    "geocodeQuery": "Clarion Alley, San Francisco, California",
+    "costForTwo": "free",
+    "setting": "outside",
+    "vibes": [
+      "chill"
+    ],
+    "minutes": 30,
+    "bookingNeeded": false,
+    "tips": "One block of political and community murals, a project artists began in 1992.",
+    "url": "https://clarionalleymuralproject.org/about/",
+    "sourceUrl": "https://clarionalleymuralproject.org/",
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "lat": 37.76299,
+    "lng": -122.42066
+  },
+  {
+    "id": "comstock-saloon-sf",
+    "kinds": [
+      "live-music"
+    ],
+    "name": "Comstock Saloon",
+    "city": "San Francisco",
+    "neighborhood": "North Beach",
+    "address": "155 Columbus Ave.",
+    "geocodeQuery": "155 Columbus Avenue, San Francisco, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "social"
+    ],
+    "minutes": 120,
+    "bestTime": "night",
+    "closedDays": [
+      0,
+      1
+    ],
+    "bookingNeeded": false,
+    "tips": "A 1907 saloon with live jazz, usually 8 to 11pm; the kitchen serves until 11.",
+    "url": "https://www.comstocksaloon.com/",
+    "sourceUrl": "https://sfist.com/2013/09/11/best_jazz_clubs_in_san_francisco/",
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "hours": {
+      "week": [
+        [],
+        [],
+        [
+          [
+            "16:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "24:00"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-24",
+          "to": "2026-12-25"
+        }
+      ]
+    },
+    "lat": 37.79696,
+    "lng": -122.40564
+  },
+  {
+    "id": "lucky-horseshoe-sf",
+    "kinds": [
+      "live-music"
+    ],
+    "name": "The Lucky Horseshoe",
+    "city": "San Francisco",
+    "neighborhood": "Bernal Heights",
+    "address": "453 Cortland Ave.",
+    "geocodeQuery": "453 Cortland Avenue, San Francisco, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social"
+    ],
+    "minutes": 120,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Bluegrass jam every Sunday; open jazz jam some Wednesdays from 8pm.",
+    "url": "https://www.theluckyhorseshoebar.com/",
+    "sourceUrl": "https://www.theinfatuation.com/san-francisco/guides/live-music-bars-restaurants-san-francisco",
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "13:00",
+            "01:00"
+          ]
+        ],
+        [
+          [
+            "15:00",
+            "01:00"
+          ]
+        ],
+        [
+          [
+            "15:00",
+            "01:00"
+          ]
+        ],
+        [
+          [
+            "15:00",
+            "01:00"
+          ]
+        ],
+        [
+          [
+            "15:00",
+            "02:00"
+          ]
+        ],
+        [
+          [
+            "14:00",
+            "02:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "02:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.73925,
+    "lng": -122.41678
+  },
+  {
+    "id": "pier-23-cafe-sf",
+    "kinds": [
+      "live-music"
+    ],
+    "name": "Pier 23 Cafe",
+    "city": "San Francisco",
+    "neighborhood": "Embarcadero",
+    "address": "Pier 23, The Embarcadero",
+    "geocodeQuery": "Pier 23, The Embarcadero, San Francisco, California",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 120,
+    "closedDays": [
+      2
+    ],
+    "bookingNeeded": false,
+    "tips": "Waterfront cafe: blues jam Sundays 4 to 7pm, bands most Saturdays, trivia most Wednesdays.",
+    "url": "https://www.pier23cafe.com/events",
+    "sourceUrl": "https://www.pier23cafe.com/visit",
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:30",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "20:00"
+          ]
+        ],
+        [],
+        [
+          [
+            "11:30",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "20:00"
+          ]
+        ]
+      ],
+      "source": "https://www.pier23cafe.com/visit"
+    },
+    "lat": 37.80332,
+    "lng": -122.40087
+  },
+  {
+    "id": "cigar-bar-and-grill-sf",
+    "kinds": [
+      "dance",
+      "live-music"
+    ],
+    "name": "Cigar Bar and Grill",
+    "city": "San Francisco",
+    "neighborhood": "Jackson Square",
+    "address": "850 Montgomery St.",
+    "geocodeQuery": "850 Montgomery Street, San Francisco, California",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "active",
+      "social"
+    ],
+    "minutes": 150,
+    "bestTime": "night",
+    "closedDays": [
+      1
+    ],
+    "bookingNeeded": false,
+    "tips": "Salsa lessons, then a live band, most weekends; line dancing on Tuesdays.",
+    "url": "https://www.cigarbarandgrill.com/",
+    "sourceUrl": "https://www.cigarbarandgrill.com/index.php/entertainment",
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "18:00",
+            "21:00"
+          ]
+        ],
+        [],
+        [
+          [
+            "16:30",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "16:30",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "16:30",
+            "02:00"
+          ]
+        ],
+        [
+          [
+            "16:30",
+            "02:00"
+          ]
+        ],
+        [
+          [
+            "18:00",
+            "02:00"
+          ]
+        ]
+      ],
+      "note": "The site shows two Sunday schedules; these are the hours both agree on. The other days match."
+    },
+    "lat": 37.79715,
+    "lng": -122.40339
+  },
+  {
+    "id": "city-dance-studios-sf",
+    "kinds": [
+      "dance"
+    ],
+    "name": "City Dance Studios",
+    "city": "San Francisco",
+    "address": "60 Brady Street",
+    "geocodeQuery": "60 Brady Street, San Francisco, California",
+    "costForTwo": [
+      50,
+      50
+    ],
+    "setting": "inside",
+    "vibes": [
+      "active",
+      "social"
+    ],
+    "minutes": 75,
+    "bestTime": "night",
+    "noFixedHours": true,
+    "bookingNeeded": false,
+    "tips": "Beginning Choreo is Tuesdays at 6:45pm; pay at the desk, typically $25 each.",
+    "url": "https://www.citydancesf.com/instructors",
+    "sourceUrl": "https://www.citydancesf.com/class-prices",
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "lat": 37.77263,
+    "lng": -122.42045
+  },
+  {
+    "id": "seahorse-sausalito",
+    "kinds": [
+      "live-music",
+      "dance"
+    ],
+    "name": "Sausalito Seahorse",
+    "city": "Sausalito",
+    "address": "305 Harbor Dr",
+    "geocodeQuery": "305 Harbor Drive, Sausalito, California",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "social",
+      "active"
+    ],
+    "minutes": 150,
+    "bookingNeeded": false,
+    "tips": "Tuscan seafood restaurant with nightly music; free salsa class Sundays at 4pm.",
+    "url": "https://www.sausalitoseahorse.com/",
+    "sourceUrl": "https://www.sausalitoseahorse.com/calendar/",
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "lat": 37.86858,
+    "lng": -122.49854
+  },
+  {
+    "id": "sf-conservatory-of-music-concerts-sf",
+    "kinds": [
+      "live-music",
+      "live-music-free"
+    ],
+    "name": "San Francisco Conservatory of Music concerts",
+    "city": "San Francisco",
+    "neighborhood": "Civic Center",
+    "address": "50 Oak Street",
+    "geocodeQuery": "50 Oak Street, San Francisco, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "romantic",
+      "chill"
+    ],
+    "minutes": 90,
+    "noFixedHours": true,
+    "bookingNeeded": true,
+    "tips": "Student, faculty and guest concerts, some free; reserve a seat online first.",
+    "url": "https://sfcm.edu/experience/performance-calendar",
+    "sourceUrl": "https://sfcm.edu/experience/performance-calendar/performance-ticket-policy",
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "lat": 37.77554,
+    "lng": -122.42039
+  },
+  {
+    "id": "old-first-concerts-sf",
+    "kinds": [
+      "live-music"
+    ],
+    "name": "Old First Concerts",
+    "city": "San Francisco",
+    "address": "1751 Sacramento Street",
+    "geocodeQuery": "1751 Sacramento Street, San Francisco, California",
+    "costForTwo": [
+      60,
+      60
+    ],
+    "setting": "inside",
+    "vibes": [
+      "romantic",
+      "chill"
+    ],
+    "minutes": 120,
+    "noFixedHours": true,
+    "bookingNeeded": true,
+    "tips": "Chamber, choral and piano concerts, mostly Fridays at 8pm or Sundays at 4pm.",
+    "url": "https://www.oldfirstconcerts.org/",
+    "sourceUrl": "https://www.oldfirstconcerts.org/aboutus-2/",
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "lat": 37.79132,
+    "lng": -122.42163
+  },
+  {
+    "id": "red-poppy-art-house-sf",
+    "kinds": [
+      "live-music"
+    ],
+    "name": "Red Poppy Art House",
+    "city": "San Francisco",
+    "neighborhood": "Mission",
+    "address": "2698 Folsom Street",
+    "geocodeQuery": "2698 Folsom Street, San Francisco, California",
+    "costForTwo": [
+      58,
+      90
+    ],
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "romantic"
+    ],
+    "minutes": 105,
+    "bestTime": "night",
+    "noFixedHours": true,
+    "bookingNeeded": true,
+    "tips": "A corner room like a painter's living room; shows often 7:30 to 9pm.",
+    "url": "https://redpoppyarthouse.org/",
+    "sourceUrl": "https://redpoppyarthouse.org/about/contact-hours-location/",
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "lat": 37.7542,
+    "lng": -122.41442
+  },
+  {
+    "id": "brick-and-mortar-music-hall-sf",
+    "kinds": [
+      "live-music"
+    ],
+    "name": "Brick & Mortar Music Hall",
+    "city": "San Francisco",
+    "neighborhood": "Mission",
+    "address": "1710 Mission Street",
+    "geocodeQuery": "1710 Mission Street, San Francisco, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "active"
+    ],
+    "minutes": 150,
+    "bestTime": "night",
+    "noFixedHours": true,
+    "bookingNeeded": true,
+    "tips": "Small rock and indie room; only small or clear bags, and no bag check.",
+    "url": "https://www.brickandmortarmusic.com/",
+    "sourceUrl": "https://www.brickandmortarmusic.com/general-info/",
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "lat": 37.76969,
+    "lng": -122.4203
+  },
+  {
+    "id": "feinsteins-at-the-nikko-sf",
+    "kinds": [
+      "live-music"
+    ],
+    "name": "Feinstein's at the Nikko",
+    "city": "San Francisco",
+    "neighborhood": "Union Square",
+    "address": "222 Mason St",
+    "geocodeQuery": "222 Mason Street, San Francisco, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "romantic"
+    ],
+    "minutes": 120,
+    "bestTime": "night",
+    "noFixedHours": true,
+    "bookingNeeded": true,
+    "tips": "Cabaret tables close to Broadway and jazz singers; garage parking is $15 with validation.",
+    "url": "https://www.feinsteinssf.com/",
+    "sourceUrl": "https://www.feinsteinssf.com/about/",
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "lat": 37.78581,
+    "lng": -122.40934
+  },
+  {
+    "id": "gray-area-grand-theater-sf",
+    "kinds": [
+      "live-music",
+      "tourists-at-home"
+    ],
+    "name": "Gray Area",
+    "city": "San Francisco",
+    "neighborhood": "Mission",
+    "address": "2665 Mission Street",
+    "geocodeQuery": "2665 Mission Street, San Francisco, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "adventurous"
+    ],
+    "minutes": 90,
+    "noFixedHours": true,
+    "bookingNeeded": false,
+    "tips": "Art and technology shows in an old theater; gallery open weekdays except Monday.",
+    "url": "https://grayarea.org/visit/",
+    "sourceUrl": "https://grayarea.org/faq/",
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "lat": 37.75444,
+    "lng": -122.41826
+  },
+  {
+    "id": "oasis-sf",
+    "kinds": [
+      "theater"
+    ],
+    "name": "Oasis",
+    "city": "San Francisco",
+    "neighborhood": "SoMa",
+    "address": "298 Eleventh St.",
+    "geocodeQuery": "298 11th Street, San Francisco, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social"
+    ],
+    "minutes": 120,
+    "bestTime": "night",
+    "noFixedHours": true,
+    "bookingNeeded": true,
+    "tips": "Drag shows, cabaret and burlesque in a nightclub; 21 and over for everything.",
+    "url": "https://www.sfoasis.com/",
+    "sourceUrl": "https://www.sfoasis.com/about-us",
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "lat": 37.77191,
+    "lng": -122.41444
+  },
+  {
+    "id": "sequoia-cinema-mill-valley",
+    "kinds": [
+      "theater"
+    ],
+    "name": "Sequoia Cinema",
+    "city": "Mill Valley",
+    "neighborhood": "Downtown",
+    "address": "25 Throckmorton Avenue",
+    "geocodeQuery": "25 Throckmorton Avenue, Mill Valley, California",
+    "costForTwo": [
+      30,
+      30
+    ],
+    "setting": "inside",
+    "vibes": [
+      "cozy"
+    ],
+    "minutes": 130,
+    "noFixedHours": true,
+    "bookingNeeded": false,
+    "tips": "Nonprofit movie house for independent and foreign films; $11.25 until 4pm.",
+    "url": "https://www.sequoiafilm.org/theater-info/",
+    "sourceUrl": "https://www.sequoiafilm.org/info/",
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "lat": 37.90634,
+    "lng": -122.54686
+  },
+  {
+    "id": "pacifica-spindrift-players-pacifica",
+    "kinds": [
+      "theater"
+    ],
+    "name": "Pacifica Spindrift Players",
+    "city": "Pacifica",
+    "address": "1050 Crespi Drive",
+    "geocodeQuery": "1050 Crespi Drive, Pacifica, California",
+    "costForTwo": [
+      80,
+      80
+    ],
+    "setting": "inside",
+    "vibes": [
+      "cozy"
+    ],
+    "minutes": 150,
+    "noFixedHours": true,
+    "bookingNeeded": true,
+    "tips": "Community theater by the sea; shows run on set weekends, so check the season.",
+    "url": "https://www.pacificaspindriftplayers.org/buy-tickets/",
+    "sourceUrl": "https://www.pacificaspindriftplayers.org/shows/2026-2027/",
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "lat": 37.59245,
+    "lng": -122.48881
+  },
+  {
+    "id": "pacifica-performances-pacifica",
+    "kinds": [
+      "live-music"
+    ],
+    "name": "Pacifica Performances (Mildred Owen Concert Hall)",
+    "city": "Pacifica",
+    "neighborhood": "Linda Mar",
+    "address": "1220 Linda Mar Blvd",
+    "geocodeQuery": "1220 Linda Mar Boulevard, Pacifica, California",
+    "costForTwo": [
+      50,
+      50
+    ],
+    "setting": "inside",
+    "vibes": [
+      "cozy"
+    ],
+    "minutes": 120,
+    "bestTime": "night",
+    "noFixedHours": true,
+    "bookingNeeded": true,
+    "tips": "Volunteer-run concert hall; most shows start at 7:30pm on weekends.",
+    "url": "https://pacificaperformances.org/",
+    "sourceUrl": "https://pacificaperformances.org/ticket_info/",
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "lat": 37.58316,
+    "lng": -122.48667
+  },
+  {
+    "id": "black-bird-bookstore-sf",
+    "kinds": [
+      "bookstore-cafe"
+    ],
+    "name": "Black Bird Bookstore + Café",
+    "city": "San Francisco",
+    "neighborhood": "Outer Sunset",
+    "address": "4541 Irving Street",
+    "geocodeQuery": "4541 Irving Street, San Francisco, California",
+    "costForTwo": "free",
+    "setting": "inside",
+    "vibes": [
+      "chill",
+      "cozy"
+    ],
+    "minutes": 60,
+    "bookingNeeded": false,
+    "tips": "Books, coffee until 6pm and a garden; free evening open mics and art openings.",
+    "url": "https://www.blackbirdsf.com/",
+    "sourceUrl": "https://www.blackbirdsf.com/",
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "09:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "19:00"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-25",
+          "to": "2026-12-25"
+        }
+      ],
+      "note": "Bookstore hours; the cafe runs 7am to 6pm. Books close at 3pm on December 24 and 5pm on December 31."
+    },
+    "lat": 37.76211,
+    "lng": -122.50677
+  },
+  {
+    "id": "public-library-mill-valley",
+    "kinds": [
+      "tourists-at-home"
+    ],
+    "name": "Mill Valley Public Library",
+    "city": "Mill Valley",
+    "address": "375 Throckmorton Avenue",
+    "geocodeQuery": "375 Throckmorton Avenue, Mill Valley, California",
+    "costForTwo": "free",
+    "setting": "either",
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "minutes": 60,
+    "bookingNeeded": false,
+    "tips": "Library in the redwoods: wood fireplace, tall windows, deck over a creekside park.",
+    "url": "https://www.cityofmillvalley.gov/430/Library-Hours-and-Location",
+    "sourceUrl": "https://www.millvalleylibrary.org/302/About",
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "12:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-25",
+          "to": "2026-12-25"
+        },
+        {
+          "from": "2027-01-01",
+          "to": "2027-01-01"
+        }
+      ],
+      "note": "Closes at 5pm on December 17 and 31, and at 2pm on December 24.",
+      "source": "https://cityofmillvalley.gov/2203/Library"
+    },
+    "lat": 37.90644,
+    "lng": -122.55478
+  },
+  {
+    "id": "sf-ghost-hunt-walking-tour-sf",
+    "kinds": [
+      "guided-walk"
+    ],
+    "name": "San Francisco Ghost Hunt Walking Tour",
+    "city": "San Francisco",
+    "neighborhood": "Pacific Heights",
+    "address": "1801 Bush Street",
+    "geocodeQuery": "1801 Bush Street, San Francisco, California",
+    "costForTwo": [
+      58,
+      58
+    ],
+    "setting": "outside",
+    "vibes": [
+      "adventurous",
+      "social"
+    ],
+    "minutes": 100,
+    "bestTime": "night",
+    "noFixedHours": true,
+    "bookingNeeded": true,
+    "tips": "A magician leads this 7pm mile past old mansions; the dates change, so check first.",
+    "url": "https://www.sfghosthunt.com/",
+    "sourceUrl": "https://www.sfghosthunt.com/faqs.html",
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "lat": 37.78749,
+    "lng": -122.42736
+  },
+  {
+    "id": "precita-eyes-mural-tours-sf",
+    "kinds": [
+      "guided-walk"
+    ],
+    "name": "Mission mural walks (Precita Eyes Muralists)",
+    "city": "San Francisco",
+    "neighborhood": "Mission",
+    "address": "2981 24th Street",
+    "geocodeQuery": "2981 24th Street, San Francisco, California",
+    "costForTwo": [
+      50,
+      50
+    ],
+    "setting": "outside",
+    "vibes": [
+      "chill"
+    ],
+    "minutes": 90,
+    "noFixedHours": true,
+    "bookingNeeded": false,
+    "tips": "Walks led by local artists, recently Saturdays at 11:30am and 1:30pm; check dates.",
+    "url": "https://www.precitaeyes.org/tours-492562.html",
+    "sourceUrl": "https://www.precitaeyes.org/",
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "lat": 37.75246,
+    "lng": -122.41154
+  },
+  {
+    "id": "barbary-coast-trail-sf",
+    "kinds": [
+      "guided-walk"
+    ],
+    "name": "Barbary Coast Trail",
+    "city": "San Francisco",
+    "neighborhood": "Downtown to Aquatic Park",
+    "address": "Old Mint, 5th and Mission streets (south end)",
+    "geocodeQuery": "Old Mint, San Francisco, California",
+    "costForTwo": "free",
+    "setting": "outside",
+    "vibes": [
+      "adventurous",
+      "chill"
+    ],
+    "minutes": 180,
+    "bookingNeeded": false,
+    "tips": "Follow bronze sidewalk medallions past historic sites, then ride the Powell-Hyde cable car back.",
+    "trail": {
+      "route": "Barbary Coast Trail",
+      "miles": 3.8,
+      "shape": "one-way"
+    },
+    "url": "https://barbarycoasttrail.org/",
+    "sourceUrl": "https://barbarycoasttrail.org/tours/",
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "lat": 37.78274,
+    "lng": -122.40727
+  },
+  {
+    "id": "american-bookbinders-museum-sf",
+    "kinds": [
+      "tourists-at-home"
+    ],
+    "name": "American Bookbinders Museum",
+    "city": "San Francisco",
+    "neighborhood": "SoMa",
+    "address": "355 Clementina Street",
+    "geocodeQuery": "355 Clementina Street, San Francisco, California",
+    "costForTwo": [
+      30,
+      30
+    ],
+    "setting": "inside",
+    "vibes": [
+      "chill"
+    ],
+    "minutes": 75,
+    "closedDays": [
+      0,
+      1
+    ],
+    "bookingNeeded": false,
+    "tips": "Vintage bookbinding machines by audio tour, about an hour; the special exhibit gallery is free.",
+    "url": "https://bookbindersmuseum.org/visit/",
+    "sourceUrl": "https://bookbindersmuseum.org/",
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "hours": {
+      "week": [
+        [],
+        [],
+        [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.78143,
+    "lng": -122.40288
+  },
+  {
+    "id": "cavallo-point-cooking-school-sausalito",
+    "kinds": [
+      "cooking-class"
+    ],
+    "name": "Cavallo Point Cooking School",
+    "city": "Sausalito",
+    "neighborhood": "Fort Baker",
+    "address": "601 Murray Circle, Fort Baker",
+    "geocodeQuery": "601 Murray Circle, Sausalito, California",
+    "costForTwo": [
+      390,
+      550
+    ],
+    "setting": "inside",
+    "vibes": [
+      "romantic",
+      "social"
+    ],
+    "minutes": 180,
+    "noFixedHours": true,
+    "bookingNeeded": true,
+    "tips": "Evening classes, part hands-on, part demonstration; two drinks and parking are included.",
+    "url": "https://www.cavallopoint.com/discover/cooking-school/",
+    "sourceUrl": "https://www.cavallopoint.com/",
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "lat": 37.83768,
+    "lng": -122.4794
+  },
+  {
+    "id": "bernal-cutlery-knife-class-sf",
+    "kinds": [
+      "cooking-class"
+    ],
+    "name": "Knife skills class (Bernal Cutlery)",
+    "city": "San Francisco",
+    "neighborhood": "Mission",
+    "address": "766 Valencia Street",
+    "geocodeQuery": "766 Valencia Street, San Francisco, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social"
+    ],
+    "minutes": 120,
+    "noFixedHours": true,
+    "bookingNeeded": true,
+    "tips": "Beginner class with knives provided; you take home every vegetable you cut.",
+    "url": "https://bernalcutlery.com/pages/western-knife-skills-class",
+    "sourceUrl": "https://bernalcutlery.com/pages/skills-classes",
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "lat": 37.76065,
+    "lng": -122.42179
+  },
+  {
+    "id": "rite-spot-cafe-sf",
+    "kinds": [
+      "live-music-free"
+    ],
+    "name": "Rite Spot Cafe",
+    "city": "San Francisco",
+    "neighborhood": "Mission",
+    "address": "2099 Folsom Street",
+    "geocodeQuery": "2099 Folsom Street, San Francisco, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "social"
+    ],
+    "minutes": 120,
+    "bestTime": "night",
+    "noFixedHours": true,
+    "bookingNeeded": false,
+    "tips": "Most shows are free, about 9pm, with an $8 minimum each; check the month's calendar.",
+    "url": "https://ritespotcafe.net/calendar.html",
+    "sourceUrl": "https://ritespotcafe.net/",
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "lat": 37.76383,
+    "lng": -122.41501
+  },
+  {
+    "id": "bazaar-cafe-sf",
+    "kinds": [
+      "live-music"
+    ],
+    "name": "Bazaar Cafe",
+    "city": "San Francisco",
+    "neighborhood": "Richmond",
+    "address": "5927 California Street",
+    "geocodeQuery": "5927 California Street, San Francisco, California",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "minutes": 90,
+    "bookingNeeded": false,
+    "tips": "Thursday open mic 7 to 9:30pm, original songs only; a cafe with a garden.",
+    "url": "https://bazaarcafe.com/",
+    "sourceUrl": "https://bazaarcafe.com/open-mic/",
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "09:00",
+            "15:30"
+          ]
+        ],
+        [
+          [
+            "07:30",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "07:30",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "07:30",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "07:30",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "07:30",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "21:30"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.78391,
+    "lng": -122.48121
+  },
+  {
+    "id": "cruisin-the-castro-walking-tour-sf",
+    "kinds": [
+      "guided-walk"
+    ],
+    "name": "Cruisin' the Castro walking tour",
+    "city": "San Francisco",
+    "neighborhood": "Castro",
+    "address": "Rainbow Flagpole, Castro and Market streets",
+    "geocodeQuery": "Harvey Milk Plaza, San Francisco, California",
+    "costForTwo": [
+      80,
+      80
+    ],
+    "setting": "outside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 120,
+    "noFixedHours": true,
+    "bookingNeeded": true,
+    "tips": "Two-hour walk through the Castro's LGBTQ history; tour dates are on its calendar.",
+    "url": "https://cruisinthecastro.com/tours/",
+    "sourceUrl": "https://cruisinthecastro.com/",
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "lat": 37.76228,
+    "lng": -122.43561
+  }
+]

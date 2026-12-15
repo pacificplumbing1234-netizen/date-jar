@@ -336,10 +336,10 @@
     "minutes": 75,
     "exceptions": [],
     "lastConfirmed": "2026-12-14",
-    "confirmPattern": "fort mason farmers market",
+    "confirmPattern": "fort mason center for arts culture farmers market",
     "summary": "Sunday market of 50 plus farms and food makers on the Fort Mason waterfront, rain or shine.",
     "note": "Every Sunday 9:30 AM to 1:30 PM, rain or shine. Run by the California Farmers Markets Association.",
-    "url": "https://fortmason.org/event/sunday-farmers-market/2026-12-20/",
+    "url": "https://fortmason.org/series/fort-mason-center-for-arts-cultures-farmers-market/",
     "sourceUrl": "https://fortmason.org/",
     "status": "active",
     "pattern": {
@@ -350,7 +350,10 @@
     "endTime": "13:30",
     "monthsOff": [],
     "seasonStart": null,
-    "seasonEnd": null
+    "seasonEnd": null,
+    "confirmedDates": [
+      "2026-12-20"
+    ]
   },
   {
     "id": "sf-divisadero-farmers-market",
@@ -1025,10 +1028,10 @@
     "minutes": 45,
     "exceptions": [],
     "lastConfirmed": "2026-12-14",
-    "confirmPattern": "arion press tour",
+    "confirmPattern": "arion press public tours",
     "summary": "A 45-minute tour of a working hot-metal type foundry, letterpress shop and bindery making books by hand.",
     "note": "Tours at 3 PM and 5:30 PM on the second Thursday of each month. The gallery showroom is open noon to 5 PM, Tuesday to Saturday.",
-    "url": "https://arionpress.com/visit/",
+    "url": "https://fortmason.org/series/arion-press-public-tours/",
     "sourceUrl": "https://fortmason.org/event/arion-press-public-tours-2026/2026-12-19/1/",
     "status": "active",
     "pattern": {
@@ -1068,10 +1071,10 @@
     "minutes": 45,
     "exceptions": [],
     "lastConfirmed": "2026-12-14",
-    "confirmPattern": "arion press tour",
+    "confirmPattern": "arion press public tours",
     "summary": "A 45-minute tour of a working hot-metal type foundry, letterpress shop and bindery making books by hand.",
-    "note": "Tours at 1 PM and 3 PM on the third Saturday of each month; the next is Dec 19. Pair it with Fort Mason's waterfront.",
-    "url": "https://arionpress.com/visit/",
+    "note": "Tours at 1 PM and 3 PM on the third Saturday of each month. Pair it with Fort Mason's waterfront.",
+    "url": "https://fortmason.org/series/arion-press-public-tours/",
     "sourceUrl": "https://fortmason.org/event/arion-press-public-tours-2026/2026-12-19/1/",
     "status": "active",
     "pattern": {
@@ -1083,7 +1086,10 @@
     "endTime": "15:45",
     "monthsOff": [],
     "seasonStart": null,
-    "seasonEnd": null
+    "seasonEnd": null,
+    "confirmedDates": [
+      "2026-12-19"
+    ]
   },
   {
     "id": "sf-ybca-free-wednesdays",
@@ -1211,5 +1217,1822 @@
     "monthsOff": [],
     "seasonStart": "06-01",
     "seasonEnd": "09-30"
+  },
+  {
+    "id": "sf-monday-night-marsh",
+    "kind": "theater",
+    "name": "Monday Night Marsh",
+    "venue": "The Marsh San Francisco",
+    "address": "1062 Valencia St",
+    "city": "San Francisco",
+    "neighborhood": "Mission",
+    "geocodeQuery": "1062 Valencia Street, San Francisco, California",
+    "cost": {
+      "free": null,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "The page gives no in-person price; the livestream is pay what you can"
+    },
+    "rsvpRequired": false,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "adventurous"
+    ],
+    "minutes": 90,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-15",
+    "confirmPattern": "monday night marsh",
+    "summary": "Three performers each try out up to 20 minutes of a new solo piece, then take questions.",
+    "note": "Every Monday unless it is a holiday. Doors 6:30 PM. The spring series runs January to June 2027.",
+    "url": "https://themarsh.org/monday-night-marsh-stream/",
+    "sourceUrl": "https://themarsh.org/",
+    "status": "active",
+    "pattern": {
+      "type": "weekly",
+      "weekday": 1
+    },
+    "startTime": "19:00",
+    "endTime": null,
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null,
+    "lat": 37.75579,
+    "lng": -122.42132
+  },
+  {
+    "id": "sf-salsacrazy-mondays",
+    "kind": "dance",
+    "name": "SalsaCrazy Mondays",
+    "venue": "Neck of the Woods",
+    "address": "406 Clement St",
+    "city": "San Francisco",
+    "neighborhood": "Inner Richmond",
+    "geocodeQuery": "406 Clement Street, San Francisco, California",
+    "cost": {
+      "free": false,
+      "minPerPerson": 10,
+      "maxPerPerson": 50,
+      "note": "Party only $10 in advance or $20 at the door; class and party together $40 to $50"
+    },
+    "rsvpRequired": false,
+    "setting": "inside",
+    "vibes": [
+      "active",
+      "social",
+      "romantic"
+    ],
+    "minutes": 180,
+    "exceptions": [
+      "2026-12-28"
+    ],
+    "lastConfirmed": "2026-12-15",
+    "confirmPattern": "salsacrazy mondays",
+    "summary": "Monday salsa night: a beginner class at 7, then salsa and bachata dancing until 11:30.",
+    "note": "Beginner class 7 PM, intermediate 7:55 PM, social dancing 9 to 11:30 PM. No partner or experience needed.",
+    "url": "https://salsabachatamondays.com/",
+    "sourceUrl": "https://www.neckofthewoodssf.com/calendar/",
+    "status": "active",
+    "pattern": {
+      "type": "weekly",
+      "weekday": 1
+    },
+    "startTime": "18:30",
+    "endTime": "23:30",
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null,
+    "lat": 37.78319,
+    "lng": -122.46378
+  },
+  {
+    "id": "sf-waystone-monday-jazz",
+    "kind": "live-music",
+    "name": "Monday Jazz at Waystone",
+    "venue": "Waystone",
+    "address": "1609 Powell St",
+    "city": "San Francisco",
+    "neighborhood": "North Beach",
+    "geocodeQuery": "1609 Powell Street, San Francisco, California",
+    "cost": {
+      "free": null,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "The page does not mention a cover"
+    },
+    "rsvpRequired": false,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "romantic"
+    ],
+    "minutes": 120,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-15",
+    "confirmPattern": "waystone jazz",
+    "summary": "Live jazz from 6 to 9 on Mondays in a wine bar that shows art by local artists.",
+    "note": "Jazz every Sunday and Monday, 6 to 9 PM; the bar is open 4 to 10 PM those nights.",
+    "url": "https://www.waystonesf.com/calendar",
+    "sourceUrl": "https://www.waystonesf.com/",
+    "status": "active",
+    "pattern": {
+      "type": "weekly",
+      "weekday": 1
+    },
+    "startTime": "18:00",
+    "endTime": "21:00",
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null,
+    "lat": 37.79945,
+    "lng": -122.41054
+  },
+  {
+    "id": "sf-the-function-monday-comedy",
+    "kind": "comedy-show",
+    "name": "Monday Stand-Up at The Function",
+    "venue": "The Function",
+    "address": "1414 Market St",
+    "city": "San Francisco",
+    "neighborhood": "Hayes Valley",
+    "geocodeQuery": "1414 Market Street, San Francisco, California",
+    "cost": {
+      "free": false,
+      "minPerPerson": 20,
+      "maxPerPerson": 20,
+      "note": "$20 a ticket Sunday to Thursday, plus a two-drink minimum; 21 and over"
+    },
+    "rsvpRequired": true,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "cozy"
+    ],
+    "minutes": 90,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-15",
+    "confirmPattern": "hayes valley comedy night",
+    "summary": "Four or five comics in a 70 to 90 minute showcase at a comedy club open every night.",
+    "note": "Monday shows at 7 and 8:30 PM. The club takes cards only, and soft drinks count toward the minimum. Check the home page for that night's schedule.",
+    "url": "https://www.thefunctionsf.com/faq",
+    "sourceUrl": "https://www.thefunctionsf.com/",
+    "status": "active",
+    "pattern": {
+      "type": "weekly",
+      "weekday": 1
+    },
+    "startTime": "19:00",
+    "endTime": null,
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null,
+    "lat": 37.77627,
+    "lng": -122.4182
+  },
+  {
+    "id": "sf-dark-alleys-goth-bowling",
+    "kind": "bowling-arcade",
+    "name": "Dark Alleys: Darkwave Bowling",
+    "venue": "Mission Bowling Club",
+    "address": "3176 17th St",
+    "city": "San Francisco",
+    "neighborhood": "Mission",
+    "geocodeQuery": "3176 17th Street, San Francisco, California",
+    "cost": {
+      "free": false,
+      "minPerPerson": 12,
+      "maxPerPerson": 12,
+      "note": "$12 entry with bowling and shoe rental included; 21 and over"
+    },
+    "rsvpRequired": false,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "active",
+      "adventurous"
+    ],
+    "minutes": 150,
+    "exceptions": [
+      "2027-01-04"
+    ],
+    "lastConfirmed": "2026-12-15",
+    "confirmPattern": "dark alleys",
+    "summary": "First-Monday goth night: DJs play darkwave and the $12 entry covers bowling and shoes.",
+    "note": "First Mondays, 6 to 10 PM. No January night: it returns February 1, 2027.",
+    "url": "https://www.missionbowlingclub.com/calendar",
+    "sourceUrl": "https://www.missionbowlingclub.com/",
+    "status": "active",
+    "pattern": {
+      "type": "nth-weekday",
+      "nth": 1,
+      "weekday": 1
+    },
+    "startTime": "18:00",
+    "endTime": "22:00",
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null,
+    "lat": 37.76392,
+    "lng": -122.4167
+  },
+  {
+    "id": "sf-pier-23-mahjong-mondays",
+    "kind": "game-cafe",
+    "name": "Mahjong Mondays at Pier 23 Cafe",
+    "venue": "Pier 23 Cafe",
+    "address": "Pier 23, The Embarcadero",
+    "city": "San Francisco",
+    "neighborhood": "Embarcadero",
+    "geocodeQuery": "Pier 23, The Embarcadero, San Francisco, California",
+    "cost": {
+      "free": true,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Free to play; food and drinks extra"
+    },
+    "rsvpRequired": false,
+    "setting": "either",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 120,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-15",
+    "confirmPattern": "mahjong mondays",
+    "summary": "Social mahjong on the waterfront every Monday from 4 to 7; beginners welcome and sets to borrow.",
+    "note": "Bring your own set or use one of theirs.",
+    "url": "https://www.pier23cafe.com/events",
+    "sourceUrl": "https://www.pier23cafe.com/",
+    "status": "active",
+    "pattern": {
+      "type": "weekly",
+      "weekday": 1
+    },
+    "startTime": "16:00",
+    "endTime": "19:00",
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null,
+    "lat": 37.80332,
+    "lng": -122.40087
+  },
+  {
+    "id": "sf-elixir-quiz-tuesday",
+    "kind": "game-cafe",
+    "name": "Elixir Quiz",
+    "venue": "Elixir",
+    "address": "3200 16th St",
+    "city": "San Francisco",
+    "neighborhood": "Mission",
+    "geocodeQuery": "3200 16th Street, San Francisco, California",
+    "cost": {
+      "free": true,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Free to play; drinks extra"
+    },
+    "rsvpRequired": false,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "cozy"
+    ],
+    "minutes": 120,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-15",
+    "confirmPattern": "elixir quiz",
+    "summary": "Free trivia every Tuesday since 2004, with hosts from the local comedy scene, in a historic saloon.",
+    "note": "Five rounds of 10 questions, starting at 7 PM. The bar says it fills before the start, so come early.",
+    "url": "https://www.elixirsf.com/elixir-quiz",
+    "sourceUrl": "https://www.sfbarguide.com/event-type/trivia",
+    "status": "active",
+    "pattern": {
+      "type": "weekly",
+      "weekday": 2
+    },
+    "startTime": "19:00",
+    "endTime": null,
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null,
+    "lat": 37.76492,
+    "lng": -122.4243
+  },
+  {
+    "id": "sf-bitter-end-tuesday-trivia",
+    "kind": "game-cafe",
+    "name": "Tuesday Trivia at The Bitter End",
+    "venue": "The Bitter End",
+    "address": "441 Clement St",
+    "city": "San Francisco",
+    "neighborhood": "Inner Richmond",
+    "geocodeQuery": "441 Clement Street, San Francisco, California",
+    "cost": {
+      "free": null,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "The page does not mention a charge to play"
+    },
+    "rsvpRequired": false,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "cozy"
+    ],
+    "minutes": 120,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-15",
+    "confirmPattern": "bitter end trivia",
+    "summary": "Pub trivia at 8 on Clement Street: general knowledge, a music round and a picture round.",
+    "note": "Prizes for winners and the best team name. Wednesday at 8 PM is an entertainment trivia night. Dinner menu every night.",
+    "url": "https://www.thebitterendsf.com/calendar",
+    "sourceUrl": "https://www.thebitterendsf.com/",
+    "status": "active",
+    "pattern": {
+      "type": "weekly",
+      "weekday": 2
+    },
+    "startTime": "20:00",
+    "endTime": null,
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null,
+    "lat": 37.78272,
+    "lng": -122.4641
+  },
+  {
+    "id": "sf-boom-boom-room-karaoke-tuesday",
+    "kind": "live-music-free",
+    "name": "Karaoke Tuesdays at the Boom Boom Room",
+    "venue": "Boom Boom Room",
+    "address": "1601 Fillmore St",
+    "city": "San Francisco",
+    "neighborhood": "Fillmore",
+    "geocodeQuery": "1601 Fillmore Street, San Francisco, California",
+    "cost": {
+      "free": true,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "No cover charge; 21 and over"
+    },
+    "rsvpRequired": false,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "active"
+    ],
+    "minutes": 120,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-15",
+    "confirmPattern": "karaoke tuesdays",
+    "summary": "Free Tuesday karaoke at a Fillmore Street club that books live funk and R&B other nights.",
+    "note": "Doors 6:30 PM, singing from 8 PM.",
+    "url": "https://boomboomroom.com/",
+    "sourceUrl": "https://boomboomroom.com/event/karaoke-tuesdays-ft-darnell-elite-karaoke-be-a-star-bbr-on-tuesday-nights-no-cover-charge-free-2/client-club-demo/san-francisco-california/",
+    "status": "active",
+    "pattern": {
+      "type": "weekly",
+      "weekday": 2
+    },
+    "startTime": "20:00",
+    "endTime": null,
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null,
+    "lat": 37.7846,
+    "lng": -122.43314
+  },
+  {
+    "id": "sf-local-edition-jazz-orchestra-tuesday",
+    "kind": "live-music",
+    "name": "Local Edition Jazz Orchestra",
+    "venue": "Local Edition",
+    "address": "691 Market St",
+    "city": "San Francisco",
+    "neighborhood": "Financial District",
+    "geocodeQuery": "691 Market Street, San Francisco, California",
+    "cost": {
+      "free": null,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "The page does not mention a cover; 21 and over"
+    },
+    "rsvpRequired": false,
+    "setting": "inside",
+    "vibes": [
+      "romantic",
+      "social"
+    ],
+    "minutes": 120,
+    "exceptions": [
+      "2026-12-15"
+    ],
+    "lastConfirmed": "2026-12-15",
+    "confirmPattern": "local edition jazz orchestra",
+    "summary": "The house big band plays swing and modern jazz in a candlelit basement bar under Market Street.",
+    "note": "The bar says most Tuesdays, so check its music calendar first. Walk-ins are welcome and tables can be reserved.",
+    "url": "https://www.localeditionsf.com/music-calendar",
+    "sourceUrl": "https://www.localeditionsf.com/",
+    "status": "active",
+    "pattern": {
+      "type": "weekly",
+      "weekday": 2
+    },
+    "startTime": "20:00",
+    "endTime": "23:00",
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null,
+    "lat": 37.78757,
+    "lng": -122.4032
+  },
+  {
+    "id": "sf-comstock-saloon-tuesday-band",
+    "kind": "live-music",
+    "name": "Tuesday Live Music at Comstock Saloon",
+    "venue": "Comstock Saloon",
+    "address": "155 Columbus Ave",
+    "city": "San Francisco",
+    "neighborhood": "North Beach",
+    "geocodeQuery": "155 Columbus Avenue, San Francisco, California",
+    "cost": {
+      "free": null,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "The page does not mention a cover"
+    },
+    "rsvpRequired": false,
+    "setting": "inside",
+    "vibes": [
+      "romantic",
+      "cozy"
+    ],
+    "minutes": 120,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-15",
+    "confirmPattern": "comstock saloon",
+    "summary": "The Hal Bigler Band plays Tuesdays in a saloon founded in 1907, with classic cocktails and dinner.",
+    "note": "Band 7:30 to 10:30 PM. The bar posts its bands a month at a time, so check the page first. Food until 11 PM; walk-ins welcome.",
+    "url": "https://www.comstocksaloon.com/",
+    "sourceUrl": "https://www.comstocksaloon.com/",
+    "status": "active",
+    "pattern": {
+      "type": "weekly",
+      "weekday": 2
+    },
+    "startTime": "19:30",
+    "endTime": "22:30",
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null,
+    "lat": 37.79696,
+    "lng": -122.40564
+  },
+  {
+    "id": "sf-specs-first-tuesday-jazz-jam",
+    "kind": "live-music",
+    "name": "Smith Dobson's Jazz Special at Specs'",
+    "venue": "Specs' Twelve Adler Museum Cafe",
+    "address": "12 William Saroyan Pl",
+    "city": "San Francisco",
+    "neighborhood": "North Beach",
+    "geocodeQuery": "12 William Saroyan Place, San Francisco, California",
+    "cost": {
+      "free": null,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "The page does not mention a cover"
+    },
+    "rsvpRequired": false,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "social"
+    ],
+    "minutes": 120,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-15",
+    "confirmPattern": "smith dobson",
+    "summary": "A monthly open jazz jam led by Smith Dobson's quartet in a North Beach bar open since 1968.",
+    "note": "Every first Tuesday, 8 to 11 PM. Musicians are welcome to sit in.",
+    "url": "https://www.specsbarsf.com/events",
+    "sourceUrl": "https://www.specsbarsf.com/",
+    "status": "active",
+    "pattern": {
+      "type": "nth-weekday",
+      "nth": 1,
+      "weekday": 2
+    },
+    "startTime": "20:00",
+    "endTime": "23:00",
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null,
+    "lat": 37.79764,
+    "lng": -122.40599
+  },
+  {
+    "id": "sf-noontime-concerts-tuesday",
+    "kind": "live-music-free",
+    "name": "Noontime Concerts at Old St. Mary's",
+    "venue": "Old St. Mary's Cathedral",
+    "address": "660 California St",
+    "city": "San Francisco",
+    "neighborhood": "Chinatown",
+    "geocodeQuery": "660 California Street, San Francisco, California",
+    "cost": {
+      "free": true,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Free; donations support the series"
+    },
+    "rsvpRequired": false,
+    "setting": "inside",
+    "vibes": [
+      "chill",
+      "romantic"
+    ],
+    "minutes": 45,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-15",
+    "confirmPattern": "noontime concerts",
+    "summary": "A free 45-minute classical concert on Tuesdays at 12:30 at Old St. Mary's Cathedral.",
+    "note": "The site says every Tuesday at 12:30 PM, but its concert calendar was empty on December 15. Waiting for the next dates.",
+    "url": "https://noontimeconcerts.org/",
+    "sourceUrl": "https://noontimeconcerts.org/upcoming-concerts/",
+    "status": "paused",
+    "pattern": {
+      "type": "weekly",
+      "weekday": 2
+    },
+    "startTime": "12:30",
+    "endTime": "13:15",
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null,
+    "lat": 37.79279,
+    "lng": -122.40579
+  },
+  {
+    "id": "sf-wild-side-west-wednesday-trivia",
+    "kind": "game-cafe",
+    "name": "Kitty Tapata's Trivia at Wild Side West",
+    "venue": "Wild Side West",
+    "address": "424 Cortland Ave",
+    "city": "San Francisco",
+    "neighborhood": "Bernal Heights",
+    "geocodeQuery": "424 Cortland Avenue, San Francisco, California",
+    "cost": {
+      "free": true,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Free to play; drinks extra"
+    },
+    "rsvpRequired": false,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "cozy"
+    ],
+    "minutes": 120,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-15",
+    "confirmPattern": "kitty tapata",
+    "summary": "Half trivia contest, half comedy show, free on Wednesdays at a Bernal Heights bar opened in 1962.",
+    "note": "The bar gives the start as 8 PM or so.",
+    "url": "https://www.wildsidewest.com/",
+    "sourceUrl": "https://www.sfbarguide.com/event-type/trivia",
+    "status": "active",
+    "pattern": {
+      "type": "weekly",
+      "weekday": 3
+    },
+    "startTime": "20:00",
+    "endTime": null,
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null,
+    "lat": 37.73903,
+    "lng": -122.41715
+  },
+  {
+    "id": "sf-lost-marbles-wednesday-trivia",
+    "kind": "game-cafe",
+    "name": "Wednesday Trivia at Lost Marbles Brewpub",
+    "venue": "Lost Marbles Brewpub",
+    "address": "823 Clement St",
+    "city": "San Francisco",
+    "neighborhood": "Inner Richmond",
+    "geocodeQuery": "823 Clement Street, San Francisco, California",
+    "cost": {
+      "free": true,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Free to play; food and beer extra"
+    },
+    "rsvpRequired": false,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 120,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-15",
+    "confirmPattern": "lost marbles trivia",
+    "summary": "Free weekly trivia at 7 in a Clement Street brewpub with a kitchen open until 10.",
+    "note": "No reservations on trivia nights; groups of six or more should come early. Prizes for the top teams.",
+    "url": "https://www.lostmarblesbrewpub.com/trivia-wednesdays",
+    "sourceUrl": "https://www.lostmarblesbrewpub.com/",
+    "status": "active",
+    "pattern": {
+      "type": "weekly",
+      "weekday": 3
+    },
+    "startTime": "19:00",
+    "endTime": null,
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null,
+    "lat": 37.78251,
+    "lng": -122.46807
+  },
+  {
+    "id": "sf-red-tail-bingo-wednesday",
+    "kind": "game-cafe",
+    "name": "Bingo Wednesday at The Red Tail",
+    "venue": "The Red Tail",
+    "address": "545 Irving St",
+    "city": "San Francisco",
+    "neighborhood": "Inner Sunset",
+    "geocodeQuery": "545 Irving Street, San Francisco, California",
+    "cost": {
+      "free": null,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "The page does not mention a charge to play"
+    },
+    "rsvpRequired": false,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 120,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-15",
+    "confirmPattern": "red tail bingo",
+    "summary": "Weekly bingo at a small, locally owned beer and wine bar in the Inner Sunset.",
+    "note": "Bingo runs 7:30 to 9:30 PM; Tuesday is trivia at the same time. You can bring in food from the neighbors on Irving Street.",
+    "url": "https://www.redtailsf.com/",
+    "sourceUrl": "https://www.sfbarguide.com/event-type/trivia",
+    "status": "active",
+    "pattern": {
+      "type": "weekly",
+      "weekday": 3
+    },
+    "startTime": "19:30",
+    "endTime": "21:30",
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null,
+    "lat": 37.76403,
+    "lng": -122.46386
+  },
+  {
+    "id": "sf-glbt-museum-free-first-wednesday",
+    "kind": "free-museum-day",
+    "name": "GLBT Historical Society Museum Free First Wednesdays",
+    "venue": "GLBT Historical Society Museum",
+    "address": "4127 18th St",
+    "city": "San Francisco",
+    "neighborhood": "Castro",
+    "geocodeQuery": "4127 18th Street, San Francisco, California",
+    "cost": {
+      "free": true,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Free to all on the first Wednesday of the month"
+    },
+    "rsvpRequired": false,
+    "setting": "inside",
+    "vibes": [
+      "chill",
+      "cozy"
+    ],
+    "minutes": 60,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-15",
+    "confirmPattern": "glbt historical society museum free",
+    "summary": "Free entry on first Wednesdays to the GLBT Historical Society's museum on 18th Street in the Castro.",
+    "note": "Open 11 AM to 1 PM and 1:30 to 5 PM. Free tickets cannot be reserved; entry is first come, first served.",
+    "url": "https://www.glbthistory.org/museum-about-visitor-info",
+    "sourceUrl": "https://www.glbthistory.org/",
+    "status": "active",
+    "pattern": {
+      "type": "nth-weekday",
+      "nth": 1,
+      "weekday": 3
+    },
+    "startTime": "11:00",
+    "endTime": "17:00",
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null,
+    "lat": 37.76077,
+    "lng": -122.43561
+  },
+  {
+    "id": "mill-valley-first-wednesday-history-talks-sf",
+    "kind": "talk-lecture",
+    "name": "First Wednesday History Talks",
+    "venue": "Mill Valley Public Library, Creekside Room",
+    "address": "375 Throckmorton Ave",
+    "city": "Mill Valley",
+    "neighborhood": null,
+    "geocodeQuery": "375 Throckmorton Avenue, Mill Valley, California",
+    "cost": {
+      "free": null,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "The page does not give a price"
+    },
+    "rsvpRequired": true,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "minutes": 90,
+    "exceptions": [
+      "2027-01-06"
+    ],
+    "lastConfirmed": "2026-12-15",
+    "confirmPattern": "first wednesday:",
+    "summary": "Evening local history talks at the library, presented by the Mill Valley Historical Society.",
+    "note": "Starts at 6 or 6:30 PM; register on the library's event page, since talks fill up. January 6 is full.",
+    "url": "https://millvalleylibrary.libcal.com/calendar/events",
+    "sourceUrl": "https://millvalleylibrary.gov/",
+    "status": "active",
+    "pattern": {
+      "type": "nth-weekday",
+      "nth": 1,
+      "weekday": 3
+    },
+    "startTime": null,
+    "endTime": null,
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null,
+    "lat": 37.90644,
+    "lng": -122.55478
+  },
+  {
+    "id": "sf-sundance-saloon-thursday",
+    "kind": "dance",
+    "name": "Sundance Saloon Thursdays",
+    "venue": "Sundance Saloon",
+    "address": "550 Barneveld Ave",
+    "city": "San Francisco",
+    "neighborhood": null,
+    "geocodeQuery": "550 Barneveld Avenue, San Francisco, California",
+    "cost": {
+      "free": false,
+      "minPerPerson": 7,
+      "maxPerPerson": 7,
+      "note": "$7 entry, lessons included; 21 and over with ID"
+    },
+    "rsvpRequired": false,
+    "setting": "inside",
+    "vibes": [
+      "active",
+      "social"
+    ],
+    "minutes": 150,
+    "exceptions": [
+      "2026-12-24",
+      "2026-12-31"
+    ],
+    "lastConfirmed": "2026-12-15",
+    "confirmPattern": "sundance saloon",
+    "summary": "Two-stepping and line dancing for the LGBTQ+ community and friends, with beginner lessons first.",
+    "note": "Two-step lesson 6:45 PM, line dance lesson 7:30 PM. No partner needed. Closed December 24 and 31.",
+    "url": "https://sundancesaloon.org/",
+    "sourceUrl": "https://sundancesaloon.org/sundancesaloon.html",
+    "status": "active",
+    "pattern": {
+      "type": "weekly",
+      "weekday": 4
+    },
+    "startTime": "18:30",
+    "endTime": "22:30",
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null,
+    "lat": 37.73998,
+    "lng": -122.40447
+  },
+  {
+    "id": "sf-western-star-dancers-thursday",
+    "kind": "dance",
+    "name": "Western Star Dancers Square Dancing",
+    "venue": "Harvey Milk Recreation Center",
+    "address": "50 Scott St",
+    "city": "San Francisco",
+    "neighborhood": null,
+    "geocodeQuery": "50 Scott Street, San Francisco, California",
+    "cost": {
+      "free": null,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "The page does not give a price"
+    },
+    "rsvpRequired": false,
+    "setting": "inside",
+    "vibes": [
+      "active",
+      "social"
+    ],
+    "minutes": 120,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-15",
+    "confirmPattern": "western star dancers",
+    "summary": "Drop-in square dancing with a welcoming LGBTQ+ club; no partner or experience needed.",
+    "note": "Thursdays 7 to 9 PM, all levels from intro to advanced, casual dress. The page lists no holiday dates, so check with the club before late December.",
+    "url": "https://westernstardancers.org/",
+    "sourceUrl": "https://westernstardancers.org/",
+    "status": "active",
+    "pattern": {
+      "type": "weekly",
+      "weekday": 4
+    },
+    "startTime": "19:00",
+    "endTime": "21:00",
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null,
+    "lat": 37.76954,
+    "lng": -122.43456
+  },
+  {
+    "id": "sf-downtown-first-thursdays",
+    "kind": "street-fair",
+    "name": "Downtown First Thursdays",
+    "venue": "2nd Street between Market and Howard",
+    "address": null,
+    "city": "San Francisco",
+    "neighborhood": "Downtown",
+    "geocodeQuery": "2nd Street and Mission Street, San Francisco, California",
+    "cost": {
+      "free": true,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Free; food and drinks extra"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "social",
+      "active"
+    ],
+    "minutes": 150,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-15",
+    "confirmPattern": "downtown first thursdays",
+    "summary": "A free street party on first Thursdays: DJs, live music, drag, food and shopping on 2nd Street.",
+    "note": "5 to 10 PM, all ages, rain or shine.",
+    "url": "https://www.intothestreetssf.com/events",
+    "sourceUrl": "https://downtownsf.org/do/downtown-first-thursdays-1",
+    "status": "active",
+    "pattern": {
+      "type": "nth-weekday",
+      "nth": 1,
+      "weekday": 4
+    },
+    "startTime": "17:00",
+    "endTime": "22:00",
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null,
+    "lat": 37.77935,
+    "lng": -122.3902
+  },
+  {
+    "id": "sf-valencia-live",
+    "kind": "street-fair",
+    "name": "Valencia LIVE!",
+    "venue": "Valencia Street (the blocks move through the season)",
+    "address": null,
+    "city": "San Francisco",
+    "neighborhood": "Mission",
+    "geocodeQuery": "Valencia Street and 18th Street, San Francisco, California",
+    "cost": {
+      "free": true,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Free; food and drinks extra"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "social",
+      "romantic"
+    ],
+    "minutes": 120,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-15",
+    "confirmPattern": "valencia live",
+    "summary": "Second-Thursday street party on Valencia from May to October, with live music, art and restaurants.",
+    "note": "5 to 10 PM. The 2026 season ended October 8; 2027 dates and blocks are not posted yet.",
+    "url": "https://www.intothestreetssf.com/events",
+    "sourceUrl": "https://www.intothestreetssf.com/",
+    "status": "paused",
+    "pattern": {
+      "type": "nth-weekday",
+      "nth": 2,
+      "weekday": 4
+    },
+    "startTime": "17:00",
+    "endTime": "22:00",
+    "monthsOff": [],
+    "seasonStart": "05-01",
+    "seasonEnd": "10-31",
+    "lat": 37.76166,
+    "lng": -122.42128
+  },
+  {
+    "id": "sf-museum-of-craft-and-design-free-first-thursday",
+    "kind": "free-museum-day",
+    "name": "Museum of Craft and Design Free First Thursdays",
+    "venue": "Museum of Craft and Design",
+    "address": "2569 Third St",
+    "city": "San Francisco",
+    "neighborhood": "Dogpatch",
+    "geocodeQuery": "2569 Third Street, San Francisco, California",
+    "cost": {
+      "free": true,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Free to all on the first Thursday of the month; otherwise $10"
+    },
+    "rsvpRequired": false,
+    "setting": "inside",
+    "vibes": [
+      "chill",
+      "cozy"
+    ],
+    "minutes": 60,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-15",
+    "confirmPattern": "museum of craft and design free first thursday",
+    "summary": "Free entry on first Thursdays to changing shows of contemporary craft and design on Third Street.",
+    "note": "Open noon to 5 PM. No ticket needed.",
+    "url": "https://sfmcd.org/visit/",
+    "sourceUrl": "https://sfmcd.org/",
+    "status": "active",
+    "pattern": {
+      "type": "nth-weekday",
+      "nth": 1,
+      "weekday": 4
+    },
+    "startTime": "12:00",
+    "endTime": "17:00",
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null,
+    "lat": 37.75693,
+    "lng": -122.38796
+  },
+  {
+    "id": "sf-ata-open-screening",
+    "kind": "talk-lecture",
+    "name": "Open Screening at Artists' Television Access",
+    "venue": "Artists' Television Access",
+    "address": "992 Valencia St",
+    "city": "San Francisco",
+    "neighborhood": "Mission",
+    "geocodeQuery": "992 Valencia Street, San Francisco, California",
+    "cost": {
+      "free": true,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Free, whether you bring a film or just watch"
+    },
+    "rsvpRequired": false,
+    "setting": "inside",
+    "vibes": [
+      "adventurous",
+      "cozy"
+    ],
+    "minutes": 90,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-15",
+    "confirmPattern": "open screening",
+    "summary": "Local filmmakers show shorts of 15 minutes or less, free on first Thursdays in a Valencia Street gallery.",
+    "note": "Doors 7:30 PM, show at 8. Check its calendar first: some months are posted late.",
+    "url": "https://www.atasite.org/engage/openscreening/",
+    "sourceUrl": "https://www.atasite.org/",
+    "status": "active",
+    "pattern": {
+      "type": "nth-weekday",
+      "nth": 1,
+      "weekday": 4
+    },
+    "startTime": "20:00",
+    "endTime": null,
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null,
+    "lat": 37.75703,
+    "lng": -122.4214
+  },
+  {
+    "id": "sf-bird-and-beckett-first-thursday-poets",
+    "kind": "talk-lecture",
+    "name": "POETS! at Bird & Beckett",
+    "venue": "Bird & Beckett Books & Records",
+    "address": "653 Chenery St",
+    "city": "San Francisco",
+    "neighborhood": "Glen Park",
+    "geocodeQuery": "653 Chenery Street, San Francisco, California",
+    "cost": {
+      "free": true,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Free; donations welcome"
+    },
+    "rsvpRequired": false,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "romantic"
+    ],
+    "minutes": 120,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-15",
+    "confirmPattern": "poets! featured readers",
+    "summary": "Featured poets followed by an open mic, first Thursdays in a neighborhood bookshop.",
+    "note": null,
+    "url": "https://birdbeckett.com/events-calendar/",
+    "sourceUrl": "https://birdbeckett.com/",
+    "status": "active",
+    "pattern": {
+      "type": "nth-weekday",
+      "nth": 1,
+      "weekday": 4
+    },
+    "startTime": "19:00",
+    "endTime": null,
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null,
+    "lat": 37.7344,
+    "lng": -122.43298
+  },
+  {
+    "id": "sf-dance-fridays-space-550",
+    "kind": "dance",
+    "name": "Dance Fridays",
+    "venue": "Space 550",
+    "address": "550 Barneveld Ave",
+    "city": "San Francisco",
+    "neighborhood": null,
+    "geocodeQuery": "550 Barneveld Avenue, San Francisco, California",
+    "cost": {
+      "free": false,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Ticketed; the page does not give the price; 21 and over with ID"
+    },
+    "rsvpRequired": false,
+    "setting": "inside",
+    "vibes": [
+      "active",
+      "social",
+      "romantic"
+    ],
+    "minutes": 180,
+    "exceptions": [
+      "2026-12-18",
+      "2026-12-25",
+      "2027-01-01"
+    ],
+    "lastConfirmed": "2026-12-15",
+    "confirmPattern": "dance fridays",
+    "summary": "Friday salsa and bachata club with beginner lessons from 8 and dancing until 1:30 AM.",
+    "note": "Beginner bachata 8 PM, beginner salsa 8:45 PM, open dancing from 9:30 PM. No partner needed. The site calls January 8 its 2027 grand reopening and lists no earlier night.",
+    "url": "https://dancefridays.com/",
+    "sourceUrl": "https://salsacrazy.com/",
+    "status": "active",
+    "pattern": {
+      "type": "weekly",
+      "weekday": 5
+    },
+    "startTime": "19:45",
+    "endTime": "01:30",
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null,
+    "lat": 37.73998,
+    "lng": -122.40447
+  },
+  {
+    "id": "sf-medicine-for-nightmares-friday-music",
+    "kind": "live-music",
+    "name": "Other Dimensions in Sound",
+    "venue": "Medicine for Nightmares Bookstore & Gallery",
+    "address": "3036 24th St",
+    "city": "San Francisco",
+    "neighborhood": "Mission",
+    "geocodeQuery": "3036 24th Street, San Francisco, California",
+    "cost": {
+      "free": null,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "The page does not give a price"
+    },
+    "rsvpRequired": false,
+    "setting": "inside",
+    "vibes": [
+      "adventurous",
+      "cozy"
+    ],
+    "minutes": 120,
+    "exceptions": [
+      "2026-12-25",
+      "2027-01-01"
+    ],
+    "lastConfirmed": "2026-12-15",
+    "confirmPattern": "other dimensions in sound",
+    "summary": "Reed player David Boyce hosts a different musical guest each Friday in a 24th Street bookstore's gallery.",
+    "note": "7 to 9 PM. Its calendar names each week's guest.",
+    "url": "https://medicinefornightmares.com/events",
+    "sourceUrl": "https://medicinefornightmares.com/",
+    "status": "active",
+    "pattern": {
+      "type": "weekly",
+      "weekday": 5
+    },
+    "startTime": "19:00",
+    "endTime": "21:00",
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null,
+    "lat": 37.75279,
+    "lng": -122.4127
+  },
+  {
+    "id": "sf-bike-party",
+    "kind": "bike-party",
+    "name": "San Francisco Bike Party",
+    "venue": "Meeting place changes each month",
+    "address": null,
+    "city": "San Francisco",
+    "neighborhood": null,
+    "geocodeQuery": "Ferry Building, San Francisco, California",
+    "cost": {
+      "free": true,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Open to every rider; bring your own bike"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "active",
+      "social",
+      "adventurous"
+    ],
+    "minutes": 180,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-15",
+    "confirmPattern": "bike party",
+    "summary": "A volunteer-run night ride on first Fridays, with a planned route and stops to dance.",
+    "note": "Recent rides gather at 7:30 PM and roll at 8. The start and route are posted ahead on the site; December's began at the Ferry Building. Heavy rain cancels.",
+    "url": "https://sfbikeparty.wordpress.com/about/",
+    "sourceUrl": "https://sfbikeparty.wordpress.com/",
+    "status": "active",
+    "pattern": {
+      "type": "nth-weekday",
+      "nth": 1,
+      "weekday": 5
+    },
+    "startTime": "20:00",
+    "endTime": null,
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null,
+    "lat": 37.79555,
+    "lng": -122.39347
+  },
+  {
+    "id": "sf-critical-mass",
+    "kind": "bike-party",
+    "name": "San Francisco Critical Mass",
+    "venue": "Embarcadero Plaza, foot of Market Street",
+    "address": null,
+    "city": "San Francisco",
+    "neighborhood": "Embarcadero",
+    "geocodeQuery": "Embarcadero Plaza, San Francisco, California",
+    "cost": {
+      "free": true,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Everyone is invited; bring your own bike"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "active",
+      "social"
+    ],
+    "minutes": 120,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-15",
+    "confirmPattern": "critical mass",
+    "summary": "The monthly mass bike ride that meets on last Fridays at the foot of Market Street.",
+    "note": "The next ride listed is December 25 at 5:30 PM.",
+    "url": "https://www.sfcriticalmass.org/",
+    "sourceUrl": "https://www.sfcriticalmass.org/",
+    "status": "active",
+    "pattern": {
+      "type": "nth-weekday",
+      "nth": -1,
+      "weekday": 5
+    },
+    "startTime": "17:30",
+    "endTime": null,
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null,
+    "lat": 37.7949,
+    "lng": -122.39495
+  },
+  {
+    "id": "sf-castro-art-walk",
+    "kind": "art-walk",
+    "name": "Castro Art Walk",
+    "venue": "Shops and bars around the Castro",
+    "address": null,
+    "city": "San Francisco",
+    "neighborhood": "Castro",
+    "geocodeQuery": "Castro Street and 18th Street, San Francisco, California",
+    "cost": {
+      "free": null,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "The page does not mention a charge"
+    },
+    "rsvpRequired": false,
+    "setting": "either",
+    "vibes": [
+      "social",
+      "romantic"
+    ],
+    "minutes": 120,
+    "exceptions": [
+      "2027-01-01"
+    ],
+    "lastConfirmed": "2026-12-15",
+    "confirmPattern": "castro art walk",
+    "summary": "A self-guided evening walk on first Fridays, with art shows and events inside Castro businesses.",
+    "note": "5 to 8 PM in December. The merchants post each month's walk on their events page, so check it first.",
+    "url": "https://castromerchants.com/events",
+    "sourceUrl": "https://castromerchants.com/",
+    "status": "active",
+    "pattern": {
+      "type": "nth-weekday",
+      "nth": 1,
+      "weekday": 5
+    },
+    "startTime": "17:00",
+    "endTime": "20:00",
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null,
+    "lat": 37.76096,
+    "lng": -122.4353
+  },
+  {
+    "id": "castro-night-market-sf",
+    "kind": "street-fair",
+    "name": "Castro Night Market",
+    "venue": "18th Street and Castro Street",
+    "address": null,
+    "city": "San Francisco",
+    "neighborhood": "Castro",
+    "geocodeQuery": "18th Street and Castro Street, San Francisco, California",
+    "cost": {
+      "free": null,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "The page does not mention an entry charge; food and shopping extra"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "social"
+    ],
+    "minutes": 120,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-15",
+    "confirmPattern": "castro night market",
+    "summary": "Food stalls, local merchants and live entertainment at 18th and Castro on third Fridays.",
+    "note": "5 to 10 PM. Off for the winter: the site says it returns in March 2027, with dates still to come.",
+    "url": "https://castronightmarket.com/",
+    "sourceUrl": "https://castronightmarket.com/",
+    "status": "active",
+    "pattern": {
+      "type": "nth-weekday",
+      "nth": 3,
+      "weekday": 5
+    },
+    "startTime": "17:00",
+    "endTime": "22:00",
+    "monthsOff": [
+      1,
+      2,
+      12
+    ],
+    "seasonStart": null,
+    "seasonEnd": null,
+    "lat": 37.7611,
+    "lng": -122.42819
+  },
+  {
+    "id": "sf-nike-missile-site-first-saturday",
+    "kind": "guided-walk",
+    "name": "Nike Missile Site Open Day",
+    "venue": "Nike Missile Site SF-88, Marin Headlands",
+    "address": "Field Road",
+    "city": "Sausalito",
+    "neighborhood": "Marin Headlands",
+    "geocodeQuery": "Nike Missile Site SF-88, Marin County, California",
+    "cost": {
+      "free": null,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "The page does not mention a fee"
+    },
+    "rsvpRequired": false,
+    "setting": "either",
+    "vibes": [
+      "adventurous"
+    ],
+    "minutes": 75,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-15",
+    "confirmPattern": "nike missile site",
+    "summary": "The country's most fully restored Cold War Nike missile base opens to visitors on first Saturdays.",
+    "note": "Noon to 3 PM, first Saturday only. Closed in bad weather. Portable toilets on site; better restrooms about a mile before it on Field Road.",
+    "url": "https://www.nps.gov/goga/nike-missile-site.htm",
+    "sourceUrl": "https://www.nps.gov/goga/nike-missile-site.htm",
+    "status": "active",
+    "pattern": {
+      "type": "nth-weekday",
+      "nth": 1,
+      "weekday": 6
+    },
+    "startTime": "12:00",
+    "endTime": "15:00",
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null,
+    "lat": 37.82753,
+    "lng": -122.52713
+  },
+  {
+    "id": "sf-free-fly-casting-lessons",
+    "kind": "talk-lecture",
+    "name": "Free Fly Casting Lessons in Golden Gate Park",
+    "venue": "Golden Gate Angling & Casting Club, Angler's Lodge",
+    "address": "1232 John F. Kennedy Dr",
+    "city": "San Francisco",
+    "neighborhood": "Golden Gate Park",
+    "geocodeQuery": "1232 John F Kennedy Drive, San Francisco, California",
+    "cost": {
+      "free": true,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Free, with loaner gear and a free lunch after"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "active",
+      "chill",
+      "adventurous"
+    ],
+    "minutes": 150,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-15",
+    "confirmPattern": "free casting lessons",
+    "summary": "Learn to cast a fly rod at the park's 1938 casting ponds, free on second Saturdays.",
+    "note": "9:30 AM to noon, then lunch. No experience needed; loaner gear is first come, first served. The lodge is across from the Buffalo Paddock.",
+    "url": "https://www.ggacc.org/casting-programs",
+    "sourceUrl": "https://www.ggacc.org/Location",
+    "status": "active",
+    "pattern": {
+      "type": "nth-weekday",
+      "nth": 2,
+      "weekday": 6
+    },
+    "startTime": "09:30",
+    "endTime": "12:00",
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null,
+    "lat": 37.76919,
+    "lng": -122.49629
+  },
+  {
+    "id": "sf-secondhand-saturdays",
+    "kind": "street-fair",
+    "name": "Secondhand Saturdays",
+    "venue": "37th Avenue, Ortega to Quintara",
+    "address": null,
+    "city": "San Francisco",
+    "neighborhood": "Outer Sunset",
+    "geocodeQuery": "1920 37th Avenue, San Francisco, California",
+    "cost": {
+      "free": true,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "A public street market; shopping and food extra"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 90,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-15",
+    "confirmPattern": "secondhand saturdays",
+    "summary": "More than 60 vintage sellers, makers and artists, with live music and food trucks, on third Saturdays.",
+    "note": "10 AM to 4 PM, April to November. Back in April 2027.",
+    "url": "https://sunsetmercantilesf.com/secondhand/",
+    "sourceUrl": "https://sunsetmercantilesf.com/",
+    "status": "active",
+    "pattern": {
+      "type": "nth-weekday",
+      "nth": 3,
+      "weekday": 6
+    },
+    "startTime": "10:00",
+    "endTime": "16:00",
+    "monthsOff": [],
+    "seasonStart": "04-01",
+    "seasonEnd": "11-30",
+    "lat": 37.75108,
+    "lng": -122.49549
+  },
+  {
+    "id": "sf-sundance-saloon-sunday",
+    "kind": "dance",
+    "name": "Sundance Saloon Sundays",
+    "venue": "Sundance Saloon",
+    "address": "550 Barneveld Ave",
+    "city": "San Francisco",
+    "neighborhood": null,
+    "geocodeQuery": "550 Barneveld Avenue, San Francisco, California",
+    "cost": {
+      "free": false,
+      "minPerPerson": 7,
+      "maxPerPerson": 7,
+      "note": "$7 entry, lessons included; 21 and over with ID"
+    },
+    "rsvpRequired": false,
+    "setting": "inside",
+    "vibes": [
+      "active",
+      "social"
+    ],
+    "minutes": 150,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-15",
+    "confirmPattern": "sundance saloon",
+    "summary": "Sunday two-stepping and line dancing for the LGBTQ+ community and friends, beginner lessons included.",
+    "note": "Two-step lesson 5:30 PM, line dance lesson 6:30 PM. No partner needed.",
+    "url": "https://sundancesaloon.org/",
+    "sourceUrl": "https://sundancesaloon.org/sundancesaloon.html",
+    "status": "active",
+    "pattern": {
+      "type": "weekly",
+      "weekday": 0
+    },
+    "startTime": "17:00",
+    "endTime": "22:30",
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null,
+    "lat": 37.73998,
+    "lng": -122.40447
+  },
+  {
+    "id": "sf-bird-and-beckett-sunday-jazz",
+    "kind": "live-music",
+    "name": "Sunday Happy Hour Music at Bird & Beckett",
+    "venue": "Bird & Beckett Books & Records",
+    "address": "653 Chenery St",
+    "city": "San Francisco",
+    "neighborhood": "Glen Park",
+    "geocodeQuery": "653 Chenery Street, San Francisco, California",
+    "cost": {
+      "free": null,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Pay what you like to support the musicians; bring your own drinks"
+    },
+    "rsvpRequired": false,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "romantic",
+      "social"
+    ],
+    "minutes": 120,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-15",
+    "confirmPattern": "bird & beckett",
+    "summary": "Live music, mostly jazz, every Sunday at 5 in a bookshop; pay what you like, bring a bottle.",
+    "note": "The shop calls it its weekly happy hour. Who plays changes each week.",
+    "url": "https://birdbeckett.com/events-calendar/",
+    "sourceUrl": "https://birdbeckett.com/",
+    "status": "active",
+    "pattern": {
+      "type": "weekly",
+      "weekday": 0
+    },
+    "startTime": "17:00",
+    "endTime": null,
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null,
+    "lat": 37.7344,
+    "lng": -122.43298
+  },
+  {
+    "id": "sf-lucky-horseshoe-sunday-bluegrass",
+    "kind": "live-music",
+    "name": "Sunday Bluegrass Jam at The Lucky Horseshoe",
+    "venue": "The Lucky Horseshoe",
+    "address": "453 Cortland Ave",
+    "city": "San Francisco",
+    "neighborhood": "Bernal Heights",
+    "geocodeQuery": "453 Cortland Avenue, San Francisco, California",
+    "cost": {
+      "free": null,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "The page does not mention a cover"
+    },
+    "rsvpRequired": false,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "cozy"
+    ],
+    "minutes": 120,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-15",
+    "confirmPattern": "bluegrass jam",
+    "summary": "A drop-in bluegrass jam from 4 to 7 every Sunday at a Bernal Heights music bar.",
+    "note": "Players can sit in.",
+    "url": "https://www.theluckyhorseshoebar.com/event-list",
+    "sourceUrl": "https://www.theluckyhorseshoebar.com/",
+    "status": "active",
+    "pattern": {
+      "type": "weekly",
+      "weekday": 0
+    },
+    "startTime": "16:00",
+    "endTime": "19:00",
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null,
+    "lat": 37.73925,
+    "lng": -122.41678
+  },
+  {
+    "id": "sf-pier-23-sunday-blues-jam",
+    "kind": "live-music-free",
+    "name": "Sunday Blues Jam at Pier 23 Cafe",
+    "venue": "Pier 23 Cafe",
+    "address": "Pier 23, The Embarcadero",
+    "city": "San Francisco",
+    "neighborhood": "Embarcadero",
+    "geocodeQuery": "Pier 23, The Embarcadero, San Francisco, California",
+    "cost": {
+      "free": true,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Free to listen; food and drinks extra"
+    },
+    "rsvpRequired": false,
+    "setting": "either",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 120,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-15",
+    "confirmPattern": "blues jam",
+    "summary": "Live blues on the bay every Sunday from 4 to 7, led by drummer Sean Donoghue.",
+    "note": "Players and listeners are both welcome.",
+    "url": "https://www.pier23cafe.com/events",
+    "sourceUrl": "https://www.pier23cafe.com/",
+    "status": "active",
+    "pattern": {
+      "type": "weekly",
+      "weekday": 0
+    },
+    "startTime": "16:00",
+    "endTime": "19:00",
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null,
+    "lat": 37.80332,
+    "lng": -122.40087
+  },
+  {
+    "id": "sf-octagon-house-second-sunday",
+    "kind": "free-museum-day",
+    "name": "Octagon House Open Day (second Sundays)",
+    "venue": "Octagon House",
+    "address": "2645 Gough St",
+    "city": "San Francisco",
+    "neighborhood": "Cow Hollow",
+    "geocodeQuery": "2645 Gough Street, San Francisco, California",
+    "cost": {
+      "free": true,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Free; donations are appreciated"
+    },
+    "rsvpRequired": false,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "romantic"
+    ],
+    "minutes": 60,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-15",
+    "confirmPattern": "octagon house",
+    "summary": "An eight-sided house from 1861 and its garden, open free two Sundays a month with docent tours.",
+    "note": "Noon to 3 PM; arrive by 2:45. Open February through November; closed on holidays.",
+    "url": "https://nscda-ca.org/octagon-house/visiting-the-octagon-house-museum/",
+    "sourceUrl": "https://nscda-ca.org/octagon-house/",
+    "status": "active",
+    "pattern": {
+      "type": "nth-weekday",
+      "nth": 2,
+      "weekday": 0
+    },
+    "startTime": "12:00",
+    "endTime": "15:00",
+    "monthsOff": [
+      1,
+      12
+    ],
+    "seasonStart": null,
+    "seasonEnd": null,
+    "lat": 37.7978,
+    "lng": -122.42744
+  },
+  {
+    "id": "sf-octagon-house-fourth-sunday",
+    "kind": "free-museum-day",
+    "name": "Octagon House Open Day (fourth Sundays)",
+    "venue": "Octagon House",
+    "address": "2645 Gough St",
+    "city": "San Francisco",
+    "neighborhood": "Cow Hollow",
+    "geocodeQuery": "2645 Gough Street, San Francisco, California",
+    "cost": {
+      "free": true,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Free; donations are appreciated"
+    },
+    "rsvpRequired": false,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "romantic"
+    ],
+    "minutes": 60,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-15",
+    "confirmPattern": "octagon house",
+    "summary": "An eight-sided house from 1861 and its garden, open free two Sundays a month with docent tours.",
+    "note": "Noon to 3 PM; arrive by 2:45. Open February through November; closed on holidays.",
+    "url": "https://nscda-ca.org/octagon-house/visiting-the-octagon-house-museum/",
+    "sourceUrl": "https://nscda-ca.org/octagon-house/",
+    "status": "active",
+    "pattern": {
+      "type": "nth-weekday",
+      "nth": 4,
+      "weekday": 0
+    },
+    "startTime": "12:00",
+    "endTime": "15:00",
+    "monthsOff": [
+      1,
+      12
+    ],
+    "seasonStart": null,
+    "seasonEnd": null,
+    "lat": 37.7978,
+    "lng": -122.42744
+  },
+  {
+    "id": "sf-outer-sunset-farmers-market",
+    "kind": "farmers-market",
+    "name": "Outer Sunset Farmers Market & Mercantile",
+    "venue": "37th Avenue, Ortega to Quintara",
+    "address": null,
+    "city": "San Francisco",
+    "neighborhood": "Outer Sunset",
+    "geocodeQuery": "1920 37th Avenue, San Francisco, California",
+    "cost": {
+      "free": true,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "A public market; food and shopping extra"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 75,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-15",
+    "confirmPattern": "outer sunset farmers market",
+    "summary": "Year-round Sunday market in the Sunset with farm stands, food trucks, makers and live local bands.",
+    "note": "9 AM to 2 PM, rain or shine. A holiday mercantile runs each Sunday through December.",
+    "url": "https://sunsetmercantilesf.com/osfmm/",
+    "sourceUrl": "https://sunsetmercantilesf.com/",
+    "status": "active",
+    "pattern": {
+      "type": "weekly",
+      "weekday": 0
+    },
+    "startTime": "09:00",
+    "endTime": "14:00",
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null,
+    "lat": 37.75108,
+    "lng": -122.49549
+  },
+  {
+    "id": "sf-inner-sunset-flea-market",
+    "kind": "street-fair",
+    "name": "Inner Sunset Flea Market",
+    "venue": "Irving Street, 9th to 11th Avenues",
+    "address": null,
+    "city": "San Francisco",
+    "neighborhood": "Inner Sunset",
+    "geocodeQuery": "1000 Irving Street, San Francisco, California",
+    "cost": {
+      "free": true,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "A public street market; shopping extra"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 75,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-15",
+    "confirmPattern": "inner sunset flea market",
+    "summary": "Two blocks of vintage finds, artists and live music on Irving Street, second Sundays from April to November.",
+    "note": "10 AM to 4 PM. Back in April 2027.",
+    "url": "https://sunsetmercantilesf.com/innersunsetflea/",
+    "sourceUrl": "https://sunsetmercantilesf.com/",
+    "status": "active",
+    "pattern": {
+      "type": "nth-weekday",
+      "nth": 2,
+      "weekday": 0
+    },
+    "startTime": "10:00",
+    "endTime": "16:00",
+    "monthsOff": [],
+    "seasonStart": "04-01",
+    "seasonEnd": "11-30",
+    "lat": 37.76407,
+    "lng": -122.46871
   }
 ]

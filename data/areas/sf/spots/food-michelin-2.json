@@ -1,0 +1,1042 @@
+[
+  {
+    "id": "sorella-sf",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Sorella",
+    "city": "San Francisco",
+    "neighborhood": "Polk Gulch",
+    "address": "1760 Polk Street",
+    "geocodeQuery": "1760 Polk Street, San Francisco, California",
+    "cuisine": "Casual contemporary Italian",
+    "cuisineFamily": "pizza-italian",
+    "costForTwo": [
+      56,
+      104
+    ],
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "romantic"
+    ],
+    "minutes": 100,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Pasta is the star. The casual sibling of Acquerello, with cocktails at the bar.",
+    "url": "https://sorellasf.com/",
+    "sourceUrl": "https://guide.michelin.com/us/en/california/san-francisco/restaurant/sorella-1200631",
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "hours": {
+      "week": [
+        [],
+        [],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.79313,
+    "lng": -122.42093
+  },
+  {
+    "id": "ssal-sf",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "SSAL",
+    "city": "San Francisco",
+    "neighborhood": "Russian Hill",
+    "address": "2226 Polk St.",
+    "geocodeQuery": "2226 Polk Street, San Francisco, California",
+    "cuisine": "Modern Californian tasting menu with Korean roots",
+    "cuisineFamily": "korean",
+    "costForTwo": [
+      540,
+      540
+    ],
+    "setting": "inside",
+    "vibes": [
+      "romantic",
+      "adventurous"
+    ],
+    "minutes": 150,
+    "bestTime": "night",
+    "bookingNeeded": true,
+    "tips": "One tasting menu in view of the open kitchen; a $150 deposit each, non-refundable.",
+    "url": "https://ssalsf.com/",
+    "sourceUrl": "https://guide.michelin.com/us/en/california/san-francisco/restaurant/ssal",
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "17:30",
+            "20:30"
+          ]
+        ],
+        [],
+        [],
+        [
+          [
+            "17:30",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "17:30",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "17:30",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "17:30",
+            "20:30"
+          ]
+        ]
+      ],
+      "note": "The site shows two schedules; its text says 5:30 to 8:30 pm, its listing data says 9 pm Wednesday to Saturday. No walk-ins."
+    },
+    "lat": 37.79732,
+    "lng": -122.42193
+  },
+  {
+    "id": "verjus-sf",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Verjus",
+    "city": "San Francisco",
+    "neighborhood": "Jackson Square",
+    "address": "550 Washington Street",
+    "geocodeQuery": "550 Washington Street, San Francisco, California",
+    "cuisine": "Wine bar with seasonal French small plates",
+    "cuisineFamily": "french",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "romantic"
+    ],
+    "minutes": 100,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Bar, window and communal tables are kept for walk-ins; names taken from 4 pm.",
+    "url": "https://www.verjuscave.com/",
+    "sourceUrl": "https://guide.michelin.com/us/en/california/san-francisco/restaurant/verjus",
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "hours": {
+      "week": [
+        [],
+        [],
+        [
+          [
+            "16:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "23:00"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-25",
+          "to": "2026-12-26"
+        },
+        {
+          "from": "2027-01-01",
+          "to": "2027-01-01"
+        }
+      ],
+      "note": "Full menu until 10 pm, then bar snacks until 11 on Friday and Saturday. December 24 is lunch; December 31 is a New Year's Eve party."
+    },
+    "lat": 37.79582,
+    "lng": -122.40253
+  },
+  {
+    "id": "hilda-and-jesse-sf",
+    "kinds": [
+      "dinner-out",
+      "brunch"
+    ],
+    "name": "Hilda and Jesse",
+    "city": "San Francisco",
+    "neighborhood": "North Beach",
+    "address": "701 Union Street",
+    "geocodeQuery": "701 Union Street, San Francisco, California",
+    "cuisine": "Playful five-course set dinners and inventive brunch",
+    "costForTwo": [
+      198,
+      198
+    ],
+    "setting": "inside",
+    "vibes": [
+      "romantic",
+      "adventurous"
+    ],
+    "minutes": 110,
+    "bookingNeeded": false,
+    "closedDays": [
+      2,
+      3
+    ],
+    "tips": "Dinner Monday, Thursday and Friday; brunch on weekends. Some tables held for walk-ins.",
+    "url": "https://www.hildaandjessesf.com/reservations",
+    "sourceUrl": "https://guide.michelin.com/us/en/california/san-francisco/restaurant/hilda-and-jesse",
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "lat": 37.80008,
+    "lng": -122.41104
+  },
+  {
+    "id": "movida-sf",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Movida",
+    "city": "San Francisco",
+    "neighborhood": "SoMa",
+    "address": "555 2nd St",
+    "geocodeQuery": "555 2nd Street, San Francisco, California",
+    "cuisine": "Persian and Mexican fusion",
+    "costForTwo": [
+      44,
+      96
+    ],
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "adventurous"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Try a crispy rice tostada. The kitchen closes before the room does.",
+    "url": "https://www.movidalounge.com/",
+    "sourceUrl": "https://guide.michelin.com/us/en/california/san-francisco/restaurant/movida-1211059",
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "hours": {
+      "week": [
+        [],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "23:30"
+          ]
+        ]
+      ],
+      "note": "The kitchen closes at 8:45 pm Monday to Thursday and 10:30 pm Friday and Saturday.",
+      "source": "https://www.movidalounge.com/location/movida/"
+    },
+    "lat": 37.78255,
+    "lng": -122.39259
+  },
+  {
+    "id": "tiya-sf",
+    "kinds": [
+      "dinner-out",
+      "brunch"
+    ],
+    "name": "Tiya",
+    "city": "San Francisco",
+    "neighborhood": "Marina",
+    "address": "3213 Scott Street",
+    "geocodeQuery": "3213 Scott Street, San Francisco, California",
+    "cuisine": "Modern New Indian",
+    "cuisineFamily": "indian",
+    "costForTwo": [
+      60,
+      96
+    ],
+    "setting": "inside",
+    "vibes": [
+      "romantic",
+      "social"
+    ],
+    "minutes": 100,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Sunday has brunch as well as dinner. Cocktails are named after San Francisco neighborhoods.",
+    "url": "https://www.tiyasf.com/",
+    "sourceUrl": "https://guide.michelin.com/us/en/california/san-francisco/restaurant/tiya",
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:30",
+            "14:00"
+          ],
+          [
+            "17:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "22:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.79955,
+    "lng": -122.44119
+  },
+  {
+    "id": "gary-danko-sf",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Gary Danko",
+    "city": "San Francisco",
+    "neighborhood": "Fisherman's Wharf",
+    "address": "800 North Point Street",
+    "geocodeQuery": "800 North Point Street, San Francisco, California",
+    "cuisine": "Classic French cooking with seasonal local ingredients",
+    "cuisineFamily": "french",
+    "costForTwo": [
+      276,
+      384
+    ],
+    "setting": "inside",
+    "vibes": [
+      "romantic"
+    ],
+    "minutes": 150,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Choose three, four or five courses. Tables can be booked 60 days ahead.",
+    "url": "https://www.garydanko.com/",
+    "sourceUrl": "https://guide.michelin.com/us/en/california/san-francisco/restaurant/gary-danko",
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "17:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "22:00"
+          ]
+        ],
+        [],
+        [],
+        [
+          [
+            "17:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "22:00"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-25",
+          "to": "2026-12-25"
+        },
+        {
+          "from": "2026-12-31",
+          "to": "2026-12-31"
+        }
+      ],
+      "note": "The weekly schedule may shift around holidays."
+    },
+    "lat": 37.80581,
+    "lng": -122.42056
+  },
+  {
+    "id": "palette-tea-house-sf",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Palette Tea House",
+    "city": "San Francisco",
+    "neighborhood": "Fisherman's Wharf",
+    "address": "900 North Point St",
+    "geocodeQuery": "900 North Point Street, San Francisco, California",
+    "cuisine": "Modern Cantonese dim sum, seafood and wok dishes",
+    "cuisineFamily": "chinese",
+    "costForTwo": [
+      40,
+      72
+    ],
+    "setting": "inside",
+    "vibes": [
+      "social"
+    ],
+    "minutes": 80,
+    "bookingNeeded": false,
+    "tips": "Closes early, 7:30 most nights. The $118 dinner set feeds two.",
+    "url": "https://paletteteahouse.com/",
+    "sourceUrl": "https://guide.michelin.com/us/en/california/san-francisco/restaurant/palette-tea-house",
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:30",
+            "19:30"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "19:30"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "19:30"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "19:30"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "19:30"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "20:00"
+          ]
+        ]
+      ],
+      "note": "Christmas Day runs 11 am to 8 pm; New Year's Eve and Valentine's Day run 11 am to 7:30 pm."
+    },
+    "lat": 37.80616,
+    "lng": -122.42253
+  },
+  {
+    "id": "prik-hom-sf",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Prik Hom",
+    "city": "San Francisco",
+    "neighborhood": "Inner Richmond",
+    "address": "3226 Geary Blvd.",
+    "geocodeQuery": "3226 Geary Boulevard, San Francisco, California",
+    "cuisine": "Seasonal Thai from every region, with California produce",
+    "cuisineFamily": "lao-thai",
+    "costForTwo": [
+      40,
+      60
+    ],
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "romantic"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Book on Resy a month out, or come at 5 pm for walk-in tables.",
+    "url": "https://www.prikhomsf.com/",
+    "sourceUrl": "https://guide.michelin.com/us/en/california/san-francisco/restaurant/prik-hom",
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "17:00",
+            "20:30"
+          ]
+        ],
+        [],
+        [],
+        [
+          [
+            "17:00",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "20:30"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.78195,
+    "lng": -122.45381
+  },
+  {
+    "id": "abaca-sf",
+    "kinds": [
+      "dinner-out",
+      "brunch"
+    ],
+    "name": "Abacá",
+    "city": "San Francisco",
+    "neighborhood": "Fisherman's Wharf",
+    "address": "2700 Jones St",
+    "geocodeQuery": "2700 Jones Street, San Francisco, California",
+    "lat": 37.80674,
+    "lng": -122.41694,
+    "cuisine": "Contemporary Filipino-Californian",
+    "cuisineFamily": "southeast-asian",
+    "costForTwo": [
+      54,
+      90
+    ],
+    "setting": "either",
+    "vibes": [
+      "social",
+      "romantic"
+    ],
+    "minutes": 100,
+    "bookingNeeded": false,
+    "tips": "Ten bar seats take walk-ins. Weekend brunch has bibingka waffles and ube pastries.",
+    "url": "https://www.restaurantabaca.com/",
+    "sourceUrl": "https://guide.michelin.com/us/en/california/san-francisco/restaurant/abaca",
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "08:00",
+            "13:30"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "10:00"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "10:00"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "10:00"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "10:00"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "10:00"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "13:30"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ]
+      ],
+      "note": "Weekday mornings are counter service only.",
+      "source": "https://www.restaurantabaca.com/contact"
+    }
+  },
+  {
+    "id": "hamano-sushi-sf",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Hamano Sushi",
+    "city": "San Francisco",
+    "neighborhood": "Noe Valley",
+    "address": "1332 Castro Street",
+    "geocodeQuery": "1332 Castro Street, San Francisco, California",
+    "cuisine": "Sushi omakase, udon and Japanese bar-style dishes",
+    "cuisineFamily": "japanese",
+    "costForTwo": [
+      240,
+      350
+    ],
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Omakase is $120 or $175 each; a la carte sushi and udon too.",
+    "url": "https://hamanosushi.com/",
+    "sourceUrl": "https://guide.michelin.com/us/en/california/san-francisco/restaurant/hamano-sushi",
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.75077,
+    "lng": -122.43432
+  },
+  {
+    "id": "dalida-sf",
+    "kinds": [
+      "dinner-out",
+      "brunch"
+    ],
+    "name": "Dalida",
+    "city": "San Francisco",
+    "neighborhood": "Presidio",
+    "address": "101 Montgomery Street, Suite 100",
+    "geocodeQuery": "101 Montgomery Street, Presidio, San Francisco, California",
+    "cuisine": "Eastern Mediterranean mezes and shared plates",
+    "cuisineFamily": "mediterranean",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "romantic",
+      "social"
+    ],
+    "minutes": 105,
+    "bookingNeeded": false,
+    "tips": "In the Presidio, not the downtown Montgomery Street. Bar and lounge take walk-ins.",
+    "url": "https://www.dalidasf.com/",
+    "sourceUrl": "https://guide.michelin.com/us/en/california/san-francisco/restaurant/dalida",
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "14:30"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "14:00"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "14:00"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "14:00"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "14:00"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "14:30"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-24",
+          "to": "2026-12-25"
+        },
+        {
+          "from": "2027-01-01",
+          "to": "2027-01-01"
+        }
+      ],
+      "note": "Times end at the last reservation. The site shows two schedules; its FAQ ends brunch at 2 pm. Ticketed dinners on December 30 and 31; private events may close it in December.",
+      "source": "https://www.dalidasf.com/hours-and-location/"
+    },
+    "lat": 37.79981,
+    "lng": -122.45976
+  },
+  {
+    "id": "la-cigale-sf",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "La Cigale",
+    "city": "San Francisco",
+    "neighborhood": "Glen Park",
+    "address": "679 Chenery",
+    "geocodeQuery": "679 Chenery Street, San Francisco, California",
+    "cuisine": "Wood-fired Occitan cooking from southern France",
+    "cuisineFamily": "french",
+    "costForTwo": [
+      280,
+      280
+    ],
+    "setting": "inside",
+    "vibes": [
+      "romantic",
+      "cozy"
+    ],
+    "minutes": 120,
+    "bestTime": "night",
+    "bookingNeeded": true,
+    "noFixedHours": true,
+    "closedDays": [
+      0,
+      1,
+      2
+    ],
+    "tips": "Fifteen counter seats, two seatings (5 and 8 pm). Price includes tax and service.",
+    "url": "https://www.la-cigale-sf.com/",
+    "sourceUrl": "https://guide.michelin.com/us/en/california/san-francisco/restaurant/la-cigale-1245358",
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "lat": 37.73434,
+    "lng": -122.43346
+  },
+  {
+    "id": "aziza-sf",
+    "kinds": [
+      "dinner-out",
+      "brunch"
+    ],
+    "name": "Aziza",
+    "city": "San Francisco",
+    "neighborhood": "Outer Richmond",
+    "address": "5800 Geary Blvd",
+    "geocodeQuery": "5800 Geary Boulevard, San Francisco, California",
+    "cuisine": "Rustic Moroccan",
+    "cuisineFamily": "african",
+    "costForTwo": [
+      56,
+      110
+    ],
+    "setting": "inside",
+    "vibes": [
+      "romantic",
+      "social"
+    ],
+    "minutes": 100,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Share the chicken basteeya or a family-style plate. Weekend brunch 10:30 to 1:30.",
+    "url": "https://www.azizasf.com/",
+    "sourceUrl": "https://guide.michelin.com/us/en/california/san-francisco/restaurant/aziza",
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "10:30",
+            "13:30"
+          ],
+          [
+            "17:00",
+            "22:00"
+          ]
+        ],
+        [],
+        [],
+        [
+          [
+            "17:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "10:30",
+            "13:30"
+          ],
+          [
+            "17:00",
+            "22:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.78041,
+    "lng": -122.48167
+  }
+]

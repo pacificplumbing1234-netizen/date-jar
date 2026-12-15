@@ -187,7 +187,7 @@ Then `npm test`, `npm run build`, and look at `/<id>` at phone size: the home sc
 
 Then look at `/<id>` at phone size: the home question, three or four draws, What's on, Settings (the home label says the square's `label`), About (the credits name the area's own feeds).
 
-**Holiday closures.** Between October and January, run `npm run hours:holidays -- <id>` and write what it finds into `hours.closed`. The brief asks researchers for these and they are still the most common thing a fact check finds missing (the East Bay and Petaluma, December 2026).
+**Holiday closures.** Between October and January, run `npm run hours:holidays -- <id>` and write what it finds into `hours.closed`, then run it again with `--recorded`, which reads the places that already have a closure for the day missed beside it (a restaurant shut December 23 to January 1 had only one private event written down). For a run of shows in `annual.json`, read the days of the run one by one: the dark nights go in `exceptions`, and `dailyEnd` is `null` when the hours differ by day. The brief asks researchers for these and they are still the most common thing a fact check finds missing (the East Bay and Petaluma, December 2026).
 
 ### 9. Open it and hand it over
 

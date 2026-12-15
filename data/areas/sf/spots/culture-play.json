@@ -154,7 +154,7 @@
           "to": "2027-01-01"
         }
       ],
-      "note": "The page says late Thursday nights resume in January but gives no closing time yet."
+      "note": "Closes at 3pm on December 24. The page says late Thursday nights resume in January but gives no closing time yet."
     },
     "lat": 37.78032,
     "lng": -122.41599
@@ -481,7 +481,7 @@
         },
         {
           "from": "2026-12-31",
-          "to": "2026-12-31"
+          "to": "2027-01-01"
         }
       ]
     },
@@ -2052,83 +2052,6 @@
     },
     "lat": 37.76994,
     "lng": -122.44677
-  },
-  {
-    "id": "sf-dogpatch-boulders",
-    "kinds": [
-      "climbing-gym"
-    ],
-    "name": "Dogpatch Boulders",
-    "city": "San Francisco",
-    "neighborhood": "Dogpatch",
-    "address": "2573 3rd Street",
-    "geocodeQuery": "2573 3rd Street, San Francisco, California",
-    "costForTwo": [
-      60,
-      70
-    ],
-    "setting": "inside",
-    "vibes": [
-      "active",
-      "adventurous"
-    ],
-    "minutes": 120,
-    "bestTime": "night",
-    "bookingNeeded": false,
-    "tips": "Open until 11pm Tuesdays and Thursdays; day pass $35 after 3pm, $30 before.",
-    "url": "https://touchstoneclimbing.com/dogpatch-boulders/",
-    "sourceUrl": "https://www.7x7.com/best-bouldering-bay-area-2403048187.html",
-    "lastVerified": "2026-12-14",
-    "status": "active",
-    "hours": {
-      "week": [
-        [
-          [
-            "10:00",
-            "19:00"
-          ]
-        ],
-        [
-          [
-            "07:00",
-            "22:00"
-          ]
-        ],
-        [
-          [
-            "07:00",
-            "23:00"
-          ]
-        ],
-        [
-          [
-            "07:00",
-            "22:00"
-          ]
-        ],
-        [
-          [
-            "07:00",
-            "23:00"
-          ]
-        ],
-        [
-          [
-            "07:00",
-            "22:00"
-          ]
-        ],
-        [
-          [
-            "10:00",
-            "19:00"
-          ]
-        ]
-      ],
-      "note": "The $30 early-bird pass is weekdays before 3pm, not holidays. No holiday hours posted."
-    },
-    "lat": 37.75663,
-    "lng": -122.38777
   },
   {
     "id": "sf-thriller-social-club",

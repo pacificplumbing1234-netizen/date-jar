@@ -452,11 +452,13 @@
       "adventurous"
     ],
     "minutes": 90,
-    "exceptions": [],
+    "exceptions": [
+      "2026-12-24"
+    ],
     "lastConfirmed": "2026-12-14",
     "confirmPattern": "lightscape",
     "summary": "A one-mile trail of a million lights, light art and sound through the Botanical Garden after dark.",
-    "note": "The page says now to January 3; the opening night is not stated. Entry is by 15-minute timed windows, last entry 8:30 PM. Most nights sell out ahead. Allow at least 45 minutes on the trail; dress in layers.",
+    "note": "Entry is by 15-minute timed windows from 5 PM, last entry 8:30 PM; no show on December 24. Most nights sell out ahead. Allow at least 45 minutes on the trail; dress in layers.",
     "url": "https://gggp.org/lightscape/",
     "sourceUrl": "https://gggp.org/",
     "status": "active",
@@ -999,10 +1001,10 @@
     ],
     "minutes": 150,
     "exceptions": [],
-    "lastConfirmed": "2026-12-14",
+    "lastConfirmed": "2026-12-15",
     "confirmPattern": "castro street fair",
     "summary": "The Castro's yearly neighborhood street fair in early October.",
-    "note": "The 2026 fair was Sunday October 4. 2027 date not posted yet.",
+    "note": "The site posts Sunday October 3, 2027. Hours are not posted yet (the 2026 fair ran 11 AM to 6 PM).",
     "url": "https://www.castrostreetfair.org/",
     "sourceUrl": "https://www.castrostreetfair.org/",
     "status": "active",
@@ -1010,7 +1012,10 @@
       10
     ],
     "usualTiming": "A Sunday in early October",
-    "nextDates": null,
+    "nextDates": {
+      "start": "2027-10-03",
+      "end": null
+    },
     "dailyStart": null,
     "dailyEnd": null,
     "daysOfWeek": null
@@ -1098,5 +1103,1344 @@
     "dailyStart": null,
     "dailyEnd": null,
     "daysOfWeek": null
+  },
+  {
+    "id": "sf-nights-of-wonder-redwood-park",
+    "kind": "holiday-market-lights",
+    "name": "Nights of Wonder: Pyramid of Light",
+    "venue": "Redwood Park, Transamerica Pyramid Center",
+    "address": "600 Montgomery St",
+    "city": "San Francisco",
+    "neighborhood": "Financial District",
+    "geocodeQuery": "600 Montgomery Street, San Francisco, California",
+    "cost": {
+      "free": true,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Free admission; the site asks you to RSVP. Food, drinks and shopping extra"
+    },
+    "rsvpRequired": true,
+    "setting": "outside",
+    "vibes": [
+      "romantic",
+      "social"
+    ],
+    "minutes": 90,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-15",
+    "confirmPattern": "nights of wonder",
+    "summary": "Lights under the redwoods beside the Pyramid, with a holiday market, food trucks, bars and live music.",
+    "note": "Thursday to Sunday, 6 to 9 PM. December 18 is a Billie Holiday Christmas show; December 24 and 25 are outdoor movies. A 21 and over after-party runs 10 PM to 2 AM Friday and Saturday.",
+    "url": "https://nightsofwonder.com/",
+    "sourceUrl": "https://downtownsf.org/do/nights-of-wonder-pyramid-of-light",
+    "status": "active",
+    "usualMonths": [
+      12
+    ],
+    "usualTiming": "Thursday to Sunday nights in December, new in 2026",
+    "nextDates": {
+      "start": "2026-12-10",
+      "end": "2026-12-27"
+    },
+    "dailyStart": "18:00",
+    "dailyEnd": "21:00",
+    "daysOfWeek": [
+      0,
+      4,
+      5,
+      6
+    ],
+    "lat": 37.79519,
+    "lng": -122.40279
+  },
+  {
+    "id": "sf-circus-bella-bravura",
+    "kind": "theater",
+    "name": "Bravura, Circus Bella's Winter Big Top",
+    "venue": "The Crossing at East Cut",
+    "address": "211 Beale St",
+    "city": "San Francisco",
+    "neighborhood": "East Cut",
+    "geocodeQuery": "211 Beale Street, San Francisco, California",
+    "cost": {
+      "free": false,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Ticketed; the page does not give prices"
+    },
+    "rsvpRequired": true,
+    "setting": "inside",
+    "vibes": [
+      "romantic",
+      "social"
+    ],
+    "minutes": 120,
+    "exceptions": [
+      "2026-12-14",
+      "2026-12-15",
+      "2026-12-16",
+      "2026-12-17",
+      "2026-12-24",
+      "2026-12-25",
+      "2027-01-01"
+    ],
+    "lastConfirmed": "2026-12-15",
+    "confirmPattern": "circus bella",
+    "summary": "Acrobats, aerialists and clowns up close in a heated tent, with a live band, popcorn and cocktails.",
+    "note": "Afternoon shows on most days from December 18, and a 7 PM show that night. The site's pages disagree on the last day (January 3 or 4); the earlier is used here.",
+    "url": "https://www.circusbella.org/bigtop",
+    "sourceUrl": "https://www.theeastcut.org/events/",
+    "status": "active",
+    "usualMonths": [
+      12,
+      1
+    ],
+    "usualTiming": "Mid December to just after New Year",
+    "nextDates": {
+      "start": "2026-12-11",
+      "end": "2027-01-03"
+    },
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 37.78979,
+    "lng": -122.39396
+  },
+  {
+    "id": "sf-smuin-christmas-ballet",
+    "kind": "theater",
+    "name": "Smuin's The Christmas Ballet",
+    "venue": "Blue Shield of California Theater at YBCA",
+    "address": null,
+    "city": "San Francisco",
+    "neighborhood": "SoMa",
+    "geocodeQuery": "Yerba Buena Center for the Arts, San Francisco, California",
+    "cost": {
+      "free": false,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Ticketed; the page does not give prices"
+    },
+    "rsvpRequired": true,
+    "setting": "inside",
+    "vibes": [
+      "romantic"
+    ],
+    "minutes": 120,
+    "exceptions": [
+      "2026-12-14",
+      "2026-12-15",
+      "2026-12-16",
+      "2026-12-17",
+      "2026-12-21"
+    ],
+    "lastConfirmed": "2026-12-15",
+    "confirmPattern": "christmas ballet",
+    "summary": "Smuin Contemporary Ballet's yearly holiday show, on its San Francisco run through Christmas Eve.",
+    "note": "Remaining shows: December 18 at 7:30 PM; December 19 at 2 and 7:30 PM; December 20 at 2 PM; December 22 at 7:30 PM (LGBTQ+ Night); December 23 and 24 at 2 PM.",
+    "url": "https://www.smuinballet.org/events/christmas-ballet-2026/",
+    "sourceUrl": "https://www.smuinballet.org/",
+    "status": "active",
+    "usualMonths": [
+      12
+    ],
+    "usualTiming": "Two weeks before Christmas",
+    "nextDates": {
+      "start": "2026-12-10",
+      "end": "2026-12-24"
+    },
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 37.7851,
+    "lng": -122.40125
+  },
+  {
+    "id": "sf-kung-pao-kosher-comedy",
+    "kind": "comedy-show",
+    "name": "Kung Pao Kosher Comedy",
+    "venue": "Imperial Palace Restaurant",
+    "address": "818 Washington St",
+    "city": "San Francisco",
+    "neighborhood": "Chinatown",
+    "geocodeQuery": "818 Washington Street, San Francisco, California",
+    "cost": {
+      "free": false,
+      "minPerPerson": 70,
+      "maxPerPerson": 95,
+      "note": "Dinner show $95, cocktail show $70 in person, plus fees"
+    },
+    "rsvpRequired": true,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "cozy"
+    ],
+    "minutes": 150,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-15",
+    "confirmPattern": "kung pao kosher comedy",
+    "summary": "Jewish stand-up over Christmas in a Chinatown restaurant, with a six-course dinner or a later cocktail show.",
+    "note": "Two shows a night, December 24 to 26. Dinner at 5 PM with the show at 6; cocktail show at 8:30 PM with dim sum.",
+    "url": "https://www.koshercomedy.com/",
+    "sourceUrl": "https://www.koshercomedy.com/",
+    "status": "active",
+    "usualMonths": [
+      12
+    ],
+    "usualTiming": "Christmas Eve to December 26",
+    "nextDates": {
+      "start": "2026-12-24",
+      "end": "2026-12-26"
+    },
+    "dailyStart": "17:00",
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 37.7953,
+    "lng": -122.4069
+  },
+  {
+    "id": "sf-american-bach-baroque-new-years-eve",
+    "kind": "live-music",
+    "name": "A Baroque New Year's Eve at the Opera (American Bach)",
+    "venue": "Herbst Theatre",
+    "address": "401 Van Ness Ave",
+    "city": "San Francisco",
+    "neighborhood": "Civic Center",
+    "geocodeQuery": "401 Van Ness Avenue, San Francisco, California",
+    "cost": {
+      "free": false,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Ticketed; the page does not give prices"
+    },
+    "rsvpRequired": true,
+    "setting": "inside",
+    "vibes": [
+      "romantic"
+    ],
+    "minutes": 120,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-15",
+    "confirmPattern": "baroque new year's eve",
+    "summary": "Handel arias and duets with a baroque orchestra at 4 on New Year's Eve, done by early evening.",
+    "note": "About two hours with one intermission. Doors and the lobby bar open at 3 PM for ticket holders.",
+    "url": "https://www.americanbach.org/Baroque-NYE-2026-American-Bach.html",
+    "sourceUrl": "https://www.americanbach.org/",
+    "status": "active",
+    "usualMonths": [
+      12
+    ],
+    "usualTiming": "New Year's Eve at 4 PM",
+    "nextDates": {
+      "start": "2026-12-31",
+      "end": null
+    },
+    "dailyStart": "16:00",
+    "dailyEnd": "18:00",
+    "daysOfWeek": null,
+    "lat": 37.77953,
+    "lng": -122.42103
+  },
+  {
+    "id": "sf-alliance-francaise-movie-night",
+    "kind": "talk-lecture",
+    "name": "Movie Night at the Alliance Francaise",
+    "venue": "Alliance Francaise de San Francisco",
+    "address": "1345 Bush St",
+    "city": "San Francisco",
+    "neighborhood": null,
+    "geocodeQuery": "1345 Bush Street, San Francisco, California",
+    "cost": {
+      "free": false,
+      "minPerPerson": 10,
+      "maxPerPerson": 25,
+      "note": "$10 for a regular movie night; the January 12 special is $25"
+    },
+    "rsvpRequired": true,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "romantic"
+    ],
+    "minutes": 120,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-15",
+    "confirmPattern": "movie night",
+    "summary": "French films on selected Tuesdays at 6 in the Alliance's own small theater.",
+    "note": "January 12 is a $25 special with a live Q&A, until 8:30 PM. Then January 26 and February 9 and 23, 6 to 8 PM. About 75 seats; register ahead.",
+    "url": "https://www.afsf.com/cultural-center/events/movie-night/",
+    "sourceUrl": "https://www.afsf.com/",
+    "status": "active",
+    "usualMonths": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      12
+    ],
+    "usualTiming": "One or two Tuesdays a month at 6 PM",
+    "nextDates": {
+      "start": "2027-01-12",
+      "end": null
+    },
+    "dailyStart": "18:00",
+    "dailyEnd": "20:30",
+    "daysOfWeek": null,
+    "lat": 37.78868,
+    "lng": -122.41945
+  },
+  {
+    "id": "sweetwater-open-mic-mill-valley-sf",
+    "kind": "live-music-free",
+    "name": "Open Mic Night at Sweetwater Music Hall",
+    "venue": "Sweetwater Music Hall",
+    "address": "19 Corte Madera Ave",
+    "city": "Mill Valley",
+    "neighborhood": null,
+    "geocodeQuery": "19 Corte Madera Avenue, Mill Valley, California",
+    "cost": {
+      "free": true,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Free show"
+    },
+    "rsvpRequired": false,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "social"
+    ],
+    "minutes": 120,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-15",
+    "confirmPattern": "open mic night",
+    "summary": "A free Tuesday open mic hosted by Caroline DeLone, with piano, drums and amps set up to use.",
+    "note": "7 PM on January 12, then February 9 and March 9. To play, email the hall between 6 PM the night before and 3 PM that day.",
+    "url": "https://sweetwatermusichall.org/event/open-mic-night-with-caroline-delone/sweetwater-music-hall/mill-valley-california/",
+    "sourceUrl": "https://sweetwatermusichall.org/events/",
+    "status": "active",
+    "usualMonths": [
+      1,
+      2,
+      3
+    ],
+    "usualTiming": "One Tuesday a month, dates posted a few months ahead",
+    "nextDates": {
+      "start": "2027-01-12",
+      "end": null
+    },
+    "dailyStart": "19:00",
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 37.90693,
+    "lng": -122.54801
+  },
+  {
+    "id": "starduster-tuesday-mill-valley-sf",
+    "kind": "dance",
+    "name": "Starduster Tuesday (big band dance)",
+    "venue": "Mill Valley Community Center, Cascade Room",
+    "address": "180 Camino Alto",
+    "city": "Mill Valley",
+    "neighborhood": null,
+    "geocodeQuery": "180 Camino Alto, Mill Valley, California",
+    "cost": {
+      "free": false,
+      "minPerPerson": 20,
+      "maxPerPerson": 20,
+      "note": "$20 at the door, cash only"
+    },
+    "rsvpRequired": false,
+    "setting": "inside",
+    "vibes": [
+      "romantic",
+      "active",
+      "social"
+    ],
+    "minutes": 120,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-15",
+    "confirmPattern": "starduster tuesday",
+    "summary": "Dance to a 16-piece band playing 1930s to 1950s swing; vintage or evening dress encouraged.",
+    "note": "7:30 to 9:30 PM on January 19, then February 16. There is a waiver to sign the first time.",
+    "url": "https://www.cityofmillvalley.gov/Calendar.aspx?EID=2951",
+    "sourceUrl": "https://www.cityofmillvalley.gov/Calendar.aspx?EID=2950",
+    "status": "active",
+    "usualMonths": [
+      1,
+      2,
+      12
+    ],
+    "usualTiming": "One Tuesday a month",
+    "nextDates": {
+      "start": "2027-01-19",
+      "end": null
+    },
+    "dailyStart": "19:30",
+    "dailyEnd": "21:30",
+    "daysOfWeek": null,
+    "lat": 37.8988,
+    "lng": -122.52835
+  },
+  {
+    "id": "sf-art-week",
+    "kind": "gallery-opening",
+    "name": "San Francisco Art Week",
+    "venue": "Museums, galleries and art spaces across the city",
+    "address": null,
+    "city": "San Francisco",
+    "neighborhood": null,
+    "geocodeQuery": "San Francisco, California",
+    "cost": {
+      "free": null,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Varies by event"
+    },
+    "rsvpRequired": false,
+    "setting": "inside",
+    "vibes": [
+      "chill",
+      "romantic"
+    ],
+    "minutes": 120,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-15",
+    "confirmPattern": "san francisco art week",
+    "summary": "Nine days when the city's museums, galleries and studios hold openings, talks and special shows together.",
+    "note": "The fourth edition. Participants and special events are listed on the site.",
+    "url": "https://sfartweek.com/",
+    "sourceUrl": "https://sfartweek.com/",
+    "status": "active",
+    "usualMonths": [
+      1
+    ],
+    "usualTiming": "The second half of January",
+    "nextDates": {
+      "start": "2027-01-16",
+      "end": "2027-01-24"
+    },
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 37.78794,
+    "lng": -122.40752
+  },
+  {
+    "id": "sf-fog-design-art",
+    "kind": "festival",
+    "name": "FOG Design+Art",
+    "venue": "Fort Mason Center, Festival and Gateway Pavilions",
+    "address": "2 Marina Blvd",
+    "city": "San Francisco",
+    "neighborhood": "Marina",
+    "geocodeQuery": "2 Marina Boulevard, San Francisco, California",
+    "cost": {
+      "free": false,
+      "minPerPerson": 40,
+      "maxPerPerson": null,
+      "note": "Advance tickets begin at $40; $45 after January 20"
+    },
+    "rsvpRequired": true,
+    "setting": "inside",
+    "vibes": [
+      "romantic",
+      "social"
+    ],
+    "minutes": 120,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-15",
+    "confirmPattern": "fog design",
+    "summary": "A four-day fair of contemporary art and design, with talks and food, on the Fort Mason waterfront.",
+    "note": "Thursday to Saturday 11 AM to 7 PM, Sunday to 5 PM.",
+    "url": "https://www.fogfair.com/visitor-information/",
+    "sourceUrl": "https://sfartweek.com/",
+    "status": "active",
+    "usualMonths": [
+      1
+    ],
+    "usualTiming": "A Thursday to Sunday in late January",
+    "nextDates": {
+      "start": "2027-01-21",
+      "end": "2027-01-24"
+    },
+    "dailyStart": "11:00",
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 37.80689,
+    "lng": -122.43221
+  },
+  {
+    "id": "sf-indiefest",
+    "kind": "festival",
+    "name": "San Francisco Independent Film Festival (SF IndieFest)",
+    "venue": null,
+    "address": null,
+    "city": "San Francisco",
+    "neighborhood": null,
+    "geocodeQuery": "San Francisco, California",
+    "cost": {
+      "free": null,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Not posted yet"
+    },
+    "rsvpRequired": false,
+    "setting": "inside",
+    "vibes": [
+      "adventurous",
+      "cozy"
+    ],
+    "minutes": 120,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-15",
+    "confirmPattern": "indiefest",
+    "summary": "The 29th festival of independent film, eleven days in February.",
+    "note": "Theaters, program and prices are not on the page yet.",
+    "url": "https://sfindie.com/",
+    "sourceUrl": "https://sfindie.com/",
+    "status": "active",
+    "usualMonths": [
+      2
+    ],
+    "usualTiming": "Early to mid February",
+    "nextDates": {
+      "start": "2027-02-04",
+      "end": "2027-02-14"
+    },
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 37.78794,
+    "lng": -122.40752
+  },
+  {
+    "id": "sf-edwardian-ball",
+    "kind": "festival",
+    "name": "The Edwardian Ball",
+    "venue": "Great American Music Hall",
+    "address": null,
+    "city": "San Francisco",
+    "neighborhood": "Tenderloin",
+    "geocodeQuery": "Great American Music Hall, O'Farrell Street, San Francisco, California",
+    "cost": {
+      "free": false,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Ticketed; the page does not give prices"
+    },
+    "rsvpRequired": true,
+    "setting": "inside",
+    "vibes": [
+      "romantic",
+      "social",
+      "adventurous"
+    ],
+    "minutes": 180,
+    "exceptions": [
+      "2027-02-06"
+    ],
+    "lastConfirmed": "2026-12-15",
+    "confirmPattern": "edwardian ball",
+    "summary": "A dress-up ball in the spirit of Edward Gorey, with music, performers and a vendor bazaar.",
+    "note": "Saturday and two-night tickets are sold out; Friday February 5 was still on sale when checked on December 15.",
+    "url": "https://www.edwardianball.com/",
+    "sourceUrl": "https://www.edwardianball.com/",
+    "status": "active",
+    "usualMonths": [
+      2
+    ],
+    "usualTiming": "A Friday and Saturday in early February",
+    "nextDates": {
+      "start": "2027-02-05",
+      "end": "2027-02-06"
+    },
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 37.78477,
+    "lng": -122.41884
+  },
+  {
+    "id": "sausalito-icb-artists-at-work-sf",
+    "kind": "art-walk",
+    "name": "Artists at Work at ICB/ART",
+    "venue": "Industrial Center Building",
+    "address": "480 Gate 5 Rd",
+    "city": "Sausalito",
+    "neighborhood": null,
+    "geocodeQuery": "480 Gate 5 Road, Sausalito, California",
+    "cost": {
+      "free": null,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "The page does not mention a charge"
+    },
+    "rsvpRequired": false,
+    "setting": "inside",
+    "vibes": [
+      "chill",
+      "romantic"
+    ],
+    "minutes": 90,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-15",
+    "confirmPattern": "artists at work",
+    "summary": "More than 100 artists share this waterfront building; on this day you can watch them work.",
+    "note": "Saturday 11 AM to 5 PM. The building also opens for Marin Open Studios on May 1 and 2, 2027, same hours.",
+    "url": "https://www.icbart.com/icb-artists-association-events-and-art-shows",
+    "sourceUrl": "https://www.icbart.com/",
+    "status": "active",
+    "usualMonths": [
+      2
+    ],
+    "usualTiming": "A Saturday in early February",
+    "nextDates": {
+      "start": "2027-02-06",
+      "end": null
+    },
+    "dailyStart": "11:00",
+    "dailyEnd": "17:00",
+    "daysOfWeek": null,
+    "lat": 37.86855,
+    "lng": -122.49944
+  },
+  {
+    "id": "sf-amateur-astronomers-lecture",
+    "kind": "talk-lecture",
+    "name": "San Francisco Amateur Astronomers Lecture",
+    "venue": "Randall Museum",
+    "address": "199 Museum Way",
+    "city": "San Francisco",
+    "neighborhood": null,
+    "geocodeQuery": "199 Museum Way, San Francisco, California",
+    "cost": {
+      "free": true,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Free and open to the public"
+    },
+    "rsvpRequired": false,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "adventurous"
+    ],
+    "minutes": 90,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-15",
+    "confirmPattern": "amateur astronomers",
+    "summary": "A free Wednesday evening talk on the night sky; February's is on astronomy in Chile and the southern skies.",
+    "note": "Held monthly on a Wednesday at 7 PM. The club also lists a winter solstice celebration on December 16, 2026.",
+    "url": "https://www.sfaa-astronomy.org/public-events/lectures",
+    "sourceUrl": "https://www.sfaa-astronomy.org/",
+    "status": "active",
+    "usualMonths": [
+      2,
+      11,
+      12
+    ],
+    "usualTiming": "One Wednesday a month at 7 PM, dates posted on the lecture page",
+    "nextDates": {
+      "start": "2027-02-17",
+      "end": null
+    },
+    "dailyStart": "19:00",
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 37.7644,
+    "lng": -122.43837
+  },
+  {
+    "id": "sf-war-memorial-campus-tour",
+    "kind": "guided-walk",
+    "name": "War Memorial and Performing Arts Center Tour",
+    "venue": "Veterans Building lobby",
+    "address": "401 Van Ness Ave",
+    "city": "San Francisco",
+    "neighborhood": "Civic Center",
+    "geocodeQuery": "401 Van Ness Avenue, San Francisco, California",
+    "cost": {
+      "free": false,
+      "minPerPerson": 10,
+      "maxPerPerson": 10,
+      "note": "$10 a ticket on Eventbrite"
+    },
+    "rsvpRequired": true,
+    "setting": "inside",
+    "vibes": [
+      "romantic",
+      "adventurous"
+    ],
+    "minutes": 120,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-15",
+    "confirmPattern": "war memorial tour",
+    "summary": "A two-hour look behind the scenes at the Opera House, Herbst Theatre and Davies Symphony Hall.",
+    "note": "One Monday a month, 10 AM to noon. January 25 is sold out; then February 22, March 15, April 12, May 24 and June 14.",
+    "url": "https://sfwarmemorial.org/tours/",
+    "sourceUrl": "https://sfwarmemorial.org/tours/",
+    "status": "active",
+    "usualMonths": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "usualTiming": "One Monday a month, 10 AM to noon",
+    "nextDates": {
+      "start": "2027-02-22",
+      "end": null
+    },
+    "dailyStart": "10:00",
+    "dailyEnd": "12:00",
+    "daysOfWeek": null,
+    "lat": 37.77953,
+    "lng": -122.42103
+  },
+  {
+    "id": "sf-pacific-orchid-exposition",
+    "kind": "festival",
+    "name": "Pacific Orchid Exposition",
+    "venue": "SF County Fair Building, Golden Gate Park",
+    "address": "1199 9th Ave",
+    "city": "San Francisco",
+    "neighborhood": "Golden Gate Park",
+    "geocodeQuery": "1199 9th Avenue, San Francisco, California",
+    "cost": {
+      "free": false,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Ticketed; prices are on Eventbrite"
+    },
+    "rsvpRequired": false,
+    "setting": "inside",
+    "vibes": [
+      "romantic",
+      "chill"
+    ],
+    "minutes": 90,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-15",
+    "confirmPattern": "pacific orchid exposition",
+    "summary": "The San Francisco Orchid Society's 74th show and plant sale, three public days in Golden Gate Park.",
+    "note": "Friday and Saturday 10 AM to 5 PM, Sunday to 4 PM. A preview night with wine and live entertainment is Thursday February 25, 6 to 9 PM, 21 and over.",
+    "url": "https://orchidsanfrancisco.org/poe-2027",
+    "sourceUrl": "https://orchidsanfrancisco.org/",
+    "status": "active",
+    "usualMonths": [
+      2
+    ],
+    "usualTiming": "A weekend in late February",
+    "nextDates": {
+      "start": "2027-02-26",
+      "end": "2027-02-28"
+    },
+    "dailyStart": "10:00",
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 37.76659,
+    "lng": -122.46728
+  },
+  {
+    "id": "sf-sunset-night-market",
+    "kind": "street-fair",
+    "name": "Sunset Night Market",
+    "venue": "Irving Street, 20th to 25th Avenues",
+    "address": null,
+    "city": "San Francisco",
+    "neighborhood": "Sunset",
+    "geocodeQuery": "Irving Street and 22nd Avenue, San Francisco, California",
+    "cost": {
+      "free": null,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "The page does not mention an entry charge; food extra"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "social"
+    ],
+    "minutes": 120,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-15",
+    "confirmPattern": "sunset night market",
+    "summary": "A night market in the style of Asia's, with many food stalls, live shows and makers on Irving Street.",
+    "note": "The page says it returns in February 2027, 5 to 10 PM, with the day still to come.",
+    "url": "https://sunsetmercantilesf.com/sunsetnightmarket2026/",
+    "sourceUrl": "https://sunsetmercantilesf.com/",
+    "status": "active",
+    "usualMonths": [
+      2
+    ],
+    "usualTiming": "February in 2027, day not posted",
+    "nextDates": null,
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 37.76319,
+    "lng": -122.48029
+  },
+  {
+    "id": "sf-silent-film-festival",
+    "kind": "festival",
+    "name": "San Francisco Silent Film Festival",
+    "venue": "The Castro Theatre",
+    "address": null,
+    "city": "San Francisco",
+    "neighborhood": "Castro",
+    "geocodeQuery": "Castro Theatre, San Francisco, California",
+    "cost": {
+      "free": false,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Ticketed; festival passes are on sale now"
+    },
+    "rsvpRequired": true,
+    "setting": "inside",
+    "vibes": [
+      "romantic",
+      "cozy"
+    ],
+    "minutes": 120,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-15",
+    "confirmPattern": "silent film festival",
+    "summary": "The 30th festival: eighteen silent film programs over four days, all with live music, at the Castro.",
+    "note": "The full schedule comes out in January.",
+    "url": "https://silentfilm.org/festival-2027/",
+    "sourceUrl": "https://silentfilm.org/",
+    "status": "active",
+    "usualMonths": [
+      3
+    ],
+    "usualTiming": "Four days in mid March",
+    "nextDates": {
+      "start": "2027-03-11",
+      "end": "2027-03-14"
+    },
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 37.76199,
+    "lng": -122.43475
+  },
+  {
+    "id": "sf-st-patricks-day-festival",
+    "kind": "festival",
+    "name": "St. Patrick's Day Parade and Festival",
+    "venue": "Civic Center Plaza",
+    "address": null,
+    "city": "San Francisco",
+    "neighborhood": "Civic Center",
+    "geocodeQuery": "Civic Center Plaza, San Francisco, California",
+    "cost": {
+      "free": null,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "The page does not mention an entry charge"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "social"
+    ],
+    "minutes": 120,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-15",
+    "confirmPattern": "st. patrick's day",
+    "summary": "Irish music, dancing, food and a marketplace at Civic Center after the Saturday parade in March.",
+    "note": "Run by Sunset Mercantile with the United Irish Societies. The 2026 one was Saturday March 14, 11 AM to 5 PM. 2027 date not posted yet.",
+    "url": "https://sunsetmercantilesf.com/stpatsday/",
+    "sourceUrl": "https://sunsetmercantilesf.com/",
+    "status": "active",
+    "usualMonths": [
+      3
+    ],
+    "usualTiming": "A Saturday in mid March",
+    "nextDates": null,
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 37.77925,
+    "lng": -122.41757
+  },
+  {
+    "id": "sf-restaurant-week-spring",
+    "kind": "festival",
+    "name": "SF Restaurant Week (spring)",
+    "venue": "Restaurants across the city",
+    "address": null,
+    "city": "San Francisco",
+    "neighborhood": null,
+    "geocodeQuery": "San Francisco, California",
+    "cost": {
+      "free": null,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Set-price menus; 2027 prices not posted"
+    },
+    "rsvpRequired": false,
+    "setting": "inside",
+    "vibes": [
+      "romantic",
+      "social"
+    ],
+    "minutes": 90,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-15",
+    "confirmPattern": "restaurant week",
+    "summary": "Restaurants around the city offer special set-price lunch and dinner menus for eleven days.",
+    "note": "The list of restaurants for spring 2027 is not up yet.",
+    "url": "https://www.sfrestaurantweek.com/",
+    "sourceUrl": "https://www.sfrestaurantweek.com/",
+    "status": "active",
+    "usualMonths": [
+      4
+    ],
+    "usualTiming": "Mid April",
+    "nextDates": {
+      "start": "2027-04-09",
+      "end": "2027-04-19"
+    },
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 37.78794,
+    "lng": -122.40752
+  },
+  {
+    "id": "sf-decorator-showcase",
+    "kind": "seasonal",
+    "name": "San Francisco Decorator Showcase",
+    "venue": "A private house, new each year",
+    "address": null,
+    "city": "San Francisco",
+    "neighborhood": null,
+    "geocodeQuery": "San Francisco, California",
+    "cost": {
+      "free": false,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Ticketed; 2027 tickets go on sale in early February"
+    },
+    "rsvpRequired": true,
+    "setting": "inside",
+    "vibes": [
+      "romantic",
+      "chill"
+    ],
+    "minutes": 90,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-15",
+    "confirmPattern": "decorator showcase",
+    "summary": "Walk through a grand San Francisco house redone room by room by the area's designers.",
+    "note": "The 48th showcase runs all of May. The 2027 house is not announced yet.",
+    "url": "https://www.decoratorshowcase.org/",
+    "sourceUrl": "https://www.decoratorshowcase.org/",
+    "status": "active",
+    "usualMonths": [
+      5
+    ],
+    "usualTiming": "May",
+    "nextDates": {
+      "start": "2027-05-01",
+      "end": "2027-05-31"
+    },
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 37.78794,
+    "lng": -122.40752
+  },
+  {
+    "id": "sf-docfest",
+    "kind": "festival",
+    "name": "San Francisco Documentary Festival (SF DocFest)",
+    "venue": null,
+    "address": null,
+    "city": "San Francisco",
+    "neighborhood": null,
+    "geocodeQuery": "San Francisco, California",
+    "cost": {
+      "free": null,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Not posted yet"
+    },
+    "rsvpRequired": false,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "adventurous"
+    ],
+    "minutes": 120,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-15",
+    "confirmPattern": "docfest",
+    "summary": "The 26th documentary festival from the people behind SF IndieFest, eleven days in June.",
+    "note": "Theaters, program and prices are not on the page yet.",
+    "url": "https://sfindie.com/",
+    "sourceUrl": "https://sfindie.com/",
+    "status": "active",
+    "usualMonths": [
+      6
+    ],
+    "usualTiming": "Early to mid June",
+    "nextDates": {
+      "start": "2027-06-03",
+      "end": "2027-06-13"
+    },
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 37.78794,
+    "lng": -122.40752
+  },
+  {
+    "id": "sf-union-street-festival",
+    "kind": "street-fair",
+    "name": "Union Street Festival",
+    "venue": "Union Street, Fillmore to Gough",
+    "address": null,
+    "city": "San Francisco",
+    "neighborhood": "Cow Hollow",
+    "geocodeQuery": "Union Street and Laguna Street, San Francisco, California",
+    "cost": {
+      "free": null,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "The page lists free performances; 2027 details not posted"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "social"
+    ],
+    "minutes": 150,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-15",
+    "confirmPattern": "union street festival",
+    "summary": "Two days of food, makers, music and an uphill waiters' relay race in Cow Hollow each June.",
+    "note": "The 2026 festival was June 6 and 7, 11 AM to 7 PM. 2027 dates not posted yet.",
+    "url": "https://sunsetmercantilesf.com/unionstreetfestival/",
+    "sourceUrl": "https://sunsetmercantilesf.com/",
+    "status": "active",
+    "usualMonths": [
+      6
+    ],
+    "usualTiming": "The first weekend of June",
+    "nextDates": null,
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 37.79754,
+    "lng": -122.43058
+  },
+  {
+    "id": "sf-sunday-streets",
+    "kind": "street-fair",
+    "name": "Sunday Streets",
+    "venue": "The Tenderloin, then a new neighborhood each time",
+    "address": null,
+    "city": "San Francisco",
+    "neighborhood": "Tenderloin",
+    "geocodeQuery": "Tenderloin, San Francisco, California",
+    "cost": {
+      "free": true,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Open streets, plainly free to walk"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "active",
+      "social"
+    ],
+    "minutes": 120,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-15",
+    "confirmPattern": "sunday streets",
+    "summary": "City streets closed to cars for a day of strolling, music and neighborhood stalls.",
+    "note": "First of 2027 is the Tenderloin on June 13; then the Mission July 18, Bayview August 22 and Excelsior October 17. Routes and hours are not posted yet.",
+    "url": "https://sundaystreetssf.com/",
+    "sourceUrl": "https://sundaystreetssf.com/",
+    "status": "active",
+    "usualMonths": [
+      6,
+      7,
+      8,
+      10
+    ],
+    "usualTiming": "Four Sundays from June to October",
+    "nextDates": {
+      "start": "2027-06-13",
+      "end": null
+    },
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 37.78425,
+    "lng": -122.41399
+  },
+  {
+    "id": "sf-north-beach-festival",
+    "kind": "street-fair",
+    "name": "North Beach Festival",
+    "venue": "Columbus Avenue and Green Street",
+    "address": null,
+    "city": "San Francisco",
+    "neighborhood": "North Beach",
+    "geocodeQuery": "500 Columbus Avenue, San Francisco, California",
+    "cost": {
+      "free": null,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "2027 details not posted"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "social"
+    ],
+    "minutes": 150,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-15",
+    "confirmPattern": "north beach festival",
+    "summary": "More than 200 stalls, outdoor bars, three music stages and poetry readings on Father's Day weekend.",
+    "note": "The 2026 festival was June 20 and 21, 11 AM to 7 PM. 2027 dates not posted yet.",
+    "url": "https://sunsetmercantilesf.com/northbeachfestival2026/",
+    "sourceUrl": "https://sunsetmercantilesf.com/",
+    "status": "active",
+    "usualMonths": [
+      6
+    ],
+    "usualTiming": "Father's Day weekend in June",
+    "nextDates": null,
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 37.79979,
+    "lng": -122.40923
+  },
+  {
+    "id": "sf-nihonmachi-street-fair",
+    "kind": "street-fair",
+    "name": "Nihonmachi Street Fair",
+    "venue": "Japantown",
+    "address": null,
+    "city": "San Francisco",
+    "neighborhood": "Japantown",
+    "geocodeQuery": "Japantown Peace Plaza, San Francisco, California",
+    "cost": {
+      "free": null,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "2027 details not posted"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "social"
+    ],
+    "minutes": 120,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-15",
+    "confirmPattern": "nihonmachi street fair",
+    "summary": "The 53rd Japantown street fair of Asian American music, food and culture, a weekend in August.",
+    "note": "The organizer has posted August 7 and 8, 2027. Hours are still to come.",
+    "url": "https://www.nihonmachistreetfair.org/",
+    "sourceUrl": "https://www.nihonmachistreetfair.org/",
+    "status": "active",
+    "usualMonths": [
+      8
+    ],
+    "usualTiming": "The first full weekend of August",
+    "nextDates": {
+      "start": "2027-08-07",
+      "end": "2027-08-08"
+    },
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 37.78531,
+    "lng": -122.42977
+  },
+  {
+    "id": "sf-pistahan-parade-and-festival",
+    "kind": "festival",
+    "name": "Pistahan Parade and Festival",
+    "venue": "Yerba Buena Gardens and Market Street",
+    "address": null,
+    "city": "San Francisco",
+    "neighborhood": "SoMa",
+    "geocodeQuery": "Yerba Buena Gardens, San Francisco, California",
+    "cost": {
+      "free": true,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Free admission"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "social"
+    ],
+    "minutes": 150,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-15",
+    "confirmPattern": "pistahan",
+    "summary": "A free weekend of Filipino food, music and dance, opened by a Saturday parade.",
+    "note": "The 2026 parade was Saturday August 8. 2027 dates not posted yet.",
+    "url": "https://www.pistahan.net/",
+    "sourceUrl": "https://www.pistahan.net/",
+    "status": "active",
+    "usualMonths": [
+      8
+    ],
+    "usualTiming": "A weekend in early August",
+    "nextDates": null,
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 37.78465,
+    "lng": -122.40234
+  },
+  {
+    "id": "sf-chinatown-autumn-moon-festival",
+    "kind": "street-fair",
+    "name": "Chinatown Autumn Moon Festival",
+    "venue": "Grant Avenue, California to Washington",
+    "address": null,
+    "city": "San Francisco",
+    "neighborhood": "Chinatown",
+    "geocodeQuery": "900 Grant Avenue, San Francisco, California",
+    "cost": {
+      "free": null,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "The page does not mention an entry charge"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "social"
+    ],
+    "minutes": 120,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-15",
+    "confirmPattern": "autumn moon festival",
+    "summary": "Lion dancing, mooncakes, food stalls and a main stage along Grant Avenue on a September weekend.",
+    "note": "The 2026 festival was September 19 and 20, 11 AM to 5 PM. 2027 dates not posted yet.",
+    "url": "https://www.moonfestival.org/",
+    "sourceUrl": "https://www.moonfestival.org/",
+    "status": "active",
+    "usualMonths": [
+      9
+    ],
+    "usualTiming": "A weekend in September",
+    "nextDates": null,
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 37.79524,
+    "lng": -122.40644
+  },
+  {
+    "id": "sf-roadworks-steamroller-printing",
+    "kind": "street-fair",
+    "name": "Roadworks Steamroller Printing Festival",
+    "venue": "Rhode Island Street, by the San Francisco Center for the Book",
+    "address": "375 Rhode Island St",
+    "city": "San Francisco",
+    "neighborhood": null,
+    "geocodeQuery": "375 Rhode Island Street, San Francisco, California",
+    "cost": {
+      "free": null,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "The page does not mention an entry charge"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "adventurous",
+      "social"
+    ],
+    "minutes": 90,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-15",
+    "confirmPattern": "roadworks",
+    "summary": "Artists print giant linocuts on the street with a seven-ton 1924 steamroller, and sell the prints.",
+    "note": "Back after a break for the center's 30th anniversary. Hours are not posted yet.",
+    "url": "https://www.sfcb.org/imprint-and-artist-programs/roadworks",
+    "sourceUrl": "https://www.sfcb.org/",
+    "status": "active",
+    "usualMonths": [
+      9
+    ],
+    "usualTiming": "A Sunday in late September",
+    "nextDates": {
+      "start": "2027-09-26",
+      "end": null
+    },
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 37.76537,
+    "lng": -122.40241
+  },
+  {
+    "id": "sf-coffee-festival",
+    "kind": "festival",
+    "name": "San Francisco Coffee Festival",
+    "venue": "Fort Mason Center, Festival Pavilion",
+    "address": null,
+    "city": "San Francisco",
+    "neighborhood": "Marina",
+    "geocodeQuery": "Fort Mason Center, San Francisco, California",
+    "cost": {
+      "free": false,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Ticketed; the home page does not give prices"
+    },
+    "rsvpRequired": true,
+    "setting": "inside",
+    "vibes": [
+      "social"
+    ],
+    "minutes": 120,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-15",
+    "confirmPattern": "san francisco coffee festival",
+    "summary": "Coffee roasters, snacks and live entertainment for a weekend on the Fort Mason waterfront.",
+    "note": "November 6 and 7, 2027. Session times are not on the home page.",
+    "url": "https://www.sfcoffeefestival.com/",
+    "sourceUrl": "https://www.sfcoffeefestival.com/",
+    "status": "active",
+    "usualMonths": [
+      11
+    ],
+    "usualTiming": "A weekend in early November",
+    "nextDates": {
+      "start": "2027-11-06",
+      "end": "2027-11-07"
+    },
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 37.80674,
+    "lng": -122.43138
   }
 ]

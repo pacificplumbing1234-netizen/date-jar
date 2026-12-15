@@ -146,5 +146,86 @@
     "maxItems": 30,
     "lookaheadDays": 21,
     "notes": "Found by the calendar researcher on 2026-12-14: a LibCal calendar export. Author talks and concerts among many children's events, which triage drops."
+  },
+  {
+    "id": "dawn-club",
+    "name": "The Dawn Club",
+    "url": "https://www.dawnclub.com/music?format=rss",
+    "homepage": "https://www.dawnclub.com",
+    "use": "events",
+    "originality": 3,
+    "enabled": true,
+    "dates": "page",
+    "place": {
+      "venue": "The Dawn Club",
+      "city": "San Francisco",
+      "zone": "sf-financial-district"
+    },
+    "notes": "Found by the calendar researcher on 2026-12-15: a Squarespace calendar (names and links; dates on each item's own page). 13 upcoming when found. Nightly jazz in a bar off Market Street."
+  },
+  {
+    "id": "local-edition",
+    "name": "Local Edition",
+    "url": "https://www.localeditionsf.com/music-calendar?format=rss",
+    "homepage": "https://www.localeditionsf.com",
+    "use": "events",
+    "originality": 3,
+    "enabled": true,
+    "dates": "page",
+    "place": {
+      "venue": "Local Edition",
+      "city": "San Francisco",
+      "zone": "sf-financial-district"
+    },
+    "notes": "Found by the calendar researcher on 2026-12-15: a Squarespace calendar (names and links; dates on each item's own page). 15 upcoming when found. Jazz in a basement bar on Market Street."
+  },
+  {
+    "id": "medicine-for-nightmares",
+    "name": "Medicine for Nightmares",
+    "url": "https://medicinefornightmares.com/events?format=rss",
+    "homepage": "https://medicinefornightmares.com",
+    "use": "events",
+    "originality": 3,
+    "enabled": true,
+    "dates": "page",
+    "place": {
+      "venue": "Medicine for Nightmares",
+      "city": "San Francisco",
+      "zone": "sf-mission"
+    },
+    "notes": "Found by the calendar researcher on 2026-12-15: a Squarespace calendar (names and links; dates on each item's own page). 7 upcoming when found. Readings and music in a 24th Street bookstore."
+  },
+  {
+    "id": "specs-bar",
+    "name": "Specs' Twelve Adler Museum Cafe",
+    "url": "https://www.specsbarsf.com/events?format=rss",
+    "homepage": "https://www.specsbarsf.com",
+    "use": "events",
+    "originality": 3,
+    "enabled": true,
+    "dates": "page",
+    "place": {
+      "venue": "Specs' Twelve Adler Museum Cafe",
+      "city": "San Francisco",
+      "zone": "sf-north-beach"
+    },
+    "notes": "Found by the calendar researcher on 2026-12-15: a Squarespace calendar (names and links; dates on each item's own page). 3 upcoming when found. Jazz and swing in a North Beach bar."
+  },
+  {
+    "id": "artists-television-access",
+    "name": "Artists' Television Access",
+    "url": "https://www.atasite.org/calendar/?ical=1",
+    "homepage": "https://www.atasite.org",
+    "use": "events",
+    "originality": 3,
+    "enabled": true,
+    "format": "ics",
+    "dates": "event",
+    "place": {
+      "venue": "Artists' Television Access",
+      "city": "San Francisco",
+      "zone": "sf-mission"
+    },
+    "notes": "Found by the calendar researcher on 2026-12-15: The Events Calendar export. 2 upcoming when found. Local and experimental film on Valencia Street."
   }
 ]
