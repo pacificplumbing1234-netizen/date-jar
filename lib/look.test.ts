@@ -26,26 +26,60 @@ const contrast = (a: string, b: string) => {
   return (hi + 0.05) / (lo + 0.05);
 };
 
-/** What the head script does to a page, given what is saved and how the phone is set. */
-function firstPaint(saved: string | null, phoneIsLight: boolean): string {
+/** A phone's storage, with what is already on it. */
+function phone(has: Record<string, string> = {}) {
+  const kept = new Map(Object.entries(has));
+  return {
+    get length() {
+      return kept.size;
+    },
+    key: (i: number) => [...kept.keys()][i] ?? null,
+    getItem: (k: string) => kept.get(k) ?? null,
+    setItem: (k: string, v: string) => void kept.set(k, v),
+  };
+}
+
+/** What the head script does to a page, given what is on the phone and how the phone is set. */
+function firstPaint(storage: unknown, phoneIsLight: boolean): string {
   let look = "dark"; // as the server sends it
   const run = new Function("localStorage", "matchMedia", "document", LOOK_SCRIPT);
-  run({ getItem: (k: string) => (k === LOOK_KEY ? saved : null) }, () => ({ matches: phoneIsLight }), {
+  run(storage, () => ({ matches: phoneIsLight }), {
     documentElement: { setAttribute: (_: string, v: string) => (look = v) },
   });
   return look;
 }
 
-test("nothing chosen, or something unreadable, is dark", () => {
-  for (const saved of [null, undefined, "", "blue", 3, {}]) assert.equal(chosenLook(saved), "dark");
-  assert.equal(firstPaint(null, true), "dark");
-  assert.equal(firstPaint("not json", true), "dark");
+test("a new phone starts on Match phone, and stays there once the app has written to it", () => {
+  for (const phoneIsLight of [true, false]) {
+    const it = phone({ "another-app": "1" });
+    assert.equal(firstPaint(it, phoneIsLight), phoneIsLight ? "light" : "dark");
+    assert.equal(it.getItem(LOOK_KEY), '"auto"');
+    it.setItem("datejar:area", "eastbay");
+    assert.equal(firstPaint(it, phoneIsLight), phoneIsLight ? "light" : "dark");
+  }
+});
+
+test("a phone that knew the app before there were two looks stays dark", () => {
+  for (const key of ["datejar:area", "datejar:settings", "datejar:dates", "datejar:link"]) {
+    const it = phone({ [key]: "1" });
+    assert.equal(firstPaint(it, true), "dark", key);
+    assert.equal(it.getItem(LOOK_KEY), '"dark"', key);
+  }
+});
+
+test("blocked storage, or something unreadable in it, matches the phone", () => {
+  for (const saved of [null, undefined, "", "blue", 3, {}]) assert.equal(chosenLook(saved), "auto");
+  const blocked = { getItem: () => { throw new Error("blocked"); } };
+  for (const storage of [blocked, phone({ [LOOK_KEY]: "not json" }), phone({ [LOOK_KEY]: '"blue"' })]) {
+    assert.equal(firstPaint(storage, true), "light");
+    assert.equal(firstPaint(storage, false), "dark");
+  }
 });
 
 test("the head script paints what the app will show, so nothing flashes", () => {
   for (const look of ["dark", "light", "auto"] as const)
     for (const phoneIsLight of [true, false])
-      assert.equal(firstPaint(JSON.stringify(look), phoneIsLight), shownLook(look, phoneIsLight), `${look}, phone ${phoneIsLight ? "light" : "dark"}`);
+      assert.equal(firstPaint(phone({ [LOOK_KEY]: JSON.stringify(look) }), phoneIsLight), shownLook(look, phoneIsLight), `${look}, phone ${phoneIsLight ? "light" : "dark"}`);
 });
 
 test("both looks set the same colors, so neither borrows one from the other", () => {

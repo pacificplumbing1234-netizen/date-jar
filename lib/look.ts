@@ -15,9 +15,13 @@ export const PAGE_COLOR: Record<Shown, string> = { dark: "#121226", light: "#f5f
 
 export const PHONE_IS_LIGHT = "(prefers-color-scheme: light)";
 
-/** Nothing chosen means dark: that is how everyone has known the app so far. */
+/**
+ * Nothing saved means "Match phone" (Blake, 2026-12-15: "new people to start on Match phone"). The
+ * script below writes the starting look down on a phone's first visit, so this is only reached when
+ * storage is blocked or what is in it makes no sense.
+ */
 export function chosenLook(saved: unknown): Look {
-  return (LOOKS as readonly unknown[]).includes(saved) ? (saved as Look) : "dark";
+  return (LOOKS as readonly unknown[]).includes(saved) ? (saved as Look) : "auto";
 }
 
 export function shownLook(look: Look, phoneIsLight: boolean): Shown {
@@ -27,8 +31,14 @@ export function shownLook(look: Look, phoneIsLight: boolean): Shown {
 /**
  * Runs in the page's head, before anything is drawn, so a light phone never sees a dark flash.
  * The same rule as `shownLook`, written small because it travels with every page.
+ *
+ * It also settles the starting look, once. A new phone has nothing of ours on it and starts on
+ * "Match phone". One that used the app before there were two looks has only ever seen it dark, so
+ * it stays dark: an app someone knows should not turn white by itself. It has to happen here,
+ * before the app writes anything (lib/area.ts does on the first visit), or a new phone would look
+ * like one in use.
  */
-export const LOOK_SCRIPT = `(function(){try{var l=JSON.parse(localStorage.getItem(${JSON.stringify(LOOK_KEY)}));if(l==="light"||(l==="auto"&&matchMedia(${JSON.stringify(PHONE_IS_LIGHT)}).matches))document.documentElement.setAttribute("data-look","light")}catch(e){}})()`;
+export const LOOK_SCRIPT = `(function(){var l="auto";try{var s=localStorage,k=${JSON.stringify(LOOK_KEY)},v=s.getItem(k);if(v===null){for(var i=0;i<s.length;i++)if(s.key(i).indexOf("datejar:")===0)l="dark";s.setItem(k,JSON.stringify(l))}else l=JSON.parse(v)}catch(e){}if(l!=="dark"&&(l==="light"||matchMedia(${JSON.stringify(PHONE_IS_LIGHT)}).matches))document.documentElement.setAttribute("data-look","light")})()`;
 
 function paint(shown: Shown): void {
   document.documentElement.dataset.look = shown;
