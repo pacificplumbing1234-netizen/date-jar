@@ -1,24 +1,24 @@
 {
   "links": {
-    "checked": "2026-12-13",
-    "opened": 235,
-    "ok": 229,
+    "checked": "2026-12-14",
+    "opened": 282,
+    "ok": 276,
     "refused": 6,
     "dead": []
   },
   "factCheck": {
-    "checked": "2026-12-13",
-    "entries": 51,
-    "claims": 234,
-    "confirmed": 201,
+    "checked": "2026-12-15",
+    "entries": 49,
+    "claims": 217,
+    "confirmed": 206,
     "wrong": 7,
-    "notStated": 26,
-    "wrongEntries": 7,
+    "notStated": 4,
+    "wrongEntries": 6,
     "closed": [],
-    "errorUpper95": 0.2424
+    "errorUpper95": 0.2274
   },
   "audit": {
-    "checked": "2026-12-13",
+    "checked": "2026-12-15",
     "gatesPassed": 7,
     "gates": 8,
     "findings": 4

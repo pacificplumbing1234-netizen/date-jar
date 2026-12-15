@@ -1,0 +1,173 @@
+[
+  {
+    "id": "tommy-ts-comedy-club-pleasanton",
+    "kinds": [
+      "comedy-show"
+    ],
+    "name": "Tommy T's Comedy Club",
+    "city": "Pleasanton",
+    "address": "5104 Hopyard Rd",
+    "geocodeQuery": "5104 Hopyard Road, Pleasanton, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social"
+    ],
+    "minutes": 150,
+    "bestTime": "night",
+    "noFixedHours": true,
+    "bookingNeeded": true,
+    "tips": "Two-item minimum per person; general admission seating is first come, so arrive early.",
+    "url": "https://tommyts.com/faq/",
+    "sourceUrl": "https://www.hacienda.org/news-events/hacienda-online/pulse/2024/life/entertainments-abound-pleasanton-and-tri-valley",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.69615,
+    "lng": -121.90336
+  },
+  {
+    "id": "stampede-bar-grill-livermore",
+    "kinds": [
+      "live-music",
+      "dance"
+    ],
+    "name": "Stampede Bar & Grill",
+    "city": "Livermore",
+    "neighborhood": "Downtown",
+    "address": "1790 First Street",
+    "geocodeQuery": "1790 First Street, Livermore, California",
+    "costForTwo": [
+      20,
+      20
+    ],
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "active"
+    ],
+    "minutes": 150,
+    "bestTime": "night",
+    "closedDays": [
+      1,
+      2
+    ],
+    "hours": {
+      "week": [
+        [
+          [
+            "09:30",
+            "20:00"
+          ]
+        ],
+        [],
+        [],
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "02:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "02:00"
+          ]
+        ]
+      ],
+      "note": "Bands and dancing are Friday and Saturday nights. The posted hours carry a football season label, so check Sunday's opening."
+    },
+    "bookingNeeded": false,
+    "tips": "Country bands and dancing Friday and Saturday nights; $10 cover, 21+ after 8 pm.",
+    "url": "https://stampedelivermore.com/faq.html",
+    "sourceUrl": "https://livermorelivemusic.com/venues",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.68036,
+    "lng": -121.77409
+  },
+  {
+    "id": "limitless-escape-games-pleasanton",
+    "kinds": [
+      "game-cafe"
+    ],
+    "name": "Limitless Escape Games (Pleasanton)",
+    "city": "Pleasanton",
+    "neighborhood": "Valley Plaza",
+    "address": "1809 Santa Rita Rd, Ste C",
+    "geocodeQuery": "1809 Santa Rita Road, Pleasanton, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "adventurous",
+      "social"
+    ],
+    "minutes": 90,
+    "hours": {
+      "week": [
+        [
+          [
+            "10:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "14:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "14:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "14:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "14:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "14:30",
+            "22:30"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "22:30"
+          ]
+        ]
+      ],
+      "note": "Games run by booked time slot within these hours."
+    },
+    "bookingNeeded": true,
+    "tips": "Book a 60-minute room; arrive 15 minutes early, since latecomers cannot join.",
+    "url": "https://www.limitlessescapegames.com/faqs/",
+    "sourceUrl": "https://visittrivalley.com/2018/08/15-fun-date-ideas-in-the-tri-valley/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.67786,
+    "lng": -121.87601
+  }
+]

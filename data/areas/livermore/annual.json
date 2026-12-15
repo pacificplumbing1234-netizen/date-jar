@@ -120,10 +120,10 @@
     ],
     "minutes": 90,
     "exceptions": [],
-    "lastConfirmed": "2026-12-13",
+    "lastConfirmed": "2026-12-14",
     "confirmPattern": "ravenswood victorian yuletide",
     "summary": "Holiday open house at the Victorian estate with live music, house tours, desserts and a gift shop.",
-    "note": "One afternoon only: Sunday, December 13, 2026, noon to 4 PM. The street address is from the district's Ravenswood page, not the event page.",
+    "note": "The 2026 edition was Sunday, December 13, noon to 4 PM, and is over. The district has not posted 2027. The street address is from the district's Ravenswood page, not the event page.",
     "url": "https://www.larpd.org/2026-12-13-ravenswood-victorian-yuletide",
     "sourceUrl": "https://www.larpd.org/ravenswood-historic-site",
     "status": "active",
@@ -131,10 +131,7 @@
       12
     ],
     "usualTiming": "A Sunday afternoon in mid December",
-    "nextDates": {
-      "start": "2026-12-13",
-      "end": null
-    },
+    "nextDates": null,
     "dailyStart": "12:00",
     "dailyEnd": "16:00",
     "daysOfWeek": null
@@ -561,10 +558,10 @@
     ],
     "minutes": 150,
     "exceptions": [],
-    "lastConfirmed": "2026-12-13",
+    "lastConfirmed": "2026-12-14",
     "confirmPattern": "bites vines taste of downtown",
     "summary": "Evening tasting stroll through downtown restaurants and shops with local wineries and breweries pouring.",
-    "note": "Livermore Downtown lists September 16, 2027. The event page still shows the first edition (Thursday, September 17, 2026, 4 to 9 PM), so the 2027 hours are not confirmed.",
+    "note": "Livermore Downtown's signature events page lists Thursday, September 16, 2027. The event page still shows the first edition (September 17, 2026, 4 to 9 PM), so the 2027 hours are not confirmed.",
     "url": "https://www.livermoredowntown.com/events/bitesandvines",
     "sourceUrl": "https://www.livermoredowntown.com/events/ldi-events",
     "status": "active",
@@ -572,7 +569,10 @@
       9
     ],
     "usualTiming": "A Thursday evening in mid September",
-    "nextDates": null,
+    "nextDates": {
+      "start": "2027-09-16",
+      "end": null
+    },
     "dailyStart": null,
     "dailyEnd": null,
     "daysOfWeek": null
@@ -734,10 +734,10 @@
     ],
     "minutes": 90,
     "exceptions": [],
-    "lastConfirmed": "2026-12-13",
+    "lastConfirmed": "2026-12-14",
     "confirmPattern": "holiday sights sounds parade",
     "summary": "Evening holiday parade down First Street, followed straight away by the downtown tree lighting.",
-    "note": "Livermore Downtown lists December 4, 2027. The event page still shows 2026 (Saturday, December 5, parade at 6:00 PM), so the 2027 time is not confirmed.",
+    "note": "Livermore Downtown's signature events page lists Saturday, December 4, 2027. The event page still shows 2026 (parade at 6:00 PM, tree lighting after), so the 2027 time is not confirmed.",
     "url": "https://www.livermoredowntown.com/events/sights-and-sounds-parade",
     "sourceUrl": "https://www.livermoredowntown.com/events/ldi-events",
     "status": "active",
@@ -745,7 +745,10 @@
       12
     ],
     "usualTiming": "The first Saturday evening of December",
-    "nextDates": null,
+    "nextDates": {
+      "start": "2027-12-04",
+      "end": null
+    },
     "dailyStart": null,
     "dailyEnd": null,
     "daysOfWeek": null
@@ -1134,5 +1137,273 @@
     "dailyStart": null,
     "dailyEnd": null,
     "daysOfWeek": null
+  },
+  {
+    "id": "artwalk-livermore",
+    "kind": "festival",
+    "name": "ArtWalk Livermore",
+    "venue": "Downtown Livermore",
+    "address": null,
+    "city": "Livermore",
+    "neighborhood": "Downtown",
+    "geocodeQuery": "First Street, Livermore, California",
+    "cost": {
+      "free": null,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "The page states no admission price"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 150,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-14",
+    "confirmPattern": "artwalk",
+    "summary": "One day art festival with over 200 artists on downtown Livermore's sidewalks, plazas and galleries, plus chalk art.",
+    "note": "Saturday, October 9, 2027, 11 AM to 5 PM. Livermore Valley Arts runs it.",
+    "url": "https://livermorearts.org/artwalk/",
+    "sourceUrl": "https://livermorearts.org/artwalk/",
+    "status": "active",
+    "usualMonths": [
+      10
+    ],
+    "usualTiming": "A Saturday in early October",
+    "nextDates": {
+      "start": "2027-10-09",
+      "end": null
+    },
+    "dailyStart": "11:00",
+    "dailyEnd": "17:00",
+    "daysOfWeek": null,
+    "lat": 37.67956,
+    "lng": -121.77553
+  },
+  {
+    "id": "terroir-at-the-table-livermore",
+    "kind": "festival",
+    "name": "Terroir at the Table",
+    "venue": "The Blanco Modern",
+    "address": "81 S Livermore Ave",
+    "city": "Livermore",
+    "neighborhood": null,
+    "geocodeQuery": "81 South Livermore Avenue, Livermore, California",
+    "cost": {
+      "free": null,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "A ten course dinner; the page gives no price or ticket link yet"
+    },
+    "rsvpRequired": false,
+    "setting": "inside",
+    "vibes": [
+      "romantic",
+      "social"
+    ],
+    "minutes": 210,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-14",
+    "confirmPattern": "terroir at the table",
+    "summary": "Ten course dinner by women chefs and women-led Livermore Valley wineries, each course introduced by its makers.",
+    "note": "Saturday, March 20, 2027: doors 5:30 PM, dinner 6:00 PM, at long community tables. Dress is festive cocktail casual, no jeans. Presented by the Women's Wine Collective of Livermore Valley.",
+    "url": "https://www.lvwine.org/event/15606/terroir-at-the-table",
+    "sourceUrl": "https://www.lvwine.org/events/",
+    "status": "active",
+    "usualMonths": [
+      3
+    ],
+    "usualTiming": "A Saturday evening in March",
+    "nextDates": {
+      "start": "2027-03-20",
+      "end": null
+    },
+    "dailyStart": "17:30",
+    "dailyEnd": "21:00",
+    "daysOfWeek": null,
+    "lat": 37.68212,
+    "lng": -121.76875
+  },
+  {
+    "id": "san-ramon-culture-in-the-community",
+    "kind": "festival",
+    "name": "San Ramon Culture in the Community Celebration",
+    "venue": "Dougherty Station Community Arts Center",
+    "address": "17011 Bollinger Canyon Road",
+    "city": "San Ramon",
+    "neighborhood": null,
+    "geocodeQuery": "17011 Bollinger Canyon Road, San Ramon, California",
+    "cost": {
+      "free": true,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "The page says free admission and free parking"
+    },
+    "rsvpRequired": false,
+    "setting": "either",
+    "vibes": [
+      "social",
+      "adventurous"
+    ],
+    "minutes": 120,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-14",
+    "confirmPattern": "culture in the community",
+    "summary": "Free multicultural afternoon with performances on two stages, cultural booths and workshops in art, music and dance.",
+    "note": "Sunday, January 31, 2027, noon to 4 PM. Presented by the City of San Ramon; all ages.",
+    "url": "https://sanramon.ca.gov/our_city/departments_and_divisions/parks_community_services/events/culture_in_the_community",
+    "sourceUrl": "https://sanramon.ca.gov/our_city/departments_and_divisions/parks_community_services/events",
+    "status": "active",
+    "usualMonths": [
+      1
+    ],
+    "usualTiming": "A Sunday afternoon in late January",
+    "nextDates": {
+      "start": "2027-01-31",
+      "end": null
+    },
+    "dailyStart": "12:00",
+    "dailyEnd": "16:00",
+    "daysOfWeek": null,
+    "lat": 37.7534,
+    "lng": -121.91019
+  },
+  {
+    "id": "danville-wreath-walk",
+    "kind": "holiday-market-lights",
+    "name": "Danville Wreath Walk",
+    "venue": "Downtown Danville",
+    "address": null,
+    "city": "Danville",
+    "neighborhood": "Downtown",
+    "geocodeQuery": "Hartz Avenue, Danville, California",
+    "cost": {
+      "free": true,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "A stroll past shop windows; the page lists no fee"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "minutes": 60,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-14",
+    "confirmPattern": "wreath walk",
+    "summary": "Nearly 40 downtown Danville businesses show decorated holiday wreaths; stroll, shop and vote for a favorite.",
+    "note": "First held this season: November 27, 2026 to January 3, 2027. The town's page has a map of the stops and the shops' holiday specials.",
+    "url": "https://www.danville.ca.gov/1132/Wreath-Walk",
+    "sourceUrl": "https://www.danville.ca.gov/1068/Holidays-in-Danville",
+    "status": "active",
+    "usualMonths": [
+      11,
+      12,
+      1
+    ],
+    "usualTiming": "Thanksgiving weekend to early January",
+    "nextDates": {
+      "start": "2026-11-27",
+      "end": "2027-01-03"
+    },
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 37.82376,
+    "lng": -122.00206
+  },
+  {
+    "id": "danville-holiday-music-at-the-plaza",
+    "kind": "live-music-free",
+    "name": "Holiday Music at the Plaza",
+    "venue": "Prospect Park Plaza",
+    "address": null,
+    "city": "Danville",
+    "neighborhood": "Downtown",
+    "geocodeQuery": "West Prospect Avenue, Danville, California",
+    "cost": {
+      "free": true,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "The town calls it free live music"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "chill",
+      "social"
+    ],
+    "minutes": 60,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-14",
+    "confirmPattern": "music at the plaza",
+    "summary": "Free live music on Saturday afternoons in the holiday season at Prospect Park Plaza, downtown Danville.",
+    "note": "Saturdays 1 to 3 PM: December 12 (Michelle Lambert) and December 19 (Lorin Rowan), 2026.",
+    "url": "https://www.danville.ca.gov/1068/Holidays-in-Danville",
+    "sourceUrl": "https://www.danville.ca.gov/1068/Holidays-in-Danville",
+    "status": "active",
+    "usualMonths": [
+      12
+    ],
+    "usualTiming": "Saturday afternoons in December",
+    "nextDates": {
+      "start": "2026-12-12",
+      "end": "2026-12-19"
+    },
+    "dailyStart": "13:00",
+    "dailyEnd": "15:00",
+    "daysOfWeek": [
+      6
+    ],
+    "lat": 37.81838,
+    "lng": -122.00281
+  },
+  {
+    "id": "dublin-night-market-st-pats-row",
+    "kind": "street-fair",
+    "name": "Night Market at St. Pat's Row",
+    "venue": "St. Pat's Row",
+    "address": "St. Patrick Way between Golden Gate Drive and Regional Street",
+    "city": "Dublin",
+    "neighborhood": "Downtown Dublin",
+    "geocodeQuery": "Saint Patrick Way, Dublin, California",
+    "cost": {
+      "free": true,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Open street market; the page lists no entry fee"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "social",
+      "adventurous"
+    ],
+    "minutes": 90,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-14",
+    "confirmPattern": "night market",
+    "summary": "Evening street market with food, handmade goods and live music on St. Pat's Row in downtown Dublin.",
+    "note": "In 2026 it ran one Friday a month, August to November, 5 to 9 PM (the November 13 market was cancelled for weather). The city says it looks forward to 2027 but has not posted dates.",
+    "url": "https://www.dublin.ca.gov/2832/Night-Market-at-St-Pats-Row",
+    "sourceUrl": "https://www.dublin.ca.gov/252/Events-Festivals",
+    "status": "active",
+    "usualMonths": [
+      8,
+      9,
+      10,
+      11
+    ],
+    "usualTiming": "One Friday evening a month, August to November",
+    "nextDates": null,
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 37.70201,
+    "lng": -121.93019
   }
 ]

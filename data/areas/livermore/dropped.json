@@ -522,5 +522,840 @@
     "reason": "closed",
     "note": "Closed September 21, 2025, per the Pleasanton Weekly.",
     "checked": "2026-12-13"
+  },
+  {
+    "name": "Almost Famous Wine Company live music nights",
+    "city": "Livermore",
+    "reason": "refused",
+    "note": "Its site answered 403 to a plain fetch, so the music nights could not be read.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Las Positas Vineyards Friday and Saturday live music",
+    "city": "Livermore",
+    "reason": "unverifiable",
+    "note": "Ticketed shows 6 to 8:30 PM listed one by one (January to February 2027, not every Saturday); the page never says they repeat weekly.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Wood Family Vineyards Line Dancing Tuesdays",
+    "city": "Livermore",
+    "reason": "unverifiable",
+    "note": "Only on the wine association's calendar and Tock (Tock shows a bot check); the winery's own events page does not list it.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Page Mill Winery Thursday twilight tastings",
+    "city": "Livermore",
+    "reason": "unverifiable",
+    "note": "Its site says select Thursdays only, with no fixed pattern.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "LLNL Science on Saturday",
+    "city": "Livermore",
+    "reason": "not-for-a-date",
+    "note": "A lecture series aimed at middle and high school students.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Rosa Fierro Cellars Saturday live music",
+    "city": "Livermore",
+    "reason": "unverifiable",
+    "note": "The home page says music on Saturdays, but the events page shows select Saturdays only (Nov 14, Dec 5, Dec 12), at varying times, and none after today.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "McKay's Taphouse & Beer Garden 3rd Tuesday Trivia Night",
+    "city": "Pleasanton",
+    "reason": "unverifiable",
+    "note": "Listed for Dec 15 and Feb 16, 6:30 to 8:30 PM, but not January, and the app has no trivia kind. Its live music is on select Saturdays only.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Livermore Jazz Society jam sessions at Longevity Wines",
+    "city": "Livermore",
+    "reason": "unverifiable",
+    "note": "Dated one by one (first Sundays Jan to May 2027, 1 to 4 PM) with no stated pattern; better taken from its events feed. Its house concerts are at private homes by invitation.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Tri-Valley Stargazers public star parties at Del Valle",
+    "city": "Livermore",
+    "reason": "unverifiable",
+    "note": "The club says they happen yearly but posts no dates.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Picnic Flix",
+    "city": "Dublin",
+    "reason": "not-for-a-date",
+    "note": "Family movie nights moving between parks; 2027 dates not posted.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Cinema at the Cemetery",
+    "city": "Dublin",
+    "reason": "unverifiable",
+    "note": "A first edition in October 2026 with no next date.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Weekend Wonders (Dublin Heritage Park)",
+    "city": "Dublin",
+    "reason": "not-for-a-date",
+    "note": "Children's history crafts on select Saturday mornings.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Hearts of Danville",
+    "city": "Danville",
+    "reason": "not-for-a-date",
+    "note": "Sixteen small heart sculptures shown inside businesses, January to March 2027.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Forkful Culinary Stroll",
+    "city": "Pleasanton",
+    "reason": "unverifiable",
+    "note": "Only the September 12, 2026 recap is posted; no next date.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Spirit & Sweater Stroll",
+    "city": "Pleasanton",
+    "reason": "unverifiable",
+    "note": "Only the December 12, 2026 edition is posted; no next date.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Tri-Valley Artist Studio Tour",
+    "city": "Livermore",
+    "reason": "unverifiable",
+    "note": "Alliance for the Visual Arts has opened 2027 artist sign-ups, but its pages state no 2027 tour dates in text.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Dublin Iceland (Tri Valley Ice, Dublin rink)",
+    "city": "Dublin",
+    "reason": "refused",
+    "note": "The rink's own site reset the connection, then answered 403; Tri Valley Ice's site lists only Livermore.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Backstage Livermore (formerly R Place Music Club)",
+    "city": "Livermore",
+    "reason": "no-official-site",
+    "note": "Its domain shows only a hosting company's coming-soon page.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Maverick's",
+    "city": "Pleasanton",
+    "reason": "refused",
+    "note": "Country bar with line dancing at Hacienda; its site answered 403 with a bot check.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Blackhawk Gallery",
+    "city": "Danville",
+    "reason": "refused",
+    "note": "Its host's robots.txt disallows everything.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Livermore Murals",
+    "city": "Livermore",
+    "reason": "no-official-site",
+    "note": "livermoremurals.com no longer resolves.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Livermore Jazz Society",
+    "city": "Livermore",
+    "reason": "no-address",
+    "note": "House concerts at a private home whose address is sent with the invitation; its site has a calendar with an ICS link.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Swirl on the Square",
+    "city": "Livermore",
+    "reason": "unverifiable",
+    "note": "Its music list stops at August, so a current music night could not be confirmed; as a wine and tapas bar it is the tasting or food slice's to weigh.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Polomoni's Bar and Lounge",
+    "city": "Livermore",
+    "reason": "refused",
+    "note": "Its site answered 403 with a bot check.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Hangout",
+    "city": "Livermore",
+    "reason": "not-for-a-date",
+    "note": "Listed as a music venue, but its site is a pizza and wings counter.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Bothwell Arts Center",
+    "city": "Livermore",
+    "reason": "not-for-a-date",
+    "note": "Artist studios and classes with no public opening hours.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "UNCLE Credit Union Art Gallery (Bankhead Theater lobby)",
+    "city": "Livermore",
+    "reason": "duplicate",
+    "note": "Free lobby gallery, Thursday to Saturday noon to 5, closed during matinees; part of the Bankhead, which is listed.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Livermore Art Association",
+    "city": "Livermore",
+    "reason": "duplicate",
+    "note": "At 2155 Third Street, the Carnegie Building already listed for the History Center.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Tri-Valley Theatre Company",
+    "city": "Pleasanton",
+    "reason": "duplicate",
+    "note": "The renamed Tri-Valley Repertory Theatre (trivalleytheatre.org); its shows play the Bankhead and the Firehouse, both listed.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Livermore-Amador Symphony",
+    "city": "Livermore",
+    "reason": "duplicate",
+    "note": "Bankhead resident company, four concerts a year; shows come through the Bankhead.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Del Valle Fine Arts",
+    "city": "Livermore",
+    "reason": "duplicate",
+    "note": "Chamber music series at the Bankhead; shows come through the Bankhead.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Pacific Chamber Orchestra",
+    "city": "Livermore",
+    "reason": "duplicate",
+    "note": "Bankhead resident company; shows come through the Bankhead.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Valley Dance Theatre",
+    "city": "Livermore",
+    "reason": "duplicate",
+    "note": "Ballet school and company whose Nutcracker and spring show play the Bankhead.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Club Bankhead (Bankhead Stage Door Lounge)",
+    "city": "Livermore",
+    "reason": "duplicate",
+    "note": "A series inside the Bankhead.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Las Positas College Performing Arts",
+    "city": "Livermore",
+    "reason": "not-for-a-date",
+    "note": "Student productions on a semester calendar; the college is already a venue for events.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Quest Science Center",
+    "city": "Livermore",
+    "reason": "no-address",
+    "note": "Programs and events only; no center with opening hours.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "American Farm Tractor Museum",
+    "city": "Pleasanton",
+    "reason": "no-official-site",
+    "note": "Its page on the fair's site is gone (404); it opens with the fair.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Studio Seven Arts",
+    "city": "Pleasanton",
+    "reason": "not-for-a-date",
+    "note": "A retail gallery and framing shop.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Livermore Wine Trolley",
+    "city": "Livermore",
+    "reason": "no-address",
+    "note": "Tours start at one of four wineries at set weekend times; a calendar item if anything.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Livermore Heritage Guild downtown walking tour",
+    "city": "Livermore",
+    "reason": "stale",
+    "note": "Its page says adult tours have not been scheduled since the pandemic.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "San Ramon city art galleries",
+    "city": "San Ramon",
+    "reason": "not-for-a-date",
+    "note": "Five small galleries in city buildings, weekday office hours.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Fantasy Books & Games",
+    "city": "Livermore",
+    "reason": "not-for-a-date",
+    "note": "A comics, toys and games shop rather than a bookstore with a cafe.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Escapology San Ramon",
+    "city": "San Ramon",
+    "reason": "chain",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Boomers Livermore",
+    "city": "Livermore",
+    "reason": "chain",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "K1 Speed",
+    "city": "Dublin",
+    "reason": "chain",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Pinot's Palette",
+    "city": "Livermore",
+    "reason": "chain",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Hawaii Fluid Art",
+    "city": "Danville",
+    "reason": "chain",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Livermore Cinemas (Cinema West)",
+    "city": "Livermore",
+    "reason": "chain",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Regal Hacienda Crossings",
+    "city": "Dublin",
+    "reason": "chain",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "The Lot City Center",
+    "city": "San Ramon",
+    "reason": "chain",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Arthur Murray Dance Studio",
+    "city": "Livermore",
+    "reason": "chain",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "iSmash",
+    "city": "Pleasanton",
+    "reason": "chain",
+    "note": "Rage room franchise announced in 2025.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Lost Worlds Adventures",
+    "city": "Livermore",
+    "reason": "not-for-a-date",
+    "note": "A family fun center aimed at children.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Locanda Amalfi",
+    "city": "Pleasanton",
+    "reason": "chain",
+    "note": "Part of the Locanda restaurant group, like Locanda Ravello.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Mylapore",
+    "city": "Pleasanton",
+    "reason": "chain",
+    "note": "Several Mylapore locations across the Bay Area.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Blue Line Pizza",
+    "city": "Danville",
+    "reason": "chain",
+    "note": "Several Blue Line Pizza locations around the Bay Area.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Kajiken",
+    "city": "Dublin",
+    "reason": "chain",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Zhangliang Malatang",
+    "city": "Dublin",
+    "reason": "chain",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Marugame Udon",
+    "city": "San Ramon",
+    "reason": "chain",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "The Gurkha Kitchen",
+    "city": "San Ramon",
+    "reason": "refused",
+    "note": "Its robots.txt answered 403.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Andaman Thai",
+    "city": "San Ramon",
+    "reason": "refused",
+    "note": "Its site answered 403.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Crush'd Wine Bar Kitchen",
+    "city": "Danville",
+    "reason": "refused",
+    "note": "Its robots.txt answered 403.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Curry Leaves Bistro",
+    "city": "Pleasanton",
+    "reason": "not-for-a-date",
+    "note": "Malaysian; dinner only 5:30 to 7:30 four nights, and its site shows two schedules.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "IV Sushi Togo",
+    "city": "Danville",
+    "reason": "not-for-a-date",
+    "note": "A to-go sushi counter; its name and site point to pickup.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "YakiniQ",
+    "city": "Livermore",
+    "reason": "no-official-site",
+    "note": "Only an online ordering page with an address, no hours or menu of its own.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Dublin Taqueria",
+    "city": "Dublin",
+    "reason": "no-official-site",
+    "note": "Only an online ordering page.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Demiya",
+    "city": "Dublin",
+    "reason": "no-official-site",
+    "note": "Its site did not answer (timed out twice).",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "MJ Sushi",
+    "city": "Danville",
+    "reason": "no-official-site",
+    "note": "Its site did not answer (timed out twice).",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Mom's Pho and Banh Mi",
+    "city": "Dublin",
+    "reason": "no-official-site",
+    "note": "No website linked from its Infatuation listing.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Pho Sam",
+    "city": "San Ramon",
+    "reason": "no-official-site",
+    "note": "No website linked from its Infatuation listing.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Fiery Shanghai",
+    "city": "Pleasanton",
+    "reason": "refused",
+    "note": "Its robots.txt answered 429.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Tarts de Feybesse (San Ramon)",
+    "city": "San Ramon",
+    "reason": "unverifiable",
+    "note": "Diablo reported a City Center Bishop Ranch shop coming; its own site lists only the Oakland shop so far.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Alora Social",
+    "city": "San Ramon",
+    "reason": "unverifiable",
+    "note": "No site of its own found, and it is gone from the City Center Bishop Ranch directory; may have closed.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "SweetHoney Dessert",
+    "city": "Dublin",
+    "reason": "chain",
+    "note": "Its own site calls it a Hong Kong dessert chain.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Dumont Creamery & Cafe",
+    "city": "Livermore",
+    "reason": "chain",
+    "note": "Opened downtown in September 2026, but Dumont has many shops in Texas and elsewhere.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "The Breakfast Club at Midtown",
+    "city": "Livermore",
+    "reason": "chain",
+    "note": "Its site sells franchises.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Star Anise",
+    "city": "Livermore",
+    "reason": "no-official-site",
+    "note": "Listed by the downtown association at 2470 First Street with no website.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Calamari Bistro & Bar",
+    "city": "Livermore",
+    "reason": "no-official-site",
+    "note": "Listed by the downtown association at 2020 First Street with no website.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Rebel Kitchen & Libations",
+    "city": "Livermore",
+    "reason": "no-official-site",
+    "note": "Listed by the downtown association at 2369 First Street with no website.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Le Palais Sucre",
+    "city": "Pleasanton",
+    "reason": "no-official-site",
+    "note": "Only an online ordering marketplace page.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Taru Japanese Cuisine",
+    "city": "Danville",
+    "reason": "no-official-site",
+    "note": "Its domain now redirects to an unrelated site.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Beer Baron Bar & Kitchen",
+    "city": "Pleasanton",
+    "reason": "not-for-a-date",
+    "note": "Mostly a whiskey and beer bar; its site gives no hours.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Bronzes Taqueria",
+    "city": "Pleasanton",
+    "reason": "unverifiable",
+    "note": "Its site gives an address but no hours, and the rest is template text.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Cake Delight",
+    "city": "Livermore",
+    "reason": "not-for-a-date",
+    "note": "Custom cakes by appointment only.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "The Press (an artisan cafe)",
+    "city": "Pleasanton",
+    "reason": "not-for-a-date",
+    "note": "A daytime panini and coffee cafe (also on First Street, Livermore).",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Garaventa Wetlands Preserve",
+    "city": "Livermore",
+    "reason": "closed",
+    "note": "LARPD says the preserve is closed to the public; it points to the nearby Altamont Creek Trail.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Robertson Park",
+    "city": "Livermore",
+    "reason": "not-for-a-date",
+    "note": "Rodeo grounds, sports fields and a dog park.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Arroyo Mocho Trail",
+    "city": "Livermore",
+    "reason": "refused",
+    "note": "The City of Livermore site answered 403; LARPD trail pages give no route length.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Little Hills Ranch Recreation Area",
+    "city": "San Ramon",
+    "reason": "not-for-a-date",
+    "note": "EBRPD says it is a group picnic and wedding site, by reservation only.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Annabel Trail (Annabel Lake)",
+    "city": "San Ramon",
+    "reason": "not-for-a-date",
+    "note": "A 0.76-mile lakeside walk in the Bishop Ranch business park; pleasant but merely fine.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Rolling Hills Trail",
+    "city": "San Ramon",
+    "reason": "duplicate",
+    "note": "Another Dougherty Valley ridge walk beside the Tassajara Ridge and Dougherty Valley Ridge trails.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Lower Hidden Valley Ridge Trail",
+    "city": "San Ramon",
+    "reason": "duplicate",
+    "note": "Neighborhood ridge trail with the same Dougherty Valley views as trails already listed.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "The Preserve and Moller Ranch Trails",
+    "city": "Pleasanton",
+    "reason": "unverifiable",
+    "note": "The only city brochure is from 2014 and says the trail easement is for Pleasanton residents.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Magee Preserve trails",
+    "city": "Danville",
+    "reason": "no-address",
+    "note": "The new Do-Yum-Bel-Le Vista Trail (August 2026) with Mount Diablo views, but no trailhead, parking or hours on any official page. Worth a second look.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Hap Magee Ranch Park",
+    "city": "Danville",
+    "reason": "not-for-a-date",
+    "note": "Playgrounds, a water play feature and a dog park.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "San Damiano Retreat trails",
+    "city": "Danville",
+    "reason": "not-for-a-date",
+    "note": "Private retreat grounds; walkers are asked to keep quiet and stay off the retreat house perimeter.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Alameda Creek Watershed Center",
+    "city": "Sunol",
+    "reason": "closed",
+    "note": "Not yet open; SFPUC gives no opening date.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Bethany Reservoir State Recreation Area",
+    "city": "Byron",
+    "reason": "duplicate",
+    "note": "Already in the Lathrop area catalog as bethany-reservoir-byron.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Lake Elizabeth (Central Park)",
+    "city": "Fremont",
+    "reason": "refused",
+    "note": "fremont.gov answered 403.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Caddis Wines",
+    "city": "Livermore",
+    "reason": "not-for-a-date",
+    "note": "Opens only on set weekends listed on its events page; a calendar item, not a walk-in place.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "JMC Cellars",
+    "city": "Livermore",
+    "reason": "refused",
+    "note": "Its site answered 403.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "The Singing Winemaker (Tesla Vintners)",
+    "city": "Livermore",
+    "reason": "refused",
+    "note": "Its site answered 403.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Shanti Winery",
+    "city": "Livermore",
+    "reason": "not-for-a-date",
+    "note": "Pours Napa and Sonoma wines; its own site states no view, patio, food or music to linger for.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Pat Paulsen Vineyards",
+    "city": "Pleasanton",
+    "reason": "refused",
+    "note": "robots.txt disallows the whole site.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Crush'd Wine Bar + Kitchen",
+    "city": "Danville",
+    "reason": "refused",
+    "note": "Its site shows a bot check.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Barnyard Epicurean Wine Bar",
+    "city": "Danville",
+    "reason": "no-official-site",
+    "note": "The address Visit Tri-Valley gives does not answer.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Cellar Door",
+    "city": "Pleasanton",
+    "reason": "no-official-site",
+    "note": "Its domain is a parked page.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Favalora Vineyards Winery",
+    "city": "Livermore",
+    "reason": "no-official-site",
+    "note": "No site listed anywhere it appears; favalora.com has expired.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "The Vine and Spirits (The Vine at Bridges)",
+    "city": "Danville",
+    "reason": "no-official-site",
+    "note": "Its domain redirects to an unrelated spam site.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Buzzin On Hops Bottle Shop & Taproom",
+    "city": "Livermore",
+    "reason": "no-official-site",
+    "note": "Its domain redirects to an unrelated restaurant in North Carolina.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Hop DeVine",
+    "city": "Livermore",
+    "reason": "no-official-site",
+    "note": "hopdevine.com is for sale.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Eight Bridges Brewing",
+    "city": "Livermore",
+    "reason": "no-official-site",
+    "note": "Its domain redirects to an unrelated site; likely closed.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Working Man Brewing",
+    "city": "Livermore",
+    "reason": "no-official-site",
+    "note": "Its domain is for sale; likely closed.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Dublin Vine",
+    "city": "Dublin",
+    "reason": "no-official-site",
+    "note": "No site listed and none found.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "The Growler Pub",
+    "city": "Danville",
+    "reason": "not-for-a-date",
+    "note": "A family pub and restaurant more than a tasting room.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Rakestraw Books",
+    "city": "Danville",
+    "reason": "refused",
+    "note": "Its site refuses a script (HTTP 403), so the monthly check could not confirm it.",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "Demitri's Taverna",
+    "city": "Livermore",
+    "reason": "refused",
+    "note": "Its site refuses a script (HTTP 403), so the monthly check could not confirm it.",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "Mornings on First",
+    "city": "Livermore",
+    "reason": "refused",
+    "note": "Its site refuses a script (HTTP 403), so the monthly check could not confirm it.",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "Burma! Burma!",
+    "city": "Dublin",
+    "reason": "refused",
+    "note": "Its site refuses a script (HTTP 403), so the monthly check could not confirm it.",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "Mirchi Cafe",
+    "city": "Dublin",
+    "reason": "refused",
+    "note": "Its site refuses a script (HTTP 403), so the monthly check could not confirm it.",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "Domenico's Delicatessen",
+    "city": "Danville",
+    "reason": "refused",
+    "note": "Its site refuses a script (HTTP 403), so the monthly check could not confirm it.",
+    "checked": "2026-12-15"
   }
 ]

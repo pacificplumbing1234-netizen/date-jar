@@ -1,0 +1,470 @@
+[
+  {
+    "id": "los-vaqueros-marina-boats-byron",
+    "kinds": [
+      "paddle",
+      "picnic"
+    ],
+    "name": "Los Vaqueros Marina electric boat rentals",
+    "city": "Byron",
+    "address": "9990 Los Vaqueros Road",
+    "geocodeQuery": "Los Vaqueros Marina, Los Vaqueros Road, Contra Costa County, California",
+    "costForTwo": [
+      36,
+      66
+    ],
+    "setting": "outside",
+    "vibes": [
+      "chill",
+      "romantic"
+    ],
+    "minutes": 120,
+    "bookingNeeded": false,
+    "tips": "First come, first served; renters must be 21. Boats run 30% off Tuesday to Thursday.",
+    "url": "https://www.ccwater.com/194/Fees",
+    "sourceUrl": "https://visittrivalley.com/blog/15-best-outdoor-activities-in-the-tri-valley/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "07:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "17:00"
+          ]
+        ]
+      ],
+      "until": "2027-02-28",
+      "note": "Gate hours for December to February. Boats go out from opening and must be back two hours before the gates close; wind or fog can stop rentals.",
+      "source": "https://www.ccwater.com/423/Visit-Los-Vaqueros"
+    },
+    "lat": 37.80683,
+    "lng": -121.74439
+  },
+  {
+    "id": "dougherty-valley-ridge-trail-san-ramon",
+    "kinds": [
+      "sunset-spot",
+      "sunrise-spot",
+      "hike-short"
+    ],
+    "name": "Dougherty Valley Ridge Trail from Timbercreek Road",
+    "city": "San Ramon",
+    "address": "Timbercreek Road trailhead, near Summit View Trail Park",
+    "geocodeQuery": "Timbercreek Road, San Ramon, California",
+    "costForTwo": "free",
+    "setting": "outside",
+    "vibes": [
+      "romantic",
+      "active"
+    ],
+    "minutes": 75,
+    "bestTime": "sunset",
+    "bookingNeeded": false,
+    "tips": "Benches line the ridge, so turn back at any one. Cattle graze here.",
+    "trail": {
+      "route": "Dougherty Valley Ridge Trail",
+      "miles": 2.71,
+      "shape": "one-way"
+    },
+    "view": "The valley below and Mount Diablo from a ridge with benches",
+    "url": "https://www.sanramon.ca.gov/our_city/departments_and_divisions/parks_community_services/trails_open_space/trail_map_information/",
+    "sourceUrl": "https://www.sanramon.ca.gov/our_city/departments_and_divisions/parks_community_services/trails_open_space/trail_map_information/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "sunrise-30",
+            "sunset+30"
+          ]
+        ],
+        [
+          [
+            "sunrise-30",
+            "sunset+30"
+          ]
+        ],
+        [
+          [
+            "sunrise-30",
+            "sunset+30"
+          ]
+        ],
+        [
+          [
+            "sunrise-30",
+            "sunset+30"
+          ]
+        ],
+        [
+          [
+            "sunrise-30",
+            "sunset+30"
+          ]
+        ],
+        [
+          [
+            "sunrise-30",
+            "sunset+30"
+          ]
+        ],
+        [
+          [
+            "sunrise-30",
+            "sunset+30"
+          ]
+        ]
+      ],
+      "note": "The city says its trails are open dawn to dusk, year-round.",
+      "source": "https://www.sanramon.ca.gov/our_city/departments_and_divisions/parks_community_services/trails_open_space/trail_rules___etiquette/"
+    },
+    "lat": 37.7394,
+    "lng": -121.92054
+  },
+  {
+    "id": "holdener-park-livermore",
+    "kinds": [
+      "hike-short"
+    ],
+    "name": "Holdener Park trails from Hansen Road",
+    "city": "Livermore",
+    "address": "2995 Hansen Road",
+    "geocodeQuery": "2995 Hansen Road, Livermore, California",
+    "costForTwo": "free",
+    "setting": "outside",
+    "vibes": [
+      "chill"
+    ],
+    "minutes": 45,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "tips": "Park at the end of Hansen Road by the water tanks; no water or restrooms.",
+    "trail": {
+      "route": "Holdener Park multi-use trail",
+      "source": "https://www.larpd.org/files/06714a3db/Holdener+Park+Trail+Map.jpg"
+    },
+    "url": "https://www.larpd.org/holdener-park",
+    "sourceUrl": "https://www.larpd.org/open-space-parks",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "07:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "sunset"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.64769,
+    "lng": -121.75893
+  },
+  {
+    "id": "quarry-lakes-lakeside-picnic-fremont",
+    "kinds": [
+      "picnic",
+      "shoreline-walk"
+    ],
+    "name": "Lakeside paths and picnic lawns (Quarry Lakes Regional Recreation Area)",
+    "city": "Fremont",
+    "address": "2100 Isherwood Way",
+    "geocodeQuery": "Quarry Lakes Regional Recreation Area, Alameda County, California",
+    "lat": 37.57971,
+    "lng": -122.00736,
+    "costForTwo": [
+      5,
+      5
+    ],
+    "setting": "outside",
+    "vibes": [
+      "chill",
+      "romantic"
+    ],
+    "minutes": 90,
+    "bookingNeeded": false,
+    "tips": "Cards or tap only at the kiosk. Lawns and shade pavilions suit a picnic.",
+    "trail": {
+      "route": "California Trail lakeside paths",
+      "source": "https://www.ebparks.org/sites/default/files/TC-2025-Guidebook-web.pdf"
+    },
+    "url": "https://www.ebparks.org/parks/quarry-lakes",
+    "sourceUrl": "https://www.ebparks.org/sites/default/files/TC-2025-Guidebook-web.pdf",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "07:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "17:00"
+          ]
+        ]
+      ],
+      "until": "2027-02-28",
+      "note": "Gate hours for November to February; the kiosk closes at 4pm."
+    }
+  },
+  {
+    "id": "alameda-creek-trail-niles-fremont",
+    "kinds": [
+      "bike-ride"
+    ],
+    "name": "Alameda Creek Regional Trail, Niles Staging Area to the bay",
+    "city": "Fremont",
+    "neighborhood": "Niles",
+    "address": "Niles Staging Area",
+    "geocodeQuery": "Niles Staging Area, Alameda Creek Regional Trail, Fremont, California",
+    "costForTwo": null,
+    "setting": "outside",
+    "vibes": [
+      "active",
+      "chill"
+    ],
+    "minutes": 150,
+    "bookingNeeded": false,
+    "tips": "Ride the paved south bank, about 12 miles to the bay; turn back anywhere.",
+    "trail": {
+      "route": "Alameda Creek Regional Trail (paved south bank)",
+      "miles": 12,
+      "shape": "one-way"
+    },
+    "url": "https://www.ebparks.org/trails/interpark/alameda-creek",
+    "sourceUrl": "https://www.ebparks.org/trails/interpark/alameda-creek",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "05:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "05:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "05:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "05:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "05:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "05:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "05:00",
+            "22:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.57946,
+    "lng": -121.96605
+  },
+  {
+    "id": "shadow-cliffs-lakeside-picnic-pleasanton",
+    "kinds": [
+      "picnic"
+    ],
+    "name": "Lakeside picnic grounds (Shadow Cliffs Regional Recreation Area)",
+    "city": "Pleasanton",
+    "address": "2500 Stanley Boulevard",
+    "geocodeQuery": "Shadow Cliffs Regional Recreation Area, Pleasanton, California",
+    "costForTwo": [
+      5,
+      5
+    ],
+    "setting": "outside",
+    "vibes": [
+      "chill"
+    ],
+    "minutes": 90,
+    "bookingNeeded": false,
+    "tips": "No alcohol allowed. The paved Lake Trail is closed by terrain damage.",
+    "url": "https://www.ebparks.org/parks/shadow-cliffs",
+    "sourceUrl": "https://www.ebparks.org/recreation/picnics/shadow-cliffs-picnic-areas",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "07:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "17:00"
+          ]
+        ]
+      ],
+      "until": "2027-02-28",
+      "note": "Winter gate hours, November to February."
+    },
+    "lat": 37.66988,
+    "lng": -121.84356
+  }
+]

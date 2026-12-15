@@ -825,5 +825,181 @@
     "monthsOff": [],
     "seasonStart": "06-19",
     "seasonEnd": "07-31"
+  },
+  {
+    "id": "san-ramon-third-thursday-arts-and-eats",
+    "kind": "street-fair",
+    "name": "3rd Thursday Arts & Eats",
+    "venue": "Dougherty Station Community Arts Center",
+    "address": "17011 Bollinger Canyon Road",
+    "city": "San Ramon",
+    "neighborhood": null,
+    "geocodeQuery": "17011 Bollinger Canyon Road, San Ramon, California",
+    "cost": {
+      "free": true,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Outdoor art market; the page lists no entry fee. Food trucks and art are sold."
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 90,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-14",
+    "confirmPattern": "arts eats",
+    "summary": "Evening art market with local artists, food trucks and music outside the Dougherty Station arts center.",
+    "note": "The city says it runs the third Thursday of each month, May through October. The 2026 dates are past and 2027 dates are not posted. The arts center's street address is from the city's Culture in the Community page.",
+    "url": "https://sanramon.ca.gov/our_city/departments_and_divisions/parks_community_services/events/arts_events",
+    "sourceUrl": "https://sanramon.ca.gov/our_city/departments_and_divisions/parks_community_services/events/arts_events",
+    "status": "paused",
+    "pattern": {
+      "type": "nth-weekday",
+      "nth": 3,
+      "weekday": 4
+    },
+    "startTime": "17:00",
+    "endTime": "21:00",
+    "monthsOff": [
+      1,
+      2,
+      3,
+      4,
+      11,
+      12
+    ],
+    "seasonStart": null,
+    "seasonEnd": null,
+    "lat": 37.7534,
+    "lng": -121.91019
+  },
+  {
+    "id": "first-street-wine-co-tuesday-open-mic-livermore",
+    "kind": "live-music-free",
+    "name": "Tuesday Open Mic at First Street Wine Co",
+    "venue": "First Street Wine Co",
+    "address": "2211 First Street",
+    "city": "Livermore",
+    "neighborhood": "Downtown",
+    "geocodeQuery": "2211 First Street, Livermore, California",
+    "cost": {
+      "free": true,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "The page marks it a free event: walk-ins welcome, no tickets needed"
+    },
+    "rsvpRequired": false,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "cozy"
+    ],
+    "minutes": 120,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-14",
+    "confirmPattern": "open mic",
+    "summary": "Tuesday open mic in a downtown Livermore wine bar, alternating song nights and open mic karaoke.",
+    "note": "Its events page lists every Tuesday from December 15, 2026 to March 23, 2027, 6 to 8:30 PM, alternating Open Mic with hosts Randy and Jenny and Open Mic Karaoke with Angie Maserati.",
+    "url": "https://www.wineco.com/events",
+    "sourceUrl": "https://www.wineco.com/events",
+    "status": "active",
+    "pattern": {
+      "type": "weekly",
+      "weekday": 2
+    },
+    "startTime": "18:00",
+    "endTime": "20:30",
+    "monthsOff": [],
+    "seasonStart": "12-15",
+    "seasonEnd": "03-23",
+    "lat": 37.6815,
+    "lng": -121.76845
+  },
+  {
+    "id": "stampede-friday-live-country-bands-livermore",
+    "kind": "dance",
+    "name": "Friday live country bands at Stampede Bar & Grill",
+    "venue": "Stampede Bar & Grill",
+    "address": "1790 First Street",
+    "city": "Livermore",
+    "neighborhood": "Downtown",
+    "geocodeQuery": "1790 First Street, Livermore, California",
+    "cost": {
+      "free": false,
+      "minPerPerson": 10,
+      "maxPerPerson": 10,
+      "note": "The FAQ lists a $10 cover on nights with dancing; it may be waived for groups dining there"
+    },
+    "rsvpRequired": false,
+    "setting": "inside",
+    "vibes": [
+      "active",
+      "social"
+    ],
+    "minutes": 150,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-14",
+    "confirmPattern": "stampede",
+    "summary": "Live bands, mostly country with some classic rock, and dancing at a downtown Livermore country bar.",
+    "note": "The site says live music every Friday and Saturday night, with bands after 8 PM, when it is 21 and over. Who plays is posted on its social media. Tables can be booked up to 6:30 PM; it closes at 2 AM.",
+    "url": "https://stampedelivermore.com/faq.html",
+    "sourceUrl": "https://stampedelivermore.com/events.html",
+    "status": "active",
+    "pattern": {
+      "type": "weekly",
+      "weekday": 5
+    },
+    "startTime": "20:00",
+    "endTime": null,
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null,
+    "lat": 37.68036,
+    "lng": -121.77409
+  },
+  {
+    "id": "stampede-saturday-live-country-bands-livermore",
+    "kind": "dance",
+    "name": "Saturday live country bands at Stampede Bar & Grill",
+    "venue": "Stampede Bar & Grill",
+    "address": "1790 First Street",
+    "city": "Livermore",
+    "neighborhood": "Downtown",
+    "geocodeQuery": "1790 First Street, Livermore, California",
+    "cost": {
+      "free": false,
+      "minPerPerson": 10,
+      "maxPerPerson": 10,
+      "note": "The FAQ lists a $10 cover on nights with dancing; it may be waived for groups dining there"
+    },
+    "rsvpRequired": false,
+    "setting": "inside",
+    "vibes": [
+      "active",
+      "social"
+    ],
+    "minutes": 150,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-14",
+    "confirmPattern": "stampede",
+    "summary": "Live bands, mostly country with some classic rock, and dancing at a downtown Livermore country bar.",
+    "note": "The site says live music every Friday and Saturday night, with bands after 8 PM, when it is 21 and over. Who plays is posted on its social media. Tables can be booked up to 6:30 PM; it closes at 2 AM.",
+    "url": "https://stampedelivermore.com/faq.html",
+    "sourceUrl": "https://stampedelivermore.com/events.html",
+    "status": "active",
+    "pattern": {
+      "type": "weekly",
+      "weekday": 6
+    },
+    "startTime": "20:00",
+    "endTime": null,
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null,
+    "lat": 37.68036,
+    "lng": -121.77409
   }
 ]

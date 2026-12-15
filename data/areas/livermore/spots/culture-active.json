@@ -858,7 +858,7 @@
         [
           [
             "12:00",
-            "23:00"
+            "22:00"
           ]
         ],
         [
@@ -880,7 +880,7 @@
           "to": "2026-12-25"
         }
       ],
-      "note": "Leagues bowl Monday to Friday at 6:30pm, so open lanes can be scarce then."
+      "note": "Leagues bowl Monday to Friday at 6:30pm, so open lanes can be scarce then. Its price list ends at 10pm Monday to Thursday."
     },
     "bookingNeeded": false,
     "tips": "A lane is rented by the hour, shoes included; the lounge has an adult arcade.",
@@ -1179,31 +1179,6 @@
     "status": "active",
     "lat": 37.68404,
     "lng": -121.76796
-  },
-  {
-    "id": "rakestraw-books-danville",
-    "kinds": [
-      "bookstore-cafe"
-    ],
-    "name": "Rakestraw Books",
-    "city": "Danville",
-    "address": "3 Railroad Ave",
-    "geocodeQuery": "3 Railroad Avenue, Danville, California",
-    "costForTwo": null,
-    "setting": "inside",
-    "vibes": [
-      "cozy",
-      "chill"
-    ],
-    "minutes": 45,
-    "bookingNeeded": false,
-    "tips": "Danville's bookshop since 1973, with author evenings in the store; check the events page.",
-    "url": "https://www.rakestrawbooks.com/events",
-    "sourceUrl": "https://www.rakestrawbooks.com/",
-    "lastVerified": "2026-12-13",
-    "status": "active",
-    "lat": 37.82389,
-    "lng": -122.00389
   },
   {
     "id": "pans-on-fire-pleasanton",

@@ -1,0 +1,663 @@
+[
+  {
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "cuisineFamily": "wine-drinks",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "bodegas-aguirre-winery-livermore",
+    "name": "Bodegas Aguirre Winery",
+    "city": "Livermore",
+    "neighborhood": "Livermore wine country",
+    "address": "8580 Tesla Road",
+    "geocodeQuery": "8580 Tesla Road, Alameda County, California",
+    "cuisine": "Handcrafted Livermore Valley red, white and dessert wines",
+    "costForTwo": [
+      30,
+      30
+    ],
+    "setting": "either",
+    "vibes": [
+      "chill",
+      "romantic"
+    ],
+    "minutes": 75,
+    "bookingNeeded": false,
+    "closedDays": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "tips": "Family-run estate among its own vineyards; the last pour is at 4:15.",
+    "url": "https://www.bodegasaguirre.com/location",
+    "sourceUrl": "https://www.lvwine.org/wineries.php",
+    "hours": {
+      "week": [
+        [
+          [
+            "12:00",
+            "16:30"
+          ]
+        ],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [
+          [
+            "12:00",
+            "16:30"
+          ]
+        ]
+      ],
+      "note": "Last tasting at 4:15. The site's banner says Saturdays only; its tasting room page says Saturdays and Sundays."
+    },
+    "lat": 37.66535,
+    "lng": -121.6879
+  },
+  {
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "cuisineFamily": "wine-drinks",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "cellar-13-winery-livermore",
+    "name": "Cellar 13 Winery",
+    "city": "Livermore",
+    "neighborhood": "Livermore wine country",
+    "address": "2400 Arroyo Rd",
+    "geocodeQuery": "2400 Arroyo Road, Livermore, California",
+    "cuisine": "Award-winning wines by the flight, glass or bottle",
+    "costForTwo": [
+      40,
+      40
+    ],
+    "setting": "either",
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "minutes": 75,
+    "bookingNeeded": false,
+    "closedDays": [
+      1,
+      2,
+      3
+    ],
+    "tips": "Open until 8 pm Thursday to Saturday; leashed dogs welcome on the patio.",
+    "url": "https://www.cellar13winery.com/",
+    "sourceUrl": "https://www.lvwine.org/wineries.php",
+    "hours": {
+      "week": [
+        [
+          [
+            "12:00",
+            "17:00"
+          ]
+        ],
+        [],
+        [],
+        [],
+        [
+          [
+            "12:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "20:00"
+          ]
+        ]
+      ],
+      "note": "The winery posts its hours week by week; these are for the week of December 10."
+    },
+    "lat": 37.65492,
+    "lng": -121.76718
+  },
+  {
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "cuisineFamily": "wine-drinks",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "leisure-street-winery-livermore",
+    "name": "Leisure Street Winery",
+    "city": "Livermore",
+    "neighborhood": "Livermore wine country",
+    "address": "8953 Tesla Road",
+    "geocodeQuery": "8953 Tesla Road, Alameda County, California",
+    "cuisine": "An extensive list of small-lot varietals",
+    "costForTwo": [
+      30,
+      30
+    ],
+    "setting": "either",
+    "vibes": [
+      "chill",
+      "social"
+    ],
+    "minutes": 75,
+    "bookingNeeded": false,
+    "closedDays": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "tips": "Family-run Tesla Road room with cabanas by the hour; big private parties can close it.",
+    "url": "https://leisurestreetwinery.com/",
+    "sourceUrl": "https://www.lvwine.org/wineries.php",
+    "hours": {
+      "week": [
+        [
+          [
+            "12:00",
+            "17:00"
+          ]
+        ],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [
+          [
+            "12:00",
+            "17:00"
+          ]
+        ]
+      ],
+      "note": "No tastings in the two hours before one of its events starts."
+    },
+    "lat": 37.66396,
+    "lng": -121.68329
+  },
+  {
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "cuisineFamily": "wine-drinks",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "pruett-farms-livermore",
+    "name": "Pruett Farms",
+    "city": "Livermore",
+    "neighborhood": "Livermore wine country",
+    "address": "5385 East Ave.",
+    "geocodeQuery": "5385 East Avenue, Livermore, California",
+    "cuisine": "Small lot wines, including estate Chardonnay",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "cozy",
+      "romantic"
+    ],
+    "minutes": 75,
+    "bookingNeeded": false,
+    "closedDays": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "tips": "Tastings at a winery and farmhouse built in 1881; open Saturdays only.",
+    "url": "https://www.pruettwine.com/",
+    "sourceUrl": "https://www.lvwine.org/wineries.php",
+    "hours": {
+      "week": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [
+          [
+            "12:00",
+            "17:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.67994,
+    "lng": -121.73319
+  },
+  {
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "cuisineFamily": "wine-drinks",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "rios-lovell-winery-livermore",
+    "name": "Rios-Lovell Winery",
+    "city": "Livermore",
+    "neighborhood": "Livermore wine country",
+    "address": "6500 Tesla Road",
+    "geocodeQuery": "6500 Tesla Road, Alameda County, California",
+    "cuisine": "Estate-grown wines and Ports",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "romantic",
+      "chill"
+    ],
+    "minutes": 90,
+    "bookingNeeded": false,
+    "tips": "Hilltop estate with views and a picnic lawn; bring snacks, book a picnic table.",
+    "url": "https://www.rioslovellwinery.com/tasting",
+    "sourceUrl": "https://www.lvwine.org/wineries.php",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "17:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "17:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "17:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "17:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "17:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "17:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "17:30"
+          ]
+        ]
+      ],
+      "note": "Groups of eight or more need a reservation."
+    },
+    "lat": 37.66517,
+    "lng": -121.71868
+  },
+  {
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "cuisineFamily": "wine-drinks",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "rosa-fierro-cellars-livermore",
+    "name": "Rosa Fierro Cellars",
+    "city": "Livermore",
+    "neighborhood": "Vasco Row",
+    "address": "2245 S. Vasco Road, Suite A",
+    "geocodeQuery": "2245 South Vasco Road, Livermore, California",
+    "cuisine": "Small lot, award-winning Livermore Valley wines",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "cozy",
+      "social"
+    ],
+    "minutes": 75,
+    "bookingNeeded": false,
+    "closedDays": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "tips": "Meet the owner and winemaker; Saturday music nights bring food trucks.",
+    "url": "https://www.rosafierrocellars.com/",
+    "sourceUrl": "https://www.lvwine.org/wineries.php",
+    "hours": {
+      "week": [
+        [
+          [
+            "12:00",
+            "17:00"
+          ]
+        ],
+        [],
+        [],
+        [],
+        [],
+        [
+          [
+            "12:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "17:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.67622,
+    "lng": -121.71905
+  },
+  {
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "cuisineFamily": "wine-drinks",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "sakura-winery-livermore",
+    "name": "Sakura Winery",
+    "city": "Livermore",
+    "address": "2111 Research Drive",
+    "geocodeQuery": "2111 Research Drive, Livermore, California",
+    "cuisine": "Award-winning wines handcrafted in Livermore",
+    "costForTwo": [
+      40,
+      40
+    ],
+    "setting": "either",
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "minutes": 75,
+    "bookingNeeded": false,
+    "closedDays": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "tips": "Friday tastings run 5 to 8 pm; leashed dogs welcome on the patio.",
+    "url": "https://sakurawinery.com/",
+    "sourceUrl": "https://www.lvwine.org/wineries.php",
+    "hours": {
+      "week": [
+        [
+          [
+            "13:00",
+            "16:00"
+          ]
+        ],
+        [],
+        [],
+        [],
+        [],
+        [
+          [
+            "17:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "13:00",
+            "18:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.67794,
+    "lng": -121.72257
+  },
+  {
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "cuisineFamily": "wine-drinks",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "first-street-wine-company-livermore",
+    "name": "First Street Wine Company",
+    "city": "Livermore",
+    "neighborhood": "Downtown",
+    "address": "2211 First Street",
+    "geocodeQuery": "2211 First Street, Livermore, California",
+    "cuisine": "Rotating wine flights and wines by the glass",
+    "costForTwo": [
+      50,
+      50
+    ],
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "cozy"
+    ],
+    "minutes": 90,
+    "bookingNeeded": false,
+    "closedDays": [
+      1
+    ],
+    "tips": "Open until 8 pm Tuesday to Sunday; four-pour flights rotate often.",
+    "url": "https://www.wineco.com/visit-us",
+    "sourceUrl": "https://www.livermoredowntown.com/explore/eats-drinks-and-treats",
+    "hours": {
+      "week": [
+        [
+          [
+            "12:00",
+            "20:00"
+          ]
+        ],
+        [],
+        [
+          [
+            "12:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "20:00"
+          ]
+        ]
+      ],
+      "note": "Its events page lists December 24 as noon to 7 pm."
+    },
+    "lat": 37.6815,
+    "lng": -121.76845
+  },
+  {
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "cuisineFamily": "wine-drinks",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "tap-25-livermore",
+    "name": "Tap 25",
+    "city": "Livermore",
+    "neighborhood": "Downtown",
+    "address": "25 South Livermore Avenue",
+    "geocodeQuery": "25 South Livermore Avenue, Livermore, California",
+    "cuisine": "25 rotating handles of American craft beer",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 75,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Open nightly; food trucks Friday to Monday, or bring your own eats.",
+    "url": "https://www.tap-25.com/faq",
+    "sourceUrl": "https://www.livermoredowntown.com/explore/eats-drinks-and-treats",
+    "hours": {
+      "week": [
+        [
+          [
+            "12:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "15:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "15:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "15:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "23:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.68301,
+    "lng": -121.76911
+  },
+  {
+    "kinds": [
+      "wine-cider-tasting"
+    ],
+    "cuisineFamily": "wine-drinks",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "id": "mckays-taphouse-beer-garden-pleasanton",
+    "name": "McKay's Taphouse & Beer Garden",
+    "city": "Pleasanton",
+    "neighborhood": "Downtown",
+    "address": "252 Main Street",
+    "geocodeQuery": "252 Main Street, Pleasanton, California",
+    "cuisine": "Craft beer on 20 taps, with a dining menu",
+    "costForTwo": null,
+    "setting": "outside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "closedDays": [
+      1
+    ],
+    "tips": "Tented, heated beer garden in winter; open until 11 pm Friday and Saturday.",
+    "url": "https://www.mckaysbeergarden.com/",
+    "sourceUrl": "https://visittrivalley.com/activities-and-things-to-do/passport-beertrails/",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ],
+        [],
+        [
+          [
+            "16:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "23:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 37.65812,
+    "lng": -121.87688
+  }
+]

@@ -319,5 +319,21 @@
       "zone": "tv-del-valle"
     },
     "notes": "Found by events:discover on 2026-12-13: offered by the page. 1 upcoming when found."
+  },
+  {
+    "id": "livermore-jazz-society",
+    "name": "Livermore Valley Jazz Society",
+    "url": "https://livermorejazzsociety.org/events?format=rss",
+    "homepage": "https://www.livermorejazzsociety.org/",
+    "use": "events",
+    "originality": 3,
+    "enabled": true,
+    "format": "rss",
+    "dates": "page",
+    "place": {
+      "city": "Livermore",
+      "zone": "tv-livermore"
+    },
+    "notes": "Found by the calendar researcher on 2026-12-14: names and links (the items carry posting dates); each event page has its date and time in structured data, Sunday afternoon concerts, suggested donation $20. Its pages do not name the venue. Its ICS export is refused by robots.txt; the RSS is allowed."
   }
 ]

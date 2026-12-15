@@ -1446,102 +1446,6 @@
     "lng": -121.87583
   },
   {
-    "id": "burma-burma-dublin",
-    "kinds": [
-      "dinner-out"
-    ],
-    "name": "Burma! Burma!",
-    "city": "Dublin",
-    "address": "7294 San Ramon Rd",
-    "geocodeQuery": "7294 San Ramon Rd, Dublin, California",
-    "cuisine": "Burmese: tea leaf salad, coconut noodle soup, curries",
-    "costForTwo": [
-      32,
-      52
-    ],
-    "setting": "either",
-    "vibes": [
-      "social",
-      "adventurous"
-    ],
-    "minutes": 90,
-    "bookingNeeded": false,
-    "tips": "Dog-friendly patio. Start with the tea leaf salad.",
-    "url": "https://www.burmaburma.com",
-    "sourceUrl": "https://www.theinfatuation.com/san-francisco/guides/best-restaurants-dublin-california",
-    "lastVerified": "2026-12-13",
-    "status": "active",
-    "hours": {
-      "week": [
-        [
-          [
-            "11:30",
-            "21:00"
-          ]
-        ],
-        [
-          [
-            "11:30",
-            "14:30"
-          ],
-          [
-            "17:00",
-            "21:00"
-          ]
-        ],
-        [
-          [
-            "11:30",
-            "14:30"
-          ],
-          [
-            "17:00",
-            "21:00"
-          ]
-        ],
-        [
-          [
-            "11:30",
-            "14:30"
-          ],
-          [
-            "17:00",
-            "21:00"
-          ]
-        ],
-        [
-          [
-            "11:30",
-            "14:30"
-          ],
-          [
-            "17:00",
-            "21:00"
-          ]
-        ],
-        [
-          [
-            "11:30",
-            "14:30"
-          ],
-          [
-            "17:00",
-            "22:00"
-          ]
-        ],
-        [
-          [
-            "11:30",
-            "22:00"
-          ]
-        ]
-      ]
-    },
-    "lat": 37.705,
-    "lng": -121.93795,
-    "cuisineFamily": "southeast-asian"
-  },
-  {
     "id": "88-baobao-dublin",
     "kinds": [
       "cheap-eats-crawl"
@@ -1880,8 +1784,8 @@
     "cuisine": "Cooking from the west coast of Turkey on the Aegean Sea",
     "cuisineFamily": "mediterranean",
     "costForTwo": [
-      46,
-      76
+      50,
+      84
     ],
     "setting": "inside",
     "vibes": [
@@ -1890,7 +1794,7 @@
     ],
     "minutes": 90,
     "bookingNeeded": false,
-    "tips": "Share a few mezze ($7 to $18) before the grilled whole sea bass.",
+    "tips": "Share a few mezze ($7 to $19) before the grilled whole sea bass.",
     "url": "https://www.bodrumdublin.com/",
     "sourceUrl": "https://www.pleasantonweekly.com/blogs/tri-valley-foodist/2025/12/23/tri-valley-2025-food-and-drink-reflections/",
     "lastVerified": "2026-12-13",
@@ -2020,80 +1924,6 @@
     },
     "lat": 37.70504,
     "lng": -121.93754
-  },
-  {
-    "id": "mirchi-cafe-dublin",
-    "kinds": [
-      "cheap-eats-crawl"
-    ],
-    "name": "Mirchi Cafe",
-    "city": "Dublin",
-    "address": "7083 Village Pkwy",
-    "geocodeQuery": "7083 Village Pkwy, Dublin, California",
-    "cuisine": "Halal burgers, kebabs and pizzas with South Asian flavors",
-    "costForTwo": [
-      24,
-      44
-    ],
-    "setting": "inside",
-    "vibes": [
-      "chill",
-      "adventurous"
-    ],
-    "minutes": 45,
-    "closedDays": [
-      1
-    ],
-    "bookingNeeded": false,
-    "tips": "Closed Monday. All-halal menu of burgers, kebabs and desi-style noodles.",
-    "url": "https://www.mirchicafe.com/",
-    "sourceUrl": "https://www.mirchicafe.com/",
-    "lastVerified": "2026-12-13",
-    "status": "active",
-    "hours": {
-      "week": [
-        [
-          [
-            "11:30",
-            "21:30"
-          ]
-        ],
-        [],
-        [
-          [
-            "11:30",
-            "21:30"
-          ]
-        ],
-        [
-          [
-            "11:30",
-            "21:30"
-          ]
-        ],
-        [
-          [
-            "11:30",
-            "21:30"
-          ]
-        ],
-        [
-          [
-            "11:30",
-            "22:15"
-          ]
-        ],
-        [
-          [
-            "11:30",
-            "22:15"
-          ]
-        ]
-      ]
-    },
-    "lat": 37.70919,
-    "lng": -121.92572,
-    "cuisineFamily": "indian"
   },
   {
     "id": "sodam-dublin",
