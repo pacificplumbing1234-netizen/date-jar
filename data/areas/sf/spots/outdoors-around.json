@@ -1969,7 +1969,13 @@
       ],
       "until": "2027-01-31",
       "note": "Ferry times from Tiburon: boats at 10, 11 and 1, back at 10:20, 11:20, 1:20 and 3:20. Also runs January 1 and 18.",
-      "source": "https://angelislandferry.com/schedule"
+      "source": "https://angelislandferry.com/schedule",
+      "closed": [
+        {
+          "from": "2026-12-25",
+          "to": "2026-12-25"
+        }
+      ]
     },
     "lat": 37.87327,
     "lng": -122.45602

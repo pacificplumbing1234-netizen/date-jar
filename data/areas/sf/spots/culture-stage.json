@@ -1626,7 +1626,13 @@
           ]
         ]
       ],
-      "note": "Shows start at 9 pm unless noted; not every night has music (Monday and Tuesday often bring games or trivia)."
+      "note": "Shows start at 9 pm unless noted; not every night has music (Monday and Tuesday often bring games or trivia).",
+      "closed": [
+        {
+          "from": "2026-12-25",
+          "to": "2026-12-25"
+        }
+      ]
     },
     "lat": 37.78335,
     "lng": -122.46053

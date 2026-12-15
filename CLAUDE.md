@@ -18,7 +18,7 @@ Live: https://date-jar-chi.vercel.app (Vercel, Git integration on `main`). Repo:
 - `npm run feeds:check` : test every source, write `data/feeds-health.json`
 - `npm run area:check` : how full each area is against the bar for opening one. `npm run area:new` makes the folder for a new area. The whole recipe: [docs/new-area.md](docs/new-area.md).
 - `npm run ratings` : hold food places to the rating bar (needs `GOOGLE_PLACES_API_KEY`; without it nothing is asked). `npm run food:find -- <area>` lists candidates for a new area's food.
-- `npm run data:check -- <file>` : check one data file on its own while an area is being filled. `npm run links:check -- <area>` : open every place's official page once and say which did not answer (a dead site is often a closed business).
+- `npm run data:check -- <file>` : check one data file on its own while an area is being filled. `npm run links:check -- <area>` : open every place's official page once and say which did not answer (a dead site is often a closed business). `npm run hours:holidays -- <area>` : list the pages that speak of a Christmas or New Year closure the entry does not record. Run it on every area in mid November and mid December.
 - `npm run area:audit -- <area>` : the quality report and its gates. `npm run area:factcheck -- <area> sample` then `score` : the independent fact check. `npm run area:briefs -- <area> <slice>` : a research brief ready to hand over.
 - `npm run typecheck`, `npm run lint`, `npm run build`
 

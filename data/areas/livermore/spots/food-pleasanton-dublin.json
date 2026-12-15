@@ -453,8 +453,14 @@
           ]
         ]
       ],
-      "note": "Closes at 6 pm on December 21 for a staff party.",
-      "source": "https://www.sidetrackeats.com/hours"
+      "note": "Closes at 6 pm on December 21 and 3 pm on December 24; opens at noon on December 26. December 31 is a party from 5 pm, by reservation.",
+      "source": "https://www.sidetrackeats.com/hours",
+      "closed": [
+        {
+          "from": "2026-12-25",
+          "to": "2026-12-25"
+        }
+      ]
     },
     "lat": 37.6591,
     "lng": -121.87561
