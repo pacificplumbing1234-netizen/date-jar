@@ -150,65 +150,6 @@
     "lng": -122.39509
   },
   {
-    "id": "burnsini-vineyards-cottonwood",
-    "kinds": [
-      "wine-cider-tasting"
-    ],
-    "name": "Burnsini Vineyards",
-    "city": "Cottonwood",
-    "address": "19535 Hammers Ln",
-    "geocodeQuery": "19535 Hammers Lane, Shasta County, California",
-    "cuisine": "Handcrafted wines sustainably produced onsite from grape to glass",
-    "cuisineFamily": "wine-drinks",
-    "costForTwo": null,
-    "setting": "either",
-    "vibes": [
-      "chill",
-      "romantic"
-    ],
-    "minutes": 75,
-    "closedDays": [
-      1,
-      2,
-      3,
-      4
-    ],
-    "bookingNeeded": false,
-    "tips": "Open until 7 pm on Fridays; drive slowly on the gravel road in.",
-    "url": "https://burnsini.com/",
-    "sourceUrl": "https://www.upstateca.com/wine-and-beer",
-    "lastVerified": "2026-12-13",
-    "status": "active",
-    "hours": {
-      "week": [
-        [
-          [
-            "12:00",
-            "17:00"
-          ]
-        ],
-        [],
-        [],
-        [],
-        [],
-        [
-          [
-            "15:00",
-            "19:00"
-          ]
-        ],
-        [
-          [
-            "12:00",
-            "17:00"
-          ]
-        ]
-      ]
-    },
-    "lat": 40.35401,
-    "lng": -122.31189
-  },
-  {
     "id": "matson-vineyards-redding",
     "kinds": [
       "wine-cider-tasting"
@@ -471,7 +412,7 @@
           "to": "2027-01-01"
         }
       ],
-      "note": "Closes early, at 7 pm, on December 31."
+      "note": "Closes early, at 7 pm, on December 31. Closes early, at 7 pm, on Thursday December 31."
     },
     "lat": 40.73504,
     "lng": -122.94281

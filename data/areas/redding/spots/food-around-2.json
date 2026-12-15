@@ -1,0 +1,224 @@
+[
+  {
+    "id": "crocketts-up-north-weaverville",
+    "kinds": [
+      "dessert-crawl",
+      "cheap-eats-crawl"
+    ],
+    "name": "Crocketts Up North Confectionery, Eatery & Mercantile",
+    "city": "Weaverville",
+    "neighborhood": "Historic Main Street",
+    "address": "480 Main Street",
+    "geocodeQuery": "480 Main Street, Weaverville, California",
+    "cuisine": "Ice cream, cookies, espresso and artisan grilled cheese",
+    "cuisineFamily": "bakery-dessert",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "chill",
+      "cozy"
+    ],
+    "minutes": 45,
+    "bookingNeeded": false,
+    "tips": "Order an old-fashioned shake or malt and take it out on the deck.",
+    "url": "https://www.crockettsupnorth.com/",
+    "sourceUrl": "https://enjoymagazine.com/2026/10/simply-charming/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "09:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "21:00"
+          ]
+        ]
+      ],
+      "note": "The site says it may close earlier during the winter months."
+    },
+    "lat": 40.73148,
+    "lng": -122.9399
+  },
+  {
+    "id": "ahhome-chocolate-lounge-weaverville",
+    "kinds": [
+      "dessert-crawl"
+    ],
+    "name": "AhHome Chocolate Lounge",
+    "city": "Weaverville",
+    "neighborhood": "Main Street",
+    "address": "1260 Main St.",
+    "geocodeQuery": "1260 Main Street, Weaverville, California",
+    "cuisine": "Superfood chocolate from Trinity County's local chocolate factory",
+    "cuisineFamily": "bakery-dessert",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "minutes": 40,
+    "closedDays": [
+      1,
+      2
+    ],
+    "bookingNeeded": false,
+    "tips": "Try the Lavender London Fog bar, marked award winning; closed Monday and Tuesday.",
+    "url": "https://www.ahhomechocolate.com/about",
+    "sourceUrl": "https://enjoymagazine.com/2025/10/sacred-sweetness/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "16:00"
+          ]
+        ],
+        [],
+        [],
+        [
+          [
+            "15:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 40.72515,
+    "lng": -122.93206
+  },
+  {
+    "id": "the-nugget-restaurant-weaverville",
+    "kinds": [
+      "dinner-out",
+      "brunch"
+    ],
+    "name": "The Nugget Restaurant",
+    "city": "Weaverville",
+    "neighborhood": "Main Street",
+    "address": "790 Main St.",
+    "geocodeQuery": "790 Main Street, Weaverville, California",
+    "cuisine": "Home-cooked food, steaks, seafood dinners and homemade pies",
+    "cuisineFamily": "american",
+    "costForTwo": [
+      32,
+      54
+    ],
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "minutes": 60,
+    "bookingNeeded": false,
+    "tips": "Save room for homemade pie; the building was a stagecoach stop in the 1800s.",
+    "url": "https://thenuggetrestaurant.com/",
+    "sourceUrl": "https://visittrinity.com/good-eats-by-region/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "06:00",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "06:00",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "06:00",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "06:00",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "06:00",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "06:00",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "06:00",
+            "20:30"
+          ]
+        ]
+      ]
+    },
+    "lat": 40.72936,
+    "lng": -122.93933
+  }
+]

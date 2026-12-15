@@ -1,24 +1,28 @@
 {
   "links": {
-    "checked": "2026-12-13",
-    "opened": 131,
-    "ok": 124,
-    "refused": 7,
-    "dead": []
+    "checked": "2026-12-14",
+    "opened": 181,
+    "ok": 175,
+    "refused": 3,
+    "dead": [
+      "wild-horse-sanctuary-shingletown",
+      "burnsini-vineyards-cottonwood",
+      "step-by-step-ballroom-tuesdays-redding"
+    ]
   },
   "factCheck": {
-    "checked": "2026-12-13",
-    "entries": 52,
-    "claims": 226,
-    "confirmed": 219,
-    "wrong": 3,
-    "notStated": 4,
-    "wrongEntries": 3,
+    "checked": "2026-12-14",
+    "entries": 50,
+    "claims": 217,
+    "confirmed": 211,
+    "wrong": 5,
+    "notStated": 1,
+    "wrongEntries": 5,
     "closed": [],
-    "errorUpper95": 0.1424
+    "errorUpper95": 0.1988
   },
   "audit": {
-    "checked": "2026-12-13",
+    "checked": "2026-12-14",
     "gatesPassed": 6,
     "gates": 8,
     "findings": 20

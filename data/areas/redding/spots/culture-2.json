@@ -1,0 +1,363 @@
+[
+  {
+    "id": "redding-aqua-golf",
+    "kinds": [
+      "bowling-arcade"
+    ],
+    "name": "Redding Aqua Golf",
+    "city": "Redding",
+    "address": "2275 Park Marina Drive",
+    "geocodeQuery": "2275 Park Marina Drive, Redding, California",
+    "costForTwo": [
+      16,
+      20
+    ],
+    "setting": "outside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 75,
+    "bestTime": "sunset",
+    "closedDays": [
+      2
+    ],
+    "bookingNeeded": false,
+    "tips": "Hit floating balls at targets in the Sacramento River; split a 100-ball bucket for $20.",
+    "url": "https://reddingaquagolf.com/",
+    "sourceUrl": "https://visitredding.com/groups/team-building/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "10:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "20:00"
+          ]
+        ],
+        [],
+        [
+          [
+            "10:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "20:00"
+          ]
+        ]
+      ],
+      "note": "The site shows two schedules; one table has Friday and Saturday to 9 pm. On very windy days or high water, check before heading out."
+    },
+    "lat": 40.58029,
+    "lng": -122.37056
+  },
+  {
+    "id": "coleman-national-fish-hatchery-anderson",
+    "kinds": [
+      "tourists-at-home"
+    ],
+    "name": "Coleman National Fish Hatchery",
+    "city": "Anderson",
+    "address": "24411 Coleman Fish Hatchery Road",
+    "geocodeQuery": "24411 Coleman Fish Hatchery Road, Shasta County, California",
+    "costForTwo": "free",
+    "setting": "outside",
+    "vibes": [
+      "chill",
+      "adventurous"
+    ],
+    "minutes": 75,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "tips": "Free; steelhead and late-fall Chinook are spawned January to mid-February, usually Tuesday and Thursday mornings.",
+    "url": "https://www.fws.gov/locations/coleman-national-fish-hatchery",
+    "sourceUrl": "https://www.fws.gov/locations/coleman-national-fish-hatchery",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ]
+      ],
+      "note": "Open daily, holidays included."
+    },
+    "lat": 40.39875,
+    "lng": -122.17478
+  },
+  {
+    "id": "state-theatre-red-bluff",
+    "kinds": [
+      "theater"
+    ],
+    "name": "State Theatre",
+    "city": "Red Bluff",
+    "neighborhood": "Downtown",
+    "address": "333 Oak Street",
+    "geocodeQuery": "333 Oak Street, Red Bluff, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "romantic",
+      "social"
+    ],
+    "minutes": 150,
+    "bestTime": "night",
+    "noFixedHours": true,
+    "bookingNeeded": false,
+    "tips": "A 1946 Streamline Moderne movie house in historic downtown Red Bluff, 744 seats.",
+    "url": "https://statetheatreredbluff.com/",
+    "sourceUrl": "https://statetheatreredbluff.com/venue-info/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 40.17601,
+    "lng": -122.23467
+  },
+  {
+    "id": "shasta-college-theatre-redding",
+    "kinds": [
+      "theater",
+      "live-music"
+    ],
+    "name": "Shasta College Theatre (500 Building)",
+    "city": "Redding",
+    "address": "11555 Old Oregon Trail",
+    "geocodeQuery": "11555 Old Oregon Trail, Redding, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "social"
+    ],
+    "minutes": 150,
+    "bestTime": "night",
+    "noFixedHours": true,
+    "bookingNeeded": false,
+    "tips": "Two main-stage plays a year, a summer festival of musicals, and campus jazz concerts.",
+    "url": "https://www.shastacollege.edu/events/?category=fine-performing-arts",
+    "sourceUrl": "https://www.shastacollege.edu/academics/programs/theatre-and-dance/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 40.62737,
+    "lng": -122.31432
+  },
+  {
+    "id": "wild-horse-sanctuary-shingletown",
+    "kinds": [
+      "tourists-at-home"
+    ],
+    "name": "Wild Horse Sanctuary",
+    "city": "Shingletown",
+    "address": "5796 Wilson Hill Road",
+    "geocodeQuery": "5796 Wilson Hill Road, Shasta County, California",
+    "costForTwo": null,
+    "setting": "outside",
+    "vibes": [
+      "adventurous",
+      "chill"
+    ],
+    "minutes": 120,
+    "noFixedHours": true,
+    "bookingNeeded": true,
+    "tips": "Open by appointment only; call ahead to visit the 250-plus wild horses and burros.",
+    "url": "https://wildhorsesanctuary.org/faqs/",
+    "sourceUrl": "https://wildhorsesanctuary.org/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 40.45054,
+    "lng": -121.89952
+  },
+  {
+    "id": "lariat-bowl-red-bluff",
+    "kinds": [
+      "bowling-arcade"
+    ],
+    "name": "Lariat Bowl",
+    "city": "Red Bluff",
+    "address": "365 S Main St",
+    "geocodeQuery": "365 South Main Street, Red Bluff, California",
+    "costForTwo": [
+      48,
+      48
+    ],
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "active"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Glow bowling every night after leagues; on Tuesdays a game is $2 each.",
+    "url": "https://www.lariatbowl.com/bowling",
+    "sourceUrl": "https://www.lariatbowl.com/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "10:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "24:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 40.16665,
+    "lng": -122.22931
+  },
+  {
+    "id": "trinity-alps-performing-arts-center-weaverville",
+    "kinds": [
+      "theater"
+    ],
+    "name": "Trinity Alps Performing Arts Center (TAPAC)",
+    "city": "Weaverville",
+    "address": "30 Arbuckle Ct",
+    "geocodeQuery": "30 Arbuckle Court, Weaverville, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "social"
+    ],
+    "minutes": 150,
+    "bestTime": "night",
+    "noFixedHours": true,
+    "bookingNeeded": false,
+    "tips": "The Trinity Players' own 247-seat theater, also hosting concerts, dance, comedy and magic.",
+    "url": "https://www.tapaconline.org/about-us.html",
+    "sourceUrl": "https://www.livemusicnorcal.com/venues",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 40.71094,
+    "lng": -122.92533
+  },
+  {
+    "id": "extreme-escape-redding",
+    "kinds": [
+      "game-cafe"
+    ],
+    "name": "Extreme Escape",
+    "city": "Redding",
+    "address": "1512 Market St.",
+    "geocodeQuery": "1512 Market Street, Redding, California",
+    "costForTwo": [
+      75,
+      90
+    ],
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "adventurous"
+    ],
+    "minutes": 75,
+    "bestTime": "night",
+    "noFixedHours": true,
+    "bookingNeeded": true,
+    "tips": "Its smallest room is meant for date-night couples; book ahead, $75 minimum Monday to Thursday.",
+    "url": "http://www.extremeescaperedding.com/faq-s.html",
+    "sourceUrl": "https://visitredding.com/indoor-activities-redding-ca/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 40.58414,
+    "lng": -122.39088
+  }
+]

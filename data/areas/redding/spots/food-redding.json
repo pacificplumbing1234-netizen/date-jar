@@ -297,36 +297,6 @@
   {
     "lastVerified": "2026-12-13",
     "status": "active",
-    "id": "devine-redding",
-    "kinds": [
-      "dinner-out"
-    ],
-    "name": "DeVINE",
-    "city": "Redding",
-    "address": "202 Hemsted Drive",
-    "geocodeQuery": "202 Hemsted Drive, Redding, California",
-    "cuisine": "Elevated cooking inspired by Italy's finest regions",
-    "cuisineFamily": "pizza-italian",
-    "costForTwo": [
-      48,
-      90
-    ],
-    "setting": "inside",
-    "vibes": [
-      "romantic"
-    ],
-    "minutes": 105,
-    "bestTime": "sunset",
-    "bookingNeeded": false,
-    "tips": "The dining room looks over the Sacramento River toward Mt. Shasta.",
-    "url": "https://devineredding.com/",
-    "sourceUrl": "https://visitredding.com/eat-drink/local-eats/",
-    "lat": 40.5732,
-    "lng": -122.36882
-  },
-  {
-    "lastVerified": "2026-12-13",
-    "status": "active",
     "id": "vintage-public-house-redding",
     "kinds": [
       "dinner-out"
@@ -684,13 +654,13 @@
         [
           [
             "11:00",
-            "22:00"
+            "23:00"
           ]
         ],
         [
           [
             "11:00",
-            "22:00"
+            "23:00"
           ]
         ]
       ],
@@ -840,79 +810,6 @@
     },
     "lat": 40.57333,
     "lng": -122.41569
-  },
-  {
-    "lastVerified": "2026-12-13",
-    "status": "active",
-    "id": "taqueria-los-gordos-downtown-redding",
-    "kinds": [
-      "cheap-eats-crawl"
-    ],
-    "name": "Taqueria Los Gordos",
-    "city": "Redding",
-    "neighborhood": "Downtown",
-    "address": "1400 Pine St",
-    "geocodeQuery": "1400 Pine Street, Redding, California",
-    "cuisine": "Mexican: tacos, burritos, breakfast plates and seafood",
-    "costForTwo": null,
-    "setting": "inside",
-    "vibes": [
-      "chill"
-    ],
-    "minutes": 45,
-    "bookingNeeded": false,
-    "tips": null,
-    "url": "https://losgordosdowntown.com/",
-    "sourceUrl": "https://visitredding.com/things-to-do-in-redding-ca/downtown/",
-    "hours": {
-      "week": [
-        [
-          [
-            "09:00",
-            "20:00"
-          ]
-        ],
-        [
-          [
-            "09:00",
-            "21:00"
-          ]
-        ],
-        [
-          [
-            "09:00",
-            "21:00"
-          ]
-        ],
-        [
-          [
-            "09:00",
-            "21:00"
-          ]
-        ],
-        [
-          [
-            "09:00",
-            "21:00"
-          ]
-        ],
-        [
-          [
-            "09:00",
-            "21:00"
-          ]
-        ],
-        [
-          [
-            "09:00",
-            "21:00"
-          ]
-        ]
-      ]
-    },
-    "lat": 40.58547,
-    "lng": -122.3901,
-    "cuisineFamily": "mexican-latin"
   },
   {
     "lastVerified": "2026-12-13",

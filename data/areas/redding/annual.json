@@ -1,51 +1,5 @@
 [
   {
-    "id": "schreder-planetarium-holiday-shows",
-    "kind": "stargazing",
-    "name": "Schreder Planetarium Holiday Shows (A Christmas Star, Oasis in Space)",
-    "venue": "Schreder Planetarium",
-    "address": "1644 Magnolia Ave",
-    "city": "Redding",
-    "neighborhood": null,
-    "geocodeQuery": "1644 Magnolia Avenue, Redding, California",
-    "lat": 40.58032,
-    "lng": -122.40124,
-    "cost": {
-      "free": false,
-      "minPerPerson": 12,
-      "maxPerPerson": 12,
-      "note": "$12 a person, tickets online only"
-    },
-    "rsvpRequired": true,
-    "setting": "inside",
-    "vibes": [
-      "cozy",
-      "romantic"
-    ],
-    "minutes": 75,
-    "exceptions": [],
-    "lastConfirmed": "2026-12-13",
-    "confirmPattern": "schreder planetarium",
-    "summary": "Friday evening holiday shows under the dome at Redding's Schreder Planetarium: A Christmas Star and Oasis in Space.",
-    "note": "Programs start at 7pm and the door is locked once the show begins; tickets are sold online only and often sell out. Bring photo ID.",
-    "url": "https://www.shastacoe.org/programs-services/planetarium/public-evening-programs",
-    "sourceUrl": "https://visitredding.com/events-in-redding-ca/schreder-planetarium-public-evening-program/",
-    "status": "active",
-    "usualMonths": [
-      12
-    ],
-    "usualTiming": "Fridays in December",
-    "nextDates": {
-      "start": "2026-12-04",
-      "end": "2026-12-18"
-    },
-    "dailyStart": "19:00",
-    "dailyEnd": null,
-    "daysOfWeek": [
-      5
-    ]
-  },
-  {
     "id": "redding-garden-of-lights",
     "kind": "holiday-market-lights",
     "name": "Redding Garden of Lights (Turtle Bay)",
@@ -691,5 +645,341 @@
     "dailyStart": null,
     "dailyEnd": null,
     "daysOfWeek": null
+  },
+  {
+    "id": "red-bluff-round-up",
+    "kind": "festival",
+    "name": "Red Bluff Round-Up",
+    "venue": "Frank Moore Arena, Tehama District Fairgrounds",
+    "address": "Antelope Blvd",
+    "city": "Red Bluff",
+    "neighborhood": null,
+    "geocodeQuery": "Tehama District Fairgrounds, Red Bluff, California",
+    "cost": {
+      "free": false,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Ticketed. The Saturday night concert is $45 general and $125 VIP; rodeo ticket prices were not shown"
+    },
+    "rsvpRequired": true,
+    "setting": "outside",
+    "vibes": [
+      "social",
+      "adventurous"
+    ],
+    "minutes": 180,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-14",
+    "confirmPattern": "red bluff round-up",
+    "summary": "Red Bluff's big April rodeo weekend: Xtreme Bulls, rodeo performances and a Saturday night concert.",
+    "note": "2027: Thursday Night Xtreme Bulls April 15 at 7pm, Friday Night Performance April 16 at 7pm, Saturday concert April 17 at 7pm in the Pauline Davis Pavilion (Dylan Marlowe, doors at 6), Sunday Afternoon Performance April 18 at 1:30pm. The fairgrounds are 2 miles east of I-5 on Antelope Blvd.",
+    "url": "https://www.redbluffroundup.com/events/2024/friday-night-performance",
+    "sourceUrl": "https://www.redbluffroundup.com/p/about/tickets",
+    "status": "active",
+    "usualMonths": [
+      4
+    ],
+    "usualTiming": "Thursday to Sunday in mid April",
+    "nextDates": {
+      "start": "2027-04-15",
+      "end": "2027-04-18"
+    },
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 40.18225,
+    "lng": -122.22159
+  },
+  {
+    "id": "dark-skies-at-lassen",
+    "kind": "stargazing",
+    "name": "Dark Skies at Lassen (Lassen Volcanic National Park)",
+    "venue": "Kohm Yah-mah-nee Visitor Center back patio",
+    "address": null,
+    "city": "Mineral",
+    "neighborhood": null,
+    "geocodeQuery": "Kohm Yah-mah-nee Visitor Center",
+    "cost": {
+      "free": false,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "No ticket or reservation; a park entrance pass is required"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "romantic",
+      "adventurous"
+    ],
+    "minutes": 180,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-14",
+    "confirmPattern": "dark skies",
+    "summary": "Two summer nights of telescope viewing, constellation tours and astronomy talks with park rangers at Lassen.",
+    "note": "The 2026 edition was Friday, August 7 (7:30 to 11pm) and Saturday, August 8 (6 to 11pm). Bring warm layers, blankets, red lights and binoculars. Waiting for the 2027 dates.",
+    "url": "https://www.nps.gov/lavo/planyourvisit/special-events.htm",
+    "sourceUrl": "https://www.nps.gov/lavo/planyourvisit/calendar.htm",
+    "status": "active",
+    "usualMonths": [
+      8
+    ],
+    "usualTiming": "A Friday and Saturday night in early August",
+    "nextDates": null,
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 40.43778,
+    "lng": -121.53383
+  },
+  {
+    "id": "burnsini-barrel-tasting-cottonwood",
+    "kind": "festival",
+    "name": "February Barrel Tasting (Burnsini Vineyards)",
+    "venue": "Burnsini Vineyards",
+    "address": "19535 Hammers Ln",
+    "city": "Cottonwood",
+    "neighborhood": null,
+    "geocodeQuery": "19535 Hammers Lane, Shasta County, California",
+    "cost": {
+      "free": false,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Ticketed; the price is not posted"
+    },
+    "rsvpRequired": true,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "romantic"
+    ],
+    "minutes": 90,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-14",
+    "confirmPattern": "barrel tasting",
+    "summary": "Taste unreleased wines straight from the barrel in the winery's barrel room, with small bites and the winemaker.",
+    "note": "A ticketed February event; the 2027 date is not posted yet.",
+    "url": "https://burnsini.com/events/",
+    "sourceUrl": "https://burnsini.com/",
+    "status": "active",
+    "usualMonths": [
+      2
+    ],
+    "usualTiming": "February",
+    "nextDates": null,
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 40.35401,
+    "lng": -122.31189
+  },
+  {
+    "id": "lake-shasta-dinner-cruises-lakehead",
+    "kind": "seasonal",
+    "name": "Lake Shasta Dinner Cruises",
+    "venue": "The Cavern Queen (check in at the Lake Shasta Caverns gift store)",
+    "address": "20359 Shasta Caverns Road",
+    "city": "Lakehead",
+    "neighborhood": null,
+    "geocodeQuery": "20359 Shasta Caverns Road, Lakehead, California",
+    "cost": {
+      "free": false,
+      "minPerPerson": 104.95,
+      "maxPerPerson": 104.95,
+      "note": "$104.95 an adult plus tax; themed cruises vary; gratuity not included"
+    },
+    "rsvpRequired": true,
+    "setting": "outside",
+    "vibes": [
+      "romantic",
+      "chill"
+    ],
+    "minutes": 150,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-14",
+    "confirmPattern": "dinner cruise",
+    "summary": "A two-hour buffet dinner cruise on Shasta Lake, Friday and Saturday evenings from May through September.",
+    "note": "Reserve at least 24 hours ahead, by phone Sunday to Thursday; seats are limited. Bring your own wine (no corkage). The site shows two schedules: its FAQ says 6 to 8pm, its hours say 5 to 7pm in May and September and 6 to 8pm from Memorial Day to Labor Day weekend. No 2027 dates are posted.",
+    "url": "https://www.lakeshastadinnercruises.com/frequently-asked-questions",
+    "sourceUrl": "https://www.lakeshastadinnercruises.com/",
+    "status": "active",
+    "usualMonths": [
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "usualTiming": "Friday and Saturday evenings, May through September",
+    "nextDates": null,
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": [
+      5,
+      6
+    ],
+    "lat": 40.80232,
+    "lng": -122.3152
+  },
+  {
+    "id": "weaverville-joss-house-lunar-new-year",
+    "kind": "festival",
+    "name": "Lunar New Year at the Weaverville Joss House",
+    "venue": "Weaverville Joss House State Historic Park",
+    "address": "630 Main St.",
+    "city": "Weaverville",
+    "neighborhood": null,
+    "geocodeQuery": "630 Main Street, Weaverville, California",
+    "cost": {
+      "free": true,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Free"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "social",
+      "adventurous"
+    ],
+    "minutes": 120,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-14",
+    "confirmPattern": "lunar new year",
+    "summary": "A free annual celebration at California's oldest Chinese temple still in use: lion dance, firecrackers and a dragon dance.",
+    "note": "The 2026 celebration was Saturday, February 21, 10am to 2pm, with temple tours, green tea ice cream, hot tea and fortune cookies. Waiting for the 2027 date.",
+    "url": "https://www.parks.ca.gov/NewsRelease/1477",
+    "sourceUrl": "https://www.parks.ca.gov/?page_id=457",
+    "status": "active",
+    "usualMonths": [
+      2
+    ],
+    "usualTiming": "A Saturday in February, near Lunar New Year",
+    "nextDates": null,
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 40.73064,
+    "lng": -122.93984
+  },
+  {
+    "id": "viva-downtown-santa-pub-crawl-redding",
+    "kind": "seasonal",
+    "name": "Santa Pub Crawl (Viva Downtown Redding)",
+    "venue": "Bars around Downtown Redding (map pickup at The Art Hunger, IOOF Hall)",
+    "address": "1504 Market Street",
+    "city": "Redding",
+    "neighborhood": "Downtown",
+    "geocodeQuery": "1504 Market Street, Redding, California",
+    "cost": {
+      "free": true,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Free; wear a Santa hat for drink specials at participating bars"
+    },
+    "rsvpRequired": false,
+    "setting": "inside",
+    "vibes": [
+      "social"
+    ],
+    "minutes": 180,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-14",
+    "confirmPattern": "santa pub crawl",
+    "summary": "Downtown Redding's free December pub crawl: wear a Santa hat for drink specials at participating bars.",
+    "note": "The 9th crawl was Saturday, December 12, 2026, 7pm to bar close, with maps handed out 7 to 9pm at 1504 Market Street. Waiting for the 2027 date.",
+    "url": "https://www.vivadowntownredding.org/santapubcrawl",
+    "sourceUrl": "https://www.vivadowntownredding.org/",
+    "status": "active",
+    "usualMonths": [
+      12
+    ],
+    "usualTiming": "A Saturday night in mid December",
+    "nextDates": null,
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 40.58413,
+    "lng": -122.39108
+  },
+  {
+    "id": "jack-o-lanterns-downtown-redding",
+    "kind": "seasonal",
+    "name": "Jack O' Lanterns Downtown (Viva Downtown Redding)",
+    "venue": "1500 block of Market Street",
+    "address": null,
+    "city": "Redding",
+    "neighborhood": "Downtown",
+    "geocodeQuery": "1500 Market Street, Redding, California",
+    "cost": {
+      "free": null,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "No price is posted for viewing; entering the contest needs registration"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "chill",
+      "romantic"
+    ],
+    "minutes": 60,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-14",
+    "confirmPattern": "jack o lanterns downtown",
+    "summary": "An October evening when carved pumpkins from a community contest light up a block of Market Street.",
+    "note": "The 2026 edition was Saturday, October 24, 6 to 9pm, with over $1,000 in carving prizes. Waiting for the 2027 date.",
+    "url": "https://www.vivadowntownredding.org/jackolantern",
+    "sourceUrl": "https://www.vivadowntownredding.org/",
+    "status": "active",
+    "usualMonths": [
+      10
+    ],
+    "usualTiming": "A Saturday evening in late October",
+    "nextDates": null,
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 40.58425,
+    "lng": -122.39093
+  },
+  {
+    "id": "redding-rodeo-parade",
+    "kind": "festival",
+    "name": "Redding Rodeo Parade (Asphalt Cowboys)",
+    "venue": "Downtown Redding",
+    "address": null,
+    "city": "Redding",
+    "neighborhood": "Downtown",
+    "geocodeQuery": "Market Street & Placer Street, Redding, California",
+    "cost": {
+      "free": true,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Free to watch from the street"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "social"
+    ],
+    "minutes": 90,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-14",
+    "confirmPattern": "rodeo parade",
+    "summary": "Rodeo week's downtown parade since 1949: floats, bands, mounted riders and up to 250 entries.",
+    "note": "The 2026 parade was Saturday, May 16 at 10am. Waiting for the 2027 date on the Asphalt Cowboys' page.",
+    "url": "https://asphaltcowboys.org/event/rodeo-week-redding-rodeo-parade/",
+    "sourceUrl": "https://visitredding.com/events-in-redding-ca/redding-rodeo-parade/",
+    "status": "active",
+    "usualMonths": [
+      5
+    ],
+    "usualTiming": "The Saturday morning of Redding Rodeo week, in May",
+    "nextDates": null,
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 40.57466,
+    "lng": -122.41522
   }
 ]

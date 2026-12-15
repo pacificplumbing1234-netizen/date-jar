@@ -128,51 +128,6 @@
     "seasonEnd": "09-19"
   },
   {
-    "id": "fall-river-brewing-line-dancing-redding",
-    "kind": "dance",
-    "name": "Line and Swing Dancing at Fall River Brewing",
-    "venue": "Fall River Brewing Co. Brewery",
-    "address": "4001 Eastside Road",
-    "city": "Redding",
-    "neighborhood": null,
-    "geocodeQuery": "4001 Eastside Road, Redding, California",
-    "lat": 40.55836,
-    "lng": -122.38666,
-    "cost": {
-      "free": null,
-      "minPerPerson": null,
-      "maxPerPerson": null,
-      "note": "The brewery's page gives no price for the lessons"
-    },
-    "rsvpRequired": false,
-    "setting": "inside",
-    "vibes": [
-      "active",
-      "social"
-    ],
-    "minutes": 120,
-    "exceptions": [
-      "2026-12-24",
-      "2026-12-31"
-    ],
-    "lastConfirmed": "2026-12-13",
-    "confirmPattern": "line dancing",
-    "summary": "Thursday line dancing at the brewery: a lesson at 6, then open swing, two-step and line dancing at 7.",
-    "note": "Led by Freedom Swing; no partner or experience needed. Kids' lessons start at 5:30. The brewery is open 12 to 4 on Christmas Eve, and its calendar shows no line dancing on New Year's Eve. A food truck serves 4 to 8pm.",
-    "url": "https://www.fallriverbrewing.com/events",
-    "sourceUrl": "https://visitredding.com/events-in-redding-ca/thirsty-thursday-country-line-dancing/",
-    "status": "active",
-    "pattern": {
-      "type": "weekly",
-      "weekday": 4
-    },
-    "startTime": "18:00",
-    "endTime": "20:00",
-    "monthsOff": [],
-    "seasonStart": null,
-    "seasonEnd": null
-  },
-  {
     "id": "turtle-bay-discount-day",
     "kind": "free-museum-day",
     "name": "Turtle Bay Discount Day",
@@ -209,7 +164,7 @@
       "weekday": 4
     },
     "startTime": "09:00",
-    "endTime": "17:00",
+    "endTime": "16:00",
     "monthsOff": [],
     "seasonStart": null,
     "seasonEnd": null
@@ -284,10 +239,10 @@
     "exceptions": [
       "2026-12-24"
     ],
-    "lastConfirmed": "2026-12-13",
+    "lastConfirmed": "2026-12-14",
     "confirmPattern": "shasta unplugged",
     "summary": "A local acoustic act every Thursday evening in Fall River's Shasta Lake taproom.",
-    "note": "Every Thursday 6 to 8pm; the taphouse is open 3:30 to 8. Fall River's locations are open only 12 to 4 on Christmas Eve.",
+    "note": "Every Thursday 6 to 8pm; the taphouse is open 3:30 to 8. Fall River's locations are open only 12 to 4 on Christmas Eve. On New Year's Eve the set starts at 5pm and the taphouse closes at 7.",
     "url": "https://www.fallriverbrewing.com/event/shasta-unplugged-12-17-2026",
     "sourceUrl": "https://www.fallriverbrewing.com/events",
     "status": "active",
@@ -720,5 +675,177 @@
     "confirmedDates": [
       "2026-12-16"
     ]
+  },
+  {
+    "id": "pourboys-tapyard-trivia-redding",
+    "kind": "game-cafe",
+    "name": "Monday Trivia Night (Pourboys Tapyard)",
+    "venue": "Pourboys Tapyard",
+    "address": "2040 Waldon St",
+    "city": "Redding",
+    "neighborhood": null,
+    "geocodeQuery": "2040 Waldon Street, Redding, California",
+    "cost": {
+      "free": null,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "No price is posted for trivia"
+    },
+    "rsvpRequired": false,
+    "setting": "either",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 120,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-14",
+    "confirmPattern": "trivia pourboys",
+    "summary": "Team trivia every Monday evening at a family-run craft beer tap yard with a food truck in the yard.",
+    "note": "Every Monday 6 to 8pm, hosted by Brain Battle Trivia. Kids and well-behaved dogs are welcome; bring food or see which food truck is in the yard.",
+    "url": "https://pourboystapyard.com/events-food/",
+    "sourceUrl": "https://visitredding.com/events-in-redding-ca/monday-trivia-night-at-pourboys-tapyard/",
+    "status": "active",
+    "pattern": {
+      "type": "weekly",
+      "weekday": 1
+    },
+    "startTime": "18:00",
+    "endTime": "20:00",
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null,
+    "lat": 40.57955,
+    "lng": -122.39174
+  },
+  {
+    "id": "post-office-saloon-trivia-redding",
+    "kind": "game-cafe",
+    "name": "Tuesday Trivia at the Post Office Saloon (Brain Battle Trivia)",
+    "venue": "The Post Office Saloon",
+    "address": "1636 Market St",
+    "city": "Redding",
+    "neighborhood": "Downtown",
+    "geocodeQuery": "1636 Market Street, Redding, California",
+    "cost": {
+      "free": true,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Free to play; prizes for the top teams"
+    },
+    "rsvpRequired": false,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "cozy"
+    ],
+    "minutes": 120,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-14",
+    "confirmPattern": "trivia post office",
+    "summary": "Free live team trivia downtown every Tuesday night, with food and a full bar.",
+    "note": "Tuesdays 6 to 8pm. The host lists December 22 and 29 among its next dates.",
+    "url": "https://www.brainbattletrivia.com/event-details-registration/trivia-the-post-office-saloon-2026-12-15-18-00",
+    "sourceUrl": "https://visitredding.com/events-in-redding-ca/trivia-the-post-office-saloon/",
+    "status": "active",
+    "pattern": {
+      "type": "weekly",
+      "weekday": 2
+    },
+    "startTime": "18:00",
+    "endTime": "20:00",
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null,
+    "lat": 40.58282,
+    "lng": -122.39081
+  },
+  {
+    "id": "woodys-brewing-trivia-redding",
+    "kind": "game-cafe",
+    "name": "Wednesday Trivia at Woody's Brewing (Brain Battle Trivia)",
+    "venue": "Woody's Brewing Co.",
+    "address": "1257 Oregon St",
+    "city": "Redding",
+    "neighborhood": "Downtown",
+    "geocodeQuery": "1257 Oregon Street, Redding, California",
+    "cost": {
+      "free": true,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Free to play; prizes for the top teams"
+    },
+    "rsvpRequired": false,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 120,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-14",
+    "confirmPattern": "trivia woody",
+    "summary": "Free live team trivia every Wednesday at 6 at Woody's downtown brewery and kitchen.",
+    "note": "Wednesdays 6 to 8pm. The host lists December 23 and 30 among its next dates. Woody's own site does not list trivia; the host notes free parking.",
+    "url": "https://www.brainbattletrivia.com/event-details-registration/trivia-woodys-brewing-co-2026-12-16-18-00",
+    "sourceUrl": "https://visitredding.com/events-in-redding-ca/trivia-woodys-brewing-co/",
+    "status": "active",
+    "pattern": {
+      "type": "weekly",
+      "weekday": 3
+    },
+    "startTime": "18:00",
+    "endTime": "20:00",
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null,
+    "lat": 40.58601,
+    "lng": -122.39509
+  },
+  {
+    "id": "step-by-step-ballroom-tuesdays-redding",
+    "kind": "dance",
+    "name": "Beginning Ballroom Classes (Step by Step School of Ballroom Dance)",
+    "venue": "Old City Hall",
+    "address": "1313 Market St.",
+    "city": "Redding",
+    "neighborhood": "Downtown",
+    "geocodeQuery": "1313 Market Street, Redding, California",
+    "cost": {
+      "free": false,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "$15 a single class, or $40 a person for the month's four lessons; cash or check only"
+    },
+    "rsvpRequired": false,
+    "setting": "inside",
+    "vibes": [
+      "romantic",
+      "active"
+    ],
+    "minutes": 60,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-14",
+    "confirmPattern": "ballroom",
+    "summary": "Beginner partner dance classes on Tuesday evenings at Old City Hall, a new dance style each month.",
+    "note": "Two beginning classes each Tuesday, 5:30 to 6:30 and 6:30 to 7:30pm; December is Nightclub Two-Step and Cha Cha, January East Coast Swing and Foxtrot. The posted schedule runs September 2026 to May 2027, and the page does not say whether class meets on December 22 and 29.",
+    "url": "https://stepbystepballroomdance.com/scheduling-pricing/",
+    "sourceUrl": "https://www.shastaartscouncil.org/calendar-classes",
+    "status": "active",
+    "pattern": {
+      "type": "weekly",
+      "weekday": 2
+    },
+    "startTime": "17:30",
+    "endTime": "19:30",
+    "monthsOff": [
+      6,
+      7,
+      8
+    ],
+    "seasonStart": null,
+    "seasonEnd": null,
+    "lat": 40.58621,
+    "lng": -122.3913
   }
 ]

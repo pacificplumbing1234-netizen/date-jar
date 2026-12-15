@@ -168,13 +168,6 @@
     "checked": "2026-12-13"
   },
   {
-    "name": "Extreme Escape",
-    "city": "Redding",
-    "reason": "no-official-site",
-    "note": "Escape rooms on Butte Street; the only site found is a parked domain, so no hours, prices or rooms could be read.",
-    "checked": "2026-12-13"
-  },
-  {
     "name": "Gold Mine Arcade",
     "city": "Redding",
     "reason": "not-for-a-date",
@@ -981,13 +974,6 @@
     "checked": "2026-12-13"
   },
   {
-    "name": "When Pie Meets Bread",
-    "city": "Redding",
-    "reason": "no-official-site",
-    "note": "No site of its own found.",
-    "checked": "2026-12-13"
-  },
-  {
     "name": "Wilda's Grill",
     "city": "Redding",
     "reason": "not-for-a-date",
@@ -1062,20 +1048,6 @@
     "city": "Whiskeytown",
     "reason": "unverifiable",
     "note": "The park's hiking page gives two different starting points for it.",
-    "checked": "2026-12-13"
-  },
-  {
-    "name": "Brandy Creek Falls Trail",
-    "city": "Whiskeytown",
-    "reason": "closed",
-    "note": "The park's hiking page says the Brandy Creek Falls Trail is closed; only the lower section is open.",
-    "checked": "2026-12-13"
-  },
-  {
-    "name": "Guardian Rock Vista and Guardian Rock Trail",
-    "city": "Whiskeytown",
-    "reason": "closed",
-    "note": "Both start at Horse Camp, which the park lists as closed.",
     "checked": "2026-12-13"
   },
   {
@@ -1406,5 +1378,1052 @@
     "reason": "refused",
     "note": "The city's robots.txt allows only named search engines. Worth a person adding by hand.",
     "checked": "2026-12-13"
+  },
+  {
+    "name": "Brain Battle Trivia at Redding Public Market (Mondays)",
+    "city": "Redding",
+    "reason": "unverifiable",
+    "note": "The market's own events page lists nothing; the host's page shows only a dated listing without a stated weekly pattern.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Trivia at The Tropics (Thursdays)",
+    "city": "Redding",
+    "reason": "not-for-a-date",
+    "note": "A 21 and over bar with no food; the host's other weekly games are at better rooms.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Trivia at Firehouse Lounge (Anderson)",
+    "city": "Anderson",
+    "reason": "unverifiable",
+    "note": "The host's page says Wednesdays at 7 but lists Thursdays at 6:30.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Trivia at Hops & Vines (Cottonwood)",
+    "city": "Cottonwood",
+    "reason": "unverifiable",
+    "note": "Only the trivia host's page; no official site found for the venue.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Xtreme Music Bingo and Brain Battle Trivia at Fall River Brewing",
+    "city": "Redding",
+    "reason": "unverifiable",
+    "note": "Dated listings on the brewery's events page with no stated weekly or monthly pattern.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Live music Saturdays at Fall River Brewing (Eastside Rd)",
+    "city": "Redding",
+    "reason": "unverifiable",
+    "note": "Individual dated shows only; no stated pattern.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Lassen ranger snowshoe walks",
+    "city": "Mineral",
+    "reason": "unverifiable",
+    "note": "The park's winter and ranger-program pages offer no winter walks this season; summer programs are posted weekly at the visitor centers only.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Whiskeytown Star Party (Brandy Creek Beach)",
+    "city": "Whiskeytown",
+    "reason": "unverifiable",
+    "note": "Listed by the visitor bureau for August 2026; the park's own calendar was last updated in 2022.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Burnsini Mother's Day Brunch",
+    "city": "Cottonwood",
+    "reason": "not-for-a-date",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Mid-Autumn Moon Festival (Weaverville Joss House)",
+    "city": "Weaverville",
+    "reason": "unverifiable",
+    "note": "A daytime event in September 2026; the park's release does not call it annual and no 2027 date is posted.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Redding Christmas Tree Lighting",
+    "city": "Redding",
+    "reason": "unverifiable",
+    "note": "The visitor bureau credits Viva Downtown, whose own site has no page or date for it.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Moonlight Madness (Shasta Dam)",
+    "city": "Shasta Lake",
+    "reason": "not-for-a-date",
+    "note": "A night running race, not an outing for two.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Cottonwood Creek Certified Farmers Market and Artisan Fair (Fridays)",
+    "city": "Cottonwood",
+    "reason": "no-official-site",
+    "note": "Seen only on old third-party listings that disagree on place and hours.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Music Trivia at Anthony's Mediterranean Bar & Grill (Thursdays)",
+    "city": "Redding",
+    "reason": "unverifiable",
+    "note": "The trivia host marks December 17 as the last date.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Shasta Birding Society bird walks",
+    "city": "Redding",
+    "reason": "refused",
+    "note": "Its walks are posted only in an embedded Google Calendar, whose robots.txt bars all reading.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Matson Vineyards events",
+    "city": "Redding",
+    "reason": "unverifiable",
+    "note": "Read in a browser: the site shows tasting-room hours and a newsletter sign-up but no events.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Trinity County Brewing live music",
+    "city": "Weaverville",
+    "reason": "unverifiable",
+    "note": "Its events page is drawn by scripts and shows no text to a plain fetch.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Hordes & Boards",
+    "city": "Redding",
+    "reason": "no-address",
+    "note": "A tabletop, card and video game lounge on Hartnell Avenue (free tabletop room, $15 day pass for consoles and VR); its site gives no street number and no hours.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Kelly-Griggs House Museum",
+    "city": "Red Bluff",
+    "reason": "no-official-site",
+    "note": "The museum's domain shows a Wix 'connect your domain' error page.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Trinity River Hatchery",
+    "city": "Lewiston",
+    "reason": "not-for-a-date",
+    "note": "An underwater window onto migrating fish, open 8 to 3 daily; close to Coleman's offer but nearly an hour away.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Kohm Yah-mah-nee Visitor Center (Lassen Volcanic National Park)",
+    "city": "Mineral",
+    "reason": "not-for-a-date",
+    "note": "Now open Friday to Sunday and holidays, 9:30 to 4:30 (closed Christmas Day); a stop on a Lassen day, not a date in itself.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "California Theatre",
+    "city": "Dunsmuir",
+    "reason": "no-official-site",
+    "note": "The 1926 movie house has no site of its own; only fan and directory pages.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "POPS Performing Arts and Cultural Center",
+    "city": "Dunsmuir",
+    "reason": "no-official-site",
+    "note": "Its domain now serves an unrelated gambling page.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Nano VR Escape",
+    "city": "Redding",
+    "reason": "no-official-site",
+    "note": "A VR lounge downtown reported by the Record Searchlight; no site of its own could be found.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Karma's House of Spirits",
+    "city": "Redding",
+    "reason": "not-for-a-date",
+    "note": "A sports bar with pool tables and karaoke on Lake Blvd, not a music room.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "The Art Hunger Gallery",
+    "city": "Redding",
+    "reason": "not-for-a-date",
+    "note": "A small community gallery in the IOOF Hall downtown; an add-on, not a date.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Trinity Theatre",
+    "city": "Weaverville",
+    "reason": "no-official-site",
+    "note": "Weaverville's small movie house posts showtimes only on social media.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Black Diamond Lounge",
+    "city": "Redding",
+    "reason": "no-official-site",
+    "note": "A downtown bar listed as a music room by Live Music NorCal; only a social media page.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "The Rabbit Hole",
+    "city": "Redding",
+    "reason": "no-official-site",
+    "note": "A bar at 840 Butte Street listed as a music room; no site of its own found.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Cody's OK Corral",
+    "city": "Cottonwood",
+    "reason": "stale",
+    "note": "Its site is a bare splash page with nothing past it.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Highland Art Center",
+    "city": "Weaverville",
+    "reason": "not-for-a-date",
+    "note": "A community gallery in an 1893 house near the Joss House; an add-on to a Weaverville day.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Krystyna's Polish American Cuisine",
+    "city": "Red Bluff",
+    "reason": "no-official-site",
+    "note": "Enjoy Magazine (Oct 2026) profiled it at 620 Main St; it opened April 29, 2025, so it is not new. Facebook only, no site of its own found. The strongest Red Bluff pick; worth a person checking by hand.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Green Barn Whiskey Kitchen",
+    "city": "Red Bluff",
+    "reason": "no-official-site",
+    "note": "Its domain now redirects to an unrelated gambling site, and a travel blog marks the steakhouse closed.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Reiter's Bakery",
+    "city": "Red Bluff",
+    "reason": "refused",
+    "note": "Its Squarespace robots.txt disallows every user agent. Enjoy Magazine profiled it (830 Main St); worth a person checking by hand.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Izzy's Bagels",
+    "city": "Red Bluff",
+    "reason": "no-official-site",
+    "note": "The domain Enjoy Magazine gave (izzysbagels.com) does not resolve.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "La Corona Restaurant",
+    "city": "Red Bluff",
+    "reason": "no-official-site",
+    "note": "Family Mexican restaurant at 914 Walnut St named by Enjoy Magazine (2024); no site of its own found.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Luigi's Pizza and Pasta",
+    "city": "Red Bluff",
+    "reason": "not-for-a-date",
+    "note": "Its own site works (75 Belle Mill Rd, open every night, patio), but it is a family pizza parlor by the freeway with no editorial pick behind it.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Bartels (Red Bluff)",
+    "city": "Red Bluff",
+    "reason": "chain",
+    "note": "Part of Bartels Giant Burger, left out as a chain in Redding and Anderson too; only a Toast ordering page found.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Sugar Shack Cafe",
+    "city": "Red Bluff",
+    "reason": "no-official-site",
+    "note": "607 Main St; Facebook only.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Meme's on Main",
+    "city": "Red Bluff",
+    "reason": "no-official-site",
+    "note": "Ice cream at 643 Main St; no site found.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Kaloca's Mexican Grill",
+    "city": "Red Bluff",
+    "reason": "no-official-site",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Palomino Room",
+    "city": "Red Bluff",
+    "reason": "no-official-site",
+    "note": "Both likely domains are parked or for sale.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Babs Southern Bistro",
+    "city": "Red Bluff",
+    "reason": "no-official-site",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Santa Maria's Ramon's Grille",
+    "city": "Red Bluff",
+    "reason": "no-official-site",
+    "note": "158 Main St; directories mark it closed.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "2 Buds BBQ",
+    "city": "Red Bluff",
+    "reason": "no-official-site",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Prime Modern Steakhouse",
+    "city": "Red Bluff",
+    "reason": "closed",
+    "note": "Listed as permanently closed; no site of its own found.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Red Bluff-Tehama County Chamber of Commerce directory",
+    "city": "Red Bluff",
+    "reason": "refused",
+    "note": "Answered 403 over http and failed the TLS handshake over https, on both the main and the directory host.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Red Bluff Daily News",
+    "city": "Red Bluff",
+    "reason": "refused",
+    "note": "Its robots.txt refuses Claude-User; not used as a source.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Firehouse Pizza",
+    "city": "Red Bluff",
+    "reason": "no-official-site",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "La Grange Cafe",
+    "city": "Weaverville",
+    "reason": "no-official-site",
+    "note": "226 Main St, the town's best-known dinner house in older guides; no site of its own found, and the county visitor page no longer lists it.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Tangle Blue Saloon",
+    "city": "Weaverville",
+    "reason": "no-official-site",
+    "note": "tanglebluesaloon.com is a parked IONOS page.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Mamma Llama Eatery & Cafe",
+    "city": "Weaverville",
+    "reason": "no-official-site",
+    "note": "mammallama.com is an unrelated spam site; a coffeehouse in any case.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Asian Taste",
+    "city": "Weaverville",
+    "reason": "no-official-site",
+    "note": "Chinese and Thai across from the Joss House (625 Main St), named by Enjoy Magazine (Oct 2026); no site found.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Trinideli",
+    "city": "Weaverville",
+    "reason": "no-official-site",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Trinity Alps Golf Restaurant and Bar",
+    "city": "Weaverville",
+    "reason": "no-official-site",
+    "note": "The domain the visitor bureau links to does not resolve.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Stagecoach Pizzeria and Cafe",
+    "city": "Weaverville",
+    "reason": "no-official-site",
+    "note": "stagecoachpizzeria.com is a parked GoDaddy page.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Papa Dogs Taphouse & Deli",
+    "city": "Weaverville",
+    "reason": "no-official-site",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "La Casita",
+    "city": "Weaverville",
+    "reason": "no-official-site",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Garden Cafe",
+    "city": "Weaverville",
+    "reason": "no-official-site",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Victorian Restaurant",
+    "city": "Weaverville",
+    "reason": "no-official-site",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Red Dragon",
+    "city": "Weaverville",
+    "reason": "no-official-site",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "The Water Bar",
+    "city": "Weaverville",
+    "reason": "not-for-a-date",
+    "note": "An ionized-water refill shop with light food; its domain does not resolve.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Trinity Journal",
+    "city": "Weaverville",
+    "reason": "refused",
+    "note": "Its robots.txt allows Claude-User, but its search answered 429; not retried.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Johnson's Steakhouse",
+    "city": "Weaverville",
+    "reason": "no-official-site",
+    "note": "A News Cafe praised it in 2010; johnsonssteakhouse.com is now a parked page.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Dragon Palace",
+    "city": "Burney",
+    "reason": "not-for-a-date",
+    "note": "Its own site works (Cantonese, since 1996, menu with prices), but it is an ordinary small-town Chinese restaurant with no editorial pick behind it.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "River Rock Bar & Grill (Pit River Casino)",
+    "city": "Burney",
+    "reason": "not-for-a-date",
+    "note": "A casino grill.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Red Truck Pizza",
+    "city": "Burney",
+    "reason": "no-official-site",
+    "note": "Detroit-style pizza, Fridays and Saturdays only per the chamber; no site of its own found.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "The Rex Club",
+    "city": "Burney",
+    "reason": "no-official-site",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Gepetto's Pizza",
+    "city": "Burney",
+    "reason": "no-official-site",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "The Outpost Steakhouse",
+    "city": "Burney",
+    "reason": "no-official-site",
+    "note": "Directories disagree on whether it is open.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Burney Bowl",
+    "city": "Burney",
+    "reason": "no-official-site",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Julio's Grill",
+    "city": "Burney",
+    "reason": "no-official-site",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Cottonwood Eatery",
+    "city": "Cottonwood",
+    "reason": "no-official-site",
+    "note": "20828 Front St; A News Cafe called it worth the drive (2013). No site of its own found.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "La Casa Cuevas",
+    "city": "Anderson",
+    "reason": "no-official-site",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Oriental Express",
+    "city": "Shasta Lake",
+    "reason": "not-for-a-date",
+    "note": "Chinese and Japanese takeout with a working site.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Latino's Mexican Food",
+    "city": "Shasta Lake",
+    "reason": "no-official-site",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Maxwell's Eatery",
+    "city": "Redding",
+    "reason": "no-official-site",
+    "note": "Its domain shows a Wix 'not connected' error page.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Corbett's",
+    "city": "Redding",
+    "reason": "refused",
+    "note": "Its robots.txt answered 403 (treated as a refusal).",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Golden Star",
+    "city": "Redding",
+    "reason": "refused",
+    "note": "Its site answered 429 behind a security checkpoint.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "La Cocina De Chuy",
+    "city": "Redding",
+    "reason": "no-official-site",
+    "note": "Its old domain now belongs to an unrelated restaurant in Tampico, Mexico.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Lunas Fusion",
+    "city": "Redding",
+    "reason": "no-official-site",
+    "note": "Its domain no longer resolves.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "The F.A.R.M. (Yuba Street)",
+    "city": "Redding",
+    "reason": "no-official-site",
+    "note": "Its domain no longer resolves.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Vallarta Taqueria",
+    "city": "Redding",
+    "reason": "no-official-site",
+    "note": "Its ordering domain no longer resolves.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "View 202",
+    "city": "Redding",
+    "reason": "no-official-site",
+    "note": "Its domain no longer serves a site (certificate for an unclaimed Squarespace page).",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Kahuna's Mongolian BBQ",
+    "city": "Redding",
+    "reason": "no-official-site",
+    "note": "Its domain now redirects to an unrelated gambling site.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Smokin' Joe's BBQ",
+    "city": "Redding",
+    "reason": "no-official-site",
+    "note": "Its domain now redirects to an unrelated gambling site.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Lucky Millers Deli & Market",
+    "city": "Redding",
+    "reason": "unverifiable",
+    "note": "Its site answered with a server error (526).",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Casa Ramos",
+    "city": "Redding",
+    "reason": "chain",
+    "note": "Its own site lists six or more locations, from Redding to Rancho Cordova.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Osaka Sushi",
+    "city": "Redding",
+    "reason": "not-for-a-date",
+    "note": "A strip-mall sushi and boba counter on a template ordering site; found in no editorial source.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Coco Mongolian Grill & Sushi",
+    "city": "Redding",
+    "reason": "not-for-a-date",
+    "note": "An all-you-can-eat Mongolian grill.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "New China Two",
+    "city": "Redding",
+    "reason": "not-for-a-date",
+    "note": "A takeout-style Chinese restaurant on a template ordering site; no editorial pick.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "La Taqueria Mexican",
+    "city": "Redding",
+    "reason": "not-for-a-date",
+    "note": "A counter taqueria on a template ordering site; no editorial pick.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Jeff's California Cattle Co.",
+    "city": "Redding",
+    "reason": "not-for-a-date",
+    "note": "A traditional diner; its site gives no opening hours.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "The Brunch House",
+    "city": "Redding",
+    "reason": "unverifiable",
+    "note": "Its site gives an address but no hours and no readable menu; found only in an OpenStreetMap listing.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Racha Noodle",
+    "city": "Redding",
+    "reason": "no-official-site",
+    "note": "Only delivery and directory listings; no site of its own found.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Don's Sandwich Shop",
+    "city": "Redding",
+    "reason": "no-official-site",
+    "note": "Enjoy Magazine profiled it in 2026, but no site of its own was found.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Tantardini's European Bakery & Deli",
+    "city": "Redding",
+    "reason": "refused",
+    "note": "Its robots.txt disallows all paths.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Hilltop Diner",
+    "city": "Redding",
+    "reason": "no-official-site",
+    "note": "Its domain is parked.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Squire Room",
+    "city": "Redding",
+    "reason": "no-official-site",
+    "note": "No site of its own found (the likely domain is parked).",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "The CookHouse at Bridge Bay",
+    "city": "Redding",
+    "reason": "no-official-site",
+    "note": "No site of its own found for the Shasta Lake resort restaurant.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "The Rawsome Kitchen (Country Organics)",
+    "city": "Redding",
+    "reason": "not-for-a-date",
+    "note": "A wrap and salad counter inside a grocery store; its page gives no hours.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Lotus Thai",
+    "city": "Redding",
+    "reason": "no-official-site",
+    "note": "The lotusthaica.com domain belongs to a restaurant in Danville; no Redding site found.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Sourdough Bread Company",
+    "city": "Redding",
+    "reason": "chain",
+    "note": "Its own site lists several locations, with Redding ones still to come.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Grilla Bites",
+    "city": "Redding",
+    "reason": "no-official-site",
+    "note": "Its domain now belongs to a cafe in Snohomish, Washington.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Donut House",
+    "city": "Redding",
+    "reason": "not-for-a-date",
+    "note": "A donut counter.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Maro Noodle House",
+    "city": "Redding",
+    "reason": "duplicate",
+    "note": "A stall inside the Redding Public Market (listed).",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Noni's Pizza",
+    "city": "Redding",
+    "reason": "duplicate",
+    "note": "A stall inside the Redding Public Market (listed).",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "DJ Smash",
+    "city": "Redding",
+    "reason": "duplicate",
+    "note": "A stall inside the Redding Public Market (listed).",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Heads or Tails",
+    "city": "Redding",
+    "reason": "duplicate",
+    "note": "A cocktail bar inside the Redding Public Market (listed).",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Little by Little Wine Bar",
+    "city": "Redding",
+    "reason": "duplicate",
+    "note": "A wine bar inside the Redding Public Market (listed).",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Bread Butchers & Cold Brewers",
+    "city": "Redding",
+    "reason": "duplicate",
+    "note": "A stall inside the Redding Public Market (listed).",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Mary's Pizza Shack",
+    "city": "Redding",
+    "reason": "chain",
+    "note": "A Sonoma-based chain with many locations.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Pete's Restaurant & Brewhouse",
+    "city": "Redding",
+    "reason": "chain",
+    "note": "A Northern California chain with many locations.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Taj Mahal Indian Cuisine",
+    "city": "Redding",
+    "reason": "no-official-site",
+    "note": "Its domain now serves an unrelated gambling page; listings put it at the same suite as Spice Garden.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "The Park (food truck hub)",
+    "city": "Redding",
+    "reason": "no-official-site",
+    "note": "Its domain is parked and the other one forwards to Instagram.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Smokehaus Pizza & Pints",
+    "city": "Redding",
+    "reason": "no-official-site",
+    "note": "Facebook page only.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Xander's Greek Gyro",
+    "city": "Redding",
+    "reason": "no-official-site",
+    "note": "Facebook page only.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Elements Restaurant (Win-River)",
+    "city": "Redding",
+    "reason": "closed",
+    "note": "No longer among the dining rooms on the casino's own site.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Shorty's Eatery",
+    "city": "Shasta",
+    "reason": "not-for-a-date",
+    "note": "A daytime counter in Old Shasta (11 am to 5 pm, Wednesday to Sunday); outside this Redding list.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "BLT Eats",
+    "city": "Redding",
+    "reason": "no-official-site",
+    "note": "Reported opening July 9 in the old Court Street Eats space, for weekday breakfast and lunch; no site of its own found.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Sulphur Works by car (summer)",
+    "city": "Mineral",
+    "reason": "not-for-a-date",
+    "note": "A ten-minute roadside walk on its own; the winter snowshoe route to it and the Ridge Lakes Trail from its lot are written instead.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Lily Pond Interpretive Trail (Lassen)",
+    "city": "Manzanita Lake",
+    "reason": "duplicate",
+    "note": "Its half mile overlaps the east shore of the Reflection Lake Loop, which is written.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Shasta Dam crest walk and vista point",
+    "city": "Shasta Lake",
+    "reason": "unverifiable",
+    "note": "Reclamation's pages allow driving across the dam for recreation (crest closed 10 p.m. to 6 a.m.) and the free guided tour, already listed; no page describes a viewpoint or walking the crest on your own.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Heart Lake (from Castle Lake)",
+    "city": "Mount Shasta",
+    "reason": "unverifiable",
+    "note": "The Forest Service says the traditional route crosses posted private land with no legal access, and the other way in is an unsigned side trail.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Yana Trail (Sacramento River Bend Area)",
+    "city": "Red Bluff",
+    "reason": "unverifiable",
+    "note": "BLM's page and map name it but give no length; it fords Inks Creek and can be impassable in wet weather.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Mule Ridge Trail loop (Swasey Recreation Area)",
+    "city": "Redding",
+    "reason": "unverifiable",
+    "note": "BLM praises the views and names the loop from Oak Knoll Trailhead, but neither the page nor the 2026 map gives a length.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Pioneer Cemetery Trail and Rim Trail (McArthur-Burney Falls)",
+    "city": "Burney",
+    "reason": "unverifiable",
+    "note": "Named in the park brochure and closure notice with no length.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Lewiston Vista",
+    "city": "Lewiston",
+    "reason": "not-for-a-date",
+    "note": "A roadside pullout over Lewiston Lake at the Mary Smith Campground entrance; Trinity Vista, with picnic tables and dark skies, is written instead.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "North Lakeshore Trail (Lewiston Lake)",
+    "city": "Lewiston",
+    "reason": "not-for-a-date",
+    "note": "Two unshaded miles between a campground and a boat ramp, mainly fishing access.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Castle Lake Trail to Little Castle Lake",
+    "city": "Mount Shasta",
+    "reason": "unverifiable",
+    "note": "The trail page says it leaves the Castle Lake day use area, but the Forest Service's Heart Lake page says the route from the east end of the lot crosses posted private land with no legal access.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Canyon Creek Trail (Trinity Alps)",
+    "city": "Weaverville",
+    "reason": "not-for-a-date",
+    "note": "Seven miles each way to the lakes; a backpacking route.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "East Weaver Lake Trail",
+    "city": "Weaverville",
+    "reason": "not-for-a-date",
+    "note": "Reached by a steep, narrow 9-mile dirt road; high clearance recommended.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "South Fork Mountain Lookout Road (Whiskeytown)",
+    "city": "Whiskeytown",
+    "reason": "not-for-a-date",
+    "note": "Big views, but 7 miles one way with 2,000 feet of climbing on a gravel road.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Papoose Pass Trail (Whiskeytown)",
+    "city": "Whiskeytown",
+    "reason": "unverifiable",
+    "note": "Starts at Sheep Camp on Shasta Bally Road; the park page does not make clear whether cars can reach it.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Lower Brandy Creek Trail (Whiskeytown)",
+    "city": "Whiskeytown",
+    "reason": "not-for-a-date",
+    "note": "2.4 miles one way and 900 feet up to the Brandy Creek Falls trailhead, whose falls trail is closed.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Hirz Mountain Lookout",
+    "city": "Lakehead",
+    "reason": "closed",
+    "note": "The Forest Service lists it as closed.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Manzanita Creek Trail (Lassen)",
+    "city": "Manzanita Lake",
+    "reason": "unverifiable",
+    "note": "The park gives 7.0 miles round trip on its summer page and 7.5 on its winter page.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Cold Boiling and Crumbaugh Lakes (Lassen)",
+    "city": "Mineral",
+    "reason": "unverifiable",
+    "note": "The only distance the park gives is 1.4+ miles, and no trail page names the trailhead.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Sifford Lakes Trail (Lassen)",
+    "city": "Mineral",
+    "reason": "not-for-a-date",
+    "note": "6.4 miles, sun-exposed, through the Dixie Fire burn.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Diamond Peak winter route (Lassen)",
+    "city": "Mineral",
+    "reason": "not-for-a-date",
+    "note": "Views of Brokeoff and Lassen Peak, but the park warns of avalanche-prone slopes; for experienced winter travelers.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Diamond Peak Scenic Vista and Hat Creek Viewpoint (Lassen)",
+    "city": "Mineral",
+    "reason": "duplicate",
+    "note": "Roadside pullouts a few miles from Lake Helen, Brokeoff Volcano Vista and Kings Creek Meadow, which are written.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "McGowan Cross-Country Ski Area (Lassen National Forest)",
+    "city": "Mineral",
+    "reason": "not-for-a-date",
+    "note": "Ski trails that need your own gear and snow; skipped for the park's snowshoe routes.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "East Side Trail (Packers Bay)",
+    "city": "O'Brien",
+    "reason": "not-for-a-date",
+    "note": "A 0.4-mile fishing access path from a $10 boat ramp lot.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Sycamore Grove Picnic (Red Bluff Recreation Area)",
+    "city": "Red Bluff",
+    "reason": "duplicate",
+    "note": "On the same paved riverside trail as the Lake Red Bluff Trail entry.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Shasta Lake marina kayak and paddleboard rentals",
+    "city": "Lakehead",
+    "reason": "unverifiable",
+    "note": "No marina page found that gives current hours and prices.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "DeVINE",
+    "city": "Redding",
+    "reason": "refused",
+    "note": "Its site answers scripts with 403 (December 2026).",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Taqueria Los Gordos",
+    "city": "Redding",
+    "reason": "refused",
+    "note": "Its site answers scripts with 403 (December 2026).",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Burnsini Vineyards",
+    "city": "Cottonwood",
+    "reason": "unverifiable",
+    "note": "Its site breaks the connection for automated readers, so the monthly link check cannot confirm it.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Schreder Planetarium Holiday Shows (A Christmas Star, Oasis in Space)",
+    "city": "Redding",
+    "reason": "refused",
+    "note": "The county office of education's site answers scripts with 403 (December 2026).",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "The Stomp (Burnsini Vineyards)",
+    "city": "Cottonwood",
+    "reason": "unverifiable",
+    "note": "Burnsini's site breaks the connection for automated readers.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Solstice Celebration Dinner (Burnsini Vineyards)",
+    "city": "Cottonwood",
+    "reason": "unverifiable",
+    "note": "Burnsini's site breaks the connection for automated readers.",
+    "checked": "2026-12-14"
+  },
+  {
+    "name": "Line and Swing Dancing at Fall River Brewing",
+    "city": "Redding",
+    "reason": "unverifiable",
+    "note": "Its page lists one date only; nothing says it repeats weekly.",
+    "checked": "2026-12-14"
   }
 ]

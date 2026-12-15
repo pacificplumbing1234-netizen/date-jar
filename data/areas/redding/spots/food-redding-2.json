@@ -1,0 +1,388 @@
+[
+  {
+    "id": "lalibela-ethiopian-redding",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Lalibela Ethiopian Cuisine",
+    "city": "Redding",
+    "neighborhood": "Eureka Way",
+    "address": "1970 Eureka Way",
+    "geocodeQuery": "1970 Eureka Way, Redding, California",
+    "cuisine": "Traditional Ethiopian, with vegan and gluten-free options",
+    "cuisineFamily": "african",
+    "costForTwo": [
+      36,
+      51
+    ],
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "adventurous"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Platters come on 100% gluten-free injera; closed Monday and Tuesday.",
+    "url": "https://www.lalibelaethiopiancuisine.com/",
+    "sourceUrl": "https://anewscafe.com/2026/08/25/redding/tiramisu-perfect-make-ahead-dessert-a-reward-for-surviving-the-blistering-summer-heat/",
+    "closedDays": [
+      1,
+      2
+    ],
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "19:00"
+          ]
+        ],
+        [],
+        [],
+        [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ]
+      ]
+    },
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 40.58664,
+    "lng": -122.39999
+  },
+  {
+    "id": "country-kitchen-redding",
+    "kinds": [
+      "brunch"
+    ],
+    "name": "Country Kitchen",
+    "city": "Redding",
+    "neighborhood": "Hilltop",
+    "address": "1099 Hilltop Drive",
+    "geocodeQuery": "1099 Hilltop Drive, Redding, California",
+    "cuisine": "Hearty breakfasts cooked from scratch, with a bakery",
+    "cuisineFamily": "american",
+    "costForTwo": [
+      30,
+      34
+    ],
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "minutes": 60,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "tips": "The bakery makes cinnamon rolls from scratch daily; mimosas are poured every day.",
+    "url": "https://www.countrykitchenredding.com/",
+    "sourceUrl": "https://anewscafe.com/2012/06/04/redding/menu-please-country-kitchen-something-for-everyone/",
+    "hours": {
+      "week": [
+        [
+          [
+            "07:00",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "14:00"
+          ]
+        ]
+      ],
+      "source": "https://www.countrykitchenredding.com/contact.html"
+    },
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 40.59127,
+    "lng": -122.35769
+  },
+  {
+    "id": "reddings-ultimate-pizza",
+    "kinds": [
+      "cheap-eats-crawl"
+    ],
+    "name": "Redding's Ultimate Pizza",
+    "city": "Redding",
+    "address": "1730 Pleasant St",
+    "geocodeQuery": "1730 Pleasant Street, Redding, California",
+    "lat": 40.57682,
+    "lng": -122.41246,
+    "cuisine": "Family-owned pizzeria with hand-made sourdough crusts",
+    "cuisineFamily": "pizza-italian",
+    "costForTwo": [
+      21,
+      27
+    ],
+    "setting": "inside",
+    "vibes": [
+      "chill",
+      "social"
+    ],
+    "minutes": 60,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Every crust is hand-made sourdough; gluten-free and vegan pizzas are offered.",
+    "url": "https://www.reddingsultimate-pizza.com/",
+    "sourceUrl": "https://anewscafe.com/2016/05/23/redding/menuplease-local-pizza-makes-good-at-reddings-ultimate-pizza/",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ]
+      ]
+    },
+    "lastVerified": "2026-12-14",
+    "status": "active"
+  },
+  {
+    "id": "cookies-and-yogurt-redding",
+    "kinds": [
+      "dessert-crawl"
+    ],
+    "name": "Cookies & Yogurt",
+    "city": "Redding",
+    "neighborhood": "Hartnell Shopping Center",
+    "address": "92 Hartnell Ave",
+    "geocodeQuery": "92 Hartnell Avenue, Redding, California",
+    "cuisine": "Fresh-baked gourmet cookies and self-serve frozen yogurt",
+    "cuisineFamily": "bakery-dessert",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "chill"
+    ],
+    "minutes": 30,
+    "bookingNeeded": false,
+    "tips": "Cookies are baked in the shop; the yogurt is self-serve. Closed Sundays.",
+    "url": "https://www.cookiesandyogurtredding.com/contact-us",
+    "sourceUrl": "https://visitredding.com/best-ice-cream-redding-ca/",
+    "closedDays": [
+      0
+    ],
+    "hours": {
+      "week": [
+        [],
+        [
+          [
+            "09:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "21:00"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-25",
+          "to": "2026-12-25"
+        },
+        {
+          "from": "2027-01-01",
+          "to": "2027-01-01"
+        }
+      ]
+    },
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 40.56938,
+    "lng": -122.36959
+  },
+  {
+    "id": "when-pie-meets-bread-redding",
+    "kinds": [
+      "dessert-crawl",
+      "brunch"
+    ],
+    "name": "When Pie Meets Bread",
+    "city": "Redding",
+    "address": "1768 Churn Creek Rd",
+    "geocodeQuery": "1768 Churn Creek Road, Redding, California",
+    "cuisine": "Scratch-made pies, naturally fermented sourdough, pastries and coffee",
+    "cuisineFamily": "bakery-dessert",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "minutes": 45,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "tips": "Whole 9-inch pies can be ordered ahead by phone; the sourdough is long-fermented.",
+    "url": "https://whenpiemeetsbreadbakery.com/",
+    "sourceUrl": "https://whenpiemeetsbreadbakery.com/ourstory/",
+    "hours": {
+      "week": [
+        [
+          [
+            "09:00",
+            "14:45"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "18:45"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "18:45"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "18:45"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "18:45"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "18:45"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "18:45"
+          ]
+        ]
+      ],
+      "note": "The site shows two schedules; the home page says 7 am to 6:45 pm daily, the contact page 8 am to 6:45 pm with Sunday 9 am to 2:45 pm, so the shorter hours are given. Christmas preorder pickup runs December 22 to 24, 7 am to 6:45 pm.",
+      "source": "https://whenpiemeetsbreadbakery.com/contact-us/"
+    },
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 40.58089,
+    "lng": -122.35514
+  }
+]

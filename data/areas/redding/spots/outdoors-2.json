@@ -1,0 +1,1387 @@
+[
+  {
+    "id": "lake-helen-lassen",
+    "kinds": [
+      "sunset-spot",
+      "picnic"
+    ],
+    "name": "Lake Helen (Lassen Volcanic National Park)",
+    "city": "Mineral",
+    "neighborhood": "Lassen Volcanic National Park",
+    "address": "Lake Helen Picnic Area, Lassen Volcanic National Park Highway",
+    "geocodeQuery": "Lake Helen",
+    "costForTwo": [
+      10,
+      30
+    ],
+    "setting": "outside",
+    "vibes": [
+      "romantic",
+      "chill"
+    ],
+    "minutes": 60,
+    "bestTime": "sunset",
+    "seasons": [
+      "summer",
+      "fall"
+    ],
+    "bookingNeeded": false,
+    "tips": "Drive-up. A small pullout above the lake faces southwest for sunset; no drinking water.",
+    "view": "Lassen Peak mirrored in a deep blue alpine lake",
+    "url": "https://www.nps.gov/places/lake_helen.htm",
+    "sourceUrl": "https://www.nps.gov/thingstodo/driveparkhwy.htm",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ]
+      ],
+      "source": "https://www.nps.gov/lavo/planyourvisit/hours.htm",
+      "note": "The park is open 24 hours; the highway here is closed to cars in the snow season (about December through May)."
+    },
+    "lat": 40.46865,
+    "lng": -121.5106
+  },
+  {
+    "id": "brokeoff-volcano-vista-lassen",
+    "kinds": [
+      "sunset-spot"
+    ],
+    "name": "Brokeoff Volcano Vista (Lassen Volcanic National Park)",
+    "city": "Mineral",
+    "neighborhood": "Lassen Volcanic National Park",
+    "address": "Bumpass Hell Trail parking area, Lassen Volcanic National Park Highway",
+    "geocodeQuery": "Bumpass Hell",
+    "costForTwo": [
+      10,
+      30
+    ],
+    "setting": "outside",
+    "vibes": [
+      "romantic",
+      "adventurous"
+    ],
+    "minutes": 60,
+    "bestTime": "night",
+    "seasons": [
+      "summer",
+      "fall"
+    ],
+    "bookingNeeded": false,
+    "tips": "One of the park's best stargazing spots; cold and windy, so bring blankets.",
+    "view": "Brokeoff Volcano's remnants, Lassen Peak behind, the Milky Way overhead",
+    "url": "https://www.nps.gov/places/brokeoff-volcano-vista.htm",
+    "sourceUrl": "https://www.nps.gov/thingstodo/driveparkhwy.htm",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ]
+      ],
+      "source": "https://www.nps.gov/lavo/planyourvisit/hours.htm",
+      "note": "The park is open 24 hours; the highway here is closed to cars in the snow season (about December through May). No overnight parking."
+    },
+    "lat": 40.45807,
+    "lng": -121.50185
+  },
+  {
+    "id": "reflection-lake-loop-lassen",
+    "kinds": [
+      "shoreline-walk",
+      "sunset-spot"
+    ],
+    "name": "Reflection Lake Loop (Lassen Volcanic National Park)",
+    "city": "Manzanita Lake",
+    "neighborhood": "Lassen Volcanic National Park",
+    "address": "Loomis Plaza parking area, inside the Northwest Entrance off Highway 44",
+    "geocodeQuery": "Reflection Lake",
+    "costForTwo": [
+      10,
+      30
+    ],
+    "setting": "outside",
+    "vibes": [
+      "romantic",
+      "chill"
+    ],
+    "minutes": 40,
+    "bestTime": "sunset",
+    "bookingNeeded": false,
+    "tips": "Park at Loomis Plaza and cross the highway; reachable by car all winter.",
+    "view": "Chaos Crags and Lassen Peak reflected in still water",
+    "trail": {
+      "route": "Reflection Lake Loop",
+      "miles": 0.5,
+      "shape": "loop",
+      "source": "https://www.nps.gov/lavo/planyourvisit/winter-routes-ml.htm"
+    },
+    "url": "https://www.nps.gov/places/reflection-lake.htm",
+    "sourceUrl": "https://www.nps.gov/lavo/planyourvisit/winter-routes-ml.htm",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ]
+      ],
+      "source": "https://www.nps.gov/lavo/planyourvisit/hours.htm",
+      "note": "The park is open 24 hours. In winter the route may be snowy or icy; stay off the lake ice."
+    },
+    "lat": 40.53743,
+    "lng": -121.56576
+  },
+  {
+    "id": "chaos-crags-trail-lassen",
+    "kinds": [
+      "hike-big"
+    ],
+    "name": "Chaos Crags Trail to Crags Lake (Lassen Volcanic National Park)",
+    "city": "Manzanita Lake",
+    "neighborhood": "Lassen Volcanic National Park",
+    "address": "Chaos Crags Trailhead, off the Manzanita Lake Campground road near Loomis Plaza",
+    "geocodeQuery": "Manzanita Lake",
+    "costForTwo": [
+      10,
+      30
+    ],
+    "setting": "outside",
+    "vibes": [
+      "adventurous",
+      "active"
+    ],
+    "minutes": 180,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "tips": "Snowshoes in winter; steep to a ridge; rockfall and wind near Crags Lake.",
+    "trail": {
+      "route": "Chaos Crags Trail to Crags Lake",
+      "miles": 4,
+      "shape": "out-and-back"
+    },
+    "url": "https://www.nps.gov/lavo/planyourvisit/winter-routes-ml.htm",
+    "sourceUrl": "https://www.nps.gov/lavo/planyourvisit/trail-conditions.htm",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ]
+      ],
+      "source": "https://www.nps.gov/lavo/planyourvisit/hours.htm",
+      "note": "The park is open 24 hours. Summer trail and winter snowshoe route are both 4 miles round trip; no dogs."
+    },
+    "lat": 40.53423,
+    "lng": -121.56772
+  },
+  {
+    "id": "sulphur-works-snowshoe-lassen",
+    "kinds": [
+      "hike-short"
+    ],
+    "name": "Sulphur Works Snowshoe Route from the Kohm Yah-mah-nee Visitor Center (Lassen Volcanic National Park)",
+    "city": "Mineral",
+    "neighborhood": "Lassen Volcanic National Park",
+    "address": "Kohm Yah-mah-nee Visitor Center parking area, Southwest Entrance, Highway 89",
+    "geocodeQuery": "Kohm Yah-mah-nee Visitor Center",
+    "costForTwo": [
+      10,
+      30
+    ],
+    "setting": "outside",
+    "vibes": [
+      "adventurous",
+      "active"
+    ],
+    "minutes": 120,
+    "bestTime": "morning",
+    "seasons": [
+      "winter",
+      "spring"
+    ],
+    "bookingNeeded": false,
+    "tips": "Snowshoes or skis needed; follow the snowed-in highway a mile to the viewing area.",
+    "trail": {
+      "route": "Sulphur Works Hydrothermal Area (via the park highway route)",
+      "miles": 2,
+      "shape": "out-and-back"
+    },
+    "url": "https://www.nps.gov/lavo/planyourvisit/winter-routes-sw.htm",
+    "sourceUrl": "https://www.nps.gov/lavo/planyourvisit/oversnow_route_conditions.htm",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ]
+      ],
+      "source": "https://www.nps.gov/lavo/planyourvisit/hours.htm",
+      "note": "The park is open 24 hours. The visitor center opens Friday to Sunday and holidays, 9:30 a.m. to 4:30 p.m., closed Christmas Day; restrooms in its 24-hour vestibule."
+    },
+    "lat": 40.43778,
+    "lng": -121.53383
+  },
+  {
+    "id": "terrace-shadow-lakes-lassen",
+    "kinds": [
+      "hike-short"
+    ],
+    "name": "Terrace and Shadow Lakes Trail (Lassen Volcanic National Park)",
+    "city": "Mineral",
+    "neighborhood": "Lassen Volcanic National Park",
+    "address": "Terrace Lake trailhead turnout, Lassen Volcanic National Park Highway, 9 miles from the Southwest Entrance",
+    "geocodeQuery": "Shadow Lake",
+    "costForTwo": [
+      10,
+      30
+    ],
+    "setting": "outside",
+    "vibes": [
+      "active",
+      "romantic"
+    ],
+    "minutes": 90,
+    "bestTime": "morning",
+    "seasons": [
+      "summer",
+      "fall"
+    ],
+    "bookingNeeded": false,
+    "tips": "Downhill first, so the 350-foot climb comes on the way back. Snow lingers late.",
+    "trail": {
+      "route": "Terrace, Shadow, and Cliff Lakes Trail, to Shadow Lake",
+      "miles": 1.6,
+      "climbFt": 350,
+      "shape": "out-and-back"
+    },
+    "url": "https://www.nps.gov/lavo/planyourvisit/hiking_terrace_shadow_cliff_lakes.htm",
+    "sourceUrl": "https://www.nps.gov/lavo/planyourvisit/trail-conditions.htm",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ]
+      ],
+      "source": "https://www.nps.gov/lavo/planyourvisit/hours.htm",
+      "note": "The park is open 24 hours; the highway here is closed to cars in the snow season (about December through May), and this trail clears late. No dogs on trails."
+    },
+    "lat": 40.4798,
+    "lng": -121.46899
+  },
+  {
+    "id": "ridge-lakes-trail-lassen",
+    "kinds": [
+      "hike-short"
+    ],
+    "name": "Ridge Lakes Trail (Lassen Volcanic National Park)",
+    "city": "Mineral",
+    "neighborhood": "Lassen Volcanic National Park",
+    "address": "Sulphur Works parking area, Lassen Volcanic National Park Highway",
+    "geocodeQuery": "Sulphur Works",
+    "costForTwo": [
+      10,
+      30
+    ],
+    "setting": "outside",
+    "vibes": [
+      "active",
+      "adventurous"
+    ],
+    "minutes": 90,
+    "bestTime": "morning",
+    "seasons": [
+      "summer",
+      "fall"
+    ],
+    "bookingNeeded": false,
+    "tips": "A steep 1,045-foot climb to two alpine lakes; trailhead beside the Sulphur Works restrooms.",
+    "trail": {
+      "route": "Ridge Lakes Trail",
+      "miles": 2,
+      "climbFt": 1045,
+      "shape": "out-and-back"
+    },
+    "url": "https://www.nps.gov/lavo/planyourvisit/hiking_ridge_lakes.htm",
+    "sourceUrl": "https://www.nps.gov/lavo/planyourvisit/trail-conditions.htm",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ]
+      ],
+      "source": "https://www.nps.gov/lavo/planyourvisit/hours.htm",
+      "note": "The park is open 24 hours; Sulphur Works is reached by car only in summer and fall. No dogs on trails."
+    },
+    "lat": 40.44946,
+    "lng": -121.53462
+  },
+  {
+    "id": "devastated-area-trail-lassen",
+    "kinds": [
+      "picnic"
+    ],
+    "name": "Devastated Area Interpretive Trail (Lassen Volcanic National Park)",
+    "city": "Mineral",
+    "neighborhood": "Lassen Volcanic National Park",
+    "address": "Devastated Area parking area, Lassen Volcanic National Park Highway, 10 miles from the Northwest Entrance",
+    "geocodeQuery": "Devastated Area",
+    "costForTwo": [
+      10,
+      30
+    ],
+    "setting": "outside",
+    "vibes": [
+      "chill",
+      "romantic"
+    ],
+    "minutes": 60,
+    "seasons": [
+      "summer",
+      "fall"
+    ],
+    "bookingNeeded": false,
+    "tips": "Spread a blanket in the open area right of the restrooms; wheelchair-friendly loop.",
+    "view": "Lassen Peak and the Devastated Area its eruptions created",
+    "trail": {
+      "route": "Devastated Area Interpretive Trail",
+      "miles": 0.2,
+      "shape": "loop"
+    },
+    "url": "https://www.nps.gov/thingstodo/walkdevastatedtrail.htm",
+    "sourceUrl": "https://www.nps.gov/lavo/planyourvisit/hiking_lassen_park.htm",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ]
+      ],
+      "source": "https://www.nps.gov/lavo/planyourvisit/hours.htm",
+      "note": "The park is open 24 hours; the trail is reached by car about June to October."
+    },
+    "lat": 40.50161,
+    "lng": -121.4875
+  },
+  {
+    "id": "paradise-meadow-hat-lake-lassen",
+    "kinds": [
+      "hike-short"
+    ],
+    "name": "Hat Lake to Paradise Meadow Trail (Lassen Volcanic National Park)",
+    "city": "Mineral",
+    "neighborhood": "Lassen Volcanic National Park",
+    "address": "Hat Lake parking area (Hat Creek Viewpoint), Lassen Volcanic National Park Highway",
+    "geocodeQuery": "Hat Lake",
+    "costForTwo": [
+      10,
+      30
+    ],
+    "setting": "outside",
+    "vibes": [
+      "active",
+      "romantic"
+    ],
+    "minutes": 105,
+    "bestTime": "morning",
+    "seasons": [
+      "summer",
+      "fall"
+    ],
+    "bookingNeeded": false,
+    "tips": "Mostly shaded with steep sections; trekking poles help. Parking is limited.",
+    "trail": {
+      "route": "Hat Lake to Paradise Meadow",
+      "miles": 2.8,
+      "shape": "out-and-back"
+    },
+    "url": "https://www.nps.gov/lavo/planyourvisit/trail-conditions.htm",
+    "sourceUrl": "https://www.nps.gov/places/hat-creek-viewpoint.htm",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ]
+      ],
+      "source": "https://www.nps.gov/lavo/planyourvisit/hours.htm",
+      "note": "The park is open 24 hours; the highway here is closed to cars in the snow season (about December through May). No dogs on trails."
+    },
+    "lat": 40.50851,
+    "lng": -121.46606
+  },
+  {
+    "id": "castle-crags-flume-loop",
+    "kinds": [
+      "hike-big"
+    ],
+    "name": "Flume Trail, Pacific Crest Trail and Bob's Hat Trail Loop (Castle Crags State Park)",
+    "city": "Castella",
+    "neighborhood": "Castle Crags State Park",
+    "address": "Indian Creek Nature Trail by the park entrance, 20022 Castle Creek Road",
+    "geocodeQuery": "20022 Castle Creek Road, Castella, Shasta County, California",
+    "costForTwo": [
+      8,
+      8
+    ],
+    "setting": "outside",
+    "vibes": [
+      "active",
+      "adventurous"
+    ],
+    "minutes": 240,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "tips": "The Flume Trail is shaded, with spring wildflowers by its creeks; no dogs.",
+    "trail": {
+      "route": "Flume Trail, Pacific Crest Trail and Bob's Hat Trail",
+      "miles": 7.5,
+      "climbFt": 600,
+      "shape": "loop",
+      "source": "https://www.parks.ca.gov/pages/454/files/CastleCragsSP_Infosheet_11x17_032926_FINAL.pdf"
+    },
+    "url": "https://www.parks.ca.gov/?page_id=454",
+    "sourceUrl": "https://www.parks.ca.gov/pages/454/files/CastleCragsSP_Infosheet_11x17_032926_FINAL.pdf",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ]
+      ],
+      "note": "Day use 8 a.m. to sunset; in severe winter weather the whole park may close."
+    },
+    "lat": 41.14735,
+    "lng": -122.32093
+  },
+  {
+    "id": "lake-red-bluff-trail",
+    "kinds": [
+      "shoreline-walk",
+      "bike-ride",
+      "sunset-spot"
+    ],
+    "name": "Lake Red Bluff Trail (Red Bluff Recreation Area)",
+    "city": "Red Bluff",
+    "neighborhood": "Red Bluff Recreation Area",
+    "address": "Red Bluff Recreation Area, Sale Lane",
+    "geocodeQuery": "Red Bluff Recreation Area, Sale Lane, Red Bluff, Tehama County, California",
+    "lat": 40.17495,
+    "lng": -122.21915,
+    "costForTwo": "free",
+    "setting": "outside",
+    "vibes": [
+      "chill",
+      "romantic"
+    ],
+    "minutes": 75,
+    "bestTime": "sunset",
+    "bookingNeeded": false,
+    "tips": "Paved and accessible along the river; over 125 bird species, bald eagles included.",
+    "view": "Snowcapped Mount Shasta, Lassen and the Yolla Bollys in winter",
+    "trail": {
+      "route": "Lake Red Bluff Trail",
+      "miles": 3
+    },
+    "url": "https://www.fs.usda.gov/r05/mendocino/recreation/red-bluff-recreation-area",
+    "sourceUrl": "https://www.fs.usda.gov/r05/mendocino/recreation/red-bluff-recreation-area-0",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "06:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "06:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "06:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "06:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "06:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "06:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "06:00",
+            "22:00"
+          ]
+        ]
+      ],
+      "note": "Day use only. Open year round unless flooding or high winds."
+    }
+  },
+  {
+    "id": "trinity-vista-lewiston",
+    "kinds": [
+      "sunset-spot"
+    ],
+    "name": "Trinity Vista (Trinity Lake, Shasta-Trinity National Forest)",
+    "city": "Lewiston",
+    "neighborhood": "Trinity Lake",
+    "address": "Trinity Vista overlook, Trinity Lake",
+    "geocodeQuery": "Trinity Vista, Trinity Lake, Trinity County, California",
+    "lat": 40.82552,
+    "lng": -122.78039,
+    "costForTwo": null,
+    "setting": "outside",
+    "vibes": [
+      "romantic",
+      "chill"
+    ],
+    "minutes": 45,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Drive-up overlook with picnic tables and one vault toilet; no camping.",
+    "view": "Trinity Lake from above, and a dark sky for stars",
+    "url": "https://www.fs.usda.gov/r05/shasta-trinity/recreation/trinity-vista",
+    "sourceUrl": "https://www.fs.usda.gov/r05/shasta-trinity/recreation/trinity-lake-trinity-river-and-trinity-alps-wilderness",
+    "lastVerified": "2026-12-14",
+    "status": "active"
+  },
+  {
+    "id": "trinity-lakeshore-trail-clark-springs",
+    "kinds": [
+      "shoreline-walk",
+      "hike-big"
+    ],
+    "name": "Trinity Lakeshore Trail from Clark Springs (Shasta-Trinity National Forest)",
+    "city": "Weaverville",
+    "neighborhood": "Trinity Lake",
+    "address": "Clark Springs Day Use Area, off State Route 3 on the Stuart Fork arm of Trinity Lake",
+    "geocodeQuery": "Clark Springs, Trinity Lake, Trinity County, California",
+    "lat": 40.85721,
+    "lng": -122.81233,
+    "costForTwo": [
+      10,
+      10
+    ],
+    "setting": "outside",
+    "vibes": [
+      "chill",
+      "active"
+    ],
+    "minutes": 180,
+    "bestTime": "morning",
+    "seasons": [
+      "spring",
+      "summer",
+      "fall"
+    ],
+    "bookingNeeded": false,
+    "tips": "Shaded old-growth forest with a few short, steep stretches; stay on trail through private facilities.",
+    "trail": {
+      "route": "Trinity Lakeshore Trail",
+      "miles": 4,
+      "shape": "one-way"
+    },
+    "url": "https://www.fs.usda.gov/r05/shasta-trinity/recreation/trails/trinity-lakeshore-trail",
+    "sourceUrl": "https://www.fs.usda.gov/r05/shasta-trinity/recreation/trinity-lake-trinity-river-and-trinity-alps-wilderness",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ]
+      ],
+      "source": "https://www.fs.usda.gov/r05/shasta-trinity/recreation/clark-springs-day-use-area-and-beach",
+      "note": "The Clark Springs day use area is open May 1 to October 31, with a $10 day fee."
+    }
+  },
+  {
+    "id": "castle-crags-kettlebelly-trail",
+    "kinds": [
+      "hike-short"
+    ],
+    "name": "Kettlebelly Trail (Castle Crags State Park)",
+    "city": "Castella",
+    "neighborhood": "Castle Crags State Park",
+    "address": "Vista Point parking lot, Castle Crags State Park, 20022 Castle Creek Road",
+    "geocodeQuery": "20022 Castle Creek Road, Castella, Shasta County, California",
+    "costForTwo": [
+      8,
+      8
+    ],
+    "setting": "outside",
+    "vibes": [
+      "chill",
+      "active"
+    ],
+    "minutes": 90,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "tips": "Starts off the Vista Point Trail below the viewpoint; shaded ridge walk, no dogs.",
+    "trail": {
+      "route": "Kettlebelly Trail",
+      "miles": 1.5,
+      "climbFt": 140,
+      "shape": "one-way",
+      "source": "https://www.parks.ca.gov/pages/454/files/CastleCragsSP_Infosheet_11x17_032926_FINAL.pdf"
+    },
+    "url": "https://www.parks.ca.gov/?page_id=454",
+    "sourceUrl": "https://www.parks.ca.gov/pages/454/files/CastleCragsSP_Infosheet_11x17_032926_FINAL.pdf",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ]
+      ],
+      "note": "Day use 8 a.m. to sunset; in severe winter weather the whole park may close."
+    },
+    "lat": 41.14735,
+    "lng": -122.32093
+  },
+  {
+    "id": "battle-creek-salmon-trail-coleman-hatchery",
+    "kinds": [
+      "hike-short",
+      "tourists-at-home"
+    ],
+    "name": "Battle Creek Salmon Trail (Coleman National Fish Hatchery)",
+    "city": "Anderson",
+    "neighborhood": "Battle Creek",
+    "address": "24411 Coleman Fish Hatchery Road",
+    "geocodeQuery": "24411 Coleman Fish Hatchery Road, Anderson, Shasta County, California",
+    "costForTwo": null,
+    "setting": "outside",
+    "vibes": [
+      "chill",
+      "active"
+    ],
+    "minutes": 90,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "tips": "Best salmon viewing at the barrier weir in October; spawning usually Tuesday and Thursday mornings.",
+    "trail": {
+      "route": "Battle Creek Salmon Trail",
+      "miles": 1.93,
+      "source": "https://www.fws.gov/locations/coleman-national-fish-hatchery/hiking"
+    },
+    "url": "https://www.fws.gov/locations/coleman-national-fish-hatchery",
+    "sourceUrl": "https://www.fws.gov/locations/coleman-national-fish-hatchery",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "16:00"
+          ]
+        ]
+      ],
+      "note": "Open daily, holidays included."
+    },
+    "lat": 40.39875,
+    "lng": -122.17478
+  },
+  {
+    "id": "brandy-creek-falls-lower-overlook-whiskeytown",
+    "kinds": [
+      "hike-short"
+    ],
+    "name": "Brandy Creek Falls Trail to Lower Falls Overlook (Whiskeytown National Recreation Area)",
+    "city": "Whiskeytown",
+    "neighborhood": "Whiskeytown National Recreation Area",
+    "address": "Brandy Creek Falls Trailhead, Brandy Creek Road, past the Sheep Camp junction",
+    "geocodeQuery": "Brandy Creek Falls",
+    "costForTwo": [
+      25,
+      25
+    ],
+    "setting": "outside",
+    "vibes": [
+      "active",
+      "adventurous"
+    ],
+    "minutes": 120,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "tips": "Open only to Lower Falls Overlook; the park advises against going beyond it.",
+    "trail": {
+      "route": "Brandy Creek Falls Trail to Lower Falls Overlook",
+      "miles": 3,
+      "shape": "out-and-back"
+    },
+    "url": "https://www.nps.gov/whis/planyourvisit/brandy-creek-falls.htm",
+    "sourceUrl": "https://www.nps.gov/whis/planyourvisit/hiking.htm",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ]
+      ],
+      "source": "https://www.nps.gov/whis/planyourvisit/hours.htm",
+      "note": "The park is open 24 hours. Reached by a dirt road; do not hike if rain is forecast."
+    },
+    "lat": 40.58979,
+    "lng": -122.61661
+  },
+  {
+    "id": "guardian-rock-vista-whiskeytown",
+    "kinds": [
+      "sunset-spot"
+    ],
+    "name": "Guardian Rock Vista (Whiskeytown National Recreation Area)",
+    "city": "Whiskeytown",
+    "neighborhood": "Whiskeytown National Recreation Area",
+    "address": "Horse Camp trailhead, Paige Bar Road",
+    "geocodeQuery": "Guardian Rock",
+    "costForTwo": [
+      25,
+      25
+    ],
+    "setting": "outside",
+    "vibes": [
+      "chill",
+      "romantic"
+    ],
+    "minutes": 45,
+    "bookingNeeded": false,
+    "tips": "Paved quarter mile to a shaded bench; the rocky trail beyond makes a 1.5-mile loop.",
+    "view": "Rugged Clear Creek Canyon, with the sound of mountain water",
+    "trail": {
+      "route": "Guardian Rock Trail, to Guardian Rock Vista",
+      "miles": 0.25,
+      "shape": "one-way"
+    },
+    "url": "https://www.nps.gov/whis/planyourvisit/guardian-rock.htm",
+    "sourceUrl": "https://www.nps.gov/whis/planyourvisit/hiking.htm",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "00:00",
+            "24:00"
+          ]
+        ]
+      ],
+      "source": "https://www.nps.gov/whis/planyourvisit/hours.htm",
+      "note": "The park is open 24 hours. The park lists the trail open, though Horse Camp campground itself has been closed. Dogs on leash."
+    },
+    "lat": 40.57492,
+    "lng": -122.53603
+  }
+]
