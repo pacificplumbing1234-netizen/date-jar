@@ -737,6 +737,8 @@
     "city": "Chico",
     "neighborhood": null,
     "geocodeQuery": "2357 Fair Street, Chico, California",
+    "lat": 39.71642,
+    "lng": -121.81493,
     "cost": {
       "free": null,
       "minPerPerson": null,
@@ -768,9 +770,7 @@
     },
     "dailyStart": "11:00",
     "dailyEnd": "17:00",
-    "daysOfWeek": null,
-    "lat": 39.71642,
-    "lng": -121.81493
+    "daysOfWeek": null
   },
   {
     "id": "happy-hippie-summer-festival-chico",
@@ -781,6 +781,8 @@
     "city": "Chico",
     "neighborhood": "Meriam Park",
     "geocodeQuery": "1930 Market Place, Chico, California",
+    "lat": 39.72837,
+    "lng": -121.79462,
     "cost": {
       "free": null,
       "minPerPerson": null,
@@ -813,8 +815,6 @@
     },
     "dailyStart": "12:00",
     "dailyEnd": "16:00",
-    "daysOfWeek": null,
-    "lat": 39.72837,
-    "lng": -121.79462
+    "daysOfWeek": null
   }
 ]

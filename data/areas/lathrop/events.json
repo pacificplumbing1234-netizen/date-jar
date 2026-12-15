@@ -1,4 +1,318 @@
 {
-  "generatedAt": null,
-  "events": []
+  "generatedAt": "2026-12-15T10:06:00.332Z",
+  "events": [
+    {
+      "id": "ev-212b32e7b7",
+      "kind": "cooking-class",
+      "title": "3 Day Letterpress Holiday Card Workshop",
+      "occurrences": [
+        {
+          "start": "2026-12-15T08:00:00.000Z"
+        },
+        {
+          "start": "2026-12-16T08:00:00.000Z"
+        }
+      ],
+      "venue": null,
+      "city": "Stockton",
+      "neighborhood": null,
+      "zone": "downtown-stockton",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "cozy",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "A three-day hands-on workshop where you learn letterpress printing and make holiday cards.",
+      "url": "https://www.downtownstockton.org/events/3-day-letterpress-holiday-card-workshop/",
+      "source": "downtown-stockton",
+      "sponsored": false,
+      "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "ev-d4ac7f666e",
+      "kind": "seasonal",
+      "title": "Stockton Kings Game",
+      "occurrences": [
+        {
+          "start": "2026-12-15T08:00:00.000Z"
+        }
+      ],
+      "venue": null,
+      "city": "Stockton",
+      "neighborhood": null,
+      "zone": "downtown-stockton",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": true,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "active"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "A home game against a visiting team, with tickets sold online.",
+      "url": "https://www.downtownstockton.org/events/stockton-kings-game-7/",
+      "source": "downtown-stockton",
+      "sponsored": false,
+      "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "ev-772a740f68",
+      "kind": "theater",
+      "title": "Home for the Holidays",
+      "occurrences": [
+        {
+          "start": "2026-12-16T04:00:00.000Z"
+        }
+      ],
+      "venue": "Grand Theatre Center for the Arts",
+      "city": "Tracy",
+      "neighborhood": null,
+      "zone": "downtown-tracy",
+      "lat": 37.73589,
+      "lng": -121.42622,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": true,
+      "setting": "inside",
+      "vibes": [
+        "romantic",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "A holiday show at the Grand Theatre in Tracy on December 15, tickets $70 to $85.",
+      "url": "https://atthegrand.org/events/home-for-the-holidays/",
+      "source": "grand-theatre-tracy",
+      "sponsored": false,
+      "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "ev-5fc2f75af7",
+      "kind": "seasonal",
+      "title": "Stockton Thunder Game",
+      "occurrences": [
+        {
+          "start": "2026-12-16T08:00:00.000Z"
+        }
+      ],
+      "venue": null,
+      "city": "Stockton",
+      "neighborhood": null,
+      "zone": "downtown-stockton",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": true,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "active"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "A home game against a visiting team, with tickets sold online.",
+      "url": "https://www.downtownstockton.org/events/stockton-thunder-game-29/",
+      "source": "downtown-stockton",
+      "sponsored": false,
+      "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "ev-7c4750e360",
+      "kind": "art-walk",
+      "title": "Stockton Art Night",
+      "occurrences": [
+        {
+          "start": "2026-12-16T08:00:00.000Z"
+        }
+      ],
+      "venue": "Stockton Memorial Civic Auditorium",
+      "city": "Stockton",
+      "neighborhood": null,
+      "zone": "downtown-stockton",
+      "cost": {
+        "free": true,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "A free community night of young artists with art, music and poetry.",
+      "url": "https://www.downtownstockton.org/events/stockton-art-night-5/",
+      "source": "downtown-stockton",
+      "sponsored": false,
+      "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "ev-15a9e6906a",
+      "kind": "bookstore-cafe",
+      "title": "The Tortured Readers Department - Midnights Bookshop Book Club",
+      "occurrences": [
+        {
+          "start": "2026-12-19T02:00:00.000Z",
+          "end": "2026-12-19T03:00:00.000Z"
+        }
+      ],
+      "venue": "Midnights Bookshop",
+      "address": "400 E. Kettleman Ln., Ste 11, Lodi",
+      "city": "Lodi",
+      "neighborhood": null,
+      "zone": "lodi",
+      "lat": 38.11513,
+      "lng": -121.26503,
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": null
+      },
+      "rsvpRequired": true,
+      "setting": "inside",
+      "vibes": [
+        "cozy",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "A holiday mystery book club at a Lodi bookshop, sharing theories about whodunit.",
+      "url": "https://midnightsbookshop.com/event/the-tortured-readers-department-midnights-bookshop-book-club-2/",
+      "source": "midnights-bookshop-lodi",
+      "sponsored": false,
+      "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "ev-6d74cfebe4",
+      "kind": "theater",
+      "title": "Screening and Discussion of The Lord of the Rings: The Fellowship of the Ring (Ages 13 and Up)",
+      "occurrences": [
+        {
+          "start": "2026-12-19T21:00:00.000Z",
+          "end": "2026-12-20T01:30:00.000Z"
+        }
+      ],
+      "venue": "201 W. Locust St.",
+      "city": "Lodi",
+      "neighborhood": null,
+      "zone": "lodi",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "cozy",
+        "chill"
+      ],
+      "minutes": 270,
+      "dateScore": 6,
+      "summary": "A library screening and discussion of The Fellowship of the Ring, marking its 25th anniversary.",
+      "url": "https://www.lodi.gov/Calendar.aspx?EID=2596",
+      "source": "lodi-city",
+      "sponsored": false,
+      "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "ev-33faad74a0",
+      "kind": "bookstore-cafe",
+      "title": "Wrapped in a Good Book",
+      "occurrences": [
+        {
+          "start": "2026-12-19T21:00:00.000Z",
+          "end": "2026-12-19T22:30:00.000Z"
+        }
+      ],
+      "venue": "Midnights Bookshop",
+      "address": "400 E. Kettleman Ln., Ste 11, Lodi",
+      "city": "Lodi",
+      "neighborhood": null,
+      "zone": "lodi",
+      "lat": 38.11513,
+      "lng": -121.26503,
+      "cost": {
+        "free": false,
+        "minPerPerson": 25,
+        "maxPerPerson": 25,
+        "note": null
+      },
+      "rsvpRequired": true,
+      "setting": "inside",
+      "vibes": [
+        "cozy",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "A hands-on workshop to learn creative book wrapping with paper and decorative details.",
+      "url": "https://midnightsbookshop.com/event/wrapped-in-a-good-book/",
+      "source": "midnights-bookshop-lodi",
+      "sponsored": false,
+      "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "ev-1a1f8d2074",
+      "kind": "free-museum-day",
+      "title": "Free Saturday",
+      "occurrences": [
+        {
+          "start": "2027-01-02T08:00:00.000Z"
+        }
+      ],
+      "venue": "Haggin Museum",
+      "city": "Stockton",
+      "neighborhood": null,
+      "zone": "stockton-miracle-mile",
+      "lat": 37.96065,
+      "lng": -121.31387,
+      "cost": {
+        "free": true,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "cozy",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "The Haggin Museum is free to visit on this Saturday.",
+      "url": "https://hagginmuseum.org/event/free-saturday/2027-01-02/",
+      "source": "haggin-museum",
+      "sponsored": false,
+      "firstSeen": "2026-12-15"
+    }
+  ]
 }

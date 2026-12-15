@@ -8,6 +8,8 @@
     "city": "Lodi",
     "neighborhood": null,
     "geocodeQuery": "West Woodbridge Road, San Joaquin County, California",
+    "lat": 38.16025,
+    "lng": -121.35821,
     "cost": {
       "free": false,
       "minPerPerson": 5.66,
@@ -49,9 +51,7 @@
     "daysOfWeek": [
       6,
       0
-    ],
-    "lat": 38.16025,
-    "lng": -121.35821
+    ]
   },
   {
     "id": "lodi-wine-and-chocolate-weekend",
@@ -62,6 +62,8 @@
     "city": "Lodi",
     "neighborhood": null,
     "geocodeQuery": "Lodi, California",
+    "lat": 38.13428,
+    "lng": -121.2736,
     "cost": {
       "free": false,
       "minPerPerson": 55,
@@ -93,9 +95,7 @@
     },
     "dailyStart": "11:00",
     "dailyEnd": "16:00",
-    "daysOfWeek": null,
-    "lat": 38.13428,
-    "lng": -121.2736
+    "daysOfWeek": null
   },
   {
     "id": "lodi-restaurant-week",
@@ -106,6 +106,8 @@
     "city": "Lodi",
     "neighborhood": null,
     "geocodeQuery": "Lodi, California",
+    "lat": 38.13428,
+    "lng": -121.2736,
     "cost": {
       "free": null,
       "minPerPerson": null,
@@ -137,9 +139,7 @@
     },
     "dailyStart": null,
     "dailyEnd": null,
-    "daysOfWeek": null,
-    "lat": 38.13428,
-    "lng": -121.2736
+    "daysOfWeek": null
   },
   {
     "id": "lodi-art-hop",
@@ -150,6 +150,8 @@
     "city": "Lodi",
     "neighborhood": "Downtown",
     "geocodeQuery": "Lodi, California",
+    "lat": 38.13428,
+    "lng": -121.2736,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -181,9 +183,7 @@
     "nextDates": null,
     "dailyStart": null,
     "dailyEnd": null,
-    "daysOfWeek": null,
-    "lat": 38.13428,
-    "lng": -121.2736
+    "daysOfWeek": null
   },
   {
     "id": "ripon-almond-blossom-festival",
@@ -194,6 +194,8 @@
     "city": "Ripon",
     "neighborhood": null,
     "geocodeQuery": "Mistlin",
+    "lat": 37.76356,
+    "lng": -121.13651,
     "cost": {
       "free": null,
       "minPerPerson": null,
@@ -224,9 +226,7 @@
     },
     "dailyStart": null,
     "dailyEnd": null,
-    "daysOfWeek": null,
-    "lat": 37.76356,
-    "lng": -121.13651
+    "daysOfWeek": null
   },
   {
     "id": "ripon-brews-and-bites",
@@ -237,6 +237,8 @@
     "city": "Ripon",
     "neighborhood": "Downtown",
     "geocodeQuery": "Main Street, Ripon, California",
+    "lat": 37.73939,
+    "lng": -121.1168,
     "cost": {
       "free": false,
       "minPerPerson": 45,
@@ -267,9 +269,7 @@
     },
     "dailyStart": "18:00",
     "dailyEnd": "21:00",
-    "daysOfWeek": null,
-    "lat": 37.73939,
-    "lng": -121.1168
+    "daysOfWeek": null
   },
   {
     "id": "ripon-porchfest",
@@ -280,6 +280,8 @@
     "city": "Ripon",
     "neighborhood": null,
     "geocodeQuery": "Ripon, California",
+    "lat": 37.73947,
+    "lng": -121.1247,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -311,9 +313,7 @@
     },
     "dailyStart": "12:00",
     "dailyEnd": "17:00",
-    "daysOfWeek": null,
-    "lat": 37.73947,
-    "lng": -121.1247
+    "daysOfWeek": null
   },
   {
     "id": "taste-of-ripon",
@@ -324,6 +324,8 @@
     "city": "Ripon",
     "neighborhood": "Downtown",
     "geocodeQuery": "Main Street, Ripon, California",
+    "lat": 37.73939,
+    "lng": -121.1168,
     "cost": {
       "free": null,
       "minPerPerson": null,
@@ -352,9 +354,7 @@
     "nextDates": null,
     "dailyStart": null,
     "dailyEnd": null,
-    "daysOfWeek": null,
-    "lat": 37.73939,
-    "lng": -121.1168
+    "daysOfWeek": null
   },
   {
     "id": "ripon-christmas-light-parade",
@@ -365,6 +365,8 @@
     "city": "Ripon",
     "neighborhood": null,
     "geocodeQuery": "Main Street, Ripon, California",
+    "lat": 37.73939,
+    "lng": -121.1168,
     "cost": {
       "free": null,
       "minPerPerson": null,
@@ -396,9 +398,7 @@
     },
     "dailyStart": "18:00",
     "dailyEnd": null,
-    "daysOfWeek": null,
-    "lat": 37.73939,
-    "lng": -121.1168
+    "daysOfWeek": null
   },
   {
     "id": "lodi-sandhill-crane-festival",
@@ -409,6 +409,8 @@
     "city": "Lodi",
     "neighborhood": null,
     "geocodeQuery": "125 South Hutchins Street, Lodi, California",
+    "lat": 38.13286,
+    "lng": -121.27929,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -437,9 +439,7 @@
     "nextDates": null,
     "dailyStart": null,
     "dailyEnd": null,
-    "daysOfWeek": null,
-    "lat": 38.13286,
-    "lng": -121.27929
+    "daysOfWeek": null
   },
   {
     "id": "san-joaquin-asparagus-festival-stockton",
@@ -450,6 +450,8 @@
     "city": "Stockton",
     "neighborhood": null,
     "geocodeQuery": "1658 South Airport Way, Stockton, California",
+    "lat": 37.93613,
+    "lng": -121.26775,
     "cost": {
       "free": false,
       "minPerPerson": 15,
@@ -480,9 +482,7 @@
     },
     "dailyStart": null,
     "dailyEnd": null,
-    "daysOfWeek": null,
-    "lat": 37.93613,
-    "lng": -121.26775
+    "daysOfWeek": null
   },
   {
     "id": "lodi-grape-festival",
@@ -493,6 +493,8 @@
     "city": "Lodi",
     "neighborhood": null,
     "geocodeQuery": "413 East Lockeford Street, Lodi, California",
+    "lat": 38.13825,
+    "lng": -121.26484,
     "cost": {
       "free": false,
       "minPerPerson": 15,
@@ -523,9 +525,7 @@
     },
     "dailyStart": null,
     "dailyEnd": null,
-    "daysOfWeek": null,
-    "lat": 38.13825,
-    "lng": -121.26484
+    "daysOfWeek": null
   },
   {
     "id": "lodi-wine-festival",
@@ -536,6 +536,8 @@
     "city": "Lodi",
     "neighborhood": null,
     "geocodeQuery": "413 East Lockeford Street, Lodi, California",
+    "lat": 38.13825,
+    "lng": -121.26484,
     "cost": {
       "free": false,
       "minPerPerson": 50,
@@ -567,9 +569,7 @@
     },
     "dailyStart": "13:00",
     "dailyEnd": "17:00",
-    "daysOfWeek": null,
-    "lat": 38.13825,
-    "lng": -121.26484
+    "daysOfWeek": null
   },
   {
     "id": "lodi-beer-fest",
@@ -580,6 +580,8 @@
     "city": "Lodi",
     "neighborhood": null,
     "geocodeQuery": "413 East Lockeford Street, Lodi, California",
+    "lat": 38.13825,
+    "lng": -121.26484,
     "cost": {
       "free": false,
       "minPerPerson": 40,
@@ -610,9 +612,7 @@
     },
     "dailyStart": "13:00",
     "dailyEnd": "17:00",
-    "daysOfWeek": null,
-    "lat": 38.13825,
-    "lng": -121.26484
+    "daysOfWeek": null
   },
   {
     "id": "lodi-street-faire",
@@ -623,6 +623,8 @@
     "city": "Lodi",
     "neighborhood": "Downtown",
     "geocodeQuery": "School Street, Lodi, California",
+    "lat": 38.12304,
+    "lng": -121.27447,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -652,9 +654,7 @@
     "nextDates": null,
     "dailyStart": null,
     "dailyEnd": null,
-    "daysOfWeek": null,
-    "lat": 38.12304,
-    "lng": -121.27447
+    "daysOfWeek": null
   },
   {
     "id": "manteca-pumpkin-fair",
@@ -665,6 +665,8 @@
     "city": "Manteca",
     "neighborhood": "Downtown",
     "geocodeQuery": "Manteca, California",
+    "lat": 37.79862,
+    "lng": -121.21171,
     "cost": {
       "free": null,
       "minPerPerson": null,
@@ -692,9 +694,7 @@
     "nextDates": null,
     "dailyStart": null,
     "dailyEnd": null,
-    "daysOfWeek": null,
-    "lat": 37.79862,
-    "lng": -121.21171
+    "daysOfWeek": null
   },
   {
     "id": "dellosso-family-farm-pumpkin-maze-lathrop",
@@ -705,6 +705,8 @@
     "city": "Lathrop",
     "neighborhood": null,
     "geocodeQuery": "501 South Manthey Road, Lathrop, California",
+    "lat": 37.82269,
+    "lng": -121.29224,
     "cost": {
       "free": false,
       "minPerPerson": 24.95,
@@ -733,9 +735,7 @@
     "nextDates": null,
     "dailyStart": null,
     "dailyEnd": null,
-    "daysOfWeek": null,
-    "lat": 37.82269,
-    "lng": -121.29224
+    "daysOfWeek": null
   },
   {
     "id": "michael-david-apres-lounge-lodi",
@@ -746,6 +746,8 @@
     "city": "Lodi",
     "neighborhood": null,
     "geocodeQuery": "Michael David Winery",
+    "lat": 38.11488,
+    "lng": -121.37262,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -783,9 +785,7 @@
       5,
       6,
       0
-    ],
-    "lat": 38.11488,
-    "lng": -121.37262
+    ]
   },
   {
     "id": "stockton-greek-food-festival",
@@ -796,6 +796,8 @@
     "city": "Stockton",
     "neighborhood": null,
     "geocodeQuery": "920 West March Lane, Stockton, California",
+    "lat": 37.98951,
+    "lng": -121.31638,
     "cost": {
       "free": null,
       "minPerPerson": null,
@@ -823,9 +825,7 @@
     "nextDates": null,
     "dailyStart": null,
     "dailyEnd": null,
-    "daysOfWeek": null,
-    "lat": 37.98951,
-    "lng": -121.31638
+    "daysOfWeek": null
   },
   {
     "id": "stockton-chinese-new-year-festival",
@@ -836,6 +836,8 @@
     "city": "Stockton",
     "neighborhood": null,
     "geocodeQuery": "Stockton, California",
+    "lat": 37.9577,
+    "lng": -121.29078,
     "cost": {
       "free": null,
       "minPerPerson": null,
@@ -864,9 +866,7 @@
     "nextDates": null,
     "dailyStart": null,
     "dailyEnd": null,
-    "daysOfWeek": null,
-    "lat": 37.9577,
-    "lng": -121.29078
+    "daysOfWeek": null
   },
   {
     "id": "tracy-downtown-wine-stroll",
@@ -960,6 +960,8 @@
     "city": "Stockton",
     "neighborhood": "Miracle Mile",
     "geocodeQuery": "2045 Pacific Avenue, Stockton, California",
+    "lat": 37.97073,
+    "lng": -121.29994,
     "cost": {
       "free": null,
       "minPerPerson": null,
@@ -988,9 +990,7 @@
     "nextDates": null,
     "dailyStart": null,
     "dailyEnd": null,
-    "daysOfWeek": null,
-    "lat": 37.97073,
-    "lng": -121.29994
+    "daysOfWeek": null
   },
   {
     "id": "cosumnes-sandhill-crane-guided-tours-galt",
@@ -1001,6 +1001,8 @@
     "city": "Galt",
     "neighborhood": null,
     "geocodeQuery": "13501 Franklin Boulevard, Galt, California",
+    "lat": 38.27576,
+    "lng": -121.43919,
     "cost": {
       "free": null,
       "minPerPerson": null,
@@ -1038,9 +1040,7 @@
     "dailyEnd": null,
     "daysOfWeek": [
       6
-    ],
-    "lat": 38.27576,
-    "lng": -121.43919
+    ]
   },
   {
     "id": "modesto-on-ice",
@@ -1051,6 +1051,8 @@
     "city": "Modesto",
     "neighborhood": "Downtown",
     "geocodeQuery": "K Street & 11th Street, Modesto, California",
+    "lat": 37.64003,
+    "lng": -120.99821,
     "cost": {
       "free": false,
       "minPerPerson": 19,
@@ -1084,9 +1086,7 @@
     },
     "dailyStart": "10:00",
     "dailyEnd": null,
-    "daysOfWeek": null,
-    "lat": 37.64003,
-    "lng": -120.99821
+    "daysOfWeek": null
   },
   {
     "id": "manteca-watermelon-street-fair",
@@ -1097,6 +1097,8 @@
     "city": "Manteca",
     "neighborhood": "Downtown",
     "geocodeQuery": "Manteca Library, Manteca, California",
+    "lat": 37.79875,
+    "lng": -121.21976,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -1127,9 +1129,7 @@
     },
     "dailyStart": null,
     "dailyEnd": null,
-    "daysOfWeek": null,
-    "lat": 37.79875,
-    "lng": -121.21976
+    "daysOfWeek": null
   },
   {
     "id": "ripon-main-street-day",
@@ -1140,6 +1140,8 @@
     "city": "Ripon",
     "neighborhood": "Downtown",
     "geocodeQuery": "Main Street & Acacia Avenue, Ripon, California",
+    "lat": 37.73936,
+    "lng": -121.123,
     "cost": {
       "free": null,
       "minPerPerson": null,
@@ -1171,9 +1173,7 @@
     },
     "dailyStart": "09:00",
     "dailyEnd": "15:00",
-    "daysOfWeek": null,
-    "lat": 37.73936,
-    "lng": -121.123
+    "daysOfWeek": null
   },
   {
     "id": "american-graffiti-festival-modesto",
@@ -1184,6 +1184,8 @@
     "city": "Modesto",
     "neighborhood": null,
     "geocodeQuery": "2201 Blue Gum Avenue, Modesto, California",
+    "lat": 37.66094,
+    "lng": -121.0386,
     "cost": {
       "free": null,
       "minPerPerson": null,
@@ -1215,9 +1217,7 @@
     },
     "dailyStart": null,
     "dailyEnd": null,
-    "daysOfWeek": null,
-    "lat": 37.66094,
-    "lng": -121.0386
+    "daysOfWeek": null
   },
   {
     "id": "san-joaquin-county-winter-fair-stockton",
@@ -1228,6 +1228,8 @@
     "city": "Stockton",
     "neighborhood": null,
     "geocodeQuery": "1658 South Airport Way, Stockton, California",
+    "lat": 37.93613,
+    "lng": -121.26775,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -1259,9 +1261,7 @@
     },
     "dailyStart": null,
     "dailyEnd": "21:00",
-    "daysOfWeek": null,
-    "lat": 37.93613,
-    "lng": -121.26775
+    "daysOfWeek": null
   },
   {
     "id": "festival-of-trees-micke-grove-lodi",
@@ -1272,6 +1272,8 @@
     "city": "Lodi",
     "neighborhood": null,
     "geocodeQuery": "11793 North Micke Grove Road, Lodi, California",
+    "lat": 38.08106,
+    "lng": -121.26931,
     "cost": {
       "free": null,
       "minPerPerson": null,
@@ -1300,8 +1302,6 @@
     "nextDates": null,
     "dailyStart": null,
     "dailyEnd": null,
-    "daysOfWeek": null,
-    "lat": 38.08106,
-    "lng": -121.26931
+    "daysOfWeek": null
   }
 ]

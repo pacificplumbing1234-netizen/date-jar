@@ -1,0 +1,81 @@
+{
+  "date": "2026-12-15",
+  "area": "redding",
+  "startedAt": "2026-12-15T10:06:00.332Z",
+  "dry": false,
+  "model": "claude-haiku-5-5",
+  "tag": {
+    "input": 21,
+    "batches": 1,
+    "failedBatches": 0,
+    "skipped": 0,
+    "tagged": 21,
+    "kept": 5
+  },
+  "pages": {
+    "asked": 2,
+    "times": 0,
+    "prices": 0,
+    "places": 2,
+    "matched": 1,
+    "again": 0,
+    "off": 0,
+    "notAllowed": 0,
+    "failed": 0,
+    "waiting": 0
+  },
+  "counts": {
+    "inbox": 68,
+    "undated": 18,
+    "past": 8,
+    "tooFar": 0,
+    "hidden": 0,
+    "confirmedRules": 2,
+    "listings": 40
+  },
+  "newEvents": [
+    "6 [hike-short] Anderson Walking Club (rd-anderson)",
+    "6 [game-cafe] Magic the Gathering LFG Night (rd-redding)",
+    "6 [seasonal] Citrus Sun-catcher Workshop (rd-redding)",
+    "6 [seasonal] Make Your Own Ornament (rd-redding)",
+    "7 [game-cafe] Xtreme Music Bingo at the Brewery! (rd-redding)"
+  ],
+  "rejected": [
+    "3 Prescription Pets: Too little detail to judge",
+    "3 NorCal OUTReach Project Potluck: Community group potluck, too little detail",
+    "3 Queerokee: Too little detail to judge",
+    "2 Yoga Class: Multi-week class series",
+    "1 NAMI Shasta County's Family Support Group: Support group, not a date",
+    "1 NorCal OUTReach Young Adults Youth Group: Recurring youth support group, not a date",
+    "1 Caregiver Support Group: Caregiver support group, not a date",
+    "1 NorCal OUTReach Youth Group: Recurring youth support group, not a date",
+    "1 Mother to Mother Group: Support group, not a date",
+    "1 Conversations of Hope: Support group, not a date",
+    "1 Ally Group: Peer group, not a date",
+    "0 Housing Authority Special Meeting: Board or council meeting, not a date",
+    "0 City Council Meeting: Council meeting, not a date",
+    "0 Saturday \"Farmers Market\" River Park: Outside Shasta County (Red Bluff)",
+    "0 Family Holiday Potluck with La Leche League: Family-only breastfeeding potluck",
+    "0 GUSD Winter Break Meals: School meal program for kids"
+  ],
+  "confirmedRules": [
+    "first-fridays-downtown-redding 2027-01-01"
+  ],
+  "unknownZones": [],
+  "totals": {
+    "events": 11,
+    "next14Days": 10
+  },
+  "usage": {
+    "calls": 11,
+    "inputTokens": 49135,
+    "outputTokens": 84143,
+    "cacheReadTokens": 0,
+    "cacheWriteTokens": 39566,
+    "estimatedCostUsd": 0.0519
+  },
+  "warnings": [
+    "only 10 date-worthy events in the next 14 days (target 25). If this lasts three days, add sources before loosening the bar."
+  ],
+  "finishedAt": "2026-12-15T10:10:00.702Z"
+}

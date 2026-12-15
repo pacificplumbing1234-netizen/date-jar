@@ -235,6 +235,8 @@
     "city": "San Francisco",
     "neighborhood": "Embarcadero",
     "geocodeQuery": "Ferry Building, San Francisco, California",
+    "lat": 37.79555,
+    "lng": -122.39347,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -264,9 +266,7 @@
     "endTime": "14:00",
     "monthsOff": [],
     "seasonStart": null,
-    "seasonEnd": null,
-    "lat": 37.79555,
-    "lng": -122.39347
+    "seasonEnd": null
   },
   {
     "id": "sf-alemany-farmers-market",
@@ -277,6 +277,8 @@
     "city": "San Francisco",
     "neighborhood": "Bernal Heights",
     "geocodeQuery": "100 Alemany Boulevard, San Francisco, California",
+    "lat": 37.73694,
+    "lng": -122.40892,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -306,9 +308,7 @@
     "endTime": "14:00",
     "monthsOff": [],
     "seasonStart": null,
-    "seasonEnd": null,
-    "lat": 37.73694,
-    "lng": -122.40892
+    "seasonEnd": null
   },
   {
     "id": "sf-fort-mason-center-farmers-market",
@@ -319,6 +319,8 @@
     "city": "San Francisco",
     "neighborhood": "Marina",
     "geocodeQuery": "2 Marina Boulevard, San Francisco, California",
+    "lat": 37.80689,
+    "lng": -122.43221,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -348,9 +350,7 @@
     "endTime": "13:30",
     "monthsOff": [],
     "seasonStart": null,
-    "seasonEnd": null,
-    "lat": 37.80689,
-    "lng": -122.43221
+    "seasonEnd": null
   },
   {
     "id": "sf-divisadero-farmers-market",
@@ -361,6 +361,8 @@
     "city": "San Francisco",
     "neighborhood": "NoPa",
     "geocodeQuery": "1377 Fell Street, San Francisco, California",
+    "lat": 37.77333,
+    "lng": -122.44047,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -390,9 +392,7 @@
     "endTime": "13:00",
     "monthsOff": [],
     "seasonStart": null,
-    "seasonEnd": null,
-    "lat": 37.77333,
-    "lng": -122.44047
+    "seasonEnd": null
   },
   {
     "id": "sf-inner-sunset-farmers-market",
@@ -403,6 +403,8 @@
     "city": "San Francisco",
     "neighborhood": "Inner Sunset",
     "geocodeQuery": "1315 8th Avenue, San Francisco, California",
+    "lat": 37.76374,
+    "lng": -122.46542,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -432,9 +434,7 @@
     "endTime": "13:00",
     "monthsOff": [],
     "seasonStart": null,
-    "seasonEnd": null,
-    "lat": 37.76374,
-    "lng": -122.46542
+    "seasonEnd": null
   },
   {
     "id": "sf-hayes-valley-farmers-market",
@@ -445,6 +445,8 @@
     "city": "San Francisco",
     "neighborhood": "Hayes Valley",
     "geocodeQuery": "450 Hayes Street, San Francisco, California",
+    "lat": 37.77703,
+    "lng": -122.42388,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -474,9 +476,7 @@
     "endTime": "14:00",
     "monthsOff": [],
     "seasonStart": null,
-    "seasonEnd": null,
-    "lat": 37.77703,
-    "lng": -122.42388
+    "seasonEnd": null
   },
   {
     "id": "sf-castro-farmers-market",
@@ -487,6 +487,8 @@
     "city": "San Francisco",
     "neighborhood": "Castro",
     "geocodeQuery": "270 Noe Street, San Francisco, California",
+    "lat": 37.76469,
+    "lng": -122.43336,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -516,9 +518,7 @@
     "endTime": "19:00",
     "monthsOff": [],
     "seasonStart": "03-31",
-    "seasonEnd": "11-24",
-    "lat": 37.76469,
-    "lng": -122.43336
+    "seasonEnd": "11-24"
   },
   {
     "id": "sf-mission-community-market",
@@ -529,6 +529,8 @@
     "city": "San Francisco",
     "neighborhood": "Mission",
     "geocodeQuery": "22nd Street, Mission District, San Francisco, California",
+    "lat": 37.75517,
+    "lng": -122.42322,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -558,9 +560,7 @@
     "endTime": "19:00",
     "monthsOff": [],
     "seasonStart": "03-18",
-    "seasonEnd": "10-31",
-    "lat": 37.75517,
-    "lng": -122.42322
+    "seasonEnd": "10-31"
   },
   {
     "id": "sf-clement-street-farmers-market",
@@ -571,6 +571,8 @@
     "city": "San Francisco",
     "neighborhood": "Inner Richmond",
     "geocodeQuery": "244 Clement Street, San Francisco, California",
+    "lat": 37.78315,
+    "lng": -122.46171,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -600,9 +602,7 @@
     "endTime": "14:00",
     "monthsOff": [],
     "seasonStart": null,
-    "seasonEnd": null,
-    "lat": 37.78315,
-    "lng": -122.46171
+    "seasonEnd": null
   },
   {
     "id": "sausalito-sunday-farmers-market",
@@ -613,6 +613,8 @@
     "city": "Sausalito",
     "neighborhood": null,
     "geocodeQuery": "1600 Bridgeway, Sausalito, California",
+    "lat": 37.86095,
+    "lng": -122.48859,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -642,9 +644,7 @@
     "endTime": "14:00",
     "monthsOff": [],
     "seasonStart": null,
-    "seasonEnd": null,
-    "lat": 37.86095,
-    "lng": -122.48859
+    "seasonEnd": null
   },
   {
     "id": "sausalito-art-and-harbor-days",
@@ -655,6 +655,8 @@
     "city": "Sausalito",
     "neighborhood": "Downtown",
     "geocodeQuery": "Gabrielson Park, Sausalito, California",
+    "lat": 37.85718,
+    "lng": -122.47901,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -685,9 +687,7 @@
     "endTime": "17:00",
     "monthsOff": [],
     "seasonStart": null,
-    "seasonEnd": null,
-    "lat": 37.85718,
-    "lng": -122.47901
+    "seasonEnd": null
   },
   {
     "id": "sausalito-jazz-and-blues-by-the-bay",
@@ -698,6 +698,8 @@
     "city": "Sausalito",
     "neighborhood": "Downtown",
     "geocodeQuery": "Gabrielson Park, Sausalito, California",
+    "lat": 37.85718,
+    "lng": -122.47901,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -728,9 +730,7 @@
     "endTime": "20:00",
     "monthsOff": [],
     "seasonStart": null,
-    "seasonEnd": null,
-    "lat": 37.85718,
-    "lng": -122.47901
+    "seasonEnd": null
   },
   {
     "id": "sf-botanical-garden-free-second-tuesday",
@@ -741,6 +741,8 @@
     "city": "San Francisco",
     "neighborhood": "Golden Gate Park",
     "geocodeQuery": "1199 9th Avenue, San Francisco, California",
+    "lat": 37.76659,
+    "lng": -122.46728,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -771,9 +773,7 @@
     "endTime": "17:00",
     "monthsOff": [],
     "seasonStart": null,
-    "seasonEnd": null,
-    "lat": 37.76659,
-    "lng": -122.46728
+    "seasonEnd": null
   },
   {
     "id": "sf-motown-on-mondays-madrone",
@@ -784,6 +784,8 @@
     "city": "San Francisco",
     "neighborhood": "Western Addition",
     "geocodeQuery": "500 Divisadero Street, San Francisco, California",
+    "lat": 37.77424,
+    "lng": -122.4374,
     "cost": {
       "free": false,
       "minPerPerson": 0,
@@ -798,7 +800,7 @@
     ],
     "minutes": 150,
     "exceptions": [],
-    "lastConfirmed": "2026-12-14",
+    "lastConfirmed": "2026-12-15",
     "confirmPattern": "motown on mondays",
     "summary": "A weekly Monday dance night of Motown originals and remixes with DJ Gordo Cabeza at a Divisadero art bar.",
     "note": "Music starts at 7 PM and runs to 1:30 AM; the bar opens at 4 PM. 21 and over.",
@@ -814,8 +816,10 @@
     "monthsOff": [],
     "seasonStart": null,
     "seasonEnd": null,
-    "lat": 37.77424,
-    "lng": -122.4374
+    "confirmedDates": [
+      "2026-12-21",
+      "2026-12-28"
+    ]
   },
   {
     "id": "sf-moad-free-second-saturday",
@@ -826,6 +830,8 @@
     "city": "San Francisco",
     "neighborhood": "SoMa",
     "geocodeQuery": "685 Mission Street, San Francisco, California",
+    "lat": 37.78647,
+    "lng": -122.40147,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -856,9 +862,7 @@
     "endTime": "17:00",
     "monthsOff": [],
     "seasonStart": null,
-    "seasonEnd": null,
-    "lat": 37.78647,
-    "lng": -122.40147
+    "seasonEnd": null
   },
   {
     "id": "sf-golden-gate-park-band-sunday-concerts",
@@ -869,6 +873,8 @@
     "city": "San Francisco",
     "neighborhood": "Golden Gate Park",
     "geocodeQuery": "Spreckels Temple of Music",
+    "lat": 37.76988,
+    "lng": -122.46859,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -901,9 +907,7 @@
     "endTime": "14:30",
     "monthsOff": [],
     "seasonStart": "04-25",
-    "seasonEnd": "09-30",
-    "lat": 37.76988,
-    "lng": -122.46859
+    "seasonEnd": "09-30"
   },
   {
     "id": "sf-city-guides-hitchcock-walking-tour",
@@ -958,6 +962,8 @@
     "city": "San Francisco",
     "neighborhood": "North Beach",
     "geocodeQuery": "435 Broadway, San Francisco, California",
+    "lat": 37.79785,
+    "lng": -122.4045,
     "cost": {
       "free": false,
       "minPerPerson": 5,
@@ -991,9 +997,7 @@
     "endTime": "23:30",
     "monthsOff": [],
     "seasonStart": null,
-    "seasonEnd": null,
-    "lat": 37.79785,
-    "lng": -122.4045
+    "seasonEnd": null
   },
   {
     "id": "sf-arion-press-tour-second-thursday",
@@ -1004,6 +1008,8 @@
     "city": "San Francisco",
     "neighborhood": "Marina",
     "geocodeQuery": "2 Marina Boulevard, San Francisco, California",
+    "lat": 37.80689,
+    "lng": -122.43221,
     "cost": {
       "free": false,
       "minPerPerson": 15,
@@ -1034,9 +1040,7 @@
     "endTime": "18:15",
     "monthsOff": [],
     "seasonStart": null,
-    "seasonEnd": null,
-    "lat": 37.80689,
-    "lng": -122.43221
+    "seasonEnd": null
   },
   {
     "id": "sf-arion-press-tour-third-saturday",
@@ -1047,6 +1051,8 @@
     "city": "San Francisco",
     "neighborhood": "Marina",
     "geocodeQuery": "2 Marina Boulevard, San Francisco, California",
+    "lat": 37.80689,
+    "lng": -122.43221,
     "cost": {
       "free": false,
       "minPerPerson": 15,
@@ -1077,9 +1083,7 @@
     "endTime": "15:45",
     "monthsOff": [],
     "seasonStart": null,
-    "seasonEnd": null,
-    "lat": 37.80689,
-    "lng": -122.43221
+    "seasonEnd": null
   },
   {
     "id": "sf-ybca-free-wednesdays",
@@ -1090,6 +1094,8 @@
     "city": "San Francisco",
     "neighborhood": "SoMa",
     "geocodeQuery": "701 Mission Street, San Francisco, California",
+    "lat": 37.78623,
+    "lng": -122.40219,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -1119,9 +1125,7 @@
     "endTime": "20:00",
     "monthsOff": [],
     "seasonStart": null,
-    "seasonEnd": null,
-    "lat": 37.78623,
-    "lng": -122.40219
+    "seasonEnd": null
   },
   {
     "id": "sf-pier-party-at-sunset",
@@ -1132,6 +1136,8 @@
     "city": "San Francisco",
     "neighborhood": "Fisherman's Wharf",
     "geocodeQuery": "Taylor Street and Jefferson Street, San Francisco, California",
+    "lat": 37.80832,
+    "lng": -122.4154,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -1162,9 +1168,7 @@
     "endTime": null,
     "monthsOff": [],
     "seasonStart": "06-01",
-    "seasonEnd": "09-30",
-    "lat": 37.80832,
-    "lng": -122.4154
+    "seasonEnd": "09-30"
   },
   {
     "id": "sf-pier-party-second-saturday",
@@ -1175,6 +1179,8 @@
     "city": "San Francisco",
     "neighborhood": "Fisherman's Wharf",
     "geocodeQuery": "Fisherman's Wharf, San Francisco",
+    "lat": 37.80813,
+    "lng": -122.41659,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -1204,8 +1210,6 @@
     "endTime": null,
     "monthsOff": [],
     "seasonStart": "06-01",
-    "seasonEnd": "09-30",
-    "lat": 37.80813,
-    "lng": -122.41659
+    "seasonEnd": "09-30"
   }
 ]

@@ -194,7 +194,7 @@
     ],
     "minutes": 120,
     "exceptions": [],
-    "lastConfirmed": "2026-12-13",
+    "lastConfirmed": "2026-12-15",
     "confirmPattern": "first friday",
     "summary": "Downtown Redding's monthly evening of art, live music, pop-ups and shops open late.",
     "note": "Viva Downtown's page gives no hours. January's first Friday is New Year's Day; check before going that night.",
@@ -210,7 +210,10 @@
     "endTime": null,
     "monthsOff": [],
     "seasonStart": null,
-    "seasonEnd": null
+    "seasonEnd": null,
+    "confirmedDates": [
+      "2027-01-01"
+    ]
   },
   {
     "id": "shasta-unplugged-fall-river-shasta-lake",
@@ -655,7 +658,7 @@
     ],
     "minutes": 90,
     "exceptions": [],
-    "lastConfirmed": "2026-12-13",
+    "lastConfirmed": "2026-12-15",
     "confirmPattern": "open mic",
     "summary": "Read your own poem, a favorite, or just listen.",
     "note": "Third Wednesday of each month, 7 to 8:30pm. Small and low key.",
@@ -685,6 +688,8 @@
     "city": "Redding",
     "neighborhood": null,
     "geocodeQuery": "2040 Waldon Street, Redding, California",
+    "lat": 40.57955,
+    "lng": -122.39174,
     "cost": {
       "free": null,
       "minPerPerson": null,
@@ -714,9 +719,7 @@
     "endTime": "20:00",
     "monthsOff": [],
     "seasonStart": null,
-    "seasonEnd": null,
-    "lat": 40.57955,
-    "lng": -122.39174
+    "seasonEnd": null
   },
   {
     "id": "post-office-saloon-trivia-redding",
@@ -727,6 +730,8 @@
     "city": "Redding",
     "neighborhood": "Downtown",
     "geocodeQuery": "1636 Market Street, Redding, California",
+    "lat": 40.58282,
+    "lng": -122.39081,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -756,9 +761,7 @@
     "endTime": "20:00",
     "monthsOff": [],
     "seasonStart": null,
-    "seasonEnd": null,
-    "lat": 40.58282,
-    "lng": -122.39081
+    "seasonEnd": null
   },
   {
     "id": "woodys-brewing-trivia-redding",
@@ -769,6 +772,8 @@
     "city": "Redding",
     "neighborhood": "Downtown",
     "geocodeQuery": "1257 Oregon Street, Redding, California",
+    "lat": 40.58601,
+    "lng": -122.39509,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -798,9 +803,7 @@
     "endTime": "20:00",
     "monthsOff": [],
     "seasonStart": null,
-    "seasonEnd": null,
-    "lat": 40.58601,
-    "lng": -122.39509
+    "seasonEnd": null
   },
   {
     "id": "step-by-step-ballroom-tuesdays-redding",
@@ -811,6 +814,8 @@
     "city": "Redding",
     "neighborhood": "Downtown",
     "geocodeQuery": "1313 Market Street, Redding, California",
+    "lat": 40.58621,
+    "lng": -122.3913,
     "cost": {
       "free": false,
       "minPerPerson": null,
@@ -844,8 +849,6 @@
       8
     ],
     "seasonStart": null,
-    "seasonEnd": null,
-    "lat": 40.58621,
-    "lng": -122.3913
+    "seasonEnd": null
   }
 ]

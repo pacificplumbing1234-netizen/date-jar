@@ -8,6 +8,8 @@
     "city": "Stockton",
     "neighborhood": "Downtown",
     "geocodeQuery": "255 South Sutter Street, Stockton, California",
+    "lat": 37.95117,
+    "lng": -121.28538,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -37,9 +39,7 @@
     "endTime": "09:30",
     "monthsOff": [],
     "seasonStart": null,
-    "seasonEnd": null,
-    "lat": 37.95117,
-    "lng": -121.28538
+    "seasonEnd": null
   },
   {
     "id": "tracy-saturday-farmers-market",
@@ -50,6 +50,8 @@
     "city": "Tracy",
     "neighborhood": "Downtown",
     "geocodeQuery": "Tracy Farmers Market",
+    "lat": 37.73661,
+    "lng": -121.44334,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -64,7 +66,7 @@
     ],
     "minutes": 60,
     "exceptions": [],
-    "lastConfirmed": "2026-12-14",
+    "lastConfirmed": "2026-12-15",
     "confirmPattern": "tracy farmers market",
     "summary": "Year round Saturday morning market on Central Avenue in downtown Tracy: fruit, vegetables, flowers and pastries.",
     "note": "Run by the Tracy City Center Association. The location is the one its event listing gives.",
@@ -80,8 +82,11 @@
     "monthsOff": [],
     "seasonStart": null,
     "seasonEnd": null,
-    "lat": 37.73661,
-    "lng": -121.44334
+    "confirmedDates": [
+      "2026-12-19",
+      "2026-12-26",
+      "2027-01-02"
+    ]
   },
   {
     "id": "lodi-thursday-farmers-market",
@@ -92,6 +97,8 @@
     "city": "Lodi",
     "neighborhood": "Downtown",
     "geocodeQuery": "School Street, Lodi, California",
+    "lat": 38.12304,
+    "lng": -121.27447,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -130,9 +137,7 @@
       12
     ],
     "seasonStart": null,
-    "seasonEnd": null,
-    "lat": 38.12304,
-    "lng": -121.27447
+    "seasonEnd": null
   },
   {
     "id": "ripon-thursday-farmers-market",
@@ -143,6 +148,8 @@
     "city": "Ripon",
     "neighborhood": null,
     "geocodeQuery": "929 West Main Street, Ripon, California",
+    "lat": 37.7395,
+    "lng": -121.13351,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -180,9 +187,7 @@
       12
     ],
     "seasonStart": null,
-    "seasonEnd": null,
-    "lat": 37.7395,
-    "lng": -121.13351
+    "seasonEnd": null
   },
   {
     "id": "haggin-museum-free-first-saturday-stockton",
@@ -193,6 +198,8 @@
     "city": "Stockton",
     "neighborhood": "Victory Park",
     "geocodeQuery": "1201 North Pershing Avenue, Stockton, California",
+    "lat": 37.96065,
+    "lng": -121.31387,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -223,9 +230,7 @@
     "endTime": "17:00",
     "monthsOff": [],
     "seasonStart": null,
-    "seasonEnd": null,
-    "lat": 37.96065,
-    "lng": -121.31387
+    "seasonEnd": null
   },
   {
     "id": "lodi-music-in-the-park",
@@ -236,6 +241,8 @@
     "city": "Lodi",
     "neighborhood": null,
     "geocodeQuery": "125 South Hutchins Street, Lodi, California",
+    "lat": 38.13286,
+    "lng": -121.27929,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -275,9 +282,7 @@
       12
     ],
     "seasonStart": null,
-    "seasonEnd": null,
-    "lat": 38.13286,
-    "lng": -121.27929
+    "seasonEnd": null
   },
   {
     "id": "take-5-jazz-club-stockton",
@@ -288,6 +293,8 @@
     "city": "Stockton",
     "neighborhood": "Miracle Mile",
     "geocodeQuery": "157 West Adams Street, Stockton, California",
+    "lat": 37.97353,
+    "lng": -121.29695,
     "cost": {
       "free": false,
       "minPerPerson": 15,
@@ -317,9 +324,7 @@
     "endTime": "21:00",
     "monthsOff": [],
     "seasonStart": null,
-    "seasonEnd": null,
-    "lat": 37.97353,
-    "lng": -121.29695
+    "seasonEnd": null
   },
   {
     "id": "morgan-territory-trivia-wednesday-tracy",
@@ -330,6 +335,8 @@
     "city": "Tracy",
     "neighborhood": null,
     "geocodeQuery": "1885 North MacArthur Drive, Tracy, California",
+    "lat": 37.74728,
+    "lng": -121.41281,
     "cost": {
       "free": null,
       "minPerPerson": null,
@@ -359,9 +366,7 @@
     "endTime": "20:30",
     "monthsOff": [],
     "seasonStart": null,
-    "seasonEnd": null,
-    "lat": 37.74728,
-    "lng": -121.41281
+    "seasonEnd": null
   },
   {
     "id": "contentment-brewing-monday-bingo-modesto",
@@ -372,6 +377,8 @@
     "city": "Modesto",
     "neighborhood": null,
     "geocodeQuery": "208 Campus Way, Modesto, California",
+    "lat": 37.64796,
+    "lng": -121.00927,
     "cost": {
       "free": null,
       "minPerPerson": null,
@@ -401,9 +408,7 @@
     "endTime": null,
     "monthsOff": [],
     "seasonStart": null,
-    "seasonEnd": null,
-    "lat": 37.64796,
-    "lng": -121.00927
+    "seasonEnd": null
   },
   {
     "id": "lumberyard-cellars-second-saturday-music-escalon",
@@ -414,6 +419,8 @@
     "city": "Escalon",
     "neighborhood": null,
     "geocodeQuery": "1455 1st Street, Escalon, California",
+    "lat": 37.79493,
+    "lng": -120.99397,
     "cost": {
       "free": null,
       "minPerPerson": null,
@@ -444,9 +451,7 @@
     "endTime": null,
     "monthsOff": [],
     "seasonStart": null,
-    "seasonEnd": null,
-    "lat": 37.79493,
-    "lng": -120.99397
+    "seasonEnd": null
   },
   {
     "id": "cosumnes-ducks-in-scopes-second-saturday-galt",
@@ -457,6 +462,8 @@
     "city": "Galt",
     "neighborhood": null,
     "geocodeQuery": "13501 Franklin Boulevard, Galt, California",
+    "lat": 38.27576,
+    "lng": -121.43919,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -496,9 +503,7 @@
       10
     ],
     "seasonStart": null,
-    "seasonEnd": null,
-    "lat": 38.27576,
-    "lng": -121.43919
+    "seasonEnd": null
   },
   {
     "id": "cosumnes-ducks-in-scopes-fourth-saturday-galt",
@@ -509,6 +514,8 @@
     "city": "Galt",
     "neighborhood": null,
     "geocodeQuery": "13501 Franklin Boulevard, Galt, California",
+    "lat": 38.27576,
+    "lng": -121.43919,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -548,8 +555,6 @@
       10
     ],
     "seasonStart": null,
-    "seasonEnd": null,
-    "lat": 38.27576,
-    "lng": -121.43919
+    "seasonEnd": null
   }
 ]

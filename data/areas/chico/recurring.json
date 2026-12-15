@@ -707,7 +707,7 @@
     ],
     "minutes": 120,
     "exceptions": [],
-    "lastConfirmed": "2026-12-13",
+    "lastConfirmed": "2026-12-15",
     "confirmPattern": "music by the still house",
     "summary": "Local live music every Friday night with craft cocktails at the Golden Beaver distillery's Park Avenue Still House.",
     "note": "The site shows two start times: the Still House page says Fridays from 8pm, its events calendar lists 7:30pm. The Still House closes at 10pm Fridays. Its calendar still lists December 25 and January 1.",
@@ -738,6 +738,8 @@
     "city": "Chico",
     "neighborhood": "Park Avenue",
     "geocodeQuery": "2420 Park Avenue, Chico, California",
+    "lat": 39.71727,
+    "lng": -121.81968,
     "cost": {
       "free": null,
       "minPerPerson": null,
@@ -752,7 +754,7 @@
     ],
     "minutes": 120,
     "exceptions": [],
-    "lastConfirmed": "2026-12-14",
+    "lastConfirmed": "2026-12-15",
     "confirmPattern": "trivia night",
     "summary": "Team trivia every Wednesday at the Golden Beaver distillery's tasting room, with craft cocktails and a bottle for the winners.",
     "note": "Every Wednesday, 7 to 9pm. The site lists no holiday break; its calendar still shows December 23 and 30. The Still House is closed Mondays and Tuesdays.",
@@ -768,8 +770,12 @@
     "monthsOff": [],
     "seasonStart": null,
     "seasonEnd": null,
-    "lat": 39.71727,
-    "lng": -121.81968
+    "confirmedDates": [
+      "2026-12-16",
+      "2026-12-23",
+      "2026-12-26",
+      "2026-12-30"
+    ]
   },
   {
     "id": "chico-womens-club-monday-west-coast-swing",
@@ -780,6 +786,8 @@
     "city": "Chico",
     "neighborhood": "Downtown",
     "geocodeQuery": "592 East 3rd Street, Chico, California",
+    "lat": 39.73274,
+    "lng": -121.8351,
     "cost": {
       "free": null,
       "minPerPerson": null,
@@ -810,9 +818,7 @@
     "endTime": "22:00",
     "monthsOff": [],
     "seasonStart": null,
-    "seasonEnd": null,
-    "lat": 39.73274,
-    "lng": -121.8351
+    "seasonEnd": null
   },
   {
     "id": "chico-womens-club-tuesday-line-dancing",
@@ -823,6 +829,8 @@
     "city": "Chico",
     "neighborhood": "Downtown",
     "geocodeQuery": "592 East 3rd Street, Chico, California",
+    "lat": 39.73274,
+    "lng": -121.8351,
     "cost": {
       "free": false,
       "minPerPerson": 5,
@@ -852,9 +860,7 @@
     "endTime": "19:00",
     "monthsOff": [],
     "seasonStart": null,
-    "seasonEnd": null,
-    "lat": 39.73274,
-    "lng": -121.8351
+    "seasonEnd": null
   },
   {
     "id": "chico-womens-club-wednesday-line-dancing",
@@ -865,6 +871,8 @@
     "city": "Chico",
     "neighborhood": "Downtown",
     "geocodeQuery": "592 East 3rd Street, Chico, California",
+    "lat": 39.73274,
+    "lng": -121.8351,
     "cost": {
       "free": false,
       "minPerPerson": 5,
@@ -894,9 +902,7 @@
     "endTime": "19:00",
     "monthsOff": [],
     "seasonStart": null,
-    "seasonEnd": null,
-    "lat": 39.73274,
-    "lng": -121.8351
+    "seasonEnd": null
   },
   {
     "id": "gather-thursday-trivia-chico",
@@ -907,6 +913,8 @@
     "city": "Chico",
     "neighborhood": null,
     "geocodeQuery": "196 Cohasset Road, Chico, California",
+    "lat": 39.75144,
+    "lng": -121.85418,
     "cost": {
       "free": null,
       "minPerPerson": null,
@@ -936,9 +944,7 @@
     "endTime": "20:00",
     "monthsOff": [],
     "seasonStart": null,
-    "seasonEnd": null,
-    "lat": 39.75144,
-    "lng": -121.85418
+    "seasonEnd": null
   },
   {
     "id": "altacal-monthly-program-chico",
@@ -949,6 +955,8 @@
     "city": "Chico",
     "neighborhood": null,
     "geocodeQuery": "1968 East 8th Street, Chico, California",
+    "lat": 39.74493,
+    "lng": -121.8076,
     "cost": {
       "free": null,
       "minPerPerson": null,
@@ -984,8 +992,6 @@
       12
     ],
     "seasonStart": null,
-    "seasonEnd": null,
-    "lat": 39.74493,
-    "lng": -121.8076
+    "seasonEnd": null
   }
 ]

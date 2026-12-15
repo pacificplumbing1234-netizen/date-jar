@@ -1,75 +1,6 @@
 {
-  "generatedAt": "2026-12-14T03:47:33.536Z",
+  "generatedAt": "2026-12-15T10:06:00.332Z",
   "events": [
-    {
-      "id": "ev-fda85f779d",
-      "kind": "holiday-market-lights",
-      "title": "Holiday Makers Market at Fall River Brewery",
-      "occurrences": [
-        {
-          "start": "2026-12-13T08:00:00.000Z"
-        }
-      ],
-      "venue": "Fall River Brewing Co. Brewery",
-      "address": "4001 Eastside Road, Redding",
-      "city": "Redding",
-      "neighborhood": null,
-      "zone": "rd-downtown-redding",
-      "lat": 40.55836,
-      "lng": -122.38666,
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "either",
-      "vibes": [
-        "cozy",
-        "social"
-      ],
-      "minutes": null,
-      "dateScore": 7,
-      "summary": "A holiday makers market at Fall River Brewing Company on December 13.",
-      "url": "https://visitredding.com/events-in-redding-ca/holiday-makers-market-at-fall-river-brewery/",
-      "source": "visitredding",
-      "sponsored": false,
-      "firstSeen": "2026-12-13"
-    },
-    {
-      "id": "ev-a371c1580a",
-      "kind": "seasonal",
-      "title": "Cookie Swap at Baileys Book Nook",
-      "occurrences": [
-        {
-          "start": "2026-12-13T08:00:00.000Z"
-        }
-      ],
-      "venue": "Baileys Book Nook",
-      "city": "Redding",
-      "neighborhood": null,
-      "zone": "rd-redding",
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "cozy",
-        "social"
-      ],
-      "minutes": null,
-      "dateScore": 6,
-      "summary": "A December cookie swap at a Redding bookstore, where you trade homemade cookies and browse the shelves.",
-      "url": "https://visitredding.com/events-in-redding-ca/cookie-swap-at-baileys-book-nook/",
-      "source": "visitredding",
-      "sponsored": false,
-      "firstSeen": "2026-12-13"
-    },
     {
       "id": "ev-bdae5331c7",
       "kind": "holiday-market-lights",
@@ -102,6 +33,194 @@
       "source": "cityofshastalake",
       "sponsored": false,
       "firstSeen": "2026-12-13"
+    },
+    {
+      "id": "ev-ddfe015df0",
+      "kind": "seasonal",
+      "title": "Citrus Sun-catcher Workshop",
+      "occurrences": [
+        {
+          "start": "2026-12-15T08:00:00.000Z"
+        }
+      ],
+      "venue": "2928 Churn Creek Rd.",
+      "city": "Redding",
+      "neighborhood": null,
+      "zone": "rd-redding",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "cozy",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "A hands-on sun-catcher craft workshop at Churn Creek Road in Redding.",
+      "url": "https://visitredding.com/events-in-redding-ca/citrus-sun-catcher-workshop/",
+      "source": "visitredding",
+      "sponsored": false,
+      "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "ev-29b31cf7f5",
+      "kind": "seasonal",
+      "title": "Make Your Own Ornament",
+      "occurrences": [
+        {
+          "start": "2026-12-15T08:00:00.000Z"
+        }
+      ],
+      "venue": "1551 Market St",
+      "city": "Redding",
+      "neighborhood": null,
+      "zone": "rd-redding",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "cozy",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "A make-your-own ornament session at a Market Street location in Redding.",
+      "url": "https://visitredding.com/events-in-redding-ca/make-your-own-ornament/",
+      "source": "visitredding",
+      "sponsored": false,
+      "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "ev-b3c3ef5c4a",
+      "kind": "game-cafe",
+      "title": "Xtreme Music Bingo at the Brewery!",
+      "occurrences": [
+        {
+          "start": "2026-12-16T08:00:00.000Z"
+        }
+      ],
+      "venue": "Fall River Brewing Co.",
+      "address": "4001 Eastside Road, Redding",
+      "city": "Redding",
+      "neighborhood": null,
+      "zone": "rd-downtown-redding",
+      "lat": 40.55836,
+      "lng": -122.38666,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "Bingo night with music at Fall River Brewing Co. on Eastside Road in Redding.",
+      "url": "https://visitredding.com/events-in-redding-ca/xtreme-music-bingo-at-the-brewery/",
+      "source": "visitredding",
+      "sponsored": false,
+      "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "ev-a7549b4c67",
+      "kind": "hike-short",
+      "title": "Anderson Walking Club",
+      "occurrences": [
+        {
+          "start": "2026-12-16T16:45:00.000Z",
+          "end": "2026-12-16T18:00:00.000Z"
+        },
+        {
+          "start": "2026-12-23T16:45:00.000Z",
+          "end": "2026-12-23T18:00:00.000Z"
+        },
+        {
+          "start": "2026-12-30T16:45:00.000Z",
+          "end": "2026-12-30T18:00:00.000Z"
+        }
+      ],
+      "venue": "Anderson River Park",
+      "address": "2800 Rupert Rd, Anderson",
+      "city": "Anderson",
+      "neighborhood": null,
+      "zone": "rd-anderson",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "outside",
+      "vibes": [
+        "active",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "A weekly morning walk along the river at Anderson River Park, all ages welcome.",
+      "url": "https://shastascout.org/event/anderson-walking-club/2026-12-16/",
+      "source": "shastascout",
+      "sponsored": false,
+      "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "ev-c4e658ce16",
+      "kind": "game-cafe",
+      "title": "Magic the Gathering LFG Night",
+      "occurrences": [
+        {
+          "start": "2026-12-17T23:00:00.000Z",
+          "end": "2026-12-18T06:00:00.000Z"
+        },
+        {
+          "start": "2026-12-24T23:00:00.000Z",
+          "end": "2026-12-25T06:00:00.000Z"
+        },
+        {
+          "start": "2026-12-31T23:00:00.000Z",
+          "end": "2027-01-01T06:00:00.000Z"
+        }
+      ],
+      "venue": "Games and Brews",
+      "address": "6446 Westside Rd, Ste A, Redding",
+      "city": "Redding",
+      "neighborhood": null,
+      "zone": "rd-redding",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "A Magic: The Gathering night at Games and Brews where you can challenge a stranger.",
+      "url": "https://shastascout.org/event/games-and-brews/2026-12-17/",
+      "source": "shastascout",
+      "sponsored": false,
+      "firstSeen": "2026-12-15"
     },
     {
       "id": "ev-0878c6823a",

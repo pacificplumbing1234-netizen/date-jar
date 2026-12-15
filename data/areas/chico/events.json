@@ -1,41 +1,6 @@
 {
-  "generatedAt": "2026-12-14T03:47:33.536Z",
+  "generatedAt": "2026-12-15T10:06:00.332Z",
   "events": [
-    {
-      "id": "ev-54e3591e82",
-      "kind": "theater",
-      "title": "Legacy Stage presents A Christmas Carol",
-      "occurrences": [
-        {
-          "start": "2026-12-13T22:00:00.000Z"
-        }
-      ],
-      "venue": "Laxson Auditorium",
-      "city": "Chico",
-      "neighborhood": null,
-      "zone": "ch-chico-state",
-      "lat": 39.72992,
-      "lng": -121.8437,
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": true,
-      "setting": "inside",
-      "vibes": [
-        "romantic",
-        "cozy"
-      ],
-      "minutes": null,
-      "dateScore": 8,
-      "summary": "Legacy Stage stages Dickens' A Christmas Carol at Laxson Auditorium, showings December 11 to 13.",
-      "url": "https://www.chicoperformances.com/event/christmas-carol-4/",
-      "source": "chicoperformances",
-      "sponsored": false,
-      "firstSeen": "2026-12-13"
-    },
     {
       "id": "ev-f8d025928c",
       "kind": "game-cafe",
@@ -151,6 +116,40 @@
       "source": "chicoperformances",
       "sponsored": false,
       "firstSeen": "2026-12-13"
+    },
+    {
+      "id": "ev-c3972d616f",
+      "kind": "live-music-free",
+      "title": "Garrett Gray & Perpetual Drifters",
+      "occurrences": [
+        {
+          "start": "2026-12-19T02:00:00.000Z",
+          "end": "2026-12-19T04:00:00.000Z"
+        }
+      ],
+      "venue": "The Barn at Meriam Park",
+      "city": "Chico",
+      "neighborhood": null,
+      "zone": "ch-chico",
+      "cost": {
+        "free": true,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "chill"
+      ],
+      "minutes": 120,
+      "dateScore": 8,
+      "summary": "Garrett Gray and the Perpetual Drifters play rock, Americana and indie at The Barn, free.",
+      "url": "https://www.meriampark.com/events-calendar/garrett-gray-perpetual-drifters",
+      "source": "meriam-park-chico",
+      "sponsored": false,
+      "firstSeen": "2026-12-15"
     },
     {
       "id": "ev-f285673b38",
@@ -298,6 +297,40 @@
       "source": "nationalyoyo",
       "sponsored": false,
       "firstSeen": "2026-12-13"
+    },
+    {
+      "id": "ev-dc850acb45",
+      "kind": "live-music-free",
+      "title": "Whiskey River Band",
+      "occurrences": [
+        {
+          "start": "2026-12-20T02:00:00.000Z",
+          "end": "2026-12-20T04:00:00.000Z"
+        }
+      ],
+      "venue": "The Barn at Meriam Park",
+      "city": "Chico",
+      "neighborhood": null,
+      "zone": "ch-chico",
+      "cost": {
+        "free": true,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "active"
+      ],
+      "minutes": 120,
+      "dateScore": 8,
+      "summary": "Whiskey River Band plays honky-tonk classics and chart hits at The Barn, free.",
+      "url": "https://www.meriampark.com/events-calendar/whiskey-river-band-1",
+      "source": "meriam-park-chico",
+      "sponsored": false,
+      "firstSeen": "2026-12-15"
     },
     {
       "id": "ev-e6d11f72ff",
@@ -531,6 +564,40 @@
       "source": "featherfallscasino",
       "sponsored": false,
       "firstSeen": "2026-12-13"
+    },
+    {
+      "id": "ev-3b3003121e",
+      "kind": "dance",
+      "title": "Silent Disco",
+      "occurrences": [
+        {
+          "start": "2027-01-09T04:00:00.000Z",
+          "end": "2027-01-09T07:00:00.000Z"
+        }
+      ],
+      "venue": "The Barn at Meriam Park",
+      "city": "Chico",
+      "neighborhood": null,
+      "zone": "ch-chico",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "active"
+      ],
+      "minutes": 180,
+      "dateScore": 7,
+      "summary": "A dance night at The Barn at Meriam Park with music from 8 to 11 PM.",
+      "url": "https://www.meriampark.com/events-calendar/silent-disco-2",
+      "source": "meriam-park-chico",
+      "sponsored": false,
+      "firstSeen": "2026-12-15"
     }
   ]
 }
