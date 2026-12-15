@@ -32,6 +32,7 @@ import {
   type Area,
   type DatedEvent,
 } from "../lib/schema";
+import { recurringOccursOn } from "../lib/picker/candidates";
 import { addDays, pacificToDate, parseClock } from "../lib/picker/time";
 import { jaccard, titleTokens } from "./dedupe";
 import { describeError, getUsage, MODEL } from "./llm";
@@ -193,7 +194,9 @@ async function runArea(area: Area, shared: { now: Date; today: string; seen: See
   const free: Listing[] = [];
   for (const l of listings) {
     const hay = ` ${titleKey(l.title)} `;
-    const rule = rules.find((r) => hay.includes(` ${titleKey(r.confirmPattern)} `));
+    const named = rules.filter((r) => hay.includes(` ${titleKey(r.confirmPattern)} `));
+    // Two rules can share a name (a tour on second Thursdays and third Saturdays): the one that runs that day is meant.
+    const rule = named.find((r) => "pattern" in r && recurringOccursOn(r, l.date)) ?? named[0];
     if (!rule) {
       free.push(l);
       continue;

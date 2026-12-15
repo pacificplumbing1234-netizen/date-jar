@@ -45,10 +45,12 @@ export function icsTime(params: string, value: string): { date: string; minutes:
   const m = /^(\d{4})(\d{2})(\d{2})T(\d{2})(\d{2})(\d{2})(Z?)$/.exec(v);
   if (!m) return null;
   const tzid = /TZID=([^;:]+)/i.exec(params)?.[1]?.replace(/^"|"$/g, "") ?? null;
-  const utc = m[7] === "Z" || (tzid !== null && /^(UTC|Etc\/UTC|GMT)$/i.test(tzid));
-  if (utc) return pacificParts(new Date(Date.UTC(+m[1], +m[2] - 1, +m[3], +m[4], +m[5], +m[6])));
+  // Only the trailing Z means universal time. A zone *named* UTC is a WordPress calendar whose owner never set
+  // the site's time zone, and the hours in it are the ones on their own wall: Fort Mason Center's 1 pm tours and
+  // Chico Performances' 7:30 pm shows are both written that way (2026-12-15), and were being read as 5 am and 11:30 am.
+  if (m[7] === "Z") return pacificParts(new Date(Date.UTC(+m[1], +m[2] - 1, +m[3], +m[4], +m[5], +m[6])));
   // A local time with no zone is the organizer's own clock, and every area is on Pacific time (AreaSchema allows no other yet).
-  if (tzid === null || /^(America\/Los_Angeles|US\/Pacific|PST8PDT)$/i.test(tzid)) {
+  if (tzid === null || /^(America\/Los_Angeles|US\/Pacific|PST8PDT|UTC|Etc\/UTC|GMT)$/i.test(tzid)) {
     return { date: `${m[1]}-${m[2]}-${m[3]}`, minutes: +m[4] * 60 + +m[5] };
   }
   return null;

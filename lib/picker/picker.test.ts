@@ -36,7 +36,7 @@ import {
 } from "../format";
 import { defaultSettings } from "../storage";
 import { AGENDA_DAYS, AGENDA_TYPES, agendaCounts, agendaFor, agendaPool, agendaTypeOf, agendaWithin, narrowAgenda, USUAL_REACH, widerReach } from "./agenda";
-import { annualRunsOn, buildCandidates, placeLabel, recurringOccursOn, windowsFor } from "./candidates";
+import { annualRunsOn, buildCandidates, placeLabel, recurringOccursOn, windowsFor, withoutDoubles } from "./candidates";
 import { CITY_PACE, estimateDrive, paceFor, PLACEHOLDER_START, regionOf } from "./geo";
 import { clockMin, openSpans } from "./hours";
 import { buildIcs, calendarStart } from "./links";
@@ -677,6 +677,19 @@ test("every weekday in the next two weeks has something to do in each part of th
       assert.ok(pick.candidates.length >= 3, `${date} (${weekdayOf(date)}) ${timeOfDay}: ${pick.candidates.length}`);
     }
   }
+});
+
+test("a regular night steps aside when the venue's own listing names who is on", () => {
+  const regular = agendaPool(catalog, env()).find((c) => c.type === "recurring" && c.startMin !== null && c.url);
+  assert.ok(regular);
+  const listing = { ...regular, id: "ev-x", refId: "ev-x", type: "event" as const, title: "Scott Foster Combo", startMin: regular.startMin! + 15 };
+  const left = (e: typeof listing) => withoutDoubles([regular, e]).map((c) => c.id);
+  assert.deepEqual(left(listing), ["ev-x"], "same place, same sort of thing, same time");
+  assert.equal(left({ ...listing, startMin: regular.startMin! + 120 }).length, 2, "a later show is another evening");
+  assert.equal(left({ ...listing, date: addDays(regular.date, 1) }).length, 2, "another day");
+  assert.equal(left({ ...listing, url: "https://example.org/x", place: { ...regular.place!, point: { lat: 0, lng: 0 } } }).length, 2, "another place");
+  const otherKind = catalog.kinds.find((k) => k.id === (regular.kind.id === "comedy-show" ? "dance" : "comedy-show"))!;
+  assert.equal(left({ ...listing, kind: otherKind }).length, 2, "another sort of thing");
 });
 
 test("what's on lists every dated thing once, in order, and nothing else", () => {

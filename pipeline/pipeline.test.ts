@@ -140,6 +140,7 @@ test("a calendar export gives each event its own date, time and place", () => {
   // 03:30 UTC on the 13th is 7:30pm Pacific on the 12th.
   assert.deepEqual(icsTime("", "20261213T033000Z"), { date: "2026-12-12", minutes: 19 * 60 + 30 });
   assert.deepEqual(icsTime(";VALUE=DATE", "20261214"), { date: "2026-12-14", minutes: null });
+  assert.deepEqual(icsTime(";TZID=UTC", "20261219T130000"), { date: "2026-12-19", minutes: 13 * 60 }, "a site that never set its zone writes its own clock");
   assert.equal(icsTime(";TZID=America/New_York", "20261215T190000"), null, "a zone we cannot place is skipped, not guessed");
 
   const all = parseIcsEvents(CAL);

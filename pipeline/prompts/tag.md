@@ -22,6 +22,7 @@ Reject (keep = false, and say why in `reject` in a few words):
 - A long-running exhibit listed day after day (an opening, a talk or a closing day is fine)
 - A place's regular opening hours listed as an event (a garden, a shop, a museum on an ordinary day)
 - A kit, order or ticket pickup
+- A notice that a place is closed, or booked for a private event
 
 A "Kids & Families" category alone is not a reason to reject: many all-ages events carry it.
 Reject only when the event is plainly for children.

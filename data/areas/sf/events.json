@@ -701,46 +701,6 @@
       "firstSeen": "2026-12-15"
     },
     {
-      "id": "ev-35356320c9",
-      "kind": "guided-walk",
-      "title": "Arion Press Public Tours 2026",
-      "occurrences": [
-        {
-          "start": "2026-12-19T13:00:00.000Z",
-          "end": "2026-12-19T14:00:00.000Z"
-        },
-        {
-          "start": "2026-12-19T15:00:00.000Z",
-          "end": "2026-12-19T16:00:00.000Z"
-        }
-      ],
-      "venue": "Fort Mason Center",
-      "city": "San Francisco",
-      "neighborhood": "Fort Mason",
-      "zone": "sf-marina",
-      "lat": 37.80674,
-      "lng": -122.43138,
-      "cost": {
-        "free": false,
-        "minPerPerson": 15,
-        "maxPerPerson": 15,
-        "note": null
-      },
-      "rsvpRequired": true,
-      "setting": "inside",
-      "vibes": [
-        "adventurous",
-        "chill"
-      ],
-      "minutes": null,
-      "dateScore": 8,
-      "summary": "A tour of Arion Press showing a hot metal type foundry, letterpress workshop and bindery in operation.",
-      "url": "https://fortmason.org/event/arion-press-public-tours-2026/2026-12-19/1/",
-      "source": "fort-mason-center",
-      "sponsored": false,
-      "firstSeen": "2026-12-15"
-    },
-    {
       "id": "ev-faefd20cbd",
       "kind": "dance",
       "title": "Holiday Dinner Dance Party w/ Halsey & The Hi-Hats",
@@ -880,42 +840,6 @@
       "summary": "A holiday indie music video dance party with DJs spinning famous indie hits at Madrone.",
       "url": "https://madroneartbar.com/event/fringe-the-indie-rock-dance-party-9-2021-08-21-2026-02-21-2026-04-18-2026-08-15-2026-12-19/",
       "source": "madrone-art-bar",
-      "sponsored": false,
-      "firstSeen": "2026-12-15"
-    },
-    {
-      "id": "ev-b13e03caf8",
-      "kind": "farmers-market",
-      "title": "Fort Mason Center for Arts & Culture Farmers Market",
-      "occurrences": [
-        {
-          "start": "2026-12-20T09:30:00.000Z",
-          "end": "2026-12-20T13:30:00.000Z"
-        }
-      ],
-      "venue": "Fort Mason Center",
-      "city": "San Francisco",
-      "neighborhood": null,
-      "zone": "sf-marina",
-      "lat": 37.80674,
-      "lng": -122.43138,
-      "cost": {
-        "free": true,
-        "minPerPerson": 0,
-        "maxPerPerson": 0,
-        "note": null
-      },
-      "rsvpRequired": true,
-      "setting": "either",
-      "vibes": [
-        "chill",
-        "social"
-      ],
-      "minutes": null,
-      "dateScore": 6,
-      "summary": "Sunday farmers market at Fort Mason with dozens of Bay Area farms and gourmet food vendors.",
-      "url": "https://fortmason.org/event/sunday-farmers-market/2026-12-20/",
-      "source": "fort-mason-center",
       "sponsored": false,
       "firstSeen": "2026-12-15"
     },

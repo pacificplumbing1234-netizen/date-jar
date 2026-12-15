@@ -111,6 +111,7 @@ Addresses worth trying on a calendar page (all seen working in December 2026):
 - The same sites' `/events/feed/` is usually titles and links with no date. Not usable: a listing without a date is dropped.
 - Bibliocommons libraries: `https://gateway.bibliocommons.com/v2/libraries/<library>/rss/events?locations=<branch>`, with `"dates": "fields"`: each item carries its own day, hours and branch.
 - CivicPlus city sites: `/RSSFeed.aspx?ModID=58&CID=All-calendar.xml`, also `"dates": "fields"`. Mostly meetings, which triage drops.
+- A calendar whose times carry `TZID=UTC` comes from a WordPress site that never set its time zone: the hours are the ones on its own wall, and `pipeline/ics.ts` reads them that way (Fort Mason Center, Chico Performances). After adding a feed, look at What's on once: a tour at 5 am is this mistake.
 - Trumba: `https://www.trumba.com/calendars/<name>.ics`. Localist and CampusGroups: `/events.ics`.
 
 Add each to `sources.json` (fields are explained in `pipeline/sources.ts`), with `place` set for a one-venue or one-town source. A feed that covers more than one area (Funcheap covers the whole bay) is listed once, where it started, with `alsoFor` naming the other areas: it is fetched once, and each of those areas reads its listings for itself, with its own triage (what is near it) and its own record in `seen.json` (keys after the front door's start with the area's id). Then:

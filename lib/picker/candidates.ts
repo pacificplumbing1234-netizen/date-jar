@@ -14,7 +14,7 @@ import type {
   TimeOfDay,
 } from "../schema";
 import { trailLine } from "../format";
-import { estimateDrive, regionOf, type Drive, type Point } from "./geo";
+import { estimateDrive, kmBetween, regionOf, type Drive, type Point } from "./geo";
 import { openSpans, type OpenSpan } from "./hours";
 import {
   addDays,
@@ -134,6 +134,39 @@ export function annualRunsOn(rule: Annual, ymd: string): boolean {
   if (ymd < rule.nextDates.start || ymd > end) return false;
   if (rule.daysOfWeek?.length && !rule.daysOfWeek.includes(weekdayOf(ymd))) return false;
   return !rule.exceptions.includes(ymd);
+}
+
+const MUSIC = new Set(["live-music", "live-music-free"]);
+
+const hostOf = (url: string | null): string | null => {
+  try {
+    return url ? new URL(url).host.replace(/^www\./, "") : null;
+  } catch {
+    return null;
+  }
+};
+
+/**
+ * A venue's own calendar often names who is on at a regular night ("Scott Foster Combo" at the
+ * bookshop's Sunday jazz). Both are the same evening, so that day keeps the listing, which says
+ * more, and the regular steps aside: the same sort of thing, at the same place, within half an hour.
+ */
+export function withoutDoubles(all: Candidate[]): Candidate[] {
+  const listed = all.filter((c) => c.type === "event" && c.startMin !== null);
+  if (listed.length === 0) return all;
+  return all.filter(
+    (c) =>
+      c.type !== "recurring" ||
+      c.startMin === null ||
+      !listed.some(
+        (e) =>
+          e.date === c.date &&
+          Math.abs(e.startMin! - c.startMin!) <= 30 &&
+          (e.kind.id === c.kind.id || (MUSIC.has(e.kind.id) && MUSIC.has(c.kind.id))) &&
+          ((hostOf(e.url) !== null && hostOf(e.url) === hostOf(c.url)) ||
+            Boolean(e.place?.point && !e.place.approximate && c.place?.point && kmBetween(e.place.point, c.place.point) <= 0.15)),
+      ),
+  );
 }
 
 // ---- does it fit the window -------------------------------------------------
@@ -751,5 +784,5 @@ export function buildCandidates(catalog: Catalog, windows: DayWindow[], env: Env
       }
     }
   }
-  return out;
+  return withoutDoubles(out);
 }
