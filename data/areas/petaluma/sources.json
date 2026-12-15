@@ -199,5 +199,37 @@
       "zone": "pt-glen-ellen"
     },
     "notes": "Found by events:discover on 2026-12-13: offered by the page. 1 upcoming when found."
+  },
+  {
+    "id": "aqus-community",
+    "name": "Aqus Community",
+    "url": "https://aquscommunity.org/events/?ical=1",
+    "homepage": "https://www.aquscommunity.org/",
+    "use": "events",
+    "originality": 3,
+    "enabled": true,
+    "format": "ics",
+    "place": {
+      "city": "Petaluma",
+      "zone": "pt-downtown-petaluma"
+    },
+    "notes": "Found by the calendar researcher on 2026-12-15: times, venues and links. 23 upcoming when found."
+  },
+  {
+    "id": "hall-of-the-above",
+    "name": "Hall of the Above",
+    "url": "https://halloftheabove.com/event-database?format=rss",
+    "homepage": "https://www.halloftheabove.com/",
+    "use": "events",
+    "originality": 3,
+    "enabled": true,
+    "format": "rss",
+    "dates": "page",
+    "place": {
+      "venue": "Hall of the Above",
+      "city": "Petaluma",
+      "zone": "pt-petaluma"
+    },
+    "notes": "Found by the calendar researcher on 2026-12-15: names and links (the items carry posting dates); each event page has its date and time in structured data."
   }
 ]

@@ -1,26 +1,28 @@
 {
   "links": {
-    "checked": "2026-12-13",
-    "opened": 246,
-    "ok": 243,
+    "checked": "2026-12-15",
+    "opened": 439,
+    "ok": 435,
     "refused": 3,
-    "dead": []
+    "dead": [
+      "jenner-headlands-wildflower-loop"
+    ]
   },
   "factCheck": {
-    "checked": "2026-12-13",
-    "entries": 52,
-    "claims": 225,
-    "confirmed": 213,
-    "wrong": 2,
-    "notStated": 10,
-    "wrongEntries": 2,
+    "checked": "2026-12-15",
+    "entries": 51,
+    "claims": 222,
+    "confirmed": 210,
+    "wrong": 7,
+    "notStated": 5,
+    "wrongEntries": 7,
     "closed": [],
-    "errorUpper95": 0.1162
+    "errorUpper95": 0.2424
   },
   "audit": {
-    "checked": "2026-12-13",
-    "gatesPassed": 7,
+    "checked": "2026-12-15",
+    "gatesPassed": 6,
     "gates": 8,
-    "findings": 10
+    "findings": 16
   }
 }

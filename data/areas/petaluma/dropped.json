@@ -350,13 +350,6 @@
     "checked": "2026-12-13"
   },
   {
-    "name": "Enclos",
-    "city": "Sonoma",
-    "reason": "no-official-site",
-    "note": "Only a booking page, which says every reservation is sold out.",
-    "checked": "2026-12-13"
-  },
-  {
     "name": "OSO Sonoma",
     "city": "Sonoma",
     "reason": "no-official-site",
@@ -913,13 +906,6 @@
     "checked": "2026-12-13"
   },
   {
-    "name": "Shollenberger Park",
-    "city": "Petaluma",
-    "reason": "refused",
-    "note": "The City of Petaluma site refused two reads (403). Worth a person's look: it is the town's own marsh walk.",
-    "checked": "2026-12-13"
-  },
-  {
     "name": "Lafferty Ranch",
     "city": "Petaluma",
     "reason": "refused",
@@ -952,13 +938,6 @@
     "city": "Healdsburg",
     "reason": "closed",
     "note": "The back section of the lake loop is closed by flooding, so the loop cannot be walked.",
-    "checked": "2026-12-13"
-  },
-  {
-    "name": "Crane Creek Regional Park",
-    "city": "Rohnert Park",
-    "reason": "not-for-a-date",
-    "note": "Short loops of a mile or two, and part of the park is closed for trail construction. Fine, not a pick.",
     "checked": "2026-12-13"
   },
   {
@@ -1193,13 +1172,6 @@
     "checked": "2026-12-13"
   },
   {
-    "name": "Shollenberger Park",
-    "city": "Petaluma",
-    "reason": "refused",
-    "note": "Its official site refuses scripts (403) though robots.txt allows the page. Worth a person adding by hand.",
-    "checked": "2026-12-13"
-  },
-  {
     "name": "Canyon and Pony Gate loop, Sugarloaf Ridge",
     "city": "Kenwood",
     "reason": "refused",
@@ -1219,5 +1191,1017 @@
     "reason": "refused",
     "note": "Its official site refuses scripts (403) though robots.txt allows the page. Worth a person adding by hand.",
     "checked": "2026-12-13"
+  },
+  {
+    "name": "Readers' Books",
+    "city": "Sonoma",
+    "reason": "refused",
+    "note": "Its robots.txt refuses Claude by name.",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "Wednesday swing classes at Druid's Hall (Jasmine Worrell Dance)",
+    "city": "Santa Rosa",
+    "reason": "not-for-a-date",
+    "note": "Her own ticket page lists short dated course series (three Wednesdays in December 2026), not a standing weekly drop-in night.",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "Brainstormer Trivia at HopMonk Novato",
+    "city": "Novato",
+    "reason": "unverifiable",
+    "note": "Free, Mondays at 7 PM on December 14, 21 and 28, 2026, but its pages list single dates and never say it is weekly; the host's own schedule does not list the venue.",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "Country Line Dance at HopMonk (Sebastopol and Novato)",
+    "city": "Sebastopol",
+    "reason": "unverifiable",
+    "note": "$10 lessons from 6 PM on single dates (Monday December 21 in Sebastopol, Thursday December 17 in Novato); no repeating pattern stated.",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "HopMonk Sonoma open mic and jazz night",
+    "city": "Sonoma",
+    "reason": "unverifiable",
+    "note": "Free, but listed as single dates (open mic Wednesday December 16, jazz Saturday December 19) with no stated pattern.",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "Science Buzz Cafe",
+    "city": "Sebastopol",
+    "reason": "unverifiable",
+    "note": "Monday science talks at HopMonk, $10 at the door, on posted dates about every other week; no fixed pattern stated.",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "Sonoma Film Club at the Sebastiani",
+    "city": "Sonoma",
+    "reason": "unverifiable",
+    "note": "Classic films on posted Mondays (December 21, January 25); the theater's pages state no monthly day.",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "Cooperage Brewing trivia",
+    "city": "Santa Rosa",
+    "reason": "unverifiable",
+    "note": "An older magazine roundup lists Monday and Tuesday games; the brewery's own pages name no trivia day.",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "Murphy's Irish Pub midweek trivia",
+    "city": "Sonoma",
+    "reason": "unverifiable",
+    "note": "The home page describes a midweek quiz without a day or time, and the December calendar shows none.",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "Brewsters Beer Garden trivia and music",
+    "city": "Petaluma",
+    "reason": "unverifiable",
+    "note": "Its calendar lists only December Santa visits; no trivia day or music schedule is stated.",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "Trivia at Ausiello's 5th Street Grill",
+    "city": "Santa Rosa",
+    "reason": "unverifiable",
+    "note": "The downtown association lists a free game on the last Wednesday of each month at 7; the grill's own site does not mention it.",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "Irish session at The Goose & Fern",
+    "city": "Santa Rosa",
+    "reason": "unverifiable",
+    "note": "The Railroad Square calendar lists single dates (December 10, 2026); no pattern on the pub's own page.",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "Adult skate nights at Cal Skate",
+    "city": "Rohnert Park",
+    "reason": "duplicate",
+    "note": "Tuesdays and Sundays 7 to 9:30 PM, 18 and over; already the hours of the Cal Skate place.",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "Winging It Wednesday bird walks (Sonoma County Regional Parks)",
+    "city": "Santa Rosa",
+    "reason": "unverifiable",
+    "note": "Last Wednesday of the month at 8:30 AM, but at a different park each time, so no single map point fits a rule.",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "Petaluma Adobe docent tours",
+    "city": "Petaluma",
+    "reason": "duplicate",
+    "note": "Saturdays and Sundays 1 to 3 PM when a docent is scheduled; the park is already a place.",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "Singles and Pairs, and Circle N Squares, square dance clubs",
+    "city": "Santa Rosa",
+    "reason": "not-for-a-date",
+    "note": "Weekly club nights at Monroe Hall built around lessons in a series, not a drop-in evening.",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "Friday Night Swing at Ellington Hall",
+    "city": "Santa Rosa",
+    "reason": "stale",
+    "note": "Its page still says all dances are canceled because of COVID-19.",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "Tuesday trivia at the Jack London Lodge saloon",
+    "city": "Glen Ellen",
+    "reason": "refused",
+    "note": "Its site answered 403.",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "Drag trivia at Griffo Distillery",
+    "city": "Petaluma",
+    "reason": "refused",
+    "note": "Its site refused robots.txt.",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "Saturday music at A'Roma Roasters",
+    "city": "Santa Rosa",
+    "reason": "refused",
+    "note": "Its site refused robots.txt.",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "Jazz in the Plaza (Putnam Plaza)",
+    "city": "Petaluma",
+    "reason": "refused",
+    "note": "Free Sunday concerts in season; the organizer's site (Sher Music) refused robots.txt.",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "Sonoma Starling Bar nights",
+    "city": "Sonoma",
+    "reason": "refused",
+    "note": "Its site refused robots.txt.",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "Cotati Accordion Festival",
+    "city": "Cotati",
+    "reason": "refused",
+    "note": "Its site refused robots.txt.",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "Petaluma River Craft Beer Festival",
+    "city": "Petaluma",
+    "reason": "refused",
+    "note": "Its site refused robots.txt.",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "Petaluma Music Festival",
+    "city": "Petaluma",
+    "reason": "unverifiable",
+    "note": "Its site still announces the 2026 festival as this Saturday, with no date written anywhere and none for 2027.",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "Petaluma Speedway race nights",
+    "city": "Petaluma",
+    "reason": "unverifiable",
+    "note": "The schedule page shows no events for 2027 yet.",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "Country Summer Music Festival",
+    "city": "Santa Rosa",
+    "reason": "unverifiable",
+    "note": "The site thanks the 2026 crowd and gives no 2027 dates or lineup.",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "Valley of the Moon Vintage Festival",
+    "city": "Sonoma",
+    "reason": "no-official-site",
+    "note": "Its old domain now holds an unrelated page about festivals.",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "Luther Burbank Rose Parade",
+    "city": "Santa Rosa",
+    "reason": "no-official-site",
+    "note": "No working organizer site found (one address does not answer, one is a 404).",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "Bodega Seafood, Art and Wine Festival",
+    "city": "Bodega Bay",
+    "reason": "no-official-site",
+    "note": "Its domain now sends visitors to a gambling site: do not link it.",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "Huichica Music Festival",
+    "city": "Sonoma",
+    "reason": "closed",
+    "note": "The winery says the festival is on hiatus.",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "WinterBlast",
+    "city": "Santa Rosa",
+    "reason": "closed",
+    "note": "The organizer says it is on hold until 2027.",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "Sonoma Valley Authors Festival",
+    "city": "Sonoma",
+    "reason": "not-for-a-date",
+    "note": "April 30 to May 2, 2027, but entry is by costly weekend passes, few of them sold without sponsorship.",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "Robert Ferguson Observatory class and focus nights",
+    "city": "Kenwood",
+    "reason": "not-for-a-date",
+    "note": "Astrophotography and telescope classes; its star parties and special evenings are in annual.json.",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "AMF Petaluma Lanes",
+    "city": "Petaluma",
+    "reason": "chain",
+    "note": "National bowling chain (AMF and Bowlero).",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "Cinema West Boulevard cinemas",
+    "city": "Petaluma",
+    "reason": "refused",
+    "note": "cinemawest.com answers 403; also a multi-state chain.",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "Goblin Bros. Santa Rosa",
+    "city": "Santa Rosa",
+    "reason": "no-address",
+    "note": "Railroad Square shop, open to 9 pm on weeknights with a mezzanine to play in; its site prints no street address.",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "Spellcraft Curator",
+    "city": "Santa Rosa",
+    "reason": "unverifiable",
+    "note": "Candle and craft workshops in themed rooms; only a few undated-year listings, no prices.",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "North Bay Letterpress Arts",
+    "city": "Sebastopol",
+    "reason": "unverifiable",
+    "note": "Bookbinding Date Night ($60) and a first-Saturday intro class; the last date night has passed and no new date is up.",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "Barrel Proof Lounge",
+    "city": "Santa Rosa",
+    "reason": "refused",
+    "note": "403 to a plain fetch.",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "Rainbow Cattle Company",
+    "city": "Guerneville",
+    "reason": "refused",
+    "note": "403 to a plain fetch.",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "Graton Resort & Casino (Sky lounge)",
+    "city": "Rohnert Park",
+    "reason": "refused",
+    "note": "403 to a plain fetch, robots.txt included.",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "Drakes Fireside Lounge",
+    "city": "Bodega Bay",
+    "reason": "refused",
+    "note": "403 to a plain fetch.",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "Rancho Nicasio",
+    "city": "Nicasio",
+    "reason": "refused",
+    "note": "403 to a plain fetch.",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "Eames Institute",
+    "city": "Petaluma",
+    "reason": "refused",
+    "note": "429 on the first request.",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "Santa Rosa Public Art Walk",
+    "city": "Santa Rosa",
+    "reason": "refused",
+    "note": "The city's site answers 403.",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "City of Petaluma public art map (murals)",
+    "city": "Petaluma",
+    "reason": "refused",
+    "note": "The city's site answers 403.",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "Rancho Obi-Wan",
+    "city": "Petaluma",
+    "reason": "no-address",
+    "note": "Star Wars collection; guided tours on some Fridays and Saturdays, sold out through 2026, 2027 on pre-order. The site gives no street address.",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "Sonoma Valley History Museum (Depot Park)",
+    "city": "Sonoma",
+    "reason": "closed",
+    "note": "Closed for renovation, no reopening date yet.",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "Calabi Gallery",
+    "city": "Santa Rosa",
+    "reason": "closed",
+    "note": "Now an online gallery only.",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "SRJC Planetarium",
+    "city": "Santa Rosa",
+    "reason": "closed",
+    "note": "Closed to the public since 2018.",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "Petaluma Wildlife & Natural Science Museum",
+    "city": "Petaluma",
+    "reason": "not-for-a-date",
+    "note": "School museum; public open houses on set days only.",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "West County Museum",
+    "city": "Sebastopol",
+    "reason": "not-for-a-date",
+    "note": "Free, but open three hours on Saturdays and Sundays; the same society's Burbank farm is the better outing.",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "Cotati Museum",
+    "city": "Cotati",
+    "reason": "not-for-a-date",
+    "note": "Small volunteer history room.",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "Novato History Museum and Hamilton Field History Museum",
+    "city": "Novato",
+    "reason": "not-for-a-date",
+    "note": "Small local history rooms, Wednesday, Thursday and Saturday noon to 4.",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "The Healdsburg Walking Tour",
+    "city": "Healdsburg",
+    "reason": "stale",
+    "note": "Pages last touched in 2024, and they give two different sets of tour days.",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "Russian River Railbikes",
+    "city": "Cloverdale",
+    "reason": "not-for-a-date",
+    "note": "Outside the area's box, well over an hour from Petaluma.",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "Curtain Call Theatre (Russian River Hall)",
+    "city": "Monte Rio",
+    "reason": "not-for-a-date",
+    "note": "Community theater about an hour away; its 2027 season is on sale.",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "The Forestville Club",
+    "city": "Forestville",
+    "reason": "unverifiable",
+    "note": "Music bar; the site gives neither hours nor dated shows.",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "Rio Nido Roadhouse",
+    "city": "Rio Nido",
+    "reason": "unverifiable",
+    "note": "Says live music every weekend, but closing times and show times are not given.",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "Coyote Sonoma",
+    "city": "Healdsburg",
+    "reason": "unverifiable",
+    "note": "Music Friday and Saturday, closing time given only as late.",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "HopMonk Tavern Sonoma",
+    "city": "Sonoma",
+    "reason": "unverifiable",
+    "note": "Closes at 8 pm most nights; the page shows no music schedule.",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "The Laugh Cellar (Crushers of Comedy)",
+    "city": "Santa Rosa",
+    "reason": "unverifiable",
+    "note": "Traveling comedy shows with no room of its own.",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "Sally Tomatoes",
+    "city": "Rohnert Park",
+    "reason": "not-for-a-date",
+    "note": "Now a caterer and event hall; no public comedy nights on its site.",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "SOMO Village Event Center",
+    "city": "Rohnert Park",
+    "reason": "unverifiable",
+    "note": "Outdoor concert venue with nothing dated ahead on its calendar.",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "Arlene Francis Center",
+    "city": "Santa Rosa",
+    "reason": "unverifiable",
+    "note": "Community hall; no dated public events shown.",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "The Block Petaluma",
+    "city": "Petaluma",
+    "reason": "not-for-a-date",
+    "note": "Beer garden with pizza, not a thing to do; open Tuesday to Thursday 4 to 10 pm, worth a look by the food researcher.",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "Mario & John's",
+    "city": "Petaluma",
+    "reason": "not-for-a-date",
+    "note": "Neighborhood bar with no program of its own; open every night from 4 pm.",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "Olde Sonoma Public House",
+    "city": "Sonoma",
+    "reason": "not-for-a-date",
+    "note": "Beer bar; its events page is gone.",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "Petaluma Speedway",
+    "city": "Petaluma",
+    "reason": "unverifiable",
+    "note": "Race nights are seasonal and the 2027 schedule is not up.",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "Sonoma Raceway",
+    "city": "Sonoma",
+    "reason": "unverifiable",
+    "note": "Race weekends only; belongs to the annual calendar.",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "Nanny Goat Gallery",
+    "city": "Petaluma",
+    "reason": "not-for-a-date",
+    "note": "Small gallery open only a few hours, Thursday to Saturday afternoons.",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "Slough City Studios",
+    "city": "Petaluma",
+    "reason": "unverifiable",
+    "note": "The site shows no text to a plain fetch; worth checking by hand.",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "Healdsburg Center for the Arts",
+    "city": "Healdsburg",
+    "reason": "not-for-a-date",
+    "note": "Small member gallery and class space; other Healdsburg picks are stronger.",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "Gallery Route One",
+    "city": "Point Reyes Station",
+    "reason": "not-for-a-date",
+    "note": "Small contemporary gallery, Thursday to Monday; too slight for the drive on its own.",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "Point Reyes Books",
+    "city": "Point Reyes Station",
+    "reason": "no-address",
+    "note": "Its pages print neither a street address nor hours.",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "Treehorn Books",
+    "city": "Santa Rosa",
+    "reason": "no-official-site",
+    "note": "No site answers.",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "Enclos",
+    "city": "Sonoma",
+    "reason": "no-official-site",
+    "note": "Only a booking page, which says every reservation is sold out.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Il Fuoco",
+    "city": "Sonoma",
+    "reason": "closed",
+    "note": "Its own site says it is now closed; catering only.",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "The Depot",
+    "city": "Sonoma",
+    "reason": "closed",
+    "note": "Its own site says temporarily closed.",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "Smash",
+    "city": "Sonoma",
+    "reason": "refused",
+    "note": "New in 2026 from the Glen Ellen Star team; the site answers 403.",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "Namaste Broadway",
+    "city": "Sonoma",
+    "reason": "refused",
+    "note": "Indian restaurant new in 2026; the site answers 403.",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "Sonoma Eats",
+    "city": "Sonoma",
+    "reason": "no-official-site",
+    "note": "The Sonoma Valley Sun said it would reopen on Fifth St. West in July 2026; its site does not answer.",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "Verano Cafe",
+    "city": "Sonoma",
+    "reason": "unverifiable",
+    "note": "The newspaper says it now serves dinner; its own site lists breakfast and lunch only.",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "Bloom Carneros",
+    "city": "Sonoma",
+    "reason": "duplicate",
+    "note": "The restaurant at Kivelstadt Cellars, already listed as a tasting lounge.",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "The Red Grape",
+    "city": "Sonoma",
+    "reason": "not-for-a-date",
+    "note": "A family pizza and pasta room; no independent pick found.",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "Picazo Cafe",
+    "city": "Sonoma",
+    "reason": "not-for-a-date",
+    "note": "An all-day breakfast diner; no independent pick found.",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "Palooza Brewery & Gastropub",
+    "city": "Kenwood",
+    "reason": "closed",
+    "note": "The Sonoma Valley Sun reported in July 2026 that the owners were closing it.",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "Aya",
+    "city": "Rohnert Park",
+    "reason": "refused",
+    "note": "Rooftop restaurant at Graton Resort & Casino, opened May 2026; the casino's site answers 403.",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "Simmer Claw Bar",
+    "city": "Rohnert Park",
+    "reason": "no-official-site",
+    "note": "The domain tried now shows a gambling page.",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "Osake",
+    "city": "Santa Rosa",
+    "reason": "stale",
+    "note": "The site still speaks of Covid-19 rules and is dated 2021.",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "El Coqui",
+    "city": "Santa Rosa",
+    "reason": "stale",
+    "note": "A Bohemian 2026 winner, but its site gives no hours and its last news is from 2018.",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "Franchetti's",
+    "city": "Santa Rosa",
+    "reason": "closed",
+    "note": "KQED lists it as closed.",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "Gerard's Paella",
+    "city": "Santa Rosa",
+    "reason": "not-for-a-date",
+    "note": "Catering only.",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "Cozy Plum",
+    "city": "Santa Rosa",
+    "reason": "no-official-site",
+    "note": "The site shows an account suspended page.",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "Hank's Creekside Cafe",
+    "city": "Santa Rosa",
+    "reason": "no-official-site",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "East West Cafe",
+    "city": "Santa Rosa",
+    "reason": "no-official-site",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "Union Hotel",
+    "city": "Santa Rosa",
+    "reason": "no-official-site",
+    "note": "The domain tried is for sale.",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "Belly Left Coast Kitchen",
+    "city": "Santa Rosa",
+    "reason": "refused",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "Warike",
+    "city": "Santa Rosa",
+    "reason": "refused",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "Zoftig Eatery",
+    "city": "Santa Rosa",
+    "reason": "refused",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "Criminal Baking Co.",
+    "city": "Santa Rosa",
+    "reason": "no-official-site",
+    "note": "The domain now carries unrelated casino articles.",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "Han Bul Korean BBQ",
+    "city": "Santa Rosa",
+    "reason": "unverifiable",
+    "note": "The site found reads as a listing page made by someone else.",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "Haku Sushi",
+    "city": "Santa Rosa",
+    "reason": "unverifiable",
+    "note": "The site found reads as a listing page made by someone else.",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "Royal China",
+    "city": "Santa Rosa",
+    "reason": "not-for-a-date",
+    "note": "Neighborhood Chinese; not a standout for an evening out.",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "Kapu",
+    "city": "Petaluma",
+    "reason": "refused",
+    "note": "Tiki bar on Keller Street; the site answers 403.",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "The Porch Kitchen",
+    "city": "Sebastopol",
+    "reason": "no-official-site",
+    "note": "Opened November 2025 and added dinner in 2026; its site was paused when checked.",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "Genero's Delicatessen",
+    "city": "Sebastopol",
+    "reason": "unverifiable",
+    "note": "Daytime Italian sandwich counter at The Barlow; no opening date or independent pick on a page that allows us.",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "Barrio",
+    "city": "Sebastopol",
+    "reason": "stale",
+    "note": "The site is dated 2022.",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "Kathmandu Cafe & Grill",
+    "city": "Sebastopol",
+    "reason": "no-official-site",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "Kinsmoke",
+    "city": "Healdsburg",
+    "reason": "refused",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "Bistro Lagniappe",
+    "city": "Healdsburg",
+    "reason": "no-official-site",
+    "note": "The site tried did not answer (503).",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "The Burrow",
+    "city": "Healdsburg",
+    "reason": "no-official-site",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "Asahi Sushi & Kitchen",
+    "city": "Healdsburg",
+    "reason": "no-official-site",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "Acorn Cafe",
+    "city": "Healdsburg",
+    "reason": "no-official-site",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "Folia Bar & Kitchen",
+    "city": "Healdsburg",
+    "reason": "no-official-site",
+    "note": "In the Appellation hotel, opened September 2025; no page of its own found.",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "Shollenberger Park",
+    "city": "Petaluma",
+    "reason": "refused",
+    "note": "The City of Petaluma site refused two reads (403). Worth a person's look: it is the town's own marsh walk.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Crane Creek Regional Park",
+    "city": "Rohnert Park",
+    "reason": "not-for-a-date",
+    "note": "Short loops of a mile or two, and part of the park is closed for trail construction. Fine, not a pick.",
+    "checked": "2026-12-13"
+  },
+  {
+    "name": "Hood Mountain Regional Park (Gunsight Rock), second look",
+    "city": "Santa Rosa",
+    "reason": "unverifiable",
+    "note": "A county parks blog now gives the route (about 7.1 miles round trip, 2,454 feet), but it ends on Summit Trail, which the park page still lists as closed after the Glass Fire.",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "Hood Mountain Lawson Trail",
+    "city": "Santa Rosa",
+    "reason": "unverifiable",
+    "note": "Reached by Lower Johnson Ridge Trail, parts of which the park page lists as closed; no length given on the page.",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "San Antonio Creek Trail",
+    "city": "Petaluma",
+    "reason": "not-for-a-date",
+    "note": "A 1,160-foot bike connector under Highway 101 with no trailhead parking.",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "Red Tail Trail Loop (Taylor Mountain, Petaluma Hill Road)",
+    "city": "Santa Rosa",
+    "reason": "duplicate",
+    "note": "A pleasant 1.2-mile loop beside a children's play area; the park already has two stronger routes.",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "Shoreline and Bay View Loop (China Camp State Park)",
+    "city": "San Rafael",
+    "reason": "duplicate",
+    "note": "6.9 miles on much of the same ground as the San Pedro Mountain loop that was written.",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "Hudeman Slough Boat Launch",
+    "city": "Sonoma",
+    "reason": "not-for-a-date",
+    "note": "Reopened in 2026 after a renovation, but it is bring your own boat, with no rentals.",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "Westside Regional Park",
+    "city": "Bodega Bay",
+    "reason": "not-for-a-date",
+    "note": "A campground and boat launch; Bodega Head next door is the better stop.",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "Shorttail Gulch Coastal Access Trail",
+    "city": "Bodega Bay",
+    "reason": "duplicate",
+    "note": "Twin of Pinnacle Gulch, already in; its trailhead is used for the Estero Americano entry.",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "Steelhead Beach and Russian River tube rentals",
+    "city": "Forestville",
+    "reason": "unverifiable",
+    "note": "Summer float; the park page gives no day fee and the rental site gives no season dates.",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "Johnson's Beach boat rentals",
+    "city": "Guerneville",
+    "reason": "unverifiable",
+    "note": "Canoes and pedal boats in summer; the rentals page shows no season, hours or prices.",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "Lawson's Landing beach day use",
+    "city": "Dillon Beach",
+    "reason": "duplicate",
+    "note": "Same beach as the Dillon Beach entry; prices and hours only show inside its booking system.",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "South Beach at Point Reyes Beach",
+    "city": "Inverness",
+    "reason": "duplicate",
+    "note": "Same long beach as North Beach, already in.",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "Estero Trail to Drakes Head or Sunset Beach",
+    "city": "Inverness",
+    "reason": "duplicate",
+    "note": "Longer version of the Home Bay walk; the last stretch is faint and overgrown by the park's own account.",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "Tomales Bay Trail and Bolinas Ridge (Golden Gate National Recreation Area)",
+    "city": "Point Reyes Station",
+    "reason": "no-official-site",
+    "note": "No current National Park Service page for either trail could be found.",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "Duncan's Landing",
+    "city": "Bodega Bay",
+    "reason": "not-for-a-date",
+    "note": "State Parks calls it the most dangerous point on this coast; waves have reached the parking lot.",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "Fort Ross State Historic Park",
+    "city": "Jenner",
+    "reason": "not-for-a-date",
+    "note": "State Parks puts it an hour and a half from Santa Rosa, too far for this area.",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "Luther Burbank's Gold Ridge Experiment Farm",
+    "city": "Sebastopol",
+    "reason": "refused",
+    "note": "The historical society's site refused the read (403).",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "Healdsburg Ridge Open Space Preserve",
+    "city": "Healdsburg",
+    "reason": "unverifiable",
+    "note": "LandPaths describes it but sends access questions to the city, whose site gives no page with hours or a trailhead that could be found.",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "Fitch Mountain Park",
+    "city": "Healdsburg",
+    "reason": "unverifiable",
+    "note": "LandPaths gives no trailhead, hours or distance and refers visitors to the city.",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "Ocean Song/Myers Preserve",
+    "city": "Occidental",
+    "reason": "closed",
+    "note": "Not open to the public outside volunteer days.",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "Bohemia Ecological Preserve",
+    "city": "Occidental",
+    "reason": "closed",
+    "note": "Only open on LandPaths outings; the waterfall trail is closed.",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "Tara Firma Farms",
+    "city": "Petaluma",
+    "reason": "closed",
+    "note": "Its own site says the farm store is closed and it opens for events only.",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "Historic Orchard Trail (Jack London State Historic Park)",
+    "city": "Glen Ellen",
+    "reason": "duplicate",
+    "note": "The park gives 4 to 7 miles by several routes, and four walks there are already in.",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "Hall of the Above",
+    "city": "Petaluma",
+    "reason": "duplicate",
+    "note": "An event hall with no walk-in hours: its nights are in the calendar and its own feed.",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "Mystic Theatre",
+    "city": "Petaluma",
+    "reason": "refused",
+    "note": "Its site refuses a script (HTTP 403), so the monthly check could not confirm it.",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "Basque Boulangerie Cafe",
+    "city": "Sonoma",
+    "reason": "refused",
+    "note": "Its site refuses a script (HTTP 403), so the monthly check could not confirm it.",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "Sazon Peruvian Cuisine",
+    "city": "Santa Rosa",
+    "reason": "refused",
+    "note": "Its site refuses a script (HTTP 403), so the monthly check could not confirm it.",
+    "checked": "2026-12-15"
+  },
+  {
+    "name": "Bay View Vista Point (Tolay Lake Regional Park)",
+    "city": "Petaluma",
+    "reason": "closed",
+    "note": "The route starts on Cardoza Road Trail, closed for construction. Worth another look when it reopens.",
+    "checked": "2026-12-15"
   }
 ]

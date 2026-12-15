@@ -261,7 +261,7 @@
     "bookingNeeded": false,
     "tips": "Book the dining room for a proper steak dinner; happy hour is lounge only.",
     "url": "https://www.starkssteakhouse.com/",
-    "sourceUrl": "https://www.sonomamag.com/the-best-places-to-eat-in-santa-rosas-railroad-square/",
+    "sourceUrl": "https://bohemian.com/best-restaurants-2026/",
     "lastVerified": "2026-12-13",
     "status": "active",
     "hours": {
@@ -337,7 +337,7 @@
     "bookingNeeded": false,
     "tips": "Open until 10 on Fridays and Saturdays; happy hour weekdays 3 to 5.",
     "url": "https://www.jacksonsbarandoven.com/",
-    "sourceUrl": "https://www.sonomamag.com/the-best-places-to-eat-in-santa-rosas-railroad-square/",
+    "sourceUrl": "https://bohemian.com/best-restaurants-2025/",
     "lastVerified": "2026-12-13",
     "status": "active",
     "hours": {
@@ -578,7 +578,7 @@
     "bookingNeeded": false,
     "tips": "Open daily until 8 in winter, a rare easy Monday or Tuesday dinner.",
     "url": "https://www.handline.com/",
-    "sourceUrl": "https://www.sonomamag.com/the-best-foodie-destinations-in-sonoma-county-according-to-a-local-food-critic/",
+    "sourceUrl": "https://bohemian.com/best-restaurants-2026/",
     "lastVerified": "2026-12-13",
     "status": "active",
     "hours": {
@@ -654,7 +654,7 @@
     "bookingNeeded": false,
     "tips": "Book dinner on OpenTable; no reservations during the 3 to 5 happy hour.",
     "url": "https://www.fernbar.com/",
-    "sourceUrl": "https://www.sonomamag.com/best-restaurants-in-sebastopol/",
+    "sourceUrl": "https://bohemian.com/best-beer-wine-and-spirits-2026/",
     "lastVerified": "2026-12-13",
     "status": "active",
     "hours": {
@@ -729,7 +729,7 @@
     "bookingNeeded": false,
     "tips": "Reserve by phone or online; the bar is first come, first served.",
     "url": "https://www.augiesfrench.com/",
-    "sourceUrl": "https://www.sonomamag.com/25-best-restaurants-in-sonoma-county-in-2025/",
+    "sourceUrl": "https://bohemian.com/best-of-food-and-drink-2024/",
     "lastVerified": "2026-12-13",
     "status": "active",
     "hours": {
@@ -817,7 +817,7 @@
     "bookingNeeded": false,
     "tips": "The kitchen closes at 9 even when the pub stays open later.",
     "url": "https://www.thegooseandfern.com/",
-    "sourceUrl": "https://www.sonomamag.com/25-best-restaurants-in-sonoma-county-in-2025/",
+    "sourceUrl": "https://bohemian.com/rosa-reborn-santa-rosa-renaissance/",
     "lastVerified": "2026-12-13",
     "status": "active",
     "hours": {
@@ -894,7 +894,7 @@
     "bookingNeeded": false,
     "tips": "Brunch is Saturday and Sunday, 9 to 2; closed for winter break into January.",
     "url": "https://www.marlabakery.com/pages/find-us",
-    "sourceUrl": "https://www.sonomamag.com/25-best-restaurants-in-sonoma-county-in-2025/",
+    "sourceUrl": "https://www.sonomacounty.com/food-drink/restaurants/marla-bakery/",
     "lastVerified": "2026-12-13",
     "status": "active",
     "hours": {
@@ -1069,7 +1069,7 @@
     "bookingNeeded": false,
     "tips": "Breakfast is served daily until 2; open until 8 every night.",
     "url": "https://www.grossmanssr.com/",
-    "sourceUrl": "https://www.sonomamag.com/the-best-places-to-eat-in-santa-rosas-railroad-square/",
+    "sourceUrl": "https://bohemian.com/best-restaurants-2026/",
     "lastVerified": "2026-12-13",
     "status": "active",
     "hours": {
@@ -1391,7 +1391,7 @@
     "bookingNeeded": false,
     "tips": "Open daily until 9, from 10 am on weekends; book a table online.",
     "url": "https://www.thegirlandthefig.com/location/the-girl-and-the-fig/",
-    "sourceUrl": "https://www.sonomamag.com/sonoma-countys-best-new-restaurants-of-2025/",
+    "sourceUrl": "https://www.theinfatuation.com/sonoma/guides/best-restaurants-sonoma-california",
     "lastVerified": "2026-12-13",
     "status": "active",
     "hours": {
@@ -1469,7 +1469,7 @@
     "bookingNeeded": false,
     "tips": "Dining room reservations start at 5; the bar serves the full menu.",
     "url": "https://www.bucks-place.com/",
-    "sourceUrl": "https://www.sonomamag.com/25-best-restaurants-in-sonoma-county-in-2025/",
+    "sourceUrl": "https://www.bucks-place.com/",
     "lastVerified": "2026-12-13",
     "status": "active",
     "hours": {
@@ -1545,7 +1545,7 @@
     "bookingNeeded": false,
     "tips": "Dinner is a tasting of 3, 5 or 7 small plates; 48-hour cancellation policy.",
     "url": "https://www.tascatasca.com/",
-    "sourceUrl": "https://www.sonomamag.com/best-restaurants-near-sonoma/",
+    "sourceUrl": "https://www.theinfatuation.com/sonoma/guides/best-restaurants-sonoma-california",
     "lastVerified": "2026-12-13",
     "status": "active",
     "hours": {
@@ -1593,82 +1593,6 @@
     "lat": 38.29218,
     "lng": -122.45956,
     "cuisineFamily": "mediterranean"
-  },
-  {
-    "id": "basque-boulangerie-sonoma",
-    "kinds": [
-      "dessert-crawl",
-      "brunch",
-      "takeout-park-picnic"
-    ],
-    "name": "Basque Boulangerie Cafe",
-    "city": "Sonoma",
-    "address": "460 1st St E",
-    "geocodeQuery": "460 1st Street East, Sonoma, California",
-    "cuisine": "Bakery and cafe: stone-hearth bread and European-style pastries",
-    "cuisineFamily": "bakery-dessert",
-    "costForTwo": null,
-    "setting": "inside",
-    "vibes": [
-      "cozy",
-      "chill"
-    ],
-    "minutes": 45,
-    "bestTime": "morning",
-    "bookingNeeded": false,
-    "tips": "Take pastries to Sonoma Plaza across the street; opens at 7 daily.",
-    "url": "https://www.basqueboulangerie.com/",
-    "sourceUrl": "https://www.sonomamag.com/basque-boulangerie-is-sonomas-bakery-meeting-place/",
-    "lastVerified": "2026-12-13",
-    "status": "active",
-    "hours": {
-      "week": [
-        [
-          [
-            "07:00",
-            "17:00"
-          ]
-        ],
-        [
-          [
-            "07:00",
-            "16:00"
-          ]
-        ],
-        [
-          [
-            "07:00",
-            "16:00"
-          ]
-        ],
-        [
-          [
-            "07:00",
-            "16:00"
-          ]
-        ],
-        [
-          [
-            "07:00",
-            "16:00"
-          ]
-        ],
-        [
-          [
-            "07:00",
-            "17:00"
-          ]
-        ],
-        [
-          [
-            "07:00",
-            "17:00"
-          ]
-        ]
-      ]
-    },
-    "lat": 38.29252,
-    "lng": -122.45651
   },
   {
     "id": "layla-macarthur-place-sonoma",
@@ -1788,7 +1712,6 @@
   {
     "id": "dead-letter-sonoma",
     "kinds": [
-      "new-restaurant",
       "dinner-out"
     ],
     "name": "Dead Letter",
@@ -1809,10 +1732,9 @@
       2
     ],
     "bookingNeeded": false,
-    "opened": "2026-07",
     "tips": "Plates are made for sharing; order a few for the middle of the table.",
     "url": "https://www.deadlettersonoma.com/location/dead-letter/",
-    "sourceUrl": "https://www.sonomamag.com/team-behind-celebrated-sonoma-restaurant-launches-dead-letter/",
+    "sourceUrl": "https://localgetaways.com/where-to-eat-now-in-the-bay-area",
     "lastVerified": "2026-12-13",
     "status": "active",
     "hours": {
@@ -1876,7 +1798,7 @@
     "bookingNeeded": false,
     "tips": "Fresh pasta and a mozzarella bar; dinner nightly from 4:30.",
     "url": "https://www.stellakenwood.com/",
-    "sourceUrl": "https://www.sonomamag.com/sonoma-countys-best-new-restaurants-of-2025/",
+    "sourceUrl": "https://localgetaways.com/california/best-dinner-in-sonoma-county/",
     "lastVerified": "2026-12-13",
     "status": "active",
     "hours": {
@@ -1953,7 +1875,7 @@
     "cuisineFamily": "french",
     "costForTwo": [
       58,
-      78
+      150
     ],
     "setting": "inside",
     "vibes": [
@@ -1969,7 +1891,7 @@
     "bookingNeeded": false,
     "tips": "Tuesday is a $45 pick-two prix fixe; Wednesday is prime rib night.",
     "url": "https://www.poppyglenellen.com/location/poppy/",
-    "sourceUrl": "https://www.sonomamag.com/sonoma-countys-best-new-restaurants-of-2025/",
+    "sourceUrl": "https://localgetaways.com/california/best-dinner-in-sonoma-county/",
     "lastVerified": "2026-12-13",
     "status": "active",
     "hours": {
@@ -2036,7 +1958,7 @@
     "bookingNeeded": false,
     "tips": "Book on Resy; Sunday brunch specials run noon to 3.",
     "url": "https://www.theredwoodwine.com/",
-    "sourceUrl": "https://www.sonomamag.com/best-restaurants-in-sebastopol/",
+    "sourceUrl": "https://bohemian.com/best-beer-wine-and-spirits-2025/",
     "lastVerified": "2026-12-13",
     "status": "active",
     "hours": {
@@ -2100,7 +2022,7 @@
     "bookingNeeded": false,
     "tips": "Open every night, including Monday and Tuesday dinner from 5.",
     "url": "https://www.goldfinchsebastopol.com/",
-    "sourceUrl": "https://www.sonomamag.com/best-restaurants-in-sebastopol/",
+    "sourceUrl": "https://bohemian.com/best-restaurants-2025/",
     "lastVerified": "2026-12-13",
     "status": "active",
     "hours": {
@@ -2178,7 +2100,7 @@
     "bookingNeeded": false,
     "tips": "Reserve on OpenTable; open from 1 pm Tuesday to Friday.",
     "url": "https://www.porticosocialfood.com/",
-    "sourceUrl": "https://www.sonomamag.com/best-restaurants-in-sebastopol/",
+    "sourceUrl": "https://www.sonomacounty.com/food-drink/restaurants/portico/",
     "lastVerified": "2026-12-13",
     "status": "active",
     "hours": {
@@ -2241,7 +2163,7 @@
     "bookingNeeded": false,
     "tips": "Reserve high tea ahead; the last high tea seating is at 4.",
     "url": "https://www.muirstearoomandcafe.com/",
-    "sourceUrl": "https://www.sonomamag.com/best-restaurants-in-sebastopol/",
+    "sourceUrl": "https://bohemian.com/best-restaurants-2026/",
     "lastVerified": "2026-12-13",
     "status": "active",
     "hours": {
@@ -2296,7 +2218,7 @@
     "bookingNeeded": false,
     "tips": "Ask for the creekside patio; outdoor seating is dog friendly.",
     "url": "https://www.thewildpoppycafe.com/",
-    "sourceUrl": "https://www.sonomamag.com/25-best-restaurants-in-sonoma-county-in-2025/",
+    "sourceUrl": "https://www.sonomacounty.com/food-drink/restaurants/wild-poppy-cafe/",
     "lastVerified": "2026-12-13",
     "status": "active",
     "lat": 38.39486,
@@ -2327,7 +2249,7 @@
     "bookingNeeded": false,
     "tips": "Everything is made in house, down to the American cheese; closes at 6.",
     "url": "https://www.lunchboxsonomacounty.com/",
-    "sourceUrl": "https://www.sonomamag.com/best-restaurants-in-sebastopol/",
+    "sourceUrl": "https://bohemian.com/best-restaurants-2025/",
     "lastVerified": "2026-12-13",
     "status": "active",
     "hours": {
@@ -2394,7 +2316,7 @@
     "bookingNeeded": false,
     "tips": "French-style pastries and chocolates; open 9 to 4, closed Mondays.",
     "url": "https://www.patisserieangelica.com/",
-    "sourceUrl": "https://www.sonomamag.com/best-restaurants-in-sebastopol/",
+    "sourceUrl": "https://bohemian.com/patisserie-angelica-sebastopol/",
     "lastVerified": "2026-12-13",
     "status": "active",
     "hours": {
@@ -2466,7 +2388,7 @@
     "bookingNeeded": false,
     "tips": "Breakfast and lunch only, 7 to 1:30; closed Wednesdays.",
     "url": "https://www.jm-midtowncafe.com/",
-    "sourceUrl": "https://www.sonomamag.com/top-sonoma-county-restaurant-picks-from-a-food-critic/",
+    "sourceUrl": "https://www.sonomacounty.com/food-drink/restaurants/jms-midtown-cafe/",
     "lastVerified": "2026-12-13",
     "status": "active",
     "hours": {
@@ -2514,81 +2436,6 @@
     "lng": -122.70104
   },
   {
-    "id": "sazon-peruvian-santa-rosa",
-    "kinds": [
-      "dinner-out",
-      "cheap-eats-crawl"
-    ],
-    "name": "Sazon Peruvian Cuisine",
-    "city": "Santa Rosa",
-    "address": "1129 Sebastopol Road",
-    "geocodeQuery": "1129 Sebastopol Road, Santa Rosa, California",
-    "cuisine": "Authentic Peruvian cuisine made fresh",
-    "costForTwo": null,
-    "setting": "inside",
-    "vibes": [
-      "social",
-      "adventurous"
-    ],
-    "minutes": 75,
-    "bookingNeeded": false,
-    "tips": "Open every day, a good Monday or Tuesday dinner; reservations welcome.",
-    "url": "https://www.sazonsr.com/",
-    "sourceUrl": "https://www.sonomacounty.com/food-drink/santa-rosa-impresses-top-restaurants/",
-    "lastVerified": "2026-12-13",
-    "status": "active",
-    "hours": {
-      "week": [
-        [
-          [
-            "11:30",
-            "20:00"
-          ]
-        ],
-        [
-          [
-            "11:30",
-            "20:00"
-          ]
-        ],
-        [
-          [
-            "11:30",
-            "20:00"
-          ]
-        ],
-        [
-          [
-            "11:30",
-            "20:00"
-          ]
-        ],
-        [
-          [
-            "11:30",
-            "20:00"
-          ]
-        ],
-        [
-          [
-            "11:30",
-            "20:30"
-          ]
-        ],
-        [
-          [
-            "11:30",
-            "21:00"
-          ]
-        ]
-      ],
-      "note": "The site shows two schedules; one opens at 7 am on weekdays, another at 11:30 daily. These are the shorter hours."
-    },
-    "lat": 38.42908,
-    "lng": -122.73285,
-    "cuisineFamily": "mexican-latin"
-  },
-  {
     "id": "el-dorado-kitchen-sonoma",
     "kinds": [
       "dinner-out",
@@ -2611,7 +2458,7 @@
     "bookingNeeded": false,
     "tips": "Golden hour runs 3 to 5 on weekdays; weekend brunch 11 to 2:30.",
     "url": "https://eldoradosonoma.com/el-dorado-kitchen/",
-    "sourceUrl": "https://www.sonomamag.com/best-restaurants-near-sonoma/",
+    "sourceUrl": "https://www.theinfatuation.com/sonoma/guides/best-restaurants-sonoma-california",
     "lastVerified": "2026-12-13",
     "status": "active",
     "hours": {
@@ -2691,7 +2538,7 @@
     "bookingNeeded": false,
     "tips": "The menu is posted on its Instagram, not its site; open daily.",
     "url": "https://www.juanitajuanita.com/",
-    "sourceUrl": "https://www.sonomamag.com/best-restaurants-near-sonoma/",
+    "sourceUrl": "https://www.sonomacounty.com/food-drink/18-sonoma-county-restaurants-only-locals-know-about/",
     "lastVerified": "2026-12-13",
     "status": "active",
     "hours": {
@@ -2770,7 +2617,7 @@
     "bookingNeeded": false,
     "tips": "Dinner Tuesday to Saturday, 5 to 8:30; always closed Sunday and Monday.",
     "url": "https://www.shige-sushi.com/",
-    "sourceUrl": "https://www.sonomamag.com/the-best-hidden-gem-restaurants-in-every-sonoma-county-town/",
+    "sourceUrl": "https://www.sonomacounty.com/food-drink/restaurants/shige-sushi-japanese-kitchen/",
     "lastVerified": "2026-12-13",
     "status": "active",
     "hours": {
@@ -2854,7 +2701,7 @@
     "bookingNeeded": false,
     "tips": "Lunch and dinner Tuesday to Saturday; the patio can be booked for events.",
     "url": "https://www.shige-sushi.com/",
-    "sourceUrl": "https://www.sonomamag.com/best-restaurants-near-sonoma/",
+    "sourceUrl": "https://www.sonomacounty.com/food-drink/restaurants/shige-sushi-and-izakaya/",
     "lastVerified": "2026-12-13",
     "status": "active",
     "hours": {
@@ -2938,7 +2785,7 @@
     "bookingNeeded": false,
     "tips": "Reservations encouraged, walk-ins welcome; weekend brunch returns in January.",
     "url": "https://www.thewaterhawk.com/",
-    "sourceUrl": "https://www.sonomamag.com/sonoma-countys-best-new-restaurants-of-2025/",
+    "sourceUrl": "https://localgetaways.com/california/best-lunch-in-sonoma-county/",
     "lastVerified": "2026-12-13",
     "status": "active",
     "hours": {
@@ -3014,7 +2861,7 @@
     "bookingNeeded": false,
     "tips": "Open until 9 every night, an easy dessert stop after dinner downtown.",
     "url": "https://www.nimbleandfinns.com/hourslocation",
-    "sourceUrl": "https://www.sonomamag.com/the-best-places-to-eat-in-santa-rosas-railroad-square/",
+    "sourceUrl": "https://www.sonomacounty.com/food-drink/sonoma-county-ice-cream-shops/",
     "lastVerified": "2026-12-13",
     "status": "active",
     "hours": {
@@ -3088,7 +2935,7 @@
     "bookingNeeded": false,
     "tips": "Order several maza to share; the hummus is made fresh every day.",
     "url": "https://www.olivesandagave.com/",
-    "sourceUrl": "https://www.sonomamag.com/new-sonoma-county-restaurants-to-eat-at-right-now/",
+    "sourceUrl": "https://www.olivesandagave.com/",
     "lastVerified": "2026-12-13",
     "status": "active",
     "hours": {
@@ -3172,7 +3019,6 @@
   {
     "id": "capriciano-santa-rosa",
     "kinds": [
-      "new-restaurant",
       "dinner-out"
     ],
     "name": "Capriciano",
@@ -3194,10 +3040,9 @@
       2
     ],
     "bookingNeeded": false,
-    "opened": "2026-07",
     "tips": "Reserve for weekends; walk-ins welcome when a table is free.",
     "url": "https://www.capriciano.com/",
-    "sourceUrl": "https://www.sonomamag.com/santa-rosas-new-capriciano-osteria-is-already-packed-with-diners-eager-for-italian-classics/",
+    "sourceUrl": "https://curatedtravelmagazine.substack.com/p/six-new-restaurants-are-giving-sonoma",
     "lastVerified": "2026-12-13",
     "status": "active",
     "hours": {
@@ -3338,7 +3183,7 @@
     "bookingNeeded": false,
     "tips": "Order mezze to share; they arrive from lighter bites to heartier dishes.",
     "url": "https://www.spreadkitchensonoma.com/",
-    "sourceUrl": "https://www.sonomamag.com/the-best-hidden-gem-restaurants-in-every-sonoma-county-town/",
+    "sourceUrl": "https://www.theinfatuation.com/sonoma/guides/best-restaurants-sonoma-california",
     "lastVerified": "2026-12-13",
     "status": "active",
     "hours": {
@@ -3404,7 +3249,7 @@
     "bookingNeeded": false,
     "tips": "Open daily 8 to 4; lunch from 10:30, and pop-up dinners once a month.",
     "url": "https://pascalinebistro.com/",
-    "sourceUrl": "https://www.sonomamag.com/santa-rosas-pascaline-patisserie-and-cafe-adds-dinner-to-the-menu/",
+    "sourceUrl": "https://localgetaways.com/california/best-breakfast-in-sonoma-county/",
     "lastVerified": "2026-12-13",
     "status": "active",
     "hours": {
@@ -3481,7 +3326,7 @@
     "bookingNeeded": false,
     "tips": "Winter hours end at 6, so make it an afternoon stop.",
     "url": "https://www.darlingsonoma.com/",
-    "sourceUrl": "https://www.sonomamag.com/best-ice-cream-in-sonoma-county/",
+    "sourceUrl": "https://sonomasun.com/2026/10/24/kathleen-hill-darling-ice-cream-dead-letter-pop-ups-halloween-fun-new-neighbors-table/",
     "lastVerified": "2026-12-13",
     "status": "active",
     "hours": {
@@ -3553,7 +3398,7 @@
     "bookingNeeded": false,
     "tips": "Open until 9, or 10 on weekends, for dessert after dinner in Sonoma.",
     "url": "https://www.sweetscoopsicecream.com/",
-    "sourceUrl": "https://www.sonomamag.com/best-ice-cream-in-sonoma-county/",
+    "sourceUrl": "https://www.livinginmarin.com/the-best-ice-cream-in-the-north-bay/",
     "lastVerified": "2026-12-13",
     "status": "active",
     "hours": {
@@ -3600,7 +3445,14 @@
             "22:00"
           ]
         ]
-      ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-24",
+          "to": "2026-12-25"
+        }
+      ],
+      "note": "Closes at 6 pm on December 31."
     },
     "lat": 38.2933,
     "lng": -122.45633
@@ -3627,7 +3479,7 @@
     "bookingNeeded": false,
     "tips": "Open noon to 8 every day at The Barlow.",
     "url": "https://www.twodognightcreamery.com/",
-    "sourceUrl": "https://www.sonomamag.com/best-ice-cream-in-sonoma-county/",
+    "sourceUrl": "https://www.livinginmarin.com/the-best-ice-cream-in-the-north-bay/",
     "lastVerified": "2026-12-13",
     "status": "active",
     "hours": {
@@ -3702,7 +3554,7 @@
     "bookingNeeded": false,
     "tips": "Come for the handmade pupusas; open until 8, closed Wednesdays.",
     "url": "https://www.donjulioslatingrill.com/",
-    "sourceUrl": "https://www.sonomamag.com/favorite-mexican-restaurants-in-sonoma-county/",
+    "sourceUrl": "https://www.sonomacounty.com/food-drink/restaurants/don-julios-rincon-latin-grill-and-pupusas/",
     "lastVerified": "2026-12-13",
     "status": "active",
     "hours": {
@@ -3776,7 +3628,7 @@
     "bookingNeeded": false,
     "tips": "Dinner only, from 5; it closes at 8 on Sundays.",
     "url": "https://www.lococos.net/",
-    "sourceUrl": "https://www.sonomamag.com/the-best-italian-restaurants-in-sonoma-county/",
+    "sourceUrl": "https://bohemian.com/best-restaurants-2025/",
     "lastVerified": "2026-12-13",
     "status": "active",
     "hours": {
@@ -3848,7 +3700,7 @@
     "bookingNeeded": false,
     "tips": "Dinner Tuesday to Sunday, 5 to 9; the site says hours can change.",
     "url": "https://www.rivieraristorante.net/",
-    "sourceUrl": "https://www.sonomamag.com/the-best-italian-restaurants-in-sonoma-county/",
+    "sourceUrl": "https://localgetaways.com/california/best-dinner-in-sonoma-county/",
     "lastVerified": "2026-12-13",
     "status": "active",
     "hours": {
@@ -3922,7 +3774,7 @@
     "bookingNeeded": false,
     "tips": "Daily specials run $16 to $18; closes at 6 and all day Sunday.",
     "url": "https://www.canevarisdeli.com/",
-    "sourceUrl": "https://www.sonomamag.com/the-best-hidden-gem-restaurants-in-every-sonoma-county-town/",
+    "sourceUrl": "https://localgetaways.com/california/best-lunch-in-sonoma-county/",
     "lastVerified": "2026-12-13",
     "status": "active",
     "hours": {

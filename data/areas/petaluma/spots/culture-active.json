@@ -83,34 +83,6 @@
     "lng": -122.7144
   },
   {
-    "id": "mystic-theatre-petaluma",
-    "kinds": [
-      "live-music"
-    ],
-    "name": "Mystic Theatre",
-    "city": "Petaluma",
-    "neighborhood": "Downtown",
-    "address": "23 Petaluma Blvd. No.",
-    "geocodeQuery": "23 Petaluma Boulevard North, Petaluma, California",
-    "costForTwo": null,
-    "setting": "inside",
-    "vibes": [
-      "social",
-      "romantic"
-    ],
-    "minutes": 180,
-    "bestTime": "night",
-    "noFixedHours": true,
-    "bookingNeeded": true,
-    "tips": "No parking of its own; the Keller Street and Theatre District garages are free.",
-    "url": "https://www.mystictheatre.com/",
-    "sourceUrl": "https://www.visitpetaluma.com/live-music-scene/",
-    "lastVerified": "2026-12-13",
-    "status": "active",
-    "lat": 38.23343,
-    "lng": -122.63961
-  },
-  {
     "id": "phoenix-theater-petaluma",
     "kinds": [
       "live-music"
@@ -516,78 +488,6 @@
     "lastVerified": "2026-12-13",
     "status": "active",
     "lat": 38.29227,
-    "lng": -122.45648
-  },
-  {
-    "id": "readers-books-sonoma",
-    "kinds": [
-      "bookstore-cafe"
-    ],
-    "name": "Readers' Books",
-    "city": "Sonoma",
-    "neighborhood": "Sonoma Plaza",
-    "address": "130 E. Napa St.",
-    "geocodeQuery": "130 East Napa Street, Sonoma, California",
-    "costForTwo": null,
-    "setting": "inside",
-    "vibes": [
-      "cozy",
-      "chill"
-    ],
-    "minutes": 45,
-    "bookingNeeded": false,
-    "tips": "Independent bookstore for 35 years; open until 7 pm Monday to Saturday.",
-    "url": "https://www.readersbooks.com/",
-    "sourceUrl": "https://www.sonomamag.com/best-sonoma-county-bookstores-because-reading-is-good-for-you",
-    "lastVerified": "2026-12-13",
-    "status": "active",
-    "hours": {
-      "week": [
-        [
-          [
-            "11:00",
-            "18:00"
-          ]
-        ],
-        [
-          [
-            "09:00",
-            "19:00"
-          ]
-        ],
-        [
-          [
-            "09:00",
-            "19:00"
-          ]
-        ],
-        [
-          [
-            "09:00",
-            "19:00"
-          ]
-        ],
-        [
-          [
-            "09:00",
-            "19:00"
-          ]
-        ],
-        [
-          [
-            "09:00",
-            "19:00"
-          ]
-        ],
-        [
-          [
-            "09:00",
-            "19:00"
-          ]
-        ]
-      ]
-    },
-    "lat": 38.29186,
     "lng": -122.45648
   },
   {
@@ -1121,7 +1021,17 @@
           ]
         ]
       ],
-      "note": "Closed on major holidays and during installs; the site does not list which days."
+      "note": "Closed on major holidays and during installs; the site does not list which days.",
+      "closed": [
+        {
+          "from": "2026-12-25",
+          "to": "2026-12-25"
+        },
+        {
+          "from": "2026-12-31",
+          "to": "2026-12-31"
+        }
+      ]
     },
     "lat": 38.29098,
     "lng": -122.45846
@@ -1558,7 +1468,7 @@
     "bookingNeeded": true,
     "tips": "Hands-on, chef-led evening classes that end with eating the meal together.",
     "url": "https://www.sonomafamilymeal.org/cooking-classes",
-    "sourceUrl": "https://www.sonomamag.com/these-sonoma-county-cooking-classes-feature-top-chefs-and-delicious-ingredients/",
+    "sourceUrl": "https://www.sonomafamilymeal.org/cooking-classes",
     "lastVerified": "2026-12-13",
     "status": "active",
     "lat": 38.27786,
@@ -1612,7 +1522,7 @@
     "bookingNeeded": false,
     "tips": "21 and over; live music Fridays and Saturdays, usually Sundays too.",
     "url": "https://www.elephantintheroompub.com/",
-    "sourceUrl": "https://www.sonomamag.com/best-restaurants-and-bars-with-live-music-in-sonoma-county/",
+    "sourceUrl": "https://www.jsfashionista.com/the-best-bars-in-healdsburg/",
     "lastVerified": "2026-12-13",
     "status": "active",
     "hours": {

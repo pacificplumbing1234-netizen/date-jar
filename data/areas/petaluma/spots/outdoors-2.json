@@ -1,0 +1,3310 @@
+[
+  {
+    "setting": "outside",
+    "bookingNeeded": false,
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "id": "petaluma-river-park-loop",
+    "kinds": [
+      "shoreline-walk"
+    ],
+    "name": "Petaluma River Park Loop on McNear Peninsula",
+    "city": "Petaluma",
+    "neighborhood": "Downtown",
+    "address": "100 East D Street",
+    "geocodeQuery": "100 East D Street, Petaluma, California",
+    "costForTwo": "free",
+    "vibes": [
+      "chill",
+      "romantic"
+    ],
+    "minutes": 50,
+    "tips": "Look for Huru, a 38-foot Mark di Suvero sculpture that sways in the wind.",
+    "trail": {
+      "route": "River Park loop trail",
+      "miles": 1.4,
+      "shape": "loop"
+    },
+    "url": "https://www.petalumariverpark.org/visit",
+    "sourceUrl": "https://www.petalumariverpark.org/",
+    "hours": {
+      "week": [
+        [
+          [
+            "sunrise",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "sunset"
+          ]
+        ]
+      ],
+      "note": "Open daily from dawn until dusk."
+    },
+    "lat": 38.23503,
+    "lng": -122.63536
+  },
+  {
+    "setting": "outside",
+    "bookingNeeded": false,
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "id": "shollenberger-park-loop-petaluma",
+    "kinds": [
+      "shoreline-walk"
+    ],
+    "name": "Shollenberger Park Loop (Petaluma Wetlands)",
+    "city": "Petaluma",
+    "address": "Shollenberger Park lot, off South McDowell Boulevard across from Cader Lane",
+    "geocodeQuery": "Shollenberger Park, Petaluma, California",
+    "costForTwo": null,
+    "vibes": [
+      "chill"
+    ],
+    "minutes": 60,
+    "bestTime": "morning",
+    "tips": "Winter rains fill the central pond with birds; dogs must stay on leash.",
+    "trail": {
+      "route": "Shollenberger Park circular trail",
+      "miles": 2,
+      "shape": "loop"
+    },
+    "url": "https://petalumawetlands.org/wetlands/",
+    "sourceUrl": "https://petalumawetlands.org/",
+    "lat": 38.22539,
+    "lng": -122.60019
+  },
+  {
+    "setting": "outside",
+    "bookingNeeded": false,
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "id": "ellis-creek-polishing-wetlands-petaluma",
+    "kinds": [
+      "shoreline-walk"
+    ],
+    "name": "Ellis Creek Polishing Wetlands Trails",
+    "city": "Petaluma",
+    "address": "Ellis Creek Water Recycling Facility, east end of Cypress Drive",
+    "geocodeQuery": "Cypress Drive, Petaluma",
+    "costForTwo": null,
+    "vibes": [
+      "chill"
+    ],
+    "minutes": 75,
+    "bestTime": "morning",
+    "tips": "Walk the tule ponds; the Tidal Marsh Trail closes January 15 to August 31.",
+    "trail": {
+      "route": "Polishing wetlands and Ellis Creek trails"
+    },
+    "url": "https://petalumawetlands.org/wetlands/",
+    "sourceUrl": "https://petalumawetlands.org/bird-walks/",
+    "hours": {
+      "week": [
+        [
+          [
+            "sunrise",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "sunset"
+          ]
+        ]
+      ],
+      "note": "Open dawn to dusk."
+    },
+    "lat": 38.22815,
+    "lng": -122.59028
+  },
+  {
+    "setting": "outside",
+    "bookingNeeded": false,
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "id": "helen-putnam-panorama-sunset-petaluma",
+    "kinds": [
+      "sunset-spot",
+      "hike-short"
+    ],
+    "name": "Panorama Trail Viewpoints (Helen Putnam Regional Park)",
+    "city": "Petaluma",
+    "address": "Chileno Valley Trailhead, 411 Chileno Valley Road",
+    "geocodeQuery": "Helen Putnam Regional Park, Sonoma County, California",
+    "lat": 38.21272,
+    "lng": -122.66442,
+    "costForTwo": [
+      8,
+      8
+    ],
+    "vibes": [
+      "romantic",
+      "active"
+    ],
+    "minutes": 60,
+    "bestTime": "sunset",
+    "tips": "Climb the Panorama Steps, or take the gentler paved Ridge Trail past the pond.",
+    "trail": {
+      "route": "Arroyo, Panorama and Ridge Loop",
+      "miles": 1.7,
+      "shape": "loop"
+    },
+    "view": "Petaluma to the east, Chileno Valley and open country to the west",
+    "url": "https://parks.sonomacounty.gov/visit/find-a-park/helen-putnam-regional-park",
+    "sourceUrl": "https://www.sonomacounty.com/things-to-do/romantic-getaways/picture-perfect-sonoma-county-sunset-spots/",
+    "hours": {
+      "week": [
+        [
+          [
+            "07:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "sunset"
+          ]
+        ]
+      ],
+      "note": "The park closes at sunset, so be heading down by then."
+    }
+  },
+  {
+    "setting": "outside",
+    "bookingNeeded": false,
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "id": "helen-putnam-cattail-pond-picnic-petaluma",
+    "kinds": [
+      "picnic"
+    ],
+    "name": "Cattail Pond Picnic Table (Helen Putnam Regional Park)",
+    "city": "Petaluma",
+    "address": "Chileno Valley Trailhead, 411 Chileno Valley Road",
+    "geocodeQuery": "Helen Putnam Regional Park, Sonoma County, California",
+    "lat": 38.21272,
+    "lng": -122.66442,
+    "costForTwo": [
+      8,
+      8
+    ],
+    "vibes": [
+      "chill",
+      "cozy"
+    ],
+    "minutes": 75,
+    "tips": "A newer table looks over the pond, a short walk up Ridge Trail.",
+    "trail": {
+      "route": "Ridge, Pond and Ridge Loop",
+      "miles": 0.6,
+      "shape": "loop"
+    },
+    "url": "https://parks.sonomacounty.gov/visit/find-a-park/helen-putnam-regional-park",
+    "sourceUrl": "https://parks.sonomacounty.gov/visit/find-a-park/helen-putnam-regional-park/helen-putnam-recent-improvements",
+    "hours": {
+      "week": [
+        [
+          [
+            "07:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "sunset"
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "setting": "outside",
+    "bookingNeeded": false,
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "id": "tolay-lake-petaluma-marsh-vista-petaluma",
+    "kinds": [
+      "hike-short"
+    ],
+    "name": "South Creek Trail to Petaluma Marsh Vista (Tolay Lake Regional Park)",
+    "city": "Petaluma",
+    "address": "Park Center, 5869 Cannon Lane",
+    "geocodeQuery": "Tolay Lake Regional Park, Sonoma County, California",
+    "lat": 38.20543,
+    "lng": -122.52146,
+    "costForTwo": [
+      8,
+      8
+    ],
+    "vibes": [
+      "active",
+      "chill"
+    ],
+    "minutes": 110,
+    "tips": "The vista is 1.8 miles from the Park Center; bring water, there is none.",
+    "trail": {
+      "route": "West Ridge and South Creek trails to Petaluma Marsh Vista",
+      "source": "https://parks.sonomacounty.gov/Microsites/Regional%20Parks/Documents/Visit/Maps/Tolay-Lake-Regional-Park-map.pdf"
+    },
+    "view": "The Petaluma River winding through its wide tidal marsh",
+    "url": "https://parks.sonomacounty.gov/visit/find-a-park/tolay-lake-regional-park",
+    "sourceUrl": "https://parks.sonomacounty.gov/learn/blog/conquer-sonoma-countys-peaks-5-challenging-trails-with-stunning-views",
+    "hours": {
+      "week": [
+        [
+          [
+            "07:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "sunset"
+          ]
+        ]
+      ],
+      "note": "The Gathering Area, Cardoza Road Trail and Duck Pond Trail are closed for construction."
+    }
+  },
+  {
+    "setting": "outside",
+    "bookingNeeded": true,
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "id": "garden-valley-ranch-rose-gardens-petaluma",
+    "kinds": [
+      "botanical-garden",
+      "picnic"
+    ],
+    "name": "Garden Valley Ranch Rose Gardens",
+    "city": "Petaluma",
+    "address": "498 Pepper Road",
+    "geocodeQuery": "498 Pepper Road, Petaluma, California",
+    "costForTwo": [
+      40,
+      40
+    ],
+    "vibes": [
+      "romantic",
+      "chill"
+    ],
+    "minutes": 90,
+    "noFixedHours": true,
+    "tips": "Bring a picnic; cutting a bucket of flowers to take home is $50 more.",
+    "url": "https://gardenvalley.com/collections/visit/products/picnic-flower-foraging-experience-1",
+    "sourceUrl": "https://www.gardenvalley.com/",
+    "lat": 38.28372,
+    "lng": -122.70619
+  },
+  {
+    "setting": "either",
+    "bookingNeeded": false,
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "id": "marin-french-cheese-picnic-petaluma",
+    "kinds": [
+      "picnic"
+    ],
+    "name": "Marin French Cheese Co. at Hicks Valley Ranch",
+    "city": "Petaluma",
+    "address": "7510 Pt. Reyes - Petaluma Rd",
+    "geocodeQuery": "7510 Point Reyes Petaluma Road, Marin County, California",
+    "costForTwo": null,
+    "vibes": [
+      "chill",
+      "romantic"
+    ],
+    "minutes": 75,
+    "tips": "Reserve a picnic basket for two; cheese samples are free every day.",
+    "url": "https://marinfrenchcheese.com/pages/visit-us",
+    "sourceUrl": "https://marinfrenchcheese.com/",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-25",
+          "to": "2026-12-25"
+        }
+      ]
+    },
+    "lat": 38.13674,
+    "lng": -122.70927
+  },
+  {
+    "setting": "outside",
+    "bookingNeeded": false,
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "id": "smart-pathway-petaluma-penngrove",
+    "kinds": [
+      "bike-ride"
+    ],
+    "name": "SMART Pathway, Petaluma to Penngrove",
+    "city": "Petaluma",
+    "address": "Petaluma North Station, 320 Corona Road",
+    "geocodeQuery": "320 Corona Road, Petaluma, California",
+    "costForTwo": null,
+    "vibes": [
+      "active",
+      "chill"
+    ],
+    "minutes": 75,
+    "tips": "Off-street path beside the train line; keep to 15 mph and dogs on leash.",
+    "trail": {
+      "route": "SMART Pathway, Southpoint Boulevard to Main Street in Penngrove",
+      "miles": 2.9,
+      "shape": "one-way",
+      "source": "https://www.sonomamarintrain.org/sites/default/files/Financial%20Documents/Fiscal%20Year%202024-2025%20Draft%20Budget.pdf"
+    },
+    "url": "https://www.sonomamarintrain.org/smart_pathway",
+    "sourceUrl": "https://www.sonomamarintrain.org/sites/default/files/Board/COC%20Documents/08_SMART%20COC%20Pathway%209.24.25.pdf",
+    "lat": 38.26724,
+    "lng": -122.65537
+  },
+  {
+    "setting": "outside",
+    "bookingNeeded": false,
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "id": "crane-creek-fiddleneck-loop-rohnert-park",
+    "kinds": [
+      "hike-short",
+      "picnic"
+    ],
+    "name": "Creek, Buckeye and Fiddleneck Loop (Crane Creek Regional Park)",
+    "city": "Rohnert Park",
+    "address": "5000 Pressley Road",
+    "geocodeQuery": "Crane Creek Regional Park, Sonoma County, California",
+    "lat": 38.34409,
+    "lng": -122.64445,
+    "costForTwo": [
+      8,
+      8
+    ],
+    "vibes": [
+      "chill",
+      "active"
+    ],
+    "minutes": 60,
+    "tips": "Meadows fill with wildflowers in spring; bring water, there is no fountain.",
+    "trail": {
+      "route": "Creek, Buckeye, Fiddleneck and Creek trails",
+      "miles": 1.9,
+      "shape": "loop"
+    },
+    "url": "https://parks.sonomacounty.gov/visit/find-a-park/crane-creek-regional-park",
+    "sourceUrl": "https://parks.sonomacounty.gov/visit/find-a-park",
+    "hours": {
+      "week": [
+        [
+          [
+            "07:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "sunset"
+          ]
+        ]
+      ],
+      "note": "The Copeland Creek Trail construction area is closed; the rest of the park is open."
+    }
+  },
+  {
+    "setting": "outside",
+    "bookingNeeded": false,
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "id": "taylor-mountain-panorama-linwood-loop-santa-rosa",
+    "kinds": [
+      "hike-short"
+    ],
+    "name": "Colgan Creek, Panorama and Linwood Loop (Taylor Mountain Regional Park)",
+    "city": "Santa Rosa",
+    "address": "North Entrance, 2080 Kawana Terrace",
+    "geocodeQuery": "Taylor Mountain Regional Park, Sonoma County, California",
+    "lat": 38.41519,
+    "lng": -122.69216,
+    "costForTwo": [
+      8,
+      8
+    ],
+    "vibes": [
+      "active",
+      "chill"
+    ],
+    "minutes": 110,
+    "tips": "Newer trails on the quiet side; muddy after rain, and cattle graze.",
+    "trail": {
+      "route": "Kawana Terrace, Colgan Creek, Barn Fork, Panorama and Linwood trails",
+      "miles": 3.5,
+      "shape": "loop",
+      "source": "https://parks.sonomacounty.gov/Microsites/Regional%20Parks/Documents/Visit/Maps/Taylor%20Mountain%20Map.pdf"
+    },
+    "view": "Bennett Valley and the Santa Rosa Plain",
+    "url": "https://parks.sonomacounty.gov/visit/find-a-park/taylor-mountain-regional-park-and-preserve",
+    "sourceUrl": "https://parks.sonomacounty.gov/visit/find-a-park/taylor-mountain-regional-park-and-preserve",
+    "hours": {
+      "week": [
+        [
+          [
+            "07:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "sunset"
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "setting": "outside",
+    "bookingNeeded": false,
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "id": "santa-rosa-creek-trail-ride-santa-rosa",
+    "kinds": [
+      "bike-ride"
+    ],
+    "name": "Santa Rosa Creek Trail, Willowside Road to Downtown",
+    "city": "Santa Rosa",
+    "address": "782 Willowside Road",
+    "geocodeQuery": "782 Willowside Road, Santa Rosa, California",
+    "lat": 38.44493,
+    "lng": -122.8064,
+    "costForTwo": "free",
+    "vibes": [
+      "active",
+      "chill"
+    ],
+    "minutes": 90,
+    "tips": "Only a few roadside parking spaces at Willowside Road; ride the paved north side.",
+    "trail": {
+      "route": "Santa Rosa Creek Trail and Prince Memorial Greenway",
+      "miles": 6.18,
+      "shape": "one-way"
+    },
+    "url": "https://parks.sonomacounty.gov/visit/find-a-park/santa-rosa-creek-trail",
+    "sourceUrl": "https://parks.sonomacounty.gov/Microsites/Regional%20Parks/Documents/Play/Trails%20Challenge/TrailsChallenge.pdf",
+    "hours": {
+      "week": [
+        [
+          [
+            "07:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "sunset"
+          ]
+        ]
+      ],
+      "note": "The gravel south side is closed from Fulton Road to Willowside Road for sewer work; expect detours near Fulton Road."
+    }
+  },
+  {
+    "setting": "outside",
+    "bookingNeeded": false,
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "id": "bartholomew-park-picnic-sonoma",
+    "kinds": [
+      "picnic"
+    ],
+    "name": "Bartholomew Park Picnic Grounds and Trails",
+    "city": "Sonoma",
+    "address": "Main gate on Castle Road; villa at 1990 Castle Road",
+    "geocodeQuery": "1000 Vineyard Lane, Sonoma, California",
+    "costForTwo": null,
+    "vibes": [
+      "romantic",
+      "chill"
+    ],
+    "minutes": 120,
+    "tips": "Park right inside the gate for the Castle Lawn and the open South Trailhead.",
+    "url": "https://bartholomewpark.org/bartholomew-park/",
+    "sourceUrl": "https://bartholomewpark.org/",
+    "hours": {
+      "week": [
+        [
+          [
+            "10:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "18:00"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-25",
+          "to": "2026-12-25"
+        },
+        {
+          "from": "2027-01-01",
+          "to": "2027-01-01"
+        }
+      ],
+      "note": "No entry after 4:30 pm, when the trail gates close. The North Trailhead is closed for trail work."
+    },
+    "lat": 38.30177,
+    "lng": -122.4248
+  },
+  {
+    "setting": "outside",
+    "bookingNeeded": false,
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "id": "sonoma-garden-park-sonoma",
+    "kinds": [
+      "botanical-garden"
+    ],
+    "name": "Sonoma Garden Park",
+    "city": "Sonoma",
+    "address": "19996 7th St E",
+    "geocodeQuery": "19996 7th Street East, Sonoma, California",
+    "costForTwo": null,
+    "vibes": [
+      "chill"
+    ],
+    "minutes": 45,
+    "tips": "Native plants are for sale in the nursery on Fridays, noon to 3 pm.",
+    "url": "https://sonomaecologycenter.org/sonomagardenpark",
+    "sourceUrl": "https://sonomaecologycenter.org/",
+    "hours": {
+      "week": [
+        [
+          [
+            "sunrise",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "sunset"
+          ]
+        ]
+      ]
+    },
+    "lat": 38.28149,
+    "lng": -122.44087
+  },
+  {
+    "setting": "outside",
+    "bookingNeeded": false,
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "id": "las-gallinas-ponds-sunrise-san-rafael",
+    "kinds": [
+      "sunrise-spot",
+      "shoreline-walk"
+    ],
+    "name": "Las Gallinas Reclamation Ponds and Bay Trail",
+    "city": "San Rafael",
+    "address": "Reclamation area lot, 300 Smith Ranch Road",
+    "geocodeQuery": "300 Smith Ranch Road, San Rafael, California",
+    "costForTwo": null,
+    "vibes": [
+      "chill",
+      "romantic"
+    ],
+    "minutes": 75,
+    "bestTime": "sunrise",
+    "tips": "Level paths start at the bridge by the gravel lot; leashed dogs welcome.",
+    "trail": {
+      "route": "Reclamation area walking paths"
+    },
+    "view": "San Pablo Bay, its wetlands and hills, with nothing in the way",
+    "url": "https://www.lgvsd.org/hours-parking",
+    "sourceUrl": "https://www.lgvsd.org/reclamation-walking-paths",
+    "hours": {
+      "week": [
+        [
+          [
+            "04:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "04:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "04:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "04:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "04:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "04:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "04:00",
+            "22:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 38.01861,
+    "lng": -122.52572
+  },
+  {
+    "setting": "outside",
+    "bookingNeeded": false,
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "id": "china-camp-san-pedro-mountain-loop-san-rafael",
+    "kinds": [
+      "hike-big"
+    ],
+    "name": "Bay View Trail to San Pedro Mountain (China Camp State Park)",
+    "city": "San Rafael",
+    "address": "Back Ranch Meadows, 730 N. San Pedro Road",
+    "geocodeQuery": "Back Ranch Meadows",
+    "costForTwo": [
+      5,
+      5
+    ],
+    "vibes": [
+      "active",
+      "adventurous"
+    ],
+    "minutes": 180,
+    "bestTime": "morning",
+    "tips": "Strenuous, with a steep descent at the end; no dogs on any trail.",
+    "trail": {
+      "route": "Bay View, Echo, Bay Hills Road, Ridge and Back Ranch fire trails",
+      "miles": 5.6,
+      "shape": "loop",
+      "source": "https://friendsofchinacamp.org/visit-the-park/activities/"
+    },
+    "view": "Mount Tamalpais, Mount Diablo and the hills of Napa and Sonoma",
+    "url": "https://friendsofchinacamp.org/visit-the-park/activities/",
+    "sourceUrl": "https://www.parks.ca.gov/?page_id=466",
+    "hours": {
+      "week": [
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ]
+      ]
+    },
+    "lat": 38.00504,
+    "lng": -122.4952
+  },
+  {
+    "setting": "outside",
+    "bookingNeeded": false,
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "id": "china-camp-village-picnic-san-rafael",
+    "kinds": [
+      "picnic",
+      "tourists-at-home"
+    ],
+    "name": "China Camp Village Beach (China Camp State Park)",
+    "city": "San Rafael",
+    "address": "100 China Camp Village Road",
+    "geocodeQuery": "China Camp Museum, Marin County, California",
+    "costForTwo": [
+      5,
+      5
+    ],
+    "vibes": [
+      "chill",
+      "romantic"
+    ],
+    "minutes": 90,
+    "tips": "Historic shrimping village, small museum, pier and beach; the snack shop opens weekends.",
+    "url": "https://friendsofchinacamp.org/visit-the-park/day-use-areas/",
+    "sourceUrl": "https://www.parks.ca.gov/?page_id=466",
+    "hours": {
+      "week": [
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ]
+      ],
+      "note": "Many museum exhibits are being stored off site this winter because of El Nino storms."
+    },
+    "lat": 38.00078,
+    "lng": -122.46116
+  },
+  {
+    "setting": "outside",
+    "bookingNeeded": false,
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "id": "china-camp-turtle-back-trail-san-rafael",
+    "kinds": [
+      "hike-short",
+      "shoreline-walk"
+    ],
+    "name": "Turtle Back Nature Trail (China Camp State Park)",
+    "city": "San Rafael",
+    "address": "Near Back Ranch Meadows, N. San Pedro Road",
+    "geocodeQuery": "Turtle Back, Marin County, California",
+    "costForTwo": [
+      5,
+      5
+    ],
+    "vibes": [
+      "chill"
+    ],
+    "minutes": 35,
+    "tips": "Easy loop around an oak knoll in the salt marsh; download the audio tour.",
+    "trail": {
+      "route": "Turtle Back Nature Trail",
+      "miles": 0.75,
+      "shape": "loop"
+    },
+    "url": "https://friendsofchinacamp.org/visit-the-park/activities/",
+    "sourceUrl": "https://friendsofchinacamp.org/visit-the-park/",
+    "hours": {
+      "week": [
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ]
+      ]
+    },
+    "lat": 38.00909,
+    "lng": -122.49081
+  },
+  {
+    "setting": "outside",
+    "bookingNeeded": false,
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "id": "dillon-beach-bonfire-sunset-dillon-beach",
+    "kinds": [
+      "sunset-spot",
+      "shoreline-walk"
+    ],
+    "name": "Dillon Beach and Its Public Fire Pits",
+    "city": "Dillon Beach",
+    "address": "1 Beach Avenue",
+    "geocodeQuery": "1 Beach Avenue, Dillon Beach, California",
+    "costForTwo": null,
+    "vibes": [
+      "romantic",
+      "cozy"
+    ],
+    "minutes": 120,
+    "bestTime": "sunset",
+    "tips": "Six beach fire pits, first come; the General Store sells a bonfire kit.",
+    "view": "Open Pacific at the mouth of Tomales Bay, with Point Reyes beyond",
+    "url": "https://www.dillonbeachresort.com/faq",
+    "sourceUrl": "https://www.dillonbeachresort.com/play",
+    "lat": 38.25003,
+    "lng": -122.96565
+  },
+  {
+    "setting": "outside",
+    "bookingNeeded": false,
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "id": "millerton-point-alan-sieroty-beach-point-reyes-station",
+    "kinds": [
+      "shoreline-walk"
+    ],
+    "name": "Millerton Point Loop and Alan Sieroty Beach (Tomales Bay State Park)",
+    "city": "Point Reyes Station",
+    "address": "15475 HWY 1",
+    "geocodeQuery": "Millerton Point, Marin County, California",
+    "costForTwo": null,
+    "vibes": [
+      "chill",
+      "romantic"
+    ],
+    "minutes": 60,
+    "tips": "Leashed dogs are fine on the loop trail but not on the beach.",
+    "trail": {
+      "route": "Millerton Point loop trail",
+      "shape": "loop"
+    },
+    "url": "https://www.parks.ca.gov/?page_id=470",
+    "sourceUrl": "https://www.parks.ca.gov/?page_id=470",
+    "hours": {
+      "week": [
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ]
+      ]
+    },
+    "lat": 38.10918,
+    "lng": -122.85009
+  },
+  {
+    "setting": "outside",
+    "bookingNeeded": false,
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "id": "mount-vision-overlook-inverness",
+    "kinds": [
+      "sunset-spot"
+    ],
+    "name": "Mount Vision Overlook (Point Reyes National Seashore)",
+    "city": "Inverness",
+    "address": "Mount Vision Road, off Sir Francis Drake Boulevard",
+    "geocodeQuery": "Mount Vision, Marin County, California",
+    "lat": 38.0958,
+    "lng": -122.8874,
+    "costForTwo": "free",
+    "vibes": [
+      "romantic",
+      "chill"
+    ],
+    "minutes": 45,
+    "bestTime": "sunset",
+    "tips": "Drive right up to a bench at 1,282 feet; closed in high fire danger.",
+    "view": "Point Reyes Headlands, Drakes Estero, Great Beach and the Farallon Islands",
+    "url": "https://www.nps.gov/places/point-reyes-mount-vision-overlook.htm",
+    "sourceUrl": "https://www.nps.gov/pore/planyourvisit/placestogo.htm",
+    "hours": {
+      "week": [
+        [
+          [
+            "06:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "06:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "06:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "06:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "06:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "06:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "06:00",
+            "24:00"
+          ]
+        ]
+      ],
+      "source": "https://www.nps.gov/pore/learn/management/lawsandpolicies_superintendents_compendium.htm",
+      "note": "Park parking areas are closed from midnight to 6 am."
+    }
+  },
+  {
+    "setting": "outside",
+    "bookingNeeded": false,
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "id": "mcclures-beach-trail-inverness",
+    "kinds": [
+      "hike-short",
+      "sunset-spot"
+    ],
+    "name": "McClures Beach Trail (Point Reyes National Seashore)",
+    "city": "Inverness",
+    "address": "McClures Beach Trailhead, north end of Pierce Point Road",
+    "geocodeQuery": "McClures Beach, Marin County, California",
+    "lat": 38.1885,
+    "lng": -122.9581,
+    "costForTwo": "free",
+    "vibes": [
+      "romantic",
+      "adventurous"
+    ],
+    "minutes": 75,
+    "bestTime": "sunset",
+    "tips": "A steep 0.4 mile down; avoid the rocky headlands on a rising tide.",
+    "trail": {
+      "route": "McClures Beach Trail",
+      "miles": 0.8,
+      "shape": "out-and-back"
+    },
+    "view": "Big Pacific surf breaking into a secluded cove",
+    "url": "https://www.nps.gov/places/point-reyes-mcclures-beach-trailhead.htm",
+    "sourceUrl": "https://www.nps.gov/places/point-reyes-mcclures-beach.htm",
+    "hours": {
+      "week": [
+        [
+          [
+            "06:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "06:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "06:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "06:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "06:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "06:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "06:00",
+            "24:00"
+          ]
+        ]
+      ],
+      "source": "https://www.nps.gov/pore/learn/management/lawsandpolicies_superintendents_compendium.htm",
+      "note": "Park parking areas are closed from midnight to 6 am."
+    }
+  },
+  {
+    "setting": "outside",
+    "bookingNeeded": false,
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "id": "kehoe-beach-trail-inverness",
+    "kinds": [
+      "shoreline-walk",
+      "hike-short"
+    ],
+    "name": "Kehoe Beach Trail (Point Reyes National Seashore)",
+    "city": "Inverness",
+    "address": "Kehoe Beach Trailhead, Pierce Point Road",
+    "geocodeQuery": "Kehoe Beach, Marin County, California",
+    "lat": 38.1527,
+    "lng": -122.939,
+    "costForTwo": "free",
+    "vibes": [
+      "chill",
+      "adventurous"
+    ],
+    "minutes": 70,
+    "tips": "The park's one dog-friendly trail: flat beside a marsh, then over a dune.",
+    "trail": {
+      "route": "Kehoe Beach Trail",
+      "miles": 1.2,
+      "shape": "out-and-back"
+    },
+    "url": "https://www.nps.gov/places/point-reyes-kehoe-beach-trailhead.htm",
+    "sourceUrl": "https://www.nps.gov/thingstodo/hike-the-kehoe-beach-trail.htm",
+    "hours": {
+      "week": [
+        [
+          [
+            "06:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "06:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "06:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "06:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "06:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "06:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "06:00",
+            "24:00"
+          ]
+        ]
+      ],
+      "source": "https://www.nps.gov/pore/learn/management/lawsandpolicies_superintendents_compendium.htm",
+      "note": "Park parking areas are closed from midnight to 6 am."
+    }
+  },
+  {
+    "setting": "outside",
+    "bookingNeeded": false,
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "id": "marshall-beach-trail-inverness",
+    "kinds": [
+      "hike-short"
+    ],
+    "name": "Marshall Beach Trail to Tomales Bay (Point Reyes National Seashore)",
+    "city": "Inverness",
+    "address": "Marshall Beach Trailhead, end of L Ranch Road",
+    "geocodeQuery": "Marshall Beach, Marin County, California",
+    "lat": 38.1541,
+    "lng": -122.9198,
+    "costForTwo": "free",
+    "vibes": [
+      "active",
+      "romantic"
+    ],
+    "minutes": 100,
+    "tips": "The last stretch of road is unpaved; save energy for the climb back.",
+    "trail": {
+      "route": "Marshall Beach Trail",
+      "miles": 2.4,
+      "climbFt": 350,
+      "shape": "out-and-back"
+    },
+    "url": "https://www.nps.gov/places/point-reyes-marshall-beach-trailhead.htm",
+    "sourceUrl": "https://www.nps.gov/thingstodo/hike-the-marshall-beach-trail.htm",
+    "hours": {
+      "week": [
+        [
+          [
+            "06:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "06:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "06:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "06:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "06:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "06:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "06:00",
+            "24:00"
+          ]
+        ]
+      ],
+      "source": "https://www.nps.gov/pore/learn/management/lawsandpolicies_superintendents_compendium.htm",
+      "note": "Park parking areas are closed from midnight to 6 am."
+    }
+  },
+  {
+    "setting": "outside",
+    "bookingNeeded": false,
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "id": "estero-trail-home-bay-inverness",
+    "kinds": [
+      "hike-short"
+    ],
+    "name": "Estero Trail to Home Bay (Point Reyes National Seashore)",
+    "city": "Inverness",
+    "address": "Estero Trailhead, Home Ranch Road",
+    "geocodeQuery": "Estero Trailhead, Marin County, California",
+    "lat": 38.0816,
+    "lng": -122.914,
+    "costForTwo": "free",
+    "vibes": [
+      "chill",
+      "romantic"
+    ],
+    "minutes": 75,
+    "bestTime": "morning",
+    "tips": "Turn around at the footbridge, where benches face herons and egrets. No dogs.",
+    "trail": {
+      "route": "Estero Trail to the Home Bay footbridge",
+      "miles": 2.4,
+      "shape": "out-and-back"
+    },
+    "url": "https://www.nps.gov/thingstodo/hike-the-estero-trail-to-home-bay.htm",
+    "sourceUrl": "https://www.nps.gov/places/point-reyes-estero-trailhead.htm",
+    "hours": {
+      "week": [
+        [
+          [
+            "06:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "06:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "06:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "06:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "06:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "06:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "06:00",
+            "24:00"
+          ]
+        ]
+      ],
+      "source": "https://www.nps.gov/pore/learn/management/lawsandpolicies_superintendents_compendium.htm",
+      "note": "Park parking areas are closed from midnight to 6 am."
+    }
+  },
+  {
+    "setting": "outside",
+    "bookingNeeded": false,
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "id": "drakes-beach-picnic-inverness",
+    "kinds": [
+      "picnic",
+      "shoreline-walk"
+    ],
+    "name": "Drakes Beach (Point Reyes National Seashore)",
+    "city": "Inverness",
+    "address": "Drakes Beach parking lot, Drakes Beach Road",
+    "geocodeQuery": "Drakes Beach, Marin County, California",
+    "lat": 38.0276,
+    "lng": -122.9618,
+    "costForTwo": "free",
+    "vibes": [
+      "chill",
+      "romantic"
+    ],
+    "minutes": 100,
+    "seasons": [
+      "summer",
+      "fall"
+    ],
+    "tips": "Picnic tables near sandstone cliffs; elephant seals can close it mid-December to mid-June.",
+    "url": "https://www.nps.gov/places/point-reyes-drakes-beach.htm",
+    "sourceUrl": "https://www.nps.gov/pore/learn/management/lawsandpolicies_superintendents_compendium.htm",
+    "hours": {
+      "week": [
+        [
+          [
+            "06:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "06:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "06:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "06:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "06:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "06:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "06:00",
+            "24:00"
+          ]
+        ]
+      ],
+      "source": "https://www.nps.gov/pore/learn/management/lawsandpolicies_superintendents_compendium.htm",
+      "note": "Park parking areas are closed from midnight to 6 am."
+    }
+  },
+  {
+    "setting": "outside",
+    "bookingNeeded": false,
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "id": "cypress-tree-tunnel-inverness",
+    "kinds": [
+      "tourists-at-home"
+    ],
+    "name": "The Cypress Tree Tunnel (Point Reyes National Seashore)",
+    "city": "Inverness",
+    "address": "17400 Sir Francis Drake Boulevard",
+    "geocodeQuery": "17400 Sir Francis Drake Boulevard, Inverness, California",
+    "costForTwo": "free",
+    "vibes": [
+      "romantic"
+    ],
+    "minutes": 30,
+    "tips": "Pull fully off the road; the trees lead to a white Art Deco radio station.",
+    "url": "https://www.nps.gov/places/point-reyes-cypress-tree-tunnel.htm",
+    "sourceUrl": "https://www.nps.gov/pore/planyourvisit/kph_treetunnel.htm",
+    "hours": {
+      "week": [
+        [
+          [
+            "06:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "06:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "06:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "06:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "06:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "06:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "06:00",
+            "24:00"
+          ]
+        ]
+      ],
+      "source": "https://www.nps.gov/pore/learn/management/lawsandpolicies_superintendents_compendium.htm",
+      "note": "Park parking areas are closed from midnight to 6 am."
+    },
+    "lat": 38.09532,
+    "lng": -122.85065
+  },
+  {
+    "setting": "outside",
+    "bookingNeeded": false,
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "id": "samuel-p-taylor-redwood-picnic-lagunitas",
+    "kinds": [
+      "picnic",
+      "bike-ride"
+    ],
+    "name": "Azalea Picnic Area and Cross Marin Trail (Samuel P. Taylor State Park)",
+    "city": "Lagunitas",
+    "address": "8889 Sir Francis Drake Blvd.",
+    "geocodeQuery": "Samuel P. Taylor State Park, Marin County, California",
+    "costForTwo": [
+      8,
+      8
+    ],
+    "vibes": [
+      "chill",
+      "romantic"
+    ],
+    "minutes": 120,
+    "tips": "Tables sit in a shady creekside grove; the paved trail follows an old railroad.",
+    "trail": {
+      "route": "Cross Marin Trail",
+      "source": "https://www.parks.ca.gov/pages/469/files/SamuelPTaylorFinalWebLayout2018.pdf"
+    },
+    "url": "https://www.parks.ca.gov/?page_id=469",
+    "sourceUrl": "https://www.parks.ca.gov/pages/469/files/SamuelPTaylor_Infosheet_8.5x11_101625_FINAL.pdf",
+    "hours": {
+      "week": [
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ]
+      ],
+      "note": "Creek access is closed from December 1 to June 15 for spawning salmon."
+    },
+    "lat": 38.02457,
+    "lng": -122.73119
+  },
+  {
+    "setting": "outside",
+    "bookingNeeded": false,
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "id": "stairstep-falls-bills-trail-lagunitas",
+    "kinds": [
+      "hike-short"
+    ],
+    "name": "Bill's Trail to Stairstep Falls (Samuel P. Taylor State Park)",
+    "city": "Lagunitas",
+    "address": "Devil's Gulch pullout, Sir Francis Drake Boulevard, 1 mile west of the main entrance",
+    "geocodeQuery": "Bill's Trail, Marin County, California",
+    "costForTwo": null,
+    "vibes": [
+      "romantic",
+      "active"
+    ],
+    "minutes": 90,
+    "seasons": [
+      "winter",
+      "spring"
+    ],
+    "tips": "The falls turnoff is about 3/4 mile up; step over the winter stile.",
+    "trail": {
+      "route": "Bill's Trail to the Stairstep Falls junction"
+    },
+    "url": "https://www.parks.ca.gov/?page_id=469",
+    "sourceUrl": "https://www.parks.ca.gov/?page_id=469",
+    "hours": {
+      "week": [
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ]
+      ],
+      "note": "Above the falls junction, Bill's Trail is closed until late spring or early summer."
+    },
+    "lat": 38.03309,
+    "lng": -122.72247
+  },
+  {
+    "setting": "outside",
+    "bookingNeeded": false,
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "id": "estero-americano-bluff-trail-bodega-bay",
+    "kinds": [
+      "hike-short"
+    ],
+    "name": "Bluff Trail (Estero Americano Coast Preserve)",
+    "city": "Bodega Bay",
+    "address": "Preserve trailhead by Shorttail Gulch, 20345 Osprey Drive",
+    "geocodeQuery": "Shorttail Gulch Trail, Bodega Bay, California",
+    "costForTwo": "free",
+    "vibes": [
+      "romantic",
+      "adventurous"
+    ],
+    "minutes": 115,
+    "tips": "One way: Access Trail 0.9 miles, Bluff Trail 1.6. Park at Pinnacle Gulch.",
+    "trail": {
+      "route": "Access Trail and Bluff Trail",
+      "source": "https://wildlandsconservancy.org/wp-content/uploads/2026/04/Visitor-Map_Estero-Americano-Coast-Preserve_2026.pdf"
+    },
+    "view": "Open ocean south to Point Reyes, with whales in season",
+    "url": "https://wildlandsconservancy.org/preserve/estero-americano-coast-preserve/",
+    "sourceUrl": "https://parks.sonomacounty.gov/visit/find-a-park/shorttail-gulch-coastal-access-trail",
+    "hours": {
+      "week": [
+        [
+          [
+            "sunrise",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "sunset"
+          ]
+        ]
+      ]
+    },
+    "lat": 38.30631,
+    "lng": -123.01069
+  },
+  {
+    "setting": "outside",
+    "bookingNeeded": false,
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "id": "bird-walk-coastal-access-trail-bodega-bay",
+    "kinds": [
+      "shoreline-walk"
+    ],
+    "name": "Bird Walk Coastal Access Trail",
+    "city": "Bodega Bay",
+    "address": "355 Highway 1",
+    "geocodeQuery": "355 Highway 1, Bodega Bay, California",
+    "lat": 38.32025,
+    "lng": -123.03493,
+    "costForTwo": [
+      8,
+      8
+    ],
+    "vibes": [
+      "chill"
+    ],
+    "minutes": 45,
+    "tips": "Flat gravel loop around two ponds and a salt marsh; bring binoculars.",
+    "trail": {
+      "route": "Bird Walk Coastal Access Trail",
+      "miles": 1.19,
+      "shape": "loop"
+    },
+    "url": "https://parks.sonomacounty.gov/visit/find-a-park/bird-walk-coastal-access-trail",
+    "sourceUrl": "https://parks.sonomacounty.gov/visit/find-a-park",
+    "hours": {
+      "week": [
+        [
+          [
+            "07:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "sunset"
+          ]
+        ]
+      ],
+      "note": "The Cheney Creek link to Doran Beach is closed December 14 to 17, 2026."
+    }
+  },
+  {
+    "setting": "outside",
+    "bookingNeeded": false,
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "id": "coastal-prairie-trail-bell-tower-bodega-bay",
+    "kinds": [
+      "hike-short"
+    ],
+    "name": "Coastal Prairie Trail and the Children's Bell Tower",
+    "city": "Bodega Bay",
+    "address": "Bodega Bay Community Center, 2255 Highway 1",
+    "geocodeQuery": "2255 Highway 1, Bodega Bay, California",
+    "lat": 38.34223,
+    "lng": -123.05436,
+    "costForTwo": "free",
+    "vibes": [
+      "chill"
+    ],
+    "minutes": 60,
+    "tips": "The 18-foot bell tower remembers Nicholas Green; gentle gravel path and boardwalk.",
+    "trail": {
+      "route": "Coastal Prairie Trail",
+      "miles": 1.1,
+      "shape": "one-way"
+    },
+    "url": "https://parks.sonomacounty.gov/visit/find-a-park/coastal-prairie-trail",
+    "sourceUrl": "https://parks.sonomacounty.gov/visit/find-a-park",
+    "hours": {
+      "week": [
+        [
+          [
+            "07:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "sunset"
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "setting": "outside",
+    "bookingNeeded": false,
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "id": "chanslor-ranch-coleman-hill-bodega-bay",
+    "kinds": [
+      "hike-short"
+    ],
+    "name": "Vista Loop to Coleman Hill (Chanslor Ranch)",
+    "city": "Bodega Bay",
+    "address": "2660 CA Highway 1",
+    "geocodeQuery": "2660 Highway 1, Bodega Bay, California",
+    "lat": 38.34916,
+    "lng": -123.05408,
+    "costForTwo": "free",
+    "vibes": [
+      "active",
+      "adventurous"
+    ],
+    "minutes": 110,
+    "tips": "Steep near the top with little shade; horses share the trail and come first.",
+    "trail": {
+      "route": "Vista Loop, Coleman Hill and Osprey trails",
+      "miles": 3.2,
+      "climbFt": 807,
+      "source": "https://parks.sonomacounty.gov/learn/blog/conquer-sonoma-countys-peaks-5-challenging-trails-with-stunning-views"
+    },
+    "view": "Salmon Creek wetlands, the coastline and the Pacific",
+    "url": "https://parks.sonomacounty.gov/visit/find-a-park/chanslor-ranch",
+    "sourceUrl": "https://parks.sonomacounty.gov/learn/blog/conquer-sonoma-countys-peaks-5-challenging-trails-with-stunning-views",
+    "hours": {
+      "week": [
+        [
+          [
+            "07:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "sunset"
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "setting": "outside",
+    "bookingNeeded": false,
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "id": "salmon-creek-beach-sunset-bodega-bay",
+    "kinds": [
+      "sunset-spot",
+      "shoreline-walk"
+    ],
+    "name": "Salmon Creek Beach (Sonoma Coast State Park)",
+    "city": "Bodega Bay",
+    "address": "South Salmon Beach parking lot, Bean Avenue",
+    "geocodeQuery": "Salmon Creek Beach, Sonoma County, California",
+    "costForTwo": "free",
+    "vibes": [
+      "romantic",
+      "chill"
+    ],
+    "minutes": 75,
+    "bestTime": "sunset",
+    "tips": "No dogs, to protect snowy plovers; never turn your back on the surf.",
+    "view": "Nearly two miles of open sand and surf, with a creek lagoon",
+    "url": "https://www.parks.ca.gov/?page_id=451",
+    "sourceUrl": "https://www.sonomacounty.com/things-to-do/romantic-getaways/picture-perfect-sonoma-county-sunset-spots/",
+    "hours": {
+      "week": [
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ]
+      ],
+      "note": "Day use ends at sunset.",
+      "source": "https://www.parks.ca.gov/pages/451/files/SonomaCoastSP_Infosheet_8.5x11_062526_FINAL.pdf"
+    },
+    "lat": 38.33911,
+    "lng": -123.06817
+  },
+  {
+    "setting": "outside",
+    "bookingNeeded": false,
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "id": "portuguese-beach-sunset-bodega-bay",
+    "kinds": [
+      "sunset-spot"
+    ],
+    "name": "Portuguese Beach (Sonoma Coast State Park)",
+    "city": "Bodega Bay",
+    "address": "Portuguese Beach parking area, Highway 1",
+    "geocodeQuery": "Portuguese Beach, Sonoma County, California",
+    "costForTwo": "free",
+    "vibes": [
+      "romantic"
+    ],
+    "minutes": 60,
+    "bestTime": "sunset",
+    "tips": "Leashed dogs are allowed here; stay off the bluffs and back from the waves.",
+    "view": "A sandy cove between rocky headlands, facing the open ocean",
+    "url": "https://www.parks.ca.gov/?page_id=451",
+    "sourceUrl": "https://www.sonomacounty.com/things-to-do/romantic-getaways/picture-perfect-sonoma-county-sunset-spots/",
+    "hours": {
+      "week": [
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ]
+      ],
+      "note": "Day use ends at sunset.",
+      "source": "https://www.parks.ca.gov/pages/451/files/SonomaCoastSP_Infosheet_8.5x11_062526_FINAL.pdf"
+    },
+    "lat": 38.38088,
+    "lng": -123.08118
+  },
+  {
+    "setting": "outside",
+    "bookingNeeded": false,
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "id": "shell-beach-tidepools-jenner",
+    "kinds": [
+      "shoreline-walk"
+    ],
+    "name": "Shell Beach Tide Pools (Sonoma Coast State Park)",
+    "city": "Jenner",
+    "address": "Shell Beach parking area, Highway 1",
+    "geocodeQuery": "Shell Beach, Sonoma County",
+    "costForTwo": "free",
+    "vibes": [
+      "adventurous",
+      "chill"
+    ],
+    "minutes": 75,
+    "tips": "Check the tide tables and go near low tide; look, but leave everything there.",
+    "url": "https://www.parks.ca.gov/?page_id=451",
+    "sourceUrl": "https://www.parks.ca.gov/pages/451/files/SonomaCoastSP_Infosheet_8.5x11_062526_FINAL.pdf",
+    "hours": {
+      "week": [
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ]
+      ],
+      "note": "Day use ends at sunset.",
+      "source": "https://www.parks.ca.gov/pages/451/files/SonomaCoastSP_Infosheet_8.5x11_062526_FINAL.pdf"
+    },
+    "lat": 38.41694,
+    "lng": -123.10535
+  },
+  {
+    "setting": "outside",
+    "bookingNeeded": false,
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "id": "kortum-trail-sonoma-coast-jenner",
+    "kinds": [
+      "hike-short"
+    ],
+    "name": "Kortum Trail from Wright's Beach (Sonoma Coast State Park)",
+    "city": "Jenner",
+    "address": "Wright's Beach day-use parking, Highway 1",
+    "geocodeQuery": "Wright's Beach, Sonoma County, California",
+    "costForTwo": [
+      10,
+      10
+    ],
+    "vibes": [
+      "romantic",
+      "active"
+    ],
+    "minutes": 115,
+    "tips": "Coastal prairie walk north to Blind Beach; no dogs on the trail.",
+    "trail": {
+      "route": "Kortum Trail",
+      "miles": 2.5,
+      "source": "https://www.parks.ca.gov/pages/451/files/SonomaCoastSP_Infosheet_8.5x11_062526_FINAL.pdf"
+    },
+    "url": "https://www.parks.ca.gov/?page_id=451",
+    "sourceUrl": "https://www.parks.ca.gov/pages/451/files/SonomaCoastSPFinalWebLayout2017.pdf",
+    "hours": {
+      "week": [
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ]
+      ],
+      "note": "Day use ends at sunset. Wright's Beach campground is closed to overnight stays through March 1, 2027, after storm damage.",
+      "source": "https://www.parks.ca.gov/pages/451/files/SonomaCoastSP_Infosheet_8.5x11_062526_FINAL.pdf"
+    },
+    "lat": 38.40315,
+    "lng": -123.09823
+  },
+  {
+    "setting": "outside",
+    "bookingNeeded": true,
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "id": "watertreks-jenner-kayaks-jenner",
+    "kinds": [
+      "paddle"
+    ],
+    "name": "WaterTreks Jenner Kayaks",
+    "city": "Jenner",
+    "address": "10440 Highway One",
+    "geocodeQuery": "10440 Highway 1, Jenner, California",
+    "costForTwo": [
+      110,
+      120
+    ],
+    "vibes": [
+      "adventurous",
+      "romantic"
+    ],
+    "minutes": 150,
+    "bestTime": "morning",
+    "tips": "Two hours on the estuary among seals; call ahead, cell service is poor.",
+    "url": "https://www.watertreks.com/jennerkayaks",
+    "sourceUrl": "https://www.watertreks.com/contact",
+    "hours": {
+      "week": [
+        [
+          [
+            "09:00",
+            "15:30"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "15:30"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "15:30"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "15:30"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "15:30"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "15:30"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "15:30"
+          ]
+        ]
+      ],
+      "note": "Winter hours, weather permitting: launches until 1 pm, boats back by 3:30. Monday to Thursday only opens if someone has reserved."
+    },
+    "lat": 38.44898,
+    "lng": -123.11458
+  },
+  {
+    "setting": "outside",
+    "bookingNeeded": false,
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "id": "running-fence-watson-school-picnic-bodega",
+    "kinds": [
+      "picnic",
+      "tourists-at-home"
+    ],
+    "name": "Running Fence and Watson School Historic Park",
+    "city": "Bodega",
+    "address": "14550 Bodega Highway",
+    "geocodeQuery": "14550 Bodega Highway, Bodega, California",
+    "lat": 38.35596,
+    "lng": -122.93857,
+    "costForTwo": "free",
+    "vibes": [
+      "chill"
+    ],
+    "minutes": 40,
+    "tips": "Picnic by an 1856 schoolhouse where Christo's 24.5-mile fabric fence once ran.",
+    "url": "https://parks.sonomacounty.gov/visit/find-a-park/running-fence-watson-school-historic-park",
+    "sourceUrl": "https://parks.sonomacounty.gov/visit/find-a-park",
+    "hours": {
+      "week": [
+        [
+          [
+            "07:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "sunset"
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "setting": "outside",
+    "bookingNeeded": false,
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "id": "western-hills-garden-occidental",
+    "kinds": [
+      "botanical-garden",
+      "picnic"
+    ],
+    "name": "Western Hills Garden",
+    "city": "Occidental",
+    "address": "16250 Coleman Valley Rd.",
+    "geocodeQuery": "16250 Coleman Valley Road, Occidental, California",
+    "costForTwo": [
+      20,
+      24
+    ],
+    "vibes": [
+      "romantic",
+      "chill"
+    ],
+    "minutes": 90,
+    "tips": "Five ponds, 34 bridges and hidden seats; picnics and leashed dogs are welcome.",
+    "url": "https://www.westernhillsgarden.com/dayvisit",
+    "sourceUrl": "https://www.westernhillsgarden.com/",
+    "hours": {
+      "week": [
+        [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ]
+      ],
+      "note": "Weather permitting. Weekday visits by emailed appointment."
+    },
+    "lat": 38.41326,
+    "lng": -122.97079
+  },
+  {
+    "setting": "outside",
+    "bookingNeeded": false,
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "id": "grove-of-old-trees-occidental",
+    "kinds": [
+      "hike-short"
+    ],
+    "name": "Grove of the Old Trees",
+    "city": "Occidental",
+    "address": "Grove parking lot, Fitzpatrick Lane",
+    "geocodeQuery": "Grove of Old Trees, Sonoma County, California",
+    "costForTwo": null,
+    "vibes": [
+      "romantic",
+      "chill"
+    ],
+    "minutes": 50,
+    "tips": "Tiny lot, no street parking; if it is full, come another day. No restrooms.",
+    "url": "https://www.landpaths.org/grove-of-old-trees/",
+    "sourceUrl": "https://www.landpaths.org/places/",
+    "hours": {
+      "week": [
+        [
+          [
+            "sunrise",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "sunset"
+          ]
+        ]
+      ],
+      "note": "Open dawn to dusk, seven days a week."
+    },
+    "lat": 38.40172,
+    "lng": -122.99364
+  },
+  {
+    "setting": "outside",
+    "bookingNeeded": false,
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "id": "west-county-regional-trail-ride-sebastopol",
+    "kinds": [
+      "bike-ride"
+    ],
+    "name": "West County Regional Trail, Sebastopol to Forestville",
+    "city": "Sebastopol",
+    "address": "Ross Station Road trailhead, 9251 Ross Station Rd",
+    "geocodeQuery": "9251 Ross Station Road, Sebastopol, California",
+    "lat": 38.4587,
+    "lng": -122.88577,
+    "costForTwo": "free",
+    "vibes": [
+      "active",
+      "chill"
+    ],
+    "minutes": 120,
+    "tips": "Mostly paved past vineyards, with a wetland boardwalk and Forestville picnic tables.",
+    "trail": {
+      "route": "West County Regional Trail",
+      "miles": 5.5,
+      "shape": "one-way"
+    },
+    "url": "https://parks.sonomacounty.gov/visit/find-a-park/west-county-regional-trail",
+    "sourceUrl": "https://parks.sonomacounty.gov/Microsites/Regional%20Parks/Documents/Play/Trails%20Challenge/TrailsChallenge.pdf",
+    "hours": {
+      "week": [
+        [
+          [
+            "07:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "sunset"
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "setting": "outside",
+    "bookingNeeded": false,
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "id": "monte-rio-redwoods-hiker-haven-monte-rio",
+    "kinds": [
+      "hike-short",
+      "picnic"
+    ],
+    "name": "Monte Rio Redwoods Trail to Hiker Haven (Monte Rio Redwoods Regional Park)",
+    "city": "Monte Rio",
+    "address": "Main Street trailhead, 9610 Main Street",
+    "geocodeQuery": "9610 Main Street, Monte Rio, California",
+    "lat": 38.45731,
+    "lng": -123.00983,
+    "costForTwo": [
+      8,
+      8
+    ],
+    "vibes": [
+      "active",
+      "romantic"
+    ],
+    "minutes": 100,
+    "tips": "Picnic on the knoll at Hiker Haven; no drinking water in the park.",
+    "trail": {
+      "route": "Monte Rio Redwoods Trail and River Mountain Trail",
+      "miles": 2.4,
+      "climbFt": 835,
+      "shape": "loop"
+    },
+    "url": "https://parks.sonomacounty.gov/visit/find-a-park/monte-rio-redwoods-regional-park-and-preserve",
+    "sourceUrl": "https://parks.sonomacounty.gov/learn/blog/a-forest-hike-at-monte-rio-redwoods",
+    "hours": {
+      "week": [
+        [
+          [
+            "07:30",
+            "sunset-30"
+          ]
+        ],
+        [
+          [
+            "07:30",
+            "sunset-30"
+          ]
+        ],
+        [
+          [
+            "07:30",
+            "sunset-30"
+          ]
+        ],
+        [
+          [
+            "07:30",
+            "sunset-30"
+          ]
+        ],
+        [
+          [
+            "07:30",
+            "sunset-30"
+          ]
+        ],
+        [
+          [
+            "07:30",
+            "sunset-30"
+          ]
+        ],
+        [
+          [
+            "07:30",
+            "sunset-30"
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "setting": "outside",
+    "bookingNeeded": true,
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "id": "burkes-canoe-trips-forestville",
+    "kinds": [
+      "paddle"
+    ],
+    "name": "Burke's Canoe Trips",
+    "city": "Forestville",
+    "address": "8600 River Rd",
+    "geocodeQuery": "8600 River Road, Forestville, California",
+    "costForTwo": [
+      95,
+      95
+    ],
+    "vibes": [
+      "adventurous",
+      "romantic"
+    ],
+    "minutes": 270,
+    "seasons": [
+      "summer"
+    ],
+    "tips": "Ten miles down to Guerneville, shuttle back included; no alcohol, dogs or glass.",
+    "url": "https://burkescanoetrips.com/",
+    "sourceUrl": "https://burkescanoetrips.com/",
+    "lat": 38.49309,
+    "lng": -122.89446
+  },
+  {
+    "setting": "outside",
+    "bookingNeeded": false,
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "id": "annadel-cobblestone-trail-santa-rosa",
+    "kinds": [
+      "hike-short"
+    ],
+    "name": "Cobblestone Trail (Trione-Annadel State Park)",
+    "city": "Santa Rosa",
+    "address": "Auxiliary parking area, Channel Drive",
+    "geocodeQuery": "Channel Drive, Santa Rosa, California",
+    "costForTwo": [
+      7,
+      8
+    ],
+    "vibes": [
+      "active",
+      "adventurous"
+    ],
+    "minutes": 115,
+    "bestTime": "morning",
+    "tips": "Rocky at first, past the quarry that paved old San Francisco. No dogs.",
+    "trail": {
+      "route": "Cobblestone Trail",
+      "miles": 2,
+      "climbFt": 592,
+      "shape": "one-way",
+      "source": "https://www.parks.ca.gov/pages/480/files/Trione-AnnadelSPFinalWebLayout2018.pdf"
+    },
+    "url": "https://www.parks.ca.gov/?page_id=480",
+    "sourceUrl": "https://www.parks.ca.gov/pages/480/files/Trione-AnnadelSPFinalWebLayout2018.pdf",
+    "hours": {
+      "week": [
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "sunset"
+          ]
+        ]
+      ]
+    },
+    "lat": 38.45442,
+    "lng": -122.63653
+  },
+  {
+    "setting": "outside",
+    "bookingNeeded": false,
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "id": "foothill-regional-park-perimeter-loop-windsor",
+    "kinds": [
+      "hike-short"
+    ],
+    "name": "Westside, Oakwood, Alta Vista and Three Lakes Loop (Foothill Regional Park)",
+    "city": "Windsor",
+    "address": "1351 Arata Lane",
+    "geocodeQuery": "Foothill Regional Park, Sonoma County, California",
+    "lat": 38.56113,
+    "lng": -122.79781,
+    "costForTwo": [
+      8,
+      8
+    ],
+    "vibes": [
+      "active"
+    ],
+    "minutes": 110,
+    "bestTime": "morning",
+    "tips": "Alta Vista is a steady, uneven climb; ponds line the easy last stretch.",
+    "trail": {
+      "route": "Westside, Oakwood, Alta Vista and Three Lakes trails",
+      "miles": 3,
+      "climbFt": 770,
+      "shape": "loop",
+      "source": "https://parks.sonomacounty.gov/Microsites/Regional%20Parks/Documents/Play/Trails%20Challenge/TrailsChallenge.pdf"
+    },
+    "view": "Windsor and the Coast Range from the oak ridges",
+    "url": "https://parks.sonomacounty.gov/visit/find-a-park/foothill-regional-park",
+    "sourceUrl": "https://parks.sonomacounty.gov/Microsites/Regional%20Parks/Documents/Play/Trails%20Challenge/TrailsChallenge.pdf",
+    "hours": {
+      "week": [
+        [
+          [
+            "07:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "sunset"
+          ]
+        ]
+      ],
+      "note": "The park may close during high wind advisories or storms."
+    }
+  }
+]

@@ -1,0 +1,1629 @@
+[
+  {
+    "id": "buffalo-billiards-petaluma",
+    "kinds": [
+      "bowling-arcade"
+    ],
+    "name": "Buffalo Billiards",
+    "city": "Petaluma",
+    "neighborhood": "Downtown",
+    "address": "246 Petaluma Blvd N",
+    "geocodeQuery": "246 Petaluma Boulevard North, Petaluma, California",
+    "costForTwo": [
+      10,
+      18
+    ],
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "21 pool tables; weeknights after 6 pm a table for two is $16.20 an hour.",
+    "url": "https://buffalobilliards.net/",
+    "sourceUrl": "https://www.sonomacounty.com/entertainment/buffalo-billiards/",
+    "hours": {
+      "week": [
+        [
+          [
+            "12:00",
+            "00:30"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "00:30"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "00:30"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "00:30"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "00:30"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "02:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "02:00"
+          ]
+        ]
+      ],
+      "note": "House pool leagues play on Tuesday and Thursday nights, so a table may take longer."
+    },
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "lat": 38.23719,
+    "lng": -122.64201
+  },
+  {
+    "id": "windsor-bowling-center-windsor",
+    "kinds": [
+      "bowling-arcade",
+      "game-cafe"
+    ],
+    "name": "Windsor Bowling Center",
+    "city": "Windsor",
+    "address": "8801 Conde Lane",
+    "geocodeQuery": "8801 Conde Lane, Windsor, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "active"
+    ],
+    "minutes": 120,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Also black light mini golf and escape rooms; Rock N Glow bowling Fridays and Saturdays.",
+    "url": "https://www.windsorbowl.com/bowl",
+    "sourceUrl": "https://www.sonomacounty.com/things-to-do/family-friendly/windsor-bowling-center/",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "24:00"
+          ]
+        ]
+      ],
+      "note": "Large leagues Tuesday to Thursday after 5 pm and Saturday until noon: call for a lane. Mini golf and arcade keep shorter hours."
+    },
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "lat": 38.54528,
+    "lng": -122.80866
+  },
+  {
+    "id": "nitro-city-racing-rohnert-park",
+    "kinds": [
+      "bowling-arcade"
+    ],
+    "name": "Nitro City Racing",
+    "city": "Rohnert Park",
+    "address": "4601 Redwood Dr",
+    "geocodeQuery": "4601 Redwood Drive, Rohnert Park, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "active",
+      "adventurous"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Indoor karts from $28 a race, axe throwing and $5 pool; closed-toe shoes required.",
+    "url": "https://www.nitrocityracing.com/rohnert-park/",
+    "sourceUrl": "https://www.sonomacounty.com/things-to-do/family-friendly/family-fun-activities-rohnert-park/",
+    "hours": {
+      "week": [
+        [
+          [
+            "12:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "13:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "15:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "15:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "15:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "13:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "22:00"
+          ]
+        ]
+      ]
+    },
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "lat": 38.36876,
+    "lng": -122.71648
+  },
+  {
+    "id": "the-california-santa-rosa",
+    "kinds": [
+      "theater",
+      "live-music",
+      "dance"
+    ],
+    "name": "The California",
+    "city": "Santa Rosa",
+    "neighborhood": "Downtown",
+    "address": "528 7th Street",
+    "geocodeQuery": "528 7th Street, Santa Rosa, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "romantic"
+    ],
+    "minutes": 150,
+    "bestTime": "night",
+    "noFixedHours": true,
+    "bookingNeeded": true,
+    "tips": "Blues Pro Jam with dancing every Monday; doors at 5 pm, music at 6.",
+    "url": "https://www.caltheatre.com/",
+    "sourceUrl": "https://www.sonomacounty.com/entertainment/the-california/",
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "lat": 38.44228,
+    "lng": -122.71613
+  },
+  {
+    "id": "murphys-irish-pub-sonoma",
+    "kinds": [
+      "live-music"
+    ],
+    "name": "Murphy's Irish Pub & Restaurant",
+    "city": "Sonoma",
+    "neighborhood": "Sonoma Plaza",
+    "address": "464 1st Street East",
+    "geocodeQuery": "464 First Street East, Sonoma, California",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "social",
+      "cozy"
+    ],
+    "minutes": 120,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Open mic Mondays at 7 pm; bands Friday and Saturday at 7:30, Sunday at 5:30.",
+    "url": "https://www.sonomapub.com/events",
+    "sourceUrl": "https://www.sonomapub.com/",
+    "hours": {
+      "week": [
+        [
+          [
+            "17:30",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "19:00",
+            "23:00"
+          ]
+        ],
+        [],
+        [],
+        [],
+        [
+          [
+            "19:30",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "14:30",
+            "22:00"
+          ]
+        ]
+      ],
+      "note": "These are the live music times on its December calendar. The pub itself opens at 11 am every day, with karaoke the first Tuesday of the month.",
+      "closed": [
+        {
+          "from": "2026-12-25",
+          "to": "2026-12-25"
+        }
+      ],
+      "source": "https://www.sonomapub.com/events"
+    },
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "lat": 38.29224,
+    "lng": -122.4559
+  },
+  {
+    "id": "petaluma-pottery-date-night",
+    "kinds": [
+      "tourists-at-home"
+    ],
+    "name": "Date Night at Petaluma Pottery",
+    "city": "Petaluma",
+    "neighborhood": "Warehouse District",
+    "address": "301 2nd Street",
+    "geocodeQuery": "301 2nd Street, Petaluma, California",
+    "costForTwo": [
+      110,
+      110
+    ],
+    "setting": "inside",
+    "vibes": [
+      "romantic",
+      "cozy"
+    ],
+    "minutes": 120,
+    "bestTime": "night",
+    "noFixedHours": true,
+    "bookingNeeded": true,
+    "tips": "A wheel-throwing class for pairs, 18 and over; $110 covers both. Bring your own aprons.",
+    "url": "https://www.petalumapottery.com/classes",
+    "sourceUrl": "https://www.petalumapottery.com/",
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "lat": 38.2329,
+    "lng": -122.63494
+  },
+  {
+    "id": "sonoma-community-center-sonoma",
+    "kinds": [
+      "dance",
+      "cooking-class"
+    ],
+    "name": "Sonoma Community Center",
+    "city": "Sonoma",
+    "address": "276 East Napa Street",
+    "geocodeQuery": "276 East Napa Street, Sonoma, California",
+    "costForTwo": [
+      30,
+      200
+    ],
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "active"
+    ],
+    "minutes": 120,
+    "noFixedHours": true,
+    "bookingNeeded": true,
+    "tips": "Line dancing first, third and fourth Tuesdays at 7 pm, $15 each, no partner needed.",
+    "url": "https://sonomacommunitycenter.org/dance-movement/",
+    "sourceUrl": "https://www.sonomacounty.com/arts-culture/sonoma-community-center/",
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "lat": 38.29172,
+    "lng": -122.45269
+  },
+  {
+    "id": "vintage-space-santa-rosa",
+    "kinds": [
+      "live-music",
+      "comedy-show",
+      "dance"
+    ],
+    "name": "Vintage Space",
+    "city": "Santa Rosa",
+    "neighborhood": "Flamingo Resort",
+    "address": "2777 Fourth Street",
+    "geocodeQuery": "2777 4th Street, Santa Rosa",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "adventurous"
+    ],
+    "minutes": 150,
+    "bestTime": "night",
+    "noFixedHours": true,
+    "bookingNeeded": true,
+    "tips": "All shows are 21 and over and mostly standing; reserve a table to sit.",
+    "url": "https://www.vintagespacesr.com/events/",
+    "sourceUrl": "https://www.sonomacounty.com/entertainment/sonoma-county-after-sundown/",
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "lat": 38.45171,
+    "lng": -122.68825
+  },
+  {
+    "id": "the-penngrove-pub-penngrove",
+    "kinds": [
+      "live-music"
+    ],
+    "name": "The Penngrove Pub",
+    "city": "Penngrove",
+    "address": "10005 Main St",
+    "geocodeQuery": "10005 Main Street, Penngrove, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "social"
+    ],
+    "minutes": 120,
+    "bestTime": "night",
+    "noFixedHours": true,
+    "bookingNeeded": false,
+    "tips": "Local bands in a small-town pub; look at its calendar for music nights first.",
+    "url": "https://www.thepenngrovepub.com/",
+    "sourceUrl": "https://www.sonomacounty.com/entertainment/penngrove-pub/",
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "lat": 38.29545,
+    "lng": -122.66683
+  },
+  {
+    "id": "true-west-film-center-healdsburg",
+    "kinds": [
+      "theater"
+    ],
+    "name": "True West Film Center",
+    "city": "Healdsburg",
+    "neighborhood": "Downtown",
+    "address": "371 Healdsburg Ave",
+    "geocodeQuery": "371 Healdsburg Avenue, Healdsburg, California",
+    "costForTwo": [
+      20,
+      36
+    ],
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "romantic"
+    ],
+    "minutes": 130,
+    "noFixedHours": true,
+    "bookingNeeded": false,
+    "tips": "Nonprofit cinema pouring Healdsburg wines; North Lounge screenings are $10 a ticket.",
+    "url": "https://truewestfilmcenter.org/cinemas/",
+    "sourceUrl": "https://truewestfilmcenter.org/",
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "lat": 38.61153,
+    "lng": -122.87098
+  },
+  {
+    "id": "the-222-healdsburg",
+    "kinds": [
+      "live-music",
+      "theater"
+    ],
+    "name": "THE 222",
+    "city": "Healdsburg",
+    "neighborhood": "Downtown",
+    "address": "222 Healdsburg Avenue",
+    "geocodeQuery": "222 Healdsburg Avenue, Healdsburg, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "romantic",
+      "chill"
+    ],
+    "minutes": 120,
+    "bestTime": "night",
+    "noFixedHours": true,
+    "bookingNeeded": true,
+    "tips": "Jazz, classical, plays and film nights staged inside the Paul Mahder Gallery.",
+    "url": "https://the222.org/",
+    "sourceUrl": "https://www.sonomacounty.com/arts-culture/the-222/",
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "lat": 38.60918,
+    "lng": -122.87009
+  },
+  {
+    "id": "the-imaginists-santa-rosa",
+    "kinds": [
+      "theater"
+    ],
+    "name": "The Imaginists",
+    "city": "Santa Rosa",
+    "address": "461 Sebastopol Ave.",
+    "geocodeQuery": "461 Sebastopol Avenue, Santa Rosa, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "adventurous",
+      "cozy"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "noFixedHours": true,
+    "bookingNeeded": false,
+    "tips": "Free public theater: sliding scale online, or pay what you can at the door.",
+    "url": "https://theimaginists.org/get-tickets",
+    "sourceUrl": "https://www.sonomacounty.com/arts-culture/the-imaginists/",
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "lat": 38.43335,
+    "lng": -122.71424
+  },
+  {
+    "id": "museum-of-the-american-indian-novato",
+    "kinds": [
+      "tourists-at-home"
+    ],
+    "name": "Museum of the American Indian",
+    "city": "Novato",
+    "neighborhood": "Miwok Park",
+    "address": "2200 Novato Blvd.",
+    "geocodeQuery": "2200 Novato Boulevard, Novato, California",
+    "costForTwo": [
+      0,
+      30
+    ],
+    "setting": "either",
+    "vibes": [
+      "chill"
+    ],
+    "minutes": 75,
+    "bookingNeeded": false,
+    "tips": "Admission is a suggested donation, $15 an adult; nobody is turned away.",
+    "url": "https://www.marinindian.com/visit",
+    "sourceUrl": "https://www.marinindian.com/",
+    "hours": {
+      "week": [
+        [],
+        [],
+        [],
+        [
+          [
+            "11:30",
+            "16:30"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "16:30"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "16:30"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "16:30"
+          ]
+        ]
+      ]
+    },
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "lat": 38.11525,
+    "lng": -122.60313
+  },
+  {
+    "id": "general-vallejos-home-sonoma",
+    "kinds": [
+      "tourists-at-home"
+    ],
+    "name": "General Vallejo's Home (Sonoma State Historic Park)",
+    "city": "Sonoma",
+    "address": "363 3rd St West",
+    "geocodeQuery": "363 3rd Street West, Sonoma, California",
+    "costForTwo": [
+      6,
+      6
+    ],
+    "setting": "either",
+    "vibes": [
+      "romantic",
+      "chill"
+    ],
+    "minutes": 60,
+    "bookingNeeded": false,
+    "tips": "The $3 ticket also covers the Mission, the Barracks and Petaluma Adobe that day.",
+    "url": "https://www.parks.ca.gov/?page_id=479",
+    "sourceUrl": "https://www.sonomaparks.org/location/general-vallejos-home/",
+    "hours": {
+      "week": [
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-25",
+          "to": "2026-12-25"
+        },
+        {
+          "from": "2027-01-01",
+          "to": "2027-01-01"
+        }
+      ]
+    },
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "lat": 38.296,
+    "lng": -122.46296
+  },
+  {
+    "id": "luther-burbank-experiment-farm-sebastopol",
+    "kinds": [
+      "tourists-at-home",
+      "botanical-garden"
+    ],
+    "name": "Luther Burbank Experiment Farm",
+    "city": "Sebastopol",
+    "address": "7777 Bodega Avenue",
+    "geocodeQuery": "7777 Bodega Avenue, Sebastopol, California",
+    "costForTwo": "free",
+    "setting": "outside",
+    "vibes": [
+      "chill",
+      "romantic"
+    ],
+    "minutes": 60,
+    "bookingNeeded": false,
+    "tips": "Enter through Burbank Heights senior housing, park by the hilltop barn, take a tour brochure.",
+    "url": "https://www.wschs.org/farm/",
+    "sourceUrl": "https://www.wschs.org/visit-us/",
+    "hours": {
+      "week": [
+        [
+          [
+            "sunrise",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "sunset"
+          ]
+        ]
+      ],
+      "note": "Open dawn to dusk. The cottage itself is open Wednesdays 9 am to 1 pm."
+    },
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "lat": 38.3977,
+    "lng": -122.83389
+  },
+  {
+    "id": "di-rosa-napa",
+    "kinds": [
+      "tourists-at-home"
+    ],
+    "name": "di Rosa Center for Contemporary Art",
+    "city": "Napa",
+    "neighborhood": "Carneros",
+    "address": "5200 Sonoma Hwy",
+    "geocodeQuery": "5200 Sonoma Highway, Napa County, California",
+    "costForTwo": [
+      50,
+      50
+    ],
+    "setting": "either",
+    "vibes": [
+      "romantic",
+      "adventurous"
+    ],
+    "minutes": 120,
+    "bookingNeeded": false,
+    "tips": "Walk-ins welcome; the ticket includes the 11 am tour and the sculpture meadow.",
+    "url": "https://www.dirosaart.org/visit/",
+    "sourceUrl": "https://www.dirosaart.org/",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "16:00"
+          ]
+        ],
+        [],
+        [],
+        [],
+        [],
+        [
+          [
+            "11:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "16:00"
+          ]
+        ]
+      ],
+      "note": "Last admission is at 3:30 pm. Some outdoor areas may close in bad weather."
+    },
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "lat": 38.2547,
+    "lng": -122.33572
+  },
+  {
+    "id": "california-indian-museum-santa-rosa",
+    "kinds": [
+      "tourists-at-home"
+    ],
+    "name": "California Indian Museum & Cultural Center",
+    "city": "Santa Rosa",
+    "address": "5250 Aero Dr",
+    "geocodeQuery": "5250 Aero Drive, Santa Rosa, California",
+    "costForTwo": [
+      14,
+      14
+    ],
+    "setting": "inside",
+    "vibes": [
+      "chill"
+    ],
+    "minutes": 60,
+    "bookingNeeded": true,
+    "tips": "Open on Mondays and Tuesdays; book the visit online before you go.",
+    "url": "https://cimcc.org/hours-admission/",
+    "sourceUrl": "https://www.sonomacounty.com/arts-culture/california-indian-museum-cultural-center/",
+    "hours": {
+      "week": [
+        [],
+        [
+          [
+            "12:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "16:00"
+          ]
+        ],
+        []
+      ],
+      "closed": [
+        {
+          "from": "2026-12-24",
+          "to": "2026-12-25"
+        },
+        {
+          "from": "2027-01-01",
+          "to": "2027-01-01"
+        },
+        {
+          "from": "2027-01-18",
+          "to": "2027-01-18"
+        },
+        {
+          "from": "2027-02-15",
+          "to": "2027-02-15"
+        }
+      ]
+    },
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "lat": 38.5089,
+    "lng": -122.76446
+  },
+  {
+    "id": "healdsburg-museum-healdsburg",
+    "kinds": [
+      "tourists-at-home"
+    ],
+    "name": "Healdsburg Museum",
+    "city": "Healdsburg",
+    "neighborhood": "Downtown",
+    "address": "221 Matheson Street",
+    "geocodeQuery": "221 Matheson Street, Healdsburg, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "chill"
+    ],
+    "minutes": 45,
+    "bookingNeeded": false,
+    "tips": "Changing exhibitions on the history of Healdsburg and the country around it.",
+    "url": "https://www.healdsburgmuseum.org/",
+    "sourceUrl": "https://www.sonomacounty.com/arts-culture/healdsburg-museum-historical-society/",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "16:00"
+          ]
+        ],
+        [],
+        [],
+        [
+          [
+            "11:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "16:00"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-24",
+          "to": "2026-12-25"
+        },
+        {
+          "from": "2027-01-01",
+          "to": "2027-01-01"
+        }
+      ]
+    },
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "lat": 38.61118,
+    "lng": -122.86725
+  },
+  {
+    "id": "hand-fan-museum-healdsburg",
+    "kinds": [
+      "tourists-at-home"
+    ],
+    "name": "The Hand Fan Museum",
+    "city": "Healdsburg",
+    "neighborhood": "Downtown",
+    "address": "309 Healdsburg Ave.",
+    "geocodeQuery": "309 Healdsburg Avenue, Healdsburg, California",
+    "costForTwo": "free",
+    "setting": "inside",
+    "vibes": [
+      "romantic",
+      "chill"
+    ],
+    "minutes": 30,
+    "bookingNeeded": false,
+    "tips": "Small free museum of hand fans, painted and jeweled, with changing exhibits.",
+    "url": "https://www.thehandfanmuseum.org/",
+    "sourceUrl": "https://www.sonomacounty.com/arts-culture/hand-fan-museum/",
+    "hours": {
+      "week": [
+        [
+          [
+            "12:00",
+            "17:00"
+          ]
+        ],
+        [],
+        [],
+        [],
+        [],
+        [
+          [
+            "12:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "17:00"
+          ]
+        ]
+      ],
+      "source": "https://www.thehandfanmuseum.org/contact/"
+    },
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "lat": 38.61065,
+    "lng": -122.87083
+  },
+  {
+    "id": "fulton-crossing-fulton",
+    "kinds": [
+      "tourists-at-home"
+    ],
+    "name": "Fulton Crossing",
+    "city": "Fulton",
+    "address": "1200 River Road",
+    "geocodeQuery": "1200 River Road, Fulton, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "chill",
+      "romantic"
+    ],
+    "minutes": 60,
+    "bookingNeeded": false,
+    "tips": "Artists' studios and a gallery in an 1800s packing plant that once housed circus animals.",
+    "url": "https://www.fultoncrossing.com/contact",
+    "sourceUrl": "https://www.sonomacounty.com/arts-culture/fulton-crossing-gallery/",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "16:00"
+          ]
+        ],
+        [],
+        [],
+        [],
+        [],
+        [
+          [
+            "11:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "16:00"
+          ]
+        ]
+      ]
+    },
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "lat": 38.49598,
+    "lng": -122.77124
+  },
+  {
+    "id": "sonoma-zipline-adventures-occidental",
+    "kinds": [
+      "tourists-at-home"
+    ],
+    "name": "Sonoma Zipline Adventures",
+    "city": "Occidental",
+    "address": "6250 Bohemian Highway",
+    "geocodeQuery": "6250 Bohemian Highway, Occidental, California",
+    "costForTwo": [
+      218,
+      278
+    ],
+    "setting": "outside",
+    "vibes": [
+      "adventurous",
+      "active"
+    ],
+    "minutes": 150,
+    "noFixedHours": true,
+    "bookingNeeded": true,
+    "tips": "Forest Flight also runs at sunset and after dark; riders weigh 70 to 250 pounds.",
+    "url": "https://sonomaziplineadventures.com/forest-flight-adventure/",
+    "sourceUrl": "https://www.visitsantarosa.com/explore/30-things-to-do/",
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "lat": 38.43482,
+    "lng": -122.97388
+  },
+  {
+    "id": "novato-theater-company-novato",
+    "kinds": [
+      "theater"
+    ],
+    "name": "Novato Theater Company",
+    "city": "Novato",
+    "neighborhood": "Hamilton",
+    "address": "5420 Nave Dr (Suite C)",
+    "geocodeQuery": "5420 Nave Drive, Novato, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "social"
+    ],
+    "minutes": 150,
+    "bestTime": "night",
+    "noFixedHours": true,
+    "bookingNeeded": true,
+    "tips": "A 106-year-old community company; weekend evening shows usually start at 7:30 pm.",
+    "url": "https://www.novatotheatercompany.org/",
+    "sourceUrl": "https://www.novatotheatercompany.org/",
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "lat": 38.05128,
+    "lng": -122.53061
+  },
+  {
+    "id": "hopmonk-tavern-novato",
+    "kinds": [
+      "live-music"
+    ],
+    "name": "HopMonk Tavern Novato",
+    "city": "Novato",
+    "address": "224 Vintage Way",
+    "geocodeQuery": "224 Vintage Way, Novato, California",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 150,
+    "bestTime": "night",
+    "noFixedHours": true,
+    "bookingNeeded": false,
+    "tips": "Shows play year round in the Session Room, beside a beer garden under oaks.",
+    "url": "https://www.hopmonk.com/novato",
+    "sourceUrl": "https://www.hopmonk.com/sonoma",
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "lat": 38.08849,
+    "lng": -122.55345
+  },
+  {
+    "id": "occidental-center-for-the-arts-occidental",
+    "kinds": [
+      "live-music",
+      "theater"
+    ],
+    "name": "Occidental Center for the Arts",
+    "city": "Occidental",
+    "address": "3850 Doris Murphy Ct",
+    "geocodeQuery": "3850 Doris Murphy Court, Occidental, California",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "cozy",
+      "social"
+    ],
+    "minutes": 120,
+    "bestTime": "night",
+    "noFixedHours": true,
+    "bookingNeeded": false,
+    "tips": "Free karaoke third Fridays at 7 pm; the gallery opens weekends, noon to 4.",
+    "url": "https://www.occidentalcenterforthearts.org/upcoming-events",
+    "sourceUrl": "https://www.sonomacounty.com/arts-culture/occidental-center-for-the-arts/",
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "lat": 38.41044,
+    "lng": -122.95014
+  },
+  {
+    "id": "srjc-theatre-arts-santa-rosa",
+    "kinds": [
+      "theater"
+    ],
+    "name": "Santa Rosa Junior College Theatre Arts",
+    "city": "Santa Rosa",
+    "address": "1501 Mendocino Avenue",
+    "geocodeQuery": "1501 Mendocino Avenue, Santa Rosa, California",
+    "costForTwo": [
+      24,
+      60
+    ],
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 150,
+    "bestTime": "night",
+    "noFixedHours": true,
+    "bookingNeeded": true,
+    "tips": "Evening shows start at 7:30 pm, some on weeknights; bargain performances are $12 each.",
+    "url": "https://theatrearts.santarosa.edu/current-season",
+    "sourceUrl": "https://www.sonomacounty.com/arts-culture/santa-rosa-junior-college-theatre-arts/",
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "lat": 38.45779,
+    "lng": -122.72082
+  },
+  {
+    "id": "fiber-circle-studio-petaluma",
+    "kinds": [
+      "tourists-at-home"
+    ],
+    "name": "Pottery Painting at Fiber Circle Studio",
+    "city": "Petaluma",
+    "neighborhood": "Downtown",
+    "address": "113 Kentucky St.",
+    "geocodeQuery": "113 Kentucky Street, Petaluma, California",
+    "costForTwo": [
+      56,
+      190
+    ],
+    "setting": "either",
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "minutes": 90,
+    "bookingNeeded": false,
+    "tips": "Drop in and paint locally made pottery; it is fired for you to collect later.",
+    "url": "https://fibercirclestudio.com/pages/pottery-painting",
+    "sourceUrl": "https://www.sonomacounty.com/arts-culture/fiber-circle-studio/",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ]
+      ],
+      "note": "Last entry for painting is 3:30 pm. Weekends depend on space; call about indoor seats.",
+      "closed": [
+        {
+          "from": "2026-12-25",
+          "to": "2026-12-25"
+        },
+        {
+          "from": "2026-12-31",
+          "to": "2027-01-01"
+        }
+      ]
+    },
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "lat": 38.23401,
+    "lng": -122.64142
+  },
+  {
+    "id": "goblin-bros-petaluma",
+    "kinds": [
+      "game-cafe"
+    ],
+    "name": "Goblin Bros.",
+    "city": "Petaluma",
+    "neighborhood": "Downtown",
+    "address": "133 Kentucky St",
+    "geocodeQuery": "133 Kentucky Street, Petaluma, California",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "chill",
+      "cozy"
+    ],
+    "minutes": 60,
+    "bookingNeeded": false,
+    "tips": "Board game shop with a free outdoor play space, Gryn's Gaming Garden.",
+    "url": "https://goblinbros.com/petaluma-game-store/",
+    "sourceUrl": "https://goblinbros.com/about/",
+    "hours": {
+      "week": [
+        [
+          [
+            "10:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "20:00"
+          ]
+        ]
+      ],
+      "source": "https://goblinbros.com/event-directory/"
+    },
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "lat": 38.23431,
+    "lng": -122.64157
+  },
+  {
+    "id": "art-and-music-gallery-petaluma",
+    "kinds": [
+      "live-music"
+    ],
+    "name": "Art & Music Gallery",
+    "city": "Petaluma",
+    "address": "824 Petaluma Blvd S.",
+    "geocodeQuery": "824 Petaluma Boulevard South, Petaluma, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "minutes": 120,
+    "bestTime": "night",
+    "noFixedHours": true,
+    "bookingNeeded": false,
+    "tips": "Small concerts by donation among the paintings; part of the proceeds helps local shelters.",
+    "url": "https://artandmusicgallery.com/",
+    "sourceUrl": "https://www.visitpetaluma.com/live-music-scene/",
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "lat": 38.22853,
+    "lng": -122.62713
+  },
+  {
+    "id": "usher-gallery-petaluma",
+    "kinds": [
+      "tourists-at-home"
+    ],
+    "name": "Usher Gallery",
+    "city": "Petaluma",
+    "neighborhood": "Downtown",
+    "address": "1 Petaluma Blvd North",
+    "geocodeQuery": "1 Petaluma Boulevard North, Petaluma, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "chill",
+      "romantic"
+    ],
+    "minutes": 40,
+    "bookingNeeded": false,
+    "tips": "Local art, open until 8 pm Friday and Saturday; opening receptions bring live music.",
+    "url": "https://ushergallerypetaluma.com/pages/contact",
+    "sourceUrl": "https://www.visitpetaluma.com/arts-entertainment-lovers/",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "20:00"
+          ]
+        ]
+      ]
+    },
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "lat": 38.23335,
+    "lng": -122.63938
+  },
+  {
+    "id": "smith-rafael-film-center-san-rafael",
+    "kinds": [
+      "theater"
+    ],
+    "name": "Smith Rafael Film Center",
+    "city": "San Rafael",
+    "neighborhood": "Downtown",
+    "address": "1118 Fourth Street",
+    "geocodeQuery": "1118 Fourth Street, San Rafael, California",
+    "costForTwo": [
+      23,
+      30
+    ],
+    "setting": "inside",
+    "vibes": [
+      "romantic",
+      "cozy"
+    ],
+    "minutes": 130,
+    "bestTime": "night",
+    "noFixedHours": true,
+    "bookingNeeded": false,
+    "tips": "Nonprofit art house cinema; shows at or before 4 pm are $11.25, later ones $15.",
+    "url": "https://rafaelfilm.cafilm.org/admission-pricing-hours/",
+    "sourceUrl": "https://rafaelfilm.cafilm.org/",
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "lat": 37.97326,
+    "lng": -122.52852
+  },
+  {
+    "id": "sebastopol-community-cultural-center-sebastopol",
+    "kinds": [
+      "live-music",
+      "dance"
+    ],
+    "name": "Sebastopol Community Cultural Center",
+    "city": "Sebastopol",
+    "address": "390 Morris St",
+    "geocodeQuery": "390 Morris Street, Sebastopol, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "active"
+    ],
+    "minutes": 150,
+    "bestTime": "night",
+    "noFixedHours": true,
+    "bookingNeeded": true,
+    "tips": "Swing, roots and reggae nights in the Main Hall; parking is free.",
+    "url": "https://seb.org/",
+    "sourceUrl": "https://www.sonomacounty.com/entertainment/sonoma-county-after-sundown/",
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "lat": 38.40843,
+    "lng": -122.81997
+  },
+  {
+    "id": "peanuts-statue-hunt-santa-rosa",
+    "kinds": [
+      "tourists-at-home"
+    ],
+    "name": "Peanuts on Parade Statue Hunt",
+    "city": "Santa Rosa",
+    "neighborhood": "Railroad Square",
+    "address": "9 Fourth St",
+    "geocodeQuery": "9 4th Street, Santa Rosa, California",
+    "costForTwo": "free",
+    "setting": "outside",
+    "vibes": [
+      "chill",
+      "social"
+    ],
+    "minutes": 75,
+    "noFixedHours": true,
+    "bookingNeeded": false,
+    "tips": "Start with bronze Charlie Brown and Snoopy in Depot Park; more stand along Fourth Street.",
+    "url": "https://www.visitsantarosa.com/explore/the-peanuts-on-parade-statues-map/",
+    "sourceUrl": "https://www.visitsantarosa.com/explore/30-things-to-do/",
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "lat": 38.43754,
+    "lng": -122.72144
+  },
+  {
+    "id": "historic-sites-walk-petaluma",
+    "kinds": [
+      "tourists-at-home"
+    ],
+    "name": "Petaluma Historic Sites and Homes Walk",
+    "city": "Petaluma",
+    "neighborhood": "Downtown",
+    "address": "210 Lakeville Street (Petaluma Visitor Center)",
+    "geocodeQuery": "210 Lakeville Street, Petaluma, California",
+    "costForTwo": "free",
+    "setting": "outside",
+    "vibes": [
+      "romantic",
+      "chill"
+    ],
+    "minutes": 75,
+    "noFixedHours": true,
+    "bookingNeeded": false,
+    "tips": "Take the free Historic Sites map; find the 1885 Queen Anne at 5th and D.",
+    "url": "https://www.visitpetaluma.com/historical-attractions/",
+    "sourceUrl": "https://www.visitpetaluma.com/",
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "lat": 38.23781,
+    "lng": -122.63578
+  },
+  {
+    "id": "arts-guild-of-sonoma-sonoma",
+    "kinds": [
+      "tourists-at-home"
+    ],
+    "name": "Arts Guild of Sonoma",
+    "city": "Sonoma",
+    "neighborhood": "Downtown",
+    "address": "140 East Napa Street",
+    "geocodeQuery": "140 East Napa Street, Sonoma, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "chill",
+      "romantic"
+    ],
+    "minutes": 40,
+    "bookingNeeded": false,
+    "tips": "A gallery run by its member artists, with a featured artist each month.",
+    "url": "https://www.artsguildofsonoma.org/contact",
+    "sourceUrl": "https://www.sonomacounty.com/arts-culture/arts-guild-of-sonoma/",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ],
+        [],
+        [],
+        [
+          [
+            "13:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "13:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ]
+      ],
+      "note": "The site shows two schedules; these are its shorter 2026 winter hours."
+    },
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "lat": 38.29182,
+    "lng": -122.45587
+  }
+]

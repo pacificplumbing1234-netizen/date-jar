@@ -734,5 +734,1843 @@
     "dailyStart": null,
     "dailyEnd": null,
     "daysOfWeek": null
+  },
+  {
+    "id": "ferguson-observatory-public-star-party-kenwood",
+    "kind": "stargazing",
+    "name": "Public Star Party at Robert Ferguson Observatory",
+    "venue": "Robert Ferguson Observatory, Sugarloaf Ridge State Park",
+    "address": "2605 Adobe Canyon Rd",
+    "city": "Kenwood",
+    "neighborhood": null,
+    "geocodeQuery": "2605 Adobe Canyon Road, Kenwood, California",
+    "cost": {
+      "free": false,
+      "minPerPerson": 18,
+      "maxPerPerson": 18,
+      "note": "Adults $18, seniors $15, students $12"
+    },
+    "rsvpRequired": true,
+    "setting": "outside",
+    "vibes": [
+      "romantic",
+      "adventurous"
+    ],
+    "minutes": 150,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-15",
+    "confirmPattern": "public star party",
+    "summary": "Talks by docents, then three massive telescopes and a field of smaller ones under dark Sugarloaf Ridge skies.",
+    "note": "Once a month. After January 30, 2027 come February 27 (7 to 10 PM), March 20 and April 3 (8 to 11 PM), May 1 and May 29. Register ahead. Dress for cold; no white flashlights.",
+    "url": "https://rfo.org/index.php/solar-and-star-parties/",
+    "sourceUrl": "https://rfo.org/index.php/calendar-of-events/",
+    "status": "active",
+    "usualMonths": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "usualTiming": "One posted night a month",
+    "nextDates": {
+      "start": "2027-01-30",
+      "end": null
+    },
+    "dailyStart": "19:00",
+    "dailyEnd": "22:00",
+    "daysOfWeek": null,
+    "lat": 38.43722,
+    "lng": -122.5161
+  },
+  {
+    "id": "ferguson-observatory-sips-and-stars-kenwood",
+    "kind": "stargazing",
+    "name": "Sips and Stars at Robert Ferguson Observatory",
+    "venue": "Robert Ferguson Observatory, Sugarloaf Ridge State Park",
+    "address": "2605 Adobe Canyon Rd",
+    "city": "Kenwood",
+    "neighborhood": null,
+    "geocodeQuery": "2605 Adobe Canyon Road, Kenwood, California",
+    "cost": {
+      "free": false,
+      "minPerPerson": 63,
+      "maxPerPerson": 63,
+      "note": "Adults $63, seniors $58; two drink tickets and the park's parking fee included"
+    },
+    "rsvpRequired": true,
+    "setting": "either",
+    "vibes": [
+      "romantic"
+    ],
+    "minutes": 150,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-15",
+    "confirmPattern": "sips and stars",
+    "summary": "A glass of local wine at twilight, an astronomy talk, then planets and star clusters through the observatory's telescopes.",
+    "note": "21 and over. December 19, 2026 pours Burtech Family Vineyard. Then January 9, 2027 (5 to 7:30 PM), May 8, August 21 and November 6. Tickets ahead.",
+    "url": "https://rfo.org/index.php/sips-and-stars/",
+    "sourceUrl": "https://rfo.org/index.php/calendar-of-events/",
+    "status": "active",
+    "usualMonths": [
+      1,
+      5,
+      8,
+      11,
+      12
+    ],
+    "usualTiming": "Posted evenings through the year",
+    "nextDates": {
+      "start": "2026-12-19",
+      "end": null
+    },
+    "dailyStart": "16:30",
+    "dailyEnd": "19:00",
+    "daysOfWeek": null,
+    "lat": 38.43722,
+    "lng": -122.5161
+  },
+  {
+    "id": "ferguson-observatory-cosmos-and-cocoa-kenwood",
+    "kind": "stargazing",
+    "name": "Cosmos and Cocoa at Robert Ferguson Observatory",
+    "venue": "Robert Ferguson Observatory, Sugarloaf Ridge State Park",
+    "address": "2605 Adobe Canyon Rd",
+    "city": "Kenwood",
+    "neighborhood": null,
+    "geocodeQuery": "2605 Adobe Canyon Road, Kenwood, California",
+    "cost": {
+      "free": false,
+      "minPerPerson": 50,
+      "maxPerPerson": 50,
+      "note": "Adults $50, seniors $45, students $40"
+    },
+    "rsvpRequired": true,
+    "setting": "outside",
+    "vibes": [
+      "romantic",
+      "cozy"
+    ],
+    "minutes": 180,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-15",
+    "confirmPattern": "cosmos",
+    "summary": "A short guided walk to Saturn and back on the Planet Walk, then hot chocolate, stories and telescopes.",
+    "note": "The walk is flat, about 1.2 miles. After February 13, 2027: April 24, June 26, September 4, October 2 and December 18. Tickets ahead.",
+    "url": "https://rfo.org/index.php/cosmos-and-cocoa/",
+    "sourceUrl": "https://rfo.org/index.php/calendar-of-events/",
+    "status": "active",
+    "usualMonths": [
+      2,
+      4,
+      6,
+      9,
+      10,
+      12
+    ],
+    "usualTiming": "Posted evenings through the year",
+    "nextDates": {
+      "start": "2027-02-13",
+      "end": null
+    },
+    "dailyStart": "18:00",
+    "dailyEnd": "21:00",
+    "daysOfWeek": null,
+    "lat": 38.43722,
+    "lng": -122.5161
+  },
+  {
+    "id": "ferguson-observatory-summer-solstice-soiree-kenwood",
+    "kind": "stargazing",
+    "name": "Summer Solstice Soiree at Robert Ferguson Observatory",
+    "venue": "Robert Ferguson Observatory, Sugarloaf Ridge State Park",
+    "address": "2605 Adobe Canyon Rd",
+    "city": "Kenwood",
+    "neighborhood": null,
+    "geocodeQuery": "2605 Adobe Canyon Road, Kenwood, California",
+    "cost": {
+      "free": false,
+      "minPerPerson": 50,
+      "maxPerPerson": 50,
+      "note": "Adults $50, seniors and students $45; the park's parking fee included"
+    },
+    "rsvpRequired": true,
+    "setting": "outside",
+    "vibes": [
+      "romantic"
+    ],
+    "minutes": 150,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-15",
+    "confirmPattern": "solstice soir",
+    "summary": "Summertime treats at golden hour on Sugarloaf Ridge, then guided telescope viewing once darkness falls.",
+    "note": "Tickets ahead through the observatory.",
+    "url": "https://rfo.org/index.php/summer-solstice-soiree/",
+    "sourceUrl": "https://rfo.org/index.php/calendar-of-events/",
+    "status": "active",
+    "usualMonths": [
+      6
+    ],
+    "usualTiming": "An evening near the June solstice",
+    "nextDates": {
+      "start": "2027-06-19",
+      "end": null
+    },
+    "dailyStart": "20:30",
+    "dailyEnd": "23:00",
+    "daysOfWeek": null,
+    "lat": 38.43722,
+    "lng": -122.5161
+  },
+  {
+    "id": "jack-london-first-day-summit-hike-glen-ellen",
+    "kind": "guided-walk",
+    "name": "First Day Summit Hike at Jack London Park",
+    "venue": "Jack London State Historic Park",
+    "address": "2400 London Ranch Road",
+    "city": "Glen Ellen",
+    "neighborhood": null,
+    "geocodeQuery": "2400 London Ranch Road, Glen Ellen, California",
+    "cost": {
+      "free": false,
+      "minPerPerson": 15,
+      "maxPerPerson": 15,
+      "note": "$15; the park entrance fee is waived for this event"
+    },
+    "rsvpRequired": true,
+    "setting": "outside",
+    "vibes": [
+      "active",
+      "adventurous"
+    ],
+    "minutes": 300,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-15",
+    "confirmPattern": "first day summit hike",
+    "summary": "A New Year's Day hike to the summit of the park with volunteers along, now in its 14th year.",
+    "note": "Eight miles round trip, moderately strenuous. Meet in the ranch lot on the right as you enter. A gentler 3.5-mile hike to the Ancient Redwood runs 11 AM to 1:30 PM the same day, also $15.",
+    "url": "https://jacklondonpark.com/events/first-day-hike-2027",
+    "sourceUrl": "https://jacklondonpark.com/events/",
+    "status": "active",
+    "usualMonths": [
+      1
+    ],
+    "usualTiming": "New Year's Day",
+    "nextDates": {
+      "start": "2027-01-01",
+      "end": null
+    },
+    "dailyStart": "10:00",
+    "dailyEnd": "15:00",
+    "daysOfWeek": null,
+    "lat": 38.34489,
+    "lng": -122.55536
+  },
+  {
+    "id": "armstrong-redwoods-first-day-walk-guerneville",
+    "kind": "guided-walk",
+    "name": "First Day Walk at Armstrong Redwoods",
+    "venue": "Armstrong Redwoods State Natural Reserve",
+    "address": "17000 Armstrong Woods Road",
+    "city": "Guerneville",
+    "neighborhood": null,
+    "geocodeQuery": "17000 Armstrong Woods Road, Guerneville, California",
+    "cost": {
+      "free": null,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "No price is posted for the walk"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "chill",
+      "romantic"
+    ],
+    "minutes": 90,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-15",
+    "confirmPattern": "first day walk",
+    "summary": "New Year's Day among towering coast redwoods, with docents leading walks on the hour.",
+    "note": "Walks leave the picnic tables by the visitor center at 10, 11, noon and 1, up to an hour and a half on the mostly flat Pioneer Trail; leave any time. Steady rain may cancel. The page asks for an RSVP.",
+    "url": "https://stewardscr.org/events/2027-first-day-walk",
+    "sourceUrl": "https://stewardscr.org/upcoming-events-programs/",
+    "status": "active",
+    "usualMonths": [
+      1
+    ],
+    "usualTiming": "New Year's Day",
+    "nextDates": {
+      "start": "2027-01-01",
+      "end": null
+    },
+    "dailyStart": "10:00",
+    "dailyEnd": "13:00",
+    "daysOfWeek": null,
+    "lat": 38.53711,
+    "lng": -123.00386
+  },
+  {
+    "id": "siff-monthly-screening-sebastiani-sonoma",
+    "kind": "theater",
+    "name": "Sonoma International Film Festival Monthly Screening",
+    "venue": "Sebastiani Theatre",
+    "address": "476 1st Street East",
+    "city": "Sonoma",
+    "neighborhood": "Sonoma Plaza",
+    "geocodeQuery": "476 1st Street East, Sonoma, California",
+    "cost": {
+      "free": false,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Ticketed; the page read shows no public price"
+    },
+    "rsvpRequired": false,
+    "setting": "inside",
+    "vibes": [
+      "romantic",
+      "cozy"
+    ],
+    "minutes": 150,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-15",
+    "confirmPattern": "presented by the sonoma international film festival",
+    "summary": "A handpicked film each month at the theater on Sonoma Plaza, with a complimentary wine tasting before you sit.",
+    "note": "January 12, 2027 at 7 PM is Bunker, with Penelope Cruz and Javier Bardem. Later dates are posted as they are set.",
+    "url": "https://sonomafilmfest.org/year-round/monthly-screenings",
+    "sourceUrl": "https://www.sebastianitheatre.org/",
+    "status": "active",
+    "usualMonths": [
+      1,
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "usualTiming": "Once a month, on a posted night",
+    "nextDates": {
+      "start": "2027-01-12",
+      "end": null
+    },
+    "dailyStart": "19:00",
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 38.29227,
+    "lng": -122.45648
+  },
+  {
+    "id": "hall-of-the-above-secret-sessions-petaluma",
+    "kind": "live-music",
+    "name": "Secret Sessions at Hall of the Above",
+    "venue": "Hall of the Above",
+    "address": "199 Petaluma Boulevard North",
+    "city": "Petaluma",
+    "neighborhood": "Downtown",
+    "geocodeQuery": "199 Petaluma Boulevard North, Petaluma, California",
+    "cost": {
+      "free": false,
+      "minPerPerson": 20,
+      "maxPerPerson": 20,
+      "note": "$20"
+    },
+    "rsvpRequired": true,
+    "setting": "inside",
+    "vibes": [
+      "romantic",
+      "adventurous"
+    ],
+    "minutes": 60,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-15",
+    "confirmPattern": "secret sessions",
+    "summary": "One-hour concerts in a former downtown bank; the band stays a secret until you are in your seat.",
+    "note": "Not Loud Concerts keeps the volume easy and the night short, 7 to 8 PM. After January 14, 2027: February 11, March 11, April 15 and May 6.",
+    "url": "https://www.halloftheabove.com/event-database/secret-sessions-at-hall-of-the-above",
+    "sourceUrl": "https://www.halloftheabove.com/events",
+    "status": "active",
+    "usualMonths": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "usualTiming": "One posted Thursday a month, January to May",
+    "nextDates": {
+      "start": "2027-01-14",
+      "end": null
+    },
+    "dailyStart": "19:00",
+    "dailyEnd": "20:00",
+    "daysOfWeek": null,
+    "lat": 38.23553,
+    "lng": -122.64132
+  },
+  {
+    "id": "film-fest-petaluma",
+    "kind": "festival",
+    "name": "Film Fest Petaluma",
+    "venue": "Mystic Theatre",
+    "address": null,
+    "city": "Petaluma",
+    "neighborhood": "Downtown",
+    "geocodeQuery": "Mystic Theatre, Petaluma, California",
+    "cost": {
+      "free": false,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Ticketed by show; an all-day pass was $50 in 2026"
+    },
+    "rsvpRequired": false,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 120,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-15",
+    "confirmPattern": "film fest petaluma",
+    "summary": "One day of the best new short films from around the world, with filmmakers in conversation at every program.",
+    "note": "The 18th edition was May 2, 2026, with programs at noon, 3, 7 and 9:45 PM. Waits for the 2027 date.",
+    "url": "https://petalumafilmalliance.org/film-fest-2026/",
+    "sourceUrl": "https://petalumafilmalliance.org/",
+    "status": "active",
+    "usualMonths": [
+      5
+    ],
+    "usualTiming": "A Saturday in early May",
+    "nextDates": null,
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 38.23336,
+    "lng": -122.64009
+  },
+  {
+    "id": "healdsburg-jazz-winterfest",
+    "kind": "live-music",
+    "name": "Healdsburg Jazz WinterFest",
+    "venue": "Little Saint, the Raven and other Healdsburg rooms",
+    "address": null,
+    "city": "Healdsburg",
+    "neighborhood": null,
+    "geocodeQuery": "Healdsburg Plaza, Healdsburg, California",
+    "cost": {
+      "free": false,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Ticketed concert by concert; Saturday's matinee is free and Sunday's vinyl party has no cover"
+    },
+    "rsvpRequired": false,
+    "setting": "inside",
+    "vibes": [
+      "romantic",
+      "social"
+    ],
+    "minutes": 120,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-15",
+    "confirmPattern": "winterfest",
+    "summary": "Four days of jazz in small, cozy Healdsburg rooms, from a Thursday opening party to a Sunday closing concert.",
+    "note": "2027: opening party Thursday 6 to 9 PM at Little Saint; Lucia Friday at 7 at Montage; Romero Lubambo and Pamela Driggs Saturday at 6 and 8; Alfredo Rodriguez Sunday at 7 at the Raven.",
+    "url": "https://healdsburgjazz.org/",
+    "sourceUrl": "https://healdsburgjazz.org/",
+    "status": "active",
+    "usualMonths": [
+      1
+    ],
+    "usualTiming": "Four days in late January",
+    "nextDates": {
+      "start": "2027-01-28",
+      "end": "2027-01-31"
+    },
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 38.6108,
+    "lng": -122.87007
+  },
+  {
+    "id": "sonoma-county-bluegrass-folk-festival-sebastopol",
+    "kind": "live-music",
+    "name": "Sonoma County Bluegrass and Folk Festival",
+    "venue": "Sebastopol Community Center",
+    "address": null,
+    "city": "Sebastopol",
+    "neighborhood": null,
+    "geocodeQuery": "Sebastopol Community Cultural Center, Sebastopol, California",
+    "cost": {
+      "free": false,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Ticketed; the 2027 price was not on the page read"
+    },
+    "rsvpRequired": false,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 240,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-15",
+    "confirmPattern": "bluegrass and folk festival",
+    "summary": "A day of fine bluegrass and folk on stage, and a hot picking scene off it.",
+    "note": "Run by the California Bluegrass Association. Hours are not posted yet.",
+    "url": "https://californiabluegrass.org/cbaevent/sonoma-festival/",
+    "sourceUrl": "https://californiabluegrass.org/cbaevent/sonoma-festival/",
+    "status": "active",
+    "usualMonths": [
+      3
+    ],
+    "usualTiming": "A Saturday in March",
+    "nextDates": {
+      "start": "2027-03-13",
+      "end": null
+    },
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 38.40843,
+    "lng": -122.81997
+  },
+  {
+    "id": "sebastopol-documentary-film-festival",
+    "kind": "festival",
+    "name": "Sebastopol Documentary Film Festival",
+    "venue": null,
+    "address": null,
+    "city": "Sebastopol",
+    "neighborhood": null,
+    "geocodeQuery": "Sebastopol, Sonoma County, California",
+    "cost": {
+      "free": null,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Prices for 2027 are not on the page read"
+    },
+    "rsvpRequired": false,
+    "setting": "inside",
+    "vibes": [
+      "chill",
+      "social"
+    ],
+    "minutes": 150,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-15",
+    "confirmPattern": "documentary film festival",
+    "summary": "Four days of short and mini documentaries, filmmaker conversations and awards at an Oscar-qualifying festival.",
+    "note": "The 19th edition. The 2027 program and venues are not posted yet.",
+    "url": "https://www.sebastopolfilm.org/",
+    "sourceUrl": "https://www.sebarts.org/",
+    "status": "active",
+    "usualMonths": [
+      4
+    ],
+    "usualTiming": "Four days in mid April",
+    "nextDates": {
+      "start": "2027-04-15",
+      "end": "2027-04-18"
+    },
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 38.4021,
+    "lng": -122.82422
+  },
+  {
+    "id": "sonoma-community-center-chili-bowl",
+    "kind": "festival",
+    "name": "Chili Bowl at Sonoma Community Center",
+    "venue": "Sonoma Community Center",
+    "address": "276 East Napa Street",
+    "city": "Sonoma",
+    "neighborhood": null,
+    "geocodeQuery": "276 East Napa Street, Sonoma, California",
+    "cost": {
+      "free": false,
+      "minPerPerson": 38,
+      "maxPerPerson": 75,
+      "note": "$38 to $75"
+    },
+    "rsvpRequired": true,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "social"
+    ],
+    "minutes": 90,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-15",
+    "confirmPattern": "chili bowl",
+    "summary": "Local chefs' chilis served in handmade ceramic bowls, every February at the community center.",
+    "note": "Tickets are on sale.",
+    "url": "https://sonomacommunitycenter.org/events-galleries/chili-bowl/",
+    "sourceUrl": "https://sonomacommunitycenter.org/",
+    "status": "active",
+    "usualMonths": [
+      2
+    ],
+    "usualTiming": "Every February",
+    "nextDates": {
+      "start": "2027-02-27",
+      "end": null
+    },
+    "dailyStart": "11:30",
+    "dailyEnd": "19:00",
+    "daysOfWeek": null,
+    "lat": 38.29172,
+    "lng": -122.45269
+  },
+  {
+    "id": "pliny-the-younger-release-santa-rosa",
+    "kind": "festival",
+    "name": "Pliny the Younger Release at Russian River Brewing",
+    "venue": "Russian River Brewing Company",
+    "address": "725 4th Street",
+    "city": "Santa Rosa",
+    "neighborhood": "Downtown",
+    "geocodeQuery": "725 4th Street, Santa Rosa, California",
+    "cost": {
+      "free": null,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "No entry fee is named; you buy the beer, up to three 10-ounce pours each"
+    },
+    "rsvpRequired": false,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "adventurous"
+    ],
+    "minutes": 150,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-15",
+    "confirmPattern": "pliny the younger",
+    "summary": "Two weeks a year the brewery pours Pliny the Younger, and people line up from early morning for it.",
+    "note": "11 AM to 10 PM daily, rain or shine, at the Santa Rosa and Windsor pubs. Waits can pass 6 hours; Friday to Sunday are busiest. Each party gets two and a half hours inside.",
+    "url": "https://www.russianriverbrewing.com/pliny-the-younger-release/",
+    "sourceUrl": "https://www.russianriverbrewing.com/santa-rosa-location/",
+    "status": "active",
+    "usualMonths": [
+      3,
+      4
+    ],
+    "usualTiming": "Two weeks from late March",
+    "nextDates": {
+      "start": "2027-03-19",
+      "end": "2027-04-01"
+    },
+    "dailyStart": "11:00",
+    "dailyEnd": "22:00",
+    "daysOfWeek": null,
+    "lat": 38.4418,
+    "lng": -122.71166
+  },
+  {
+    "id": "pigs-and-pinot-healdsburg",
+    "kind": "festival",
+    "name": "Pigs & Pinot",
+    "venue": "Appellation Healdsburg",
+    "address": null,
+    "city": "Healdsburg",
+    "neighborhood": null,
+    "geocodeQuery": "Healdsburg, California",
+    "cost": {
+      "free": false,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Ticketed event by event; prices were not on the pages read"
+    },
+    "rsvpRequired": true,
+    "setting": "inside",
+    "vibes": [
+      "romantic",
+      "social"
+    ],
+    "minutes": 180,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-15",
+    "confirmPattern": "pigs & pinot",
+    "summary": "Chef Charlie Palmer's weekend of pork and Pinot Noir: sixty wines on Friday night, a gala dinner on Saturday.",
+    "note": "The 20th edition. Friday's Taste runs 6:30 to 9:30 PM; Saturday has a sommelier contest from 1 PM and the gala from 6:30.",
+    "url": "https://www.pigsandpinot.com/events/",
+    "sourceUrl": "https://www.pigsandpinot.com/",
+    "status": "active",
+    "usualMonths": [
+      3
+    ],
+    "usualTiming": "Two days in mid to late March",
+    "nextDates": {
+      "start": "2027-03-19",
+      "end": "2027-03-20"
+    },
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 38.61068,
+    "lng": -122.87014
+  },
+  {
+    "id": "trashion-fashion-runway-show-sonoma",
+    "kind": "festival",
+    "name": "Trashion Fashion Runway Show",
+    "venue": "Sonoma Community Center",
+    "address": "276 East Napa Street",
+    "city": "Sonoma",
+    "neighborhood": null,
+    "geocodeQuery": "276 East Napa Street, Sonoma, California",
+    "cost": {
+      "free": false,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Ticketed; on sale in mid March 2027, no price posted yet"
+    },
+    "rsvpRequired": true,
+    "setting": "inside",
+    "vibes": [
+      "social"
+    ],
+    "minutes": 120,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-15",
+    "confirmPattern": "trashion fashion",
+    "summary": "Artists of all ages send runway looks made of trash down a catwalk, in its 17th year.",
+    "note": "Two seatings on April 17, 2027, at 1:30 and 5 PM. A gallery show of recycled art runs all April.",
+    "url": "https://sonomacommunitycenter.org/events-galleries/trashion-fashion/",
+    "sourceUrl": "https://sonomacommunitycenter.org/",
+    "status": "active",
+    "usualMonths": [
+      4
+    ],
+    "usualTiming": "A Saturday in April",
+    "nextDates": {
+      "start": "2027-04-17",
+      "end": null
+    },
+    "dailyStart": "13:30",
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 38.29172,
+    "lng": -122.45269
+  },
+  {
+    "id": "passport-to-dry-creek-valley",
+    "kind": "festival",
+    "name": "Passport to Dry Creek Valley",
+    "venue": "Dry Creek Valley wineries",
+    "address": null,
+    "city": "Healdsburg",
+    "neighborhood": null,
+    "geocodeQuery": "Dry Creek Road, Healdsburg, California",
+    "cost": {
+      "free": false,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Ticketed; a non-drinker ticket is offered"
+    },
+    "rsvpRequired": true,
+    "setting": "either",
+    "vibes": [
+      "social",
+      "romantic"
+    ],
+    "minutes": 300,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-15",
+    "confirmPattern": "passport to dry creek",
+    "summary": "More than fifty wineries along one valley pour for three spring days, with local bites and music.",
+    "note": "You choose a starting winery with your ticket and pick up the glass and map there. Saturday and Sunday programs are due in January 2027.",
+    "url": "https://www.drycreekvalley.org/dcv-passport/",
+    "sourceUrl": "https://www.drycreekvalley.org/",
+    "status": "active",
+    "usualMonths": [
+      4
+    ],
+    "usualTiming": "Three days in late April",
+    "nextDates": {
+      "start": "2027-04-23",
+      "end": "2027-04-25"
+    },
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 38.62626,
+    "lng": -122.87603
+  },
+  {
+    "id": "healdsburg-wine-and-food-experience",
+    "kind": "festival",
+    "name": "Healdsburg Wine & Food Experience",
+    "venue": "Healdsburg's plaza, wineries and farms",
+    "address": null,
+    "city": "Healdsburg",
+    "neighborhood": null,
+    "geocodeQuery": "Healdsburg Plaza, Healdsburg, California",
+    "cost": {
+      "free": false,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Ticketed, by event or by package"
+    },
+    "rsvpRequired": true,
+    "setting": "either",
+    "vibes": [
+      "romantic",
+      "social"
+    ],
+    "minutes": 180,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-15",
+    "confirmPattern": "healdsburg wine & food",
+    "summary": "Four days of tastings, dinners and gatherings with Sonoma County growers, winemakers and chefs.",
+    "note": "Tickets for 2027 are on sale.",
+    "url": "https://www.healdsburgwineandfood.com/",
+    "sourceUrl": "https://www.healdsburgwineandfood.com/",
+    "status": "active",
+    "usualMonths": [
+      5
+    ],
+    "usualTiming": "Four days in mid to late May",
+    "nextDates": {
+      "start": "2027-05-20",
+      "end": "2027-05-23"
+    },
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 38.6108,
+    "lng": -122.87007
+  },
+  {
+    "id": "sebastopol-apple-blossom-festival",
+    "kind": "festival",
+    "name": "Apple Blossom Parade & Festival",
+    "venue": "Main Street and the festival grounds",
+    "address": null,
+    "city": "Sebastopol",
+    "neighborhood": "Downtown",
+    "geocodeQuery": "Main Street, Sebastopol, California",
+    "cost": {
+      "free": null,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "The festival has an admission charge; no 2027 price is posted. The parade is on Main Street"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 180,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-15",
+    "confirmPattern": "apple blossom",
+    "summary": "Sebastopol's 81st spring weekend: a Main Street parade on Saturday morning, then two days of festival and music.",
+    "note": "Parade Saturday, 10 AM to noon. Parking is limited, so arrive early.",
+    "url": "https://www.appleblossomfest.com/",
+    "sourceUrl": "https://www.sebastopol.org/",
+    "status": "active",
+    "usualMonths": [
+      4
+    ],
+    "usualTiming": "A weekend in late April",
+    "nextDates": {
+      "start": "2027-04-24",
+      "end": "2027-04-25"
+    },
+    "dailyStart": "11:00",
+    "dailyEnd": "18:00",
+    "daysOfWeek": null,
+    "lat": 38.39536,
+    "lng": -122.81988
+  },
+  {
+    "id": "bodega-bay-fishermans-festival",
+    "kind": "festival",
+    "name": "Bodega Bay Fisherman's Festival",
+    "venue": "Westside Regional Park",
+    "address": "2400 Westshore Road",
+    "city": "Bodega Bay",
+    "neighborhood": null,
+    "geocodeQuery": "2400 Westshore Road, Bodega Bay, California",
+    "cost": {
+      "free": false,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Ticketed; no 2027 price was on the pages read"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "social",
+      "adventurous"
+    ],
+    "minutes": 210,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-15",
+    "confirmPattern": "fisherman's festival",
+    "summary": "Food, wine, beer and live music by the harbor, with a blessing of the fleet and a wooden boat challenge.",
+    "note": "The 53rd edition. The 2026 festival ran 10 AM to 5 PM both days; the 2027 hours are not posted yet.",
+    "url": "https://www.bbfishfest.org/",
+    "sourceUrl": "https://www.bbfishfest.org/directions-map/",
+    "status": "active",
+    "usualMonths": [
+      5
+    ],
+    "usualTiming": "A weekend at the start of May",
+    "nextDates": {
+      "start": "2027-05-01",
+      "end": "2027-05-02"
+    },
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 38.33536,
+    "lng": -123.05279
+  },
+  {
+    "id": "petaluma-salute-to-american-graffiti",
+    "kind": "street-fair",
+    "name": "Petaluma's Salute to American Graffiti",
+    "venue": "Downtown Petaluma",
+    "address": null,
+    "city": "Petaluma",
+    "neighborhood": "Downtown",
+    "geocodeQuery": "Downtown Petaluma, Petaluma, California",
+    "cost": {
+      "free": null,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "No price is named for Saturday's car show; Friday's social is free and Thursday's dinner is ticketed"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "social"
+    ],
+    "minutes": 150,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-15",
+    "confirmPattern": "american graffiti",
+    "summary": "Hundreds of classic American cars fill the streets where the movie was filmed, then cruise the Boulevard.",
+    "note": "Saturday May 15, 2027: car show downtown, cruise at 4 PM. Friday May 14 is a free kickoff social at Plaza North Shopping Center.",
+    "url": "https://americangraffiti.net/salute",
+    "sourceUrl": "https://americangraffiti.net/",
+    "status": "active",
+    "usualMonths": [
+      5
+    ],
+    "usualTiming": "A weekend in mid May",
+    "nextDates": {
+      "start": "2027-05-15",
+      "end": null
+    },
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 38.23742,
+    "lng": -122.63505
+  },
+  {
+    "id": "rivertown-revival-petaluma",
+    "kind": "festival",
+    "name": "Rivertown Revival",
+    "venue": "Steamer Landing Park, McNear Peninsula",
+    "address": "Copeland St.",
+    "city": "Petaluma",
+    "neighborhood": null,
+    "geocodeQuery": "Steamer Landing Park, Petaluma, California",
+    "cost": {
+      "free": false,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Ticketed; prices to be decided"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 240,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-15",
+    "confirmPattern": "rivertown revival",
+    "summary": "A riverside festival of live music, local art and quick weddings for the Friends of the Petaluma River.",
+    "note": "The page gives its date as to be decided, and in July 2026 the organizers asked for ideas about its future. Waits for a date.",
+    "url": "https://www.rivertownrevival.com/",
+    "sourceUrl": "https://www.rivertownrevival.com/",
+    "status": "active",
+    "usualMonths": [
+      7
+    ],
+    "usualTiming": "A summer weekend, when it is held",
+    "nextDates": null,
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 38.23403,
+    "lng": -122.63229
+  },
+  {
+    "id": "gravenstein-apple-fair-sebastopol",
+    "kind": "festival",
+    "name": "Gravenstein Apple Fair",
+    "venue": "Ragle Ranch Regional Park",
+    "address": null,
+    "city": "Sebastopol",
+    "neighborhood": null,
+    "geocodeQuery": "Ragle Ranch Regional Park, Sebastopol, California",
+    "cost": {
+      "free": false,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Ticketed; in 2026 adults paid $23 ahead and $30 at the fair"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 210,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-15",
+    "confirmPattern": "gravenstein apple fair",
+    "summary": "An old-fashioned August fair for the local apple: pie contest, regional bands and an artisan tasting grove.",
+    "note": "Held since 1973 for Sonoma County Farm Trails. The 2026 fair ran 10 AM to 6 PM; 2027 hours are not posted yet.",
+    "url": "https://gravensteinapplefair.com/",
+    "sourceUrl": "https://gravensteinapplefair.com/tickets/",
+    "status": "active",
+    "usualMonths": [
+      8
+    ],
+    "usualTiming": "A weekend in August",
+    "nextDates": {
+      "start": "2027-08-07",
+      "end": "2027-08-08"
+    },
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 38.40515,
+    "lng": -122.84585
+  },
+  {
+    "id": "art-at-the-source-open-studios-sebastopol",
+    "kind": "art-walk",
+    "name": "Art at the Source Open Studios",
+    "venue": "Artists' studios around Sonoma County",
+    "address": null,
+    "city": "Sebastopol",
+    "neighborhood": null,
+    "geocodeQuery": "Sebastopol, Sonoma County, California",
+    "cost": {
+      "free": null,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "No admission price is posted"
+    },
+    "rsvpRequired": false,
+    "setting": "either",
+    "vibes": [
+      "chill",
+      "social"
+    ],
+    "minutes": 240,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-15",
+    "confirmPattern": "art at the source",
+    "summary": "Painters, potters and glass artists open their own studios for two June weekends; pick a few and drive between them.",
+    "note": "June 5 to 6 and June 12 to 13, 2027. Run by Sebastopol Center for the Arts; a digital catalog maps the studios.",
+    "url": "https://www.artatthesource.org/",
+    "sourceUrl": "https://www.artatthesource.org/",
+    "status": "active",
+    "usualMonths": [
+      6
+    ],
+    "usualTiming": "Two weekends in early June",
+    "nextDates": {
+      "start": "2027-06-05",
+      "end": "2027-06-13"
+    },
+    "dailyStart": "10:00",
+    "dailyEnd": "17:00",
+    "daysOfWeek": [
+      0,
+      6
+    ],
+    "lat": 38.4021,
+    "lng": -122.82422
+  },
+  {
+    "id": "sonoma-county-art-trails-sebastopol",
+    "kind": "art-walk",
+    "name": "Sonoma County Art Trails",
+    "venue": "Artists' studios around Sonoma County",
+    "address": null,
+    "city": "Sebastopol",
+    "neighborhood": null,
+    "geocodeQuery": "Sebastopol, Sonoma County, California",
+    "cost": {
+      "free": null,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "No admission price is posted"
+    },
+    "rsvpRequired": false,
+    "setting": "either",
+    "vibes": [
+      "chill",
+      "social"
+    ],
+    "minutes": 240,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-15",
+    "confirmPattern": "art trails",
+    "summary": "Artists across the county open their studios to visitors for two October weekends.",
+    "note": "October 9 to 10 and 16 to 17, 2027. The 2026 digital catalog came out in late August, so look for the next one then.",
+    "url": "https://www.sonomacountyarttrails.org/",
+    "sourceUrl": "https://www.sonomacountyarttrails.org/",
+    "status": "active",
+    "usualMonths": [
+      10
+    ],
+    "usualTiming": "Two weekends in October",
+    "nextDates": {
+      "start": "2027-10-09",
+      "end": "2027-10-17"
+    },
+    "dailyStart": "10:00",
+    "dailyEnd": "17:00",
+    "daysOfWeek": [
+      0,
+      6
+    ],
+    "lat": 38.4021,
+    "lng": -122.82422
+  },
+  {
+    "id": "sonoma-plein-air-festival",
+    "kind": "festival",
+    "name": "Sonoma Plein Air Festival",
+    "venue": "Sonoma Plaza",
+    "address": null,
+    "city": "Sonoma",
+    "neighborhood": "Sonoma Plaza",
+    "geocodeQuery": "Sonoma Plaza, Sonoma, California",
+    "cost": {
+      "free": null,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "No price is posted for the Saturday art show"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "chill",
+      "romantic"
+    ],
+    "minutes": 120,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-15",
+    "confirmPattern": "plein air",
+    "summary": "Painters work outdoors around the valley all week, then show and sell the new canvases on the plaza.",
+    "note": "The 25th anniversary festival is September 13 to 18, 2027, with a Friday gala and the Saturday art show. In 2026 the show ran 10 AM to 4 PM.",
+    "url": "https://www.sonomapleinair.com/",
+    "sourceUrl": "https://www.sonomapleinair.com/event-schedule-2026.html",
+    "status": "active",
+    "usualMonths": [
+      9
+    ],
+    "usualTiming": "A week in mid September, ending with Saturday's art show",
+    "nextDates": {
+      "start": "2027-09-18",
+      "end": null
+    },
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 38.29281,
+    "lng": -122.4577
+  },
+  {
+    "id": "broadway-under-the-stars-rent-sonoma",
+    "kind": "theater",
+    "name": "RENT, Broadway Under the Stars",
+    "venue": "Transcendence Theatre Company",
+    "address": null,
+    "city": "Sonoma",
+    "neighborhood": null,
+    "geocodeQuery": "Field of Dreams, Sonoma, California",
+    "cost": {
+      "free": false,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Ticketed; prices were not on the page read"
+    },
+    "rsvpRequired": true,
+    "setting": "outside",
+    "vibes": [
+      "romantic",
+      "social"
+    ],
+    "minutes": 180,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-15",
+    "confirmPattern": "broadway under the stars",
+    "summary": "Jonathan Larson's rock musical opens Transcendence Theatre Company's summer season under the Sonoma stars.",
+    "note": "June 10 to 27, 2027; show days and times are not posted yet. The 2026 season played at the Field of Dreams in downtown Sonoma. Icons Under the Stars follows July 9 to 11, Crazy for You August 12 to 29.",
+    "url": "https://transcendencetheatre.org/2027-subscription-shows/",
+    "sourceUrl": "https://transcendencetheatre.org/plan-your-visit/",
+    "status": "active",
+    "usualMonths": [
+      6,
+      7,
+      8
+    ],
+    "usualTiming": "Three shows, June to August",
+    "nextDates": {
+      "start": "2027-06-10",
+      "end": "2027-06-27"
+    },
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 38.29793,
+    "lng": -122.45986
+  },
+  {
+    "id": "sippin-santa-flamingo-santa-rosa",
+    "kind": "seasonal",
+    "name": "Sippin' Santa at the Flamingo",
+    "venue": "Flamingo Resort & Spa",
+    "address": "2777 4th St",
+    "city": "Santa Rosa",
+    "neighborhood": null,
+    "geocodeQuery": "2777 4th Street, Santa Rosa, California",
+    "cost": {
+      "free": null,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "No price is posted; you pay for drinks"
+    },
+    "rsvpRequired": false,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "social"
+    ],
+    "minutes": 90,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-15",
+    "confirmPattern": "sippin' santa",
+    "summary": "A tropical Christmas pop-up: holiday tiki cocktails by Jeff Beachbum Berry at the Flamingo.",
+    "note": "Daily from November 22, 2026 through January 6, 2027. The page gives no hours.",
+    "url": "https://www.flamingoresort.com/events/sippin-santa-2026/",
+    "sourceUrl": "https://www.flamingoresort.com/events/",
+    "status": "active",
+    "usualMonths": [
+      11,
+      12,
+      1
+    ],
+    "usualTiming": "Late November to early January",
+    "nextDates": {
+      "start": "2026-11-22",
+      "end": "2027-01-06"
+    },
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 38.45171,
+    "lng": -122.68825
+  },
+  {
+    "id": "northern-lights-winter-lights-art-walk-santa-rosa",
+    "kind": "holiday-market-lights",
+    "name": "Northern Lights Winter Lights Art Walk",
+    "venue": "Luther Burbank Center for the Arts Sculpture Garden",
+    "address": "50 Mark West Springs Road",
+    "city": "Santa Rosa",
+    "neighborhood": null,
+    "geocodeQuery": "50 Mark West Springs Road, Santa Rosa, California",
+    "cost": {
+      "free": true,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Free and open to the public, with parking on site"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "romantic",
+      "chill"
+    ],
+    "minutes": 45,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-15",
+    "confirmPattern": "northern lights",
+    "summary": "A free self-guided walk after dark through a sculpture garden of light displays, tunnels and holiday scenes.",
+    "note": "Daily from dusk to 9:30 PM, November 19, 2026 through January 18, 2027. The fifth year.",
+    "url": "https://lutherburbankcenter.org/northernlights/",
+    "sourceUrl": "https://lutherburbankcenter.org/",
+    "status": "active",
+    "usualMonths": [
+      11,
+      12,
+      1
+    ],
+    "usualTiming": "Mid November to mid January",
+    "nextDates": {
+      "start": "2026-11-19",
+      "end": "2027-01-18"
+    },
+    "dailyStart": null,
+    "dailyEnd": "21:30",
+    "daysOfWeek": null,
+    "lat": 38.49304,
+    "lng": -122.74931
+  },
+  {
+    "id": "railroad-square-horse-carriage-rides-santa-rosa",
+    "kind": "holiday-market-lights",
+    "name": "Free Horse & Carriage Rides in Railroad Square",
+    "venue": "Historic Railroad Square",
+    "address": "9 Fourth Street",
+    "city": "Santa Rosa",
+    "neighborhood": "Railroad Square",
+    "geocodeQuery": "9 4th Street, Santa Rosa, California",
+    "cost": {
+      "free": true,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "The rides are free"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "romantic",
+      "cozy"
+    ],
+    "minutes": 60,
+    "exceptions": [
+      "2026-12-10",
+      "2026-12-17"
+    ],
+    "lastConfirmed": "2026-12-15",
+    "confirmPattern": "horse & carriage rides",
+    "summary": "Free horse-drawn carriage rides around Santa Rosa's old town on December weekends, with live music while you wait.",
+    "note": "11 AM to 3 PM, weather permitting. Left this year: December 19 (Santa Rosa Jazz Cats), December 20 (Bourbon Street Brass Band) and Christmas Eve.",
+    "url": "https://www.railroadsquare.net/events/free-horse-carriage-rides/",
+    "sourceUrl": "https://www.downtownsantarosa.org/do/historic-railroad-square-horse-and-carriage-rides",
+    "status": "active",
+    "usualMonths": [
+      12
+    ],
+    "usualTiming": "December Saturdays and Sundays, and Christmas Eve",
+    "nextDates": {
+      "start": "2026-12-05",
+      "end": "2026-12-24"
+    },
+    "dailyStart": "11:00",
+    "dailyEnd": "15:00",
+    "daysOfWeek": [
+      0,
+      4,
+      6
+    ],
+    "lat": 38.43754,
+    "lng": -122.72144
+  },
+  {
+    "id": "king-tide-walk-shell-beach-sonoma-coast",
+    "kind": "guided-walk",
+    "name": "King Tide Observation at Shell Beach",
+    "venue": "Shell Beach parking lot, Sonoma Coast State Park",
+    "address": null,
+    "city": "Jenner",
+    "neighborhood": null,
+    "geocodeQuery": "Shell Beach, Sonoma County",
+    "cost": {
+      "free": true,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "The page calls it a free event"
+    },
+    "rsvpRequired": true,
+    "setting": "outside",
+    "vibes": [
+      "adventurous",
+      "romantic"
+    ],
+    "minutes": 60,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-15",
+    "confirmPattern": "king tide",
+    "summary": "A short level walk on the bluffs with a docent to watch one of the highest tides of the year.",
+    "note": "Wednesday December 23, 2026, 8:30 to 9:30 AM. Register on the page. Wear layers and shoes that can get muddy; the group stays off the beach.",
+    "url": "https://stewardscr.org/events/2026-king-tide-observation-december-23",
+    "sourceUrl": "https://stewardscr.org/upcoming-events-programs/",
+    "status": "active",
+    "usualMonths": [
+      12
+    ],
+    "usualTiming": "A morning of very high tide in December",
+    "nextDates": {
+      "start": "2026-12-23",
+      "end": null
+    },
+    "dailyStart": "08:30",
+    "dailyEnd": "09:30",
+    "daysOfWeek": null,
+    "lat": 38.41694,
+    "lng": -123.10535
+  },
+  {
+    "id": "crooked-goat-new-years-eve-sebastopol",
+    "kind": "dance",
+    "name": "New Year's Eve Party at Crooked Goat Brewing",
+    "venue": "Crooked Goat Brewing",
+    "address": "120 Morris St #120",
+    "city": "Sebastopol",
+    "neighborhood": "The Barlow",
+    "geocodeQuery": "120 Morris Street, Sebastopol, California",
+    "cost": {
+      "free": true,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "The brewery calls it simple and free"
+    },
+    "rsvpRequired": false,
+    "setting": "inside",
+    "vibes": [
+      "social"
+    ],
+    "minutes": 180,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-15",
+    "confirmPattern": "crooked goat new year",
+    "summary": "A free New Year's Eve dance party at a Barlow brewery: a DJ, a disco ball and a fog machine.",
+    "note": "DJ Modern Maestro from 9 PM to 12:30 AM. It closes the taproom's 10th year in Sebastopol.",
+    "url": "https://www.crookedgoatbrewing.com/events",
+    "sourceUrl": "https://speakeasytrivia.com/",
+    "status": "active",
+    "usualMonths": [
+      12
+    ],
+    "usualTiming": "December 31",
+    "nextDates": {
+      "start": "2026-12-31",
+      "end": null
+    },
+    "dailyStart": "21:00",
+    "dailyEnd": "00:30",
+    "daysOfWeek": null,
+    "lat": 38.40391,
+    "lng": -122.81967
+  },
+  {
+    "id": "jack-london-walking-with-nature-glen-ellen",
+    "kind": "guided-walk",
+    "name": "Walking with Nature at Jack London Park",
+    "venue": "Jack London State Historic Park",
+    "address": "2400 London Ranch Road",
+    "city": "Glen Ellen",
+    "neighborhood": null,
+    "geocodeQuery": "2400 London Ranch Road, Glen Ellen, California",
+    "cost": {
+      "free": false,
+      "minPerPerson": 15,
+      "maxPerPerson": 15,
+      "note": "$15; the park entrance fee is waived"
+    },
+    "rsvpRequired": true,
+    "setting": "outside",
+    "vibes": [
+      "chill",
+      "active"
+    ],
+    "minutes": 180,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-15",
+    "confirmPattern": "walking with nature",
+    "summary": "A naturalist leads a winter walk to London Lake, looking for herons, chorus frogs, fungi and early blossom.",
+    "note": "Part 1 of a seasonal series, with Steve Hackett: about 2.2 miles round trip and 250 feet of climb, 10 AM to 1 PM. Meet in the ranch lot on the right as you enter.",
+    "url": "https://jacklondonpark.com/events/walking-with-nature-part-1",
+    "sourceUrl": "https://jacklondonpark.com/events/",
+    "status": "active",
+    "usualMonths": [
+      1
+    ],
+    "usualTiming": "A few posted Saturdays through the seasons",
+    "nextDates": {
+      "start": "2027-01-09",
+      "end": null
+    },
+    "dailyStart": "10:00",
+    "dailyEnd": "13:00",
+    "daysOfWeek": null,
+    "lat": 38.34489,
+    "lng": -122.55536
+  },
+  {
+    "id": "birds-of-prey-hike-sonoma-coast",
+    "kind": "guided-walk",
+    "name": "Overwintering Birds of Prey Hike on the Sonoma Coast",
+    "venue": "Shell Beach parking lot, Sonoma Coast State Park",
+    "address": null,
+    "city": "Jenner",
+    "neighborhood": null,
+    "geocodeQuery": "Shell Beach, Sonoma County",
+    "cost": {
+      "free": null,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "No price was on the page read"
+    },
+    "rsvpRequired": true,
+    "setting": "outside",
+    "vibes": [
+      "active",
+      "adventurous"
+    ],
+    "minutes": 240,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-15",
+    "confirmPattern": "birds of prey",
+    "summary": "A naturalist-led climb of Red Hill for wide coast views and wintering hawks, harriers and kestrels.",
+    "note": "Two to three miles, moderate to strenuous, uneven ground, 10 AM to 2 PM with Dave Barry. Meet at the upper end of the Shell Beach lot.",
+    "url": "https://stewardscr.org/events/2027-overwintering-birds-of-prey-of-the-sonoma-coast",
+    "sourceUrl": "https://stewardscr.org/upcoming-events-programs/",
+    "status": "active",
+    "usualMonths": [
+      1
+    ],
+    "usualTiming": "A Saturday in January",
+    "nextDates": {
+      "start": "2027-01-09",
+      "end": null
+    },
+    "dailyStart": "10:00",
+    "dailyEnd": "14:00",
+    "daysOfWeek": null,
+    "lat": 38.41694,
+    "lng": -123.10535
+  },
+  {
+    "id": "parks-after-dark-frog-song-healdsburg",
+    "kind": "guided-walk",
+    "name": "Parks After Dark: Frog Song",
+    "venue": "Riverfront Regional Park",
+    "address": null,
+    "city": "Healdsburg",
+    "neighborhood": null,
+    "geocodeQuery": "Riverfront Regional Park, Healdsburg, California",
+    "cost": {
+      "free": null,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "No price is on the calendar page"
+    },
+    "rsvpRequired": true,
+    "setting": "outside",
+    "vibes": [
+      "romantic",
+      "adventurous"
+    ],
+    "minutes": 120,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-15",
+    "confirmPattern": "parks after dark",
+    "summary": "An evening at a riverside park with Sonoma County Regional Parks, timed for the winter frog chorus.",
+    "note": "February 20, 2027, 5 to 7 PM. The January 30 evening in the same series is already sold out, so register early.",
+    "url": "https://parks.sonomacounty.gov/play/calendar/hiking",
+    "sourceUrl": "https://parks.sonomacounty.gov/play/calendar",
+    "status": "active",
+    "usualMonths": [
+      1,
+      2
+    ],
+    "usualTiming": "Posted winter evenings",
+    "nextDates": {
+      "start": "2027-02-20",
+      "end": null
+    },
+    "dailyStart": "17:00",
+    "dailyEnd": "19:00",
+    "daysOfWeek": null,
+    "lat": 38.51788,
+    "lng": -122.85883
+  },
+  {
+    "id": "haunted-history-ghost-walks-petaluma",
+    "kind": "guided-walk",
+    "name": "Haunted History Ghost Walks",
+    "venue": "Petaluma Historical Library & Museum (front steps)",
+    "address": "20 Fourth Street",
+    "city": "Petaluma",
+    "neighborhood": "Downtown",
+    "geocodeQuery": "20 4th Street, Petaluma, California",
+    "cost": {
+      "free": false,
+      "minPerPerson": 25,
+      "maxPerPerson": 25,
+      "note": "$25"
+    },
+    "rsvpRequired": true,
+    "setting": "outside",
+    "vibes": [
+      "adventurous",
+      "social"
+    ],
+    "minutes": 120,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-15",
+    "confirmPattern": "ghost walk",
+    "summary": "Costumed guides walk you through old downtown Petaluma with ghost stories, Victorian victims and poultry geists.",
+    "note": "Select dates from November to February, 3 to 5 PM; this season ends February 14, 2027. The museum's page does not list the dates, so this waits for them.",
+    "url": "https://www.petalumamuseum.com/calendar-event/haunted-history-ghost-walks-2/",
+    "sourceUrl": "https://www.visitpetaluma.com/event/haunted-history-ghost-walks-2/",
+    "status": "active",
+    "usualMonths": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "usualTiming": "Select afternoons, November to February",
+    "nextDates": null,
+    "dailyStart": "15:00",
+    "dailyEnd": "17:00",
+    "daysOfWeek": null,
+    "lat": 38.23258,
+    "lng": -122.64
+  },
+  {
+    "id": "nascar-sonoma-raceway",
+    "kind": "festival",
+    "name": "NASCAR Cup Series at Sonoma Raceway (Toyota/Save Mart 350)",
+    "venue": "Sonoma Raceway",
+    "address": "29355 Arnold Dr",
+    "city": "Sonoma",
+    "neighborhood": null,
+    "geocodeQuery": "29355 Arnold Drive, Sonoma, California",
+    "cost": {
+      "free": false,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Ticketed; prices were not on the page read"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "social",
+      "adventurous"
+    ],
+    "minutes": 300,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-15",
+    "confirmPattern": "save mart 350",
+    "summary": "The Cup Series takes on the hillside road course at the south end of wine country, one July weekend.",
+    "note": "The Cup race is Sunday July 11, 2027; supporting races run July 9 and 10. Start times are not on the page read.",
+    "url": "https://www.sonomaraceway.com/events/toyota-save-mart-350/",
+    "sourceUrl": "https://www.sonomaraceway.com/",
+    "status": "active",
+    "usualMonths": [
+      7
+    ],
+    "usualTiming": "A weekend in mid July",
+    "nextDates": {
+      "start": "2027-07-09",
+      "end": "2027-07-11"
+    },
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 38.16092,
+    "lng": -122.45484
+  },
+  {
+    "id": "garagiste-northern-exposure-sonoma",
+    "kind": "festival",
+    "name": "Garagiste Festival: Northern Exposure",
+    "venue": "Veterans Memorial Hall",
+    "address": null,
+    "city": "Sonoma",
+    "neighborhood": null,
+    "geocodeQuery": "126 1st Street West, Sonoma",
+    "cost": {
+      "free": false,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Ticketed, one tasting fee; tickets go on sale in February 2027"
+    },
+    "rsvpRequired": true,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "romantic"
+    ],
+    "minutes": 180,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-15",
+    "confirmPattern": "garagiste",
+    "summary": "One afternoon with over thirty tiny Northern California wineries, most of them without a tasting room of their own.",
+    "note": "The 9th annual, Saturday May 1, 2027, 1 to 5 PM.",
+    "url": "https://www.garagistefestival.com/sonoma-may-2027-save",
+    "sourceUrl": "https://www.garagistefestival.com/",
+    "status": "active",
+    "usualMonths": [
+      5
+    ],
+    "usualTiming": "A Saturday in early May",
+    "nextDates": {
+      "start": "2027-05-01",
+      "end": null
+    },
+    "dailyStart": "13:00",
+    "dailyEnd": "17:00",
+    "daysOfWeek": null,
+    "lat": 38.29844,
+    "lng": -122.4574
+  },
+  {
+    "id": "sonoma-county-restaurant-week",
+    "kind": "festival",
+    "name": "Sonoma County Restaurant Week",
+    "venue": "Restaurants across Sonoma County",
+    "address": null,
+    "city": "Santa Rosa",
+    "neighborhood": null,
+    "geocodeQuery": "Santa Rosa, Sonoma County, California",
+    "cost": {
+      "free": false,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Special menus, priced by each restaurant"
+    },
+    "rsvpRequired": false,
+    "setting": "inside",
+    "vibes": [
+      "romantic",
+      "cozy"
+    ],
+    "minutes": 100,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-15",
+    "confirmPattern": "restaurant week",
+    "summary": "A week of specially priced tasting menus at restaurants around the county, fixed price or a la carte.",
+    "note": "The last posted edition was February 23 to March 1, 2026. Waits for the 2027 dates.",
+    "url": "https://www.sonomacounty.com/food-drink/restaurant-week/",
+    "sourceUrl": "https://www.sonomacounty.com/food-drink/restaurant-week/",
+    "status": "active",
+    "usualMonths": [
+      2,
+      3
+    ],
+    "usualTiming": "A week in late February",
+    "nextDates": null,
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 38.44049,
+    "lng": -122.7141
+  },
+  {
+    "id": "railroad-square-music-festival-santa-rosa",
+    "kind": "live-music-free",
+    "name": "Railroad Square Music Festival",
+    "venue": "Historic Railroad Square",
+    "address": null,
+    "city": "Santa Rosa",
+    "neighborhood": "Railroad Square",
+    "geocodeQuery": "Railroad Square, Santa Rosa, California",
+    "cost": {
+      "free": true,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Free, no tickets"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 180,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-15",
+    "confirmPattern": "railroad square music festival",
+    "summary": "A free day of local live music in Santa Rosa's old railroad district.",
+    "note": "The 2026 festival was Sunday September 20, noon to 7:30 PM. Waits for the 2027 date.",
+    "url": "https://www.railroadsquaremusicfestival.com/",
+    "sourceUrl": "https://www.railroadsquaremusicfestival.com/",
+    "status": "active",
+    "usualMonths": [
+      9
+    ],
+    "usualTiming": "A Sunday in September in 2026",
+    "nextDates": null,
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 38.43738,
+    "lng": -122.72023
+  },
+  {
+    "id": "sonoma-county-pride-santa-rosa",
+    "kind": "festival",
+    "name": "Sonoma County Pride",
+    "venue": "Downtown Santa Rosa",
+    "address": null,
+    "city": "Santa Rosa",
+    "neighborhood": "Downtown",
+    "geocodeQuery": "Old Courthouse Square, Santa Rosa, California",
+    "cost": {
+      "free": null,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "No price was on the page read"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "social"
+    ],
+    "minutes": 180,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-15",
+    "confirmPattern": "sonoma county pride",
+    "summary": "A June weekend with a parade, a festival and parties for the county's LGBTQI community and friends.",
+    "note": "In 2026 the parade and festival were on June 6. Waits for the 2027 dates.",
+    "url": "https://www.sonomacountypride.org/",
+    "sourceUrl": "https://www.sonomacountypride.org/",
+    "status": "active",
+    "usualMonths": [
+      6
+    ],
+    "usualTiming": "Early June",
+    "nextDates": null,
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 38.44008,
+    "lng": -122.71375
   }
 ]

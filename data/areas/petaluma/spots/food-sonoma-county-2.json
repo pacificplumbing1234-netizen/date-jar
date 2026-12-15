@@ -1,0 +1,2305 @@
+[
+  {
+    "id": "singlethread-healdsburg",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "SingleThread",
+    "city": "Healdsburg",
+    "neighborhood": "Downtown",
+    "address": "131 North Street",
+    "geocodeQuery": "131 North Street, Healdsburg, California",
+    "cuisine": "Kaiseki-inspired ten-course tasting menu from the owners' farm",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "romantic",
+      "adventurous"
+    ],
+    "minutes": 180,
+    "bestTime": "night",
+    "noFixedHours": true,
+    "bookingNeeded": true,
+    "tips": "Prepaid tables for the next month open at 9 am on the 1st.",
+    "url": "https://singlethreadfarms.com/bookings/",
+    "sourceUrl": "https://guide.michelin.com/us/en/california/healdsburg/restaurants",
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "lat": 38.61234,
+    "lng": -122.86969
+  },
+  {
+    "id": "troubadour-healdsburg",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Troubadour Bread & Bistro",
+    "city": "Healdsburg",
+    "neighborhood": "Downtown",
+    "address": "381 Healdsburg Avenue",
+    "geocodeQuery": "381 Healdsburg Avenue, Healdsburg, California",
+    "cuisine": "French classics with California ingredients, set tasting menu",
+    "cuisineFamily": "french",
+    "costForTwo": [
+      410,
+      410
+    ],
+    "setting": "inside",
+    "vibes": [
+      "romantic",
+      "cozy"
+    ],
+    "minutes": 150,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Le Diner, the set dinner, is Thursday to Sunday; by day it is a bakery.",
+    "url": "https://www.troubadourhbg.com/",
+    "sourceUrl": "https://guide.michelin.com/us/en/california/healdsburg/restaurants",
+    "hours": {
+      "week": [
+        [
+          [
+            "09:00",
+            "15:00"
+          ],
+          [
+            "17:30",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "15:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "15:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "15:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "15:00"
+          ],
+          [
+            "17:30",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "15:00"
+          ],
+          [
+            "17:30",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "15:00"
+          ],
+          [
+            "17:30",
+            "20:30"
+          ]
+        ]
+      ],
+      "note": "Daytime is the bakery and sandwiches; dinner is Thursday to Sunday only."
+    },
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "lat": 38.61162,
+    "lng": -122.871
+  },
+  {
+    "id": "valette-healdsburg",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Valette",
+    "city": "Healdsburg",
+    "neighborhood": "Downtown",
+    "address": "344 Center Street",
+    "geocodeQuery": "344 Center Street, Healdsburg, California",
+    "cuisine": "Seasonal Sonoma County cooking with house-cured meats",
+    "costForTwo": [
+      58,
+      126
+    ],
+    "setting": "either",
+    "vibes": [
+      "romantic",
+      "social"
+    ],
+    "minutes": 105,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Dinner nightly from 5 pm; closed December 24, 25 and January 4, 5.",
+    "url": "https://www.valettehealdsburg.com/",
+    "sourceUrl": "https://www.kqed.org/checkplease/restaurants-a-z/north-bay-restaurants",
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "lat": 38.61139,
+    "lng": -122.86953
+  },
+  {
+    "id": "barndiva-healdsburg",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Barndiva",
+    "city": "Healdsburg",
+    "neighborhood": "Downtown",
+    "address": "231 & 237 Center Street",
+    "geocodeQuery": "237 Center Street, Healdsburg, California",
+    "cuisine": "Seasonal, locally sourced Sonoma County cooking",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "romantic",
+      "social"
+    ],
+    "minutes": 105,
+    "bestTime": "night",
+    "closedDays": [
+      2,
+      3
+    ],
+    "bookingNeeded": false,
+    "tips": "Dinner from 5 pm Thursday to Monday, in the studio or its gardens.",
+    "url": "https://www.barndiva.com/healdsburg-farm-to-table-menu",
+    "sourceUrl": "https://www.theinfatuation.com/healdsburg/guides/best-restaurants-healdsburg",
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "lat": 38.60977,
+    "lng": -122.86943
+  },
+  {
+    "id": "dry-creek-kitchen-healdsburg",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Dry Creek Kitchen",
+    "city": "Healdsburg",
+    "neighborhood": "Hotel Healdsburg",
+    "address": "317 Healdsburg Avenue",
+    "geocodeQuery": "317 Healdsburg Avenue, Healdsburg, California",
+    "cuisine": "Three-course seasonal menu of Sonoma County ingredients",
+    "cuisineFamily": "american",
+    "costForTwo": [
+      174,
+      174
+    ],
+    "setting": "inside",
+    "vibes": [
+      "romantic"
+    ],
+    "minutes": 105,
+    "bestTime": "night",
+    "closedDays": [
+      1,
+      2
+    ],
+    "bookingNeeded": false,
+    "tips": "The bar is first come, first served, with the full menu a la carte.",
+    "url": "https://www.drycreekkitchen.com/",
+    "sourceUrl": "https://guide.michelin.com/us/en/california/healdsburg/restaurants",
+    "hours": {
+      "week": [
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [],
+        [],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-25",
+          "to": "2026-12-25"
+        }
+      ],
+      "note": "New Year's Eve is a festive set menu, $195 a person."
+    },
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "lat": 38.61089,
+    "lng": -122.87093
+  },
+  {
+    "id": "the-matheson-healdsburg",
+    "kinds": [
+      "dinner-out",
+      "brunch"
+    ],
+    "name": "The Matheson",
+    "city": "Healdsburg",
+    "neighborhood": "Healdsburg Plaza",
+    "address": "106 Matheson Street",
+    "geocodeQuery": "106 Matheson Street, Healdsburg, California",
+    "cuisine": "Micro-seasonal wine country cuisine",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "romantic",
+      "social"
+    ],
+    "minutes": 105,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Upstairs, Roof 106 has fire pits, wood-fired pizza and mostly walk-in seats.",
+    "url": "https://www.thematheson.com/hours",
+    "sourceUrl": "https://www.theinfatuation.com/healdsburg/guides/best-restaurants-healdsburg",
+    "hours": {
+      "week": [
+        [
+          [
+            "10:00",
+            "13:30"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "13:30"
+          ],
+          [
+            "17:00",
+            "21:30"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-24",
+          "to": "2026-12-25"
+        },
+        {
+          "from": "2027-01-04",
+          "to": "2027-01-05"
+        }
+      ],
+      "note": "These are the main dining room's hours; Roof 106 upstairs opens at 4 pm daily, and at noon on weekends."
+    },
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "lat": 38.61019,
+    "lng": -122.87004
+  },
+  {
+    "id": "bravas-bar-de-tapas-healdsburg",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Bravas Bar de Tapas",
+    "city": "Healdsburg",
+    "neighborhood": "Downtown",
+    "address": "420 Center St.",
+    "geocodeQuery": "420 Center Street, Healdsburg, California",
+    "cuisine": "Traditional Spanish tapas and paella",
+    "cuisineFamily": "mediterranean",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "social",
+      "romantic"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Paella for two is made to order, about 30 minutes; start with tapas.",
+    "url": "https://barbravas.com/",
+    "sourceUrl": "https://www.kqed.org/checkplease/restaurants-a-z/north-bay-restaurants",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-25",
+          "to": "2026-12-25"
+        },
+        {
+          "from": "2027-01-01",
+          "to": "2027-01-01"
+        }
+      ],
+      "note": "Last seating at 8 pm on December 24."
+    },
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "lat": 38.61292,
+    "lng": -122.86981
+  },
+  {
+    "id": "little-saint-healdsburg",
+    "kinds": [
+      "dinner-out",
+      "brunch"
+    ],
+    "name": "Little Saint",
+    "city": "Healdsburg",
+    "neighborhood": "Downtown",
+    "address": "25 North Street",
+    "geocodeQuery": "25 North Street, Healdsburg, California",
+    "cuisine": "100% plant-based, much of it from its own farm",
+    "costForTwo": [
+      32,
+      56
+    ],
+    "setting": "either",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 90,
+    "bookingNeeded": false,
+    "tips": "Free live music upstairs every Thursday at 7 pm; come early for seats.",
+    "url": "https://www.littlesainthealdsburg.com/contact",
+    "sourceUrl": "https://www.theinfatuation.com/healdsburg/guides/best-restaurants-healdsburg",
+    "hours": {
+      "week": [
+        [
+          [
+            "08:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "21:00"
+          ]
+        ]
+      ],
+      "note": "Brunch until 3 pm, dinner from 5 pm."
+    },
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "lat": 38.61193,
+    "lng": -122.87189
+  },
+  {
+    "id": "the-madrona-healdsburg",
+    "kinds": [
+      "dinner-out",
+      "brunch"
+    ],
+    "name": "The Restaurant at The Madrona",
+    "city": "Healdsburg",
+    "address": "1001 Westside Road",
+    "geocodeQuery": "1001 Westside Road, Healdsburg, California",
+    "cuisine": "Classic dishes and global flavors, with produce from the estate",
+    "costForTwo": [
+      58,
+      144
+    ],
+    "setting": "either",
+    "vibes": [
+      "romantic",
+      "cozy"
+    ],
+    "minutes": 105,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Start with a cocktail at Hannah's Bar, inside the mansion, open from 3 pm.",
+    "url": "https://themadronahotel.com/dine-drink/",
+    "sourceUrl": "https://www.theinfatuation.com/healdsburg/guides/best-restaurants-healdsburg",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "14:00"
+          ],
+          [
+            "17:30",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "17:30",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "17:30",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "14:00"
+          ],
+          [
+            "17:30",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "14:00"
+          ],
+          [
+            "17:30",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "14:00"
+          ],
+          [
+            "17:30",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "14:00"
+          ],
+          [
+            "17:30",
+            "20:00"
+          ]
+        ]
+      ],
+      "note": "December 24 and 31 are set five-course dinners."
+    },
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "lat": 38.60605,
+    "lng": -122.8772
+  },
+  {
+    "id": "enclos-sonoma",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Enclos",
+    "city": "Sonoma",
+    "address": "139 East Napa St.",
+    "geocodeQuery": "139 East Napa Street, Sonoma, California",
+    "cuisine": "Modern California coastal tasting menu, eight to ten courses",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "romantic",
+      "adventurous"
+    ],
+    "minutes": 180,
+    "bestTime": "night",
+    "closedDays": [
+      0,
+      1,
+      2
+    ],
+    "noFixedHours": true,
+    "bookingNeeded": true,
+    "tips": "Tables release the last Friday monthly at noon, two months ahead, only on Tock.",
+    "url": "https://enclos-sonoma.com/experience/before-your-visit/",
+    "sourceUrl": "https://guide.michelin.com/us/en/california/sonoma/restaurants",
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "lat": 38.29162,
+    "lng": -122.45581
+  },
+  {
+    "id": "cafe-la-haye-sonoma",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Cafe La Haye",
+    "city": "Sonoma",
+    "address": "140 E. Napa Street",
+    "geocodeQuery": "140 East Napa Street, Sonoma, California",
+    "cuisine": "Seasonal pasta, risotto and pan-seared or roasted mains",
+    "costForTwo": [
+      72,
+      116
+    ],
+    "setting": "inside",
+    "vibes": [
+      "romantic",
+      "cozy"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "closedDays": [
+      0,
+      1
+    ],
+    "bookingNeeded": false,
+    "tips": "Reservations open one month ahead; check the blackboard for daily specials.",
+    "url": "https://www.cafelahaye.com/",
+    "sourceUrl": "https://www.theinfatuation.com/sonoma/guides/best-restaurants-sonoma-california",
+    "hours": {
+      "week": [
+        [],
+        [],
+        [
+          [
+            "11:00",
+            "14:00"
+          ],
+          [
+            "17:00",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "14:00"
+          ],
+          [
+            "17:00",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "14:00"
+          ],
+          [
+            "17:00",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "14:00"
+          ],
+          [
+            "17:00",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "14:00"
+          ],
+          [
+            "17:00",
+            "20:30"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-24",
+          "to": "2026-12-25"
+        },
+        {
+          "from": "2027-01-01",
+          "to": "2027-01-01"
+        }
+      ]
+    },
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "lat": 38.29182,
+    "lng": -122.45587
+  },
+  {
+    "id": "valley-swim-club-sonoma",
+    "kinds": [
+      "dinner-out",
+      "cheap-eats-crawl"
+    ],
+    "name": "Valley Swim Club",
+    "city": "Sonoma",
+    "address": "18709 Arnold Drive",
+    "geocodeQuery": "18709 Arnold Drive, Sonoma, California",
+    "cuisine": "Fried seafood, rice bowls and burgers",
+    "cuisineFamily": "seafood",
+    "costForTwo": [
+      37,
+      56
+    ],
+    "setting": "either",
+    "vibes": [
+      "chill",
+      "social"
+    ],
+    "minutes": 60,
+    "closedDays": [
+      0,
+      1
+    ],
+    "bookingNeeded": false,
+    "tips": "Walk-in only, with most seats on the big back patio; soft serve for dessert.",
+    "url": "https://www.valleyswim.club/visit",
+    "sourceUrl": "https://www.theinfatuation.com/sonoma/guides/best-restaurants-sonoma-california",
+    "hours": {
+      "week": [
+        [],
+        [],
+        [
+          [
+            "11:00",
+            "15:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "15:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-24",
+          "to": "2026-12-26"
+        }
+      ],
+      "note": "Early winter hours; on New Year's Eve it closes at 3 pm."
+    },
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "lat": 38.35136,
+    "lng": -122.51938
+  },
+  {
+    "id": "wit-and-wisdom-sonoma",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Wit & Wisdom",
+    "city": "Sonoma",
+    "neighborhood": "The Lodge at Sonoma",
+    "address": "1325 Broadway",
+    "geocodeQuery": "1325 Broadway, Sonoma, California",
+    "cuisine": "Wood-fired American tavern cooking by chef Michael Mina",
+    "cuisineFamily": "american",
+    "costForTwo": [
+      78,
+      140
+    ],
+    "setting": "either",
+    "vibes": [
+      "romantic",
+      "cozy"
+    ],
+    "minutes": 105,
+    "bestTime": "night",
+    "closedDays": [
+      1
+    ],
+    "bookingNeeded": false,
+    "tips": "Sundays, $45 buys a pizza and two glasses of Pinot Noir.",
+    "url": "https://www.witandwisdomsonoma.com/location/wit-and-wisdom/",
+    "sourceUrl": "https://www.7x7.com/chef-michael-minas-wit-wisdom-sonoma-2647737658.html",
+    "hours": {
+      "week": [
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-24",
+          "to": "2026-12-24"
+        }
+      ],
+      "note": "Christmas Day is a set dinner, 1 to 7 pm; New Year's Eve runs 5 to 10 pm."
+    },
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "lat": 38.27746,
+    "lng": -122.46046
+  },
+  {
+    "id": "swiss-hotel-sonoma",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "The Swiss Hotel Restaurant & Bar",
+    "city": "Sonoma",
+    "neighborhood": "Sonoma Plaza",
+    "address": "18 W. Spain St.",
+    "geocodeQuery": "18 West Spain Street, Sonoma, California",
+    "cuisine": "Italian-inspired cuisine with fresh California ingredients",
+    "cuisineFamily": "pizza-italian",
+    "costForTwo": [
+      50,
+      92
+    ],
+    "setting": "either",
+    "vibes": [
+      "cozy",
+      "romantic"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "closedDays": [
+      1
+    ],
+    "bookingNeeded": false,
+    "tips": "Ask for the patio under the trees, or sidewalk seats on the Plaza.",
+    "url": "https://swisshotelsonoma.com/contact",
+    "sourceUrl": "https://sonomasun.com/2022/08/03/swiss-hotel-is-small-business-of-the-year/",
+    "hours": {
+      "week": [
+        [
+          [
+            "12:00",
+            "15:00"
+          ]
+        ],
+        [],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "21:30"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "21:30"
+          ]
+        ]
+      ],
+      "note": "From 3 to 5 pm only the bar menu is served; Sunday is lunch only."
+    },
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "lat": 38.29388,
+    "lng": -122.45801
+  },
+  {
+    "id": "mozaik-sonoma",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Mozaik",
+    "city": "Sonoma",
+    "neighborhood": "Sonoma Plaza",
+    "address": "31 East Napa Street",
+    "geocodeQuery": "31 East Napa Street, Sonoma, California",
+    "cuisine": "Global comfort food, baked and never deep fried",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "adventurous"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "closedDays": [
+      1,
+      2
+    ],
+    "bookingNeeded": false,
+    "tips": "The menu is designed for sharing, so order a few dishes for the table.",
+    "url": "https://mozaiksonoma.com/contact/",
+    "sourceUrl": "https://sonomasun.com/2026/05/07/kathleen-hill-all-new-sante-svvga-plans-mothers-day-meals-mozaik-golden-hour/",
+    "hours": {
+      "week": [
+        [
+          [
+            "12:00",
+            "15:30"
+          ],
+          [
+            "17:00",
+            "20:30"
+          ]
+        ],
+        [],
+        [],
+        [
+          [
+            "17:00",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "15:30"
+          ],
+          [
+            "17:00",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "15:30"
+          ],
+          [
+            "17:00",
+            "20:30"
+          ]
+        ]
+      ],
+      "note": "The site shows two schedules; its menu page has lunch until 4 pm."
+    },
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "lat": 38.29173,
+    "lng": -122.45703
+  },
+  {
+    "id": "sante-sonoma",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Santé",
+    "city": "Sonoma",
+    "neighborhood": "Fairmont Sonoma Mission Inn",
+    "address": "100 Boyes Blvd.",
+    "geocodeQuery": "100 Boyes Boulevard, Sonoma, California",
+    "cuisine": "French-Mediterranean, inspired by Northern California",
+    "cuisineFamily": "french",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "romantic"
+    ],
+    "minutes": 105,
+    "bestTime": "night",
+    "closedDays": [
+      1,
+      2,
+      3
+    ],
+    "bookingNeeded": false,
+    "tips": "Thursdays, Sonoma County residents get three courses for $49 each.",
+    "url": "https://www.fairmont-sonoma.com/dine/sante/",
+    "sourceUrl": "https://sonomasun.com/2026/05/07/kathleen-hill-all-new-sante-svvga-plans-mothers-day-meals-mozaik-golden-hour/",
+    "hours": {
+      "week": [
+        [
+          [
+            "17:30",
+            "20:30"
+          ]
+        ],
+        [],
+        [],
+        [],
+        [
+          [
+            "17:30",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "17:30",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "17:30",
+            "20:30"
+          ]
+        ]
+      ],
+      "note": "Dinner hours; breakfast is served daily. Christmas dinner on December 25 is listed for 2 pm."
+    },
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "lat": 38.31319,
+    "lng": -122.48255
+  },
+  {
+    "id": "hopmonk-tavern-sonoma",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "HopMonk Tavern Sonoma",
+    "city": "Sonoma",
+    "address": "691 Broadway",
+    "geocodeQuery": "691 Broadway, Sonoma, California",
+    "cuisine": "Tavern food and beer in a year-round beer garden",
+    "cuisineFamily": "american",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 75,
+    "bookingNeeded": false,
+    "tips": "The beer garden has heaters and shade, and dogs are welcome.",
+    "url": "https://www.hopmonk.com/sonoma",
+    "sourceUrl": "https://www.theinfatuation.com/sonoma/guides/best-restaurants-sonoma-california",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-25",
+          "to": "2026-12-25"
+        }
+      ],
+      "note": "Closes at 4 pm on December 24."
+    },
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "lat": 38.28865,
+    "lng": -122.45881
+  },
+  {
+    "id": "sunflower-caffe-sonoma",
+    "kinds": [
+      "brunch"
+    ],
+    "name": "Sunflower Caffé",
+    "city": "Sonoma",
+    "neighborhood": "Sonoma Plaza",
+    "address": "421 First St. West",
+    "geocodeQuery": "421 First Street West, Sonoma, California",
+    "cuisine": "All-day brunch: benedicts, waffles and scrambles",
+    "cuisineFamily": "american",
+    "costForTwo": [
+      36,
+      76
+    ],
+    "setting": "either",
+    "vibes": [
+      "chill",
+      "cozy"
+    ],
+    "minutes": 75,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "tips": "Ask for the garden seating.",
+    "url": "https://sonomasunflower.com/pages/visit",
+    "sourceUrl": "https://www.theinfatuation.com/sonoma/guides/best-restaurants-sonoma-california",
+    "hours": {
+      "week": [
+        [
+          [
+            "08:00",
+            "15:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "15:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "15:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "15:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "15:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "15:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "15:00"
+          ]
+        ]
+      ]
+    },
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "lat": 38.29335,
+    "lng": -122.45887
+  },
+  {
+    "id": "homegrown-bagels-sonoma",
+    "kinds": [
+      "cheap-eats-crawl",
+      "brunch"
+    ],
+    "name": "Homegrown Bagels",
+    "city": "Sonoma",
+    "address": "201 West Napa Street #21",
+    "geocodeQuery": "201 West Napa Street, Sonoma, California",
+    "cuisine": "Fresh bagels and bagel sandwiches since 1978",
+    "cuisineFamily": "bakery-dessert",
+    "costForTwo": [
+      12,
+      30
+    ],
+    "setting": "inside",
+    "vibes": [
+      "chill"
+    ],
+    "minutes": 30,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "tips": "The Lox Special, with capers and red onion, is the house specialty.",
+    "url": "https://www.homegrownbagels.com/",
+    "sourceUrl": "https://www.theinfatuation.com/sonoma/guides/best-restaurants-sonoma-california",
+    "hours": {
+      "week": [
+        [
+          [
+            "07:00",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "14:00"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "14:00"
+          ]
+        ]
+      ]
+    },
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "lat": 38.29218,
+    "lng": -122.46223
+  },
+  {
+    "id": "the-mill-glen-ellen",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "The Mill at Glen Ellen",
+    "city": "Glen Ellen",
+    "address": "14301 Arnold Drive",
+    "geocodeQuery": "14301 Arnold Drive, Glen Ellen, California",
+    "cuisine": "Farm-driven cooking, wood-fired pizzas and Malaysian laksa",
+    "costForTwo": [
+      70,
+      144
+    ],
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "romantic"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "closedDays": [
+      2
+    ],
+    "bookingNeeded": false,
+    "tips": "Open for dinner on Mondays; Sunday is lunch only.",
+    "url": "https://themillatglenellen.com/",
+    "sourceUrl": "https://www.kqed.org/checkplease/restaurants-a-z/north-bay-restaurants",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:30",
+            "15:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "20:00"
+          ]
+        ],
+        [],
+        [
+          [
+            "17:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "15:00"
+          ],
+          [
+            "17:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "15:00"
+          ],
+          [
+            "17:00",
+            "20:00"
+          ]
+        ]
+      ]
+    },
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "lat": 38.3543,
+    "lng": -122.52416
+  },
+  {
+    "id": "montis-santa-rosa",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Monti's",
+    "city": "Santa Rosa",
+    "neighborhood": "Montgomery Village",
+    "address": "714 Village Ct.",
+    "geocodeQuery": "714 Village Court, Santa Rosa, California",
+    "cuisine": "Contemporary Mediterranean, small and big plates",
+    "cuisineFamily": "mediterranean",
+    "costForTwo": [
+      48,
+      76
+    ],
+    "setting": "either",
+    "vibes": [
+      "romantic",
+      "social"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Bar seats are first come, first served; there is patio seating too.",
+    "url": "https://montismv.com/",
+    "sourceUrl": "https://bohemian.com/best-restaurants-2026/",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-25",
+          "to": "2026-12-25"
+        },
+        {
+          "from": "2027-01-01",
+          "to": "2027-01-01"
+        }
+      ],
+      "note": "Last seating at 8 pm on December 24."
+    },
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "lat": 38.44407,
+    "lng": -122.68622
+  },
+  {
+    "id": "rosso-pizzeria-santa-rosa",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Rosso Pizzeria & Wine Bar",
+    "city": "Santa Rosa",
+    "address": "53 Montgomery Dr",
+    "geocodeQuery": "53 Montgomery Drive, Santa Rosa, California",
+    "cuisine": "Wood-fired Neapolitan-style pizza and Italian plates",
+    "cuisineFamily": "pizza-italian",
+    "costForTwo": [
+      40,
+      56
+    ],
+    "setting": "either",
+    "vibes": [
+      "cozy",
+      "social"
+    ],
+    "minutes": 75,
+    "bestTime": "night",
+    "closedDays": [
+      0
+    ],
+    "bookingNeeded": false,
+    "tips": "Monday and Tuesday from 7 pm: any pizza and a house wine, $28.",
+    "url": "https://rossopizzeria.com/",
+    "sourceUrl": "https://www.sonomacounty.com/food-drink/best-sonoma-county-restaurants-60-top-picks-local-chefs/",
+    "hours": {
+      "week": [
+        [],
+        [
+          [
+            "11:30",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-24",
+          "to": "2026-12-25"
+        }
+      ],
+      "note": "On Tuesday, December 29 the last seating is 4 pm (private event)."
+    },
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "lat": 38.44207,
+    "lng": -122.70353
+  },
+  {
+    "id": "la-rosa-tequileria-santa-rosa",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "La Rosa Tequileria and Grill",
+    "city": "Santa Rosa",
+    "neighborhood": "Downtown",
+    "address": "500 4th Street",
+    "geocodeQuery": "500 4th Street, Santa Rosa, California",
+    "cuisine": "Modern Mexican from scratch, over 180 tequilas and mezcals",
+    "cuisineFamily": "mexican-latin",
+    "costForTwo": [
+      38,
+      80
+    ],
+    "setting": "inside",
+    "vibes": [
+      "social"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "No reservations under eight people; happy hour is 4 to 6 in the bar.",
+    "url": "https://www.larosasantarosa.com/",
+    "sourceUrl": "https://www.sonomacounty.com/food-drink/19-restaurants-that-are-open-late-in-sonoma-county/",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "22:00"
+          ]
+        ]
+      ]
+    },
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "lat": 38.43995,
+    "lng": -122.71467
+  },
+  {
+    "id": "lazeaway-club-santa-rosa",
+    "kinds": [
+      "dinner-out",
+      "brunch"
+    ],
+    "name": "Lazeaway Club",
+    "city": "Santa Rosa",
+    "neighborhood": "Flamingo Resort",
+    "address": "2777 4th St",
+    "geocodeQuery": "2777 4th Street, Santa Rosa, California",
+    "cuisine": "Pacific-inspired plates and tropical cocktails",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "chill",
+      "social"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Dinner runs to 10 every night; mai tai happy hour Monday to Thursday.",
+    "url": "https://lazeawayclub.com/",
+    "sourceUrl": "https://www.sonomacounty.com/food-drink/15-amazing-desserts-you-need-try-sonoma-county/",
+    "hours": {
+      "week": [
+        [
+          [
+            "08:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "22:00"
+          ]
+        ]
+      ],
+      "note": "Dinner is 5 to 10 pm; a smaller afternoon menu runs 2:30 to 5. Christmas Eve is a set dinner."
+    },
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "lat": 38.45171,
+    "lng": -122.68825
+  },
+  {
+    "id": "dierks-parkside-cafe-santa-rosa",
+    "kinds": [
+      "brunch"
+    ],
+    "name": "Dierk's Parkside Cafe",
+    "city": "Santa Rosa",
+    "address": "404 Santa Rosa Ave",
+    "geocodeQuery": "404 Santa Rosa Avenue, Santa Rosa, California",
+    "cuisine": "Hearty breakfast and brunch comfort food",
+    "cuisineFamily": "american",
+    "costForTwo": [
+      25,
+      33
+    ],
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "minutes": 60,
+    "bestTime": "morning",
+    "closedDays": [
+      4
+    ],
+    "bookingNeeded": false,
+    "tips": "Start with Grandma Dierk's Pull-A-Parts, fried dough in cinnamon and sugar.",
+    "url": "https://www.dierksparkside.com/",
+    "sourceUrl": "https://bohemian.com/best-restaurants-2026/",
+    "hours": {
+      "week": [
+        [
+          [
+            "07:00",
+            "13:30"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "13:30"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "13:30"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "13:30"
+          ]
+        ],
+        [],
+        [
+          [
+            "07:00",
+            "13:30"
+          ]
+        ],
+        [
+          [
+            "07:00",
+            "13:30"
+          ]
+        ]
+      ],
+      "note": "A pop-up dinner also runs Friday to Sunday, 4 to 8 pm; call to check it is on."
+    },
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "lat": 38.43446,
+    "lng": -122.7116
+  },
+  {
+    "id": "simply-vietnam-santa-rosa",
+    "kinds": [
+      "cheap-eats-crawl"
+    ],
+    "name": "Simply Vietnam",
+    "city": "Santa Rosa",
+    "address": "3381 Cleveland Ave",
+    "geocodeQuery": "3381 Cleveland Avenue, Santa Rosa, California",
+    "cuisine": "Banh mi, grilled meats and soups",
+    "cuisineFamily": "vietnamese",
+    "costForTwo": [
+      27,
+      44
+    ],
+    "setting": "either",
+    "vibes": [
+      "chill"
+    ],
+    "minutes": 45,
+    "bookingNeeded": false,
+    "tips": "Try the pho banh mi, which comes with a side of beef broth.",
+    "url": "https://simplyvietnamexpress.com/",
+    "sourceUrl": "https://bohemian.com/best-restaurants-2026/",
+    "hours": {
+      "week": [
+        [
+          [
+            "12:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "14:30"
+          ],
+          [
+            "16:30",
+            "19:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "14:30"
+          ],
+          [
+            "16:30",
+            "19:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "14:30"
+          ],
+          [
+            "16:30",
+            "19:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "14:30"
+          ],
+          [
+            "16:30",
+            "19:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "14:30"
+          ],
+          [
+            "16:30",
+            "19:30"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "19:30"
+          ]
+        ]
+      ],
+      "note": "The site prints Sunday's opening as 12:00A; we read that as noon."
+    },
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "lat": 38.47423,
+    "lng": -122.73222
+  },
+  {
+    "id": "hang-ah-dim-sum-santa-rosa",
+    "kinds": [
+      "cheap-eats-crawl"
+    ],
+    "name": "Hang Ah Dim Sum",
+    "city": "Santa Rosa",
+    "address": "2130 Armory Drive",
+    "geocodeQuery": "2130 Armory Drive, Santa Rosa, California",
+    "cuisine": "Dim sum, noodles and clay pots",
+    "cuisineFamily": "chinese",
+    "costForTwo": [
+      34,
+      46
+    ],
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 60,
+    "closedDays": [
+      2
+    ],
+    "bookingNeeded": false,
+    "tips": "Most dim sum plates are $6 to $9, so order several to share.",
+    "url": "https://www.hangahdimsum.com/",
+    "sourceUrl": "https://www.sonomacounty.com/food-drink/best-sonoma-county-restaurants-60-top-picks-local-chefs/",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "15:00"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "15:00"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [],
+        [
+          [
+            "11:00",
+            "15:00"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "15:00"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "15:00"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "15:00"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ]
+      ]
+    },
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "lat": 38.45914,
+    "lng": -122.72543
+  },
+  {
+    "id": "noble-folk-santa-rosa",
+    "kinds": [
+      "dessert-crawl"
+    ],
+    "name": "Noble Folk Ice Cream & Pie Bar",
+    "city": "Santa Rosa",
+    "neighborhood": "Downtown",
+    "address": "539 4th St",
+    "geocodeQuery": "539 4th Street, Santa Rosa, California",
+    "cuisine": "Ice cream, pie and cookies",
+    "cuisineFamily": "bakery-dessert",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "chill",
+      "cozy"
+    ],
+    "minutes": 30,
+    "bookingNeeded": false,
+    "tips": "Open until 8 every night, but pies and desserts sell out daily.",
+    "url": "https://www.thenoblefolk.com/",
+    "sourceUrl": "https://www.sonomacounty.com/food-drink/15-amazing-desserts-you-need-try-sonoma-county/",
+    "hours": {
+      "week": [
+        [
+          [
+            "13:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "13:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "13:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "13:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "13:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "13:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "13:00",
+            "20:00"
+          ]
+        ]
+      ]
+    },
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "lat": 38.44038,
+    "lng": -122.71454
+  },
+  {
+    "id": "mezzeluna-cotati",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Mezzeluna",
+    "city": "Cotati",
+    "neighborhood": "La Plaza",
+    "address": "8099 La Plaza, Suite A",
+    "geocodeQuery": "8099 La Plaza, Cotati, California",
+    "cuisine": "Greek: mezze, moussaka, souvlaki and kunefe",
+    "cuisineFamily": "mediterranean",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "romantic"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "closedDays": [
+      2
+    ],
+    "bookingNeeded": false,
+    "tips": "Open for dinner Sunday and Monday; finish with baklava or warm kunefe.",
+    "url": "https://mezzeluna.com/",
+    "sourceUrl": "https://www.sonomacounty.com/media/whats-new/whats-new-in-sonoma-county-late-summer-early-fall-2026/",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:30",
+            "15:00"
+          ],
+          [
+            "17:00",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "15:00"
+          ],
+          [
+            "17:00",
+            "20:30"
+          ]
+        ],
+        [],
+        [
+          [
+            "11:30",
+            "15:00"
+          ],
+          [
+            "17:00",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "15:00"
+          ],
+          [
+            "17:00",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "15:00"
+          ],
+          [
+            "17:00",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "11:30",
+            "15:00"
+          ],
+          [
+            "17:00",
+            "20:30"
+          ]
+        ]
+      ]
+    },
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "lat": 38.32709,
+    "lng": -122.70763
+  },
+  {
+    "id": "moms-apple-pie-sebastopol",
+    "kinds": [
+      "dessert-crawl"
+    ],
+    "name": "Mom's Apple Pie",
+    "city": "Sebastopol",
+    "address": "4550 Gravenstein Hwy. North",
+    "geocodeQuery": "4550 Gravenstein Highway North, Sebastopol, California",
+    "cuisine": "Handmade fruit and cream pies",
+    "cuisineFamily": "bakery-dessert",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "minutes": 40,
+    "bookingNeeded": false,
+    "tips": "Have your pie with views of vineyards and apple orchards.",
+    "url": "https://www.momsapplepieusa.com/",
+    "sourceUrl": "https://bohemian.com/betty-carrs-apple-pies-1/",
+    "hours": {
+      "week": [
+        [
+          [
+            "10:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "18:00"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-25",
+          "to": "2026-12-25"
+        },
+        {
+          "from": "2027-01-01",
+          "to": "2027-01-01"
+        }
+      ]
+    },
+    "lastVerified": "2026-12-15",
+    "status": "active",
+    "lat": 38.45193,
+    "lng": -122.86843
+  }
+]
