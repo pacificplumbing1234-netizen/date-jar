@@ -154,6 +154,17 @@ export function saveReach(reach: string): void {
   write("datejar:reach", reach);
 }
 
+/** Dark, light or "auto" on this phone, as it was saved (lib/look.ts reads what it means). */
+export const LOOK_KEY = "datejar:look";
+
+export function loadLook(): unknown {
+  return read(LOOK_KEY);
+}
+
+export function saveLook(look: string): void {
+  write(LOOK_KEY, look);
+}
+
 /** True the first time it is asked about a thing on this phone, false ever after. For a hint that should be said once. */
 export function firstTime(what: string): boolean {
   const key = `datejar:once:${what}`;

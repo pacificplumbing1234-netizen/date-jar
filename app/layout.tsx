@@ -2,6 +2,8 @@ import type { Metadata, Viewport } from "next";
 import { Caveat, Instrument_Serif } from "next/font/google";
 import type { ReactNode } from "react";
 import { Toaster } from "sonner";
+import { LookKeeper } from "@/components/LookKeeper";
+import { LOOK_SCRIPT, PAGE_COLOR } from "@/lib/look";
 import { APP_NAME, APP_TAGLINE, siteUrl } from "@/lib/site";
 import "./globals.css";
 
@@ -43,17 +45,21 @@ export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
   viewportFit: "cover", // paint under the notch; content pads itself with env(safe-area-inset-*)
-  themeColor: "#121226",
-  colorScheme: "dark",
+  themeColor: PAGE_COLOR.dark, // components/LookKeeper.tsx changes it in the light look
 };
 
 export default function RootLayout({ children }: { children: ReactNode }) {
   return (
-    <html lang="en" className={`${instrument.variable} ${caveat.variable}`}>
+    // The head script may have changed data-look before React arrives, hence suppressHydrationWarning.
+    <html lang="en" className={`${instrument.variable} ${caveat.variable}`} data-look="dark" suppressHydrationWarning>
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: LOOK_SCRIPT }} />
+      </head>
       <body>
         {children}
+        <LookKeeper />
         <Toaster
-          theme="dark"
+          theme="dark" // only a name here: its colors are ours, from app/globals.css, and follow the look
           position="top-center"
           offset={{ top: "calc(env(safe-area-inset-top, 0px) + 0.75rem)" }}
           mobileOffset={{ top: "calc(env(safe-area-inset-top, 0px) + 0.75rem)" }}

@@ -3,31 +3,57 @@
 /* ------------------------------------------------------------------ tokens */
 
 @theme {
-  /* The blue hour: a midnight blue sky with rose in it (Blake, 2026-12-12). He
-     picked the "Love letter" look, saw it on his phone, and asked for less wine
-     and some blue. The glow over it changes with the screen, see ".shell" below. */
+  --font-serif: var(--font-instrument), ui-serif, "New York", Georgia, serif;
+  --font-hand: var(--font-caveat), "Bradley Hand", "Segoe Print", cursive;
+  --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+
+  /* Motion: strong ease-out for anything entering, the iOS sheet curve for drawers. */
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+  --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
+  --ease-land: cubic-bezier(0.34, 1.56, 0.64, 1); /* a small overshoot, for the one thing that lands: the seal on a locked-in date */
+}
+
+/* ------------------------------------------------------------- the two looks
+   Every color in the app, once for each look. `data-look` on <html> says which is
+   on (lib/look.ts); on anything inside the page it gives that part a look of its own,
+   which is how a photo stays in the dark and how Settings draws both at once.
+   The names are the dark look's: ink is the page, paper is what is written on it.
+   A new color is added to both lists. */
+
+/* Dark, the blue hour: a midnight blue sky with rose in it (Blake, 2026-12-12). He
+   picked the "Love letter" look, saw it on his phone, and asked for less wine
+   and some blue. The glow over it changes with the screen, see ".shell" below. */
+:root,
+[data-look="dark"] {
+  color-scheme: dark;
   --color-ink: #121226;
   --color-ink-2: #1b1b35;
   --color-ink-3: #282848;
   --color-paper: #f6eef3;
   --color-paper-dim: #cfc9da;
   --color-paper-faint: #9f9bb6; /* 6.3:1 on a card (ink-2), 5.3:1 on ink-3: the lowest contrast used for text */
-  --color-ink-0: #08080f; /* behind everything: the dim behind a sheet, the dark around a photo */
+  --color-ink-0: #08080f; /* the dim behind a sheet, the dark around a photo */
+  --color-around: #08080f; /* beside the page, on a screen wider than a phone */
   --color-rose: #ff7aa0;
   --color-rose-fill: rgb(255 122 160 / 0.13); /* behind a rose mark */
   --color-rose-line: rgb(255 122 160 / 0.42); /* its edge, and the rule beside a kept line */
   --color-blush-top: #ffe0e8; /* the main button under a pointer */
   --color-blush-hi: #ffcfdb; /* the main button: soft pink, deeper at the foot */
   --color-blush-lo: #ffa6bd;
+  --color-on-blush: #121226; /* the words on it, the same in both looks */
 
   /* Tints of the paper for surfaces and edges: three fills, three lines, and no others. */
   --color-fill-1: rgb(246 238 243 / 0.06); /* a quiet surface: a pill, a tile, a row under a finger */
-  --color-fill-2: rgb(246 238 243 / 0.1); /* a button at rest, or a quiet surface under a pointer */
+  --color-fill-2: rgb(246 238 243 / 0.1); /* a button that cannot be used, or a quiet surface under a pointer */
   --color-fill-3: rgb(246 238 243 / 0.15); /* a button under a pointer, a switch that is off, glass over a photo */
+  --color-quiet: var(--color-fill-2); /* the second button, beside or under the pink one */
   --color-line: rgb(246 238 243 / 0.12); /* a divider, the edge of a surface */
-  --color-line-2: rgb(246 238 243 / 0.18); /* the edge of a control, the lit top edge of a card or sheet */
+  --color-line-2: rgb(246 238 243 / 0.18); /* the edge of a control */
   --color-line-3: rgb(246 238 243 / 0.28); /* a dashed offer, an underline, the sheet's handle */
+  --color-lit: var(--color-line-2); /* the top edge of a card or sheet, where light catches it */
   --color-glass: rgb(18 18 38 / 0.82); /* a bar that content scrolls under, with --glass-blur */
+  --color-knob: #f6eef3; /* the knob of a switch that is off */
 
   /* One accent per group of date kinds (components/KindChip.tsx mirrors these). */
   --color-outdoors: #7fd88f;
@@ -38,15 +64,78 @@
   --color-home: #ff9ec4;
   --color-micro: #62d6c6;
 
-  --font-serif: var(--font-instrument), ui-serif, "New York", Georgia, serif;
-  --font-hand: var(--font-caveat), "Bradley Hand", "Segoe Print", cursive;
-  --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  /* The light in the room: dusk's two, then candlelight's two (".shell" below). */
+  --glow-blue: rgb(86 112 255 / 0.4);
+  --glow-rose: rgb(255 104 150 / 0.3);
+  --glow-candle: rgb(255 98 142 / 0.3);
+  --glow-candle-blue: rgb(104 124 255 / 0.22);
 
-  /* Motion: strong ease-out for anything entering, the iOS sheet curve for drawers. */
-  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
-  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
-  --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
-  --ease-land: cubic-bezier(0.34, 1.56, 0.64, 1); /* a small overshoot, for the one thing that lands: the seal on a locked-in date */
+  --shadow-card: 0 1.25rem 3rem rgb(0 0 0 / 0.35);
+  --shadow-sheet: 0 -1.5rem 4rem rgb(0 0 0 / 0.45);
+  --shadow-page: 0 2rem 6rem rgb(0 0 0 / 0.5);
+  --shadow-knob: 0 1px 3px rgb(0 0 0 / 0.4);
+  --dim: 0.68; /* how far the page goes dark behind a sheet */
+}
+
+/* Light, the same sky early in the morning (Blake, 2026-12-15): pale lilac with the
+   blue and the rose still in it, white cards, and midnight blue for the words. The
+   rose and the seven kind colors are the dark look's, taken deep enough to read:
+   nothing written is under 4.6:1. Shadows do the work that lit edges do in the dark. */
+[data-look="light"] {
+  color-scheme: light;
+  --color-ink: #f5f2fb; /* keep PAGE_COLOR in lib/look.ts the same */
+  --color-ink-2: #ffffff;
+  --color-ink-3: #ece8f6;
+  --color-paper: #1c1b3a;
+  --color-paper-dim: #4e4b6c;
+  --color-paper-faint: #676483; /* 5.1:1 on the page, 5.6:1 on a card, 4.7:1 on ink-3 */
+  --color-ink-0: #17152f;
+  --color-around: #e3ddf0;
+  --color-rose: #c4265c;
+  --color-rose-fill: rgb(196 38 92 / 0.08);
+  --color-rose-line: rgb(196 38 92 / 0.36);
+  --color-blush-top: #ffc9d7;
+  --color-blush-hi: #ffb3c8;
+  --color-blush-lo: #ff8fb0;
+  --color-on-blush: #121226;
+
+  --color-fill-1: rgb(88 68 176 / 0.065); /* violet, not the midnight of the words: that goes to grey on a pale page and reads as switched off */
+  --color-fill-2: rgb(88 68 176 / 0.1);
+  --color-fill-3: rgb(88 68 176 / 0.17);
+  --color-quiet: rgb(255 255 255 / 0.78);
+  --color-line: rgb(28 27 58 / 0.1);
+  --color-line-2: rgb(28 27 58 / 0.18);
+  --color-line-3: rgb(28 27 58 / 0.3);
+  --color-lit: var(--color-line);
+  --color-glass: rgb(245 242 251 / 0.82);
+  --color-knob: #ffffff;
+
+  --color-outdoors: #22743b;
+  --color-food: #a44b08;
+  --color-culture: #6a48cf;
+  --color-active: #205fbe;
+  --color-events: #865900;
+  --color-home: #b0336f;
+  --color-micro: #0d7063;
+
+  --glow-blue: rgb(116 136 255 / 0.36);
+  --glow-rose: rgb(255 132 170 / 0.36);
+  --glow-candle: rgb(255 140 172 / 0.4);
+  --glow-candle-blue: rgb(132 150 255 / 0.28);
+
+  --shadow-card: 0 1px 2px rgb(45 36 96 / 0.06), 0 1rem 2.5rem rgb(45 36 96 / 0.12);
+  --shadow-sheet: 0 -1rem 3rem rgb(45 36 96 / 0.18);
+  --shadow-page: 0 2rem 6rem rgb(45 36 96 / 0.16);
+  --shadow-knob: 0 1px 3px rgb(28 27 58 / 0.3);
+  --dim: 0.42;
+}
+
+/* Weather and warnings borrow two of the kind colors; named for what they mean. */
+:root,
+[data-look] {
+  --color-sun: var(--color-events);
+  --color-rain: var(--color-active);
+  --color-warn: var(--color-events);
 }
 
 /* ----------------------------------------------------------- the system
@@ -114,11 +203,6 @@
   --icon-xl: 1.375rem; /* 22: an icon that is the whole button, a tab */
   --icon-xl-w: 1.75;
 
-  /* Weather and warnings borrow two of the kind colors; named for what they mean. */
-  --color-sun: var(--color-events);
-  --color-rain: var(--color-active);
-  --color-warn: var(--color-events);
-
   --glass-blur: blur(20px) saturate(160%);
   --disabled: 0.45; /* how far a control that cannot be used steps back */
 }
@@ -128,7 +212,6 @@
 html {
   -webkit-tap-highlight-color: transparent; /* every tappable thing has its own :active state */
   -webkit-text-size-adjust: 100%;
-  color-scheme: dark;
   background: var(--color-ink);
 }
 
@@ -291,14 +374,14 @@ button:disabled {
 
 .shell::before {
   background:
-    radial-gradient(120% 56% at 8% -10%, rgb(86 112 255 / 0.4), transparent 68%),
-    radial-gradient(120% 52% at 96% -12%, rgb(255 104 150 / 0.3), transparent 66%);
+    radial-gradient(120% 56% at 8% -10%, var(--glow-blue), transparent 68%),
+    radial-gradient(120% 52% at 96% -12%, var(--glow-rose), transparent 66%);
 }
 
 .shell::after {
   background:
-    radial-gradient(130% 60% at 50% -14%, rgb(255 98 142 / 0.3), transparent 68%),
-    radial-gradient(110% 46% at 100% 4%, rgb(104 124 255 / 0.22), transparent 64%);
+    radial-gradient(130% 60% at 50% -14%, var(--glow-candle), transparent 68%),
+    radial-gradient(110% 46% at 100% 4%, var(--glow-candle-blue), transparent 64%);
   opacity: 0;
 }
 
@@ -312,12 +395,12 @@ button:disabled {
 
 @media (min-width: 40rem) {
   body:has(.shell) {
-    background: var(--color-ink-0);
+    background: var(--color-around);
   }
   .shell {
     box-shadow:
       0 0 0 1px var(--color-line),
-      0 2rem 6rem rgb(0 0 0 / 0.5);
+      var(--shadow-page);
   }
 }
 
@@ -525,7 +608,7 @@ button:disabled {
   border-radius: var(--radius-panel);
   background: var(--color-ink-2);
   border: 1px solid var(--color-line);
-  border-top-color: var(--color-line-2);
+  border-top-color: var(--color-lit);
 }
 
 .rate-card p {
@@ -792,11 +875,11 @@ button:disabled {
 /* The main action, and the only thing this color: soft pink, deeper at the foot. */
 .btn-primary {
   background: linear-gradient(180deg, var(--color-blush-hi), var(--color-blush-lo));
-  color: var(--color-ink);
+  color: var(--color-on-blush);
 }
 
 .btn-quiet {
-  background: var(--color-fill-2);
+  background: var(--color-quiet);
   color: var(--color-paper);
   border: 1px solid var(--color-line-2);
 }
@@ -1007,8 +1090,8 @@ button:disabled {
   border-radius: var(--radius-card);
   background: var(--color-ink-2);
   border: 1px solid var(--color-line);
-  border-top-color: var(--color-line-2); /* light catching the top edge */
-  box-shadow: 0 1.25rem 3rem rgb(0 0 0 / 0.35);
+  border-top-color: var(--color-lit); /* light catching the top edge */
+  box-shadow: var(--shadow-card);
   overflow: hidden;
   opacity: 1;
   transform: none;
@@ -1610,7 +1693,7 @@ button:disabled {
   border-radius: var(--radius-panel);
   background: var(--color-ink-2);
   border: 1px solid var(--color-line);
-  border-top-color: var(--color-line-2);
+  border-top-color: var(--color-lit);
   text-align: left;
   overflow: hidden;
   opacity: 1;
@@ -1695,7 +1778,7 @@ button:disabled {
 /* ------------------------------------------------------------------ drawer */
 
 .drawer-backdrop {
-  --backdrop-opacity: 0.68;
+  --backdrop-opacity: var(--dim);
   position: fixed;
   inset: 0;
   min-height: 100dvh;
@@ -1745,8 +1828,8 @@ button:disabled {
   border-radius: var(--radius-card) var(--radius-card) 0 0;
   background: var(--color-ink-2);
   color: var(--color-paper);
-  border-top: 1px solid var(--color-line-2); /* bright top edge: light catching the sheet */
-  box-shadow: 0 -1.5rem 4rem rgb(0 0 0 / 0.45);
+  border-top: 1px solid var(--color-lit); /* light catching the sheet */
+  box-shadow: var(--shadow-sheet);
   outline: 0;
   overflow-y: auto;
   overscroll-behavior: contain;
@@ -1858,7 +1941,6 @@ button:disabled {
   background: var(--color-ink);
   font-size: var(--text-plus); /* 16px: iOS does not zoom the page on focus */
   color: var(--color-paper);
-  color-scheme: dark;
 }
 
 .input::placeholder {
@@ -1934,14 +2016,14 @@ button:disabled {
   width: 1.6rem;
   height: 1.6rem;
   border-radius: 999px;
-  background: var(--color-paper);
-  box-shadow: 0 1px 3px rgb(0 0 0 / 0.4);
+  background: var(--color-knob);
+  box-shadow: var(--shadow-knob);
   transition:
     transform 220ms var(--ease-out),
     background-color 200ms ease;
 }
 
-/* On is blush, the way a chosen chip and the main button are: one color means "this one". */
+/* On is the paper color, the way a chosen chip is: one color means "this one". */
 .toggle[aria-checked="true"] i {
   background: var(--color-paper);
 }
@@ -2274,12 +2356,20 @@ button:disabled {
 }
 
 @media (prefers-contrast: more) {
-  :root {
+  :root,
+  [data-look="dark"] {
     --color-paper-dim: #e6e1ee;
     --color-paper-faint: #c4c0d6;
     --color-line: rgb(246 238 243 / 0.4);
     --color-line-2: rgb(246 238 243 / 0.5);
     --color-line-3: rgb(246 238 243 / 0.6);
+  }
+  [data-look="light"] {
+    --color-paper-dim: #35324f;
+    --color-paper-faint: #4a4765;
+    --color-line: rgb(28 27 58 / 0.45);
+    --color-line-2: rgb(28 27 58 / 0.55);
+    --color-line-3: rgb(28 27 58 / 0.65);
   }
 }
 
@@ -3107,6 +3197,7 @@ button:disabled {
 
 .card-save[aria-pressed="true"] svg,
 .link-save[aria-pressed="true"] svg {
+  color: var(--color-rose);
   fill: currentColor;
 }
 
@@ -3740,7 +3831,7 @@ button.city-line:active {
   border-radius: var(--radius-card);
   background: var(--color-ink-2);
   border: 1px solid var(--color-line);
-  border-top-color: var(--color-line-2);
+  border-top-color: var(--color-lit);
   text-align: left;
 }
 
@@ -4004,4 +4095,173 @@ button.city-line:active {
   color: var(--color-paper-faint);
   text-align: center;
   overflow-wrap: anywhere;
+}
+
+/* ---- The look: dark, light, or whatever the phone is ---------------------------
+   Three small pictures of the app at the top of Settings, each in its own colors
+   (`data-look` on the picture). The chosen one has a ring, as a photo would. */
+.looks {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.75rem;
+}
+
+.look {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.625rem;
+  font-size: var(--text-small);
+  font-weight: var(--weight-medium);
+  color: var(--color-paper-dim);
+  cursor: pointer;
+  transition: color 160ms ease;
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+.look-view {
+  position: relative;
+  display: grid;
+  width: 100%;
+  height: 5.5rem;
+  border-radius: var(--radius-box);
+  box-shadow: 0 0 0 1px var(--color-line-2);
+  overflow: hidden;
+  isolation: isolate; /* keeps the round corners round while it is pressed */
+  transition:
+    transform 140ms var(--ease-out),
+    box-shadow 160ms ease;
+}
+
+.look:active .look-view {
+  transform: scale(0.97);
+}
+
+/* A gap the color of the sheet, then the ring. */
+.look:has(:checked) {
+  color: var(--color-paper);
+}
+
+.look:has(:checked) .look-view {
+  box-shadow:
+    0 0 0 3px var(--color-ink-2),
+    0 0 0 5px var(--color-paper);
+}
+
+.look:has(:focus-visible) .look-view {
+  outline: 2px solid var(--color-paper);
+  outline-offset: 7px;
+}
+
+/* The home screen, as small as it goes: the jar, the question, the one pink button. */
+.look-page {
+  grid-area: 1 / 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4375rem;
+  background:
+    radial-gradient(120% 90% at 0% -10%, var(--glow-blue), transparent 72%),
+    radial-gradient(120% 90% at 100% -10%, var(--glow-rose), transparent 70%),
+    var(--color-ink);
+}
+
+.look-page svg {
+  width: var(--icon-xl);
+  height: var(--icon-xl);
+  color: var(--color-rose);
+}
+
+.look-page i {
+  width: 46%;
+  height: 0.25rem;
+  border-radius: 999px;
+  background: var(--color-paper);
+}
+
+.look-page b {
+  width: 58%;
+  height: 0.75rem;
+  border-radius: 999px;
+  background: linear-gradient(180deg, var(--color-blush-hi), var(--color-blush-lo));
+}
+
+/* Match phone: the light one laid over the dark, cut corner to corner. */
+.look-page + .look-page {
+  clip-path: polygon(100% 0, 100% 100%, 0 100%);
+}
+
+/* Changing it: the whole screen fades from one to the other (lib/look.ts). */
+html[data-switching] *,
+html[data-switching] *::before,
+html[data-switching] *::after {
+  transition: none !important;
+}
+
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation-duration: 360ms;
+  animation-timing-function: ease;
+}
+
+/* On a pale page the morning glow shows behind What's on, and the glass of its filter row
+   cut it off in a straight line. At rest there is nothing under the glass to hide, so it
+   only comes in once the page has moved. */
+[data-look="light"] :is(.ag-filters, .ag-head) {
+  transition: background-color 200ms ease;
+}
+
+[data-look="light"] .shell:not([data-scrolled="true"]) :is(.ag-filters, .ag-head) {
+  background: transparent;
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+
+/* As an app on an iPhone's home screen, the clock and battery are drawn in white over
+   the top of the page whatever the page is (black-translucent, app/layout.tsx), and
+   on a pale page they vanish. So in the light look the sky up there is still a deep
+   morning violet (4.6:1 behind the clock). Two layers: a short one that stays put behind
+   the clock while a list scrolls under it, and a long one that melts into the page
+   below and scrolls away with it. Both are nothing tall where there is no such strip. */
+@media (display-mode: standalone) {
+  :root[data-look="light"] {
+    --sky: #6e6cc4;
+    --sky-h: env(safe-area-inset-top, 0px);
+  }
+
+  :root[data-look="light"] body::before,
+  :root[data-look="light"] .topbar::before {
+    content: "";
+    inset: 0 0 auto;
+    pointer-events: none;
+  }
+
+  :root[data-look="light"] body::before {
+    position: fixed;
+    z-index: 9; /* over the page and its bars, under a sheet */
+    height: calc(var(--sky-h) * 1.2);
+    background: linear-gradient(
+      to bottom,
+      var(--sky) 52%,
+      color-mix(in srgb, var(--sky) 78%, transparent) 66%,
+      color-mix(in srgb, var(--sky) 30%, transparent) 84%,
+      transparent
+    );
+  }
+
+  :root[data-look="light"] .topbar::before {
+    position: absolute;
+    z-index: -1; /* with the glow, behind what is written */
+    height: calc(var(--sky-h) * 3.2);
+    background: linear-gradient(
+      to bottom,
+      var(--sky) 10%,
+      color-mix(in srgb, var(--sky) 62%, transparent) 30%,
+      color-mix(in srgb, var(--sky) 30%, transparent) 52%,
+      color-mix(in srgb, var(--sky) 9%, transparent) 78%,
+      transparent
+    );
+  }
 }

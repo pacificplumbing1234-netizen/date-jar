@@ -153,8 +153,8 @@ export function PhotoViewer({
   return (
     <Dialog.Root open={open} onOpenChange={(next) => !next && onClose()}>
       <Dialog.Portal>
-        <Dialog.Backdrop className="viewer-backdrop" />
-        <Dialog.Popup className="viewer">
+        <Dialog.Backdrop className="viewer-backdrop" data-look="dark" />
+        <Dialog.Popup className="viewer" data-look="dark">
           <Dialog.Title className="sr-only">Photos</Dialog.Title>
           <Body items={open ? items : kept.items} startId={open ? startId : kept.startId} today={today} onRemove={onRemove} />
         </Dialog.Popup>

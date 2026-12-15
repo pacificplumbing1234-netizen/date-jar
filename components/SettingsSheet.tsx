@@ -15,6 +15,7 @@ import type { Settings } from "@/lib/picker/types";
 import { APP_NAME } from "@/lib/site";
 import { CUISINE_LABEL, type Area, type CuisineFamily } from "@/lib/schema";
 import { ChipGroup } from "./ChipGroup";
+import { LookSection } from "./LookSection";
 import { Sheet } from "./Sheet";
 
 function MoneyInput({ label, value, onCommit }: { label: string; value: number; onCommit: (n: number) => void }) {
@@ -160,6 +161,7 @@ export function SettingsSheet({
       title="Settings"
       description={jar.partner ? "Your dates, saved ideas, jar night and the never list are shared. Everything else stays on this phone." : "Saved on this phone only."}
     >
+      <LookSection />
       {jar.available && <PartnerSection jar={jar} />}
       <JarNightSection ritual={ritual} onChange={onRitual} partner={jar.partner?.name ?? null} />
       {areas.length > 1 && (
