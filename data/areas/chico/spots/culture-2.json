@@ -1,0 +1,396 @@
+[
+  {
+    "id": "birdcage-theatre-oroville",
+    "kinds": [
+      "theater"
+    ],
+    "name": "The Birdcage Theatre",
+    "city": "Oroville",
+    "neighborhood": "Downtown",
+    "address": "1740 Bird Street",
+    "geocodeQuery": "1740 Bird Street, Oroville, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "social"
+    ],
+    "minutes": 150,
+    "bestTime": "night",
+    "noFixedHours": true,
+    "bookingNeeded": false,
+    "tips": "All-volunteer community playhouse in its 43rd season, a walk from downtown restaurants.",
+    "url": "https://www.birdcagetheatre.org/",
+    "sourceUrl": "https://www.explorebuttecounty.com/places/birdcage-theatre",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 39.51233,
+    "lng": -121.55787
+  },
+  {
+    "id": "riverside-lanes-colusa",
+    "kinds": [
+      "bowling-arcade"
+    ],
+    "name": "Riverside Lanes",
+    "city": "Colusa",
+    "address": "420 Main St.",
+    "geocodeQuery": "420 Main Street, Colusa, California",
+    "costForTwo": [
+      17,
+      36
+    ],
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "closedDays": [
+      1,
+      2
+    ],
+    "tips": "Vintage wood lanes and an old pinball machine; reservations are highly recommended.",
+    "url": "http://www.colusabowling.com/",
+    "sourceUrl": "https://chamberorganizer.com/colusa/mp_RiversideLanes",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "15:00",
+            "19:00"
+          ]
+        ],
+        [],
+        [],
+        [
+          [
+            "11:00",
+            "13:00"
+          ],
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "15:00",
+            "21:00"
+          ]
+        ]
+      ],
+      "note": "Open bowling times; Thursday lanes go to leagues after 6 pm. The site shows two Friday schedules; we used the shorter, 5 to 9 pm. It says hours sometimes shift with staffing."
+    },
+    "lat": 39.21506,
+    "lng": -122.00686
+  },
+  {
+    "id": "valene-l-smith-museum-of-anthropology-chico",
+    "kinds": [
+      "tourists-at-home"
+    ],
+    "name": "Valene L. Smith Museum of Anthropology",
+    "city": "Chico",
+    "neighborhood": "Chico State",
+    "address": "400 W 1st Street, Meriam Library 180",
+    "geocodeQuery": "400 West 1st Street, Chico, California",
+    "costForTwo": "free",
+    "setting": "inside",
+    "vibes": [
+      "chill"
+    ],
+    "minutes": 45,
+    "bookingNeeded": false,
+    "closedDays": [
+      0,
+      1
+    ],
+    "tips": "Free, student-designed exhibits in Meriam Library on the Chico State campus.",
+    "url": "https://www.csuchico.edu/academics/college/behavioral-social-sciences/departments/anthropology/labs-museums/valene-smith/index.shtml",
+    "sourceUrl": "https://www.explorebuttecounty.com/places/valene-l-smith-museum-of-anthropology",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [],
+        [],
+        [
+          [
+            "11:00",
+            "15:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "15:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "15:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "15:00"
+          ]
+        ],
+        []
+      ],
+      "note": "Also open the first Saturday of each month, 11 am to 3 pm. Also open the first Saturday of each month, 11 to 3."
+    },
+    "lat": 39.73085,
+    "lng": -121.84501
+  },
+  {
+    "id": "colman-museum-centerville-schoolhouse-chico",
+    "kinds": [
+      "tourists-at-home"
+    ],
+    "name": "Colman Museum & Centerville Schoolhouse",
+    "city": "Chico",
+    "neighborhood": "Butte Creek Canyon",
+    "address": "13548 Centerville Rd.",
+    "geocodeQuery": "13548 Centerville Road, Butte County, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "chill",
+      "cozy"
+    ],
+    "minutes": 60,
+    "bookingNeeded": false,
+    "closedDays": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "tips": "Butte Creek Canyon history, from Gold Rush to early hydropower, beside a one-room schoolhouse.",
+    "url": "https://www.centervillemuseum.com/",
+    "sourceUrl": "https://www.explorebuttecounty.com/places/colman-museum-centerville-schoolhouse",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "13:00",
+            "16:00"
+          ]
+        ],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [
+          [
+            "13:00",
+            "16:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 39.78789,
+    "lng": -121.65657
+  },
+  {
+    "id": "chico-state-performing-arts-center",
+    "kinds": [
+      "theater",
+      "live-music"
+    ],
+    "name": "Performing Arts Center (Chico State)",
+    "city": "Chico",
+    "neighborhood": "Chico State",
+    "address": "West Second and Chestnut Streets",
+    "geocodeQuery": "Laxson Auditorium",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "social"
+    ],
+    "minutes": 120,
+    "bestTime": "night",
+    "noFixedHours": true,
+    "bookingNeeded": false,
+    "tips": "Three stages: the 486-seat Harlen Adams, the Wismer black box and a recital hall.",
+    "url": "https://www.csuchico.edu/academics/college/humanities-fine-arts/about/buildings-facilities.shtml",
+    "sourceUrl": "https://www.csuchico.edu/academics/college/humanities-fine-arts/about/buildings-facilities.shtml",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 39.72992,
+    "lng": -121.8437
+  },
+  {
+    "id": "chico-historic-downtown-self-guided-tour",
+    "kinds": [
+      "tourists-at-home"
+    ],
+    "name": "Historic Downtown Tour (Chico Heritage Association)",
+    "city": "Chico",
+    "neighborhood": "Downtown",
+    "address": "105 Broadway (Collier Hardware Building)",
+    "geocodeQuery": "105 Broadway Street, Chico, California",
+    "costForTwo": null,
+    "setting": "outside",
+    "vibes": [
+      "chill",
+      "romantic"
+    ],
+    "minutes": 75,
+    "bookingNeeded": false,
+    "tips": "Print the free map; 19 building plaques tell downtown Chico's story, block by block.",
+    "url": "https://chicoheritage.net/tours/",
+    "sourceUrl": "https://www.downtownchico.com/museums_chico-heritage-association-515.htm",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 39.73043,
+    "lng": -121.84171
+  },
+  {
+    "id": "gold-country-casino-event-center-oroville",
+    "kinds": [
+      "live-music",
+      "comedy-show"
+    ],
+    "name": "Event Center at Gold Country Casino Resort",
+    "city": "Oroville",
+    "address": "4020 Olive Highway",
+    "geocodeQuery": "4020 Olive Highway, Oroville, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social"
+    ],
+    "minutes": 150,
+    "bestTime": "night",
+    "noFixedHours": true,
+    "bookingNeeded": false,
+    "tips": "A smoke-free event center for concerts and comedy, with dinner on site.",
+    "url": "https://www.goldcountrycasino.com/entertainment/",
+    "sourceUrl": "https://www.goldcountrycasino.com/entertainment/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 39.50482,
+    "lng": -121.50369
+  },
+  {
+    "id": "neros-cyberspace-lounge-oroville",
+    "kinds": [
+      "game-cafe"
+    ],
+    "name": "Nero's Cyberspace Lounge",
+    "city": "Oroville",
+    "neighborhood": "Downtown",
+    "address": "1440 Myers St., Suite C",
+    "geocodeQuery": "1440 Myers Street, Oroville, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 120,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "closedDays": [
+      2,
+      3
+    ],
+    "tips": "An 18+ lounge for retro consoles and cult classic movies, open Monday nights.",
+    "url": "https://neroscyberspace.com/",
+    "sourceUrl": "https://www.downtownoroville.com/places/neros-cyberspace-lounge/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "16:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "23:00"
+          ]
+        ],
+        [],
+        [],
+        [
+          [
+            "17:00",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "24:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 39.51278,
+    "lng": -121.55496
+  },
+  {
+    "id": "butte-college-black-box-theatre-oroville",
+    "kinds": [
+      "theater",
+      "live-music"
+    ],
+    "name": "Black Box Theatre (Butte College)",
+    "city": "Oroville",
+    "neighborhood": "Butte College main campus",
+    "address": "ARTS Building, 3536 Butte Campus Drive",
+    "geocodeQuery": "3536 Butte Campus Drive, Oroville, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy"
+    ],
+    "minutes": 120,
+    "bestTime": "night",
+    "noFixedHours": true,
+    "bookingNeeded": false,
+    "tips": "Student and faculty plays and concerts in the main campus ARTS Building.",
+    "url": "https://www.butte.edu/academic-programs/coi-bcad/dept-performing-arts/events/index.html",
+    "sourceUrl": "https://www.butte.edu/campus-life/arts-performances/index.html",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 39.64984,
+    "lng": -121.64468
+  }
+]

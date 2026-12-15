@@ -98,5 +98,20 @@
       "zone": "ch-paradise"
     },
     "notes": "Found by events:discover on 2026-12-13: offered by the page. 1 upcoming when found."
+  },
+  {
+    "id": "meriam-park-chico",
+    "name": "Meriam Park",
+    "url": "https://www.meriampark.com/events-calendar?format=rss",
+    "homepage": "https://www.meriampark.com",
+    "use": "events",
+    "originality": 2,
+    "enabled": true,
+    "dates": "page",
+    "place": {
+      "city": "Chico",
+      "zone": "ch-chico"
+    },
+    "notes": "Found by the calendar researcher on 2026-12-14: a Squarespace calendar (names and links; dates on each item's own page). 5 upcoming when found. Trivia and events in the Meriam Park neighborhood."
   }
 ]

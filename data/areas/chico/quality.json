@@ -1,26 +1,29 @@
 {
   "links": {
-    "checked": "2026-12-13",
-    "opened": 151,
-    "ok": 147,
-    "refused": 4,
-    "dead": []
+    "checked": "2026-12-14",
+    "opened": 187,
+    "ok": 180,
+    "refused": 5,
+    "dead": [
+      "chico-escape-rooms",
+      "chico-wednesday-farmers-market"
+    ]
   },
   "factCheck": {
-    "checked": "2026-12-13",
-    "entries": 51,
-    "claims": 204,
-    "confirmed": 194,
-    "wrong": 5,
-    "notStated": 5,
-    "wrongEntries": 5,
+    "checked": "2026-12-14",
+    "entries": 52,
+    "claims": 218,
+    "confirmed": 200,
+    "wrong": 6,
+    "notStated": 12,
+    "wrongEntries": 6,
     "closed": [],
-    "errorUpper95": 0.1952
+    "errorUpper95": 0.2151
   },
   "audit": {
-    "checked": "2026-12-13",
+    "checked": "2026-12-14",
     "gatesPassed": 6,
     "gates": 8,
-    "findings": 5
+    "findings": 8
   }
 }

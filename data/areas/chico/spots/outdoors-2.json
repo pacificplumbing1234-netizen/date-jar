@@ -1,0 +1,898 @@
+[
+  {
+    "id": "bidwell-peregrine-point-chico",
+    "kinds": [
+      "sunset-spot"
+    ],
+    "name": "Peregrine Point (Upper Bidwell Park)",
+    "city": "Chico",
+    "neighborhood": "Upper Bidwell Park",
+    "address": "Peregrine Point, off Highway 32",
+    "geocodeQuery": "Peregrine Point Disc Golf Course, Chico, California",
+    "costForTwo": null,
+    "setting": "outside",
+    "vibes": [
+      "romantic",
+      "chill"
+    ],
+    "minutes": 60,
+    "bestTime": "sunset",
+    "bookingNeeded": false,
+    "tips": "Off Highway 32, about 3 miles east of Chico; disc golfers share the ground.",
+    "view": "Chico's Iron Canyon, from blue oak woodland on a lava cap",
+    "url": "https://chicoca.gov/Our-Community/Parks-Recreation-and-Experience-the-Outdoors/Bidwell-Park/Disc-Golf/",
+    "sourceUrl": "https://chicoca.gov/Our-Community/Parks-Recreation-and-Experience-the-Outdoors/Bidwell-Park/Disc-Golf/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "sunrise-60",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "sunrise-60",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "sunrise-60",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "sunrise-60",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "sunrise-60",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "sunrise-60",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "sunrise-60",
+            "23:00"
+          ]
+        ]
+      ],
+      "source": "https://chicoca.gov/documents/Community/Parks--Outdoors/Bidwell-Park/rules_10_0824.pdf"
+    },
+    "lat": 39.77747,
+    "lng": -121.73261
+  },
+  {
+    "id": "bidwell-humboldt-trail-chico",
+    "kinds": [
+      "hike-short"
+    ],
+    "name": "Humboldt Trail (Upper Bidwell Park)",
+    "city": "Chico",
+    "neighborhood": "Upper Bidwell Park",
+    "address": "Highway 32 at Peregrine Point",
+    "geocodeQuery": "Peregrine Point Disc Golf Course, Chico, California",
+    "costForTwo": null,
+    "setting": "outside",
+    "vibes": [
+      "chill",
+      "active"
+    ],
+    "minutes": 75,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "tips": "Marked easy on the city map; it starts by Highway 32 near the disc golf.",
+    "trail": {
+      "route": "Humboldt Trail",
+      "source": "https://chicoca.gov/documents/Community/Parks--Outdoors/Bidwell-Park/upperlowerparkmap.pdf"
+    },
+    "url": "https://chicoca.gov/Our-Community/Parks-Recreation-and-Experience-the-Outdoors/Bidwell-Park/Hiking/",
+    "sourceUrl": "https://chicoca.gov/documents/Community/Parks--Outdoors/Bidwell-Park/upperlowerparkmap.pdf",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "sunrise-60",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "sunrise-60",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "sunrise-60",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "sunrise-60",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "sunrise-60",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "sunrise-60",
+            "23:00"
+          ]
+        ],
+        [
+          [
+            "sunrise-60",
+            "23:00"
+          ]
+        ]
+      ],
+      "source": "https://chicoca.gov/documents/Community/Parks--Outdoors/Bidwell-Park/rules_10_0824.pdf"
+    },
+    "lat": 39.77747,
+    "lng": -121.73261
+  },
+  {
+    "id": "bidwell-lower-trail-chico",
+    "kinds": [
+      "hike-short"
+    ],
+    "name": "Lower Trail (Upper Bidwell Park)",
+    "city": "Chico",
+    "neighborhood": "Upper Bidwell Park",
+    "address": "Horseshoe Lake, Parking Lot E, Upper Park Road",
+    "geocodeQuery": "Horseshoe Lake, Chico",
+    "costForTwo": null,
+    "setting": "outside",
+    "vibes": [
+      "chill",
+      "active"
+    ],
+    "minutes": 90,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "tips": "Easy on the city map; runs east from Lot E, north of Upper Park Road.",
+    "trail": {
+      "route": "Lower Trail",
+      "source": "https://chicoca.gov/documents/Community/Parks--Outdoors/Bidwell-Park/upperlowerparkmap.pdf"
+    },
+    "url": "https://chicoca.gov/Our-Community/Parks-Recreation-and-Experience-the-Outdoors/Bidwell-Park/Hiking/",
+    "sourceUrl": "https://chicoca.gov/documents/Community/Parks--Outdoors/Bidwell-Park/upperlowerparkmap.pdf",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "05:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "05:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "05:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "05:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "05:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "05:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "05:30",
+            "21:00"
+          ]
+        ]
+      ],
+      "until": "2027-03-31",
+      "note": "Main Upper Park gate hours for October to March (it closes at 11 pm April to September).",
+      "source": "https://chicoca.gov/Our-Community/Parks-Recreation-and-Experience-the-Outdoors/Park-Trails/Trail-Gate--Facility-Status-and-Hours/index.html"
+    },
+    "lat": 39.77221,
+    "lng": -121.78216
+  },
+  {
+    "id": "bidwell-upper-trail-chico",
+    "kinds": [
+      "hike-short"
+    ],
+    "name": "Upper Trail (Upper Bidwell Park)",
+    "city": "Chico",
+    "neighborhood": "Upper Bidwell Park",
+    "address": "Horseshoe Lake, Parking Lot E, Upper Park Road",
+    "geocodeQuery": "Horseshoe Lake, Chico",
+    "costForTwo": null,
+    "setting": "outside",
+    "vibes": [
+      "active",
+      "adventurous"
+    ],
+    "minutes": 120,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "tips": "Moderate on the city map; it leaves the Maidu Trail just north of Lot E.",
+    "trail": {
+      "route": "Upper Trail",
+      "source": "https://chicoca.gov/documents/Community/Parks--Outdoors/Bidwell-Park/upperlowerparkmap.pdf"
+    },
+    "url": "https://chicoca.gov/Our-Community/Parks-Recreation-and-Experience-the-Outdoors/Bidwell-Park/Hiking/",
+    "sourceUrl": "https://www.explorebuttecounty.com/lists/upper-bidwell-park-hikes",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "05:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "05:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "05:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "05:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "05:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "05:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "05:30",
+            "21:00"
+          ]
+        ]
+      ],
+      "until": "2027-03-31",
+      "note": "Main Upper Park gate hours for October to March (it closes at 11 pm April to September).",
+      "source": "https://chicoca.gov/Our-Community/Parks-Recreation-and-Experience-the-Outdoors/Park-Trails/Trail-Gate--Facility-Status-and-Hours/index.html"
+    },
+    "lat": 39.77221,
+    "lng": -121.78216
+  },
+  {
+    "id": "bidwell-blue-oak-trail-chico",
+    "kinds": [
+      "hike-short"
+    ],
+    "name": "Blue Oak Trail (Upper Bidwell Park)",
+    "city": "Chico",
+    "neighborhood": "Upper Bidwell Park",
+    "address": "Horseshoe Lake, Upper Park Road",
+    "geocodeQuery": "Horseshoe Lake, Chico",
+    "costForTwo": null,
+    "setting": "outside",
+    "vibes": [
+      "active",
+      "chill"
+    ],
+    "minutes": 90,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "tips": "Moderate on the city map; climbs from Middle Trail by Horseshoe Lake to North Rim.",
+    "trail": {
+      "route": "Blue Oak Trail",
+      "source": "https://chicoca.gov/documents/Community/Parks--Outdoors/Bidwell-Park/upperlowerparkmap.pdf"
+    },
+    "url": "https://chicoca.gov/Our-Community/Parks-Recreation-and-Experience-the-Outdoors/Bidwell-Park/Hiking/",
+    "sourceUrl": "https://chicoca.gov/documents/Community/Parks--Outdoors/Bidwell-Park/upperlowerparkmap.pdf",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "05:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "05:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "05:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "05:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "05:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "05:30",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "05:30",
+            "21:00"
+          ]
+        ]
+      ],
+      "until": "2027-03-31",
+      "note": "Main Upper Park gate hours for October to March (it closes at 11 pm April to September).",
+      "source": "https://chicoca.gov/Our-Community/Parks-Recreation-and-Experience-the-Outdoors/Park-Trails/Trail-Gate--Facility-Status-and-Hours/index.html"
+    },
+    "lat": 39.77221,
+    "lng": -121.78216
+  },
+  {
+    "id": "bidwell-b-trail-chico",
+    "kinds": [
+      "hike-short"
+    ],
+    "name": "B Trail (Upper Bidwell Park)",
+    "city": "Chico",
+    "neighborhood": "Upper Bidwell Park",
+    "address": "Upper Park Road, between Parking Lots R and S",
+    "geocodeQuery": "Upper Bidwell Park",
+    "costForTwo": null,
+    "setting": "outside",
+    "vibes": [
+      "adventurous",
+      "active"
+    ],
+    "minutes": 90,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "tips": "Marked most difficult on the city map; climbs from Middle Trail to North Rim Trail.",
+    "trail": {
+      "route": "B Trail",
+      "source": "https://chicoca.gov/documents/Community/Parks--Outdoors/Bidwell-Park/upperlowerparkmap.pdf"
+    },
+    "url": "https://chicoca.gov/Our-Community/Parks-Recreation-and-Experience-the-Outdoors/Bidwell-Park/Hiking/",
+    "sourceUrl": "https://www.explorebuttecounty.com/lists/upper-bidwell-park-hikes",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [],
+        [],
+        [
+          [
+            "07:30",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "07:30",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "07:30",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "07:30",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "07:30",
+            "19:00"
+          ]
+        ]
+      ],
+      "until": "2027-03-31",
+      "note": "Hours of the gate at Lot E, which opens Upper Park Road beyond it, for October to March (9 pm close April to September). Closed to cars Sundays, Mondays and in wet weather; on foot it is a long walk from Lot E.",
+      "source": "https://chicoca.gov/Our-Community/Parks-Recreation-and-Experience-the-Outdoors/Park-Trails/Trail-Gate--Facility-Status-and-Hours/index.html"
+    },
+    "lat": 39.78584,
+    "lng": -121.74149
+  },
+  {
+    "id": "bidwell-10-mile-house-trail-chico",
+    "kinds": [
+      "hike-short"
+    ],
+    "name": "10 Mile House Trail (Upper Bidwell Park)",
+    "city": "Chico",
+    "neighborhood": "Upper Bidwell Park",
+    "address": "Parking Lot U, Upper Park Road",
+    "geocodeQuery": "Upper Bidwell Park",
+    "costForTwo": null,
+    "setting": "outside",
+    "vibes": [
+      "adventurous",
+      "chill"
+    ],
+    "minutes": 120,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "tips": "Marked moderate on the city map; the map flags a wet crossing by Lot U.",
+    "trail": {
+      "route": "10 Mile House Trail",
+      "source": "https://chicoca.gov/documents/Community/Parks--Outdoors/Bidwell-Park/upperlowerparkmap.pdf"
+    },
+    "url": "https://chicoca.gov/Our-Community/Parks-Recreation-and-Experience-the-Outdoors/Bidwell-Park/Hiking/",
+    "sourceUrl": "https://chicoca.gov/documents/Community/Parks--Outdoors/Bidwell-Park/upperlowerparkmap.pdf",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [],
+        [],
+        [
+          [
+            "07:30",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "07:30",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "07:30",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "07:30",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "07:30",
+            "19:00"
+          ]
+        ]
+      ],
+      "until": "2027-03-31",
+      "note": "Hours of the gate at Lot E, which opens Upper Park Road beyond it, for October to March (9 pm close April to September). Closed to cars Sundays, Mondays and in wet weather; on foot it is a long walk from Lot E.",
+      "source": "https://chicoca.gov/Our-Community/Parks-Recreation-and-Experience-the-Outdoors/Park-Trails/Trail-Gate--Facility-Status-and-Hours/index.html"
+    },
+    "lat": 39.78584,
+    "lng": -121.74149
+  },
+  {
+    "id": "bidwell-wildwood-trail-chico",
+    "kinds": [
+      "hike-short",
+      "picnic"
+    ],
+    "name": "Wildwood Trail (Middle Bidwell Park)",
+    "city": "Chico",
+    "neighborhood": "Middle Bidwell Park",
+    "address": "Five Mile parking area, Five Mile Road",
+    "geocodeQuery": "Horseshoe Lake, Chico",
+    "costForTwo": null,
+    "setting": "outside",
+    "vibes": [
+      "chill",
+      "cozy"
+    ],
+    "minutes": 60,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "tips": "Marked easy on the city map; picnic tables and restrooms at Five Mile.",
+    "trail": {
+      "route": "Wildwood Trail",
+      "source": "https://chicoca.gov/documents/Community/Parks--Outdoors/Bidwell-Park/upperlowerparkmap.pdf"
+    },
+    "url": "https://chicoca.gov/Our-Community/Parks-Recreation-and-Experience-the-Outdoors/Bidwell-Park/Hiking/",
+    "sourceUrl": "https://chicoca.gov/documents/Community/Parks--Outdoors/Bidwell-Park/upperlowerparkmap.pdf",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "07:30",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "07:30",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "07:30",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "07:30",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "07:30",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "07:30",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "07:30",
+            "19:00"
+          ]
+        ]
+      ],
+      "until": "2027-03-31",
+      "note": "5-Mile gate hours for October to March (it closes at 9 pm April to September).",
+      "source": "https://chicoca.gov/Our-Community/Parks-Recreation-and-Experience-the-Outdoors/Park-Trails/Trail-Gate--Facility-Status-and-Hours/index.html"
+    },
+    "lat": 39.77221,
+    "lng": -121.78216
+  },
+  {
+    "id": "big-chico-creek-day-use-sacramento-river",
+    "kinds": [
+      "shoreline-walk",
+      "sunset-spot"
+    ],
+    "name": "Big Chico Creek Day Use Area (Bidwell-Sacramento River State Park)",
+    "city": "Chico",
+    "address": "Big Chico Creek Day Use Area, River Road",
+    "geocodeQuery": "Bidwell-Sacramento River State Park",
+    "costForTwo": [
+      6,
+      6
+    ],
+    "setting": "outside",
+    "vibes": [
+      "chill",
+      "romantic"
+    ],
+    "minutes": 75,
+    "bestTime": "sunset",
+    "bookingNeeded": false,
+    "tips": "Vehicle day use is $6 until state park fees rise on February 1, 2027.",
+    "view": "The Sacramento River from a wide gravel bar",
+    "url": "https://www.parks.ca.gov/?page_id=463",
+    "sourceUrl": "https://www.parks.ca.gov/?page_id=463",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 39.70612,
+    "lng": -121.94015
+  },
+  {
+    "id": "riverbend-fitness-trail-oroville",
+    "kinds": [
+      "shoreline-walk",
+      "picnic"
+    ],
+    "name": "Riverbend Half-Mile Fitness Trail (Riverbend Park)",
+    "city": "Oroville",
+    "address": "Riverbend Park, 50 Montgomery Street",
+    "geocodeQuery": "50 Montgomery Street, Oroville, California",
+    "costForTwo": null,
+    "setting": "outside",
+    "vibes": [
+      "chill",
+      "active"
+    ],
+    "minutes": 45,
+    "bookingNeeded": false,
+    "tips": "Loop beside the Feather River with six fitness stations; the park has a sandy beach.",
+    "trail": {
+      "route": "Riverbend Half-Mile Fitness Trail",
+      "miles": 0.5,
+      "shape": "loop"
+    },
+    "url": "https://www.frrpd.com/riverbend-park-2603d87",
+    "sourceUrl": "https://www.frrpd.com/riverbend-park-2603d87",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "sunrise",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "sunset"
+          ]
+        ]
+      ],
+      "note": "The park is open sunrise to dusk daily."
+    },
+    "lat": 39.51696,
+    "lng": -121.54522
+  },
+  {
+    "id": "gray-lodge-auto-loop-gridley",
+    "kinds": [
+      "sunset-spot"
+    ],
+    "name": "Auto-loop (Gray Lodge Wildlife Area)",
+    "city": "Gridley",
+    "address": "Parking Lot 14, 3207 Rutherford Road",
+    "geocodeQuery": "Gray Lodge Wildlife Area",
+    "costForTwo": [
+      11.94,
+      11.94
+    ],
+    "setting": "outside",
+    "vibes": [
+      "romantic",
+      "chill"
+    ],
+    "minutes": 60,
+    "bestTime": "sunset",
+    "seasons": [
+      "fall",
+      "winter"
+    ],
+    "bookingNeeded": false,
+    "tips": "Stay in the car October to February; each of you needs a Lands Pass.",
+    "trail": {
+      "route": "3-mile auto-loop",
+      "miles": 3,
+      "shape": "loop"
+    },
+    "view": "Wetlands, riparian woods and wintering waterfowl, from your car",
+    "url": "https://wildlife.ca.gov/Lands/Places-to-Visit/Gray-Lodge-WA",
+    "sourceUrl": "https://www.explorebuttecounty.com/stories/16-scenic-spots-butte-county",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "sunrise",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "sunset"
+          ]
+        ]
+      ],
+      "note": "Waterfowl hunting runs Wednesdays, Saturdays and Sundays in season; parts may close in winter for flooding."
+    },
+    "lat": 39.32547,
+    "lng": -121.81777
+  },
+  {
+    "id": "sacramento-nwr-seasonal-trails-willows",
+    "kinds": [
+      "hike-short"
+    ],
+    "name": "Seasonal Trails from Parking Lot D (Sacramento National Wildlife Refuge)",
+    "city": "Willows",
+    "address": "Parking Lot D, County Road 68",
+    "geocodeQuery": "Sacramento National Wildlife Refuge",
+    "costForTwo": null,
+    "setting": "outside",
+    "vibes": [
+      "chill",
+      "adventurous"
+    ],
+    "minutes": 120,
+    "bestTime": "morning",
+    "seasons": [
+      "winter",
+      "spring"
+    ],
+    "bookingNeeded": false,
+    "tips": "Open February 15 to June 30 only; sign in at the mailbox and bring water.",
+    "trail": {
+      "route": "Seasonal Trails"
+    },
+    "url": "https://www.fws.gov/locations/sacramento-national-wildlife-refuge/sacramento-nwr-complex-auto-tours-and-trails",
+    "sourceUrl": "https://www.fws.gov/locations/sacramento-national-wildlife-refuge/sacramento-nwr-complex-auto-tours-and-trails",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "sunrise-60",
+            "sunset+60"
+          ]
+        ],
+        [
+          [
+            "sunrise-60",
+            "sunset+60"
+          ]
+        ],
+        [
+          [
+            "sunrise-60",
+            "sunset+60"
+          ]
+        ],
+        [
+          [
+            "sunrise-60",
+            "sunset+60"
+          ]
+        ],
+        [
+          [
+            "sunrise-60",
+            "sunset+60"
+          ]
+        ],
+        [
+          [
+            "sunrise-60",
+            "sunset+60"
+          ]
+        ],
+        [
+          [
+            "sunrise-60",
+            "sunset+60"
+          ]
+        ]
+      ],
+      "until": "2027-06-30",
+      "closed": [
+        {
+          "from": "2026-12-14",
+          "to": "2027-02-14"
+        }
+      ],
+      "note": "Open only February 15 to June 30, through wetlands and vernal pools; no bikes."
+    },
+    "lat": 39.41102,
+    "lng": -122.16411
+  }
+]

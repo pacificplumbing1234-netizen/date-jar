@@ -23,11 +23,13 @@
       "romantic"
     ],
     "minutes": 90,
-    "exceptions": [],
-    "lastConfirmed": "2026-12-13",
+    "exceptions": [
+      "2026-12-25"
+    ],
+    "lastConfirmed": "2026-12-14",
     "confirmPattern": "chico ice rink",
     "summary": "CARD's outdoor holiday ice rink in Chico City Plaza, with skate rental and food from PB & Jimmy's.",
-    "note": "Open daily November 12 through January 17. December hours (posted through Dec 20): Mon, Wed, Thu 3 to 9pm, Tue 3 to 6:30pm, Fri 3 to 10pm, Sat noon to 10pm, Sun noon to 9pm. Hours for Christmas week and after are not posted yet; CARD updates them daily and closes for bad weather.",
+    "note": "Open daily November 12 through January 17. Posted hours to January 3: Mondays, Wednesdays and Thursdays 3 to 9pm (noon to 9pm from December 21), Tuesdays 3 to 6:30pm (hockey league after), Fridays 3 to 10pm, Saturdays noon to 10pm, Sundays noon to 9pm. Closed Christmas Day; noon to 9pm on December 24 and 31, noon to 10pm on January 1. CARD closes for bad weather.",
     "url": "https://www.chicorec.gov/chico-ice-rink",
     "sourceUrl": "https://butte365.com/annual-signature-events-in-butte-county",
     "status": "active",
@@ -42,7 +44,7 @@
       "end": "2027-01-17"
     },
     "dailyStart": "15:00",
-    "dailyEnd": "21:00",
+    "dailyEnd": null,
     "daysOfWeek": [
       0,
       1,
@@ -411,10 +413,10 @@
     ],
     "minutes": 180,
     "exceptions": [],
-    "lastConfirmed": "2026-12-13",
+    "lastConfirmed": "2026-12-14",
     "confirmPattern": "soulstice",
     "summary": "A new winter solstice festival of Americana, folk, soul and roots on two stages at the Barn at Meriam Park.",
-    "note": "First edition, Monday December 21, 2026: live music 3 to 9:30pm on two stages, plus makers, local food and drink. All ages.",
+    "note": "The festival's own page now marks its first edition, set for Monday December 21, 2026 at The Barn at Meriam Park, as postponed, with no new date. Waits for one.",
     "url": "https://www.chicosoulstice.com/",
     "sourceUrl": "https://butte365.com/winter-holiday-events-in-butte-county",
     "status": "active",
@@ -422,12 +424,9 @@
       12
     ],
     "usualTiming": "The winter solstice, December 21",
-    "nextDates": {
-      "start": "2026-12-21",
-      "end": null
-    },
-    "dailyStart": "15:00",
-    "dailyEnd": "21:30",
+    "nextDates": null,
+    "dailyStart": null,
+    "dailyEnd": null,
     "daysOfWeek": null
   },
   {
@@ -728,5 +727,94 @@
     "dailyStart": null,
     "dailyEnd": null,
     "daysOfWeek": null
+  },
+  {
+    "id": "chico-day-of-the-dead-festival",
+    "kind": "festival",
+    "name": "Chico Day of the Dead Festival",
+    "venue": "Silver Dollar Fairgrounds Pavilion",
+    "address": "2357 Fair Street",
+    "city": "Chico",
+    "neighborhood": null,
+    "geocodeQuery": "2357 Fair Street, Chico, California",
+    "cost": {
+      "free": null,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "The 2026 festival had free admission and parking; the 2027 price is not posted yet"
+    },
+    "rsvpRequired": false,
+    "setting": "either",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 150,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-14",
+    "confirmPattern": "day of the dead festival",
+    "summary": "A free Dia de Muertos festival at the fairgrounds: a walking parade, a community altar, folklorico dance and vendors.",
+    "note": "Next edition Saturday November 6, 2027, 11am to 5pm, at the Silver Dollar Fairgrounds Pavilion. The 2026 day opened with a walking parade at 11am and a Catrina pageant.",
+    "url": "https://divinesundays.com/",
+    "sourceUrl": "https://butte365.com/annual-signature-events-in-butte-county",
+    "status": "active",
+    "usualMonths": [
+      11
+    ],
+    "usualTiming": "A weekend day around November 1",
+    "nextDates": {
+      "start": "2027-11-06",
+      "end": null
+    },
+    "dailyStart": "11:00",
+    "dailyEnd": "17:00",
+    "daysOfWeek": null,
+    "lat": 39.71642,
+    "lng": -121.81493
+  },
+  {
+    "id": "happy-hippie-summer-festival-chico",
+    "kind": "festival",
+    "name": "Happy Hippie Summer Festival (The Barn at Meriam Park)",
+    "venue": "The Barn at Meriam Park",
+    "address": "1930 Market Place",
+    "city": "Chico",
+    "neighborhood": "Meriam Park",
+    "geocodeQuery": "1930 Market Place, Chico, California",
+    "cost": {
+      "free": null,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "The 2026 festival was free to enter; the 2027 price is not posted yet"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 120,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-14",
+    "confirmPattern": "happy hippie",
+    "summary": "A Sunday afternoon of local makers, food, live bands and local beer at the old dairy barn in Meriam Park.",
+    "note": "Next edition Sunday September 19, 2027, noon to 4pm. The 2026 festival (July 26) had three bands, yoga on the lawn and 50 plus makers; pets on a leash welcome.",
+    "url": "https://divinesundays.com/",
+    "sourceUrl": "https://butte365.com/event/happy-hippie-summer-festival",
+    "status": "active",
+    "usualMonths": [
+      7,
+      9
+    ],
+    "usualTiming": "A Sunday afternoon in late summer",
+    "nextDates": {
+      "start": "2027-09-19",
+      "end": null
+    },
+    "dailyStart": "12:00",
+    "dailyEnd": "16:00",
+    "daysOfWeek": null,
+    "lat": 39.72837,
+    "lng": -121.79462
   }
 ]

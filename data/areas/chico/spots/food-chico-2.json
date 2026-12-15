@@ -1,0 +1,229 @@
+[
+  {
+    "id": "chan-phengs-mandarin-cuisine-chico",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Chan Pheng's Mandarin Cuisine",
+    "city": "Chico",
+    "neighborhood": "Mangrove Ave",
+    "address": "1140 Mangrove Ave, Suite E",
+    "geocodeQuery": "1140 Mangrove Avenue, Chico, California",
+    "cuisine": "Fresh, made-to-order Mandarin and Szechuan cooking",
+    "cuisineFamily": "chinese",
+    "costForTwo": [
+      27,
+      39
+    ],
+    "setting": "inside",
+    "vibes": [
+      "chill",
+      "cozy"
+    ],
+    "minutes": 75,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Family dinners for two start at $17.50 a person; spice levels adjusted on request.",
+    "url": "https://cpmandarincuisine.com/",
+    "sourceUrl": "https://cpmandarincuisine.com/",
+    "closedDays": [
+      1
+    ],
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "20:30"
+          ]
+        ],
+        [],
+        [
+          [
+            "11:00",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "20:30"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "20:30"
+          ]
+        ]
+      ]
+    },
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 39.73457,
+    "lng": -121.83558
+  },
+  {
+    "id": "s-and-s-bbq-deli-chico",
+    "kinds": [
+      "takeout-park-picnic",
+      "cheap-eats-crawl"
+    ],
+    "name": "S&S Organic Produce and Natural Foods (BBQ & Deli)",
+    "city": "Chico",
+    "neighborhood": "Mangrove Ave",
+    "address": "1924 Mangrove Ave.",
+    "geocodeQuery": "1924 Mangrove Avenue, Chico, California",
+    "cuisine": "Marinated, barrel-smoked tri-tip, chicken and ribs, plus deli sandwiches",
+    "cuisineFamily": "american",
+    "costForTwo": null,
+    "setting": "either",
+    "vibes": [
+      "chill"
+    ],
+    "minutes": 60,
+    "bookingNeeded": false,
+    "tips": "Take tri-tip sandwiches to the store's own creekside picnic area.",
+    "url": "https://ssproduce.com/the-bbq-deli/",
+    "sourceUrl": "https://bestofchico.newsreview.com/food-and-drink/best-barbecue",
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "19:00"
+          ]
+        ]
+      ],
+      "note": "The site shows two schedules; ready-to-go tri-tip, chicken and ribs run until 7 on the contact page, until 8 on the BBQ page. The grill itself runs 11 to 3.",
+      "source": "https://ssproduce.com/contact/"
+    },
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 39.75045,
+    "lng": -121.84383
+  },
+  {
+    "id": "dolce-sugar-co-chico",
+    "kinds": [
+      "dessert-crawl"
+    ],
+    "name": "Dolce Sugar Co.",
+    "city": "Chico",
+    "neighborhood": "Downtown",
+    "address": "121 West 3rd Street",
+    "geocodeQuery": "121 West 3rd Street, Chico, California",
+    "cuisine": "Gelato, colorful candy and signature dirty sodas",
+    "cuisineFamily": "bakery-dessert",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 30,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Open until 10 every night, so it works as dessert after a downtown dinner.",
+    "url": "https://www.dolcesugarco.com/",
+    "sourceUrl": "https://www.dolcesugarco.com/",
+    "hours": {
+      "week": [
+        [
+          [
+            "12:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "12:00",
+            "22:00"
+          ]
+        ]
+      ]
+    },
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 39.72925,
+    "lng": -121.83989
+  }
+]

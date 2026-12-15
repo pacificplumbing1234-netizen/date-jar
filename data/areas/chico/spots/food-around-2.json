@@ -1,0 +1,205 @@
+[
+  {
+    "id": "six-two-eight-steakhouse-corning",
+    "kinds": [
+      "dinner-out"
+    ],
+    "name": "Six Two Eight Steakhouse",
+    "city": "Corning",
+    "neighborhood": "Rolling Hills Casino and Resort",
+    "address": "2655 Everett Freeman Way",
+    "geocodeQuery": "2655 Everett Freeman Way, Corning, California",
+    "lat": 39.8728,
+    "lng": -122.2024,
+    "cuisine": "Fresh seafood and tender hand-cut steaks",
+    "cuisineFamily": "american",
+    "costForTwo": [
+      52,
+      120
+    ],
+    "setting": "inside",
+    "vibes": [
+      "romantic",
+      "cozy"
+    ],
+    "minutes": 105,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "tips": "Live music Fridays 6:30 to 8:30 pm; over 120 bourbons and whiskeys.",
+    "url": "https://rollinghillscasino.com/restaurants/six-two-eight/",
+    "sourceUrl": "https://rollinghillscasino.com/restaurants/six-two-eight/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [],
+        [],
+        [
+          [
+            "17:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "16:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "17:00",
+            "22:00"
+          ]
+        ]
+      ],
+      "note": "Wednesday is the bar only, with a limited menu. The site lists no Monday or Tuesday hours."
+    }
+  },
+  {
+    "id": "the-hive-orland",
+    "kinds": [
+      "dinner-out",
+      "brunch"
+    ],
+    "name": "The Hive",
+    "city": "Orland",
+    "address": "730 Sixth Street",
+    "geocodeQuery": "730 6th Street, Orland, California",
+    "cuisine": "Fresh, seasonal farm to fork dishes, many with their own honey",
+    "cuisineFamily": "american",
+    "costForTwo": [
+      56,
+      104
+    ],
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "social"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "closedDays": [
+      1,
+      2,
+      3
+    ],
+    "bookingNeeded": false,
+    "tips": "Run by Olivarez Honey Bees; their honey turns up across the menu.",
+    "url": "https://www.thehivekitchenandbar.com/",
+    "sourceUrl": "https://www.thehivekitchenandbar.com/our-vision",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "10:00",
+            "14:00"
+          ]
+        ],
+        [],
+        [],
+        [],
+        [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "21:00"
+          ]
+        ]
+      ],
+      "note": "On Friday and Saturday the kitchen closes at 9 pm and the bar stays open until 10 pm."
+    },
+    "lat": 39.74652,
+    "lng": -122.19789
+  },
+  {
+    "id": "russsh-dessert-bar-oroville",
+    "kinds": [
+      "dessert-crawl"
+    ],
+    "name": "Russsh!",
+    "city": "Oroville",
+    "neighborhood": "Gold Country Casino Resort",
+    "address": "4020 Olive Highway",
+    "geocodeQuery": "4020 Olive Highway, Oroville, California",
+    "cuisine": "Boozy milkshakes, ice cream and desserts",
+    "cuisineFamily": "bakery-dessert",
+    "costForTwo": [
+      14,
+      32
+    ],
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 30,
+    "bestTime": "night",
+    "closedDays": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "bookingNeeded": false,
+    "tips": "In the same casino as Safire Steakhouse; any milkshake can take a shot.",
+    "url": "https://www.goldcountrycasino.com/food-and-drink/russsh/",
+    "sourceUrl": "https://www.goldcountrycasino.com/food-and-drink/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "14:00",
+            "22:00"
+          ]
+        ],
+        [],
+        [],
+        [],
+        [],
+        [
+          [
+            "14:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "14:00",
+            "22:00"
+          ]
+        ]
+      ],
+      "note": "Alcohol-infused sweets are for 21 and over with ID."
+    },
+    "lat": 39.50482,
+    "lng": -121.50369
+  }
+]

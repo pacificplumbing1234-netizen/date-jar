@@ -728,5 +728,264 @@
       "2026-12-25",
       "2027-01-01"
     ]
+  },
+  {
+    "id": "golden-beaver-wednesday-trivia-chico",
+    "kind": "game-cafe",
+    "name": "Wednesday Trivia Night (Golden Beaver Still House)",
+    "venue": "Golden Beaver Distillery, Park Avenue Still House",
+    "address": "2420 Park Ave.",
+    "city": "Chico",
+    "neighborhood": "Park Avenue",
+    "geocodeQuery": "2420 Park Avenue, Chico, California",
+    "cost": {
+      "free": null,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "No price is posted for trivia; the winning team gets a free bottle of the distillery's spirits"
+    },
+    "rsvpRequired": false,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 120,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-14",
+    "confirmPattern": "trivia night",
+    "summary": "Team trivia every Wednesday at the Golden Beaver distillery's tasting room, with craft cocktails and a bottle for the winners.",
+    "note": "Every Wednesday, 7 to 9pm. The site lists no holiday break; its calendar still shows December 23 and 30. The Still House is closed Mondays and Tuesdays.",
+    "url": "https://goldenbeaverdistillery.com/the-tasting-room/",
+    "sourceUrl": "https://goldenbeaverdistillery.com/event/trivia-night-64/",
+    "status": "active",
+    "pattern": {
+      "type": "weekly",
+      "weekday": 3
+    },
+    "startTime": "19:00",
+    "endTime": "21:00",
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null,
+    "lat": 39.71727,
+    "lng": -121.81968
+  },
+  {
+    "id": "chico-womens-club-monday-west-coast-swing",
+    "kind": "dance",
+    "name": "Monday West Coast Swing Class and Social Dance (Chico Women's Club)",
+    "venue": "Chico Women's Club",
+    "address": "592 East Third St",
+    "city": "Chico",
+    "neighborhood": "Downtown",
+    "geocodeQuery": "592 East 3rd Street, Chico, California",
+    "cost": {
+      "free": null,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "The club's calendar gives no price for the swing class or the social"
+    },
+    "rsvpRequired": false,
+    "setting": "inside",
+    "vibes": [
+      "active",
+      "social",
+      "romantic"
+    ],
+    "minutes": 180,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-14",
+    "confirmPattern": "west coast swing",
+    "summary": "A West Coast Swing class every Monday evening in the historic Chico Women's Club, then an hour of social dancing.",
+    "note": "Mondays: West Coast Swing class with Megan 7 to 9pm, West Coast social dance 9 to 10pm (a Brazilian samba class runs 6 to 7pm). The club lists these as weekly events and posts no holiday schedule.",
+    "url": "https://www.chicowomensclub.org/community-calendar",
+    "sourceUrl": "https://www.chicowomensclub.org/community-calendar",
+    "status": "active",
+    "pattern": {
+      "type": "weekly",
+      "weekday": 1
+    },
+    "startTime": "19:00",
+    "endTime": "22:00",
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null,
+    "lat": 39.73274,
+    "lng": -121.8351
+  },
+  {
+    "id": "chico-womens-club-tuesday-line-dancing",
+    "kind": "dance",
+    "name": "Tuesday Line Dancing with Julie Feik (Chico Women's Club)",
+    "venue": "Chico Women's Club",
+    "address": "592 East Third St",
+    "city": "Chico",
+    "neighborhood": "Downtown",
+    "geocodeQuery": "592 East 3rd Street, Chico, California",
+    "cost": {
+      "free": false,
+      "minPerPerson": 5,
+      "maxPerPerson": 5,
+      "note": "$5 per class"
+    },
+    "rsvpRequired": false,
+    "setting": "inside",
+    "vibes": [
+      "active",
+      "social"
+    ],
+    "minutes": 90,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-14",
+    "confirmPattern": "line dancing with julie",
+    "summary": "An early-evening line dancing class every Tuesday at the Chico Women's Club, $5 a person.",
+    "note": "Tuesdays 5:30 to 7pm, $5 per class. The club lists it as a weekly event and posts no holiday schedule.",
+    "url": "https://www.chicowomensclub.org/community-calendar",
+    "sourceUrl": "https://www.chicowomensclub.org/community-calendar",
+    "status": "active",
+    "pattern": {
+      "type": "weekly",
+      "weekday": 2
+    },
+    "startTime": "17:30",
+    "endTime": "19:00",
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null,
+    "lat": 39.73274,
+    "lng": -121.8351
+  },
+  {
+    "id": "chico-womens-club-wednesday-line-dancing",
+    "kind": "dance",
+    "name": "Wednesday Line Dancing (Chico Women's Club)",
+    "venue": "Chico Women's Club",
+    "address": "592 East Third St",
+    "city": "Chico",
+    "neighborhood": "Downtown",
+    "geocodeQuery": "592 East 3rd Street, Chico, California",
+    "cost": {
+      "free": false,
+      "minPerPerson": 5,
+      "maxPerPerson": 5,
+      "note": "$5 per class"
+    },
+    "rsvpRequired": false,
+    "setting": "inside",
+    "vibes": [
+      "active",
+      "social"
+    ],
+    "minutes": 90,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-14",
+    "confirmPattern": "boot scootin besties",
+    "summary": "Wednesday line dancing with the Boot Scootin' Besties at the Chico Women's Club, $5 a class.",
+    "note": "Wednesdays 5:30 to 7pm with Michelle and Shirley, $5 per class. The club lists it as a weekly event and posts no holiday schedule.",
+    "url": "https://www.chicowomensclub.org/community-calendar",
+    "sourceUrl": "https://www.chicowomensclub.org/community-calendar",
+    "status": "active",
+    "pattern": {
+      "type": "weekly",
+      "weekday": 3
+    },
+    "startTime": "17:30",
+    "endTime": "19:00",
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null,
+    "lat": 39.73274,
+    "lng": -121.8351
+  },
+  {
+    "id": "gather-thursday-trivia-chico",
+    "kind": "game-cafe",
+    "name": "Thursday Happy Hour and Trivia (Gather Coffee House & Supper Club)",
+    "venue": "Gather Coffee House & Supper Club",
+    "address": "196 Cohasset Road, Suite 150",
+    "city": "Chico",
+    "neighborhood": null,
+    "geocodeQuery": "196 Cohasset Road, Chico, California",
+    "cost": {
+      "free": null,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "No price is posted for trivia"
+    },
+    "rsvpRequired": false,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "cozy"
+    ],
+    "minutes": 120,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-14",
+    "confirmPattern": "trivia gather",
+    "summary": "Thursday evening happy hour with trivia at a farm-sourcing coffeehouse and supper club on Cohasset Road.",
+    "note": "Thursday evenings, happy hour 5 to 8pm, trivia begins at 6pm. The cafe's page lists no holiday closures.",
+    "url": "https://gatherchico.com/",
+    "sourceUrl": "https://gatherchico.com/",
+    "status": "active",
+    "pattern": {
+      "type": "weekly",
+      "weekday": 4
+    },
+    "startTime": "18:00",
+    "endTime": "20:00",
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null,
+    "lat": 39.75144,
+    "lng": -121.85418
+  },
+  {
+    "id": "altacal-monthly-program-chico",
+    "kind": "talk-lecture",
+    "name": "AltaCal Bird Alliance Monthly Program (Chico Creek Nature Center)",
+    "venue": "Chico Creek Nature Center",
+    "address": "1968 E 8th St",
+    "city": "Chico",
+    "neighborhood": null,
+    "geocodeQuery": "1968 East 8th Street, Chico, California",
+    "cost": {
+      "free": null,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Open to the community, in person or on Zoom; no price is posted"
+    },
+    "rsvpRequired": false,
+    "setting": "inside",
+    "vibes": [
+      "chill",
+      "cozy"
+    ],
+    "minutes": 75,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-14",
+    "confirmPattern": "altacal",
+    "summary": "The local bird alliance's monthly evening talk on birds and nature, open to all, at the Chico Creek Nature Center.",
+    "note": "Third Monday of each month at 6:30pm; in December it moves to the second Monday (December 14, 2026, the members' slideshow). No meetings in June, July and August.",
+    "url": "https://www.altacal.org/events",
+    "sourceUrl": "https://www.altacal.org/",
+    "status": "active",
+    "pattern": {
+      "type": "nth-weekday",
+      "nth": 3,
+      "weekday": 1
+    },
+    "startTime": "18:30",
+    "endTime": null,
+    "monthsOff": [
+      6,
+      7,
+      8,
+      12
+    ],
+    "seasonStart": null,
+    "seasonEnd": null,
+    "lat": 39.74493,
+    "lng": -121.8076
   }
 ]
