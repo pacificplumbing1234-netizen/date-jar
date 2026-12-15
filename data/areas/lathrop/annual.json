@@ -991,5 +991,317 @@
     "daysOfWeek": null,
     "lat": 37.97073,
     "lng": -121.29994
+  },
+  {
+    "id": "cosumnes-sandhill-crane-guided-tours-galt",
+    "kind": "guided-walk",
+    "name": "Sandhill Crane Guided Tour (Cosumnes River Preserve)",
+    "venue": "Cosumnes River Preserve",
+    "address": "13501 Franklin Blvd",
+    "city": "Galt",
+    "neighborhood": null,
+    "geocodeQuery": "13501 Franklin Boulevard, Galt, California",
+    "cost": {
+      "free": null,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Booked through the preserve's Eventbrite link; the preserve's page gives no price"
+    },
+    "rsvpRequired": true,
+    "setting": "outside",
+    "vibes": [
+      "romantic",
+      "adventurous"
+    ],
+    "minutes": 120,
+    "exceptions": [
+      "2027-01-02",
+      "2027-01-16"
+    ],
+    "lastConfirmed": "2026-12-14",
+    "confirmPattern": "sandhill crane",
+    "summary": "Preserve docents and members of Save Our Sandhill Cranes lead a late-afternoon guided tour focused on the wintering cranes.",
+    "note": "Posted tours: Saturday December 26 at 3:15 PM, January 9 at 3:30 PM and January 23 at 3:45 PM.",
+    "url": "https://www.cosumnes.org/homepage-2/events/",
+    "sourceUrl": "https://www.cosumnes.org/homepage-2/events/",
+    "status": "active",
+    "usualMonths": [
+      12,
+      1
+    ],
+    "usualTiming": "Select Saturday afternoons in winter",
+    "nextDates": {
+      "start": "2026-12-26",
+      "end": "2027-01-23"
+    },
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": [
+      6
+    ],
+    "lat": 38.27576,
+    "lng": -121.43919
+  },
+  {
+    "id": "modesto-on-ice",
+    "kind": "seasonal",
+    "name": "Modesto On Ice",
+    "venue": "Modesto On Ice",
+    "address": "Corner of K & 11th Streets",
+    "city": "Modesto",
+    "neighborhood": "Downtown",
+    "geocodeQuery": "K Street & 11th Street, Modesto, California",
+    "cost": {
+      "free": false,
+      "minPerPerson": 19,
+      "maxPerPerson": 19,
+      "note": "$19 a skating session for 13 and over, $15 for ages 3 to 12"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "romantic",
+      "active"
+    ],
+    "minutes": 90,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-14",
+    "confirmPattern": "modesto on ice",
+    "summary": "Downtown Modesto's tent-covered seasonal ice rink, skated in 90-minute sessions, rain or shine.",
+    "note": "Open November 21, 2026 to January 18, 2027. Sessions start every 90 minutes from 10 AM, the last at 10 PM; hours can change for holidays and weather, so check session times when buying tickets.",
+    "url": "https://modestoonice.com/",
+    "sourceUrl": "https://visitmodesto.com/blog/official-guide-to-mocheer-in-modesto/",
+    "status": "active",
+    "usualMonths": [
+      11,
+      12,
+      1
+    ],
+    "usualTiming": "Mid November to mid January",
+    "nextDates": {
+      "start": "2026-11-21",
+      "end": "2027-01-18"
+    },
+    "dailyStart": "10:00",
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 37.64003,
+    "lng": -120.99821
+  },
+  {
+    "id": "manteca-watermelon-street-fair",
+    "kind": "street-fair",
+    "name": "Manteca Watermelon Street Fair",
+    "venue": "Downtown Manteca",
+    "address": null,
+    "city": "Manteca",
+    "neighborhood": "Downtown",
+    "geocodeQuery": "Manteca Library, Manteca, California",
+    "cost": {
+      "free": true,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Free admission"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "social"
+    ],
+    "minutes": 120,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-14",
+    "confirmPattern": "watermelon street fair",
+    "summary": "Downtown Manteca's big street fair: over 250 vendors, live entertainment, a beer garden, a car show and a watermelon theme.",
+    "note": "Run by the Manteca Chamber of Commerce on the first weekend in June. The page gives no hours yet.",
+    "url": "https://manteca.org/2027-watermelon-street-fair/",
+    "sourceUrl": "https://manteca.org/",
+    "status": "active",
+    "usualMonths": [
+      6
+    ],
+    "usualTiming": "The first weekend in June",
+    "nextDates": {
+      "start": "2027-06-05",
+      "end": "2027-06-06"
+    },
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 37.79875,
+    "lng": -121.21976
+  },
+  {
+    "id": "ripon-main-street-day",
+    "kind": "street-fair",
+    "name": "Ripon Main Street Day",
+    "venue": "Main Street, Historic Downtown Ripon",
+    "address": "Main Street, from Acacia Avenue to Industrial Avenue",
+    "city": "Ripon",
+    "neighborhood": "Downtown",
+    "geocodeQuery": "Main Street & Acacia Avenue, Ripon, California",
+    "cost": {
+      "free": null,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "The page gives no admission price"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 120,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-14",
+    "confirmPattern": "main street day",
+    "summary": "Ripon's day-long fair on Main Street: a car show, an antique faire, local bands, food and a pet costume parade.",
+    "note": "The 42nd edition. Run by the Ripon Chamber of Commerce.",
+    "url": "https://riponchamber.org/main-street-day/",
+    "sourceUrl": "https://riponchamber.org/",
+    "status": "active",
+    "usualMonths": [
+      10
+    ],
+    "usualTiming": "A Saturday in mid October",
+    "nextDates": {
+      "start": "2027-10-16",
+      "end": null
+    },
+    "dailyStart": "09:00",
+    "dailyEnd": "15:00",
+    "daysOfWeek": null,
+    "lat": 37.73936,
+    "lng": -121.123
+  },
+  {
+    "id": "american-graffiti-festival-modesto",
+    "kind": "festival",
+    "name": "American Graffiti Festival & Car Show",
+    "venue": "MJC West Campus",
+    "address": "2201 Blue Gum Ave",
+    "city": "Modesto",
+    "neighborhood": null,
+    "geocodeQuery": "2201 Blue Gum Avenue, Modesto, California",
+    "cost": {
+      "free": null,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "2027 prices not posted; in 2026 spectators paid $10, children 12 and under free, parking free"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 150,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-14",
+    "confirmPattern": "american graffiti festival",
+    "summary": "Modesto's Graffiti summer weekend: a Friday evening classic car cruise, then over 1,200 classic cars, live music and food.",
+    "note": "Run by the Kiwanis Club of North Modesto. In 2026 the Friday cruise ran 5:30 to 8:30 PM through downtown and up McHenry Avenue, and the show was at MJC West Campus (Saturday 9 to 5, Sunday 9 to 3). 2027 details are not posted yet.",
+    "url": "https://americangraffitifestival.com/nmk/",
+    "sourceUrl": "https://americangraffitifestival.com/nmk/general-information/",
+    "status": "active",
+    "usualMonths": [
+      6
+    ],
+    "usualTiming": "A Friday to Sunday in mid June",
+    "nextDates": {
+      "start": "2027-06-11",
+      "end": "2027-06-13"
+    },
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 37.66094,
+    "lng": -121.0386
+  },
+  {
+    "id": "san-joaquin-county-winter-fair-stockton",
+    "kind": "festival",
+    "name": "San Joaquin County Winter Fair",
+    "venue": "San Joaquin County Fairgrounds",
+    "address": "1658 Airport Way",
+    "city": "Stockton",
+    "neighborhood": null,
+    "geocodeQuery": "1658 South Airport Way, Stockton, California",
+    "cost": {
+      "free": true,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "Free admission with a ticket reserved online; parking $20, an unlimited carnival wristband $25"
+    },
+    "rsvpRequired": true,
+    "setting": "outside",
+    "vibes": [
+      "social",
+      "adventurous"
+    ],
+    "minutes": 150,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-14",
+    "confirmPattern": "winter fair",
+    "summary": "A new holiday fair with a carnival at the county fairgrounds, free to enter with a reserved ticket.",
+    "note": "The site shows two schedules; the Winter Fair page's is used: Friday December 18, 3 to 9 PM, and Saturday and Sunday, December 19 and 20, 1 to 9 PM. Last entry 8:30 PM.",
+    "url": "https://www.sanjoaquinfair.com/p/fair-2022",
+    "sourceUrl": "https://stocktonia.org/news/events/2026/12/10/things-to-do-stockton-events-dec-10-13/",
+    "status": "active",
+    "usualMonths": [
+      12
+    ],
+    "usualTiming": "Weekends in December",
+    "nextDates": {
+      "start": "2026-12-18",
+      "end": "2026-12-20"
+    },
+    "dailyStart": null,
+    "dailyEnd": "21:00",
+    "daysOfWeek": null,
+    "lat": 37.93613,
+    "lng": -121.26775
+  },
+  {
+    "id": "festival-of-trees-micke-grove-lodi",
+    "kind": "holiday-market-lights",
+    "name": "Festival of Trees (San Joaquin County Historical Museum)",
+    "venue": "San Joaquin County Historical Museum, Micke Grove Regional Park",
+    "address": "11793 N. Micke Grove Road",
+    "city": "Lodi",
+    "neighborhood": null,
+    "geocodeQuery": "11793 North Micke Grove Road, Lodi, California",
+    "cost": {
+      "free": null,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "2027 prices not posted; in 2026 general admission was $15 for 13 and over, with free parking in the park and a dessert in the Victorian Tea Room"
+    },
+    "rsvpRequired": false,
+    "setting": "either",
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "minutes": 120,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-14",
+    "confirmPattern": "festival of trees",
+    "summary": "Two days of volunteer-decorated Christmas trees, docent-made wreaths, crafts and music on the museum's 18-acre grounds.",
+    "note": "The 34th festival was December 5 and 6, 2026, 10 AM to 4 PM, with a quieter Friday preview. Waits for the 2027 dates.",
+    "url": "https://sanjoaquinhistory.org/product/festival-of-trees-tickets/",
+    "sourceUrl": "https://stocktonia.org/news/events/2026/12/03/things-to-do-in-stockton-dec-3-6-holidays/",
+    "status": "active",
+    "usualMonths": [
+      12
+    ],
+    "usualTiming": "The first weekend of December",
+    "nextDates": null,
+    "dailyStart": null,
+    "dailyEnd": null,
+    "daysOfWeek": null,
+    "lat": 38.08106,
+    "lng": -121.26931
   }
 ]

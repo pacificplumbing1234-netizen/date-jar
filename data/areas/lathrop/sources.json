@@ -156,5 +156,20 @@
       "zone": "lodi"
     },
     "notes": "Found by the things-to-do researcher on 2026-12-14: The Events Calendar export. Book clubs and readings."
+  },
+  {
+    "id": "oakdale-events",
+    "name": "Oakdale community calendar",
+    "url": "https://oakdaleevents.com/events/feed/",
+    "homepage": "https://oakdaleevents.com",
+    "use": "events",
+    "originality": 2,
+    "enabled": true,
+    "dates": "pubdate",
+    "place": {
+      "city": "Oakdale",
+      "zone": "oakdale"
+    },
+    "notes": "Found by the calendar researcher on 2026-12-14: each item is dated with the day the event is on. 10 upcoming when found (the feed caps at 10)."
   }
 ]

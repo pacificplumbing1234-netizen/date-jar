@@ -1,0 +1,1018 @@
+[
+  {
+    "id": "antioch-oakley-regional-shoreline-antioch",
+    "kinds": [
+      "sunset-spot",
+      "picnic"
+    ],
+    "name": "Antioch/Oakley Regional Shoreline",
+    "city": "Antioch",
+    "address": "Bridgehead Rd at Wilbur Ave",
+    "geocodeQuery": "Antioch/Oakley Regional Shoreline, Bridgehead Road, Antioch, California",
+    "costForTwo": "free",
+    "setting": "outside",
+    "vibes": [
+      "chill",
+      "romantic"
+    ],
+    "minutes": 60,
+    "bestTime": "sunset",
+    "bookingNeeded": false,
+    "view": "The San Joaquin River from a 550-foot pier beside the Nejedly Bridge",
+    "tips": "Free parking and paved paths; the pier stays open after the park closes.",
+    "url": "https://www.ebparks.org/parks/antioch-oakley",
+    "sourceUrl": "https://www.ebparks.org/parks/antioch-oakley",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "05:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "05:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "05:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "05:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "05:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "05:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "05:00",
+            "22:00"
+          ]
+        ]
+      ]
+    },
+    "lat": 38.01855,
+    "lng": -121.75112
+  },
+  {
+    "id": "marsh-creek-regional-trail-oakley",
+    "kinds": [
+      "bike-ride"
+    ],
+    "name": "Marsh Creek Regional Trail",
+    "city": "Oakley",
+    "address": "Cyprus Staging Area",
+    "geocodeQuery": "Marsh Creek Regional Trail, Oakley, Contra Costa County, California",
+    "lat": 37.99086,
+    "lng": -121.69586,
+    "costForTwo": null,
+    "setting": "outside",
+    "vibes": [
+      "active",
+      "chill"
+    ],
+    "minutes": 120,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "trail": {
+      "route": "Marsh Creek Regional Trail",
+      "miles": 6.5,
+      "shape": "one-way"
+    },
+    "tips": "Paved and flat beside Marsh Creek, from Brentwood to Big Break's Delta shore.",
+    "url": "https://www.ebparks.org/trails/interpark/marsh-creek",
+    "sourceUrl": "https://www.ebparks.org/trails",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "05:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "05:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "05:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "05:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "05:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "05:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "05:00",
+            "22:00"
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "id": "sandy-beach-county-park-rio-vista",
+    "kinds": [
+      "sunset-spot",
+      "picnic"
+    ],
+    "name": "Sandy Beach County Park",
+    "city": "Rio Vista",
+    "address": "2333 Beach Dr",
+    "geocodeQuery": "2333 Beach Drive, Rio Vista, California",
+    "costForTwo": null,
+    "setting": "outside",
+    "vibes": [
+      "chill",
+      "romantic"
+    ],
+    "minutes": 75,
+    "bestTime": "sunset",
+    "bookingNeeded": false,
+    "view": "The Sacramento River and the Delta from a sandy beach",
+    "tips": "Day use closes at 6 p.m., no entry after 5; no dogs, no swimming.",
+    "url": "https://www.solanocounty.gov/government/resource-management/solano-county-parks/sandy-beach-park-campground",
+    "sourceUrl": "https://www.solanocounty.gov/government/resource-management/solano-county-parks",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "08:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "08:00",
+            "18:00"
+          ]
+        ]
+      ],
+      "closed": [
+        {
+          "from": "2026-12-25",
+          "to": "2026-12-25"
+        }
+      ],
+      "note": "No entry in the last hour before closing; the park may also shut when full on busy days."
+    },
+    "lat": 38.14145,
+    "lng": -121.69563
+  },
+  {
+    "id": "delta-meadows-meadow-slough-trail-walnut-grove",
+    "kinds": [
+      "hike-short"
+    ],
+    "name": "Meadow Slough Trail (Delta Meadows)",
+    "city": "Walnut Grove",
+    "address": "Meadow Slough Trail, 13971 River Rd",
+    "geocodeQuery": "13971 River Road, Walnut Grove, California",
+    "costForTwo": null,
+    "setting": "outside",
+    "vibes": [
+      "chill",
+      "adventurous"
+    ],
+    "minutes": 75,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "trail": {
+      "route": "Meadow Slough Trail"
+    },
+    "tips": "No restrooms or trash cans; walk the levees, and keep dogs leashed on trails.",
+    "url": "https://www.parks.ca.gov/?page_id=492",
+    "sourceUrl": "https://www.parks.ca.gov/Find-a-Park",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 38.2484,
+    "lng": -121.50979
+  },
+  {
+    "id": "mokelumne-river-day-use-area-clements",
+    "kinds": [
+      "picnic",
+      "shoreline-walk"
+    ],
+    "name": "Mokelumne River Day Use Area",
+    "city": "Clements",
+    "address": "Mokelumne River Day Use Area, McIntire Rd, below Camanche Dam",
+    "geocodeQuery": "Mokelumne River Fish Hatchery",
+    "costForTwo": "free",
+    "setting": "outside",
+    "vibes": [
+      "chill",
+      "romantic"
+    ],
+    "minutes": 90,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "tips": "Free; salmon usually spawn October to December; the hatchery next door opens 7 to 3.",
+    "url": "https://www.ebmud.com/recreation/sierra-foothills/mokelumne-river-day-use-area",
+    "sourceUrl": "https://www.ebmud.com/recreation",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "sunrise",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "sunset"
+          ]
+        ]
+      ]
+    },
+    "lat": 38.22512,
+    "lng": -121.02632
+  },
+  {
+    "id": "mokelumne-coast-to-crest-cooks-mesa-valley-springs",
+    "kinds": [
+      "hike-big"
+    ],
+    "name": "Mokelumne Coast to Crest Trail, South Shore to Cooks Mesa (Camanche Reservoir)",
+    "city": "Valley Springs",
+    "address": "Camanche South Shore Staging Area, 11700 Wade Lane",
+    "geocodeQuery": "Camanche Reservoir",
+    "costForTwo": [
+      16,
+      24.5
+    ],
+    "setting": "outside",
+    "vibes": [
+      "active",
+      "chill"
+    ],
+    "minutes": 225,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "trail": {
+      "route": "Mokelumne Coast to Crest Trail",
+      "miles": 5.8,
+      "shape": "out-and-back",
+      "source": "https://www.ebmud.com/download_file/force/7891/560?Mokelumne_Watershed_Trail_Map_for_web.pdf"
+    },
+    "view": "Camanche Reservoir from the oak hills along its south shore",
+    "tips": "Lake views and shady stretches; needs a $3 EBMUD trail permit plus gate entry.",
+    "url": "https://www.ebmud.com/recreation/sierra-foothills/sierra-foothills-trails",
+    "sourceUrl": "https://www.ebmud.com/recreation/sierra-foothills/camanche",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "sunrise",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "sunset"
+          ]
+        ]
+      ]
+    },
+    "lat": 38.23128,
+    "lng": -120.98861
+  },
+  {
+    "id": "mokelumne-coast-to-crest-campo-seco-kiln",
+    "kinds": [
+      "hike-big"
+    ],
+    "name": "Mokelumne Coast to Crest Trail, Campo Seco to the Kiln (Pardee Reservoir)",
+    "city": "Campo Seco",
+    "address": "Campo Seco Staging Area, Campo Seco Road",
+    "geocodeQuery": "Campo Seco Road, Calaveras County, California",
+    "costForTwo": [
+      3,
+      3
+    ],
+    "setting": "outside",
+    "vibes": [
+      "active",
+      "adventurous"
+    ],
+    "minutes": 300,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "trail": {
+      "route": "Mokelumne Coast to Crest Trail",
+      "miles": 10,
+      "shape": "out-and-back",
+      "source": "https://www.ebmud.com/download_file/force/7891/560?Mokelumne_Watershed_Trail_Map_for_web.pdf"
+    },
+    "view": "Lawry Flat's open grassland, then the descent toward Pardee Reservoir",
+    "tips": "Take the John Bull Loop for Pardee vistas; bring water and a $3 EBMUD permit.",
+    "url": "https://www.ebmud.com/recreation/sierra-foothills/sierra-foothills-trails",
+    "sourceUrl": "https://www.ebmud.com/recreation/sierra-foothills/sierra-foothills-trails",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "sunrise",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "sunset"
+          ]
+        ]
+      ]
+    },
+    "lat": 38.22882,
+    "lng": -120.85212
+  },
+  {
+    "id": "china-gulch-trail-camanche-north-shore-ione",
+    "kinds": [
+      "hike-big"
+    ],
+    "name": "China Gulch Trail (Camanche Reservoir North Shore)",
+    "city": "Ione",
+    "address": "China Gulch Staging Area, Camanche North Shore",
+    "geocodeQuery": "Camanche North Shore",
+    "costForTwo": [
+      3,
+      3
+    ],
+    "setting": "outside",
+    "vibes": [
+      "active",
+      "chill"
+    ],
+    "minutes": 300,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "trail": {
+      "route": "China Gulch Trail",
+      "miles": 9.8,
+      "shape": "out-and-back",
+      "source": "https://www.ebmud.com/download_file/force/7891/560?Mokelumne_Watershed_Trail_Map_for_web.pdf"
+    },
+    "view": "Camanche Reservoir from high points, and Horse Island near the shore",
+    "tips": "A 3-mile loop along East Cove makes a shorter outing; $3 trail permit.",
+    "url": "https://www.ebmud.com/recreation/sierra-foothills/sierra-foothills-trails",
+    "sourceUrl": "https://www.ebmud.com/recreation/sierra-foothills/camanche",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "sunrise",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "sunset"
+          ]
+        ]
+      ]
+    },
+    "lat": 38.24454,
+    "lng": -120.95626
+  },
+  {
+    "id": "rich-gulch-to-middle-bar-mokelumne-hill",
+    "kinds": [
+      "hike-big"
+    ],
+    "name": "Rich Gulch Trail to Middle Bar (Mokelumne Coast to Crest Trail)",
+    "city": "Mokelumne Hill",
+    "address": "Rich Gulch Trail Access Point, off Gwin Mine Road",
+    "geocodeQuery": "Gwin Mine Road, Calaveras County, California",
+    "costForTwo": [
+      3,
+      3
+    ],
+    "setting": "outside",
+    "vibes": [
+      "active",
+      "adventurous"
+    ],
+    "minutes": 150,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "trail": {
+      "route": "Rich Gulch Trail",
+      "miles": 4.2,
+      "shape": "out-and-back"
+    },
+    "tips": "Through oak woodland to the 1912 Middle Bar Bridge; carry a $3 EBMUD permit.",
+    "url": "https://www.ebmud.com/recreation/sierra-foothills/sierra-foothills-trails",
+    "sourceUrl": "https://www.ebmud.com/recreation/sierra-foothills/sierra-foothills-trails",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "sunrise",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "sunset"
+          ]
+        ]
+      ]
+    },
+    "lat": 38.28219,
+    "lng": -120.75725
+  },
+  {
+    "id": "middle-bar-loop-jackson",
+    "kinds": [
+      "hike-short"
+    ],
+    "name": "Middle Bar Loop (Mokelumne Coast to Crest Trail)",
+    "city": "Jackson",
+    "address": "Middle Bar Trail Access Point, Middle Bar Road",
+    "geocodeQuery": "Middle Bar Road, Jackson, California",
+    "costForTwo": [
+      3,
+      3
+    ],
+    "setting": "outside",
+    "vibes": [
+      "active",
+      "chill"
+    ],
+    "minutes": 110,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "trail": {
+      "route": "Mokelumne Coast to Crest Trail",
+      "miles": 3.8,
+      "shape": "loop",
+      "source": "https://www.ebmud.com/download_file/force/7891/560?Mokelumne_Watershed_Trail_Map_for_web.pdf"
+    },
+    "tips": "Gold rush history beside the river; the narrow canyon section is for walkers only.",
+    "url": "https://www.ebmud.com/recreation/sierra-foothills/sierra-foothills-trails",
+    "sourceUrl": "https://www.ebmud.com/recreation/sierra-foothills/sierra-foothills-trails",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "sunrise",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "sunset"
+          ]
+        ]
+      ]
+    },
+    "lat": 38.29862,
+    "lng": -120.75026
+  },
+  {
+    "id": "buck-brush-loop-new-melones-angels-camp",
+    "kinds": [
+      "sunset-spot",
+      "hike-short"
+    ],
+    "name": "Buck Brush Loop (Glory Hole Recreation Area, New Melones Lake)",
+    "city": "Angels Camp",
+    "address": "Buck Brush Day Use Area, Glory Hole Recreation Area, Whittle Rd",
+    "geocodeQuery": "Glory Hole Recreation Area",
+    "costForTwo": null,
+    "setting": "outside",
+    "vibes": [
+      "chill",
+      "romantic"
+    ],
+    "minutes": 60,
+    "bestTime": "sunset",
+    "bookingNeeded": false,
+    "trail": {
+      "route": "Buck Brush Loop",
+      "miles": 1.3,
+      "shape": "loop"
+    },
+    "view": "New Melones Lake from a loop through manzanita, oak and pine",
+    "tips": "Easy loop; a fee is charged to enter, and mountain lions are active here.",
+    "url": "https://www.usbr.gov/mp/ccao/newmelones/planning-visit/glory-hole.html",
+    "sourceUrl": "https://www.usbr.gov/mp/ccao/newmelones/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "04:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "04:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "04:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "04:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "04:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "04:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "04:00",
+            "21:00"
+          ]
+        ]
+      ],
+      "until": "2027-03-31",
+      "note": "Winter gate hours for the access road; it closes at 10 p.m. from April and 11 p.m. in summer."
+    },
+    "lat": 38.00794,
+    "lng": -120.53994
+  },
+  {
+    "id": "carson-creek-trail-new-melones-angels-camp",
+    "kinds": [
+      "hike-short"
+    ],
+    "name": "Carson Creek Trail (Glory Hole Recreation Area, New Melones Lake)",
+    "city": "Angels Camp",
+    "address": "Carson Creek Trailhead, Angels Creek access road at Whittle Ranch Road",
+    "geocodeQuery": "Glory Hole Recreation Area",
+    "costForTwo": null,
+    "setting": "outside",
+    "vibes": [
+      "active",
+      "chill"
+    ],
+    "minutes": 90,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "seasons": [
+      "fall",
+      "winter",
+      "spring"
+    ],
+    "trail": {
+      "route": "Carson Creek Trail",
+      "miles": 2.3
+    },
+    "view": "New Melones Lake and its shoreline",
+    "tips": "Moderate, with lake views and shore access; July and August can top 104 degrees.",
+    "url": "https://www.usbr.gov/mp/ccao/newmelones/planning-visit/glory-hole.html",
+    "sourceUrl": "https://www.usbr.gov/mp/ccao/newmelones/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "04:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "04:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "04:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "04:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "04:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "04:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "04:00",
+            "21:00"
+          ]
+        ]
+      ],
+      "until": "2027-03-31",
+      "note": "Winter gate hours for the access road; it closes at 10 p.m. from April and 11 p.m. in summer."
+    },
+    "lat": 38.00794,
+    "lng": -120.53994
+  },
+  {
+    "id": "sherman-island-regional-park-rio-vista",
+    "kinds": [
+      "sunset-spot",
+      "picnic"
+    ],
+    "name": "Sherman Island (Sacramento County Regional Parks)",
+    "city": "Rio Vista",
+    "address": "Sherman Island Road",
+    "geocodeQuery": "Sherman Island Road, Sacramento County, California",
+    "costForTwo": [
+      8,
+      8
+    ],
+    "setting": "outside",
+    "vibes": [
+      "chill",
+      "adventurous"
+    ],
+    "minutes": 60,
+    "bestTime": "sunset",
+    "bookingNeeded": false,
+    "view": "The wide Sacramento River, with windsurfers and kiteboarders on the breeze",
+    "tips": "$8 per car, self-pay when no attendant; Delta winds blow hard here.",
+    "url": "https://regionalparks.saccounty.gov/us/en/parks/sacramento-river-and-delta/sherman-island.html",
+    "sourceUrl": "https://regionalparks.saccounty.gov/us/en/parks/sacramento-river-and-delta.html",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "hours": {
+      "week": [
+        [
+          [
+            "sunrise",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "sunset"
+          ]
+        ],
+        [
+          [
+            "sunrise",
+            "sunset"
+          ]
+        ]
+      ]
+    },
+    "lat": 38.07774,
+    "lng": -121.75045
+  },
+  {
+    "id": "trrp-riverwalk-mary-grogan-grove-modesto",
+    "kinds": [
+      "shoreline-walk",
+      "bike-ride"
+    ],
+    "name": "Riverwalk Trail (Mary Grogan Grove, Tuolumne River Regional Park)",
+    "city": "Modesto",
+    "address": "Mary Grogan Grove, 1200 Tioga Drive",
+    "geocodeQuery": "1200 Tioga Drive, Modesto, California",
+    "costForTwo": null,
+    "setting": "outside",
+    "vibes": [
+      "chill",
+      "romantic"
+    ],
+    "minutes": 90,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "trail": {
+      "route": "TRRP Riverwalk Trail",
+      "miles": 2.7,
+      "shape": "one-way",
+      "source": "https://www.modestogov.com/2738/About-Modesto-Trails"
+    },
+    "tips": "Paved trail through native oak woodland overlooking the Tuolumne River.",
+    "url": "https://www.modestogov.com/2964/Mary-Grogan-Grove-Oak-Woodland",
+    "sourceUrl": "https://www.modestogov.com/2738/About-Modesto-Trails",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.62939,
+    "lng": -120.96617
+  }
+]

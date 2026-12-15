@@ -320,5 +320,236 @@
     "seasonEnd": null,
     "lat": 37.97353,
     "lng": -121.29695
+  },
+  {
+    "id": "morgan-territory-trivia-wednesday-tracy",
+    "kind": "game-cafe",
+    "name": "Trivia Wednesdays at Morgan Territory Brewing",
+    "venue": "Morgan Territory Brewing",
+    "address": "1885 North Macarthur Drive",
+    "city": "Tracy",
+    "neighborhood": null,
+    "geocodeQuery": "1885 North MacArthur Drive, Tracy, California",
+    "cost": {
+      "free": null,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "No price is posted to play; winners take free beer, merch and bragging rights"
+    },
+    "rsvpRequired": false,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 120,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-14",
+    "confirmPattern": "trivia wednesdays",
+    "summary": "Brain Beast Trivia hosts a weekly game at the Tracy brewery; play solo or as a team for free beer.",
+    "note": null,
+    "url": "https://www.morganterritorybrewing.com/events/",
+    "sourceUrl": "https://www.morganterritorybrewing.com/events/",
+    "status": "active",
+    "pattern": {
+      "type": "weekly",
+      "weekday": 3
+    },
+    "startTime": "18:30",
+    "endTime": "20:30",
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null,
+    "lat": 37.74728,
+    "lng": -121.41281
+  },
+  {
+    "id": "contentment-brewing-monday-bingo-modesto",
+    "kind": "game-cafe",
+    "name": "Monday Bingo at Contentment Brewing",
+    "venue": "Contentment Brewing",
+    "address": "208 Campus Way",
+    "city": "Modesto",
+    "neighborhood": null,
+    "geocodeQuery": "208 Campus Way, Modesto, California",
+    "cost": {
+      "free": null,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "No price is posted for a card; five rounds, two winners a round"
+    },
+    "rsvpRequired": false,
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 90,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-14",
+    "confirmPattern": "monday bingo",
+    "summary": "Weekly taproom bingo hosted by Abena: five rounds with two winners each, a pint in hand.",
+    "note": "A family-friendly taproom with shuffleboard, pool and pinball; children and pets are welcome. Closed Tuesdays.",
+    "url": "https://contentmentbrewing.com/",
+    "sourceUrl": "https://contentmentbrewing.com/",
+    "status": "active",
+    "pattern": {
+      "type": "weekly",
+      "weekday": 1
+    },
+    "startTime": "18:15",
+    "endTime": null,
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null,
+    "lat": 37.64796,
+    "lng": -121.00927
+  },
+  {
+    "id": "lumberyard-cellars-second-saturday-music-escalon",
+    "kind": "live-music-free",
+    "name": "Second Saturday Music at Lumberyard Cellars",
+    "venue": "Lumberyard Cellars",
+    "address": "1455 1st Street Suite 4",
+    "city": "Escalon",
+    "neighborhood": null,
+    "geocodeQuery": "1455 1st Street, Escalon, California",
+    "cost": {
+      "free": null,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "The page gives no cover charge; wine and the food truck are paid for"
+    },
+    "rsvpRequired": false,
+    "setting": "either",
+    "vibes": [
+      "social",
+      "chill"
+    ],
+    "minutes": 120,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-14",
+    "confirmPattern": "lumberyard cellars",
+    "summary": "Live music and a food truck at a small Escalon tasting room on the second Saturday of each month.",
+    "note": "Starts at 4 PM; the tasting room is open to 9 PM on Saturdays. 21 and over. No reservations on event nights.",
+    "url": "https://www.lumberyardcellars.com/visit/",
+    "sourceUrl": "https://www.lumberyardcellars.com/",
+    "status": "active",
+    "pattern": {
+      "type": "nth-weekday",
+      "nth": 2,
+      "weekday": 6
+    },
+    "startTime": "16:00",
+    "endTime": null,
+    "monthsOff": [],
+    "seasonStart": null,
+    "seasonEnd": null,
+    "lat": 37.79493,
+    "lng": -120.99397
+  },
+  {
+    "id": "cosumnes-ducks-in-scopes-second-saturday-galt",
+    "kind": "guided-walk",
+    "name": "Ducks in Scopes (Cosumnes River Preserve)",
+    "venue": "Boardwalk Trail, Cosumnes River Preserve",
+    "address": "13501 Franklin Blvd",
+    "city": "Galt",
+    "neighborhood": null,
+    "geocodeQuery": "13501 Franklin Boulevard, Galt, California",
+    "cost": {
+      "free": true,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "The preserve calls its docent programs free tours"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "chill",
+      "adventurous"
+    ],
+    "minutes": 90,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-14",
+    "confirmPattern": "ducks in scopes",
+    "summary": "Preserve docents set up a row of spotting scopes on the boardwalk to show the winter ducks up close.",
+    "note": "Second and fourth Saturdays, November to February, 11 AM to 2 PM, on the Boardwalk Trail.",
+    "url": "https://www.cosumnes.org/homepage-2/events/",
+    "sourceUrl": "https://www.cosumnes.org/homepage-2/events/",
+    "status": "active",
+    "pattern": {
+      "type": "nth-weekday",
+      "nth": 2,
+      "weekday": 6
+    },
+    "startTime": "11:00",
+    "endTime": "14:00",
+    "monthsOff": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "seasonStart": null,
+    "seasonEnd": null,
+    "lat": 38.27576,
+    "lng": -121.43919
+  },
+  {
+    "id": "cosumnes-ducks-in-scopes-fourth-saturday-galt",
+    "kind": "guided-walk",
+    "name": "Ducks in Scopes (Cosumnes River Preserve)",
+    "venue": "Boardwalk Trail, Cosumnes River Preserve",
+    "address": "13501 Franklin Blvd",
+    "city": "Galt",
+    "neighborhood": null,
+    "geocodeQuery": "13501 Franklin Boulevard, Galt, California",
+    "cost": {
+      "free": true,
+      "minPerPerson": null,
+      "maxPerPerson": null,
+      "note": "The preserve calls its docent programs free tours"
+    },
+    "rsvpRequired": false,
+    "setting": "outside",
+    "vibes": [
+      "chill",
+      "adventurous"
+    ],
+    "minutes": 90,
+    "exceptions": [],
+    "lastConfirmed": "2026-12-14",
+    "confirmPattern": "ducks in scopes",
+    "summary": "Preserve docents set up a row of spotting scopes on the boardwalk to show the winter ducks up close.",
+    "note": "Second and fourth Saturdays, November to February, 11 AM to 2 PM, on the Boardwalk Trail.",
+    "url": "https://www.cosumnes.org/homepage-2/events/",
+    "sourceUrl": "https://www.cosumnes.org/homepage-2/events/",
+    "status": "active",
+    "pattern": {
+      "type": "nth-weekday",
+      "nth": 4,
+      "weekday": 6
+    },
+    "startTime": "11:00",
+    "endTime": "14:00",
+    "monthsOff": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "seasonStart": null,
+    "seasonEnd": null,
+    "lat": 38.27576,
+    "lng": -121.43919
   }
 ]

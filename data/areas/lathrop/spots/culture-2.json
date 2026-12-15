@@ -1,0 +1,484 @@
+[
+  {
+    "id": "silhouettes-dance-studio-modesto",
+    "kinds": [
+      "dance"
+    ],
+    "name": "Silhouettes Dance Studio",
+    "city": "Modesto",
+    "neighborhood": "Downtown",
+    "address": "601 I St",
+    "geocodeQuery": "601 I Street, Modesto, California",
+    "costForTwo": [
+      30,
+      40
+    ],
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "active",
+      "romantic"
+    ],
+    "minutes": 60,
+    "bestTime": "night",
+    "noFixedHours": true,
+    "bookingNeeded": false,
+    "tips": "Monday 6:30 pm is Beginners Salsa, and the first class is free.",
+    "url": "https://modestodance.com/",
+    "sourceUrl": "https://www.salsavida.com/?p=66363",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.637,
+    "lng": -121.00299
+  },
+  {
+    "id": "walk-with-weber-walking-tour-stockton",
+    "kinds": [
+      "tourists-at-home"
+    ],
+    "name": "Walk with Weber Walking Tour (Downtown Stockton)",
+    "city": "Stockton",
+    "neighborhood": "Downtown",
+    "address": "125 Bridge Pl",
+    "geocodeQuery": "125 Bridge Place, Stockton, California",
+    "costForTwo": null,
+    "setting": "outside",
+    "vibes": [
+      "chill",
+      "romantic"
+    ],
+    "minutes": 90,
+    "bookingNeeded": false,
+    "tips": "A free self-guided video tour of 24 historic buildings, starting at the B&M Building.",
+    "url": "https://www.downtownstockton.org/walking-tour/",
+    "sourceUrl": "https://www.downtownstockton.org/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.95438,
+    "lng": -121.28984
+  },
+  {
+    "id": "mchenry-bowl-modesto",
+    "kinds": [
+      "bowling-arcade"
+    ],
+    "name": "McHenry Bowl",
+    "city": "Modesto",
+    "address": "3700 McHenry Ave",
+    "geocodeQuery": "3700 McHenry Avenue, Modesto, California",
+    "costForTwo": [
+      26,
+      48
+    ],
+    "setting": "inside",
+    "vibes": [
+      "social",
+      "active"
+    ],
+    "minutes": 90,
+    "bestTime": "night",
+    "bookingNeeded": false,
+    "hours": {
+      "week": [
+        [
+          [
+            "09:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "22:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "24:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "24:00"
+          ]
+        ]
+      ],
+      "note": "Open every day of the year, with special hours on December 24 and 25 that the site does not list."
+    },
+    "tips": "52 lanes since 1959; call a day ahead to reserve a lane on busy nights.",
+    "url": "https://mchenrybowl.com/",
+    "sourceUrl": "https://mchenrybowl.com/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.69216,
+    "lng": -120.99313
+  },
+  {
+    "id": "changing-faces-theater-company-lodi",
+    "kinds": [
+      "theater"
+    ],
+    "name": "Changing Faces Theater Company",
+    "city": "Lodi",
+    "address": "720 West Lodi Avenue",
+    "geocodeQuery": "720 West Lodi Avenue, Lodi, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "social"
+    ],
+    "minutes": 120,
+    "bestTime": "night",
+    "noFixedHours": true,
+    "bookingNeeded": true,
+    "tips": "A small black box theater; park in the back lot.",
+    "url": "http://www.changingfacestheater.org/location.html",
+    "sourceUrl": "https://visitlodi.com/directory/changing-faces-theater-company/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 38.13019,
+    "lng": -121.27524
+  },
+  {
+    "id": "micke-grove-zoo-lodi",
+    "kinds": [
+      "tourists-at-home"
+    ],
+    "name": "Micke Grove Zoo",
+    "city": "Lodi",
+    "neighborhood": "Micke Grove Regional Park",
+    "address": "11793 N. Micke Grove Rd.",
+    "geocodeQuery": "11793 North Micke Grove Road, San Joaquin County, California",
+    "costForTwo": [
+      10,
+      10
+    ],
+    "setting": "outside",
+    "vibes": [
+      "chill"
+    ],
+    "minutes": 90,
+    "bestTime": "morning",
+    "bookingNeeded": false,
+    "closedDays": [
+      1,
+      2
+    ],
+    "hours": {
+      "week": [
+        [
+          [
+            "10:00",
+            "16:30"
+          ]
+        ],
+        [],
+        [],
+        [
+          [
+            "10:00",
+            "16:30"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "16:30"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "16:30"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "16:30"
+          ]
+        ]
+      ],
+      "note": "Last entry at 4 pm."
+    },
+    "tips": "Animals are most active in the morning and late afternoon; last entry is 4 pm.",
+    "url": "https://www.mgzoo.com/visit/hours-and-admission",
+    "sourceUrl": "https://visitlodi.com/directory/micke-grove-zoo/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 38.08171,
+    "lng": -121.26932
+  },
+  {
+    "id": "ripon-bookstore",
+    "kinds": [
+      "bookstore-cafe"
+    ],
+    "name": "Ripon Bookstore",
+    "city": "Ripon",
+    "neighborhood": "Downtown",
+    "address": "204 W. Main St",
+    "geocodeQuery": "204 West Main Street, Ripon, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "cozy",
+      "chill"
+    ],
+    "minutes": 45,
+    "bookingNeeded": false,
+    "hours": {
+      "week": [
+        [
+          [
+            "12:30",
+            "17:30"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "19:00"
+          ]
+        ]
+      ]
+    },
+    "tips": "A small independent shop on Main Street, open until 7 pm on Fridays and Saturdays.",
+    "url": "https://riponbookstore.com/",
+    "sourceUrl": "https://www.mantecabulletin.com/news/local-news/ripon-bookstore-part-of-month-long-bookstore-crawl-thru-the-valley",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.73927,
+    "lng": -121.12526
+  },
+  {
+    "id": "modesto-mural-walk",
+    "kinds": [
+      "tourists-at-home"
+    ],
+    "name": "Modesto Mural Walk (Visit Modesto)",
+    "city": "Modesto",
+    "neighborhood": "Downtown",
+    "address": "917 J Street",
+    "geocodeQuery": "917 J Street, Modesto, California",
+    "costForTwo": "free",
+    "setting": "outside",
+    "vibes": [
+      "chill",
+      "romantic"
+    ],
+    "minutes": 90,
+    "bookingNeeded": false,
+    "tips": "Download the free 34-stop map; stop 1 is Pollination (The Goat) at 917 J Street.",
+    "url": "https://visitmodesto.com/momurals/",
+    "sourceUrl": "https://visitmodesto.com/arts-entertainment/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.64041,
+    "lng": -121.00093
+  },
+  {
+    "id": "locke-boarding-house-museum",
+    "kinds": [
+      "tourists-at-home"
+    ],
+    "name": "Locke Boarding House Museum",
+    "city": "Walnut Grove",
+    "neighborhood": "Locke",
+    "address": "13916 Main Street",
+    "geocodeQuery": "13916 Main Street, Locke, California",
+    "costForTwo": "free",
+    "setting": "inside",
+    "vibes": [
+      "chill",
+      "romantic"
+    ],
+    "minutes": 60,
+    "bookingNeeded": false,
+    "closedDays": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "hours": {
+      "week": [
+        [
+          [
+            "11:00",
+            "16:00"
+          ]
+        ],
+        [],
+        [],
+        [],
+        [],
+        [
+          [
+            "11:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "16:00"
+          ]
+        ]
+      ],
+      "source": "https://www.locke-foundation.org/museums"
+    },
+    "tips": "Free state park museum in a 1909 railroad boarding house; docents give tours.",
+    "url": "https://www.locke-foundation.org/boarding-house-museum-gift-shop",
+    "sourceUrl": "https://www.locke-foundation.org/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 38.25129,
+    "lng": -121.51006
+  },
+  {
+    "id": "oakdale-cowboy-museum",
+    "kinds": [
+      "tourists-at-home"
+    ],
+    "name": "Oakdale Cowboy Museum",
+    "city": "Oakdale",
+    "neighborhood": "Downtown",
+    "address": "355 East F Street",
+    "geocodeQuery": "355 East F Street, Oakdale, California",
+    "costForTwo": null,
+    "setting": "inside",
+    "vibes": [
+      "chill"
+    ],
+    "minutes": 60,
+    "bookingNeeded": false,
+    "closedDays": [
+      0
+    ],
+    "hours": {
+      "week": [
+        [],
+        [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "16:00"
+          ]
+        ]
+      ]
+    },
+    "tips": "Rodeo and ranching galleries in the old Southern Pacific depot; touching the saddles is encouraged.",
+    "url": "https://thecowboymuseum.org/",
+    "sourceUrl": "https://thecowboymuseum.org/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.76677,
+    "lng": -120.84627
+  },
+  {
+    "id": "manteca-mural-walking-tour",
+    "kinds": [
+      "tourists-at-home"
+    ],
+    "name": "Mural Walking Tour (Manteca Mural Society)",
+    "city": "Manteca",
+    "neighborhood": "Downtown",
+    "address": "110 W Yosemite Ave",
+    "geocodeQuery": "110 West Yosemite Avenue, Manteca, California",
+    "costForTwo": "free",
+    "setting": "outside",
+    "vibes": [
+      "chill"
+    ],
+    "minutes": 60,
+    "bookingNeeded": false,
+    "tips": "32 murals; download the tour map, or start at Crossroads, 110 W Yosemite Ave.",
+    "url": "https://www.mantecamurals.org/tour/",
+    "sourceUrl": "https://www.mantecabulletin.com/news/local-news/manteca-mural-society-turned-downtown-into-outdoor-gallery/",
+    "lastVerified": "2026-12-14",
+    "status": "active",
+    "lat": 37.79733,
+    "lng": -121.23282
+  }
+]

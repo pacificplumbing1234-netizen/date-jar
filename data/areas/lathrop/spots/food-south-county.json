@@ -569,7 +569,7 @@
     "minutes": 75,
     "bestTime": "night",
     "bookingNeeded": false,
-    "tips": "Closed 3:30 to 5 pm between lunch and dinner, and all day Monday.",
+    "tips": "Closed Mondays; opens at noon Thursday to Sunday, 3 pm Tuesday and Wednesday.",
     "url": "https://www.thecajunspot.com/welcome",
     "sourceUrl": "https://sanjoaquinmagazine.com/2020/07/best-of-san-joaquin-magazine-2020/",
     "closedDays": [
@@ -579,67 +579,43 @@
       "week": [
         [
           [
-            "11:30",
-            "15:30"
-          ],
-          [
-            "17:00",
+            "12:00",
             "21:00"
           ]
         ],
         [],
         [
           [
-            "11:30",
-            "15:30"
-          ],
-          [
-            "17:00",
+            "15:00",
             "21:00"
           ]
         ],
         [
           [
-            "11:30",
-            "15:30"
-          ],
-          [
-            "17:00",
+            "15:00",
             "21:00"
           ]
         ],
         [
           [
-            "11:30",
-            "15:30"
-          ],
-          [
-            "17:00",
+            "12:00",
             "21:00"
           ]
         ],
         [
           [
-            "11:30",
-            "15:30"
-          ],
-          [
-            "17:00",
+            "12:00",
             "21:00"
           ]
         ],
         [
           [
-            "11:30",
-            "15:30"
-          ],
-          [
-            "17:00",
+            "12:00",
             "21:00"
           ]
         ]
       ],
-      "note": "The site looks unchanged since about 2020; call ahead to confirm."
+      "note": "An older line in the footer gives other hours; these are from the hours block."
     },
     "lastVerified": "2026-12-14",
     "status": "active",
