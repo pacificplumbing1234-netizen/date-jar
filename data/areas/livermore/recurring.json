@@ -835,6 +835,8 @@
     "city": "San Ramon",
     "neighborhood": null,
     "geocodeQuery": "17011 Bollinger Canyon Road, San Ramon, California",
+    "lat": 37.7534,
+    "lng": -121.91019,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -872,9 +874,7 @@
       12
     ],
     "seasonStart": null,
-    "seasonEnd": null,
-    "lat": 37.7534,
-    "lng": -121.91019
+    "seasonEnd": null
   },
   {
     "id": "first-street-wine-co-tuesday-open-mic-livermore",
@@ -885,6 +885,8 @@
     "city": "Livermore",
     "neighborhood": "Downtown",
     "geocodeQuery": "2211 First Street, Livermore, California",
+    "lat": 37.6815,
+    "lng": -121.76845,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -914,9 +916,7 @@
     "endTime": "20:30",
     "monthsOff": [],
     "seasonStart": "12-15",
-    "seasonEnd": "03-23",
-    "lat": 37.6815,
-    "lng": -121.76845
+    "seasonEnd": "03-23"
   },
   {
     "id": "stampede-friday-live-country-bands-livermore",
@@ -927,6 +927,8 @@
     "city": "Livermore",
     "neighborhood": "Downtown",
     "geocodeQuery": "1790 First Street, Livermore, California",
+    "lat": 37.68036,
+    "lng": -121.77409,
     "cost": {
       "free": false,
       "minPerPerson": 10,
@@ -956,9 +958,7 @@
     "endTime": null,
     "monthsOff": [],
     "seasonStart": null,
-    "seasonEnd": null,
-    "lat": 37.68036,
-    "lng": -121.77409
+    "seasonEnd": null
   },
   {
     "id": "stampede-saturday-live-country-bands-livermore",
@@ -969,6 +969,8 @@
     "city": "Livermore",
     "neighborhood": "Downtown",
     "geocodeQuery": "1790 First Street, Livermore, California",
+    "lat": 37.68036,
+    "lng": -121.77409,
     "cost": {
       "free": false,
       "minPerPerson": 10,
@@ -998,8 +1000,6 @@
     "endTime": null,
     "monthsOff": [],
     "seasonStart": null,
-    "seasonEnd": null,
-    "lat": 37.68036,
-    "lng": -121.77409
+    "seasonEnd": null
   }
 ]

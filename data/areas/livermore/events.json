@@ -1,40 +1,6 @@
 {
-  "generatedAt": "2026-12-15T10:06:00.332Z",
+  "generatedAt": "2026-12-16T05:57:52.661Z",
   "events": [
-    {
-      "id": "ev-40f0529a34",
-      "kind": "brunch",
-      "title": "Holiday Brunch",
-      "occurrences": [
-        {
-          "start": "2026-12-15T18:00:00.000Z",
-          "end": "2026-12-15T20:00:00.000Z"
-        }
-      ],
-      "venue": null,
-      "city": "Danville",
-      "neighborhood": null,
-      "zone": "tv-danville",
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "cozy",
-        "social"
-      ],
-      "minutes": 120,
-      "dateScore": 6,
-      "summary": "A holiday brunch from 10 am to noon at an address in downtown Danville.",
-      "url": "https://www.danville.ca.gov/Calendar.aspx?EID=4068",
-      "source": "danville-town",
-      "sponsored": false,
-      "firstSeen": "2026-12-13"
-    },
     {
       "id": "ev-7328776842",
       "kind": "live-music",
@@ -190,9 +156,12 @@
         }
       ],
       "venue": "First Street Wine Company",
+      "address": "2211 First Street, Livermore",
       "city": "Livermore",
       "neighborhood": "Downtown Livermore",
-      "zone": "tv-livermore-wine-country",
+      "zone": "tv-livermore",
+      "lat": 37.6815,
+      "lng": -121.76845,
       "cost": {
         "free": false,
         "minPerPerson": null,
@@ -915,6 +884,54 @@
       "firstSeen": "2026-12-13"
     },
     {
+      "id": "ev-8cbecda756",
+      "kind": "live-music",
+      "title": "Jam Session",
+      "occurrences": [
+        {
+          "start": "2027-01-03T21:00:00.000Z",
+          "end": "2027-01-04T00:00:00.000Z"
+        },
+        {
+          "start": "2027-02-07T21:00:00.000Z",
+          "end": "2027-02-08T00:00:00.000Z"
+        },
+        {
+          "start": "2027-03-07T21:00:00.000Z",
+          "end": "2027-03-08T00:00:00.000Z"
+        },
+        {
+          "start": "2027-04-04T20:00:00.000Z",
+          "end": "2027-04-04T23:00:00.000Z"
+        }
+      ],
+      "venue": "Las Positas College",
+      "city": "Livermore",
+      "neighborhood": null,
+      "zone": "tv-livermore",
+      "lat": 37.71275,
+      "lng": -121.79717,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "Open jam session with a house band at Longevity Wines, hosted by LJS and Las Positas College.",
+      "url": "https://www.livermorejazzsociety.org/events/jam-session-eb2nh-n5hj3-sszb7-ts6b7",
+      "source": "livermore-jazz-society",
+      "sponsored": false,
+      "firstSeen": "2026-12-15"
+    },
+    {
       "id": "ev-04f8139411",
       "kind": "cooking-class",
       "title": "Introduction to Clay",
@@ -1017,6 +1034,40 @@
       "source": "bankhead-theater",
       "sponsored": false,
       "firstSeen": "2026-12-13"
+    },
+    {
+      "id": "ev-1fbca06eb5",
+      "kind": "live-music",
+      "title": "Svetlana",
+      "occurrences": [
+        {
+          "start": "2027-01-31T22:00:00.000Z",
+          "end": "2027-02-01T00:00:00.000Z"
+        }
+      ],
+      "venue": null,
+      "city": "Livermore",
+      "neighborhood": null,
+      "zone": "tv-livermore",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "romantic",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "Award-winning vocalist Svetlana blends swing and straight-ahead jazz with original songs.",
+      "url": "https://www.livermorejazzsociety.org/events/svetlana",
+      "source": "livermore-jazz-society",
+      "sponsored": false,
+      "firstSeen": "2026-12-15"
     },
     {
       "id": "ev-23c810fb2b",
@@ -1233,6 +1284,40 @@
       "firstSeen": "2026-12-13"
     },
     {
+      "id": "ev-edafdd7c90",
+      "kind": "live-music",
+      "title": "Noa Levy",
+      "occurrences": [
+        {
+          "start": "2027-02-21T22:00:00.000Z",
+          "end": "2027-02-22T00:00:00.000Z"
+        }
+      ],
+      "venue": null,
+      "city": "Livermore",
+      "neighborhood": null,
+      "zone": "tv-livermore",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "romantic",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "Jazz vocalist Noa Levy brings witty storytelling and a swinging, classic sound.",
+      "url": "https://www.livermorejazzsociety.org/events/noa-levy",
+      "source": "livermore-jazz-society",
+      "sponsored": false,
+      "firstSeen": "2026-12-15"
+    },
+    {
       "id": "ev-06d001f6cd",
       "kind": "theater",
       "title": "LVO La Fanciulla Del West Girl of the Golden West",
@@ -1301,6 +1386,40 @@
       "source": "bankhead-theater",
       "sponsored": false,
       "firstSeen": "2026-12-13"
+    },
+    {
+      "id": "ev-c1d53933b0",
+      "kind": "live-music",
+      "title": "Folk Element Trio",
+      "occurrences": [
+        {
+          "start": "2027-03-14T21:00:00.000Z",
+          "end": "2027-03-14T23:00:00.000Z"
+        }
+      ],
+      "venue": null,
+      "city": "Livermore",
+      "neighborhood": null,
+      "zone": "tv-livermore",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "romantic",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "Juilliard-trained guitarist Adam Moezinia leads his Folk Element trio in Livermore.",
+      "url": "https://www.livermorejazzsociety.org/events/folk-element-trio",
+      "source": "livermore-jazz-society",
+      "sponsored": false,
+      "firstSeen": "2026-12-15"
     },
     {
       "id": "ev-409e37c3be",
@@ -1440,6 +1559,40 @@
       "source": "bankhead-theater",
       "sponsored": false,
       "firstSeen": "2026-12-13"
+    },
+    {
+      "id": "ev-4806a63c59",
+      "kind": "live-music",
+      "title": "The Tom Reynolds Conspiracy",
+      "occurrences": [
+        {
+          "start": "2027-03-21T21:00:00.000Z",
+          "end": "2027-03-21T23:00:00.000Z"
+        }
+      ],
+      "venue": null,
+      "city": "Livermore",
+      "neighborhood": null,
+      "zone": "tv-livermore",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": true,
+      "setting": "inside",
+      "vibes": [
+        "romantic",
+        "cozy"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "Jazz pianist Tom Reynolds leads a quintet mixing jazz with pop, rock, funk and samba.",
+      "url": "https://www.livermorejazzsociety.org/events/the-tom-reynolds-conspiracy27",
+      "source": "livermore-jazz-society",
+      "sponsored": false,
+      "firstSeen": "2026-12-15"
     },
     {
       "id": "ev-16c135b059",

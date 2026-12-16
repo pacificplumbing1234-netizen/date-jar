@@ -1113,6 +1113,8 @@
     "city": "San Francisco",
     "neighborhood": "Financial District",
     "geocodeQuery": "600 Montgomery Street, San Francisco, California",
+    "lat": 37.79519,
+    "lng": -122.40279,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -1150,8 +1152,16 @@
       5,
       6
     ],
-    "lat": 37.79519,
-    "lng": -122.40279
+    "confirmedDates": [
+      "2026-12-17",
+      "2026-12-18",
+      "2026-12-19",
+      "2026-12-20",
+      "2026-12-24",
+      "2026-12-25",
+      "2026-12-26",
+      "2026-12-27"
+    ]
   },
   {
     "id": "sf-circus-bella-bravura",
@@ -1162,6 +1172,8 @@
     "city": "San Francisco",
     "neighborhood": "East Cut",
     "geocodeQuery": "211 Beale Street, San Francisco, California",
+    "lat": 37.78979,
+    "lng": -122.39396,
     "cost": {
       "free": false,
       "minPerPerson": null,
@@ -1202,9 +1214,7 @@
     },
     "dailyStart": null,
     "dailyEnd": null,
-    "daysOfWeek": null,
-    "lat": 37.78979,
-    "lng": -122.39396
+    "daysOfWeek": null
   },
   {
     "id": "sf-smuin-christmas-ballet",
@@ -1215,6 +1225,8 @@
     "city": "San Francisco",
     "neighborhood": "SoMa",
     "geocodeQuery": "Yerba Buena Center for the Arts, San Francisco, California",
+    "lat": 37.7851,
+    "lng": -122.40125,
     "cost": {
       "free": false,
       "minPerPerson": null,
@@ -1251,9 +1263,7 @@
     },
     "dailyStart": null,
     "dailyEnd": null,
-    "daysOfWeek": null,
-    "lat": 37.7851,
-    "lng": -122.40125
+    "daysOfWeek": null
   },
   {
     "id": "sf-kung-pao-kosher-comedy",
@@ -1264,6 +1274,8 @@
     "city": "San Francisco",
     "neighborhood": "Chinatown",
     "geocodeQuery": "818 Washington Street, San Francisco, California",
+    "lat": 37.7953,
+    "lng": -122.4069,
     "cost": {
       "free": false,
       "minPerPerson": 70,
@@ -1295,9 +1307,7 @@
     },
     "dailyStart": "17:00",
     "dailyEnd": null,
-    "daysOfWeek": null,
-    "lat": 37.7953,
-    "lng": -122.4069
+    "daysOfWeek": null
   },
   {
     "id": "sf-american-bach-baroque-new-years-eve",
@@ -1308,6 +1318,8 @@
     "city": "San Francisco",
     "neighborhood": "Civic Center",
     "geocodeQuery": "401 Van Ness Avenue, San Francisco, California",
+    "lat": 37.77953,
+    "lng": -122.42103,
     "cost": {
       "free": false,
       "minPerPerson": null,
@@ -1338,9 +1350,7 @@
     },
     "dailyStart": "16:00",
     "dailyEnd": "18:00",
-    "daysOfWeek": null,
-    "lat": 37.77953,
-    "lng": -122.42103
+    "daysOfWeek": null
   },
   {
     "id": "sf-alliance-francaise-movie-night",
@@ -1351,6 +1361,8 @@
     "city": "San Francisco",
     "neighborhood": null,
     "geocodeQuery": "1345 Bush Street, San Francisco, California",
+    "lat": 37.78868,
+    "lng": -122.41945,
     "cost": {
       "free": false,
       "minPerPerson": 10,
@@ -1391,9 +1403,7 @@
     },
     "dailyStart": "18:00",
     "dailyEnd": "20:30",
-    "daysOfWeek": null,
-    "lat": 37.78868,
-    "lng": -122.41945
+    "daysOfWeek": null
   },
   {
     "id": "sweetwater-open-mic-mill-valley-sf",
@@ -1404,6 +1414,8 @@
     "city": "Mill Valley",
     "neighborhood": null,
     "geocodeQuery": "19 Corte Madera Avenue, Mill Valley, California",
+    "lat": 37.90693,
+    "lng": -122.54801,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -1437,9 +1449,7 @@
     },
     "dailyStart": "19:00",
     "dailyEnd": null,
-    "daysOfWeek": null,
-    "lat": 37.90693,
-    "lng": -122.54801
+    "daysOfWeek": null
   },
   {
     "id": "starduster-tuesday-mill-valley-sf",
@@ -1450,6 +1460,8 @@
     "city": "Mill Valley",
     "neighborhood": null,
     "geocodeQuery": "180 Camino Alto, Mill Valley, California",
+    "lat": 37.8988,
+    "lng": -122.52835,
     "cost": {
       "free": false,
       "minPerPerson": 20,
@@ -1484,9 +1496,7 @@
     },
     "dailyStart": "19:30",
     "dailyEnd": "21:30",
-    "daysOfWeek": null,
-    "lat": 37.8988,
-    "lng": -122.52835
+    "daysOfWeek": null
   },
   {
     "id": "sf-art-week",
@@ -1497,6 +1507,8 @@
     "city": "San Francisco",
     "neighborhood": null,
     "geocodeQuery": "San Francisco, California",
+    "lat": 37.78794,
+    "lng": -122.40752,
     "cost": {
       "free": null,
       "minPerPerson": null,
@@ -1528,9 +1540,7 @@
     },
     "dailyStart": null,
     "dailyEnd": null,
-    "daysOfWeek": null,
-    "lat": 37.78794,
-    "lng": -122.40752
+    "daysOfWeek": null
   },
   {
     "id": "sf-fog-design-art",
@@ -1541,6 +1551,8 @@
     "city": "San Francisco",
     "neighborhood": "Marina",
     "geocodeQuery": "2 Marina Boulevard, San Francisco, California",
+    "lat": 37.80689,
+    "lng": -122.43221,
     "cost": {
       "free": false,
       "minPerPerson": 40,
@@ -1572,9 +1584,7 @@
     },
     "dailyStart": "11:00",
     "dailyEnd": null,
-    "daysOfWeek": null,
-    "lat": 37.80689,
-    "lng": -122.43221
+    "daysOfWeek": null
   },
   {
     "id": "sf-indiefest",
@@ -1585,6 +1595,8 @@
     "city": "San Francisco",
     "neighborhood": null,
     "geocodeQuery": "San Francisco, California",
+    "lat": 37.78794,
+    "lng": -122.40752,
     "cost": {
       "free": null,
       "minPerPerson": null,
@@ -1616,9 +1628,7 @@
     },
     "dailyStart": null,
     "dailyEnd": null,
-    "daysOfWeek": null,
-    "lat": 37.78794,
-    "lng": -122.40752
+    "daysOfWeek": null
   },
   {
     "id": "sf-edwardian-ball",
@@ -1629,6 +1639,8 @@
     "city": "San Francisco",
     "neighborhood": "Tenderloin",
     "geocodeQuery": "Great American Music Hall, O'Farrell Street, San Francisco, California",
+    "lat": 37.78477,
+    "lng": -122.41884,
     "cost": {
       "free": false,
       "minPerPerson": null,
@@ -1663,9 +1675,7 @@
     },
     "dailyStart": null,
     "dailyEnd": null,
-    "daysOfWeek": null,
-    "lat": 37.78477,
-    "lng": -122.41884
+    "daysOfWeek": null
   },
   {
     "id": "sausalito-icb-artists-at-work-sf",
@@ -1676,6 +1686,8 @@
     "city": "Sausalito",
     "neighborhood": null,
     "geocodeQuery": "480 Gate 5 Road, Sausalito, California",
+    "lat": 37.86855,
+    "lng": -122.49944,
     "cost": {
       "free": null,
       "minPerPerson": null,
@@ -1707,9 +1719,7 @@
     },
     "dailyStart": "11:00",
     "dailyEnd": "17:00",
-    "daysOfWeek": null,
-    "lat": 37.86855,
-    "lng": -122.49944
+    "daysOfWeek": null
   },
   {
     "id": "sf-amateur-astronomers-lecture",
@@ -1720,6 +1730,8 @@
     "city": "San Francisco",
     "neighborhood": null,
     "geocodeQuery": "199 Museum Way, San Francisco, California",
+    "lat": 37.7644,
+    "lng": -122.43837,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -1753,9 +1765,7 @@
     },
     "dailyStart": "19:00",
     "dailyEnd": null,
-    "daysOfWeek": null,
-    "lat": 37.7644,
-    "lng": -122.43837
+    "daysOfWeek": null
   },
   {
     "id": "sf-war-memorial-campus-tour",
@@ -1766,6 +1776,8 @@
     "city": "San Francisco",
     "neighborhood": "Civic Center",
     "geocodeQuery": "401 Van Ness Avenue, San Francisco, California",
+    "lat": 37.77953,
+    "lng": -122.42103,
     "cost": {
       "free": false,
       "minPerPerson": 10,
@@ -1802,9 +1814,7 @@
     },
     "dailyStart": "10:00",
     "dailyEnd": "12:00",
-    "daysOfWeek": null,
-    "lat": 37.77953,
-    "lng": -122.42103
+    "daysOfWeek": null
   },
   {
     "id": "sf-pacific-orchid-exposition",
@@ -1815,6 +1825,8 @@
     "city": "San Francisco",
     "neighborhood": "Golden Gate Park",
     "geocodeQuery": "1199 9th Avenue, San Francisco, California",
+    "lat": 37.76659,
+    "lng": -122.46728,
     "cost": {
       "free": false,
       "minPerPerson": null,
@@ -1846,9 +1858,7 @@
     },
     "dailyStart": "10:00",
     "dailyEnd": null,
-    "daysOfWeek": null,
-    "lat": 37.76659,
-    "lng": -122.46728
+    "daysOfWeek": null
   },
   {
     "id": "sf-sunset-night-market",
@@ -1859,6 +1869,8 @@
     "city": "San Francisco",
     "neighborhood": "Sunset",
     "geocodeQuery": "Irving Street and 22nd Avenue, San Francisco, California",
+    "lat": 37.76319,
+    "lng": -122.48029,
     "cost": {
       "free": null,
       "minPerPerson": null,
@@ -1886,9 +1898,7 @@
     "nextDates": null,
     "dailyStart": null,
     "dailyEnd": null,
-    "daysOfWeek": null,
-    "lat": 37.76319,
-    "lng": -122.48029
+    "daysOfWeek": null
   },
   {
     "id": "sf-silent-film-festival",
@@ -1899,6 +1909,8 @@
     "city": "San Francisco",
     "neighborhood": "Castro",
     "geocodeQuery": "Castro Theatre, San Francisco, California",
+    "lat": 37.76199,
+    "lng": -122.43475,
     "cost": {
       "free": false,
       "minPerPerson": null,
@@ -1930,9 +1942,7 @@
     },
     "dailyStart": null,
     "dailyEnd": null,
-    "daysOfWeek": null,
-    "lat": 37.76199,
-    "lng": -122.43475
+    "daysOfWeek": null
   },
   {
     "id": "sf-st-patricks-day-festival",
@@ -1943,6 +1953,8 @@
     "city": "San Francisco",
     "neighborhood": "Civic Center",
     "geocodeQuery": "Civic Center Plaza, San Francisco, California",
+    "lat": 37.77925,
+    "lng": -122.41757,
     "cost": {
       "free": null,
       "minPerPerson": null,
@@ -1970,9 +1982,7 @@
     "nextDates": null,
     "dailyStart": null,
     "dailyEnd": null,
-    "daysOfWeek": null,
-    "lat": 37.77925,
-    "lng": -122.41757
+    "daysOfWeek": null
   },
   {
     "id": "sf-restaurant-week-spring",
@@ -1983,6 +1993,8 @@
     "city": "San Francisco",
     "neighborhood": null,
     "geocodeQuery": "San Francisco, California",
+    "lat": 37.78794,
+    "lng": -122.40752,
     "cost": {
       "free": null,
       "minPerPerson": null,
@@ -2014,9 +2026,7 @@
     },
     "dailyStart": null,
     "dailyEnd": null,
-    "daysOfWeek": null,
-    "lat": 37.78794,
-    "lng": -122.40752
+    "daysOfWeek": null
   },
   {
     "id": "sf-decorator-showcase",
@@ -2027,6 +2037,8 @@
     "city": "San Francisco",
     "neighborhood": null,
     "geocodeQuery": "San Francisco, California",
+    "lat": 37.78794,
+    "lng": -122.40752,
     "cost": {
       "free": false,
       "minPerPerson": null,
@@ -2058,9 +2070,7 @@
     },
     "dailyStart": null,
     "dailyEnd": null,
-    "daysOfWeek": null,
-    "lat": 37.78794,
-    "lng": -122.40752
+    "daysOfWeek": null
   },
   {
     "id": "sf-docfest",
@@ -2071,6 +2081,8 @@
     "city": "San Francisco",
     "neighborhood": null,
     "geocodeQuery": "San Francisco, California",
+    "lat": 37.78794,
+    "lng": -122.40752,
     "cost": {
       "free": null,
       "minPerPerson": null,
@@ -2102,9 +2114,7 @@
     },
     "dailyStart": null,
     "dailyEnd": null,
-    "daysOfWeek": null,
-    "lat": 37.78794,
-    "lng": -122.40752
+    "daysOfWeek": null
   },
   {
     "id": "sf-union-street-festival",
@@ -2115,6 +2125,8 @@
     "city": "San Francisco",
     "neighborhood": "Cow Hollow",
     "geocodeQuery": "Union Street and Laguna Street, San Francisco, California",
+    "lat": 37.79754,
+    "lng": -122.43058,
     "cost": {
       "free": null,
       "minPerPerson": null,
@@ -2142,9 +2154,7 @@
     "nextDates": null,
     "dailyStart": null,
     "dailyEnd": null,
-    "daysOfWeek": null,
-    "lat": 37.79754,
-    "lng": -122.43058
+    "daysOfWeek": null
   },
   {
     "id": "sf-sunday-streets",
@@ -2155,6 +2165,8 @@
     "city": "San Francisco",
     "neighborhood": "Tenderloin",
     "geocodeQuery": "Tenderloin, San Francisco, California",
+    "lat": 37.78425,
+    "lng": -122.41399,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -2189,9 +2201,7 @@
     },
     "dailyStart": null,
     "dailyEnd": null,
-    "daysOfWeek": null,
-    "lat": 37.78425,
-    "lng": -122.41399
+    "daysOfWeek": null
   },
   {
     "id": "sf-north-beach-festival",
@@ -2202,6 +2212,8 @@
     "city": "San Francisco",
     "neighborhood": "North Beach",
     "geocodeQuery": "500 Columbus Avenue, San Francisco, California",
+    "lat": 37.79979,
+    "lng": -122.40923,
     "cost": {
       "free": null,
       "minPerPerson": null,
@@ -2229,9 +2241,7 @@
     "nextDates": null,
     "dailyStart": null,
     "dailyEnd": null,
-    "daysOfWeek": null,
-    "lat": 37.79979,
-    "lng": -122.40923
+    "daysOfWeek": null
   },
   {
     "id": "sf-nihonmachi-street-fair",
@@ -2242,6 +2252,8 @@
     "city": "San Francisco",
     "neighborhood": "Japantown",
     "geocodeQuery": "Japantown Peace Plaza, San Francisco, California",
+    "lat": 37.78531,
+    "lng": -122.42977,
     "cost": {
       "free": null,
       "minPerPerson": null,
@@ -2272,9 +2284,7 @@
     },
     "dailyStart": null,
     "dailyEnd": null,
-    "daysOfWeek": null,
-    "lat": 37.78531,
-    "lng": -122.42977
+    "daysOfWeek": null
   },
   {
     "id": "sf-pistahan-parade-and-festival",
@@ -2285,6 +2295,8 @@
     "city": "San Francisco",
     "neighborhood": "SoMa",
     "geocodeQuery": "Yerba Buena Gardens, San Francisco, California",
+    "lat": 37.78465,
+    "lng": -122.40234,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -2312,9 +2324,7 @@
     "nextDates": null,
     "dailyStart": null,
     "dailyEnd": null,
-    "daysOfWeek": null,
-    "lat": 37.78465,
-    "lng": -122.40234
+    "daysOfWeek": null
   },
   {
     "id": "sf-chinatown-autumn-moon-festival",
@@ -2325,6 +2335,8 @@
     "city": "San Francisco",
     "neighborhood": "Chinatown",
     "geocodeQuery": "900 Grant Avenue, San Francisco, California",
+    "lat": 37.79524,
+    "lng": -122.40644,
     "cost": {
       "free": null,
       "minPerPerson": null,
@@ -2352,9 +2364,7 @@
     "nextDates": null,
     "dailyStart": null,
     "dailyEnd": null,
-    "daysOfWeek": null,
-    "lat": 37.79524,
-    "lng": -122.40644
+    "daysOfWeek": null
   },
   {
     "id": "sf-roadworks-steamroller-printing",
@@ -2365,6 +2375,8 @@
     "city": "San Francisco",
     "neighborhood": null,
     "geocodeQuery": "375 Rhode Island Street, San Francisco, California",
+    "lat": 37.76537,
+    "lng": -122.40241,
     "cost": {
       "free": null,
       "minPerPerson": null,
@@ -2396,9 +2408,7 @@
     },
     "dailyStart": null,
     "dailyEnd": null,
-    "daysOfWeek": null,
-    "lat": 37.76537,
-    "lng": -122.40241
+    "daysOfWeek": null
   },
   {
     "id": "sf-coffee-festival",
@@ -2409,6 +2419,8 @@
     "city": "San Francisco",
     "neighborhood": "Marina",
     "geocodeQuery": "Fort Mason Center, San Francisco, California",
+    "lat": 37.80674,
+    "lng": -122.43138,
     "cost": {
       "free": false,
       "minPerPerson": null,
@@ -2439,8 +2451,6 @@
     },
     "dailyStart": null,
     "dailyEnd": null,
-    "daysOfWeek": null,
-    "lat": 37.80674,
-    "lng": -122.43138
+    "daysOfWeek": null
   }
 ]

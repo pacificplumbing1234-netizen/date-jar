@@ -335,7 +335,7 @@
     ],
     "minutes": 75,
     "exceptions": [],
-    "lastConfirmed": "2026-12-14",
+    "lastConfirmed": "2026-12-15",
     "confirmPattern": "fort mason center for arts culture farmers market",
     "summary": "Sunday market of 50 plus farms and food makers on the Fort Mason waterfront, rain or shine.",
     "note": "Every Sunday 9:30 AM to 1:30 PM, rain or shine. Run by the California Farmers Markets Association.",
@@ -1070,7 +1070,7 @@
     ],
     "minutes": 45,
     "exceptions": [],
-    "lastConfirmed": "2026-12-14",
+    "lastConfirmed": "2026-12-15",
     "confirmPattern": "arion press public tours",
     "summary": "A 45-minute tour of a working hot-metal type foundry, letterpress shop and bindery making books by hand.",
     "note": "Tours at 1 PM and 3 PM on the third Saturday of each month. Pair it with Fort Mason's waterfront.",
@@ -1227,6 +1227,8 @@
     "city": "San Francisco",
     "neighborhood": "Mission",
     "geocodeQuery": "1062 Valencia Street, San Francisco, California",
+    "lat": 37.75579,
+    "lng": -122.42132,
     "cost": {
       "free": null,
       "minPerPerson": null,
@@ -1256,9 +1258,7 @@
     "endTime": null,
     "monthsOff": [],
     "seasonStart": null,
-    "seasonEnd": null,
-    "lat": 37.75579,
-    "lng": -122.42132
+    "seasonEnd": null
   },
   {
     "id": "sf-salsacrazy-mondays",
@@ -1269,6 +1269,8 @@
     "city": "San Francisco",
     "neighborhood": "Inner Richmond",
     "geocodeQuery": "406 Clement Street, San Francisco, California",
+    "lat": 37.78319,
+    "lng": -122.46378,
     "cost": {
       "free": false,
       "minPerPerson": 10,
@@ -1301,9 +1303,7 @@
     "endTime": "23:30",
     "monthsOff": [],
     "seasonStart": null,
-    "seasonEnd": null,
-    "lat": 37.78319,
-    "lng": -122.46378
+    "seasonEnd": null
   },
   {
     "id": "sf-waystone-monday-jazz",
@@ -1314,6 +1314,8 @@
     "city": "San Francisco",
     "neighborhood": "North Beach",
     "geocodeQuery": "1609 Powell Street, San Francisco, California",
+    "lat": 37.79945,
+    "lng": -122.41054,
     "cost": {
       "free": null,
       "minPerPerson": null,
@@ -1343,9 +1345,7 @@
     "endTime": "21:00",
     "monthsOff": [],
     "seasonStart": null,
-    "seasonEnd": null,
-    "lat": 37.79945,
-    "lng": -122.41054
+    "seasonEnd": null
   },
   {
     "id": "sf-the-function-monday-comedy",
@@ -1356,6 +1356,8 @@
     "city": "San Francisco",
     "neighborhood": "Hayes Valley",
     "geocodeQuery": "1414 Market Street, San Francisco, California",
+    "lat": 37.77627,
+    "lng": -122.4182,
     "cost": {
       "free": false,
       "minPerPerson": 20,
@@ -1385,9 +1387,7 @@
     "endTime": null,
     "monthsOff": [],
     "seasonStart": null,
-    "seasonEnd": null,
-    "lat": 37.77627,
-    "lng": -122.4182
+    "seasonEnd": null
   },
   {
     "id": "sf-dark-alleys-goth-bowling",
@@ -1398,6 +1398,8 @@
     "city": "San Francisco",
     "neighborhood": "Mission",
     "geocodeQuery": "3176 17th Street, San Francisco, California",
+    "lat": 37.76392,
+    "lng": -122.4167,
     "cost": {
       "free": false,
       "minPerPerson": 12,
@@ -1431,9 +1433,7 @@
     "endTime": "22:00",
     "monthsOff": [],
     "seasonStart": null,
-    "seasonEnd": null,
-    "lat": 37.76392,
-    "lng": -122.4167
+    "seasonEnd": null
   },
   {
     "id": "sf-pier-23-mahjong-mondays",
@@ -1444,6 +1444,8 @@
     "city": "San Francisco",
     "neighborhood": "Embarcadero",
     "geocodeQuery": "Pier 23, The Embarcadero, San Francisco, California",
+    "lat": 37.80332,
+    "lng": -122.40087,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -1473,9 +1475,7 @@
     "endTime": "19:00",
     "monthsOff": [],
     "seasonStart": null,
-    "seasonEnd": null,
-    "lat": 37.80332,
-    "lng": -122.40087
+    "seasonEnd": null
   },
   {
     "id": "sf-elixir-quiz-tuesday",
@@ -1486,6 +1486,8 @@
     "city": "San Francisco",
     "neighborhood": "Mission",
     "geocodeQuery": "3200 16th Street, San Francisco, California",
+    "lat": 37.76492,
+    "lng": -122.4243,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -1515,9 +1517,7 @@
     "endTime": null,
     "monthsOff": [],
     "seasonStart": null,
-    "seasonEnd": null,
-    "lat": 37.76492,
-    "lng": -122.4243
+    "seasonEnd": null
   },
   {
     "id": "sf-bitter-end-tuesday-trivia",
@@ -1528,6 +1528,8 @@
     "city": "San Francisco",
     "neighborhood": "Inner Richmond",
     "geocodeQuery": "441 Clement Street, San Francisco, California",
+    "lat": 37.78272,
+    "lng": -122.4641,
     "cost": {
       "free": null,
       "minPerPerson": null,
@@ -1557,9 +1559,7 @@
     "endTime": null,
     "monthsOff": [],
     "seasonStart": null,
-    "seasonEnd": null,
-    "lat": 37.78272,
-    "lng": -122.4641
+    "seasonEnd": null
   },
   {
     "id": "sf-boom-boom-room-karaoke-tuesday",
@@ -1570,6 +1570,8 @@
     "city": "San Francisco",
     "neighborhood": "Fillmore",
     "geocodeQuery": "1601 Fillmore Street, San Francisco, California",
+    "lat": 37.7846,
+    "lng": -122.43314,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -1599,9 +1601,7 @@
     "endTime": null,
     "monthsOff": [],
     "seasonStart": null,
-    "seasonEnd": null,
-    "lat": 37.7846,
-    "lng": -122.43314
+    "seasonEnd": null
   },
   {
     "id": "sf-local-edition-jazz-orchestra-tuesday",
@@ -1612,6 +1612,8 @@
     "city": "San Francisco",
     "neighborhood": "Financial District",
     "geocodeQuery": "691 Market Street, San Francisco, California",
+    "lat": 37.78757,
+    "lng": -122.4032,
     "cost": {
       "free": null,
       "minPerPerson": null,
@@ -1644,8 +1646,10 @@
     "monthsOff": [],
     "seasonStart": null,
     "seasonEnd": null,
-    "lat": 37.78757,
-    "lng": -122.4032
+    "confirmedDates": [
+      "2026-12-22",
+      "2026-12-29"
+    ]
   },
   {
     "id": "sf-comstock-saloon-tuesday-band",
@@ -1656,6 +1660,8 @@
     "city": "San Francisco",
     "neighborhood": "North Beach",
     "geocodeQuery": "155 Columbus Avenue, San Francisco, California",
+    "lat": 37.79696,
+    "lng": -122.40564,
     "cost": {
       "free": null,
       "minPerPerson": null,
@@ -1685,9 +1691,7 @@
     "endTime": "22:30",
     "monthsOff": [],
     "seasonStart": null,
-    "seasonEnd": null,
-    "lat": 37.79696,
-    "lng": -122.40564
+    "seasonEnd": null
   },
   {
     "id": "sf-specs-first-tuesday-jazz-jam",
@@ -1698,6 +1702,8 @@
     "city": "San Francisco",
     "neighborhood": "North Beach",
     "geocodeQuery": "12 William Saroyan Place, San Francisco, California",
+    "lat": 37.79764,
+    "lng": -122.40599,
     "cost": {
       "free": null,
       "minPerPerson": null,
@@ -1729,8 +1735,9 @@
     "monthsOff": [],
     "seasonStart": null,
     "seasonEnd": null,
-    "lat": 37.79764,
-    "lng": -122.40599
+    "confirmedDates": [
+      "2026-12-15"
+    ]
   },
   {
     "id": "sf-noontime-concerts-tuesday",
@@ -1741,6 +1748,8 @@
     "city": "San Francisco",
     "neighborhood": "Chinatown",
     "geocodeQuery": "660 California Street, San Francisco, California",
+    "lat": 37.79279,
+    "lng": -122.40579,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -1770,9 +1779,7 @@
     "endTime": "13:15",
     "monthsOff": [],
     "seasonStart": null,
-    "seasonEnd": null,
-    "lat": 37.79279,
-    "lng": -122.40579
+    "seasonEnd": null
   },
   {
     "id": "sf-wild-side-west-wednesday-trivia",
@@ -1783,6 +1790,8 @@
     "city": "San Francisco",
     "neighborhood": "Bernal Heights",
     "geocodeQuery": "424 Cortland Avenue, San Francisco, California",
+    "lat": 37.73903,
+    "lng": -122.41715,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -1812,9 +1821,7 @@
     "endTime": null,
     "monthsOff": [],
     "seasonStart": null,
-    "seasonEnd": null,
-    "lat": 37.73903,
-    "lng": -122.41715
+    "seasonEnd": null
   },
   {
     "id": "sf-lost-marbles-wednesday-trivia",
@@ -1825,6 +1832,8 @@
     "city": "San Francisco",
     "neighborhood": "Inner Richmond",
     "geocodeQuery": "823 Clement Street, San Francisco, California",
+    "lat": 37.78251,
+    "lng": -122.46807,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -1854,9 +1863,7 @@
     "endTime": null,
     "monthsOff": [],
     "seasonStart": null,
-    "seasonEnd": null,
-    "lat": 37.78251,
-    "lng": -122.46807
+    "seasonEnd": null
   },
   {
     "id": "sf-red-tail-bingo-wednesday",
@@ -1867,6 +1874,8 @@
     "city": "San Francisco",
     "neighborhood": "Inner Sunset",
     "geocodeQuery": "545 Irving Street, San Francisco, California",
+    "lat": 37.76403,
+    "lng": -122.46386,
     "cost": {
       "free": null,
       "minPerPerson": null,
@@ -1896,9 +1905,7 @@
     "endTime": "21:30",
     "monthsOff": [],
     "seasonStart": null,
-    "seasonEnd": null,
-    "lat": 37.76403,
-    "lng": -122.46386
+    "seasonEnd": null
   },
   {
     "id": "sf-glbt-museum-free-first-wednesday",
@@ -1909,6 +1916,8 @@
     "city": "San Francisco",
     "neighborhood": "Castro",
     "geocodeQuery": "4127 18th Street, San Francisco, California",
+    "lat": 37.76077,
+    "lng": -122.43561,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -1939,9 +1948,7 @@
     "endTime": "17:00",
     "monthsOff": [],
     "seasonStart": null,
-    "seasonEnd": null,
-    "lat": 37.76077,
-    "lng": -122.43561
+    "seasonEnd": null
   },
   {
     "id": "mill-valley-first-wednesday-history-talks-sf",
@@ -1952,6 +1959,8 @@
     "city": "Mill Valley",
     "neighborhood": null,
     "geocodeQuery": "375 Throckmorton Avenue, Mill Valley, California",
+    "lat": 37.90644,
+    "lng": -122.55478,
     "cost": {
       "free": null,
       "minPerPerson": null,
@@ -1984,9 +1993,7 @@
     "endTime": null,
     "monthsOff": [],
     "seasonStart": null,
-    "seasonEnd": null,
-    "lat": 37.90644,
-    "lng": -122.55478
+    "seasonEnd": null
   },
   {
     "id": "sf-sundance-saloon-thursday",
@@ -1997,6 +2004,8 @@
     "city": "San Francisco",
     "neighborhood": null,
     "geocodeQuery": "550 Barneveld Avenue, San Francisco, California",
+    "lat": 37.73998,
+    "lng": -122.40447,
     "cost": {
       "free": false,
       "minPerPerson": 7,
@@ -2029,9 +2038,7 @@
     "endTime": "22:30",
     "monthsOff": [],
     "seasonStart": null,
-    "seasonEnd": null,
-    "lat": 37.73998,
-    "lng": -122.40447
+    "seasonEnd": null
   },
   {
     "id": "sf-western-star-dancers-thursday",
@@ -2042,6 +2049,8 @@
     "city": "San Francisco",
     "neighborhood": null,
     "geocodeQuery": "50 Scott Street, San Francisco, California",
+    "lat": 37.76954,
+    "lng": -122.43456,
     "cost": {
       "free": null,
       "minPerPerson": null,
@@ -2071,9 +2080,7 @@
     "endTime": "21:00",
     "monthsOff": [],
     "seasonStart": null,
-    "seasonEnd": null,
-    "lat": 37.76954,
-    "lng": -122.43456
+    "seasonEnd": null
   },
   {
     "id": "sf-downtown-first-thursdays",
@@ -2084,6 +2091,8 @@
     "city": "San Francisco",
     "neighborhood": "Downtown",
     "geocodeQuery": "2nd Street and Mission Street, San Francisco, California",
+    "lat": 37.77935,
+    "lng": -122.3902,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -2114,9 +2123,7 @@
     "endTime": "22:00",
     "monthsOff": [],
     "seasonStart": null,
-    "seasonEnd": null,
-    "lat": 37.77935,
-    "lng": -122.3902
+    "seasonEnd": null
   },
   {
     "id": "sf-valencia-live",
@@ -2127,6 +2134,8 @@
     "city": "San Francisco",
     "neighborhood": "Mission",
     "geocodeQuery": "Valencia Street and 18th Street, San Francisco, California",
+    "lat": 37.76166,
+    "lng": -122.42128,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -2157,9 +2166,7 @@
     "endTime": "22:00",
     "monthsOff": [],
     "seasonStart": "05-01",
-    "seasonEnd": "10-31",
-    "lat": 37.76166,
-    "lng": -122.42128
+    "seasonEnd": "10-31"
   },
   {
     "id": "sf-museum-of-craft-and-design-free-first-thursday",
@@ -2170,6 +2177,8 @@
     "city": "San Francisco",
     "neighborhood": "Dogpatch",
     "geocodeQuery": "2569 Third Street, San Francisco, California",
+    "lat": 37.75693,
+    "lng": -122.38796,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -2200,9 +2209,7 @@
     "endTime": "17:00",
     "monthsOff": [],
     "seasonStart": null,
-    "seasonEnd": null,
-    "lat": 37.75693,
-    "lng": -122.38796
+    "seasonEnd": null
   },
   {
     "id": "sf-ata-open-screening",
@@ -2213,6 +2220,8 @@
     "city": "San Francisco",
     "neighborhood": "Mission",
     "geocodeQuery": "992 Valencia Street, San Francisco, California",
+    "lat": 37.75703,
+    "lng": -122.4214,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -2243,9 +2252,7 @@
     "endTime": null,
     "monthsOff": [],
     "seasonStart": null,
-    "seasonEnd": null,
-    "lat": 37.75703,
-    "lng": -122.4214
+    "seasonEnd": null
   },
   {
     "id": "sf-bird-and-beckett-first-thursday-poets",
@@ -2256,6 +2263,8 @@
     "city": "San Francisco",
     "neighborhood": "Glen Park",
     "geocodeQuery": "653 Chenery Street, San Francisco, California",
+    "lat": 37.7344,
+    "lng": -122.43298,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -2286,9 +2295,7 @@
     "endTime": null,
     "monthsOff": [],
     "seasonStart": null,
-    "seasonEnd": null,
-    "lat": 37.7344,
-    "lng": -122.43298
+    "seasonEnd": null
   },
   {
     "id": "sf-dance-fridays-space-550",
@@ -2299,6 +2306,8 @@
     "city": "San Francisco",
     "neighborhood": null,
     "geocodeQuery": "550 Barneveld Avenue, San Francisco, California",
+    "lat": 37.73998,
+    "lng": -122.40447,
     "cost": {
       "free": false,
       "minPerPerson": null,
@@ -2333,9 +2342,7 @@
     "endTime": "01:30",
     "monthsOff": [],
     "seasonStart": null,
-    "seasonEnd": null,
-    "lat": 37.73998,
-    "lng": -122.40447
+    "seasonEnd": null
   },
   {
     "id": "sf-medicine-for-nightmares-friday-music",
@@ -2346,6 +2353,8 @@
     "city": "San Francisco",
     "neighborhood": "Mission",
     "geocodeQuery": "3036 24th Street, San Francisco, California",
+    "lat": 37.75279,
+    "lng": -122.4127,
     "cost": {
       "free": null,
       "minPerPerson": null,
@@ -2379,8 +2388,9 @@
     "monthsOff": [],
     "seasonStart": null,
     "seasonEnd": null,
-    "lat": 37.75279,
-    "lng": -122.4127
+    "confirmedDates": [
+      "2026-12-18"
+    ]
   },
   {
     "id": "sf-bike-party",
@@ -2391,6 +2401,8 @@
     "city": "San Francisco",
     "neighborhood": null,
     "geocodeQuery": "Ferry Building, San Francisco, California",
+    "lat": 37.79555,
+    "lng": -122.39347,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -2422,9 +2434,7 @@
     "endTime": null,
     "monthsOff": [],
     "seasonStart": null,
-    "seasonEnd": null,
-    "lat": 37.79555,
-    "lng": -122.39347
+    "seasonEnd": null
   },
   {
     "id": "sf-critical-mass",
@@ -2435,6 +2445,8 @@
     "city": "San Francisco",
     "neighborhood": "Embarcadero",
     "geocodeQuery": "Embarcadero Plaza, San Francisco, California",
+    "lat": 37.7949,
+    "lng": -122.39495,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -2465,9 +2477,7 @@
     "endTime": null,
     "monthsOff": [],
     "seasonStart": null,
-    "seasonEnd": null,
-    "lat": 37.7949,
-    "lng": -122.39495
+    "seasonEnd": null
   },
   {
     "id": "sf-castro-art-walk",
@@ -2478,6 +2488,8 @@
     "city": "San Francisco",
     "neighborhood": "Castro",
     "geocodeQuery": "Castro Street and 18th Street, San Francisco, California",
+    "lat": 37.76096,
+    "lng": -122.4353,
     "cost": {
       "free": null,
       "minPerPerson": null,
@@ -2510,9 +2522,7 @@
     "endTime": "20:00",
     "monthsOff": [],
     "seasonStart": null,
-    "seasonEnd": null,
-    "lat": 37.76096,
-    "lng": -122.4353
+    "seasonEnd": null
   },
   {
     "id": "castro-night-market-sf",
@@ -2523,6 +2533,8 @@
     "city": "San Francisco",
     "neighborhood": "Castro",
     "geocodeQuery": "18th Street and Castro Street, San Francisco, California",
+    "lat": 37.7611,
+    "lng": -122.42819,
     "cost": {
       "free": null,
       "minPerPerson": null,
@@ -2556,9 +2568,7 @@
       12
     ],
     "seasonStart": null,
-    "seasonEnd": null,
-    "lat": 37.7611,
-    "lng": -122.42819
+    "seasonEnd": null
   },
   {
     "id": "sf-nike-missile-site-first-saturday",
@@ -2569,6 +2579,8 @@
     "city": "Sausalito",
     "neighborhood": "Marin Headlands",
     "geocodeQuery": "Nike Missile Site SF-88, Marin County, California",
+    "lat": 37.82753,
+    "lng": -122.52713,
     "cost": {
       "free": null,
       "minPerPerson": null,
@@ -2598,9 +2610,7 @@
     "endTime": "15:00",
     "monthsOff": [],
     "seasonStart": null,
-    "seasonEnd": null,
-    "lat": 37.82753,
-    "lng": -122.52713
+    "seasonEnd": null
   },
   {
     "id": "sf-free-fly-casting-lessons",
@@ -2611,6 +2621,8 @@
     "city": "San Francisco",
     "neighborhood": "Golden Gate Park",
     "geocodeQuery": "1232 John F Kennedy Drive, San Francisco, California",
+    "lat": 37.76919,
+    "lng": -122.49629,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -2642,9 +2654,7 @@
     "endTime": "12:00",
     "monthsOff": [],
     "seasonStart": null,
-    "seasonEnd": null,
-    "lat": 37.76919,
-    "lng": -122.49629
+    "seasonEnd": null
   },
   {
     "id": "sf-secondhand-saturdays",
@@ -2655,6 +2665,8 @@
     "city": "San Francisco",
     "neighborhood": "Outer Sunset",
     "geocodeQuery": "1920 37th Avenue, San Francisco, California",
+    "lat": 37.75108,
+    "lng": -122.49549,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -2685,9 +2697,7 @@
     "endTime": "16:00",
     "monthsOff": [],
     "seasonStart": "04-01",
-    "seasonEnd": "11-30",
-    "lat": 37.75108,
-    "lng": -122.49549
+    "seasonEnd": "11-30"
   },
   {
     "id": "sf-sundance-saloon-sunday",
@@ -2698,6 +2708,8 @@
     "city": "San Francisco",
     "neighborhood": null,
     "geocodeQuery": "550 Barneveld Avenue, San Francisco, California",
+    "lat": 37.73998,
+    "lng": -122.40447,
     "cost": {
       "free": false,
       "minPerPerson": 7,
@@ -2727,9 +2739,7 @@
     "endTime": "22:30",
     "monthsOff": [],
     "seasonStart": null,
-    "seasonEnd": null,
-    "lat": 37.73998,
-    "lng": -122.40447
+    "seasonEnd": null
   },
   {
     "id": "sf-bird-and-beckett-sunday-jazz",
@@ -2740,6 +2750,8 @@
     "city": "San Francisco",
     "neighborhood": "Glen Park",
     "geocodeQuery": "653 Chenery Street, San Francisco, California",
+    "lat": 37.7344,
+    "lng": -122.43298,
     "cost": {
       "free": null,
       "minPerPerson": null,
@@ -2770,9 +2782,7 @@
     "endTime": null,
     "monthsOff": [],
     "seasonStart": null,
-    "seasonEnd": null,
-    "lat": 37.7344,
-    "lng": -122.43298
+    "seasonEnd": null
   },
   {
     "id": "sf-lucky-horseshoe-sunday-bluegrass",
@@ -2783,6 +2793,8 @@
     "city": "San Francisco",
     "neighborhood": "Bernal Heights",
     "geocodeQuery": "453 Cortland Avenue, San Francisco, California",
+    "lat": 37.73925,
+    "lng": -122.41678,
     "cost": {
       "free": null,
       "minPerPerson": null,
@@ -2812,9 +2824,7 @@
     "endTime": "19:00",
     "monthsOff": [],
     "seasonStart": null,
-    "seasonEnd": null,
-    "lat": 37.73925,
-    "lng": -122.41678
+    "seasonEnd": null
   },
   {
     "id": "sf-pier-23-sunday-blues-jam",
@@ -2825,6 +2835,8 @@
     "city": "San Francisco",
     "neighborhood": "Embarcadero",
     "geocodeQuery": "Pier 23, The Embarcadero, San Francisco, California",
+    "lat": 37.80332,
+    "lng": -122.40087,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -2854,9 +2866,7 @@
     "endTime": "19:00",
     "monthsOff": [],
     "seasonStart": null,
-    "seasonEnd": null,
-    "lat": 37.80332,
-    "lng": -122.40087
+    "seasonEnd": null
   },
   {
     "id": "sf-octagon-house-second-sunday",
@@ -2867,6 +2877,8 @@
     "city": "San Francisco",
     "neighborhood": "Cow Hollow",
     "geocodeQuery": "2645 Gough Street, San Francisco, California",
+    "lat": 37.7978,
+    "lng": -122.42744,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -2900,9 +2912,7 @@
       12
     ],
     "seasonStart": null,
-    "seasonEnd": null,
-    "lat": 37.7978,
-    "lng": -122.42744
+    "seasonEnd": null
   },
   {
     "id": "sf-octagon-house-fourth-sunday",
@@ -2913,6 +2923,8 @@
     "city": "San Francisco",
     "neighborhood": "Cow Hollow",
     "geocodeQuery": "2645 Gough Street, San Francisco, California",
+    "lat": 37.7978,
+    "lng": -122.42744,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -2946,9 +2958,7 @@
       12
     ],
     "seasonStart": null,
-    "seasonEnd": null,
-    "lat": 37.7978,
-    "lng": -122.42744
+    "seasonEnd": null
   },
   {
     "id": "sf-outer-sunset-farmers-market",
@@ -2959,6 +2969,8 @@
     "city": "San Francisco",
     "neighborhood": "Outer Sunset",
     "geocodeQuery": "1920 37th Avenue, San Francisco, California",
+    "lat": 37.75108,
+    "lng": -122.49549,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -2988,9 +3000,7 @@
     "endTime": "14:00",
     "monthsOff": [],
     "seasonStart": null,
-    "seasonEnd": null,
-    "lat": 37.75108,
-    "lng": -122.49549
+    "seasonEnd": null
   },
   {
     "id": "sf-inner-sunset-flea-market",
@@ -3001,6 +3011,8 @@
     "city": "San Francisco",
     "neighborhood": "Inner Sunset",
     "geocodeQuery": "1000 Irving Street, San Francisco, California",
+    "lat": 37.76407,
+    "lng": -122.46871,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -3031,8 +3043,6 @@
     "endTime": "16:00",
     "monthsOff": [],
     "seasonStart": "04-01",
-    "seasonEnd": "11-30",
-    "lat": 37.76407,
-    "lng": -122.46871
+    "seasonEnd": "11-30"
   }
 ]

@@ -1,39 +1,6 @@
 {
-  "generatedAt": "2026-12-15T10:06:00.332Z",
+  "generatedAt": "2026-12-16T05:57:52.661Z",
   "events": [
-    {
-      "id": "ev-a6ec095b9c",
-      "kind": "dinner-out",
-      "title": "Wit & Wisdom Wine Dinner Series (Sonoma)",
-      "occurrences": [
-        {
-          "start": "2026-12-16T01:00:00.000Z",
-          "end": "2026-12-16T05:00:00.000Z"
-        }
-      ],
-      "venue": "Wit & Wisdom",
-      "city": "Sonoma",
-      "neighborhood": null,
-      "zone": "pt-sonoma-plaza",
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "romantic"
-      ],
-      "minutes": null,
-      "dateScore": 6,
-      "summary": "Tasting menu with Gundlach Bundschu wine pairings, served nightly through December 19.",
-      "url": "https://www.gunbun.com/event/wit-wisdom-wine-dinner/",
-      "source": "gunbun",
-      "sponsored": false,
-      "firstSeen": "2026-12-13"
-    },
     {
       "id": "ev-671a7faa5d",
       "kind": "live-music",
@@ -70,6 +37,41 @@
       "source": "adoberoadwines",
       "sponsored": false,
       "firstSeen": "2026-12-13"
+    },
+    {
+      "id": "ev-b488423827",
+      "kind": "dinner-out",
+      "title": "French Speakers Community Dinner",
+      "occurrences": [
+        {
+          "start": "2026-12-18T01:00:00.000Z",
+          "end": "2026-12-18T03:00:00.000Z"
+        }
+      ],
+      "venue": "Aqus Café",
+      "address": "189 H Street, Petaluma",
+      "city": "Petaluma",
+      "neighborhood": null,
+      "zone": "pt-downtown-petaluma",
+      "cost": {
+        "free": true,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "cozy"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "A free French-speaking community dinner at a long table, open to all levels.",
+      "url": "https://www.aquscommunity.org/event/french_oct/2026-12-17/",
+      "source": "aqus-community",
+      "sponsored": false,
+      "firstSeen": "2026-12-15"
     },
     {
       "id": "ev-8c3aeb6cd1",
@@ -176,6 +178,41 @@
       "source": "gloriaferrer",
       "sponsored": false,
       "firstSeen": "2026-12-13"
+    },
+    {
+      "id": "ev-86b794da00",
+      "kind": "live-music",
+      "title": "Sugar Moon with Larry Goldfield",
+      "occurrences": [
+        {
+          "start": "2026-12-19T02:00:00.000Z",
+          "end": "2026-12-19T04:00:00.000Z"
+        }
+      ],
+      "venue": "Aqus Café",
+      "address": "189 H Street, Petaluma",
+      "city": "Petaluma",
+      "neighborhood": null,
+      "zone": "pt-downtown-petaluma",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "romantic"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "Sugar Moon plays western swing, gypsy jazz, country and blues at Aqus Café.",
+      "url": "https://www.aquscommunity.org/event/__trashed-9/2026-12-18/",
+      "source": "aqus-community",
+      "sponsored": false,
+      "firstSeen": "2026-12-15"
     },
     {
       "id": "ev-e7b3e91b03",
@@ -356,6 +393,40 @@
       "firstSeen": "2026-12-13"
     },
     {
+      "id": "ev-b9862058a7",
+      "kind": "seasonal",
+      "title": "7th Street Caroling",
+      "occurrences": [
+        {
+          "start": "2026-12-20T23:00:00.000Z",
+          "end": "2026-12-21T02:00:00.000Z"
+        }
+      ],
+      "venue": null,
+      "city": "Petaluma",
+      "neighborhood": null,
+      "zone": "pt-downtown-petaluma",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "either",
+      "vibes": [
+        "social",
+        "cozy"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "Walk up to 507 7th Street and sing carols with neighbors during the afternoon.",
+      "url": "https://www.aquscommunity.org/event/7th-street-caroling/",
+      "source": "aqus-community",
+      "sponsored": false,
+      "firstSeen": "2026-12-15"
+    },
+    {
       "id": "ev-358714b9ff",
       "kind": "live-music",
       "title": "Dave Koz and Friends Christmas Tour 2026 🔑",
@@ -389,6 +460,41 @@
       "source": "lutherburbankcenter",
       "sponsored": false,
       "firstSeen": "2026-12-13"
+    },
+    {
+      "id": "ev-b45920c84a",
+      "kind": "live-music",
+      "title": "The Haas Family Annual Concert",
+      "occurrences": [
+        {
+          "start": "2026-12-27T02:00:00.000Z",
+          "end": "2026-12-27T04:00:00.000Z"
+        }
+      ],
+      "venue": "Aqus Café",
+      "address": "189 H Street, Petaluma",
+      "city": "Petaluma",
+      "neighborhood": null,
+      "zone": "pt-downtown-petaluma",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "cozy",
+        "social"
+      ],
+      "minutes": 120,
+      "dateScore": 7,
+      "summary": "The Haas Family sings and plays guitar in their annual year-end concert at Aqus Cafe.",
+      "url": "https://www.aquscommunity.org/event/the-haas-family-annual-concert/",
+      "source": "aqus-community",
+      "sponsored": false,
+      "firstSeen": "2026-12-15"
     },
     {
       "id": "ev-97ba6fac0c",

@@ -1,67 +1,48 @@
 {
   "date": "2026-12-15",
   "area": "chico",
-  "startedAt": "2026-12-15T10:06:00.332Z",
+  "startedAt": "2026-12-16T05:57:52.661Z",
   "dry": false,
   "model": "claude-haiku-5-5",
-  "tag": {
-    "input": 4,
-    "batches": 1,
-    "failedBatches": 0,
-    "skipped": 0,
-    "tagged": 4,
-    "kept": 3
-  },
   "pages": {
-    "asked": 3,
+    "asked": 0,
     "times": 0,
     "prices": 0,
     "places": 0,
     "matched": 0,
-    "again": 3,
+    "again": 0,
     "off": 0,
     "notAllowed": 0,
     "failed": 0,
     "waiting": 0
   },
   "counts": {
-    "inbox": 73,
-    "undated": 44,
-    "past": 2,
+    "inbox": 1,
+    "undated": 0,
+    "past": 0,
     "tooFar": 1,
     "hidden": 0,
-    "confirmedRules": 7,
-    "listings": 19
+    "confirmedRules": 0,
+    "listings": 0
   },
-  "newEvents": [
-    "7 [dance] Silent Disco (ch-chico)",
-    "8 [live-music-free] Garrett Gray & Perpetual Drifters (ch-chico)",
-    "8 [live-music-free] Whiskey River Band (ch-chico)"
-  ],
-  "rejected": [
-    "3 The MistleTones: Family holiday show, bring the family"
-  ],
-  "confirmedRules": [
-    "golden-beaver-wednesday-trivia-chico 2026-12-16",
-    "golden-beaver-wednesday-trivia-chico 2026-12-23",
-    "golden-beaver-wednesday-trivia-chico 2026-12-30",
-    "golden-beaver-wednesday-trivia-chico 2026-12-26"
-  ],
+  "newEvents": [],
+  "rejected": [],
+  "confirmedRules": [],
   "unknownZones": [],
   "totals": {
     "events": 16,
     "next14Days": 15
   },
   "usage": {
-    "calls": 1,
-    "inputTokens": 910,
-    "outputTokens": 2108,
+    "calls": 0,
+    "inputTokens": 0,
+    "outputTokens": 0,
     "cacheReadTokens": 0,
-    "cacheWriteTokens": 3593,
-    "estimatedCostUsd": 0.0016
+    "cacheWriteTokens": 0,
+    "estimatedCostUsd": 0
   },
   "warnings": [
     "only 15 date-worthy events in the next 14 days (target 25). If this lasts three days, add sources before loosening the bar."
   ],
-  "finishedAt": "2026-12-15T10:06:14.534Z"
+  "finishedAt": "2026-12-16T05:57:52.713Z"
 }

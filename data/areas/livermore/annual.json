@@ -1147,6 +1147,8 @@
     "city": "Livermore",
     "neighborhood": "Downtown",
     "geocodeQuery": "First Street, Livermore, California",
+    "lat": 37.67956,
+    "lng": -121.77553,
     "cost": {
       "free": null,
       "minPerPerson": null,
@@ -1178,9 +1180,7 @@
     },
     "dailyStart": "11:00",
     "dailyEnd": "17:00",
-    "daysOfWeek": null,
-    "lat": 37.67956,
-    "lng": -121.77553
+    "daysOfWeek": null
   },
   {
     "id": "terroir-at-the-table-livermore",
@@ -1191,6 +1191,8 @@
     "city": "Livermore",
     "neighborhood": null,
     "geocodeQuery": "81 South Livermore Avenue, Livermore, California",
+    "lat": 37.68212,
+    "lng": -121.76875,
     "cost": {
       "free": null,
       "minPerPerson": null,
@@ -1222,9 +1224,7 @@
     },
     "dailyStart": "17:30",
     "dailyEnd": "21:00",
-    "daysOfWeek": null,
-    "lat": 37.68212,
-    "lng": -121.76875
+    "daysOfWeek": null
   },
   {
     "id": "san-ramon-culture-in-the-community",
@@ -1235,6 +1235,8 @@
     "city": "San Ramon",
     "neighborhood": null,
     "geocodeQuery": "17011 Bollinger Canyon Road, San Ramon, California",
+    "lat": 37.7534,
+    "lng": -121.91019,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -1266,9 +1268,7 @@
     },
     "dailyStart": "12:00",
     "dailyEnd": "16:00",
-    "daysOfWeek": null,
-    "lat": 37.7534,
-    "lng": -121.91019
+    "daysOfWeek": null
   },
   {
     "id": "danville-wreath-walk",
@@ -1279,6 +1279,8 @@
     "city": "Danville",
     "neighborhood": "Downtown",
     "geocodeQuery": "Hartz Avenue, Danville, California",
+    "lat": 37.82376,
+    "lng": -122.00206,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -1312,9 +1314,7 @@
     },
     "dailyStart": null,
     "dailyEnd": null,
-    "daysOfWeek": null,
-    "lat": 37.82376,
-    "lng": -122.00206
+    "daysOfWeek": null
   },
   {
     "id": "danville-holiday-music-at-the-plaza",
@@ -1325,6 +1325,8 @@
     "city": "Danville",
     "neighborhood": "Downtown",
     "geocodeQuery": "West Prospect Avenue, Danville, California",
+    "lat": 37.81838,
+    "lng": -122.00281,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -1358,9 +1360,7 @@
     "dailyEnd": "15:00",
     "daysOfWeek": [
       6
-    ],
-    "lat": 37.81838,
-    "lng": -122.00281
+    ]
   },
   {
     "id": "dublin-night-market-st-pats-row",
@@ -1371,6 +1371,8 @@
     "city": "Dublin",
     "neighborhood": "Downtown Dublin",
     "geocodeQuery": "Saint Patrick Way, Dublin, California",
+    "lat": 37.70201,
+    "lng": -121.93019,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -1402,8 +1404,6 @@
     "nextDates": null,
     "dailyStart": null,
     "dailyEnd": null,
-    "daysOfWeek": null,
-    "lat": 37.70201,
-    "lng": -121.93019
+    "daysOfWeek": null
   }
 ]

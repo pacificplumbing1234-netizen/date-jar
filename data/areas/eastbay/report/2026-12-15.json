@@ -1,106 +1,72 @@
 {
   "date": "2026-12-15",
   "area": "eastbay",
-  "startedAt": "2026-12-15T10:06:00.332Z",
+  "startedAt": "2026-12-16T05:57:52.661Z",
   "dry": false,
   "model": "claude-haiku-5-5",
   "tag": {
-    "input": 37,
-    "batches": 2,
+    "input": 16,
+    "batches": 1,
     "failedBatches": 0,
     "skipped": 0,
-    "tagged": 37,
-    "kept": 27
+    "tagged": 16,
+    "kept": 12
   },
   "pages": {
-    "asked": 37,
-    "times": 17,
+    "asked": 13,
+    "times": 11,
     "prices": 2,
-    "places": 22,
-    "matched": 6,
-    "again": 10,
+    "places": 12,
+    "matched": 2,
+    "again": 1,
     "off": 0,
     "notAllowed": 0,
     "failed": 0,
     "waiting": 0
   },
   "counts": {
-    "inbox": 55,
+    "inbox": 21,
     "undated": 0,
-    "past": 3,
+    "past": 1,
     "tooFar": 1,
     "hidden": 0,
-    "confirmedRules": 9,
-    "listings": 42
+    "confirmedRules": 0,
+    "listings": 19
   },
   "newEvents": [
-    "9 [art-walk] 2nd Friday Art Walk | Oakland & Alameda (oakland)",
-    "9 [free-museum-day] MoAD: Museum of the African Diaspora Free Museum Day (san-francisco)",
-    "8 [live-music] 2026 Christmas at the Cathedral (oakland)",
-    "8 [live-music] A Chanticleer Christmas - Oakland (oakland)",
-    "8 [comedy-show] Ali Siddiq: The Custom Fit Tour (uptown-oakland)",
-    "7 [comedy-show] All Out Comedy Soft Opening Shows (oakland)",
-    "8 [live-music] Candlelight: Christmas Carols on Strings (oakland)",
-    "8 [live-music] Candlelight: Christmas Classics (oakland)",
-    "7 [comedy-show] Friday Night Funnies (oakland)",
-    "8 [food-truck-night] Friday Nights at OMCA with Off The Grid (oakland-chinatown)",
-    "7 [comedy-show] Thursday Comedy Workout (oakland)",
-    "7 [live-music] 27th Annual \"BlackXMass\" Christmas/ Solstice Variety Show (san-francisco)",
-    "7 [dance] Sober New Year's Eve Party 2027 (san-francisco)",
-    "7 [gallery-opening] Tangent: A Survey Exhibition of Bay Area Photojournalists (unknown)",
-    "7 [cooking-class] Free Art Workshop: Identity Maps (unknown)",
-    "7 [cooking-class] Free Art Workshop: Reimagined Landscape Collage (unknown)",
-    "7 [cooking-class] Free Art Workshop: Shadow Puppets (unknown)",
-    "9 [gallery-opening] Charles Goldman: Bellow (san-francisco)",
-    "6 [botanical-garden] Tour the Gardens at the Alameda County Agricultural History Center (hayward)",
-    "7 [seasonal] Temescal Arts Community Presents \"Artists Gone Wild\" Art Show & Holiday Fair (temescal)",
-    "7 [seasonal] Temescal Arts Community Presents: Holiday Fun & Art Show (temescal)",
-    "8 [live-music] Christmas at the Cathedral Featuring Jamal Roberts (temescal)",
-    "6 [seasonal] Kwanzaa Celebration (temescal)",
-    "8 [live-music] Ritual of Endurance - Yalda Night (park-street-alameda)",
-    "6 [street-fair] Saturday @ The Avenue: Holiday Edition (park-street-alameda)",
-    "7 [dance] Midnight at Nine: New Year's Eve at Park Station (park-street-alameda)",
-    "8 [live-music] Rockin' Into the New Year @ Alameda Theatre (park-street-alameda)"
+    "9 [comedy-show] Secret Guest List: Cobb's Free Comedy Nights (sf-north-beach)",
+    "7 [comedy-show] Comedy Machine (oakland)",
+    "6 [comedy-show] Critical Hit Comedy (oakland)",
+    "9 [holiday-market-lights] \"Nights of Wonder\" Rob Garza (Thievery Corporation) DJs at SF's Free Holiday Market Under the Redwoods (san-francisco)",
+    "9 [holiday-market-lights] Nights of Wonder 2026: SF's Free Holiday Market Under the Redwoods (san-francisco)",
+    "9 [outdoor-movie] Nights of Wonder 2026: Christmas \"Grinch\" Outdoor Movie + Night Market Under the Redwoods (san-francisco)",
+    "9 [outdoor-movie] Nights of Wonder 2026: Xmas Eve \"Elf\" Outdoor Movie + Night Market Under the Redwoods (san-francisco)",
+    "9 [theater] Nights of Wonder 2026: SF Playhouse \"Rent\" + Night Market Under the Redwoods (sf-union-square)",
+    "9 [live-music-free] Nights of Wonder 2026: Billie Holiday Xmas Jazz Concert + Night Market Under the Redwoods (san-francisco)",
+    "9 [outdoor-movie] Nights of Wonder 2026: \"Home Alone\" Outdoor Movie Night + Night Market Under the Redwoods (san-francisco)",
+    "7 [comedy-show] HELLA510 Oakland Comedy Nights (oakland)",
+    "6 [live-music] Melba's Kitchen - Oakland (jack-london-square)"
   ],
   "rejected": [
-    "4 Sweatercon \"Ugly Sweater\" Pub Crawl 2026: Mostly promotion for a pub crawl company",
-    "4 Community Yoga: Routine weekly yoga class, not a date outing",
-    "4 Karaoke Night with Root'd in the 510: Recurring cannabis venue night, mostly promotion",
-    "4 Senior Toakland: Recurring cannabis venue night, mostly promotion",
-    "4 Lake Chalet: After Dark Happy Hour: Restaurant promotion for a regular happy hour",
-    "2 Free 2027 Bot-Lympics: Robot Basketball Hockey + Racing: Kids and family robotics event, outside the East Bay",
-    "2 Free Art Workshop: Play Sculpture: Online-only event",
-    "2 Keep Their Name: Senior Resource & Health Fair: Health fair for seniors",
-    "1 Fairyland Toddler Storytime: Toddler storytime, plainly for young children",
-    "0 Offices Closed for Holiday Break: Not an event: office closure notice"
+    "4 Holiday Fiesta & Toy Drive at Café Suspiro: Mostly a store sale and toy drive",
+    "3 Calli: The Art of Xicanx Peoples: Long-running exhibit, not a dated night out",
+    "3 The Banksy Exhibit: Long-running exhibit across several weeks",
+    "2 Holidays Breads + Freshly Baked Gifts: Bakery promotion for regular shop offerings"
   ],
-  "confirmedRules": [
-    "midwinter-revels-hayward 2026-12-17",
-    "midwinter-revels-hayward 2026-12-18",
-    "midwinter-revels-hayward 2026-12-19",
-    "midwinter-revels-hayward 2026-12-20",
-    "east-bay-old-time-square-dance-berkeley 2026-12-18",
-    "contra-dance-first-wednesday-berkeley 2026-12-16",
-    "contra-dance-first-wednesday-berkeley 2026-12-30"
-  ],
-  "unknownZones": [
-    "Tangent: A Survey Exhibition of Bay Area Photojournalists",
-    "Free Art Workshop: Identity Maps",
-    "Free Art Workshop: Reimagined Landscape Collage",
-    "Free Art Workshop: Shadow Puppets"
-  ],
+  "confirmedRules": [],
+  "unknownZones": [],
   "totals": {
-    "events": 63,
-    "next14Days": 47
+    "events": 74,
+    "next14Days": 57
   },
   "usage": {
-    "calls": 3,
-    "inputTokens": 9080,
-    "outputTokens": 23554,
+    "calls": 1,
+    "inputTokens": 3185,
+    "outputTokens": 9386,
     "cacheReadTokens": 0,
-    "cacheWriteTokens": 10787,
-    "estimatedCostUsd": 0.014
+    "cacheWriteTokens": 3616,
+    "estimatedCostUsd": 0.0055
   },
   "warnings": [],
-  "finishedAt": "2026-12-15T10:07:40.117Z"
+  "finishedAt": "2026-12-16T05:58:38.849Z"
 }

@@ -744,6 +744,8 @@
     "city": "Kenwood",
     "neighborhood": null,
     "geocodeQuery": "2605 Adobe Canyon Road, Kenwood, California",
+    "lat": 38.43722,
+    "lng": -122.5161,
     "cost": {
       "free": false,
       "minPerPerson": 18,
@@ -785,9 +787,7 @@
     },
     "dailyStart": "19:00",
     "dailyEnd": "22:00",
-    "daysOfWeek": null,
-    "lat": 38.43722,
-    "lng": -122.5161
+    "daysOfWeek": null
   },
   {
     "id": "ferguson-observatory-sips-and-stars-kenwood",
@@ -798,6 +798,8 @@
     "city": "Kenwood",
     "neighborhood": null,
     "geocodeQuery": "2605 Adobe Canyon Road, Kenwood, California",
+    "lat": 38.43722,
+    "lng": -122.5161,
     "cost": {
       "free": false,
       "minPerPerson": 63,
@@ -832,9 +834,7 @@
     },
     "dailyStart": "16:30",
     "dailyEnd": "19:00",
-    "daysOfWeek": null,
-    "lat": 38.43722,
-    "lng": -122.5161
+    "daysOfWeek": null
   },
   {
     "id": "ferguson-observatory-cosmos-and-cocoa-kenwood",
@@ -845,6 +845,8 @@
     "city": "Kenwood",
     "neighborhood": null,
     "geocodeQuery": "2605 Adobe Canyon Road, Kenwood, California",
+    "lat": 38.43722,
+    "lng": -122.5161,
     "cost": {
       "free": false,
       "minPerPerson": 50,
@@ -881,9 +883,7 @@
     },
     "dailyStart": "18:00",
     "dailyEnd": "21:00",
-    "daysOfWeek": null,
-    "lat": 38.43722,
-    "lng": -122.5161
+    "daysOfWeek": null
   },
   {
     "id": "ferguson-observatory-summer-solstice-soiree-kenwood",
@@ -894,6 +894,8 @@
     "city": "Kenwood",
     "neighborhood": null,
     "geocodeQuery": "2605 Adobe Canyon Road, Kenwood, California",
+    "lat": 38.43722,
+    "lng": -122.5161,
     "cost": {
       "free": false,
       "minPerPerson": 50,
@@ -924,9 +926,7 @@
     },
     "dailyStart": "20:30",
     "dailyEnd": "23:00",
-    "daysOfWeek": null,
-    "lat": 38.43722,
-    "lng": -122.5161
+    "daysOfWeek": null
   },
   {
     "id": "jack-london-first-day-summit-hike-glen-ellen",
@@ -937,6 +937,8 @@
     "city": "Glen Ellen",
     "neighborhood": null,
     "geocodeQuery": "2400 London Ranch Road, Glen Ellen, California",
+    "lat": 38.34489,
+    "lng": -122.55536,
     "cost": {
       "free": false,
       "minPerPerson": 15,
@@ -968,9 +970,7 @@
     },
     "dailyStart": "10:00",
     "dailyEnd": "15:00",
-    "daysOfWeek": null,
-    "lat": 38.34489,
-    "lng": -122.55536
+    "daysOfWeek": null
   },
   {
     "id": "armstrong-redwoods-first-day-walk-guerneville",
@@ -981,6 +981,8 @@
     "city": "Guerneville",
     "neighborhood": null,
     "geocodeQuery": "17000 Armstrong Woods Road, Guerneville, California",
+    "lat": 38.53711,
+    "lng": -123.00386,
     "cost": {
       "free": null,
       "minPerPerson": null,
@@ -1012,9 +1014,7 @@
     },
     "dailyStart": "10:00",
     "dailyEnd": "13:00",
-    "daysOfWeek": null,
-    "lat": 38.53711,
-    "lng": -123.00386
+    "daysOfWeek": null
   },
   {
     "id": "siff-monthly-screening-sebastiani-sonoma",
@@ -1025,6 +1025,8 @@
     "city": "Sonoma",
     "neighborhood": "Sonoma Plaza",
     "geocodeQuery": "476 1st Street East, Sonoma, California",
+    "lat": 38.29227,
+    "lng": -122.45648,
     "cost": {
       "free": false,
       "minPerPerson": null,
@@ -1066,9 +1068,7 @@
     },
     "dailyStart": "19:00",
     "dailyEnd": null,
-    "daysOfWeek": null,
-    "lat": 38.29227,
-    "lng": -122.45648
+    "daysOfWeek": null
   },
   {
     "id": "hall-of-the-above-secret-sessions-petaluma",
@@ -1079,6 +1079,8 @@
     "city": "Petaluma",
     "neighborhood": "Downtown",
     "geocodeQuery": "199 Petaluma Boulevard North, Petaluma, California",
+    "lat": 38.23553,
+    "lng": -122.64132,
     "cost": {
       "free": false,
       "minPerPerson": 20,
@@ -1115,8 +1117,11 @@
     "dailyStart": "19:00",
     "dailyEnd": "20:00",
     "daysOfWeek": null,
-    "lat": 38.23553,
-    "lng": -122.64132
+    "confirmedDates": [
+      "2027-01-14",
+      "2027-02-11",
+      "2027-03-11"
+    ]
   },
   {
     "id": "film-fest-petaluma",
@@ -1127,6 +1132,8 @@
     "city": "Petaluma",
     "neighborhood": "Downtown",
     "geocodeQuery": "Mystic Theatre, Petaluma, California",
+    "lat": 38.23336,
+    "lng": -122.64009,
     "cost": {
       "free": false,
       "minPerPerson": null,
@@ -1155,9 +1162,7 @@
     "nextDates": null,
     "dailyStart": null,
     "dailyEnd": null,
-    "daysOfWeek": null,
-    "lat": 38.23336,
-    "lng": -122.64009
+    "daysOfWeek": null
   },
   {
     "id": "healdsburg-jazz-winterfest",
@@ -1168,6 +1173,8 @@
     "city": "Healdsburg",
     "neighborhood": null,
     "geocodeQuery": "Healdsburg Plaza, Healdsburg, California",
+    "lat": 38.6108,
+    "lng": -122.87007,
     "cost": {
       "free": false,
       "minPerPerson": null,
@@ -1199,9 +1206,7 @@
     },
     "dailyStart": null,
     "dailyEnd": null,
-    "daysOfWeek": null,
-    "lat": 38.6108,
-    "lng": -122.87007
+    "daysOfWeek": null
   },
   {
     "id": "sonoma-county-bluegrass-folk-festival-sebastopol",
@@ -1212,6 +1217,8 @@
     "city": "Sebastopol",
     "neighborhood": null,
     "geocodeQuery": "Sebastopol Community Cultural Center, Sebastopol, California",
+    "lat": 38.40843,
+    "lng": -122.81997,
     "cost": {
       "free": false,
       "minPerPerson": null,
@@ -1243,9 +1250,7 @@
     },
     "dailyStart": null,
     "dailyEnd": null,
-    "daysOfWeek": null,
-    "lat": 38.40843,
-    "lng": -122.81997
+    "daysOfWeek": null
   },
   {
     "id": "sebastopol-documentary-film-festival",
@@ -1256,6 +1261,8 @@
     "city": "Sebastopol",
     "neighborhood": null,
     "geocodeQuery": "Sebastopol, Sonoma County, California",
+    "lat": 38.4021,
+    "lng": -122.82422,
     "cost": {
       "free": null,
       "minPerPerson": null,
@@ -1287,9 +1294,7 @@
     },
     "dailyStart": null,
     "dailyEnd": null,
-    "daysOfWeek": null,
-    "lat": 38.4021,
-    "lng": -122.82422
+    "daysOfWeek": null
   },
   {
     "id": "sonoma-community-center-chili-bowl",
@@ -1300,6 +1305,8 @@
     "city": "Sonoma",
     "neighborhood": null,
     "geocodeQuery": "276 East Napa Street, Sonoma, California",
+    "lat": 38.29172,
+    "lng": -122.45269,
     "cost": {
       "free": false,
       "minPerPerson": 38,
@@ -1331,9 +1338,7 @@
     },
     "dailyStart": "11:30",
     "dailyEnd": "19:00",
-    "daysOfWeek": null,
-    "lat": 38.29172,
-    "lng": -122.45269
+    "daysOfWeek": null
   },
   {
     "id": "pliny-the-younger-release-santa-rosa",
@@ -1344,6 +1349,8 @@
     "city": "Santa Rosa",
     "neighborhood": "Downtown",
     "geocodeQuery": "725 4th Street, Santa Rosa, California",
+    "lat": 38.4418,
+    "lng": -122.71166,
     "cost": {
       "free": null,
       "minPerPerson": null,
@@ -1376,9 +1383,7 @@
     },
     "dailyStart": "11:00",
     "dailyEnd": "22:00",
-    "daysOfWeek": null,
-    "lat": 38.4418,
-    "lng": -122.71166
+    "daysOfWeek": null
   },
   {
     "id": "pigs-and-pinot-healdsburg",
@@ -1389,6 +1394,8 @@
     "city": "Healdsburg",
     "neighborhood": null,
     "geocodeQuery": "Healdsburg, California",
+    "lat": 38.61068,
+    "lng": -122.87014,
     "cost": {
       "free": false,
       "minPerPerson": null,
@@ -1420,9 +1427,7 @@
     },
     "dailyStart": null,
     "dailyEnd": null,
-    "daysOfWeek": null,
-    "lat": 38.61068,
-    "lng": -122.87014
+    "daysOfWeek": null
   },
   {
     "id": "trashion-fashion-runway-show-sonoma",
@@ -1433,6 +1438,8 @@
     "city": "Sonoma",
     "neighborhood": null,
     "geocodeQuery": "276 East Napa Street, Sonoma, California",
+    "lat": 38.29172,
+    "lng": -122.45269,
     "cost": {
       "free": false,
       "minPerPerson": null,
@@ -1463,9 +1470,7 @@
     },
     "dailyStart": "13:30",
     "dailyEnd": null,
-    "daysOfWeek": null,
-    "lat": 38.29172,
-    "lng": -122.45269
+    "daysOfWeek": null
   },
   {
     "id": "passport-to-dry-creek-valley",
@@ -1476,6 +1481,8 @@
     "city": "Healdsburg",
     "neighborhood": null,
     "geocodeQuery": "Dry Creek Road, Healdsburg, California",
+    "lat": 38.62626,
+    "lng": -122.87603,
     "cost": {
       "free": false,
       "minPerPerson": null,
@@ -1507,9 +1514,7 @@
     },
     "dailyStart": null,
     "dailyEnd": null,
-    "daysOfWeek": null,
-    "lat": 38.62626,
-    "lng": -122.87603
+    "daysOfWeek": null
   },
   {
     "id": "healdsburg-wine-and-food-experience",
@@ -1520,6 +1525,8 @@
     "city": "Healdsburg",
     "neighborhood": null,
     "geocodeQuery": "Healdsburg Plaza, Healdsburg, California",
+    "lat": 38.6108,
+    "lng": -122.87007,
     "cost": {
       "free": false,
       "minPerPerson": null,
@@ -1551,9 +1558,7 @@
     },
     "dailyStart": null,
     "dailyEnd": null,
-    "daysOfWeek": null,
-    "lat": 38.6108,
-    "lng": -122.87007
+    "daysOfWeek": null
   },
   {
     "id": "sebastopol-apple-blossom-festival",
@@ -1564,6 +1569,8 @@
     "city": "Sebastopol",
     "neighborhood": "Downtown",
     "geocodeQuery": "Main Street, Sebastopol, California",
+    "lat": 38.39536,
+    "lng": -122.81988,
     "cost": {
       "free": null,
       "minPerPerson": null,
@@ -1595,9 +1602,7 @@
     },
     "dailyStart": "11:00",
     "dailyEnd": "18:00",
-    "daysOfWeek": null,
-    "lat": 38.39536,
-    "lng": -122.81988
+    "daysOfWeek": null
   },
   {
     "id": "bodega-bay-fishermans-festival",
@@ -1608,6 +1613,8 @@
     "city": "Bodega Bay",
     "neighborhood": null,
     "geocodeQuery": "2400 Westshore Road, Bodega Bay, California",
+    "lat": 38.33536,
+    "lng": -123.05279,
     "cost": {
       "free": false,
       "minPerPerson": null,
@@ -1639,9 +1646,7 @@
     },
     "dailyStart": null,
     "dailyEnd": null,
-    "daysOfWeek": null,
-    "lat": 38.33536,
-    "lng": -123.05279
+    "daysOfWeek": null
   },
   {
     "id": "petaluma-salute-to-american-graffiti",
@@ -1652,6 +1657,8 @@
     "city": "Petaluma",
     "neighborhood": "Downtown",
     "geocodeQuery": "Downtown Petaluma, Petaluma, California",
+    "lat": 38.23742,
+    "lng": -122.63505,
     "cost": {
       "free": null,
       "minPerPerson": null,
@@ -1682,9 +1689,7 @@
     },
     "dailyStart": null,
     "dailyEnd": null,
-    "daysOfWeek": null,
-    "lat": 38.23742,
-    "lng": -122.63505
+    "daysOfWeek": null
   },
   {
     "id": "rivertown-revival-petaluma",
@@ -1695,6 +1700,8 @@
     "city": "Petaluma",
     "neighborhood": null,
     "geocodeQuery": "Steamer Landing Park, Petaluma, California",
+    "lat": 38.23403,
+    "lng": -122.63229,
     "cost": {
       "free": false,
       "minPerPerson": null,
@@ -1723,9 +1730,7 @@
     "nextDates": null,
     "dailyStart": null,
     "dailyEnd": null,
-    "daysOfWeek": null,
-    "lat": 38.23403,
-    "lng": -122.63229
+    "daysOfWeek": null
   },
   {
     "id": "gravenstein-apple-fair-sebastopol",
@@ -1736,6 +1741,8 @@
     "city": "Sebastopol",
     "neighborhood": null,
     "geocodeQuery": "Ragle Ranch Regional Park, Sebastopol, California",
+    "lat": 38.40515,
+    "lng": -122.84585,
     "cost": {
       "free": false,
       "minPerPerson": null,
@@ -1767,9 +1774,7 @@
     },
     "dailyStart": null,
     "dailyEnd": null,
-    "daysOfWeek": null,
-    "lat": 38.40515,
-    "lng": -122.84585
+    "daysOfWeek": null
   },
   {
     "id": "art-at-the-source-open-studios-sebastopol",
@@ -1780,6 +1785,8 @@
     "city": "Sebastopol",
     "neighborhood": null,
     "geocodeQuery": "Sebastopol, Sonoma County, California",
+    "lat": 38.4021,
+    "lng": -122.82422,
     "cost": {
       "free": null,
       "minPerPerson": null,
@@ -1814,9 +1821,7 @@
     "daysOfWeek": [
       0,
       6
-    ],
-    "lat": 38.4021,
-    "lng": -122.82422
+    ]
   },
   {
     "id": "sonoma-county-art-trails-sebastopol",
@@ -1827,6 +1832,8 @@
     "city": "Sebastopol",
     "neighborhood": null,
     "geocodeQuery": "Sebastopol, Sonoma County, California",
+    "lat": 38.4021,
+    "lng": -122.82422,
     "cost": {
       "free": null,
       "minPerPerson": null,
@@ -1861,9 +1868,7 @@
     "daysOfWeek": [
       0,
       6
-    ],
-    "lat": 38.4021,
-    "lng": -122.82422
+    ]
   },
   {
     "id": "sonoma-plein-air-festival",
@@ -1874,6 +1879,8 @@
     "city": "Sonoma",
     "neighborhood": "Sonoma Plaza",
     "geocodeQuery": "Sonoma Plaza, Sonoma, California",
+    "lat": 38.29281,
+    "lng": -122.4577,
     "cost": {
       "free": null,
       "minPerPerson": null,
@@ -1905,9 +1912,7 @@
     },
     "dailyStart": null,
     "dailyEnd": null,
-    "daysOfWeek": null,
-    "lat": 38.29281,
-    "lng": -122.4577
+    "daysOfWeek": null
   },
   {
     "id": "broadway-under-the-stars-rent-sonoma",
@@ -1918,6 +1923,8 @@
     "city": "Sonoma",
     "neighborhood": null,
     "geocodeQuery": "Field of Dreams, Sonoma, California",
+    "lat": 38.29793,
+    "lng": -122.45986,
     "cost": {
       "free": false,
       "minPerPerson": null,
@@ -1951,9 +1958,7 @@
     },
     "dailyStart": null,
     "dailyEnd": null,
-    "daysOfWeek": null,
-    "lat": 38.29793,
-    "lng": -122.45986
+    "daysOfWeek": null
   },
   {
     "id": "sippin-santa-flamingo-santa-rosa",
@@ -1964,6 +1969,8 @@
     "city": "Santa Rosa",
     "neighborhood": null,
     "geocodeQuery": "2777 4th Street, Santa Rosa, California",
+    "lat": 38.45171,
+    "lng": -122.68825,
     "cost": {
       "free": null,
       "minPerPerson": null,
@@ -1997,9 +2004,7 @@
     },
     "dailyStart": null,
     "dailyEnd": null,
-    "daysOfWeek": null,
-    "lat": 38.45171,
-    "lng": -122.68825
+    "daysOfWeek": null
   },
   {
     "id": "northern-lights-winter-lights-art-walk-santa-rosa",
@@ -2010,6 +2015,8 @@
     "city": "Santa Rosa",
     "neighborhood": null,
     "geocodeQuery": "50 Mark West Springs Road, Santa Rosa, California",
+    "lat": 38.49304,
+    "lng": -122.74931,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -2043,9 +2050,7 @@
     },
     "dailyStart": null,
     "dailyEnd": "21:30",
-    "daysOfWeek": null,
-    "lat": 38.49304,
-    "lng": -122.74931
+    "daysOfWeek": null
   },
   {
     "id": "railroad-square-horse-carriage-rides-santa-rosa",
@@ -2056,6 +2061,8 @@
     "city": "Santa Rosa",
     "neighborhood": "Railroad Square",
     "geocodeQuery": "9 4th Street, Santa Rosa, California",
+    "lat": 38.43754,
+    "lng": -122.72144,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -2094,9 +2101,7 @@
       0,
       4,
       6
-    ],
-    "lat": 38.43754,
-    "lng": -122.72144
+    ]
   },
   {
     "id": "king-tide-walk-shell-beach-sonoma-coast",
@@ -2107,6 +2112,8 @@
     "city": "Jenner",
     "neighborhood": null,
     "geocodeQuery": "Shell Beach, Sonoma County",
+    "lat": 38.41694,
+    "lng": -123.10535,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -2138,9 +2145,7 @@
     },
     "dailyStart": "08:30",
     "dailyEnd": "09:30",
-    "daysOfWeek": null,
-    "lat": 38.41694,
-    "lng": -123.10535
+    "daysOfWeek": null
   },
   {
     "id": "crooked-goat-new-years-eve-sebastopol",
@@ -2151,6 +2156,8 @@
     "city": "Sebastopol",
     "neighborhood": "The Barlow",
     "geocodeQuery": "120 Morris Street, Sebastopol, California",
+    "lat": 38.40391,
+    "lng": -122.81967,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -2181,9 +2188,7 @@
     },
     "dailyStart": "21:00",
     "dailyEnd": "00:30",
-    "daysOfWeek": null,
-    "lat": 38.40391,
-    "lng": -122.81967
+    "daysOfWeek": null
   },
   {
     "id": "jack-london-walking-with-nature-glen-ellen",
@@ -2194,6 +2199,8 @@
     "city": "Glen Ellen",
     "neighborhood": null,
     "geocodeQuery": "2400 London Ranch Road, Glen Ellen, California",
+    "lat": 38.34489,
+    "lng": -122.55536,
     "cost": {
       "free": false,
       "minPerPerson": 15,
@@ -2225,9 +2232,7 @@
     },
     "dailyStart": "10:00",
     "dailyEnd": "13:00",
-    "daysOfWeek": null,
-    "lat": 38.34489,
-    "lng": -122.55536
+    "daysOfWeek": null
   },
   {
     "id": "birds-of-prey-hike-sonoma-coast",
@@ -2238,6 +2243,8 @@
     "city": "Jenner",
     "neighborhood": null,
     "geocodeQuery": "Shell Beach, Sonoma County",
+    "lat": 38.41694,
+    "lng": -123.10535,
     "cost": {
       "free": null,
       "minPerPerson": null,
@@ -2269,9 +2276,7 @@
     },
     "dailyStart": "10:00",
     "dailyEnd": "14:00",
-    "daysOfWeek": null,
-    "lat": 38.41694,
-    "lng": -123.10535
+    "daysOfWeek": null
   },
   {
     "id": "parks-after-dark-frog-song-healdsburg",
@@ -2282,6 +2287,8 @@
     "city": "Healdsburg",
     "neighborhood": null,
     "geocodeQuery": "Riverfront Regional Park, Healdsburg, California",
+    "lat": 38.51788,
+    "lng": -122.85883,
     "cost": {
       "free": null,
       "minPerPerson": null,
@@ -2314,9 +2321,7 @@
     },
     "dailyStart": "17:00",
     "dailyEnd": "19:00",
-    "daysOfWeek": null,
-    "lat": 38.51788,
-    "lng": -122.85883
+    "daysOfWeek": null
   },
   {
     "id": "haunted-history-ghost-walks-petaluma",
@@ -2327,6 +2332,8 @@
     "city": "Petaluma",
     "neighborhood": "Downtown",
     "geocodeQuery": "20 4th Street, Petaluma, California",
+    "lat": 38.23258,
+    "lng": -122.64,
     "cost": {
       "free": false,
       "minPerPerson": 25,
@@ -2358,9 +2365,7 @@
     "nextDates": null,
     "dailyStart": "15:00",
     "dailyEnd": "17:00",
-    "daysOfWeek": null,
-    "lat": 38.23258,
-    "lng": -122.64
+    "daysOfWeek": null
   },
   {
     "id": "nascar-sonoma-raceway",
@@ -2371,6 +2376,8 @@
     "city": "Sonoma",
     "neighborhood": null,
     "geocodeQuery": "29355 Arnold Drive, Sonoma, California",
+    "lat": 38.16092,
+    "lng": -122.45484,
     "cost": {
       "free": false,
       "minPerPerson": null,
@@ -2402,9 +2409,7 @@
     },
     "dailyStart": null,
     "dailyEnd": null,
-    "daysOfWeek": null,
-    "lat": 38.16092,
-    "lng": -122.45484
+    "daysOfWeek": null
   },
   {
     "id": "garagiste-northern-exposure-sonoma",
@@ -2415,6 +2420,8 @@
     "city": "Sonoma",
     "neighborhood": null,
     "geocodeQuery": "126 1st Street West, Sonoma",
+    "lat": 38.29844,
+    "lng": -122.4574,
     "cost": {
       "free": false,
       "minPerPerson": null,
@@ -2446,9 +2453,7 @@
     },
     "dailyStart": "13:00",
     "dailyEnd": "17:00",
-    "daysOfWeek": null,
-    "lat": 38.29844,
-    "lng": -122.4574
+    "daysOfWeek": null
   },
   {
     "id": "sonoma-county-restaurant-week",
@@ -2459,6 +2464,8 @@
     "city": "Santa Rosa",
     "neighborhood": null,
     "geocodeQuery": "Santa Rosa, Sonoma County, California",
+    "lat": 38.44049,
+    "lng": -122.7141,
     "cost": {
       "free": false,
       "minPerPerson": null,
@@ -2488,9 +2495,7 @@
     "nextDates": null,
     "dailyStart": null,
     "dailyEnd": null,
-    "daysOfWeek": null,
-    "lat": 38.44049,
-    "lng": -122.7141
+    "daysOfWeek": null
   },
   {
     "id": "railroad-square-music-festival-santa-rosa",
@@ -2501,6 +2506,8 @@
     "city": "Santa Rosa",
     "neighborhood": "Railroad Square",
     "geocodeQuery": "Railroad Square, Santa Rosa, California",
+    "lat": 38.43738,
+    "lng": -122.72023,
     "cost": {
       "free": true,
       "minPerPerson": null,
@@ -2529,9 +2536,7 @@
     "nextDates": null,
     "dailyStart": null,
     "dailyEnd": null,
-    "daysOfWeek": null,
-    "lat": 38.43738,
-    "lng": -122.72023
+    "daysOfWeek": null
   },
   {
     "id": "sonoma-county-pride-santa-rosa",
@@ -2542,6 +2547,8 @@
     "city": "Santa Rosa",
     "neighborhood": "Downtown",
     "geocodeQuery": "Old Courthouse Square, Santa Rosa, California",
+    "lat": 38.44008,
+    "lng": -122.71375,
     "cost": {
       "free": null,
       "minPerPerson": null,
@@ -2569,8 +2576,6 @@
     "nextDates": null,
     "dailyStart": null,
     "dailyEnd": null,
-    "daysOfWeek": null,
-    "lat": 38.44008,
-    "lng": -122.71375
+    "daysOfWeek": null
   }
 ]

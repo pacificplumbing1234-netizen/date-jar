@@ -1,116 +1,6 @@
 {
-  "generatedAt": "2026-12-15T10:06:00.332Z",
+  "generatedAt": "2026-12-16T05:57:52.661Z",
   "events": [
-    {
-      "id": "ev-4a585d15ca",
-      "kind": "theater",
-      "title": "Glen Park Tuesday Movie Night",
-      "occurrences": [
-        {
-          "start": "2026-12-16T02:00:00.000Z",
-          "end": "2026-12-16T05:00:00.000Z"
-        },
-        {
-          "start": "2026-12-23T02:00:00.000Z",
-          "end": "2026-12-23T05:00:00.000Z"
-        }
-      ],
-      "venue": "Glen Canyon Recreation Center",
-      "city": "San Francisco",
-      "neighborhood": "Glen Park",
-      "zone": "san-francisco",
-      "cost": {
-        "free": true,
-        "minPerPerson": 0,
-        "maxPerPerson": 0,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "either",
-      "vibes": [
-        "cozy",
-        "chill"
-      ],
-      "minutes": 180,
-      "dateScore": 6,
-      "summary": "Tuesday movie night at Glen Canyon Recreation Center, 6 to 9 pm.",
-      "url": "https://recpark.sf.gov/Calendar.aspx?EID=10863",
-      "source": "sf-rec-park",
-      "sponsored": false,
-      "firstSeen": "2026-12-15"
-    },
-    {
-      "id": "ev-eca49a8772",
-      "kind": "live-music",
-      "title": "Genny Lim 80th Birthday! Tuesday, December 15th at 7pm",
-      "occurrences": [
-        {
-          "start": "2026-12-16T03:00:00.000Z",
-          "end": "2026-12-16T05:00:00.000Z"
-        }
-      ],
-      "venue": "Bird & Beckett Books & Records",
-      "address": "653 Chenery Street, San Francisco",
-      "city": "San Francisco",
-      "neighborhood": null,
-      "zone": "sf-glen-park",
-      "lat": 37.7344,
-      "lng": -122.43298,
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "cozy",
-        "social"
-      ],
-      "minutes": null,
-      "dateScore": 8,
-      "summary": "Poet Laureate Genny Lim's 80th birthday: poetry, live music, food and drink at Bird and Beckett.",
-      "url": "https://birdbeckett.com/event/genny-lim-80th-birthday/",
-      "source": "bird-and-beckett",
-      "sponsored": false,
-      "firstSeen": "2026-12-15"
-    },
-    {
-      "id": "ev-e19df18586",
-      "kind": "talk-lecture",
-      "title": "Big Brain: The El Niño, Explained",
-      "occurrences": [
-        {
-          "start": "2026-12-16T03:00:00.000Z",
-          "end": "2026-12-16T05:00:00.000Z"
-        }
-      ],
-      "venue": "Madrone Art Bar",
-      "address": "500 Divisadero Street, San Francisco",
-      "city": "San Francisco",
-      "neighborhood": null,
-      "zone": "sf-fillmore",
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "chill"
-      ],
-      "minutes": null,
-      "dateScore": 7,
-      "summary": "A CBS meteorologist explains El Nino, warm Pacific water and king tides.",
-      "url": "https://madroneartbar.com/event/big-brain-the-el-nino-explained/",
-      "source": "madrone-art-bar",
-      "sponsored": false,
-      "firstSeen": "2026-12-15"
-    },
     {
       "id": "ev-650ac9869b",
       "kind": "dance",
@@ -230,6 +120,43 @@
       "firstSeen": "2026-12-15"
     },
     {
+      "id": "ev-11a9aa567f",
+      "kind": "talk-lecture",
+      "title": "Two Chapbooks: Disability, Ecopoetics & Armistice",
+      "occurrences": [
+        {
+          "start": "2026-12-17T03:00:00.000Z",
+          "end": "2026-12-17T05:00:00.000Z"
+        }
+      ],
+      "venue": "Medicine for Nightmares",
+      "address": "3036 24th Street, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "sf-potrero-hill",
+      "lat": 37.75279,
+      "lng": -122.4127,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "cozy",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "Two poets read from their chapbooks on disability, ecology, war and memory, followed by discussion.",
+      "url": "https://medicinefornightmares.com/events/two-chapbooks-disability-ecopoetics-armistice",
+      "source": "medicine-for-nightmares",
+      "sponsored": false,
+      "firstSeen": "2026-12-15"
+    },
+    {
       "id": "ev-9b80db84a5",
       "kind": "dance",
       "title": "Scuff Queer Line Dancing & Two-Stepping",
@@ -270,6 +197,43 @@
       "summary": "Queer-friendly line dancing and two-stepping with instructors, classic and pop songs, all levels welcome.",
       "url": "https://www.verdiclub.net/events/stud-country-queer-line-dancing-two-stepping-42-2-2-3-2-2-2/2026-12-16/",
       "source": "verdi-club",
+      "sponsored": false,
+      "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "ev-5896138ef3",
+      "kind": "live-music",
+      "title": "The Editorials",
+      "occurrences": [
+        {
+          "start": "2026-12-17T04:00:00.000Z",
+          "end": "2026-12-17T07:00:00.000Z"
+        }
+      ],
+      "venue": "Local Edition",
+      "address": "691 Market St, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "san-francisco",
+      "lat": 37.78757,
+      "lng": -122.4032,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "cozy",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "The Editorials, a young Bay Area jazz quartet led by Marlon Aldana, plays Local Edition.",
+      "url": "https://www.localeditionsf.com/music-calendar/pg9nsljl7g5z5tm-b2ct6-tf7a2-k7pmz-dj943-khzex-l6pxt-6kn54",
+      "source": "local-edition",
       "sponsored": false,
       "firstSeen": "2026-12-15"
     },
@@ -339,6 +303,43 @@
       "summary": "A guided evening to craft a felt gingerbread ornament, with a drink after.",
       "url": "https://madroneartbar.com/event/deck-the-halls-crafternoon-club-madrone/",
       "source": "madrone-art-bar",
+      "sponsored": false,
+      "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "ev-b3f6011a10",
+      "kind": "talk-lecture",
+      "title": "Speaking Axolotl presents Osmani Ochoa & anhelo",
+      "occurrences": [
+        {
+          "start": "2026-12-18T03:00:00.000Z",
+          "end": "2026-12-18T05:00:00.000Z"
+        }
+      ],
+      "venue": "Medicine for Nightmares",
+      "address": "3036 24th Street, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "sf-potrero-hill",
+      "lat": 37.75279,
+      "lng": -122.4127,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "cozy",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "A Latine poetry reading series tonight, with an open mic and a featured pair of poets.",
+      "url": "https://medicinefornightmares.com/events/speaking-axolotl-presents-osmani-ochoa",
+      "source": "medicine-for-nightmares",
       "sponsored": false,
       "firstSeen": "2026-12-15"
     },
@@ -415,6 +416,39 @@
       "firstSeen": "2026-12-15"
     },
     {
+      "id": "ev-bbc665b3d9",
+      "kind": "theater",
+      "title": "CCSF Experimental Film Finals",
+      "occurrences": [
+        {
+          "start": "2026-12-18T03:30:00.000Z"
+        }
+      ],
+      "venue": "Artists' Television Access",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "sf-mission",
+      "cost": {
+        "free": true,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "chill",
+        "cozy"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "Free screening of student experimental films at Artists' Television Access, doors at 7pm.",
+      "url": "https://www.atasite.org/event/ccsf-experimental-film-finals/",
+      "source": "artists-television-access",
+      "sponsored": false,
+      "firstSeen": "2026-12-15"
+    },
+    {
       "id": "ev-05677e017a",
       "kind": "dance",
       "title": "Milonga Malevaje",
@@ -451,6 +485,43 @@
       "summary": "Tango milonga social dance night at the Verdi Club, $20 entry.",
       "url": "https://www.verdiclub.net/events/milonga-malevaje-78-2-2-2-2-2-2/2026-12-17/",
       "source": "verdi-club",
+      "sponsored": false,
+      "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "ev-3f64bb977d",
+      "kind": "dance",
+      "title": "Radio Gatsby",
+      "occurrences": [
+        {
+          "start": "2026-12-18T04:00:00.000Z",
+          "end": "2026-12-18T07:30:00.000Z"
+        }
+      ],
+      "venue": "Local Edition",
+      "address": "691 Market St, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "san-francisco",
+      "lat": 37.78757,
+      "lng": -122.4032,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "active"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "Radio Gatsby plays swing, jazz and soul classics at Local Edition, built for dancing.",
+      "url": "https://www.localeditionsf.com/music-calendar/5sp2ejxrcnc79z4",
+      "source": "local-edition",
       "sponsored": false,
       "firstSeen": "2026-12-15"
     },
@@ -596,6 +667,80 @@
       "firstSeen": "2026-12-15"
     },
     {
+      "id": "ev-ee26c0f558",
+      "kind": "live-music",
+      "title": "\"Fog City Fridays\" feat. fog city Swing",
+      "occurrences": [
+        {
+          "start": "2026-12-19T04:00:00.000Z",
+          "end": "2026-12-19T07:59:00.000Z"
+        }
+      ],
+      "venue": "The Dawn Club",
+      "address": "10 Annie St, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "san-francisco",
+      "lat": 37.78788,
+      "lng": -122.40277,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "romantic"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "A Friday night swing and jazz residency at The Dawn Club with a big-band sound from a small group.",
+      "url": "https://www.dawnclub.com/music/2ctyct385mnhy39-tg9wh-66t2b-5jsrn-ybz7p-btef8-l3cer-ynsl3-jjzrz-hp743-wybnk-z9nak-t6pph-eacgd-dsnc4-7azxb-p6za4-9hznt-scfhn-5xg5r-8423r-a8ts2-7daya-g73fl",
+      "source": "dawn-club",
+      "sponsored": false,
+      "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "ev-6d98213c17",
+      "kind": "live-music",
+      "title": "Kamrin Ortiz & His Knock Outs",
+      "occurrences": [
+        {
+          "start": "2026-12-19T04:30:00.000Z",
+          "end": "2026-12-19T07:30:00.000Z"
+        }
+      ],
+      "venue": "Local Edition",
+      "address": "691 Market St, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "san-francisco",
+      "lat": 37.78757,
+      "lng": -122.4032,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "active"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "Kamrin Ortiz and his six piece band play 1940s and 50s rhythm and blues at Local Edition.",
+      "url": "https://www.localeditionsf.com/music-calendar/nh8xw54d648wmbj-zaw38-23ttn-6pf6t-d6r26-scdya",
+      "source": "local-edition",
+      "sponsored": false,
+      "firstSeen": "2026-12-15"
+    },
+    {
       "id": "ev-e5e39d4826",
       "kind": "dance",
       "title": "WILD CARD",
@@ -626,6 +771,147 @@
       "dateScore": 6,
       "summary": "DJs spin hip hop, funk and dance tracks at a 21 and up night with a $10 cover.",
       "url": "https://madroneartbar.com/event/wild-card-2026-04-17-2026-12-18/",
+      "source": "madrone-art-bar",
+      "sponsored": false,
+      "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "ev-7cc8bd43fa",
+      "kind": "seasonal",
+      "title": "Holiday Fiesta & Toy Drive at Café Suspiro",
+      "occurrences": [
+        {
+          "start": "2026-12-19T17:00:00.000Z",
+          "end": "2026-12-19T23:00:00.000Z"
+        }
+      ],
+      "venue": "Cafe Suspiro",
+      "address": "1246 Folsom St, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "san-francisco",
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": "Event is free with RSVP. Food/drink for purchase"
+      },
+      "rsvpRequired": true,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "cozy"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "Holiday party at Cafe Suspiro with live DJs, pan dulce, drink specials and a toy drive.",
+      "url": "https://sf.funcheap.com/holiday-fiesta-and-toy-drive-at-cafe-suspiro-sf/",
+      "source": "funcheap",
+      "sponsored": true,
+      "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "ev-faefd20cbd",
+      "kind": "dance",
+      "title": "Holiday Dinner Dance Party w/ Halsey & The Hi-Hats",
+      "occurrences": [
+        {
+          "start": "2026-12-20T01:30:00.000Z",
+          "end": "2026-12-20T06:30:00.000Z"
+        }
+      ],
+      "venue": "Verdi Club",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "sf-mission",
+      "lat": 37.76339,
+      "lng": -122.40792,
+      "cost": {
+        "free": false,
+        "minPerPerson": 55,
+        "maxPerPerson": 82,
+        "note": null
+      },
+      "rsvpRequired": true,
+      "setting": "inside",
+      "vibes": [
+        "romantic",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "Holiday dinner dance party with Halsey and The Hi-Hats playing retro holiday songs and jazz.",
+      "url": "https://www.verdiclub.net/events/holiday-dinner-dance-party-w-halsey-the-hi-hats-4/",
+      "source": "verdi-club",
+      "sponsored": false,
+      "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "ev-459d3c5650",
+      "kind": "gallery-opening",
+      "title": "Charles Goldman: Bellow",
+      "occurrences": [
+        {
+          "start": "2026-12-20T02:00:00.000Z",
+          "end": "2026-12-20T05:00:00.000Z"
+        }
+      ],
+      "venue": "The David Ireland House",
+      "address": "500 Capp St., San Francisco",
+      "city": null,
+      "neighborhood": null,
+      "zone": "san-francisco",
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": "Free, Donation optional. RSVP"
+      },
+      "rsvpRequired": true,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "romantic"
+      ],
+      "minutes": null,
+      "dateScore": 9,
+      "summary": "Opening reception for Charles Goldman's solo show BELLOW at the David Ireland House, with free entry.",
+      "url": "https://sf.funcheap.com/charles-goldman-bellow/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "ev-ef6efc601d",
+      "kind": "live-music",
+      "title": "Jim Washington",
+      "occurrences": [
+        {
+          "start": "2026-12-20T02:30:00.000Z",
+          "end": "2026-12-20T04:30:00.000Z"
+        }
+      ],
+      "venue": "Madrone Art Bar",
+      "address": "500 Divisadero Street, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "sf-fillmore",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "cozy",
+        "romantic"
+      ],
+      "minutes": 120,
+      "dateScore": 7,
+      "summary": "Jazz piano played live by Jim Washington at Madrone Art Bar.",
+      "url": "https://madroneartbar.com/event/jim-washington-6-2025-12-20-2026-06-20-2026-07-18-2026-08-15/2026-12-19/",
       "source": "madrone-art-bar",
       "sponsored": false,
       "firstSeen": "2026-12-15"
@@ -666,112 +952,6 @@
       "firstSeen": "2026-12-15"
     },
     {
-      "id": "ev-459d3c5650",
-      "kind": "gallery-opening",
-      "title": "Charles Goldman: Bellow",
-      "occurrences": [
-        {
-          "start": "2026-12-20T02:00:00.000Z",
-          "end": "2026-12-20T05:00:00.000Z"
-        }
-      ],
-      "venue": "The David Ireland House",
-      "address": "500 Capp St., San Francisco",
-      "city": null,
-      "neighborhood": null,
-      "zone": "san-francisco",
-      "cost": {
-        "free": true,
-        "minPerPerson": 0,
-        "maxPerPerson": 0,
-        "note": "Free, Donation optional. RSVP"
-      },
-      "rsvpRequired": true,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "romantic"
-      ],
-      "minutes": null,
-      "dateScore": 9,
-      "summary": "Opening reception for Charles Goldman's solo show BELLOW at the David Ireland House, with free entry.",
-      "url": "https://sf.funcheap.com/charles-goldman-bellow/",
-      "source": "funcheap",
-      "sponsored": false,
-      "firstSeen": "2026-12-15"
-    },
-    {
-      "id": "ev-faefd20cbd",
-      "kind": "dance",
-      "title": "Holiday Dinner Dance Party w/ Halsey & The Hi-Hats",
-      "occurrences": [
-        {
-          "start": "2026-12-20T01:30:00.000Z",
-          "end": "2026-12-20T06:30:00.000Z"
-        }
-      ],
-      "venue": "Verdi Club",
-      "city": "San Francisco",
-      "neighborhood": null,
-      "zone": "sf-mission",
-      "lat": 37.76339,
-      "lng": -122.40792,
-      "cost": {
-        "free": false,
-        "minPerPerson": 55,
-        "maxPerPerson": 82,
-        "note": null
-      },
-      "rsvpRequired": true,
-      "setting": "inside",
-      "vibes": [
-        "romantic",
-        "social"
-      ],
-      "minutes": null,
-      "dateScore": 8,
-      "summary": "Holiday dinner dance party with Halsey and The Hi-Hats playing retro holiday songs and jazz.",
-      "url": "https://www.verdiclub.net/events/holiday-dinner-dance-party-w-halsey-the-hi-hats-4/",
-      "source": "verdi-club",
-      "sponsored": false,
-      "firstSeen": "2026-12-15"
-    },
-    {
-      "id": "ev-ef6efc601d",
-      "kind": "live-music",
-      "title": "Jim Washington",
-      "occurrences": [
-        {
-          "start": "2026-12-20T02:30:00.000Z",
-          "end": "2026-12-20T04:30:00.000Z"
-        }
-      ],
-      "venue": "Madrone Art Bar",
-      "address": "500 Divisadero Street, San Francisco",
-      "city": "San Francisco",
-      "neighborhood": null,
-      "zone": "sf-fillmore",
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "cozy",
-        "romantic"
-      ],
-      "minutes": 120,
-      "dateScore": 7,
-      "summary": "Jazz piano played live by Jim Washington at Madrone Art Bar.",
-      "url": "https://madroneartbar.com/event/jim-washington-6-2025-12-20-2026-06-20-2026-07-18-2026-08-15/2026-12-19/",
-      "source": "madrone-art-bar",
-      "sponsored": false,
-      "firstSeen": "2026-12-15"
-    },
-    {
       "id": "ev-2f6806df81",
       "kind": "live-music",
       "title": "Nick Otis",
@@ -805,6 +985,80 @@
       "summary": "Nick Otis brings a swinging big-beat band with vocals to the bookshop, with a $20 cover and BYOB.",
       "url": "https://birdbeckett.com/event/nick-otis_2026-12-19/",
       "source": "bird-and-beckett",
+      "sponsored": false,
+      "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "ev-0ba31ddd4e",
+      "kind": "live-music",
+      "title": "N.T.B. Collective",
+      "occurrences": [
+        {
+          "start": "2026-12-20T04:00:00.000Z",
+          "end": "2026-12-20T07:59:00.000Z"
+        }
+      ],
+      "venue": "The Dawn Club",
+      "address": "10 Annie St, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "san-francisco",
+      "lat": 37.78788,
+      "lng": -122.40277,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "cozy",
+        "romantic"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "A Bay Area jazz fusion trio plays a night at The Dawn Club, a long-running San Francisco jazz room.",
+      "url": "https://www.dawnclub.com/music/ntb-2-tg8l8-8z5ns-x5cc8-hr275-w85cj-ka8fh-jglw9-me2wk-hen78-j35pb-tb2p9-6h6tn-chf7a-ll85s-j622n-pxmp7-h4yas",
+      "source": "dawn-club",
+      "sponsored": false,
+      "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "ev-716bf81d36",
+      "kind": "live-music",
+      "title": "OAKLAND JAZZ FUNK PROJECT",
+      "occurrences": [
+        {
+          "start": "2026-12-20T04:30:00.000Z",
+          "end": "2026-12-20T07:59:00.000Z"
+        }
+      ],
+      "venue": "Local Edition",
+      "address": "691 Market St, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "san-francisco",
+      "lat": 37.78757,
+      "lng": -122.4032,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "active"
+      ],
+      "minutes": 240,
+      "dateScore": 8,
+      "summary": "Oakland Jazz Funk Project plays funk, neo-soul and jazz late at Local Edition.",
+      "url": "https://www.localeditionsf.com/music-calendar/2026/3/21/oakland-jazz-funk-project-2zy4t-3r2gt-5l58e-mnwsj-xbxhm",
+      "source": "local-edition",
       "sponsored": false,
       "firstSeen": "2026-12-15"
     },
@@ -877,6 +1131,79 @@
       "summary": "A literary jazz band plays bop and swing at the bookshop, with pay-what-you-like tickets and BYOB.",
       "url": "https://birdbeckett.com/event/230-jones-street_2026-12-20/",
       "source": "bird-and-beckett",
+      "sponsored": false,
+      "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "ev-0c08108ece",
+      "kind": "live-music",
+      "title": "James Gallagher's NYC Jazz Trio",
+      "occurrences": [
+        {
+          "start": "2026-12-21T01:00:00.000Z",
+          "end": "2026-12-21T04:00:00.000Z"
+        }
+      ],
+      "venue": "Yoshi's",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "jack-london-square",
+      "lat": 37.79623,
+      "lng": -122.2786,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "cozy",
+        "romantic"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "A jazz drummer from Northern California plays a trio set at Specs' Twelve Adler Museum Cafe.",
+      "url": "https://www.specsbarsf.com/events/james-gallagher-fire-in-the-west-jazz-trio",
+      "source": "specs-bar",
+      "sponsored": false,
+      "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "ev-30c2db6a3a",
+      "kind": "live-music",
+      "title": "Bay Area Queer Open Mic",
+      "occurrences": [
+        {
+          "start": "2026-12-21T02:00:00.000Z",
+          "end": "2026-12-21T05:00:00.000Z"
+        }
+      ],
+      "venue": "Medicine for Nightmares",
+      "address": "3036 24th Street, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "sf-potrero-hill",
+      "lat": 37.75279,
+      "lng": -122.4127,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "A welcoming open mic for queer musicians and songwriters, with a featured artist each month.",
+      "url": "https://medicinefornightmares.com/events/wznyxhgjg7trwph8w24kzgr8f5spb3",
+      "source": "medicine-for-nightmares",
       "sponsored": false,
       "firstSeen": "2026-12-15"
     },
@@ -954,6 +1281,148 @@
       "firstSeen": "2026-12-15"
     },
     {
+      "id": "ev-28bb5e6577",
+      "kind": "live-music",
+      "title": "Barbary Coast Jazz Band",
+      "occurrences": [
+        {
+          "start": "2026-12-22T04:00:00.000Z",
+          "end": "2026-12-22T07:00:00.000Z"
+        }
+      ],
+      "venue": "Local Edition",
+      "address": "691 Market St, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "san-francisco",
+      "lat": 37.78757,
+      "lng": -122.4032,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "Barbary Coast Jazz Band plays lively traditional jazz at Local Edition, every other Monday.",
+      "url": "https://www.localeditionsf.com/music-calendar/2ttzfhe3geh6ftj-xjknk-fef4f-bera7-t7bc5-4lma3-sbh4r-fwkyz-w5l9c-gn73d-7wmf9-cjj7e-ahsrj-2amd9-yxk8g-5mdpc-hjp8x-geygn-sndge",
+      "source": "local-edition",
+      "sponsored": false,
+      "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "ev-d473a79de4",
+      "kind": "live-music",
+      "title": "Joe Warner",
+      "occurrences": [
+        {
+          "start": "2026-12-22T04:00:00.000Z",
+          "end": "2026-12-22T07:00:00.000Z"
+        }
+      ],
+      "venue": "The Dawn Club",
+      "address": "10 Annie St, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "san-francisco",
+      "lat": 37.78788,
+      "lng": -122.40277,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "romantic",
+        "cozy"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "Joe Warner Trio plays soul jazz and grooves at the Dawn Club.",
+      "url": "https://www.dawnclub.com/music/joe-warner-1",
+      "source": "dawn-club",
+      "sponsored": false,
+      "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "ev-2726ea1009",
+      "kind": "live-music",
+      "title": "Valeriana Q & The Swingin' Gatos",
+      "occurrences": [
+        {
+          "start": "2026-12-23T00:30:00.000Z",
+          "end": "2026-12-23T03:30:00.000Z"
+        }
+      ],
+      "venue": "Specs' Twelve Adler Museum Cafe",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "sf-north-beach",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "romantic",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "A Bay Area vocalist brings her band to Specs' for jazz, Latin, blues and Great American Songbook.",
+      "url": "https://www.specsbarsf.com/events/valeriana-quevedo-band",
+      "source": "specs-bar",
+      "sponsored": false,
+      "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "ev-4a585d15ca",
+      "kind": "theater",
+      "title": "Glen Park Tuesday Movie Night",
+      "occurrences": [
+        {
+          "start": "2026-12-23T02:00:00.000Z",
+          "end": "2026-12-23T05:00:00.000Z"
+        }
+      ],
+      "venue": "Glen Canyon Recreation Center",
+      "city": "San Francisco",
+      "neighborhood": "Glen Park",
+      "zone": "san-francisco",
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "either",
+      "vibes": [
+        "cozy",
+        "chill"
+      ],
+      "minutes": 180,
+      "dateScore": 6,
+      "summary": "Tuesday movie night at Glen Canyon Recreation Center, 6 to 9 pm.",
+      "url": "https://recpark.sf.gov/Calendar.aspx?EID=10863",
+      "source": "sf-rec-park",
+      "sponsored": false,
+      "firstSeen": "2026-12-15"
+    },
+    {
       "id": "ev-a3a0c7ceff",
       "kind": "live-music",
       "title": "TWANGO",
@@ -993,6 +1462,39 @@
       "firstSeen": "2026-12-15"
     },
     {
+      "id": "ev-80a1357b46",
+      "kind": "theater",
+      "title": "CCSF Advanced Cinematography Film Finals",
+      "occurrences": [
+        {
+          "start": "2026-12-23T03:30:00.000Z"
+        }
+      ],
+      "venue": "Artists' Television Access",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "sf-mission",
+      "cost": {
+        "free": true,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "chill",
+        "cozy"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "Free screening of student cinematography films at Artists' Television Access on Tuesday, December 22.",
+      "url": "https://www.atasite.org/event/ccsf-advanced-cinematography-film-finals/",
+      "source": "artists-television-access",
+      "sponsored": false,
+      "firstSeen": "2026-12-15"
+    },
+    {
       "id": "ev-f0ef4cdd87",
       "kind": "live-music",
       "title": "GELF ON A SHELF🎄",
@@ -1024,6 +1526,80 @@
       "summary": "Josh Gelfand plays holiday playlist songs live on piano at Madrone.",
       "url": "https://madroneartbar.com/event/gelf-on-a-shelf%f0%9f%8e%84/",
       "source": "madrone-art-bar",
+      "sponsored": false,
+      "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "ev-c7a16b54bf",
+      "kind": "live-music",
+      "title": "Jinx Jones",
+      "occurrences": [
+        {
+          "start": "2026-12-24T04:00:00.000Z",
+          "end": "2026-12-24T07:00:00.000Z"
+        }
+      ],
+      "venue": "The Dawn Club",
+      "address": "10 Annie St, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "san-francisco",
+      "lat": 37.78788,
+      "lng": -122.40277,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "romantic"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "Jinx Jones plays rockabilly, jazz and soul guitar at the Dawn Club.",
+      "url": "https://www.dawnclub.com/music/jinx-jones-nbljb-e66tl-c2r2h-pceah-p6mej-msdc8-9gsjz-zc7m8-75x7f-m3yej-wjfs5-8zl7w-nwjdf-apr99-h258b-wehpw-mgwsa-m76ts-mwhtn-nzpgb-3ekdm-t9mdz-ajjaj-ht8th",
+      "source": "dawn-club",
+      "sponsored": false,
+      "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "ev-b09ae83ac6",
+      "kind": "live-music",
+      "title": "Verve Quintet",
+      "occurrences": [
+        {
+          "start": "2026-12-24T04:30:00.000Z",
+          "end": "2026-12-24T07:30:00.000Z"
+        }
+      ],
+      "venue": "Local Edition",
+      "address": "691 Market St, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "san-francisco",
+      "lat": 37.78757,
+      "lng": -122.4032,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "cozy",
+        "romantic"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "Verve Quintet plays 1960s blue note and hard bop jazz at Local Edition.",
+      "url": "https://www.localeditionsf.com/music-calendar/cnmjty7k787eg5k-4ghsp-7rpz5",
+      "source": "local-edition",
       "sponsored": false,
       "firstSeen": "2026-12-15"
     },
@@ -1403,6 +1979,150 @@
       "firstSeen": "2026-12-15"
     },
     {
+      "id": "ev-6050125481",
+      "kind": "live-music",
+      "title": "Le Jazz Hot Quartet",
+      "occurrences": [
+        {
+          "start": "2026-12-29T04:00:00.000Z",
+          "end": "2026-12-29T07:00:00.000Z"
+        }
+      ],
+      "venue": "Local Edition",
+      "address": "691 Market St, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "san-francisco",
+      "lat": 37.78757,
+      "lng": -122.4032,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "romantic",
+        "cozy"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "Le Jazz Hot Quartet plays Django Reinhardt style gypsy jazz at Local Edition.",
+      "url": "https://www.localeditionsf.com/music-calendar/sww2t44gg6yypae-agl3s-k5tht-pyx2s-bd34e-zpyka-l75ee-6azc4-bybg8-sw7ta-mnmn4",
+      "source": "local-edition",
+      "sponsored": false,
+      "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "ev-df605716ee",
+      "kind": "live-music",
+      "title": "Luke Westbrook",
+      "occurrences": [
+        {
+          "start": "2026-12-29T04:00:00.000Z",
+          "end": "2026-12-29T07:00:00.000Z"
+        }
+      ],
+      "venue": "Cafe du Nord",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "sf-duboce-triangle",
+      "lat": 37.76664,
+      "lng": -122.43037,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "romantic",
+        "cozy"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "Luke Westbrook, a Bay Area jazz guitarist, plays a set at the Dawn Club.",
+      "url": "https://www.dawnclub.com/music/luke-westbrook-b5ma2-tkz9h-yw7y8-5k6y8-gswyw-kynzk-2slmn-7tem2-h9bl2-7n9pr-ad7b8-tm96c-57mz3",
+      "source": "dawn-club",
+      "sponsored": false,
+      "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "ev-95ed473e98",
+      "kind": "live-music",
+      "title": "Emily Day Swingtet",
+      "occurrences": [
+        {
+          "start": "2026-12-30T01:00:00.000Z",
+          "end": "2026-12-30T04:00:00.000Z"
+        }
+      ],
+      "venue": "Specs' Twelve Adler Museum Cafe",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "sf-north-beach",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "romantic",
+        "cozy"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "A jazz vocalist and her swingtet play American Songbook standards at Specs' Twelve Adler Museum Cafe.",
+      "url": "https://www.specsbarsf.com/events/cosmo-alleycats-quartet-jazz-swing",
+      "source": "specs-bar",
+      "sponsored": false,
+      "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "ev-62dc95c68c",
+      "kind": "live-music",
+      "title": "Graham Messer Band",
+      "occurrences": [
+        {
+          "start": "2026-12-30T04:00:00.000Z",
+          "end": "2026-12-30T07:00:00.000Z"
+        }
+      ],
+      "venue": "The Dawn Club",
+      "address": "10 Annie St, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "san-francisco",
+      "lat": 37.78788,
+      "lng": -122.40277,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "romantic",
+        "cozy"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "Graham Messer, a young bebop pianist, plays a jazz set at the Dawn Club.",
+      "url": "https://www.dawnclub.com/music/graham-messer-1-7kdk8-n6jlc-ff5dz-8axal-adelr-dbhew-6h2fg-5mz99-necym-myh5r-kmsl6-6esj6-k4crc-zp6ah",
+      "source": "dawn-club",
+      "sponsored": false,
+      "firstSeen": "2026-12-15"
+    },
+    {
       "id": "ev-b2749dd7d8",
       "kind": "live-music",
       "title": "Madrone Presents Fillmore Sessions",
@@ -1440,6 +2160,43 @@
       "firstSeen": "2026-12-15"
     },
     {
+      "id": "ev-56a5a5a693",
+      "kind": "live-music",
+      "title": "The Art Khu Quartet",
+      "occurrences": [
+        {
+          "start": "2026-12-31T04:00:00.000Z",
+          "end": "2026-12-31T07:30:00.000Z"
+        }
+      ],
+      "venue": "Local Edition",
+      "address": "691 Market St, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "san-francisco",
+      "lat": 37.78757,
+      "lng": -122.4032,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "romantic",
+        "cozy"
+      ],
+      "minutes": 210,
+      "dateScore": 8,
+      "summary": "Pianist Art Khu leads his quartet in an evening jazz set at Local Edition.",
+      "url": "https://www.localeditionsf.com/music-calendar/kwazn5t9r7ak59x-h3dwl-7hzkw-awb8n-7my9y-xbp55-lecjc-ayh5z-28m7r-wrfe2-5ephw-dnl5w-zwg8n-zb82l-z6c2w-klss7-tgm38-29lb4-phnyy",
+      "source": "local-edition",
+      "sponsored": false,
+      "firstSeen": "2026-12-15"
+    },
+    {
       "id": "ev-f77205cae8",
       "kind": "dance",
       "title": "NU NOIZE NEW YEAR'S",
@@ -1470,39 +2227,6 @@
       "summary": "Bay Area DJs share disco, house and hip-hop at Madrone New Year's party.",
       "url": "https://madroneartbar.com/event/nu-noize-2027-01-01/",
       "source": "madrone-art-bar",
-      "sponsored": false,
-      "firstSeen": "2026-12-15"
-    },
-    {
-      "id": "ev-05caf50a30",
-      "kind": "dance",
-      "title": "Sober New Year's Eve Party 2027",
-      "occurrences": [
-        {
-          "start": "2027-01-01T04:00:00.000Z"
-        }
-      ],
-      "venue": "The San Francisco Dharma Collective",
-      "address": "2929 24th Street",
-      "city": "San Francisco",
-      "neighborhood": null,
-      "zone": "san-francisco",
-      "cost": {
-        "free": true,
-        "minPerPerson": 0,
-        "maxPerPerson": 0,
-        "note": "Donations accepted"
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social"
-      ],
-      "minutes": null,
-      "dateScore": 7,
-      "summary": "A free sober New Year's Eve party with a DJ set and a supportive community in San Francisco.",
-      "url": "https://sf.funcheap.com/sober-years-eve-party-2027-sf/",
-      "source": "funcheap",
       "sponsored": false,
       "firstSeen": "2026-12-15"
     },
@@ -1542,6 +2266,39 @@
       "firstSeen": "2026-12-15"
     },
     {
+      "id": "ev-05caf50a30",
+      "kind": "dance",
+      "title": "Sober New Year's Eve Party 2027",
+      "occurrences": [
+        {
+          "start": "2027-01-01T04:00:00.000Z"
+        }
+      ],
+      "venue": "The San Francisco Dharma Collective",
+      "address": "2929 24th Street",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "san-francisco",
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": "Donations accepted"
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "A free sober New Year's Eve party with a DJ set and a supportive community in San Francisco.",
+      "url": "https://sf.funcheap.com/sober-years-eve-party-2027-sf/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2026-12-15"
+    },
+    {
       "id": "ev-0add291716",
       "kind": "dance",
       "title": "NEW YEAR'S EVE 2027 w/ Let's Go Disco",
@@ -1572,6 +2329,42 @@
       "summary": "New Year's Eve disco party at Madrone with countdown and surprises.",
       "url": "https://madroneartbar.com/event/new-years-eve/",
       "source": "madrone-art-bar",
+      "sponsored": false,
+      "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "ev-3caa4dd90f",
+      "kind": "dance",
+      "title": "NYE feat. fog city SWING & Jerry kennedy",
+      "occurrences": [
+        {
+          "start": "2027-01-01T04:00:00.000Z"
+        }
+      ],
+      "venue": "The Dawn Club",
+      "address": "10 Annie St, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "san-francisco",
+      "lat": 37.78788,
+      "lng": -122.40277,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": true,
+      "setting": "inside",
+      "vibes": [
+        "romantic",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 9,
+      "summary": "Fog City Swing plays all night at Dawn Club, with a champagne toast at midnight.",
+      "url": "https://www.dawnclub.com/music/2ctyct385mnhy39-tg9wh-66t2b-5jsrn-ybz7p-btef8-l3cer-ynsl3-jjzrz-hp743-wybnk-z9nak-t6pph-eacgd-dsnc4-7azxb-p6za4-6jec5-434hg-5jrwj-7htw3",
+      "source": "dawn-club",
       "sponsored": false,
       "firstSeen": "2026-12-15"
     },
@@ -1828,6 +2621,119 @@
       "dateScore": 6,
       "summary": "SFMOMA reset with gallery drawing, meditation, awe walk and book swap.",
       "url": "https://www.sfmoma.org/event/new-year-reset-gallery-drawing-meditation-awe-walk-book-swap/",
+      "source": "sfmoma",
+      "sponsored": false,
+      "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "ev-ecfd9ddd43",
+      "kind": "live-music",
+      "title": "Lunchtime Listening Session: Amos Yang Quartet",
+      "occurrences": [
+        {
+          "start": "2027-01-11T20:00:00.000Z"
+        }
+      ],
+      "venue": "SFMOMA",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "sf-soma",
+      "lat": 37.78592,
+      "lng": -122.40074,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "The Amos Yang Quartet plays a lunchtime listening session at SFMOMA on January 11, 2027.",
+      "url": "https://www.sfmoma.org/event/lunchtime-listening-session-amos-yang-quartet/",
+      "source": "sfmoma",
+      "sponsored": false,
+      "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "ev-e96bfd9dc6",
+      "kind": "comedy-show",
+      "title": "Secret Guest List: Cobb's Free Comedy Nights",
+      "occurrences": [
+        {
+          "start": "2027-01-14T03:30:00.000Z",
+          "end": "2027-01-14T05:30:00.000Z"
+        },
+        {
+          "start": "2027-01-14T08:00:00.000Z"
+        },
+        {
+          "start": "2027-01-20T08:00:00.000Z"
+        }
+      ],
+      "venue": "Cobb's Comedy Club",
+      "address": "915 Columbus Ave, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "sf-russian-hill",
+      "lat": 37.80292,
+      "lng": -122.4142,
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": null
+      },
+      "rsvpRequired": true,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 9,
+      "summary": "Free comedy nights at Cobb's Comedy Showcase, with a secret guest list on select dates.",
+      "url": "https://sf.funcheap.com/secret-guest-list-cobbs-free-comedy-nights-cobbs-comedy-allstars-4/",
+      "source": "funcheap",
+      "sponsored": true,
+      "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "ev-ecaf8a7c93",
+      "kind": "theater",
+      "title": "SF Cinematheque: This Isn't What it Appears",
+      "occurrences": [
+        {
+          "start": "2027-01-15T02:00:00.000Z",
+          "end": "2027-01-15T04:00:00.000Z"
+        }
+      ],
+      "venue": "SFMOMA",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "sf-soma",
+      "lat": 37.78592,
+      "lng": -122.40074,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "chill",
+        "cozy"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "SF Cinematheque screens an experimental film program at SFMOMA on January 14, 2027.",
+      "url": "https://www.sfmoma.org/event/sf-cinematheque-this-isnt-what-it-appears/",
       "source": "sfmoma",
       "sponsored": false,
       "firstSeen": "2026-12-15"

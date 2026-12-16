@@ -1,66 +1,23 @@
 {
-  "generatedAt": "2026-12-15T10:06:00.332Z",
+  "generatedAt": "2026-12-16T05:57:52.661Z",
   "events": [
     {
-      "id": "ev-d2c256751f",
-      "kind": "bike-ride",
-      "title": "Bikes Burgers Brews",
+      "id": "ev-37b86f9d29",
+      "kind": "live-music",
+      "title": "Melba's Kitchen - Oakland",
       "occurrences": [
         {
-          "start": "2026-12-16T01:45:00.000Z",
-          "end": "2026-12-16T05:45:00.000Z"
-        },
-        {
-          "start": "2026-12-23T01:45:00.000Z",
-          "end": "2026-12-23T05:45:00.000Z"
-        },
-        {
-          "start": "2026-12-30T01:45:00.000Z",
-          "end": "2026-12-30T05:45:00.000Z"
+          "start": "2026-12-17T03:30:00.000Z",
+          "end": "2026-12-17T05:30:00.000Z"
         }
       ],
-      "venue": "El Cerrito Del Norte BART",
-      "address": "6400 Cutting Boulevard, El Cerrito",
-      "city": "El Cerrito",
-      "neighborhood": null,
-      "zone": "el-cerrito",
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "outside",
-      "vibes": [
-        "active",
-        "social"
-      ],
-      "minutes": 225,
-      "dateScore": 8,
-      "summary": "A relaxed weekly Tuesday night group ride ending with burgers and beers, all rider levels welcome.",
-      "url": "https://bikeeastbay.org/event/bike-burgers-brews/2026-12-15/",
-      "source": "bike-east-bay",
-      "sponsored": false,
-      "firstSeen": "2026-12-11"
-    },
-    {
-      "id": "ev-61abf42170",
-      "kind": "game-cafe",
-      "title": "Trivia Night",
-      "occurrences": [
-        {
-          "start": "2026-12-16T03:00:00.000Z",
-          "end": "2026-12-16T05:00:00.000Z"
-        }
-      ],
-      "venue": "Drake's Dealership",
-      "address": "2325 Broadway, Oakland",
+      "venue": "Yoshi's",
+      "address": "510 Embarcadero West, Oakland",
       "city": "Oakland",
       "neighborhood": null,
-      "zone": "uptown-oakland",
-      "lat": 37.8129915,
-      "lng": -122.2661605,
+      "zone": "jack-london-square",
+      "lat": 37.7962134,
+      "lng": -122.2786053,
       "cost": {
         "free": false,
         "minPerPerson": null,
@@ -70,16 +27,16 @@
       "rsvpRequired": false,
       "setting": "inside",
       "vibes": [
-        "social",
-        "chill"
+        "romantic",
+        "social"
       ],
       "minutes": null,
       "dateScore": 6,
-      "summary": "Weekly Tuesday trivia hosted by King Trivia at Drake's Dealership.",
-      "url": "https://www.visitoakland.com/event/trivia-night/33060/",
+      "summary": "A jazz and blues evening at Yoshi's Oakland, presented by Melba's Kitchen.",
+      "url": "https://www.visitoakland.com/event/melbas-kitchen-oakland/36308/",
       "source": "visit-oakland",
       "sponsored": false,
-      "firstSeen": "2026-12-13"
+      "firstSeen": "2026-12-15"
     },
     {
       "id": "ev-4084ee9d1c",
@@ -227,38 +184,40 @@
       "firstSeen": "2026-12-11"
     },
     {
-      "id": "ev-3d50ef04ac",
-      "kind": "comedy-show",
-      "title": "Thursday Comedy Workout",
+      "id": "ev-5c46494511",
+      "kind": "holiday-market-lights",
+      "title": "Nights of Wonder 2026: SF's Free Holiday Market Under the Redwoods",
       "occurrences": [
         {
-          "start": "2026-12-18T04:00:00.000Z"
+          "start": "2026-12-18T02:00:00.000Z",
+          "end": "2026-12-18T05:00:00.000Z"
+        },
+        {
+          "start": "2026-12-26T08:00:00.000Z"
         }
       ],
-      "venue": "Quinn's Lighthouse",
-      "address": "1951 Embarcadero, Oakland",
-      "city": "Oakland",
+      "venue": "Under the Redwoods",
+      "address": "Clay Street between Montgomery and Sansome, San Francisco",
+      "city": "SF",
       "neighborhood": null,
-      "zone": "alameda",
-      "lat": 37.7813531,
-      "lng": -122.2437818,
+      "zone": "san-francisco",
       "cost": {
-        "free": false,
-        "minPerPerson": 25,
-        "maxPerPerson": 25,
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
         "note": null
       },
       "rsvpRequired": false,
-      "setting": "inside",
+      "setting": "outside",
       "vibes": [
         "social",
         "chill"
       ],
       "minutes": null,
-      "dateScore": 7,
-      "summary": "Thursday standup comedy night in Oakland, billed as a comedy workout.",
-      "url": "https://www.visitoakland.com/event/thursday-comedy-workout/36244/",
-      "source": "visit-oakland",
+      "dateScore": 9,
+      "summary": "Free holiday night market under the redwoods, open on several nights in December.",
+      "url": "https://sf.funcheap.com/nights-of-wonder-2026-sfs-free-holiday-market-under-the-redwoods-dec-10-27/",
+      "source": "funcheap",
       "sponsored": false,
       "firstSeen": "2026-12-15"
     },
@@ -517,12 +476,12 @@
       "firstSeen": "2026-12-11"
     },
     {
-      "id": "ev-012b640fbd",
+      "id": "ev-3d50ef04ac",
       "kind": "comedy-show",
-      "title": "Friday Night Funnies",
+      "title": "Thursday Comedy Workout",
       "occurrences": [
         {
-          "start": "2026-12-19T04:30:00.000Z"
+          "start": "2026-12-18T04:00:00.000Z"
         }
       ],
       "venue": "Quinn's Lighthouse",
@@ -546,46 +505,44 @@
       ],
       "minutes": null,
       "dateScore": 7,
-      "summary": "Standup comedy night in Oakland, voted best comedy night in a local reader's poll.",
-      "url": "https://www.visitoakland.com/event/friday-night-funnies/36243/",
+      "summary": "Thursday standup comedy night in Oakland, billed as a comedy workout.",
+      "url": "https://www.visitoakland.com/event/thursday-comedy-workout/36244/",
       "source": "visit-oakland",
       "sponsored": false,
       "firstSeen": "2026-12-15"
     },
     {
-      "id": "ev-d5e6e3249e",
-      "kind": "food-truck-night",
-      "title": "Friday Nights at OMCA with Off The Grid",
+      "id": "ev-d0dfe2adca",
+      "kind": "live-music-free",
+      "title": "Nights of Wonder 2026: Billie Holiday Xmas Jazz Concert + Night Market Under the Redwoods",
       "occurrences": [
         {
-          "start": "2026-12-19T01:00:00.000Z",
+          "start": "2026-12-19T02:00:00.000Z",
           "end": "2026-12-19T05:00:00.000Z"
         }
       ],
-      "venue": "Oakland Museum of California",
-      "address": "1000 Oak St., Oakland",
-      "city": "Oakland",
+      "venue": "Under the Redwoods",
+      "address": "Clay Street between Montgomery and Sansome, San Francisco",
+      "city": "SF",
       "neighborhood": null,
-      "zone": "oakland-chinatown",
-      "lat": 37.7981254,
-      "lng": -122.2645611,
+      "zone": "san-francisco",
       "cost": {
         "free": true,
-        "minPerPerson": null,
-        "maxPerPerson": null,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
         "note": null
       },
       "rsvpRequired": false,
-      "setting": "either",
+      "setting": "outside",
       "vibes": [
-        "social",
-        "chill"
+        "romantic",
+        "social"
       ],
       "minutes": null,
-      "dateScore": 8,
-      "summary": "Season launch party at OMCA with live music, hands-on activities and Off the Grid food.",
-      "url": "https://www.visitoakland.com/event/friday-nights-at-omca-with-off-the-grid/32416/",
-      "source": "visit-oakland",
+      "dateScore": 9,
+      "summary": "Free Billie Holiday Christmas jazz concert at an outdoor night market under the redwoods.",
+      "url": "https://sf.funcheap.com/nights-of-wonder-2026-billie-holiday-xmas-jazz-concert-night-market-under-the-redwoods-sf/",
+      "source": "funcheap",
       "sponsored": false,
       "firstSeen": "2026-12-15"
     },
@@ -662,6 +619,43 @@
       "firstSeen": "2026-12-11"
     },
     {
+      "id": "ev-d5e6e3249e",
+      "kind": "food-truck-night",
+      "title": "Friday Nights at OMCA with Off The Grid",
+      "occurrences": [
+        {
+          "start": "2026-12-19T01:00:00.000Z",
+          "end": "2026-12-19T05:00:00.000Z"
+        }
+      ],
+      "venue": "Oakland Museum of California",
+      "address": "1000 Oak St., Oakland",
+      "city": "Oakland",
+      "neighborhood": null,
+      "zone": "oakland-chinatown",
+      "lat": 37.7981254,
+      "lng": -122.2645611,
+      "cost": {
+        "free": true,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "either",
+      "vibes": [
+        "social",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "Season launch party at OMCA with live music, hands-on activities and Off the Grid food.",
+      "url": "https://www.visitoakland.com/event/friday-nights-at-omca-with-off-the-grid/32416/",
+      "source": "visit-oakland",
+      "sponsored": false,
+      "firstSeen": "2026-12-15"
+    },
+    {
       "id": "ev-bfec53d05b",
       "kind": "holiday-market-lights",
       "title": "Garden of D'Lights Themed Night: Holiday Sweater Night",
@@ -736,6 +730,78 @@
       "firstSeen": "2026-12-11"
     },
     {
+      "id": "ev-5b610819a0",
+      "kind": "comedy-show",
+      "title": "HELLA510 Oakland Comedy Nights",
+      "occurrences": [
+        {
+          "start": "2026-12-19T03:00:00.000Z"
+        }
+      ],
+      "venue": "FLUID510",
+      "address": "1544 Broadway, Oakland",
+      "city": "Oakland",
+      "neighborhood": null,
+      "zone": "oakland",
+      "lat": 37.8059696,
+      "lng": -122.269972,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "Weekly Friday 7pm comedy night at FLUID510 in Oakland, with Bay Area and national comics.",
+      "url": "https://www.visitoakland.com/event/hella510-oakland-comedy-nights/36292/",
+      "source": "visit-oakland",
+      "sponsored": false,
+      "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "ev-012b640fbd",
+      "kind": "comedy-show",
+      "title": "Friday Night Funnies",
+      "occurrences": [
+        {
+          "start": "2026-12-19T04:30:00.000Z"
+        }
+      ],
+      "venue": "Quinn's Lighthouse",
+      "address": "1951 Embarcadero, Oakland",
+      "city": "Oakland",
+      "neighborhood": null,
+      "zone": "alameda",
+      "lat": 37.7813531,
+      "lng": -122.2437818,
+      "cost": {
+        "free": false,
+        "minPerPerson": 25,
+        "maxPerPerson": 25,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "Standup comedy night in Oakland, voted best comedy night in a local reader's poll.",
+      "url": "https://www.visitoakland.com/event/friday-night-funnies/36243/",
+      "source": "visit-oakland",
+      "sponsored": false,
+      "firstSeen": "2026-12-15"
+    },
+    {
       "id": "ev-e18ec483f5",
       "kind": "seasonal",
       "title": "Winter Weeks",
@@ -771,99 +837,25 @@
       "firstSeen": "2026-12-13"
     },
     {
-      "id": "ev-b98b083f7c",
-      "kind": "live-music",
-      "title": "A Chanticleer Christmas - Oakland",
-      "occurrences": [
-        {
-          "start": "2026-12-19T23:00:00.000Z"
-        }
-      ],
-      "venue": "The Cathedral of Christ the Light",
-      "address": "The Cathedral of Christ The Light, Oakland",
-      "city": "Oakland",
-      "neighborhood": null,
-      "zone": "uptown-oakland",
-      "lat": 37.8103499,
-      "lng": -122.2631018,
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "romantic",
-        "cozy"
-      ],
-      "minutes": null,
-      "dateScore": 8,
-      "summary": "A holiday concert filling the Cathedral of Christ the Light with seasonal music.",
-      "url": "https://www.visitoakland.com/event/a-chanticleer-christmas-oakland/35707/",
-      "source": "visit-oakland",
-      "sponsored": false,
-      "firstSeen": "2026-12-15"
-    },
-    {
-      "id": "ev-9103419f77",
+      "id": "ev-e1e4ee494f",
       "kind": "comedy-show",
-      "title": "Ali Siddiq: The Custom Fit Tour",
+      "title": "Comedy Machine",
       "occurrences": [
         {
-          "start": "2026-12-20T04:00:00.000Z",
-          "end": "2026-12-20T06:00:00.000Z"
+          "start": "2026-12-20T03:00:00.000Z"
         }
       ],
-      "venue": "Fox Theater",
-      "address": "1807 Telegraph Ave, Oakland",
+      "venue": "Quinn's Lighthouse",
+      "address": "1951 Embarcadero, Oakland",
       "city": "Oakland",
       "neighborhood": null,
-      "zone": "uptown-oakland",
-      "lat": 37.8081061,
-      "lng": -122.2703215,
+      "zone": "alameda",
+      "lat": 37.7813531,
+      "lng": -122.2437818,
       "cost": {
         "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "romantic"
-      ],
-      "minutes": null,
-      "dateScore": 8,
-      "summary": "Stand-up comedian Ali Siddiq performs at the Fox Theater in Oakland.",
-      "url": "https://www.visitoakland.com/event/ali-siddiq%3a-the-custom-fit-tour/35605/",
-      "source": "visit-oakland",
-      "sponsored": false,
-      "firstSeen": "2026-12-15"
-    },
-    {
-      "id": "ev-113945cb96",
-      "kind": "comedy-show",
-      "title": "All Out Comedy Soft Opening Shows",
-      "occurrences": [
-        {
-          "start": "2026-12-20T04:00:00.000Z",
-          "end": "2026-12-20T05:30:00.000Z"
-        }
-      ],
-      "venue": "All Out Comedy",
-      "address": "2550 Telegraph Avenue, Oakland",
-      "city": "Oakland",
-      "neighborhood": null,
-      "zone": "uptown-oakland",
-      "lat": 37.8152215,
-      "lng": -122.2679707,
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
+        "minPerPerson": 25,
+        "maxPerPerson": 25,
         "note": null
       },
       "rsvpRequired": false,
@@ -874,152 +866,79 @@
       ],
       "minutes": null,
       "dateScore": 7,
-      "summary": "Main Stage cast performs Challenge Tonight, a fast improv show built on audience suggestions.",
-      "url": "https://www.visitoakland.com/event/all-out-comedy-soft-opening-shows/29734/",
+      "summary": "Standup comedy night in Oakland with working comics and a full stage of laughs.",
+      "url": "https://www.visitoakland.com/event/comedy-machine/36238/",
       "source": "visit-oakland",
       "sponsored": false,
       "firstSeen": "2026-12-15"
     },
     {
-      "id": "ev-01bc87816c",
-      "kind": "live-music",
-      "title": "Candlelight: Christmas Carols on Strings",
+      "id": "ev-10931b933b",
+      "kind": "comedy-show",
+      "title": "Critical Hit Comedy",
       "occurrences": [
         {
-          "start": "2026-12-20T02:30:00.000Z",
-          "end": "2026-12-20T03:45:00.000Z"
-        }
-      ],
-      "venue": "First Presbyterian Church of Oakland",
-      "address": "First Presbyterian Church of Oakland",
-      "city": "Oakland",
-      "neighborhood": null,
-      "zone": "uptown-oakland",
-      "lat": 37.8153967,
-      "lng": -122.2645786,
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "romantic",
-        "cozy"
-      ],
-      "minutes": null,
-      "dateScore": 8,
-      "summary": "Candlelit concert of Christmas carols played on strings in an Oakland location.",
-      "url": "https://www.visitoakland.com/event/candlelight%3a-christmas-carols-on-strings/36069/",
-      "source": "visit-oakland",
-      "sponsored": false,
-      "firstSeen": "2026-12-15"
-    },
-    {
-      "id": "ev-b8bd765990",
-      "kind": "live-music",
-      "title": "Candlelight: Christmas Classics",
-      "occurrences": [
-        {
-          "start": "2026-12-20T04:45:00.000Z",
+          "start": "2026-12-20T04:00:00.000Z",
           "end": "2026-12-20T06:00:00.000Z"
         }
       ],
-      "venue": "First Presbyterian Church of Oakland",
-      "address": "First Presbyterian Church of Oakland",
+      "venue": null,
+      "address": "4920 Telegraph Avenue Suite B, Oakland",
       "city": "Oakland",
       "neighborhood": null,
-      "zone": "uptown-oakland",
-      "lat": 37.8153967,
-      "lng": -122.2645786,
+      "zone": "temescal",
+      "lat": 37.8361963,
+      "lng": -122.2622427,
       "cost": {
         "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
+        "minPerPerson": 12,
+        "maxPerPerson": 15,
         "note": null
       },
       "rsvpRequired": false,
       "setting": "inside",
       "vibes": [
-        "romantic",
-        "cozy"
+        "social"
       ],
       "minutes": null,
-      "dateScore": 8,
-      "summary": "Candlelit concert of Christmas classics in an Oakland location.",
-      "url": "https://www.visitoakland.com/event/candlelight%3a-christmas-classics/36070/",
+      "dateScore": 6,
+      "summary": "Weekly Saturday standup show in Oakland with new comics and touring headliners each week.",
+      "url": "https://www.visitoakland.com/event/critical-hit-comedy/32331/",
       "source": "visit-oakland",
       "sponsored": false,
       "firstSeen": "2026-12-15"
     },
     {
-      "id": "ev-d92d0b95c2",
-      "kind": "gallery-opening",
-      "title": "Tangent: A Survey Exhibition of Bay Area Photojournalists",
-      "occurrences": [
-        {
-          "start": "2026-12-20T03:00:00.000Z",
-          "end": "2026-12-20T06:00:00.000Z"
-        }
-      ],
-      "venue": "2211 Bush Street",
-      "address": "2211 Bush Street, San Francisco",
-      "city": null,
-      "neighborhood": null,
-      "zone": "unknown",
-      "cost": {
-        "free": true,
-        "minPerPerson": 0,
-        "maxPerPerson": 0,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "chill",
-        "cozy"
-      ],
-      "minutes": null,
-      "dateScore": 7,
-      "summary": "Survey exhibition of work by more than 20 Bay Area photojournalists.",
-      "url": "https://sf.funcheap.com/tangent-survey-exhibition-bay-area-photojournalists/",
-      "source": "funcheap",
-      "sponsored": false,
-      "firstSeen": "2026-12-15"
-    },
-    {
-      "id": "ev-65c413fcc9",
-      "kind": "gallery-opening",
-      "title": "Charles Goldman: Bellow",
+      "id": "ev-06fa6714f8",
+      "kind": "outdoor-movie",
+      "title": "Nights of Wonder 2026: \"Home Alone\" Outdoor Movie Night + Night Market Under the Redwoods",
       "occurrences": [
         {
           "start": "2026-12-20T02:00:00.000Z",
           "end": "2026-12-20T05:00:00.000Z"
         }
       ],
-      "venue": "The David Ireland House",
-      "address": "500 Capp St., San Francisco",
-      "city": null,
+      "venue": "Under the Redwoods",
+      "address": "Clay Street between Montgomery and Sansome, San Francisco",
+      "city": "SF",
       "neighborhood": null,
       "zone": "san-francisco",
       "cost": {
         "free": true,
         "minPerPerson": 0,
         "maxPerPerson": 0,
-        "note": "Free, Donation optional. RSVP"
+        "note": null
       },
-      "rsvpRequired": true,
-      "setting": "inside",
+      "rsvpRequired": false,
+      "setting": "outside",
       "vibes": [
-        "social",
-        "chill"
+        "cozy",
+        "social"
       ],
       "minutes": null,
       "dateScore": 9,
-      "summary": "Opening reception for BELLOW, a solo show by San Francisco-born artist Charles Goldman, in a small shop room.",
-      "url": "https://sf.funcheap.com/charles-goldman-bellow/",
+      "summary": "Free Home Alone outdoor movie night with a night market under the redwoods.",
+      "url": "https://sf.funcheap.com/nights-of-wonder-2026-home-alone-outdoor-movie-night-night-market-under-the-redwoods-sf/",
       "source": "funcheap",
       "sponsored": false,
       "firstSeen": "2026-12-15"
@@ -1272,6 +1191,42 @@
       "firstSeen": "2026-12-15"
     },
     {
+      "id": "ev-b98b083f7c",
+      "kind": "live-music",
+      "title": "A Chanticleer Christmas - Oakland",
+      "occurrences": [
+        {
+          "start": "2026-12-19T23:00:00.000Z"
+        }
+      ],
+      "venue": "The Cathedral of Christ the Light",
+      "address": "The Cathedral of Christ The Light, Oakland",
+      "city": "Oakland",
+      "neighborhood": null,
+      "zone": "uptown-oakland",
+      "lat": 37.8103499,
+      "lng": -122.2631018,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "romantic",
+        "cozy"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "A holiday concert filling the Cathedral of Christ the Light with seasonal music.",
+      "url": "https://www.visitoakland.com/event/a-chanticleer-christmas-oakland/35707/",
+      "source": "visit-oakland",
+      "sponsored": false,
+      "firstSeen": "2026-12-15"
+    },
+    {
       "id": "ev-c3e0525697",
       "kind": "theater",
       "title": "The Flight of the Eagle",
@@ -1341,6 +1296,41 @@
       "source": "uc-botanical-garden",
       "sponsored": false,
       "firstSeen": "2026-12-11"
+    },
+    {
+      "id": "ev-65c413fcc9",
+      "kind": "gallery-opening",
+      "title": "Charles Goldman: Bellow",
+      "occurrences": [
+        {
+          "start": "2026-12-20T02:00:00.000Z",
+          "end": "2026-12-20T05:00:00.000Z"
+        }
+      ],
+      "venue": "The David Ireland House",
+      "address": "500 Capp St., San Francisco",
+      "city": null,
+      "neighborhood": null,
+      "zone": "san-francisco",
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": "Free, Donation optional. RSVP"
+      },
+      "rsvpRequired": true,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 9,
+      "summary": "Opening reception for BELLOW, a solo show by San Francisco-born artist Charles Goldman, in a small shop room.",
+      "url": "https://sf.funcheap.com/charles-goldman-bellow/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2026-12-15"
     },
     {
       "id": "ev-363052a523",
@@ -1416,6 +1406,43 @@
       "firstSeen": "2026-12-15"
     },
     {
+      "id": "ev-01bc87816c",
+      "kind": "live-music",
+      "title": "Candlelight: Christmas Carols on Strings",
+      "occurrences": [
+        {
+          "start": "2026-12-20T02:30:00.000Z",
+          "end": "2026-12-20T03:45:00.000Z"
+        }
+      ],
+      "venue": "First Presbyterian Church of Oakland",
+      "address": "First Presbyterian Church of Oakland",
+      "city": "Oakland",
+      "neighborhood": null,
+      "zone": "uptown-oakland",
+      "lat": 37.8153967,
+      "lng": -122.2645786,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "romantic",
+        "cozy"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "Candlelit concert of Christmas carols played on strings in an Oakland location.",
+      "url": "https://www.visitoakland.com/event/candlelight%3a-christmas-carols-on-strings/36069/",
+      "source": "visit-oakland",
+      "sponsored": false,
+      "firstSeen": "2026-12-15"
+    },
+    {
       "id": "ev-d00a3398b9",
       "kind": "theater",
       "title": "Blade Runner: The Final Cut",
@@ -1451,6 +1478,188 @@
       "source": "bampfa",
       "sponsored": false,
       "firstSeen": "2026-12-11"
+    },
+    {
+      "id": "ev-d92d0b95c2",
+      "kind": "gallery-opening",
+      "title": "Tangent: A Survey Exhibition of Bay Area Photojournalists",
+      "occurrences": [
+        {
+          "start": "2026-12-20T03:00:00.000Z",
+          "end": "2026-12-20T06:00:00.000Z"
+        }
+      ],
+      "venue": "2211 Bush Street",
+      "address": "2211 Bush Street, San Francisco",
+      "city": null,
+      "neighborhood": null,
+      "zone": "unknown",
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "chill",
+        "cozy"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "Survey exhibition of work by more than 20 Bay Area photojournalists.",
+      "url": "https://sf.funcheap.com/tangent-survey-exhibition-bay-area-photojournalists/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "ev-9103419f77",
+      "kind": "comedy-show",
+      "title": "Ali Siddiq: The Custom Fit Tour",
+      "occurrences": [
+        {
+          "start": "2026-12-20T04:00:00.000Z",
+          "end": "2026-12-20T06:00:00.000Z"
+        }
+      ],
+      "venue": "Fox Theater",
+      "address": "1807 Telegraph Ave, Oakland",
+      "city": "Oakland",
+      "neighborhood": null,
+      "zone": "uptown-oakland",
+      "lat": 37.8081061,
+      "lng": -122.2703215,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "romantic"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "Stand-up comedian Ali Siddiq performs at the Fox Theater in Oakland.",
+      "url": "https://www.visitoakland.com/event/ali-siddiq%3a-the-custom-fit-tour/35605/",
+      "source": "visit-oakland",
+      "sponsored": false,
+      "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "ev-113945cb96",
+      "kind": "comedy-show",
+      "title": "All Out Comedy Soft Opening Shows",
+      "occurrences": [
+        {
+          "start": "2026-12-20T04:00:00.000Z",
+          "end": "2026-12-20T05:30:00.000Z"
+        }
+      ],
+      "venue": "All Out Comedy",
+      "address": "2550 Telegraph Avenue, Oakland",
+      "city": "Oakland",
+      "neighborhood": null,
+      "zone": "uptown-oakland",
+      "lat": 37.8152215,
+      "lng": -122.2679707,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "Main Stage cast performs Challenge Tonight, a fast improv show built on audience suggestions.",
+      "url": "https://www.visitoakland.com/event/all-out-comedy-soft-opening-shows/29734/",
+      "source": "visit-oakland",
+      "sponsored": false,
+      "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "ev-b8bd765990",
+      "kind": "live-music",
+      "title": "Candlelight: Christmas Classics",
+      "occurrences": [
+        {
+          "start": "2026-12-20T04:45:00.000Z",
+          "end": "2026-12-20T06:00:00.000Z"
+        }
+      ],
+      "venue": "First Presbyterian Church of Oakland",
+      "address": "First Presbyterian Church of Oakland",
+      "city": "Oakland",
+      "neighborhood": null,
+      "zone": "uptown-oakland",
+      "lat": 37.8153967,
+      "lng": -122.2645786,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "romantic",
+        "cozy"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "Candlelit concert of Christmas classics in an Oakland location.",
+      "url": "https://www.visitoakland.com/event/candlelight%3a-christmas-classics/36070/",
+      "source": "visit-oakland",
+      "sponsored": false,
+      "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "ev-3d90be666c",
+      "kind": "theater",
+      "title": "Nights of Wonder 2026: SF Playhouse \"Rent\" + Night Market Under the Redwoods",
+      "occurrences": [
+        {
+          "start": "2026-12-21T02:00:00.000Z",
+          "end": "2026-12-21T05:00:00.000Z"
+        }
+      ],
+      "venue": "San Francisco Playhouse",
+      "address": "Clay Street between Montgomery and Sansome, San Francisco",
+      "city": "SF",
+      "neighborhood": null,
+      "zone": "san-francisco",
+      "lat": 37.7885,
+      "lng": -122.4094,
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "outside",
+      "vibes": [
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 9,
+      "summary": "Free night market under the redwoods with an SF Playhouse presentation of Rent.",
+      "url": "https://sf.funcheap.com/nights-of-wonder-2026-sf-playhouse-rent-night-market-under-the-redwoods-sf/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2026-12-15"
     },
     {
       "id": "ev-69444b7d31",
@@ -1604,6 +1813,115 @@
       "firstSeen": "2026-12-11"
     },
     {
+      "id": "ev-d2c256751f",
+      "kind": "bike-ride",
+      "title": "Bikes Burgers Brews",
+      "occurrences": [
+        {
+          "start": "2026-12-23T01:45:00.000Z",
+          "end": "2026-12-23T05:45:00.000Z"
+        },
+        {
+          "start": "2026-12-30T01:45:00.000Z",
+          "end": "2026-12-30T05:45:00.000Z"
+        }
+      ],
+      "venue": "El Cerrito Del Norte BART",
+      "address": "6400 Cutting Boulevard, El Cerrito",
+      "city": "El Cerrito",
+      "neighborhood": null,
+      "zone": "el-cerrito",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "outside",
+      "vibes": [
+        "active",
+        "social"
+      ],
+      "minutes": 225,
+      "dateScore": 8,
+      "summary": "A relaxed weekly Tuesday night group ride ending with burgers and beers, all rider levels welcome.",
+      "url": "https://bikeeastbay.org/event/bike-burgers-brews/2026-12-15/",
+      "source": "bike-east-bay",
+      "sponsored": false,
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "id": "ev-584ca6d8a4",
+      "kind": "outdoor-movie",
+      "title": "Nights of Wonder 2026: Xmas Eve \"Elf\" Outdoor Movie + Night Market Under the Redwoods",
+      "occurrences": [
+        {
+          "start": "2026-12-25T02:00:00.000Z",
+          "end": "2026-12-25T05:00:00.000Z"
+        }
+      ],
+      "venue": "Under the Redwoods",
+      "address": "Clay Street between Montgomery and Sansome, San Francisco",
+      "city": "SF",
+      "neighborhood": null,
+      "zone": "san-francisco",
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "outside",
+      "vibes": [
+        "cozy",
+        "romantic"
+      ],
+      "minutes": null,
+      "dateScore": 9,
+      "summary": "Free Elf outdoor movie on Christmas Eve with a night market under the redwoods.",
+      "url": "https://sf.funcheap.com/nights-of-wonder-2026-xmas-eve-elf-outdoor-movie-night-market-under-the-redwoods-sf/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "ev-17d9c53e87",
+      "kind": "outdoor-movie",
+      "title": "Nights of Wonder 2026: Christmas \"Grinch\" Outdoor Movie + Night Market Under the Redwoods",
+      "occurrences": [
+        {
+          "start": "2026-12-26T02:00:00.000Z",
+          "end": "2026-12-26T05:00:00.000Z"
+        }
+      ],
+      "venue": "Under the Redwoods",
+      "address": "Clay Street between Montgomery and Sansome, San Francisco",
+      "city": "SF",
+      "neighborhood": null,
+      "zone": "san-francisco",
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "outside",
+      "vibes": [
+        "cozy",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 9,
+      "summary": "Free Grinch outdoor movie on Christmas Day with a night market under the redwoods.",
+      "url": "https://sf.funcheap.com/nights-of-wonder-2026-christmas-grinch-outdoor-movie-night-market-under-the-redwoods-sf/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2026-12-15"
+    },
+    {
       "id": "ev-2a0d580276",
       "kind": "live-music",
       "title": "27th Annual \"BlackXMass\" Christmas/ Solstice Variety Show",
@@ -1724,6 +2042,41 @@
       "firstSeen": "2026-12-12"
     },
     {
+      "id": "ev-9a19ee00ac",
+      "kind": "holiday-market-lights",
+      "title": "\"Nights of Wonder\" Rob Garza (Thievery Corporation) DJs at SF's Free Holiday Market Under the Redwoods",
+      "occurrences": [
+        {
+          "start": "2026-12-28T02:00:00.000Z",
+          "end": "2026-12-28T05:00:00.000Z"
+        }
+      ],
+      "venue": "Under the Redwoods",
+      "address": "Clay Street between Montgomery and Sansome, San Francisco",
+      "city": "SF",
+      "neighborhood": null,
+      "zone": "san-francisco",
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "outside",
+      "vibes": [
+        "social",
+        "romantic"
+      ],
+      "minutes": null,
+      "dateScore": 9,
+      "summary": "Free final-night holiday market under the redwoods with a DJ set from Rob Garza.",
+      "url": "https://sf.funcheap.com/nights-of-wonder-rob-garza-thievery-corporation-djs-at-sfs-free-holiday-market-under-the-redwoods-final-night-of-2026/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2026-12-15"
+    },
+    {
       "id": "ev-74bb1bba94",
       "kind": "seasonal",
       "title": "New Year's Eve Confetti Launch",
@@ -1758,39 +2111,6 @@
       "source": "lawrence-hall-of-science",
       "sponsored": false,
       "firstSeen": "2026-12-13"
-    },
-    {
-      "id": "ev-8b81470386",
-      "kind": "dance",
-      "title": "Sober New Year's Eve Party 2027",
-      "occurrences": [
-        {
-          "start": "2027-01-01T04:00:00.000Z"
-        }
-      ],
-      "venue": "The San Francisco Dharma Collective",
-      "address": "2929 24th Street",
-      "city": "San Francisco",
-      "neighborhood": null,
-      "zone": "san-francisco",
-      "cost": {
-        "free": true,
-        "minPerPerson": 0,
-        "maxPerPerson": 0,
-        "note": "Donations accepted"
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social"
-      ],
-      "minutes": null,
-      "dateScore": 7,
-      "summary": "Sober New Year's Eve party with a DJ set and community support in San Francisco.",
-      "url": "https://sf.funcheap.com/sober-years-eve-party-2027-sf/",
-      "source": "funcheap",
-      "sponsored": false,
-      "firstSeen": "2026-12-15"
     },
     {
       "id": "ev-957d7dd068",
@@ -1858,6 +2178,39 @@
       "summary": "A New Year's Eve Journey tribute concert with a Tom Petty tribute opener at the Alameda Theatre.",
       "url": "https://downtownalameda.com/calendar/rockin-into-the-new-year-alameda-theatre/",
       "source": "downtown-alameda",
+      "sponsored": false,
+      "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "ev-8b81470386",
+      "kind": "dance",
+      "title": "Sober New Year's Eve Party 2027",
+      "occurrences": [
+        {
+          "start": "2027-01-01T04:00:00.000Z"
+        }
+      ],
+      "venue": "The San Francisco Dharma Collective",
+      "address": "2929 24th Street",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "san-francisco",
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": "Donations accepted"
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "Sober New Year's Eve party with a DJ set and community support in San Francisco.",
+      "url": "https://sf.funcheap.com/sober-years-eve-party-2027-sf/",
+      "source": "funcheap",
       "sponsored": false,
       "firstSeen": "2026-12-15"
     },
@@ -2037,6 +2390,49 @@
       "url": "https://www.berkeleypaths.org/upcoming-events/2027/1/9/solano-northbrae-walk",
       "source": "berkeley-path-wanderers",
       "firstSeen": "2026-12-11"
+    },
+    {
+      "id": "ev-8b30dc7717",
+      "kind": "comedy-show",
+      "title": "Secret Guest List: Cobb's Free Comedy Nights",
+      "occurrences": [
+        {
+          "start": "2027-01-14T03:30:00.000Z",
+          "end": "2027-01-14T05:30:00.000Z"
+        },
+        {
+          "start": "2027-01-14T08:00:00.000Z"
+        },
+        {
+          "start": "2027-01-20T08:00:00.000Z"
+        }
+      ],
+      "venue": "Cobb's Comedy Club",
+      "address": "915 Columbus Ave, San Francisco",
+      "city": null,
+      "neighborhood": null,
+      "zone": "sf-russian-hill",
+      "lat": 37.80292,
+      "lng": -122.4142,
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": null
+      },
+      "rsvpRequired": true,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 9,
+      "summary": "Free comedy showcase nights at Cobb's, with a secret guest list for each show.",
+      "url": "https://sf.funcheap.com/secret-guest-list-cobbs-free-comedy-nights-cobbs-comedy-allstars-4/",
+      "source": "funcheap",
+      "sponsored": true,
+      "firstSeen": "2026-12-15"
     },
     {
       "id": "ev-0531c3569c",

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T10:06:00.332Z",
+  "generatedAt": "2026-12-16T05:57:52.661Z",
   "events": [
     {
       "id": "ev-bdae5331c7",
@@ -137,6 +137,39 @@
       "firstSeen": "2026-12-15"
     },
     {
+      "id": "ev-0739408122",
+      "kind": "seasonal",
+      "title": "Wreath Workshop",
+      "occurrences": [
+        {
+          "start": "2026-12-16T08:00:00.000Z"
+        }
+      ],
+      "venue": null,
+      "city": "Redding",
+      "neighborhood": null,
+      "zone": "rd-redding",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "cozy",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "A holiday wreath workshop on Market Street; the listing gives no details.",
+      "url": "https://visitredding.com/events-in-redding-ca/wreath-workshop/",
+      "source": "visitredding",
+      "sponsored": false,
+      "firstSeen": "2026-12-15"
+    },
+    {
       "id": "ev-a7549b4c67",
       "kind": "hike-short",
       "title": "Anderson Walking Club",
@@ -218,6 +251,78 @@
       "dateScore": 6,
       "summary": "A Magic: The Gathering night at Games and Brews where you can challenge a stranger.",
       "url": "https://shastascout.org/event/games-and-brews/2026-12-17/",
+      "source": "shastascout",
+      "sponsored": false,
+      "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "ev-dfdbcc0695",
+      "kind": "seasonal",
+      "title": "Recycled Book Ornament Making at Bailey's Book Nook",
+      "occurrences": [
+        {
+          "start": "2026-12-18T01:00:00.000Z",
+          "end": "2026-12-18T03:00:00.000Z"
+        }
+      ],
+      "venue": "Bailey's Book Nook",
+      "address": "1330 Market Street, Redding",
+      "city": "Redding",
+      "neighborhood": null,
+      "zone": "rd-redding",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "cozy",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "Drop in at Bailey's Book Nook to make paper snowflakes and trees from old books.",
+      "url": "https://shastascout.org/event/recycled-book-ornament-making-at-baileys-book-nook/",
+      "source": "shastascout",
+      "sponsored": false,
+      "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "ev-3bba4ef350",
+      "kind": "seasonal",
+      "title": "Recycled Book Ornament Making at Shop Around the Corner Books",
+      "occurrences": [
+        {
+          "start": "2026-12-19T01:00:00.000Z",
+          "end": "2026-12-19T03:00:00.000Z"
+        }
+      ],
+      "venue": "Shop Around The Corner Books",
+      "address": "1244 California Street, Redding",
+      "city": "Redding",
+      "neighborhood": null,
+      "zone": "rd-redding",
+      "lat": 40.58657,
+      "lng": -122.39346,
+      "cost": {
+        "free": true,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": true,
+      "setting": "inside",
+      "vibes": [
+        "cozy",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "An evening at Shop Around the Corner Books making book-paper ornaments, with materials provided and free entry.",
+      "url": "https://shastascout.org/event/recycled-book-ornament-making-at-shop-around-the-corner-books/",
       "source": "shastascout",
       "sponsored": false,
       "firstSeen": "2026-12-15"
@@ -332,6 +437,40 @@
       "source": "shastascout",
       "sponsored": false,
       "firstSeen": "2026-12-13"
+    },
+    {
+      "id": "ev-a0bc68d61f",
+      "kind": "botanical-garden",
+      "title": "Guided Garden Walk",
+      "occurrences": [
+        {
+          "start": "2026-12-26T18:00:00.000Z",
+          "end": "2026-12-26T19:00:00.000Z"
+        }
+      ],
+      "venue": "Botanical Garden West Gate at Turtle Bay",
+      "address": "1100 Arboretum Drive, Redding",
+      "city": "Redding",
+      "neighborhood": null,
+      "zone": "rd-turtle-bay",
+      "cost": {
+        "free": true,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "outside",
+      "vibes": [
+        "chill"
+      ],
+      "minutes": 60,
+      "dateScore": 7,
+      "summary": "A free monthly guided garden walk at Turtle Bay, with plant talk and a nursery stop.",
+      "url": "https://shastascout.org/event/guided-garden-walk/2026-12-26/",
+      "source": "shastascout",
+      "sponsored": false,
+      "firstSeen": "2026-12-15"
     },
     {
       "id": "ev-76301dca93",

@@ -1,75 +1,82 @@
 {
   "date": "2026-12-15",
   "area": "petaluma",
-  "startedAt": "2026-12-15T10:06:00.332Z",
+  "startedAt": "2026-12-16T05:57:52.661Z",
   "dry": false,
   "model": "claude-haiku-5-5",
   "tag": {
-    "input": 17,
+    "input": 9,
     "batches": 1,
     "failedBatches": 0,
     "skipped": 0,
-    "tagged": 17,
-    "kept": 1
+    "tagged": 9,
+    "kept": 4
   },
   "pages": {
-    "asked": 3,
+    "asked": 4,
     "times": 0,
-    "prices": 1,
-    "places": 2,
-    "matched": 1,
-    "again": 2,
+    "prices": 0,
+    "places": 3,
+    "matched": 0,
+    "again": 0,
     "off": 0,
     "notAllowed": 0,
     "failed": 0,
     "waiting": 0
   },
   "counts": {
-    "inbox": 71,
-    "undated": 5,
-    "past": 3,
-    "tooFar": 19,
+    "inbox": 65,
+    "undated": 17,
+    "past": 0,
+    "tooFar": 21,
     "hidden": 0,
-    "confirmedRules": 0,
-    "listings": 44
+    "confirmedRules": 14,
+    "listings": 13
   },
   "newEvents": [
-    "6 [wine-cider-tasting] Gold Rush Tasting (pt-glen-ellen)"
+    "7 [dinner-out] French Speakers Community Dinner (pt-downtown-petaluma)",
+    "8 [live-music] Sugar Moon with Larry Goldfield (pt-downtown-petaluma)",
+    "7 [seasonal] 7th Street Caroling (pt-downtown-petaluma)",
+    "7 [live-music] The Haas Family Annual Concert (pt-downtown-petaluma)"
   ],
   "rejected": [
-    "3 Mixed Level Improv: Multi-week class series",
-    "2 Mobile Tasting Experience in a City Near You: Vague promotion, details cut off",
-    "0 Winter Break Camps for Kids: Kids-only camps",
-    "0 LEGO Animation 1 (Grades 1-6): Kids-only camp, sold out",
-    "0 Winter Wonderland Mini (Grades TK-K): Kids-only camp, sold out",
-    "0 Reindeer Games (Grades 1-3): Kids-only camp, sold out",
-    "0 Arctic Adventures (Grades TK-K): Kids-only camp, sold out",
-    "0 Holiday Gift-Making (Grades 1-6): Kids-only camp, sold out",
-    "0 Kids Cook for the Holidays Mini (Grades TK-K): Kids-only camp, sold out",
-    "0 Kids Cook for the Holidays (Grades 1-3): Kids-only camp, sold out",
-    "0 Little Elves Workshop (Grades TK-K): Kids-only camp, sold out",
-    "0 Winter Wonderland (Grades 1-3): Kids-only camp",
-    "0 Winter STEAM Lab (Grades 4-6): Kids-only camp",
-    "0 Reindeer Games Mini (Grades TK-K): Kids-only camp, sold out",
-    "0 Winter Watercolors (Grades 1-6): Kids-only class, sold out",
-    "0 Winter Science Mini (Grades TK-K): Kids-only camp, sold out"
+    "3 Italian Community Dinner: Limited to Italian speakers or former Italy residents",
+    "3 Eastside Morning Social at Eggspresso Cafe: Group coffee meetup to make new friends, not a date",
+    "2 Petaluma Voice: Newsroom outreach and civic promotion",
+    "2 Community Artmaking - Volunteer to Make a Heart: Volunteer shift making hearts for charity",
+    "2 Shut Up and Write writing group: Coworking work session, not a date"
   ],
-  "confirmedRules": [],
+  "confirmedRules": [
+    "aqus-cafe-friday-live-music-petaluma 2026-12-17",
+    "aqus-cafe-monday-game-night-petaluma 2026-12-21",
+    "garage-jam-third-monday-petaluma 2026-12-21",
+    "aqus-cafe-friday-live-music-petaluma 2026-12-24",
+    "aqus-cafe-monday-game-night-petaluma 2026-12-28",
+    "aqus-cafe-friday-live-music-petaluma 2026-12-31",
+    "aqus-cafe-monday-game-night-petaluma 2027-01-04",
+    "garage-jam-first-monday-petaluma 2027-01-04",
+    "hall-of-the-above-secret-sessions-petaluma 2027-03-11",
+    "hall-of-the-above-secret-sessions-petaluma 2027-02-11",
+    "hall-of-the-above-secret-sessions-petaluma 2027-01-14",
+    "hall-of-the-above-sunday-swing-night-petaluma 2027-02-07",
+    "hall-of-the-above-sunday-swing-night-petaluma 2027-03-07",
+    "hall-of-the-above-sunday-swing-night-petaluma 2027-01-10"
+  ],
   "unknownZones": [],
   "totals": {
-    "events": 13,
-    "next14Days": 11
+    "events": 16,
+    "next14Days": 14
   },
   "usage": {
-    "calls": 10,
-    "inputTokens": 45144,
-    "outputTokens": 75247,
+    "calls": 4,
+    "inputTokens": 11229,
+    "outputTokens": 25389,
     "cacheReadTokens": 0,
-    "cacheWriteTokens": 35972,
-    "estimatedCostUsd": 0.0466
+    "cacheWriteTokens": 14466,
+    "estimatedCostUsd": 0.0156
   },
   "warnings": [
-    "only 11 date-worthy events in the next 14 days (target 25). If this lasts three days, add sources before loosening the bar."
+    "only 14 date-worthy events in the next 14 days (target 25). If this lasts three days, add sources before loosening the bar."
   ],
-  "finishedAt": "2026-12-15T10:09:22.341Z"
+  "finishedAt": "2026-12-16T05:59:56.372Z"
 }

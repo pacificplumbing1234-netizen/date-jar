@@ -1,22 +1,22 @@
 {
   "date": "2026-12-15",
   "area": "redding",
-  "startedAt": "2026-12-15T10:06:00.332Z",
+  "startedAt": "2026-12-16T05:57:52.661Z",
   "dry": false,
   "model": "claude-haiku-5-5",
   "tag": {
-    "input": 21,
+    "input": 7,
     "batches": 1,
     "failedBatches": 0,
     "skipped": 0,
-    "tagged": 21,
-    "kept": 5
+    "tagged": 7,
+    "kept": 4
   },
   "pages": {
-    "asked": 2,
+    "asked": 3,
     "times": 0,
     "prices": 0,
-    "places": 2,
+    "places": 3,
     "matched": 1,
     "again": 0,
     "off": 0,
@@ -25,57 +25,41 @@
     "waiting": 0
   },
   "counts": {
-    "inbox": 68,
-    "undated": 18,
-    "past": 8,
+    "inbox": 9,
+    "undated": 2,
+    "past": 0,
     "tooFar": 0,
     "hidden": 0,
-    "confirmedRules": 2,
-    "listings": 40
+    "confirmedRules": 0,
+    "listings": 7
   },
   "newEvents": [
-    "6 [hike-short] Anderson Walking Club (rd-anderson)",
-    "6 [game-cafe] Magic the Gathering LFG Night (rd-redding)",
-    "6 [seasonal] Citrus Sun-catcher Workshop (rd-redding)",
-    "6 [seasonal] Make Your Own Ornament (rd-redding)",
-    "7 [game-cafe] Xtreme Music Bingo at the Brewery! (rd-redding)"
+    "6 [seasonal] Recycled Book Ornament Making at Bailey's Book Nook (rd-redding)",
+    "7 [seasonal] Recycled Book Ornament Making at Shop Around the Corner Books (rd-redding)",
+    "7 [botanical-garden] Guided Garden Walk (rd-turtle-bay)",
+    "6 [seasonal] Wreath Workshop (rd-redding)"
   ],
   "rejected": [
-    "3 Prescription Pets: Too little detail to judge",
-    "3 NorCal OUTReach Project Potluck: Community group potluck, too little detail",
-    "3 Queerokee: Too little detail to judge",
-    "2 Yoga Class: Multi-week class series",
-    "1 NAMI Shasta County's Family Support Group: Support group, not a date",
-    "1 NorCal OUTReach Young Adults Youth Group: Recurring youth support group, not a date",
-    "1 Caregiver Support Group: Caregiver support group, not a date",
-    "1 NorCal OUTReach Youth Group: Recurring youth support group, not a date",
-    "1 Mother to Mother Group: Support group, not a date",
-    "1 Conversations of Hope: Support group, not a date",
-    "1 Ally Group: Peer group, not a date",
-    "0 Housing Authority Special Meeting: Board or council meeting, not a date",
-    "0 City Council Meeting: Council meeting, not a date",
-    "0 Saturday \"Farmers Market\" River Park: Outside Shasta County (Red Bluff)",
-    "0 Family Holiday Potluck with La Leche League: Family-only breastfeeding potluck",
-    "0 GUSD Winter Break Meals: School meal program for kids"
+    "3 A Charlie Brown Christmas - The Making of an American Holiday Tradition: Held in Tehama County, outside Shasta County",
+    "2 Shasta Sports & Trading Card Show: Kids-focused card show with Santa photos",
+    "1 Women's Coffee Hang: Women-only friend-making meetup, not a date"
   ],
-  "confirmedRules": [
-    "first-fridays-downtown-redding 2027-01-01"
-  ],
+  "confirmedRules": [],
   "unknownZones": [],
   "totals": {
-    "events": 11,
-    "next14Days": 10
+    "events": 15,
+    "next14Days": 14
   },
   "usage": {
-    "calls": 11,
-    "inputTokens": 49135,
-    "outputTokens": 84143,
+    "calls": 5,
+    "inputTokens": 12878,
+    "outputTokens": 29695,
     "cacheReadTokens": 0,
-    "cacheWriteTokens": 39566,
-    "estimatedCostUsd": 0.0519
+    "cacheWriteTokens": 18079,
+    "estimatedCostUsd": 0.0184
   },
   "warnings": [
-    "only 10 date-worthy events in the next 14 days (target 25). If this lasts three days, add sources before loosening the bar."
+    "only 14 date-worthy events in the next 14 days (target 25). If this lasts three days, add sources before loosening the bar."
   ],
-  "finishedAt": "2026-12-15T10:10:00.702Z"
+  "finishedAt": "2026-12-16T06:00:21.761Z"
 }
