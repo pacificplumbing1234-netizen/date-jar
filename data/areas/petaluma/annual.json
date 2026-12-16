@@ -1095,7 +1095,7 @@
     ],
     "minutes": 60,
     "exceptions": [],
-    "lastConfirmed": "2026-12-15",
+    "lastConfirmed": "2026-12-16",
     "confirmPattern": "secret sessions",
     "summary": "One-hour concerts in a former downtown bank; the band stays a secret until you are in your seat.",
     "note": "Not Loud Concerts keeps the volume easy and the night short, 7 to 8 PM. After January 14, 2027: February 11, March 11, April 15 and May 6.",
@@ -1120,7 +1120,8 @@
     "confirmedDates": [
       "2027-01-14",
       "2027-02-11",
-      "2027-03-11"
+      "2027-03-11",
+      "2027-04-15"
     ]
   },
   {
@@ -1410,7 +1411,7 @@
     ],
     "minutes": 180,
     "exceptions": [],
-    "lastConfirmed": "2026-12-15",
+    "lastConfirmed": "2026-12-16",
     "confirmPattern": "pigs & pinot",
     "summary": "Chef Charlie Palmer's weekend of pork and Pinot Noir: sixty wines on Friday night, a gala dinner on Saturday.",
     "note": "The 20th edition. Friday's Taste runs 6:30 to 9:30 PM; Saturday has a sommelier contest from 1 PM and the gala from 6:30.",
@@ -1427,7 +1428,10 @@
     },
     "dailyStart": null,
     "dailyEnd": null,
-    "daysOfWeek": null
+    "daysOfWeek": null,
+    "confirmedDates": [
+      "2027-03-19"
+    ]
   },
   {
     "id": "trashion-fashion-runway-show-sonoma",

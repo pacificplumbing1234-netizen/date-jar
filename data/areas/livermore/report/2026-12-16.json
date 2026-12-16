@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-16",
+  "area": "livermore",
+  "startedAt": "2026-12-16T21:04:04.165Z",
+  "dry": false,
+  "model": "claude-haiku-5-5",
+  "tag": {
+    "input": 2,
+    "batches": 1,
+    "failedBatches": 0,
+    "skipped": 0,
+    "tagged": 2,
+    "kept": 0
+  },
+  "pages": {
+    "asked": 2,
+    "times": 0,
+    "prices": 0,
+    "places": 0,
+    "matched": 0,
+    "again": 2,
+    "off": 0,
+    "notAllowed": 0,
+    "failed": 0,
+    "waiting": 0
+  },
+  "counts": {
+    "inbox": 37,
+    "undated": 13,
+    "past": 0,
+    "tooFar": 22,
+    "hidden": 0,
+    "confirmedRules": 0,
+    "listings": 2
+  },
+  "newEvents": [],
+  "rejected": [
+    "1 Dublin Library Teen Advisory Group Meeting: Volunteer group for teens, not a date",
+    "1 Restraining Order Clinic: Legal aid clinic, not a social event"
+  ],
+  "confirmedRules": [],
+  "unknownZones": [],
+  "totals": {
+    "events": 50,
+    "next14Days": 20
+  },
+  "usage": {
+    "calls": 3,
+    "inputTokens": 3147,
+    "outputTokens": 8384,
+    "cacheReadTokens": 0,
+    "cacheWriteTokens": 10850,
+    "estimatedCostUsd": 0.0059
+  },
+  "warnings": [
+    "only 20 date-worthy events in the next 14 days (target 25). If this lasts three days, add sources before loosening the bar."
+  ],
+  "finishedAt": "2026-12-16T21:04:59.674Z"
+}

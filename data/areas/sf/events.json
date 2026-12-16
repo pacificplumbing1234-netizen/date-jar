@@ -1,89 +1,6 @@
 {
-  "generatedAt": "2026-12-16T05:57:52.661Z",
+  "generatedAt": "2026-12-16T21:04:04.165Z",
   "events": [
-    {
-      "id": "ev-650ac9869b",
-      "kind": "dance",
-      "title": "The Woodchopper's Ball",
-      "occurrences": [
-        {
-          "start": "2026-12-16T05:00:00.000Z",
-          "end": "2026-12-16T07:30:00.000Z"
-        },
-        {
-          "start": "2026-12-23T05:00:00.000Z",
-          "end": "2026-12-23T07:30:00.000Z"
-        },
-        {
-          "start": "2026-12-30T05:00:00.000Z",
-          "end": "2026-12-30T07:30:00.000Z"
-        }
-      ],
-      "venue": "Verdi Club",
-      "city": "San Francisco",
-      "neighborhood": "Mission",
-      "zone": "sf-mission",
-      "lat": 37.76339,
-      "lng": -122.40792,
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "active"
-      ],
-      "minutes": 150,
-      "dateScore": 8,
-      "summary": "Weekly Tuesday swing dance at the Verdi Club with a drop-in lesson and a different band each week.",
-      "url": "https://www.verdiclub.net/events/the-woodchoppers-ball-42-3-2/2026-12-15/",
-      "source": "verdi-club",
-      "sponsored": false,
-      "firstSeen": "2026-12-15"
-    },
-    {
-      "id": "ev-1bfc1cacc2",
-      "kind": "live-music",
-      "title": "Karaoke",
-      "occurrences": [
-        {
-          "start": "2026-12-16T05:30:00.000Z"
-        },
-        {
-          "start": "2026-12-23T05:30:00.000Z"
-        },
-        {
-          "start": "2026-12-30T05:30:00.000Z"
-        }
-      ],
-      "venue": "Madrone Art Bar",
-      "address": "500 Divisadero Street, San Francisco",
-      "city": "San Francisco",
-      "neighborhood": null,
-      "zone": "sf-fillmore",
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social"
-      ],
-      "minutes": null,
-      "dateScore": 6,
-      "summary": "A weekly karaoke night hosted by Lauren Yellow at Madrone Art Bar.",
-      "url": "https://madroneartbar.com/event/glitter-tears-karaoke-18-2026-02-04-2026-02-04-2026-04-07-2026-04-21/2026-12-15/",
-      "source": "madrone-art-bar",
-      "sponsored": false,
-      "firstSeen": "2026-12-15"
-    },
     {
       "id": "ev-0279953789",
       "kind": "live-music-free",
@@ -774,6 +691,44 @@
       "source": "madrone-art-bar",
       "sponsored": false,
       "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "ev-1afc9fdb37",
+      "kind": "holiday-market-lights",
+      "title": "Very Merry Valencia: Free Snowy Holiday Weekend in the Mission",
+      "occurrences": [
+        {
+          "start": "2026-12-19T20:00:00.000Z",
+          "end": "2026-12-20T04:00:00.000Z"
+        },
+        {
+          "start": "2026-12-20T08:00:00.000Z"
+        }
+      ],
+      "venue": "Valencia Street Corridor (Very Snowy Wonderland at 17th & Valencia)",
+      "address": "17th St & Valencia St, San Francisco",
+      "city": null,
+      "neighborhood": "Mission",
+      "zone": "sf-mission",
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "either",
+      "vibes": [
+        "social",
+        "cozy"
+      ],
+      "minutes": null,
+      "dateScore": 9,
+      "summary": "A free snowy holiday weekend on Valencia Street with fairs, festivals and holiday shopping.",
+      "url": "https://sf.funcheap.com/merry-valencia-free-snowy-holiday-weekend-mission-dec-1920/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2026-12-16"
     },
     {
       "id": "ev-7cc8bd43fa",
@@ -1491,6 +1446,82 @@
       "summary": "Free screening of student cinematography films at Artists' Television Access on Tuesday, December 22.",
       "url": "https://www.atasite.org/event/ccsf-advanced-cinematography-film-finals/",
       "source": "artists-television-access",
+      "sponsored": false,
+      "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "ev-650ac9869b",
+      "kind": "dance",
+      "title": "The Woodchopper's Ball",
+      "occurrences": [
+        {
+          "start": "2026-12-23T05:00:00.000Z",
+          "end": "2026-12-23T07:30:00.000Z"
+        },
+        {
+          "start": "2026-12-30T05:00:00.000Z",
+          "end": "2026-12-30T07:30:00.000Z"
+        }
+      ],
+      "venue": "Verdi Club",
+      "city": "San Francisco",
+      "neighborhood": "Mission",
+      "zone": "sf-mission",
+      "lat": 37.76339,
+      "lng": -122.40792,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "active"
+      ],
+      "minutes": 150,
+      "dateScore": 8,
+      "summary": "Weekly Tuesday swing dance at the Verdi Club with a drop-in lesson and a different band each week.",
+      "url": "https://www.verdiclub.net/events/the-woodchoppers-ball-42-3-2/2026-12-15/",
+      "source": "verdi-club",
+      "sponsored": false,
+      "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "ev-1bfc1cacc2",
+      "kind": "live-music",
+      "title": "Karaoke",
+      "occurrences": [
+        {
+          "start": "2026-12-23T05:30:00.000Z"
+        },
+        {
+          "start": "2026-12-30T05:30:00.000Z"
+        }
+      ],
+      "venue": "Madrone Art Bar",
+      "address": "500 Divisadero Street, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "sf-fillmore",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "A weekly karaoke night hosted by Lauren Yellow at Madrone Art Bar.",
+      "url": "https://madroneartbar.com/event/glitter-tears-karaoke-18-2026-02-04-2026-02-04-2026-04-07-2026-04-21/2026-12-15/",
+      "source": "madrone-art-bar",
       "sponsored": false,
       "firstSeen": "2026-12-15"
     },
@@ -2443,6 +2474,44 @@
       "firstSeen": "2026-12-15"
     },
     {
+      "id": "ev-303b36a183",
+      "kind": "comedy-show",
+      "title": "SF's Iconic Punchline Comedy Club: Secret Guest List",
+      "occurrences": [
+        {
+          "start": "2027-01-04T03:00:00.000Z",
+          "end": "2027-01-04T05:00:00.000Z"
+        },
+        {
+          "start": "2027-01-05T08:00:00.000Z"
+        }
+      ],
+      "venue": "Punchline Comedy Club",
+      "address": "444 Battery Street, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "san-francisco",
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": null
+      },
+      "rsvpRequired": true,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 9,
+      "summary": "A free comedy night at Punchline with a secret guest list lineup.",
+      "url": "https://sf.funcheap.com/sfs-iconic-punchline-comedy-club-secret-guest-list-s-f-comedy-showcase-3/",
+      "source": "funcheap",
+      "sponsored": true,
+      "firstSeen": "2026-12-16"
+    },
+    {
       "id": "ev-26b9dfdb4a",
       "kind": "guided-walk",
       "title": "Birding in the Garden with Golden Gate Bird Alliance",
@@ -2588,6 +2657,43 @@
       "source": "funcheap",
       "sponsored": false,
       "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "ev-331a323435",
+      "kind": "talk-lecture",
+      "title": "Poets Lucille Lang Day & Lisa Rosenberg",
+      "occurrences": [
+        {
+          "start": "2027-01-07T03:00:00.000Z",
+          "end": "2027-01-07T04:30:00.000Z"
+        }
+      ],
+      "venue": "Bird & Beckett Books & Records",
+      "address": "653 Chenery Street, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "sf-glen-park",
+      "lat": 37.7344,
+      "lng": -122.43298,
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": null
+      },
+      "rsvpRequired": true,
+      "setting": "inside",
+      "vibes": [
+        "cozy",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "A poetry reading with Lucille Lang Day and Lisa Rosenberg at Bird and Beckett Books.",
+      "url": "https://birdbeckett.com/event/poets-lucille-lang-day-lisa-rosenberg/",
+      "source": "bird-and-beckett",
+      "sponsored": false,
+      "firstSeen": "2026-12-16"
     },
     {
       "id": "ev-444c18a6a7",

@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-16",
+  "area": "chico",
+  "startedAt": "2026-12-16T21:04:04.165Z",
+  "dry": false,
+  "model": "claude-haiku-5-5",
+  "pages": {
+    "asked": 4,
+    "times": 0,
+    "prices": 0,
+    "places": 1,
+    "matched": 0,
+    "again": 4,
+    "off": 0,
+    "notAllowed": 0,
+    "failed": 0,
+    "waiting": 0
+  },
+  "counts": {
+    "inbox": 2,
+    "undated": 0,
+    "past": 0,
+    "tooFar": 1,
+    "hidden": 0,
+    "confirmedRules": 1,
+    "listings": 0
+  },
+  "newEvents": [],
+  "rejected": [],
+  "confirmedRules": [
+    "golden-beaver-wednesday-trivia-chico 2027-01-06"
+  ],
+  "unknownZones": [],
+  "totals": {
+    "events": 16,
+    "next14Days": 15
+  },
+  "usage": {
+    "calls": 0,
+    "inputTokens": 0,
+    "outputTokens": 0,
+    "cacheReadTokens": 0,
+    "cacheWriteTokens": 0,
+    "estimatedCostUsd": 0
+  },
+  "warnings": [
+    "only 15 date-worthy events in the next 14 days (target 25). If this lasts three days, add sources before loosening the bar."
+  ],
+  "finishedAt": "2026-12-16T21:04:06.454Z"
+}

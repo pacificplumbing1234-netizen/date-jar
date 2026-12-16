@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-16",
+  "area": "redding",
+  "startedAt": "2026-12-16T21:04:04.165Z",
+  "dry": false,
+  "model": "claude-haiku-5-5",
+  "tag": {
+    "input": 2,
+    "batches": 1,
+    "failedBatches": 0,
+    "skipped": 0,
+    "tagged": 2,
+    "kept": 1
+  },
+  "pages": {
+    "asked": 2,
+    "times": 0,
+    "prices": 0,
+    "places": 0,
+    "matched": 1,
+    "again": 2,
+    "off": 0,
+    "notAllowed": 0,
+    "failed": 0,
+    "waiting": 0
+  },
+  "counts": {
+    "inbox": 3,
+    "undated": 0,
+    "past": 0,
+    "tooFar": 0,
+    "hidden": 0,
+    "confirmedRules": 1,
+    "listings": 2
+  },
+  "newEvents": [
+    "8 [seasonal] Celtic Christmas (rd-downtown-redding)"
+  ],
+  "rejected": [
+    "3 Yoga Class: Routine fitness class, not much of a date"
+  ],
+  "confirmedRules": [],
+  "unknownZones": [],
+  "totals": {
+    "events": 13,
+    "next14Days": 12
+  },
+  "usage": {
+    "calls": 4,
+    "inputTokens": 3428,
+    "outputTokens": 9904,
+    "cacheReadTokens": 0,
+    "cacheWriteTokens": 14463,
+    "estimatedCostUsd": 0.0071
+  },
+  "warnings": [
+    "only 12 date-worthy events in the next 14 days (target 25). If this lasts three days, add sources before loosening the bar."
+  ],
+  "finishedAt": "2026-12-16T21:05:16.794Z"
+}

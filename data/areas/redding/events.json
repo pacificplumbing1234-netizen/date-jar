@@ -1,105 +1,6 @@
 {
-  "generatedAt": "2026-12-16T05:57:52.661Z",
+  "generatedAt": "2026-12-16T21:04:04.165Z",
   "events": [
-    {
-      "id": "ev-bdae5331c7",
-      "kind": "holiday-market-lights",
-      "title": "Christmas Lights Neighborhood Contest",
-      "occurrences": [
-        {
-          "start": "2026-12-15T08:00:00.000Z"
-        }
-      ],
-      "venue": null,
-      "city": "Shasta Lake",
-      "neighborhood": null,
-      "zone": "rd-shasta-lake-city",
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "outside",
-      "vibes": [
-        "cozy",
-        "romantic"
-      ],
-      "minutes": null,
-      "dateScore": 7,
-      "summary": "A neighborhood Christmas lights contest in Shasta Lake, seen best after dark.",
-      "url": "https://www.cityofshastalake.gov/Calendar.aspx?EID=2964",
-      "source": "cityofshastalake",
-      "sponsored": false,
-      "firstSeen": "2026-12-13"
-    },
-    {
-      "id": "ev-ddfe015df0",
-      "kind": "seasonal",
-      "title": "Citrus Sun-catcher Workshop",
-      "occurrences": [
-        {
-          "start": "2026-12-15T08:00:00.000Z"
-        }
-      ],
-      "venue": "2928 Churn Creek Rd.",
-      "city": "Redding",
-      "neighborhood": null,
-      "zone": "rd-redding",
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "cozy",
-        "social"
-      ],
-      "minutes": null,
-      "dateScore": 6,
-      "summary": "A hands-on sun-catcher craft workshop at Churn Creek Road in Redding.",
-      "url": "https://visitredding.com/events-in-redding-ca/citrus-sun-catcher-workshop/",
-      "source": "visitredding",
-      "sponsored": false,
-      "firstSeen": "2026-12-15"
-    },
-    {
-      "id": "ev-29b31cf7f5",
-      "kind": "seasonal",
-      "title": "Make Your Own Ornament",
-      "occurrences": [
-        {
-          "start": "2026-12-15T08:00:00.000Z"
-        }
-      ],
-      "venue": "1551 Market St",
-      "city": "Redding",
-      "neighborhood": null,
-      "zone": "rd-redding",
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "cozy",
-        "social"
-      ],
-      "minutes": null,
-      "dateScore": 6,
-      "summary": "A make-your-own ornament session at a Market Street location in Redding.",
-      "url": "https://visitredding.com/events-in-redding-ca/make-your-own-ornament/",
-      "source": "visitredding",
-      "sponsored": false,
-      "firstSeen": "2026-12-15"
-    },
     {
       "id": "ev-b3c3ef5c4a",
       "kind": "game-cafe",
@@ -170,28 +71,20 @@
       "firstSeen": "2026-12-15"
     },
     {
-      "id": "ev-a7549b4c67",
-      "kind": "hike-short",
-      "title": "Anderson Walking Club",
+      "id": "ev-85e336672f",
+      "kind": "seasonal",
+      "title": "Celtic Christmas",
       "occurrences": [
         {
-          "start": "2026-12-16T16:45:00.000Z",
-          "end": "2026-12-16T18:00:00.000Z"
-        },
-        {
-          "start": "2026-12-23T16:45:00.000Z",
-          "end": "2026-12-23T18:00:00.000Z"
-        },
-        {
-          "start": "2026-12-30T16:45:00.000Z",
-          "end": "2026-12-30T18:00:00.000Z"
+          "start": "2026-12-16T08:00:00.000Z"
         }
       ],
-      "venue": "Anderson River Park",
-      "address": "2800 Rupert Rd, Anderson",
-      "city": "Anderson",
+      "venue": "Cascade Theatre",
+      "city": "Redding",
       "neighborhood": null,
-      "zone": "rd-anderson",
+      "zone": "rd-redding",
+      "lat": 40.58199,
+      "lng": -122.38947,
       "cost": {
         "free": false,
         "minPerPerson": null,
@@ -199,18 +92,18 @@
         "note": null
       },
       "rsvpRequired": false,
-      "setting": "outside",
+      "setting": "inside",
       "vibes": [
-        "active",
-        "social"
+        "romantic",
+        "cozy"
       ],
       "minutes": null,
-      "dateScore": 6,
-      "summary": "A weekly morning walk along the river at Anderson River Park, all ages welcome.",
-      "url": "https://shastascout.org/event/anderson-walking-club/2026-12-16/",
-      "source": "shastascout",
+      "dateScore": 8,
+      "summary": "A Celtic Christmas concert at the historic Cascade Theatre in downtown Redding on December 16.",
+      "url": "https://visitredding.com/events-in-redding-ca/celtic-christmas/",
+      "source": "visitredding",
       "sponsored": false,
-      "firstSeen": "2026-12-15"
+      "firstSeen": "2026-12-16"
     },
     {
       "id": "ev-c4e658ce16",
@@ -437,6 +330,45 @@
       "source": "shastascout",
       "sponsored": false,
       "firstSeen": "2026-12-13"
+    },
+    {
+      "id": "ev-a7549b4c67",
+      "kind": "hike-short",
+      "title": "Anderson Walking Club",
+      "occurrences": [
+        {
+          "start": "2026-12-23T16:45:00.000Z",
+          "end": "2026-12-23T18:00:00.000Z"
+        },
+        {
+          "start": "2026-12-30T16:45:00.000Z",
+          "end": "2026-12-30T18:00:00.000Z"
+        }
+      ],
+      "venue": "Anderson River Park",
+      "address": "2800 Rupert Rd, Anderson",
+      "city": "Anderson",
+      "neighborhood": null,
+      "zone": "rd-anderson",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "outside",
+      "vibes": [
+        "active",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "A weekly morning walk along the river at Anderson River Park, all ages welcome.",
+      "url": "https://shastascout.org/event/anderson-walking-club/2026-12-16/",
+      "source": "shastascout",
+      "sponsored": false,
+      "firstSeen": "2026-12-15"
     },
     {
       "id": "ev-a0bc68d61f",

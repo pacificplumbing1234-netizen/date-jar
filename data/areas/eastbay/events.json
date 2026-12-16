@@ -1,43 +1,6 @@
 {
-  "generatedAt": "2026-12-16T05:57:52.661Z",
+  "generatedAt": "2026-12-16T21:04:04.165Z",
   "events": [
-    {
-      "id": "ev-37b86f9d29",
-      "kind": "live-music",
-      "title": "Melba's Kitchen - Oakland",
-      "occurrences": [
-        {
-          "start": "2026-12-17T03:30:00.000Z",
-          "end": "2026-12-17T05:30:00.000Z"
-        }
-      ],
-      "venue": "Yoshi's",
-      "address": "510 Embarcadero West, Oakland",
-      "city": "Oakland",
-      "neighborhood": null,
-      "zone": "jack-london-square",
-      "lat": 37.7962134,
-      "lng": -122.2786053,
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "romantic",
-        "social"
-      ],
-      "minutes": null,
-      "dateScore": 6,
-      "summary": "A jazz and blues evening at Yoshi's Oakland, presented by Melba's Kitchen.",
-      "url": "https://www.visitoakland.com/event/melbas-kitchen-oakland/36308/",
-      "source": "visit-oakland",
-      "sponsored": false,
-      "firstSeen": "2026-12-15"
-    },
     {
       "id": "ev-4084ee9d1c",
       "kind": "guided-walk",
@@ -184,40 +147,39 @@
       "firstSeen": "2026-12-11"
     },
     {
-      "id": "ev-5c46494511",
-      "kind": "holiday-market-lights",
-      "title": "Nights of Wonder 2026: SF's Free Holiday Market Under the Redwoods",
+      "id": "ev-37b86f9d29",
+      "kind": "live-music",
+      "title": "Melba's Kitchen - Oakland",
       "occurrences": [
         {
-          "start": "2026-12-18T02:00:00.000Z",
-          "end": "2026-12-18T05:00:00.000Z"
-        },
-        {
-          "start": "2026-12-26T08:00:00.000Z"
+          "start": "2026-12-17T03:30:00.000Z",
+          "end": "2026-12-17T05:30:00.000Z"
         }
       ],
-      "venue": "Under the Redwoods",
-      "address": "Clay Street between Montgomery and Sansome, San Francisco",
-      "city": "SF",
+      "venue": "Yoshi's",
+      "address": "510 Embarcadero West, Oakland",
+      "city": "Oakland",
       "neighborhood": null,
-      "zone": "san-francisco",
+      "zone": "jack-london-square",
+      "lat": 37.7962134,
+      "lng": -122.2786053,
       "cost": {
-        "free": true,
-        "minPerPerson": 0,
-        "maxPerPerson": 0,
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
         "note": null
       },
       "rsvpRequired": false,
-      "setting": "outside",
+      "setting": "inside",
       "vibes": [
-        "social",
-        "chill"
+        "romantic",
+        "social"
       ],
       "minutes": null,
-      "dateScore": 9,
-      "summary": "Free holiday night market under the redwoods, open on several nights in December.",
-      "url": "https://sf.funcheap.com/nights-of-wonder-2026-sfs-free-holiday-market-under-the-redwoods-dec-10-27/",
-      "source": "funcheap",
+      "dateScore": 6,
+      "summary": "A jazz and blues evening at Yoshi's Oakland, presented by Melba's Kitchen.",
+      "url": "https://www.visitoakland.com/event/melbas-kitchen-oakland/36308/",
+      "source": "visit-oakland",
       "sponsored": false,
       "firstSeen": "2026-12-15"
     },
@@ -332,6 +294,44 @@
       "source": "bike-east-bay",
       "sponsored": false,
       "firstSeen": "2026-12-11"
+    },
+    {
+      "id": "ev-5c46494511",
+      "kind": "holiday-market-lights",
+      "title": "Nights of Wonder 2026: SF's Free Holiday Market Under the Redwoods",
+      "occurrences": [
+        {
+          "start": "2026-12-18T02:00:00.000Z",
+          "end": "2026-12-18T05:00:00.000Z"
+        },
+        {
+          "start": "2026-12-26T08:00:00.000Z"
+        }
+      ],
+      "venue": "Under the Redwoods",
+      "address": "Clay Street between Montgomery and Sansome, San Francisco",
+      "city": "SF",
+      "neighborhood": null,
+      "zone": "san-francisco",
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "outside",
+      "vibes": [
+        "social",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 9,
+      "summary": "Free holiday night market under the redwoods, open on several nights in December.",
+      "url": "https://sf.funcheap.com/nights-of-wonder-2026-sfs-free-holiday-market-under-the-redwoods-dec-10-27/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2026-12-15"
     },
     {
       "id": "ev-cac3958ca8",
@@ -512,41 +512,6 @@
       "firstSeen": "2026-12-15"
     },
     {
-      "id": "ev-d0dfe2adca",
-      "kind": "live-music-free",
-      "title": "Nights of Wonder 2026: Billie Holiday Xmas Jazz Concert + Night Market Under the Redwoods",
-      "occurrences": [
-        {
-          "start": "2026-12-19T02:00:00.000Z",
-          "end": "2026-12-19T05:00:00.000Z"
-        }
-      ],
-      "venue": "Under the Redwoods",
-      "address": "Clay Street between Montgomery and Sansome, San Francisco",
-      "city": "SF",
-      "neighborhood": null,
-      "zone": "san-francisco",
-      "cost": {
-        "free": true,
-        "minPerPerson": 0,
-        "maxPerPerson": 0,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "outside",
-      "vibes": [
-        "romantic",
-        "social"
-      ],
-      "minutes": null,
-      "dateScore": 9,
-      "summary": "Free Billie Holiday Christmas jazz concert at an outdoor night market under the redwoods.",
-      "url": "https://sf.funcheap.com/nights-of-wonder-2026-billie-holiday-xmas-jazz-concert-night-market-under-the-redwoods-sf/",
-      "source": "funcheap",
-      "sponsored": false,
-      "firstSeen": "2026-12-15"
-    },
-    {
       "id": "ev-d8e654c113",
       "kind": "farmers-market",
       "title": "Richmond Certified Farmers' Market",
@@ -693,6 +658,41 @@
       "firstSeen": "2026-12-11"
     },
     {
+      "id": "ev-d0dfe2adca",
+      "kind": "live-music-free",
+      "title": "Nights of Wonder 2026: Billie Holiday Xmas Jazz Concert + Night Market Under the Redwoods",
+      "occurrences": [
+        {
+          "start": "2026-12-19T02:00:00.000Z",
+          "end": "2026-12-19T05:00:00.000Z"
+        }
+      ],
+      "venue": "Under the Redwoods",
+      "address": "Clay Street between Montgomery and Sansome, San Francisco",
+      "city": "SF",
+      "neighborhood": null,
+      "zone": "san-francisco",
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "outside",
+      "vibes": [
+        "romantic",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 9,
+      "summary": "Free Billie Holiday Christmas jazz concert at an outdoor night market under the redwoods.",
+      "url": "https://sf.funcheap.com/nights-of-wonder-2026-billie-holiday-xmas-jazz-concert-night-market-under-the-redwoods-sf/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2026-12-15"
+    },
+    {
       "id": "ev-b6d0c6ba37",
       "kind": "theater",
       "title": "Ninotchka",
@@ -837,92 +837,97 @@
       "firstSeen": "2026-12-13"
     },
     {
-      "id": "ev-e1e4ee494f",
-      "kind": "comedy-show",
-      "title": "Comedy Machine",
+      "id": "ev-3f5df8f8e9",
+      "kind": "holiday-market-lights",
+      "title": "For the People Holiday Night Market",
       "occurrences": [
         {
-          "start": "2026-12-20T03:00:00.000Z"
+          "start": "2026-12-20T01:00:00.000Z",
+          "end": "2026-12-20T05:00:00.000Z"
         }
       ],
-      "venue": "Quinn's Lighthouse",
-      "address": "1951 Embarcadero, Oakland",
+      "venue": "Understory Oakland",
+      "address": "3340 international blvd, oakland",
       "city": "Oakland",
       "neighborhood": null,
-      "zone": "alameda",
-      "lat": 37.7813531,
-      "lng": -122.2437818,
+      "zone": "fruitvale",
+      "lat": 37.7768606,
+      "lng": -122.223911,
       "cost": {
         "free": false,
-        "minPerPerson": 25,
-        "maxPerPerson": 25,
+        "minPerPerson": null,
+        "maxPerPerson": null,
         "note": null
       },
       "rsvpRequired": false,
-      "setting": "inside",
+      "setting": "either",
       "vibes": [
         "social",
         "chill"
       ],
       "minutes": null,
-      "dateScore": 7,
-      "summary": "Standup comedy night in Oakland with working comics and a full stage of laughs.",
-      "url": "https://www.visitoakland.com/event/comedy-machine/36238/",
+      "dateScore": 8,
+      "summary": "Holiday night market in Oakland with small, local, artist-run stalls on December 19.",
+      "url": "https://www.visitoakland.com/event/for-the-people-holiday-night-market/36289/",
       "source": "visit-oakland",
       "sponsored": false,
-      "firstSeen": "2026-12-15"
+      "firstSeen": "2026-12-16"
     },
     {
-      "id": "ev-10931b933b",
-      "kind": "comedy-show",
-      "title": "Critical Hit Comedy",
+      "id": "ev-261d782251",
+      "kind": "talk-lecture",
+      "title": "Gallery Chats at OMCA",
       "occurrences": [
         {
-          "start": "2026-12-20T04:00:00.000Z",
-          "end": "2026-12-20T06:00:00.000Z"
+          "start": "2026-12-19T21:00:00.000Z",
+          "end": "2026-12-19T23:00:00.000Z"
         }
       ],
-      "venue": null,
-      "address": "4920 Telegraph Avenue Suite B, Oakland",
+      "venue": "Oakland Museum of California",
+      "address": "1000 Oak St., Oakland",
       "city": "Oakland",
       "neighborhood": null,
-      "zone": "temescal",
-      "lat": 37.8361963,
-      "lng": -122.2622427,
+      "zone": "oakland-chinatown",
+      "lat": 37.7981254,
+      "lng": -122.2645611,
       "cost": {
         "free": false,
-        "minPerPerson": 12,
-        "maxPerPerson": 15,
+        "minPerPerson": null,
+        "maxPerPerson": null,
         "note": null
       },
       "rsvpRequired": false,
       "setting": "inside",
       "vibes": [
+        "chill",
         "social"
       ],
       "minutes": null,
       "dateScore": 6,
-      "summary": "Weekly Saturday standup show in Oakland with new comics and touring headliners each week.",
-      "url": "https://www.visitoakland.com/event/critical-hit-comedy/32331/",
+      "summary": "Conversational gallery walk with OMCA facilitators who take your questions.",
+      "url": "https://www.visitoakland.com/event/gallery-chats-at-omca/33286/",
       "source": "visit-oakland",
       "sponsored": false,
-      "firstSeen": "2026-12-15"
+      "firstSeen": "2026-12-16"
     },
     {
-      "id": "ev-06fa6714f8",
-      "kind": "outdoor-movie",
-      "title": "Nights of Wonder 2026: \"Home Alone\" Outdoor Movie Night + Night Market Under the Redwoods",
+      "id": "ev-41fb810c30",
+      "kind": "holiday-market-lights",
+      "title": "Very Merry Valencia: Free Snowy Holiday Weekend in the Mission",
       "occurrences": [
         {
-          "start": "2026-12-20T02:00:00.000Z",
-          "end": "2026-12-20T05:00:00.000Z"
+          "start": "2026-12-19T20:00:00.000Z",
+          "end": "2026-12-20T04:00:00.000Z"
+        },
+        {
+          "start": "2026-12-20T08:00:00.000Z"
         }
       ],
-      "venue": "Under the Redwoods",
-      "address": "Clay Street between Montgomery and Sansome, San Francisco",
-      "city": "SF",
-      "neighborhood": null,
-      "zone": "san-francisco",
+      "venue": "Valencia Street Corridor (Very Snowy Wonderland at 17th & Valencia)",
+      "address": "17th St & Valencia St, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": "Mission",
+      "zone": "sf-mission",
       "cost": {
         "free": true,
         "minPerPerson": 0,
@@ -932,16 +937,16 @@
       "rsvpRequired": false,
       "setting": "outside",
       "vibes": [
-        "cozy",
-        "social"
+        "social",
+        "chill"
       ],
       "minutes": null,
-      "dateScore": 9,
-      "summary": "Free Home Alone outdoor movie night with a night market under the redwoods.",
-      "url": "https://sf.funcheap.com/nights-of-wonder-2026-home-alone-outdoor-movie-night-night-market-under-the-redwoods-sf/",
+      "dateScore": 7,
+      "summary": "Free snowy holiday weekend fair in San Francisco's Mission with shopping and festivities.",
+      "url": "https://sf.funcheap.com/merry-valencia-free-snowy-holiday-weekend-mission-dec-1920/",
       "source": "funcheap",
       "sponsored": false,
-      "firstSeen": "2026-12-15"
+      "firstSeen": "2026-12-16"
     },
     {
       "id": "ev-356c16cb48",
@@ -1298,6 +1303,41 @@
       "firstSeen": "2026-12-11"
     },
     {
+      "id": "ev-06fa6714f8",
+      "kind": "outdoor-movie",
+      "title": "Nights of Wonder 2026: \"Home Alone\" Outdoor Movie Night + Night Market Under the Redwoods",
+      "occurrences": [
+        {
+          "start": "2026-12-20T02:00:00.000Z",
+          "end": "2026-12-20T05:00:00.000Z"
+        }
+      ],
+      "venue": "Under the Redwoods",
+      "address": "Clay Street between Montgomery and Sansome, San Francisco",
+      "city": "SF",
+      "neighborhood": null,
+      "zone": "san-francisco",
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "outside",
+      "vibes": [
+        "cozy",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 9,
+      "summary": "Free Home Alone outdoor movie night with a night market under the redwoods.",
+      "url": "https://sf.funcheap.com/nights-of-wonder-2026-home-alone-outdoor-movie-night-night-market-under-the-redwoods-sf/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2026-12-15"
+    },
+    {
       "id": "ev-65c413fcc9",
       "kind": "gallery-opening",
       "title": "Charles Goldman: Bellow",
@@ -1480,6 +1520,42 @@
       "firstSeen": "2026-12-11"
     },
     {
+      "id": "ev-e1e4ee494f",
+      "kind": "comedy-show",
+      "title": "Comedy Machine",
+      "occurrences": [
+        {
+          "start": "2026-12-20T03:00:00.000Z"
+        }
+      ],
+      "venue": "Quinn's Lighthouse",
+      "address": "1951 Embarcadero, Oakland",
+      "city": "Oakland",
+      "neighborhood": null,
+      "zone": "alameda",
+      "lat": 37.7813531,
+      "lng": -122.2437818,
+      "cost": {
+        "free": false,
+        "minPerPerson": 25,
+        "maxPerPerson": 25,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "Standup comedy night in Oakland with working comics and a full stage of laughs.",
+      "url": "https://www.visitoakland.com/event/comedy-machine/36238/",
+      "source": "visit-oakland",
+      "sponsored": false,
+      "firstSeen": "2026-12-15"
+    },
+    {
       "id": "ev-d92d0b95c2",
       "kind": "gallery-opening",
       "title": "Tangent: A Survey Exhibition of Bay Area Photojournalists",
@@ -1511,6 +1587,42 @@
       "summary": "Survey exhibition of work by more than 20 Bay Area photojournalists.",
       "url": "https://sf.funcheap.com/tangent-survey-exhibition-bay-area-photojournalists/",
       "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "ev-10931b933b",
+      "kind": "comedy-show",
+      "title": "Critical Hit Comedy",
+      "occurrences": [
+        {
+          "start": "2026-12-20T04:00:00.000Z",
+          "end": "2026-12-20T06:00:00.000Z"
+        }
+      ],
+      "venue": null,
+      "address": "4920 Telegraph Avenue Suite B, Oakland",
+      "city": "Oakland",
+      "neighborhood": null,
+      "zone": "temescal",
+      "lat": 37.8361963,
+      "lng": -122.2622427,
+      "cost": {
+        "free": false,
+        "minPerPerson": 12,
+        "maxPerPerson": 15,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "Weekly Saturday standup show in Oakland with new comics and touring headliners each week.",
+      "url": "https://www.visitoakland.com/event/critical-hit-comedy/32331/",
+      "source": "visit-oakland",
       "sponsored": false,
       "firstSeen": "2026-12-15"
     },
@@ -1626,42 +1738,6 @@
       "firstSeen": "2026-12-15"
     },
     {
-      "id": "ev-3d90be666c",
-      "kind": "theater",
-      "title": "Nights of Wonder 2026: SF Playhouse \"Rent\" + Night Market Under the Redwoods",
-      "occurrences": [
-        {
-          "start": "2026-12-21T02:00:00.000Z",
-          "end": "2026-12-21T05:00:00.000Z"
-        }
-      ],
-      "venue": "San Francisco Playhouse",
-      "address": "Clay Street between Montgomery and Sansome, San Francisco",
-      "city": "SF",
-      "neighborhood": null,
-      "zone": "san-francisco",
-      "lat": 37.7885,
-      "lng": -122.4094,
-      "cost": {
-        "free": true,
-        "minPerPerson": 0,
-        "maxPerPerson": 0,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "outside",
-      "vibes": [
-        "social"
-      ],
-      "minutes": null,
-      "dateScore": 9,
-      "summary": "Free night market under the redwoods with an SF Playhouse presentation of Rent.",
-      "url": "https://sf.funcheap.com/nights-of-wonder-2026-sf-playhouse-rent-night-market-under-the-redwoods-sf/",
-      "source": "funcheap",
-      "sponsored": false,
-      "firstSeen": "2026-12-15"
-    },
-    {
       "id": "ev-69444b7d31",
       "kind": "theater",
       "title": "The Shop Around the Corner",
@@ -1734,6 +1810,42 @@
       "source": "bampfa",
       "sponsored": false,
       "firstSeen": "2026-12-11"
+    },
+    {
+      "id": "ev-3d90be666c",
+      "kind": "theater",
+      "title": "Nights of Wonder 2026: SF Playhouse \"Rent\" + Night Market Under the Redwoods",
+      "occurrences": [
+        {
+          "start": "2026-12-21T02:00:00.000Z",
+          "end": "2026-12-21T05:00:00.000Z"
+        }
+      ],
+      "venue": "San Francisco Playhouse",
+      "address": "Clay Street between Montgomery and Sansome, San Francisco",
+      "city": "SF",
+      "neighborhood": null,
+      "zone": "san-francisco",
+      "lat": 37.7885,
+      "lng": -122.4094,
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "outside",
+      "vibes": [
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 9,
+      "summary": "Free night market under the redwoods with an SF Playhouse presentation of Rent.",
+      "url": "https://sf.funcheap.com/nights-of-wonder-2026-sf-playhouse-rent-night-market-under-the-redwoods-sf/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2026-12-15"
     },
     {
       "id": "ev-82421f2307",
@@ -2320,6 +2432,44 @@
       "source": "oakland-art-murmur",
       "sponsored": false,
       "firstSeen": "2026-12-12"
+    },
+    {
+      "id": "ev-c2c3fb4fb9",
+      "kind": "comedy-show",
+      "title": "SF's Iconic Punchline Comedy Club: Secret Guest List",
+      "occurrences": [
+        {
+          "start": "2027-01-04T03:00:00.000Z",
+          "end": "2027-01-04T05:00:00.000Z"
+        },
+        {
+          "start": "2027-01-05T08:00:00.000Z"
+        }
+      ],
+      "venue": "Punchline Comedy Club",
+      "address": "444 Battery Street, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "san-francisco",
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": null
+      },
+      "rsvpRequired": true,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 9,
+      "summary": "Free secret guest list comedy night at Punchline Comedy Club in San Francisco.",
+      "url": "https://sf.funcheap.com/sfs-iconic-punchline-comedy-club-secret-guest-list-s-f-comedy-showcase-3/",
+      "source": "funcheap",
+      "sponsored": true,
+      "firstSeen": "2026-12-16"
     },
     {
       "id": "ev-b22207e734",

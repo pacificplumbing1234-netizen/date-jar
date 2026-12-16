@@ -1,14 +1,11 @@
 {
-  "generatedAt": "2026-12-16T05:57:52.661Z",
+  "generatedAt": "2026-12-16T21:04:04.165Z",
   "events": [
     {
       "id": "ev-212b32e7b7",
       "kind": "cooking-class",
       "title": "3 Day Letterpress Holiday Card Workshop",
       "occurrences": [
-        {
-          "start": "2026-12-15T08:00:00.000Z"
-        },
         {
           "start": "2026-12-16T08:00:00.000Z"
         }
@@ -34,74 +31,6 @@
       "summary": "A three-day hands-on workshop where you learn letterpress printing and make holiday cards.",
       "url": "https://www.downtownstockton.org/events/3-day-letterpress-holiday-card-workshop/",
       "source": "downtown-stockton",
-      "sponsored": false,
-      "firstSeen": "2026-12-15"
-    },
-    {
-      "id": "ev-d4ac7f666e",
-      "kind": "seasonal",
-      "title": "Stockton Kings Game",
-      "occurrences": [
-        {
-          "start": "2026-12-15T08:00:00.000Z"
-        }
-      ],
-      "venue": null,
-      "city": "Stockton",
-      "neighborhood": null,
-      "zone": "downtown-stockton",
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": true,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "active"
-      ],
-      "minutes": null,
-      "dateScore": 6,
-      "summary": "A home game against a visiting team, with tickets sold online.",
-      "url": "https://www.downtownstockton.org/events/stockton-kings-game-7/",
-      "source": "downtown-stockton",
-      "sponsored": false,
-      "firstSeen": "2026-12-15"
-    },
-    {
-      "id": "ev-772a740f68",
-      "kind": "theater",
-      "title": "Home for the Holidays",
-      "occurrences": [
-        {
-          "start": "2026-12-16T04:00:00.000Z"
-        }
-      ],
-      "venue": "Grand Theatre Center for the Arts",
-      "city": "Tracy",
-      "neighborhood": null,
-      "zone": "downtown-tracy",
-      "lat": 37.73589,
-      "lng": -121.42622,
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": true,
-      "setting": "inside",
-      "vibes": [
-        "romantic",
-        "social"
-      ],
-      "minutes": null,
-      "dateScore": 7,
-      "summary": "A holiday show at the Grand Theatre in Tracy on December 15, tickets $70 to $85.",
-      "url": "https://atthegrand.org/events/home-for-the-holidays/",
-      "source": "grand-theatre-tracy",
       "sponsored": false,
       "firstSeen": "2026-12-15"
     },
@@ -170,6 +99,39 @@
       "source": "downtown-stockton",
       "sponsored": false,
       "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "ev-d57488e37f",
+      "kind": "seasonal",
+      "title": "Cookies and Canvas",
+      "occurrences": [
+        {
+          "start": "2026-12-17T08:00:00.000Z"
+        }
+      ],
+      "venue": "NovelTea",
+      "city": "Stockton",
+      "neighborhood": null,
+      "zone": "downtown-stockton",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "cozy",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "Bring 24 cookies to swap, then paint a holiday picture with step-by-step guidance.",
+      "url": "https://www.downtownstockton.org/events/cookies-and-canvas/",
+      "source": "downtown-stockton",
+      "sponsored": false,
+      "firstSeen": "2026-12-16"
     },
     {
       "id": "ev-15a9e6906a",
@@ -278,6 +240,40 @@
       "source": "midnights-bookshop-lodi",
       "sponsored": false,
       "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "ev-0a54492e90",
+      "kind": "seasonal",
+      "title": "Vision Board Making Party (Ages 18+)",
+      "occurrences": [
+        {
+          "start": "2026-12-31T01:00:00.000Z",
+          "end": "2026-12-31T03:00:00.000Z"
+        }
+      ],
+      "venue": null,
+      "city": "Lodi",
+      "neighborhood": null,
+      "zone": "lodi",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "cozy",
+        "social"
+      ],
+      "minutes": 120,
+      "dateScore": 6,
+      "summary": "Adults-only workshop to design a vision board for goals in 2027.",
+      "url": "https://www.lodi.gov/Calendar.aspx?EID=2597",
+      "source": "lodi-city",
+      "sponsored": false,
+      "firstSeen": "2026-12-16"
     },
     {
       "id": "ev-1a1f8d2074",

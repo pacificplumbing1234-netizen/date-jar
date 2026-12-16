@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-16",
+  "area": "eastbay",
+  "startedAt": "2026-12-16T21:04:04.165Z",
+  "dry": false,
+  "model": "claude-haiku-5-5",
+  "tag": {
+    "input": 9,
+    "batches": 1,
+    "failedBatches": 0,
+    "skipped": 0,
+    "tagged": 9,
+    "kept": 4
+  },
+  "pages": {
+    "asked": 13,
+    "times": 4,
+    "prices": 0,
+    "places": 4,
+    "matched": 0,
+    "again": 9,
+    "off": 0,
+    "notAllowed": 0,
+    "failed": 0,
+    "waiting": 0
+  },
+  "counts": {
+    "inbox": 13,
+    "undated": 0,
+    "past": 0,
+    "tooFar": 1,
+    "hidden": 0,
+    "confirmedRules": 1,
+    "listings": 11
+  },
+  "newEvents": [
+    "9 [comedy-show] SF's Iconic Punchline Comedy Club: Secret Guest List (san-francisco)",
+    "8 [holiday-market-lights] For the People Holiday Night Market (oakland)",
+    "6 [talk-lecture] Gallery Chats at OMCA (oakland-chinatown)",
+    "7 [holiday-market-lights] Very Merry Valencia: Free Snowy Holiday Weekend in the Mission (sf-mission)"
+  ],
+  "rejected": [
+    "0 Calli: The Art of Xicanx Peoples: Long-running exhibit listed over many months",
+    "0 Holidays Breads + Freshly Baked Gifts: Shop promotion for a bakery's holiday menu",
+    "0 The Banksy Exhibit: Long-running exhibit listed across many weeks",
+    "0 Storm Ready SF: Flood Prep Resources at 12 SF Libraries: Emergency preparedness info, not a date",
+    "0 Modified Hours: BAMPFA Closed: Closure notice for the museum"
+  ],
+  "confirmedRules": [
+    "contra-dance-first-wednesday-berkeley 2027-01-06"
+  ],
+  "unknownZones": [],
+  "totals": {
+    "events": 78,
+    "next14Days": 60
+  },
+  "usage": {
+    "calls": 1,
+    "inputTokens": 1725,
+    "outputTokens": 4828,
+    "cacheReadTokens": 0,
+    "cacheWriteTokens": 3616,
+    "estimatedCostUsd": 0.003
+  },
+  "warnings": [],
+  "finishedAt": "2026-12-16T21:04:40.773Z"
+}

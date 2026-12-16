@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-16",
+  "area": "petaluma",
+  "startedAt": "2026-12-16T21:04:04.165Z",
+  "dry": false,
+  "model": "claude-haiku-5-5",
+  "pages": {
+    "asked": 4,
+    "times": 0,
+    "prices": 0,
+    "places": 0,
+    "matched": 0,
+    "again": 4,
+    "off": 0,
+    "notAllowed": 0,
+    "failed": 0,
+    "waiting": 0
+  },
+  "counts": {
+    "inbox": 25,
+    "undated": 3,
+    "past": 0,
+    "tooFar": 20,
+    "hidden": 0,
+    "confirmedRules": 2,
+    "listings": 0
+  },
+  "newEvents": [],
+  "rejected": [],
+  "confirmedRules": [
+    "hall-of-the-above-secret-sessions-petaluma 2027-04-15",
+    "pigs-and-pinot-healdsburg 2027-03-19"
+  ],
+  "unknownZones": [],
+  "totals": {
+    "events": 16,
+    "next14Days": 14
+  },
+  "usage": {
+    "calls": 3,
+    "inputTokens": 3147,
+    "outputTokens": 8384,
+    "cacheReadTokens": 0,
+    "cacheWriteTokens": 10850,
+    "estimatedCostUsd": 0.0059
+  },
+  "warnings": [
+    "only 14 date-worthy events in the next 14 days (target 25). If this lasts three days, add sources before loosening the bar."
+  ],
+  "finishedAt": "2026-12-16T21:05:03.739Z"
+}

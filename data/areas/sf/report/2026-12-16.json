@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-16",
+  "area": "sf",
+  "startedAt": "2026-12-16T21:04:04.165Z",
+  "dry": false,
+  "model": "claude-haiku-5-5",
+  "tag": {
+    "input": 12,
+    "batches": 1,
+    "failedBatches": 0,
+    "skipped": 0,
+    "tagged": 12,
+    "kept": 3
+  },
+  "pages": {
+    "asked": 11,
+    "times": 2,
+    "prices": 1,
+    "places": 3,
+    "matched": 1,
+    "again": 6,
+    "off": 0,
+    "notAllowed": 0,
+    "failed": 0,
+    "waiting": 0
+  },
+  "counts": {
+    "inbox": 35,
+    "undated": 15,
+    "past": 0,
+    "tooFar": 4,
+    "hidden": 0,
+    "confirmedRules": 0,
+    "listings": 16
+  },
+  "newEvents": [
+    "9 [comedy-show] SF's Iconic Punchline Comedy Club: Secret Guest List (san-francisco)",
+    "9 [holiday-market-lights] Very Merry Valencia: Free Snowy Holiday Weekend in the Mission (sf-mission)",
+    "7 [talk-lecture] Poets Lucille Lang Day & Lisa Rosenberg (sf-glen-park)"
+  ],
+  "rejected": [
+    "2 Storm Ready SF: Flood Prep Resources at 12 SF Libraries: Public safety information session, not a date",
+    "0 Closed For Private Event: Venue closed for a private event",
+    "0 Closed for New Year's Day: Closed notice for New Year's Day",
+    "0 Closed for Christmas Day: Closed notice for Christmas Day",
+    "0 Closed for Christmas Eve: Closed notice for Christmas Eve",
+    "0 Sing & Stomp: Kids and toddlers only programming",
+    "0 Digital Literacy: Internet Safety & Security: Multi-week class series",
+    "0 Emergency Preparedness for Caregivers: Emergency preparedness series, not a date",
+    "0 Toddler Storytime: Toddler storytime, plainly for children"
+  ],
+  "confirmedRules": [],
+  "unknownZones": [],
+  "totals": {
+    "events": 85,
+    "next14Days": 59
+  },
+  "usage": {
+    "calls": 5,
+    "inputTokens": 5730,
+    "outputTokens": 14098,
+    "cacheReadTokens": 0,
+    "cacheWriteTokens": 18079,
+    "estimatedCostUsd": 0.0099
+  },
+  "warnings": [],
+  "finishedAt": "2026-12-16T21:05:39.288Z"
+}
