@@ -1,6 +1,6 @@
 "use client";
 
-import { CalendarPlus, Clock, ExternalLink, Heart, Hourglass, Info, Map as MapIcon, MapPin, Tag, TrainFront, Utensils, Wallet } from "lucide-react";
+import { CalendarPlus, Clock, ExternalLink, Hourglass, Info, Map as MapIcon, MapPin, Tag, TrainFront, Utensils, Wallet } from "lucide-react";
 import { useState } from "react";
 import {
   listingLabel,
@@ -22,6 +22,7 @@ import { downloadIcs, mapsUrl } from "@/lib/picker/links";
 import type { Scored } from "@/lib/picker/types";
 import { AddStopButton, StopActions, StopList, type Adding } from "./SecondStop";
 import { groupVars, KindChip } from "./KindChip";
+import { SaveHeart } from "./SaveHeart";
 import { Sheet } from "./Sheet";
 
 const money = (n: number) => `${Number.isInteger(n) ? n : n.toFixed(2)}`;
@@ -169,7 +170,7 @@ export function DetailSheet({
           Calendar
         </button>
         <button type="button" className="link-btn link-save" aria-pressed={saved} onClick={() => onSave(c)}>
-          <Heart aria-hidden="true" />
+          <SaveHeart />
           {saved ? "Saved" : "Save"}
         </button>
       </div>

@@ -6,6 +6,7 @@ import type { AreaChoice } from "@/lib/area";
 import { APP_NAME } from "@/lib/site";
 import { CityRows } from "./CityRows";
 import { Sheet } from "./Sheet";
+import { Working } from "./Working";
 
 /**
  * The city the ideas come from, opened from "Around <city>" on the home screen (Blake,
@@ -77,8 +78,8 @@ export function CitySheet({
             value={city}
             onChange={(e) => setCity(e.target.value)}
           />
-          <button type="submit" className="btn btn-primary btn-small" disabled={busy || !city.trim()}>
-            Ask
+          <button type="submit" className="btn btn-primary btn-small" aria-busy={busy} disabled={!busy && !city.trim()}>
+            <Working on={busy}>Ask</Working>
           </button>
         </form>
         <p className="field-help">Only the name of the city is sent.</p>

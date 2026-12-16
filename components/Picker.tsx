@@ -43,6 +43,7 @@ import { ShareSheet } from "./ShareSheet";
 import { Stops } from "./Stops";
 import { TabBar, type Tab } from "./TabBar";
 import { WeatherStrip } from "./WeatherStrip";
+import { Working } from "./Working";
 
 type Mode = "surprise" | "three";
 
@@ -123,6 +124,9 @@ export function Picker({ catalog, linking }: { catalog: Catalog; linking: boolea
   const [ritual, setRitualState] = useState<Ritual | null>(() => loadRitual());
   const [filters, setFilters] = useState<Filters>(() => defaultFilters(loadSettings(pacific(new Date()).ymd)));
   const [here, setHere] = useState<Point | null>(null);
+  // Set while an idea waits for the phone to say where it is, which can take a few seconds the first time.
+  const [locating, setLocating] = useState<Mode | null>(null);
+  const locatingNow = useRef(false);
   // Everything local comes from the area this page was built for (data/areas/<id>/area.json).
   const area = catalog.area;
   // A home saved while in another area is not this area's home: the area's public square stands in.
@@ -295,8 +299,15 @@ export function Picker({ catalog, linking }: { catalog: Catalog; linking: boolea
 
   const run = useCallback(
     async (mode: Mode, overrides?: { nevers?: string[]; dates?: DateEntry[]; enter?: Result["enter"] }) => {
-      const at = new Date();
+      if (locatingNow.current) return;
+      if (filters.startFrom === "here" && !here) {
+        locatingNow.current = true;
+        setLocating(mode);
+      }
       const from = await resolveStart();
+      locatingNow.current = false;
+      setLocating(null);
+      const at = new Date();
       const env = { ...makeEnv(at, from), ...(overrides?.nevers ? { nevers: overrides.nevers } : {}), ...(overrides?.dates ? { history: overrides.dates } : {}) };
       const found = runPicker(catalog, filters, env);
       // Plan a date asked for food or for two things: draw only from ideas that have one to add.
@@ -335,7 +346,7 @@ export function Picker({ catalog, linking }: { catalog: Catalog; linking: boolea
         setResult(next);
       });
     },
-    [catalog, filters, makeEnv, resolveStart, swapView],
+    [catalog, filters, here, makeEnv, resolveStart, swapView],
   );
 
   /** One turn each, in both modes: a new idea in Surprise us, three new ones in Show me 3. */
@@ -871,6 +882,7 @@ export function Picker({ catalog, linking }: { catalog: Catalog; linking: boolea
             onRate={rate}
             onRemove={removeDate}
             onSurprise={() => void run("surprise")}
+            locating={locating !== null}
             me={jar.me}
             partner={partnerName}
             onAnswer={answer}
@@ -1048,8 +1060,8 @@ export function Picker({ catalog, linking }: { catalog: Catalog; linking: boolea
           {!lockedView && (
           <div className="actions">
             {/* Under a question from the other phone, picking again steps back to quiet. */}
-            <button type="button" className={`btn ${lead && !another ? "btn-quiet" : "btn-primary"}`} onClick={() => void run("surprise")}>
-              Surprise us
+            <button type="button" className={`btn ${lead && !another ? "btn-quiet" : "btn-primary"}`} onClick={() => void run("surprise")} aria-busy={locating !== null}>
+              <Working on={locating !== null}>Surprise us</Working>
             </button>
             <button type="button" className="btn btn-quiet" onClick={() => setSheet("filters")}>
               Plan a date
@@ -1215,6 +1227,7 @@ export function Picker({ catalog, linking }: { catalog: Catalog; linking: boolea
         today={today}
         onSurprise={() => void run("surprise")}
         onThree={() => void run("three")}
+        locating={locating}
         startLabel={area.start.label}
         homeSet={Boolean(home)}
       />

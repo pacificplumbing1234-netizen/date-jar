@@ -11,6 +11,7 @@
   --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
   --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
   --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
+  --ease-pour: cubic-bezier(0.4, 0.3, 0.3, 1); /* a steadier rise than ease-out, so the heart is seen to fill */
   --ease-land: cubic-bezier(0.34, 1.56, 0.64, 1); /* a small overshoot, for the one thing that lands: the seal on a locked-in date */
 }
 
@@ -909,6 +910,71 @@ button:disabled {
   .link-btn:hover,
   .chip:hover:not([aria-pressed="true"]) {
     background: var(--color-fill-3);
+  }
+}
+
+/* Waiting on something (components/Working.tsx): a ring takes the place of the button's words, or
+   of its icon, and the button keeps its size and its color. The ring holds back a beat, so a quick
+   answer never flashes one. */
+.working {
+  display: inline-grid;
+  place-items: center;
+  text-decoration: inherit; /* a text button's underline does not reach in here by itself */
+}
+
+.working > * {
+  grid-area: 1 / 1;
+}
+
+.working-face {
+  display: inline-flex;
+  text-decoration: inherit;
+  transition: opacity 140ms ease;
+}
+
+.working-ring {
+  width: var(--icon-sm);
+  height: var(--icon-sm);
+  border-radius: 999px;
+  border: 2px solid currentColor;
+  border-right-color: transparent;
+  opacity: 0;
+  transition: opacity 140ms ease;
+}
+
+.working[data-on] > .working-face {
+  opacity: 0;
+  transition-delay: 140ms;
+}
+
+.working[data-on] > .working-ring {
+  opacity: 1;
+  transition-delay: 140ms;
+  animation: working-turn 700ms linear infinite;
+}
+
+@keyframes working-turn {
+  to {
+    transform: rotate(1turn);
+  }
+}
+
+/* It has been tapped: nothing more to press until it is done. */
+button[aria-busy="true"] {
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  /* A whole ring that breathes instead of turning: still plainly at work. */
+  .working[data-on] > .working-ring {
+    border-right-color: currentColor;
+    animation: working-breathe 900ms ease-in-out 280ms infinite alternate;
+  }
+}
+
+@keyframes working-breathe {
+  to {
+    opacity: 0.35;
   }
 }
 
@@ -2494,6 +2560,7 @@ button:disabled {
 /* A page's own views: words on a hairline, a rule under the one showing. Bubbles are for choices
    and filters, so a page does not open with rows of them. */
 .subtabs {
+  position: relative;
   display: flex;
   gap: 1.5rem;
   border-bottom: 1px solid var(--color-line);
@@ -2513,28 +2580,21 @@ button:disabled {
     opacity 140ms ease;
 }
 
-.subtab::after {
-  content: "";
+/* One rule for the row, which glides to the word tapped. components/SubTabs.tsx places it. */
+.subtabs-rule {
   position: absolute;
   inset-inline: 0;
   bottom: -1px; /* on the hairline, not above it */
   height: 2px;
-  border-radius: 999px;
   background: var(--color-paper);
-  opacity: 0;
-  transform: scaleX(0.6);
-  transition:
-    opacity 160ms ease,
-    transform 200ms var(--ease-out);
+  transform-origin: 0 50%;
+  transform: scaleX(0);
+  transition: transform 260ms var(--ease-drawer);
+  pointer-events: none;
 }
 
 .subtab[aria-selected="true"] {
   color: var(--color-paper);
-}
-
-.subtab[aria-selected="true"]::after {
-  opacity: 1;
-  transform: none;
 }
 
 .subtab:active {
@@ -2549,9 +2609,8 @@ button:disabled {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .subtab::after {
-    transform: none;
-    transition: opacity 160ms ease;
+  .subtabs-rule {
+    transition: none;
   }
 }
 
@@ -3180,8 +3239,6 @@ button:disabled {
   width: var(--icon-sm);
   height: var(--icon-sm);
   stroke-width: var(--icon-sm-w);
-  fill: transparent;
-  transition: fill 160ms ease;
 }
 
 .card-save:active {
@@ -3198,18 +3255,28 @@ button:disabled {
 .card-save[aria-pressed="true"] svg,
 .link-save[aria-pressed="true"] svg {
   color: var(--color-rose);
-  fill: currentColor;
+}
+
+/* The heart fills from the bottom up, with a small wave on top that settles as it gets there
+   (components/SaveHeart.tsx), and drains quicker than it filled. The button's own color answers
+   the tap at once, so nobody waits for the fill. It is the whole of the play here: the burst
+   belongs to locking a date in. */
+.save-level {
+  fill: var(--color-rose);
+  stroke: none;
+  transform: translate(0, 22.5px);
+  transition: transform 200ms var(--ease-out);
+}
+
+[aria-pressed="true"] > .save-heart .save-level {
+  transform: translate(-12px, 1.2px);
+  transition: transform 520ms var(--ease-pour);
 }
 
 /* The details sheet: Save joins Map, Listing and Calendar. */
 .link-row[data-four="true"] {
   grid-template-columns: repeat(4, 1fr);
   gap: 0.4rem;
-}
-
-.link-save svg {
-  fill: transparent;
-  transition: fill 160ms ease;
 }
 
 /* What's on: a saved row carries a small heart at the end of its line. */
@@ -3368,6 +3435,16 @@ button.city-line:active {
 @media (prefers-reduced-motion: reduce) {
   .card-save:active {
     transform: none;
+  }
+  /* Full or empty, as a fade. */
+  .save-level,
+  [aria-pressed="true"] > .save-heart .save-level {
+    transform: translate(-12px, 1.2px);
+    opacity: 0;
+    transition: opacity 160ms ease;
+  }
+  [aria-pressed="true"] > .save-heart .save-level {
+    opacity: 1;
   }
 }
 

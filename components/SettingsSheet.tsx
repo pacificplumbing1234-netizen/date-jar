@@ -17,6 +17,7 @@ import { CUISINE_LABEL, type Area, type CuisineFamily } from "@/lib/schema";
 import { ChipGroup } from "./ChipGroup";
 import { LookSection } from "./LookSection";
 import { Sheet } from "./Sheet";
+import { Working } from "./Working";
 
 function MoneyInput({ label, value, onCommit }: { label: string; value: number; onCommit: (n: number) => void }) {
   const show = (n: number) => (Number.isInteger(n) ? String(n) : n.toFixed(2));
@@ -99,7 +100,8 @@ export function SettingsSheet({
   onShare: () => void;
 }) {
   const [address, setAddress] = useState("");
-  const [busy, setBusy] = useState(false);
+  // What the home section is waiting on: the address lookup, or the phone saying where it is.
+  const [busy, setBusy] = useState<"address" | "here" | null>(null);
   // The two food lists are set once and then left alone, so each stays folded to a line until it is tapped.
   const [food, setFood] = useState<"foodLove" | "foodSkip" | null>(null);
   const set = <K extends keyof Settings>(key: K, value: Settings[K]) => onChange({ ...settings, [key]: value });
@@ -120,7 +122,7 @@ export function SettingsSheet({
   async function saveAddress() {
     const q = address.trim();
     if (!q || busy) return;
-    setBusy(true);
+    setBusy("address");
     try {
       const hit = await geocodeAddress(q, area);
       if (!hit) {
@@ -133,15 +135,15 @@ export function SettingsSheet({
     } catch {
       toast("The lookup did not work. Try again in a moment.");
     } finally {
-      setBusy(false);
+      setBusy(null);
     }
   }
 
   async function saveCurrentLocation() {
     if (busy) return;
-    setBusy(true);
+    setBusy("here");
     const point = await currentPosition();
-    setBusy(false);
+    setBusy(null);
     if (!point) {
       toast("Could not get your location", { description: "Check that location is allowed for this site." });
       return;
@@ -200,13 +202,15 @@ export function SettingsSheet({
             value={address}
             onChange={(e) => setAddress(e.target.value)}
           />
-          <button type="submit" className="btn btn-primary btn-small" disabled={busy || !address.trim()}>
-            Save
+          <button type="submit" className="btn btn-primary btn-small" aria-busy={busy === "address"} disabled={busy === "here" || (!busy && !address.trim())}>
+            <Working on={busy === "address"}>Save</Working>
           </button>
         </form>
         <div className="chips mt-2.5">
-          <button type="button" className="chip" onClick={() => void saveCurrentLocation()} disabled={busy}>
-            <LocateFixed aria-hidden="true" />
+          <button type="button" className="chip" onClick={() => void saveCurrentLocation()} aria-busy={busy === "here"} disabled={busy === "address"}>
+            <Working on={busy === "here"}>
+              <LocateFixed aria-hidden="true" />
+            </Working>
             Use where I am now
           </button>
           {settings.home && (

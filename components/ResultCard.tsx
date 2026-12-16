@@ -1,6 +1,6 @@
 "use client";
 
-import { ChevronRight, Clock, ExternalLink, Heart, Hourglass, Map as MapIcon, MapPin, Ticket, Wallet } from "lucide-react";
+import { ChevronRight, Clock, ExternalLink, Hourglass, Map as MapIcon, MapPin, Ticket, Wallet } from "lucide-react";
 import { AddStopButton, StopActions, type Adding } from "./SecondStop";
 import type { CSSProperties } from "react";
 import {
@@ -23,6 +23,7 @@ import { mapsRouteUrl, mapsUrl } from "@/lib/picker/links";
 import type { Pairing } from "@/lib/picker/pair";
 import type { Scored } from "@/lib/picker/types";
 import { groupVars, KindChip } from "./KindChip";
+import { SaveHeart } from "./SaveHeart";
 import { Stops } from "./Stops";
 
 const step = (i: number) => ({ "--i": i }) as CSSProperties;
@@ -135,7 +136,7 @@ export function BigCard({
         <span className="card-tools">
           {/* Not tonight, but one day: it goes on the saved list and the jar leans toward it. */}
           <button type="button" className="card-save" aria-pressed={saved} aria-label={saved ? "Saved for later. Tap to take it off the list." : "Save for later"} onClick={onSave}>
-            <Heart aria-hidden="true" />
+            <SaveHeart />
           </button>
           {mapHref && (
             // Directions in one tap (both stops, in order, once there are two). A new tab, so the card is still here on the way back.

@@ -17,6 +17,7 @@ import { PhotoViewer, type ViewerItem } from "./PhotoViewer";
 import { AddPhotos, PhotoStrip, PhotoWall } from "./Photos";
 import { StopSheet, type Adding } from "./SecondStop";
 import { Stops } from "./Stops";
+import { Working } from "./Working";
 
 const RATINGS: Rating[] = ["again", "good", "nope"];
 
@@ -60,6 +61,7 @@ export function DatesView({
   onRate,
   onRemove,
   onSurprise,
+  locating,
   me,
   partner,
   onAnswer,
@@ -77,6 +79,8 @@ export function DatesView({
   onRemove: (id: string) => void;
   /** the empty state's one way forward: draw an idea */
   onSurprise: () => void;
+  /** an idea is waiting for the phone to say where it is */
+  locating: boolean;
   /** this phone's member id when it is linked, else "" */
   me: string;
   /** the other one's name once the phones are linked, else null */
@@ -222,8 +226,8 @@ export function DatesView({
           </span>
           <h2>No dates yet</h2>
           <p>Lock one in and it shows up here.</p>
-          <button type="button" className="btn btn-primary" onClick={onSurprise}>
-            Surprise us
+          <button type="button" className="btn btn-primary" onClick={onSurprise} aria-busy={locating}>
+            <Working on={locating}>Surprise us</Working>
           </button>
         </div>
       )}

@@ -7,6 +7,7 @@ import type { DecideMode } from "@/lib/jar/doc";
 import type { Jar } from "@/lib/jar/useJar";
 import { APP_NAME } from "@/lib/site";
 import { ChipGroup } from "./ChipGroup";
+import { Working } from "./Working";
 
 const CODE_LENGTH = 6;
 /** While a code is on screen, look for the other phone this often. */
@@ -117,8 +118,8 @@ export function PartnerSection({ jar }: { jar: Jar }) {
             Share one jar across both phones.
           </p>
           <div className="chips mt-2.5">
-            <button type="button" className="chip" onClick={() => void makeCode()} disabled={busy}>
-              {jar.link ? "Show a code" : "Invite my partner"}
+            <button type="button" className="chip" onClick={() => void makeCode()} aria-busy={busy}>
+              <Working on={busy}>{jar.link ? "Show a code" : "Invite my partner"}</Working>
             </button>
             <button
               type="button"
@@ -185,8 +186,8 @@ export function PartnerSection({ jar }: { jar: Jar }) {
             value={entry.length > 3 ? spaced(entry) : entry}
             onChange={(e) => setEntry(typed(e.target.value))}
           />
-          <button type="submit" className="btn btn-primary btn-small" disabled={busy || entry.length !== CODE_LENGTH}>
-            Link
+          <button type="submit" className="btn btn-primary btn-small" aria-busy={busy} disabled={!busy && entry.length !== CODE_LENGTH}>
+            <Working on={busy}>Link</Working>
           </button>
         </form>
       )}
@@ -242,8 +243,8 @@ export function PartnerSection({ jar }: { jar: Jar }) {
             </div>
           ) : (
             <div className="partner-foot">
-              <button type="button" className="text-btn" onClick={() => void makeCode()} disabled={busy}>
-                Link a new phone
+              <button type="button" className="text-btn" onClick={() => void makeCode()} aria-busy={busy}>
+                <Working on={busy}>Link a new phone</Working>
               </button>
               <button type="button" className="text-btn" onClick={() => setUnlinking(true)}>
                 Unlink

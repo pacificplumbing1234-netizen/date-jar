@@ -8,6 +8,7 @@ import { addDays } from "@/lib/picker/time";
 import type { Filters, Settings, StackChoice } from "@/lib/picker/types";
 import { ChipGroup } from "./ChipGroup";
 import { Sheet } from "./Sheet";
+import { Working } from "./Working";
 
 /** Every filter is optional. Leaving the sheet as it is still gives a good answer. */
 export function FilterSheet({
@@ -20,6 +21,7 @@ export function FilterSheet({
   today,
   onSurprise,
   onThree,
+  locating,
   startLabel,
   homeSet,
 }: {
@@ -32,6 +34,8 @@ export function FilterSheet({
   today: string;
   onSurprise: () => void;
   onThree: () => void;
+  /** which of the two was tapped and is waiting for the phone to say where it is */
+  locating: "surprise" | "three" | null;
   /** the public square that stands in for home in this area ("downtown Oakland") */
   startLabel: string;
   /** a home point is set, and it is in this area */
@@ -219,11 +223,11 @@ export function FilterSheet({
 
       <div className="drawer-foot">
         <div className="btn-row">
-          <button type="button" className="btn btn-quiet" onClick={onThree}>
-            Show me 3
+          <button type="button" className="btn btn-quiet" onClick={onThree} aria-busy={locating === "three"} disabled={locating === "surprise"}>
+            <Working on={locating === "three"}>Show me 3</Working>
           </button>
-          <button type="button" className="btn btn-primary" onClick={onSurprise}>
-            Surprise us
+          <button type="button" className="btn btn-primary" onClick={onSurprise} aria-busy={locating === "surprise"} disabled={locating === "three"}>
+            <Working on={locating === "surprise"}>Surprise us</Working>
           </button>
         </div>
       </div>
