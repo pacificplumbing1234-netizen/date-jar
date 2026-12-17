@@ -1,41 +1,6 @@
 {
-  "generatedAt": "2026-12-16T21:04:04.165Z",
+  "generatedAt": "2026-12-17T17:55:49.288Z",
   "events": [
-    {
-      "id": "ev-7328776842",
-      "kind": "live-music",
-      "title": "Kat Edmonson Have Your Merry Christmas With Me",
-      "occurrences": [
-        {
-          "start": "2026-12-17T03:30:00.000Z"
-        }
-      ],
-      "venue": "Bankhead Theater",
-      "city": "Livermore",
-      "neighborhood": null,
-      "zone": "tv-livermore",
-      "lat": 37.68338,
-      "lng": -121.76831,
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "cozy",
-        "romantic"
-      ],
-      "minutes": null,
-      "dateScore": 7,
-      "summary": "Kat Edmonson presents a holiday concert, Have Your Merry Christmas With Me.",
-      "url": "https://livermorearts.org/events/kat-edmonson-merry-christmas/",
-      "source": "bankhead-theater",
-      "sponsored": false,
-      "firstSeen": "2026-12-13"
-    },
     {
       "id": "ev-762ed23fe3",
       "kind": "theater",
@@ -1801,6 +1766,41 @@
       "source": "bankhead-theater",
       "sponsored": false,
       "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "ev-17699e6906",
+      "kind": "comedy-show",
+      "title": "Best of San Francisco Comedy Competition",
+      "occurrences": [
+        {
+          "start": "2027-04-17T03:00:00.000Z"
+        }
+      ],
+      "venue": "Bankhead Theater",
+      "city": "Livermore",
+      "neighborhood": null,
+      "zone": "tv-livermore",
+      "lat": 37.68338,
+      "lng": -121.76831,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "A comedy competition featuring top San Francisco comics performing live at the Bankhead Theater in Livermore.",
+      "url": "https://livermorearts.org/events/best-of-sf-comedy-competition-2027/",
+      "source": "bankhead-theater",
+      "sponsored": false,
+      "firstSeen": "2026-12-17"
     }
   ]
 }

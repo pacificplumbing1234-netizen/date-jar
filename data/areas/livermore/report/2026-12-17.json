@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-17",
+  "area": "livermore",
+  "startedAt": "2026-12-17T17:55:49.288Z",
+  "dry": false,
+  "model": "claude-haiku-5-5",
+  "tag": {
+    "input": 6,
+    "batches": 1,
+    "failedBatches": 0,
+    "skipped": 0,
+    "tagged": 6,
+    "kept": 1
+  },
+  "pages": {
+    "asked": 5,
+    "times": 0,
+    "prices": 0,
+    "places": 0,
+    "matched": 1,
+    "again": 5,
+    "off": 0,
+    "notAllowed": 0,
+    "failed": 0,
+    "waiting": 0
+  },
+  "counts": {
+    "inbox": 27,
+    "undated": 0,
+    "past": 0,
+    "tooFar": 21,
+    "hidden": 0,
+    "confirmedRules": 0,
+    "listings": 6
+  },
+  "newEvents": [
+    "8 [comedy-show] Best of San Francisco Comedy Competition (tv-downtown-livermore)"
+  ],
+  "rejected": [
+    "2 Step-by-Step ESL Conversation and Grammar with Renu Swaroop: English learning class, not a date",
+    "1 Bead Snowflake Craft: Kids craft program, plainly for children",
+    "1 Sensory Storytime: Children's storytime, plainly for kids",
+    "1 Storytime: Children's storytime for babies and preschoolers",
+    "1 Dublin Library Teen Advisory Group Meeting: Teen volunteer advisory group, volunteer commitment"
+  ],
+  "confirmedRules": [],
+  "unknownZones": [],
+  "totals": {
+    "events": 50,
+    "next14Days": 19
+  },
+  "usage": {
+    "calls": 4,
+    "inputTokens": 6477,
+    "outputTokens": 13840,
+    "cacheReadTokens": 0,
+    "cacheWriteTokens": 14462,
+    "estimatedCostUsd": 0.0094
+  },
+  "warnings": [
+    "only 19 date-worthy events in the next 14 days (target 25). If this lasts three days, add sources before loosening the bar."
+  ],
+  "finishedAt": "2026-12-17T17:57:28.205Z"
+}

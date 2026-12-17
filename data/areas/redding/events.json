@@ -1,22 +1,19 @@
 {
-  "generatedAt": "2026-12-16T21:04:04.165Z",
+  "generatedAt": "2026-12-17T17:55:49.288Z",
   "events": [
     {
-      "id": "ev-b3c3ef5c4a",
-      "kind": "game-cafe",
-      "title": "Xtreme Music Bingo at the Brewery!",
+      "id": "ev-8495ee3600",
+      "kind": "seasonal",
+      "title": "Recycled Book Ornament Making",
       "occurrences": [
         {
-          "start": "2026-12-16T08:00:00.000Z"
+          "start": "2026-12-17T08:00:00.000Z"
         }
       ],
-      "venue": "Fall River Brewing Co.",
-      "address": "4001 Eastside Road, Redding",
+      "venue": "Baileys Book Nook",
       "city": "Redding",
       "neighborhood": null,
-      "zone": "rd-downtown-redding",
-      "lat": 40.55836,
-      "lng": -122.38666,
+      "zone": "rd-redding",
       "cost": {
         "free": false,
         "minPerPerson": null,
@@ -26,24 +23,24 @@
       "rsvpRequired": false,
       "setting": "inside",
       "vibes": [
-        "social",
-        "chill"
+        "cozy",
+        "social"
       ],
       "minutes": null,
-      "dateScore": 7,
-      "summary": "Bingo night with music at Fall River Brewing Co. on Eastside Road in Redding.",
-      "url": "https://visitredding.com/events-in-redding-ca/xtreme-music-bingo-at-the-brewery/",
+      "dateScore": 6,
+      "summary": "Make ornaments from recycled book pages at Baileys Book Nook in Redding this December.",
+      "url": "https://visitredding.com/events-in-redding-ca/recycled-book-ornament-making/",
       "source": "visitredding",
       "sponsored": false,
-      "firstSeen": "2026-12-15"
+      "firstSeen": "2026-12-17"
     },
     {
-      "id": "ev-0739408122",
-      "kind": "seasonal",
-      "title": "Wreath Workshop",
+      "id": "ev-fb39164179",
+      "kind": "theater",
+      "title": "SFF Movie Club - Jingle all the Way",
       "occurrences": [
         {
-          "start": "2026-12-16T08:00:00.000Z"
+          "start": "2026-12-17T08:00:00.000Z"
         }
       ],
       "venue": null,
@@ -63,47 +60,12 @@
         "social"
       ],
       "minutes": null,
-      "dateScore": 6,
-      "summary": "A holiday wreath workshop on Market Street; the listing gives no details.",
-      "url": "https://visitredding.com/events-in-redding-ca/wreath-workshop/",
+      "dateScore": 7,
+      "summary": "A sci-fi and fantasy movie club screening of the holiday comedy Jingle All the Way in Redding.",
+      "url": "https://visitredding.com/events-in-redding-ca/sff-movie-club-jingle-all-the-way/",
       "source": "visitredding",
       "sponsored": false,
-      "firstSeen": "2026-12-15"
-    },
-    {
-      "id": "ev-85e336672f",
-      "kind": "seasonal",
-      "title": "Celtic Christmas",
-      "occurrences": [
-        {
-          "start": "2026-12-16T08:00:00.000Z"
-        }
-      ],
-      "venue": "Cascade Theatre",
-      "city": "Redding",
-      "neighborhood": null,
-      "zone": "rd-redding",
-      "lat": 40.58199,
-      "lng": -122.38947,
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "romantic",
-        "cozy"
-      ],
-      "minutes": null,
-      "dateScore": 8,
-      "summary": "A Celtic Christmas concert at the historic Cascade Theatre in downtown Redding on December 16.",
-      "url": "https://visitredding.com/events-in-redding-ca/celtic-christmas/",
-      "source": "visitredding",
-      "sponsored": false,
-      "firstSeen": "2026-12-16"
+      "firstSeen": "2026-12-17"
     },
     {
       "id": "ev-c4e658ce16",

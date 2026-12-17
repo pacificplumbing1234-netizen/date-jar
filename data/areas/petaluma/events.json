@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T21:04:04.165Z",
+  "generatedAt": "2026-12-17T17:55:49.288Z",
   "events": [
     {
       "id": "ev-671a7faa5d",
@@ -302,12 +302,12 @@
       "lat": 38.23448,
       "lng": -122.63697,
       "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
         "note": null
       },
-      "rsvpRequired": false,
+      "rsvpRequired": true,
       "setting": "inside",
       "vibes": [
         "social",
@@ -367,6 +367,7 @@
         }
       ],
       "venue": "Luther Burbank Center for the Arts",
+      "address": "50 Mark West Springs Road, Santa Rosa",
       "city": "Santa Rosa",
       "neighborhood": null,
       "zone": "pt-santa-rosa",

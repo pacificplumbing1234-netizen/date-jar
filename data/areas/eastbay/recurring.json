@@ -27,7 +27,7 @@
       "2026-11-06",
       "2026-12-04"
     ],
-    "lastConfirmed": "2026-12-10",
+    "lastConfirmed": "2026-12-17",
     "confirmPattern": "oakland first fridays",
     "summary": "Monthly free street festival on Telegraph with food, art vendors and live music.",
     "note": "Official page says November was canceled for funding reasons and lists the next event as TBD with no 2027 schedule. Oakland Art Murmur says the December 2026 street fair was canceled. Jan and Feb off is from the 2026 pattern given to us, not stated on the page. Check the schedule before going.",
@@ -46,7 +46,11 @@
       2
     ],
     "seasonStart": null,
-    "seasonEnd": null
+    "seasonEnd": null,
+    "confirmedDates": [
+      "2027-01-01",
+      "2027-02-05"
+    ]
   },
   {
     "id": "oakland-art-murmur-first-friday",
@@ -293,7 +297,7 @@
     "exceptions": [
       "2026-12-26"
     ],
-    "lastConfirmed": "2026-12-11",
+    "lastConfirmed": "2026-12-17",
     "confirmPattern": "grand lake farmers market",
     "summary": "Big Saturday morning farmers market by Lake Merritt, rain or shine.",
     "note": "Page says closed December 26 (year not stated, treated as 2026). No pets. Page does not explicitly say year-round.",
@@ -309,7 +313,9 @@
     "monthsOff": [],
     "seasonStart": null,
     "seasonEnd": null,
-    "confirmedDates": []
+    "confirmedDates": [
+      "2026-12-19"
+    ]
   },
   {
     "id": "downtown-berkeley-saturday-farmers-market",
@@ -1101,7 +1107,6 @@
     "seasonStart": null,
     "seasonEnd": null,
     "confirmedDates": [
-      "2026-12-16",
       "2026-12-30",
       "2027-01-06"
     ]

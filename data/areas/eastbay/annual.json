@@ -668,7 +668,7 @@
     ],
     "minutes": 150,
     "exceptions": [],
-    "lastConfirmed": "2026-12-14",
+    "lastConfirmed": "2026-12-17",
     "confirmPattern": "nutcracker",
     "summary": "Graham Lustig's Nutcracker with the Oakland Symphony playing live, at the Paramount Theatre.",
     "note": "Two matinees, Saturday Dec 19 and Sunday Dec 20, 2026, at 1:00 PM. Paramount box office is open Fridays noon to 5 PM.",
@@ -685,7 +685,10 @@
     },
     "dailyStart": "13:00",
     "dailyEnd": null,
-    "daysOfWeek": null
+    "daysOfWeek": null,
+    "confirmedDates": [
+      "2026-12-19"
+    ]
   },
   {
     "id": "paramount-theatre-public-tours-oakland",

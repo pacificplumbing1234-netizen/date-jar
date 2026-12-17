@@ -1,158 +1,40 @@
 {
-  "generatedAt": "2026-12-16T21:04:04.165Z",
+  "generatedAt": "2026-12-17T17:55:49.288Z",
   "events": [
     {
-      "id": "ev-0279953789",
+      "id": "ev-e7a3ee4946",
       "kind": "live-music-free",
-      "title": "MACY BLACKMAN & FRIENDS HOLIDAY SHOW",
+      "title": "Rare \"BNS Unplugged\" Free Live Concert w/ Tracy Cruz",
       "occurrences": [
         {
-          "start": "2026-12-17T03:00:00.000Z",
-          "end": "2026-12-17T07:00:00.000Z"
+          "start": "2026-12-18T02:00:00.000Z",
+          "end": "2026-12-18T06:00:00.000Z"
         }
       ],
-      "venue": "Madrone Art Bar",
-      "address": "500 Divisadero Street, San Francisco",
+      "venue": "Brave New Spaces Event Lab",
+      "address": "447 Minna St, San Francisco",
       "city": "San Francisco",
-      "neighborhood": null,
-      "zone": "sf-fillmore",
+      "neighborhood": "SoMa",
+      "zone": "sf-union-square",
       "cost": {
         "free": true,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "cozy",
-        "social"
-      ],
-      "minutes": null,
-      "dateScore": 8,
-      "summary": "Macy Blackman and friends play 1950s and 1960s songs at a no-cover holiday show.",
-      "url": "https://madroneartbar.com/event/macy-blackman-5-2026-12-17/",
-      "source": "madrone-art-bar",
-      "sponsored": false,
-      "firstSeen": "2026-12-15"
-    },
-    {
-      "id": "ev-11a9aa567f",
-      "kind": "talk-lecture",
-      "title": "Two Chapbooks: Disability, Ecopoetics & Armistice",
-      "occurrences": [
-        {
-          "start": "2026-12-17T03:00:00.000Z",
-          "end": "2026-12-17T05:00:00.000Z"
-        }
-      ],
-      "venue": "Medicine for Nightmares",
-      "address": "3036 24th Street, San Francisco",
-      "city": "San Francisco",
-      "neighborhood": null,
-      "zone": "sf-potrero-hill",
-      "lat": 37.75279,
-      "lng": -122.4127,
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "cozy",
-        "chill"
-      ],
-      "minutes": null,
-      "dateScore": 7,
-      "summary": "Two poets read from their chapbooks on disability, ecology, war and memory, followed by discussion.",
-      "url": "https://medicinefornightmares.com/events/two-chapbooks-disability-ecopoetics-armistice",
-      "source": "medicine-for-nightmares",
-      "sponsored": false,
-      "firstSeen": "2026-12-15"
-    },
-    {
-      "id": "ev-9b80db84a5",
-      "kind": "dance",
-      "title": "Scuff Queer Line Dancing & Two-Stepping",
-      "occurrences": [
-        {
-          "start": "2026-12-17T04:00:00.000Z",
-          "end": "2026-12-17T07:00:00.000Z"
-        },
-        {
-          "start": "2026-12-24T04:00:00.000Z",
-          "end": "2026-12-24T07:00:00.000Z"
-        },
-        {
-          "start": "2026-12-31T04:00:00.000Z",
-          "end": "2026-12-31T07:00:00.000Z"
-        }
-      ],
-      "venue": "Verdi Club",
-      "city": "San Francisco",
-      "neighborhood": null,
-      "zone": "sf-mission",
-      "lat": 37.76339,
-      "lng": -122.40792,
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": "Free GA and paid tickets available. ​Food & drink sold separately"
       },
       "rsvpRequired": false,
       "setting": "inside",
       "vibes": [
         "social",
-        "active"
+        "romantic"
       ],
       "minutes": null,
-      "dateScore": 7,
-      "summary": "Queer-friendly line dancing and two-stepping with instructors, classic and pop songs, all levels welcome.",
-      "url": "https://www.verdiclub.net/events/stud-country-queer-line-dancing-two-stepping-42-2-2-3-2-2-2/2026-12-16/",
-      "source": "verdi-club",
-      "sponsored": false,
-      "firstSeen": "2026-12-15"
-    },
-    {
-      "id": "ev-5896138ef3",
-      "kind": "live-music",
-      "title": "The Editorials",
-      "occurrences": [
-        {
-          "start": "2026-12-17T04:00:00.000Z",
-          "end": "2026-12-17T07:00:00.000Z"
-        }
-      ],
-      "venue": "Local Edition",
-      "address": "691 Market St, San Francisco",
-      "city": "San Francisco",
-      "neighborhood": null,
-      "zone": "san-francisco",
-      "lat": 37.78757,
-      "lng": -122.4032,
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "cozy",
-        "chill"
-      ],
-      "minutes": null,
-      "dateScore": 7,
-      "summary": "The Editorials, a young Bay Area jazz quartet led by Marlon Aldana, plays Local Edition.",
-      "url": "https://www.localeditionsf.com/music-calendar/pg9nsljl7g5z5tm-b2ct6-tf7a2-k7pmz-dj943-khzex-l6pxt-6kn54",
-      "source": "local-edition",
-      "sponsored": false,
-      "firstSeen": "2026-12-15"
+      "dateScore": 9,
+      "summary": "An intimate, stripped-down live concert and storytelling night at Brave New Spaces Event Lab in SoMa.",
+      "url": "https://sf.funcheap.com/free-bns-unplugged-live-concert-tracy-cruz-downtown-sf/",
+      "source": "funcheap",
+      "sponsored": true,
+      "firstSeen": "2026-12-17"
     },
     {
       "id": "ev-4a814feeeb",
@@ -693,6 +575,41 @@
       "firstSeen": "2026-12-15"
     },
     {
+      "id": "ev-7cc8bd43fa",
+      "kind": "seasonal",
+      "title": "Holiday Fiesta & Toy Drive at Café Suspiro",
+      "occurrences": [
+        {
+          "start": "2026-12-19T17:00:00.000Z",
+          "end": "2026-12-19T23:00:00.000Z"
+        }
+      ],
+      "venue": "Cafe Suspiro",
+      "address": "1246 Folsom St, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "san-francisco",
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": "Event is free with RSVP. Food/drink for purchase"
+      },
+      "rsvpRequired": true,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "cozy"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "Holiday party at Cafe Suspiro with live DJs, pan dulce, drink specials and a toy drive.",
+      "url": "https://sf.funcheap.com/holiday-fiesta-and-toy-drive-at-cafe-suspiro-sf/",
+      "source": "funcheap",
+      "sponsored": true,
+      "firstSeen": "2026-12-15"
+    },
+    {
       "id": "ev-1afc9fdb37",
       "kind": "holiday-market-lights",
       "title": "Very Merry Valencia: Free Snowy Holiday Weekend in the Mission",
@@ -729,41 +646,6 @@
       "source": "funcheap",
       "sponsored": false,
       "firstSeen": "2026-12-16"
-    },
-    {
-      "id": "ev-7cc8bd43fa",
-      "kind": "seasonal",
-      "title": "Holiday Fiesta & Toy Drive at Café Suspiro",
-      "occurrences": [
-        {
-          "start": "2026-12-19T17:00:00.000Z",
-          "end": "2026-12-19T23:00:00.000Z"
-        }
-      ],
-      "venue": "Cafe Suspiro",
-      "address": "1246 Folsom St, San Francisco",
-      "city": "San Francisco",
-      "neighborhood": null,
-      "zone": "san-francisco",
-      "cost": {
-        "free": true,
-        "minPerPerson": 0,
-        "maxPerPerson": 0,
-        "note": "Event is free with RSVP. Food/drink for purchase"
-      },
-      "rsvpRequired": true,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "cozy"
-      ],
-      "minutes": null,
-      "dateScore": 6,
-      "summary": "Holiday party at Cafe Suspiro with live DJs, pan dulce, drink specials and a toy drive.",
-      "url": "https://sf.funcheap.com/holiday-fiesta-and-toy-drive-at-cafe-suspiro-sf/",
-      "source": "funcheap",
-      "sponsored": true,
-      "firstSeen": "2026-12-15"
     },
     {
       "id": "ev-faefd20cbd",
@@ -1561,6 +1443,46 @@
       "firstSeen": "2026-12-15"
     },
     {
+      "id": "ev-9b80db84a5",
+      "kind": "dance",
+      "title": "Scuff Queer Line Dancing & Two-Stepping",
+      "occurrences": [
+        {
+          "start": "2026-12-24T04:00:00.000Z",
+          "end": "2026-12-24T07:00:00.000Z"
+        },
+        {
+          "start": "2026-12-31T04:00:00.000Z",
+          "end": "2026-12-31T07:00:00.000Z"
+        }
+      ],
+      "venue": "Verdi Club",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "sf-mission",
+      "lat": 37.76339,
+      "lng": -122.40792,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "active"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "Queer-friendly line dancing and two-stepping with instructors, classic and pop songs, all levels welcome.",
+      "url": "https://www.verdiclub.net/events/stud-country-queer-line-dancing-two-stepping-42-2-2-3-2-2-2/2026-12-16/",
+      "source": "verdi-club",
+      "sponsored": false,
+      "firstSeen": "2026-12-15"
+    },
+    {
       "id": "ev-c7a16b54bf",
       "kind": "live-music",
       "title": "Jinx Jones",
@@ -1667,6 +1589,42 @@
       "source": "madrone-art-bar",
       "sponsored": false,
       "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "ev-22556bdb6a",
+      "kind": "gallery-opening",
+      "title": "American Indian Cultural District -- We Are The Land: Between Earth & Sky",
+      "occurrences": [
+        {
+          "start": "2026-12-25T08:00:00.000Z",
+          "end": "2026-12-26T07:59:00.000Z"
+        }
+      ],
+      "venue": "Fort Mason Center",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "sf-marina",
+      "lat": 37.80674,
+      "lng": -122.43138,
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": null
+      },
+      "rsvpRequired": true,
+      "setting": "either",
+      "vibes": [
+        "chill",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "New mural commissions by two artists, installed at Fort Mason Center, depicting land and water wildlife.",
+      "url": "https://fortmason.org/event/american-indian-cultural-district-we-are-the-land-between-earth-and-sky/2026-12-25/",
+      "source": "fort-mason-center",
+      "sponsored": false,
+      "firstSeen": "2026-12-17"
     },
     {
       "id": "ev-0374ba2c7c",
@@ -2400,6 +2358,44 @@
       "firstSeen": "2026-12-15"
     },
     {
+      "id": "ev-21324e5744",
+      "kind": "street-fair",
+      "title": "\"Oakland First Fridays\" Street Festival",
+      "occurrences": [
+        {
+          "start": "2027-01-02T01:00:00.000Z",
+          "end": "2027-01-02T05:30:00.000Z"
+        },
+        {
+          "start": "2027-02-05T08:00:00.000Z"
+        }
+      ],
+      "venue": "Telegraph &#038; 27th",
+      "address": "Telegraph Ave and 27th St, Oakland",
+      "city": "Oakland",
+      "neighborhood": null,
+      "zone": "oakland",
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "outside",
+      "vibes": [
+        "social",
+        "active"
+      ],
+      "minutes": null,
+      "dateScore": 9,
+      "summary": "Oakland's monthly street festival with art, music, food and shopping, free to wander.",
+      "url": "https://sf.funcheap.com/oakland-first-fridays-street-festival-87/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2026-12-17"
+    },
+    {
       "id": "ev-8a37196e69",
       "kind": "cooking-class",
       "title": "Sketching with Sami: The Conservatory in Light & Shadow",
@@ -2472,44 +2468,6 @@
       "source": "bird-and-beckett",
       "sponsored": false,
       "firstSeen": "2026-12-15"
-    },
-    {
-      "id": "ev-303b36a183",
-      "kind": "comedy-show",
-      "title": "SF's Iconic Punchline Comedy Club: Secret Guest List",
-      "occurrences": [
-        {
-          "start": "2027-01-04T03:00:00.000Z",
-          "end": "2027-01-04T05:00:00.000Z"
-        },
-        {
-          "start": "2027-01-05T08:00:00.000Z"
-        }
-      ],
-      "venue": "Punchline Comedy Club",
-      "address": "444 Battery Street, San Francisco",
-      "city": "San Francisco",
-      "neighborhood": null,
-      "zone": "san-francisco",
-      "cost": {
-        "free": true,
-        "minPerPerson": 0,
-        "maxPerPerson": 0,
-        "note": null
-      },
-      "rsvpRequired": true,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "chill"
-      ],
-      "minutes": null,
-      "dateScore": 9,
-      "summary": "A free comedy night at Punchline with a secret guest list lineup.",
-      "url": "https://sf.funcheap.com/sfs-iconic-punchline-comedy-club-secret-guest-list-s-f-comedy-showcase-3/",
-      "source": "funcheap",
-      "sponsored": true,
-      "firstSeen": "2026-12-16"
     },
     {
       "id": "ev-26b9dfdb4a",
@@ -2622,6 +2580,44 @@
       "firstSeen": "2026-12-15"
     },
     {
+      "id": "ev-303b36a183",
+      "kind": "comedy-show",
+      "title": "SF's Iconic Punchline Comedy Club: Secret Guest List",
+      "occurrences": [
+        {
+          "start": "2027-01-04T03:00:00.000Z",
+          "end": "2027-01-04T05:00:00.000Z"
+        },
+        {
+          "start": "2027-01-05T08:00:00.000Z"
+        }
+      ],
+      "venue": "Punchline Comedy Club",
+      "address": "444 Battery Street, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "san-francisco",
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": null
+      },
+      "rsvpRequired": true,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 9,
+      "summary": "A free comedy night at Punchline with a secret guest list lineup.",
+      "url": "https://sf.funcheap.com/sfs-iconic-punchline-comedy-club-secret-guest-list-s-f-comedy-showcase-3/",
+      "source": "funcheap",
+      "sponsored": true,
+      "firstSeen": "2026-12-16"
+    },
+    {
       "id": "ev-2693bcdfaa",
       "kind": "gallery-opening",
       "title": "Free Art Workshop: Identity Maps",
@@ -2732,6 +2728,43 @@
       "firstSeen": "2026-12-15"
     },
     {
+      "id": "ev-ec435d4694",
+      "kind": "botanical-garden",
+      "title": "Sound & Bloom: A Sound Meditation Experience in the Conservatory of Flowers",
+      "occurrences": [
+        {
+          "start": "2027-01-08T01:30:00.000Z",
+          "end": "2027-01-08T03:30:00.000Z"
+        }
+      ],
+      "venue": "Conservatory of Flowers",
+      "address": "100 John F Kennedy Dr, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "sf-inner-richmond",
+      "lat": 37.77261,
+      "lng": -122.46023,
+      "cost": {
+        "free": false,
+        "minPerPerson": 95,
+        "maxPerPerson": 95,
+        "note": null
+      },
+      "rsvpRequired": true,
+      "setting": "inside",
+      "vibes": [
+        "chill",
+        "romantic"
+      ],
+      "minutes": 90,
+      "dateScore": 7,
+      "summary": "A 90-minute sound healing session with gongs and singing bowls inside the Conservatory of Flowers.",
+      "url": "https://gggp.org/event/sound-bloom-a-sound-meditation-experience-in-the-conservatory-of-flowers/",
+      "source": "gardens-of-golden-gate-park",
+      "sponsored": false,
+      "firstSeen": "2026-12-17"
+    },
+    {
       "id": "ev-ecfd9ddd43",
       "kind": "live-music",
       "title": "Lunchtime Listening Session: Amos Yang Quartet",
@@ -2764,6 +2797,55 @@
       "source": "sfmoma",
       "sponsored": false,
       "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "ev-711819b5dc",
+      "kind": "free-museum-day",
+      "title": "Free Admission Day at Yerba Buena Center for the Arts",
+      "occurrences": [
+        {
+          "start": "2027-01-13T19:00:00.000Z",
+          "end": "2027-01-14T01:00:00.000Z"
+        },
+        {
+          "start": "2027-01-20T08:00:00.000Z"
+        },
+        {
+          "start": "2027-01-27T08:00:00.000Z"
+        },
+        {
+          "start": "2027-02-03T08:00:00.000Z"
+        },
+        {
+          "start": "2027-02-10T08:00:00.000Z"
+        }
+      ],
+      "venue": "Yerba Buena Center for the Arts",
+      "address": "701 Mission Street San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "san-francisco",
+      "lat": 37.78623,
+      "lng": -122.40219,
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "chill",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 9,
+      "summary": "YBCA opens its galleries for free on select days, a good excuse for an art afternoon.",
+      "url": "https://sf.funcheap.com/free-admission-day-at-yerba-buena-center-for-the-arts-ybca-170/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2026-12-17"
     },
     {
       "id": "ev-e96bfd9dc6",

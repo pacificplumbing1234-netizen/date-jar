@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-17",
+  "area": "petaluma",
+  "startedAt": "2026-12-17T17:55:49.288Z",
+  "dry": false,
+  "model": "claude-haiku-5-5",
+  "tag": {
+    "input": 3,
+    "batches": 1,
+    "failedBatches": 0,
+    "skipped": 0,
+    "tagged": 3,
+    "kept": 0
+  },
+  "pages": {
+    "asked": 4,
+    "times": 0,
+    "prices": 1,
+    "places": 1,
+    "matched": 0,
+    "again": 4,
+    "off": 0,
+    "notAllowed": 0,
+    "failed": 0,
+    "waiting": 0
+  },
+  "counts": {
+    "inbox": 24,
+    "undated": 0,
+    "past": 0,
+    "tooFar": 20,
+    "hidden": 0,
+    "confirmedRules": 1,
+    "listings": 3
+  },
+  "newEvents": [],
+  "rejected": [
+    "4 Elim Stitch and Chat: Drop-in craft group, not a date for two",
+    "3 Eastside Morning Social at Eggspresso Cafe: Open meetup to make new friends, not a date",
+    "3 German Stammtisch: Language meetup with seat swapping, more mixer than date"
+  ],
+  "confirmedRules": [
+    "aqus-cafe-friday-live-music-petaluma 2027-01-07"
+  ],
+  "unknownZones": [],
+  "totals": {
+    "events": 16,
+    "next14Days": 14
+  },
+  "usage": {
+    "calls": 5,
+    "inputTokens": 7404,
+    "outputTokens": 15699,
+    "cacheReadTokens": 0,
+    "cacheWriteTokens": 18078,
+    "estimatedCostUsd": 0.0108
+  },
+  "warnings": [
+    "only 14 date-worthy events in the next 14 days (target 25). If this lasts three days, add sources before loosening the bar."
+  ],
+  "finishedAt": "2026-12-17T17:57:42.314Z"
+}

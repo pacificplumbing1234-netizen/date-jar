@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-17",
+  "area": "redding",
+  "startedAt": "2026-12-17T17:55:49.288Z",
+  "dry": false,
+  "model": "claude-haiku-5-5",
+  "tag": {
+    "input": 2,
+    "batches": 1,
+    "failedBatches": 0,
+    "skipped": 0,
+    "tagged": 2,
+    "kept": 2
+  },
+  "pages": {
+    "asked": 1,
+    "times": 0,
+    "prices": 0,
+    "places": 0,
+    "matched": 0,
+    "again": 1,
+    "off": 0,
+    "notAllowed": 0,
+    "failed": 0,
+    "waiting": 0
+  },
+  "counts": {
+    "inbox": 8,
+    "undated": 5,
+    "past": 1,
+    "tooFar": 0,
+    "hidden": 0,
+    "confirmedRules": 0,
+    "listings": 2
+  },
+  "newEvents": [
+    "6 [seasonal] Recycled Book Ornament Making (rd-redding)",
+    "7 [theater] SFF Movie Club - Jingle all the Way (rd-redding)"
+  ],
+  "rejected": [],
+  "confirmedRules": [],
+  "unknownZones": [],
+  "totals": {
+    "events": 12,
+    "next14Days": 11
+  },
+  "usage": {
+    "calls": 6,
+    "inputTokens": 7659,
+    "outputTokens": 17010,
+    "cacheReadTokens": 0,
+    "cacheWriteTokens": 21691,
+    "estimatedCostUsd": 0.012
+  },
+  "warnings": [
+    "only 11 date-worthy events in the next 14 days (target 25). If this lasts three days, add sources before loosening the bar."
+  ],
+  "finishedAt": "2026-12-17T17:57:50.236Z"
+}

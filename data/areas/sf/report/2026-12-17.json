@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-17",
+  "area": "sf",
+  "startedAt": "2026-12-17T17:55:49.288Z",
+  "dry": false,
+  "model": "claude-haiku-5-5",
+  "tag": {
+    "input": 8,
+    "batches": 1,
+    "failedBatches": 0,
+    "skipped": 0,
+    "tagged": 8,
+    "kept": 5
+  },
+  "pages": {
+    "asked": 15,
+    "times": 3,
+    "prices": 2,
+    "places": 4,
+    "matched": 3,
+    "again": 10,
+    "off": 0,
+    "notAllowed": 0,
+    "failed": 0,
+    "waiting": 0
+  },
+  "counts": {
+    "inbox": 19,
+    "undated": 0,
+    "past": 0,
+    "tooFar": 4,
+    "hidden": 0,
+    "confirmedRules": 2,
+    "listings": 13
+  },
+  "newEvents": [
+    "9 [live-music-free] Rare \"BNS Unplugged\" Free Live Concert w/ Tracy Cruz (sf-union-square)",
+    "6 [gallery-opening] American Indian Cultural District -- We Are The Land: Between Earth & Sky (sf-marina)",
+    "9 [street-fair] \"Oakland First Fridays\" Street Festival (oakland)",
+    "9 [free-museum-day] Free Admission Day at Yerba Buena Center for the Arts (sf-soma)",
+    "7 [botanical-garden] Sound & Bloom: A Sound Meditation Experience in the Conservatory of Flowers (sf-golden-gate-park)"
+  ],
+  "rejected": [
+    "3 Matt Passmore: Tied / Untied: Permanent-style sculpture, not a dated event",
+    "1 Tween Dungeons and Dragons Club Orientation (Ages 10-14 Only): Kids-only program for ages 10-14",
+    "1 Virtual Author Talk: Diary of a Wimpy Kid's Jeff Kinney: Online-only event"
+  ],
+  "confirmedRules": [
+    "sf-bird-and-beckett-first-thursday-poets 2027-01-07",
+    "mill-valley-first-wednesday-history-talks-sf 2027-01-06"
+  ],
+  "unknownZones": [],
+  "totals": {
+    "events": 87,
+    "next14Days": 61
+  },
+  "usage": {
+    "calls": 7,
+    "inputTokens": 10090,
+    "outputTokens": 21716,
+    "cacheReadTokens": 0,
+    "cacheWriteTokens": 25307,
+    "estimatedCostUsd": 0.015
+  },
+  "warnings": [],
+  "finishedAt": "2026-12-17T17:58:20.130Z"
+}
