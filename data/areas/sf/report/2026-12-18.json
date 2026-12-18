@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-18",
+  "area": "sf",
+  "startedAt": "2026-12-18T17:44:07.134Z",
+  "dry": false,
+  "model": "claude-haiku-5-5",
+  "tag": {
+    "input": 27,
+    "batches": 2,
+    "failedBatches": 0,
+    "skipped": 0,
+    "tagged": 27,
+    "kept": 17
+  },
+  "pages": {
+    "asked": 19,
+    "times": 9,
+    "prices": 2,
+    "places": 10,
+    "matched": 7,
+    "again": 5,
+    "off": 1,
+    "notAllowed": 0,
+    "failed": 0,
+    "waiting": 0
+  },
+  "counts": {
+    "inbox": 38,
+    "undated": 0,
+    "past": 1,
+    "tooFar": 4,
+    "hidden": 0,
+    "confirmedRules": 0,
+    "listings": 33
+  },
+  "newEvents": [
+    "9 [theater] Free Theater: \"Black Heaven\" w/ Black Icons Across Time (sf-union-square)",
+    "9 [gallery-opening] Free \"Kuroshio\" Opening Celebration: Japan + NorCal Art (unknown)",
+    "9 [theater] \"Metropolis\" 100 Years Later: Free Silent Sci-Fi Classic from 1927 (sf-union-square)",
+    "7 [theater] \"Holofiction\": Free Wordless Film Montage of 3,000+ Works (sf-union-square)",
+    "9 [live-music-free] Free French Cafe Music Dinner Concert (unknown)",
+    "9 [live-music-free] Parisian French Café Songs + Gypsy Jazz (unknown)",
+    "7 [seasonal] DIY Pascalentine's Day Cards w/ Pedro Pascal Flair (san-francisco)",
+    "7 [live-music-free] Grief + Joy Chamber Concert w/ Beethoven + Strauss (sf-union-square)",
+    "7 [game-cafe] Video Game Music Jam + Magic: The Gathering (san-francisco)",
+    "7 [live-music] Chris Aschman Volcanic Band (sf-financial-district)",
+    "6 [live-music] Gamper drums live (sf-financial-district)",
+    "7 [live-music] Daniel Herrera Quartet ft. Jonas Metsakyla (sf-financial-district)",
+    "6 [seasonal] Chair Yoga (san-francisco)",
+    "6 [seasonal] 2027 New Year 5K Race + Kids Half-Mile Run (sf-golden-gate-park)",
+    "6 [botanical-garden] Ask A Master Gardener (sf-golden-gate-park)",
+    "8 [live-music] Eric & the In Crowd (sf-glen-park)",
+    "8 [talk-lecture] Marin Poetry Center Reading Series: Robert Hass & Brenda Hillman (mill-valley)"
+  ],
+  "rejected": [
+    "3 2026 Macy's Holiday Windows: SF's Cutest Puppies & Kittens | Nov. 20 - Dec. 31: Kids-focused holiday window display",
+    "3 2026 Macy's Holiday Windows: SF's Cutest Puppies & Kittens: Kids-focused holiday window display",
+    "3 Midday Yoga in the Garden: Listed as a members-only event",
+    "3 Coffee with the Mayor on the Plaza: Civic community coffee, not a date-night fit",
+    "3 AI Wearables Tech to Go with Bridget Burke: Library device intro, not a date",
+    "2 420 \"Sunset Session\" + Prize Wheel & Scavenger Hunt at 7 Stars: Sales pitch for a shop",
+    "2 Matt Passmore: Tied / Untied: Long-running installation, not a one-off event",
+    "1 Closed For Christmas: Venue notice: closed for Christmas",
+    "1 Closed For Private Event: Venue booked for a private event",
+    "1 Nature Club - Those Darn Squirrels: Kids-only program, grades 1-3"
+  ],
+  "confirmedRules": [],
+  "unknownZones": [
+    "Free \"Kuroshio\" Opening Celebration: Japan + NorCal Art",
+    "Free French Cafe Music Dinner Concert",
+    "Parisian French Café Songs + Gypsy Jazz"
+  ],
+  "totals": {
+    "events": 94,
+    "next14Days": 59
+  },
+  "usage": {
+    "calls": 8,
+    "inputTokens": 17074,
+    "outputTokens": 38813,
+    "cacheReadTokens": 0,
+    "cacheWriteTokens": 28923,
+    "estimatedCostUsd": 0.0247
+  },
+  "warnings": [],
+  "finishedAt": "2026-12-18T17:47:34.388Z"
+}

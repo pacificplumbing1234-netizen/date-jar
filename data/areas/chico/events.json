@@ -1,41 +1,6 @@
 {
-  "generatedAt": "2026-12-17T17:55:49.288Z",
+  "generatedAt": "2026-12-18T17:44:07.134Z",
   "events": [
-    {
-      "id": "ev-1403353ff6",
-      "kind": "live-music",
-      "title": "Camila Fernández y su Mariachi: Una auténtica fiesta mexicana",
-      "occurrences": [
-        {
-          "start": "2026-12-18T03:30:00.000Z"
-        }
-      ],
-      "venue": "Laxson Auditorium",
-      "city": "Chico",
-      "neighborhood": null,
-      "zone": "ch-chico-state",
-      "lat": 39.72992,
-      "lng": -121.8437,
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": true,
-      "setting": "inside",
-      "vibes": [
-        "romantic",
-        "social"
-      ],
-      "minutes": null,
-      "dateScore": 8,
-      "summary": "Mexican regional music concert by Camila Fernández and her mariachi at Laxson Auditorium.",
-      "url": "https://www.chicoperformances.com/event/camila-fernandez/",
-      "source": "chicoperformances",
-      "sponsored": false,
-      "firstSeen": "2026-12-13"
-    },
     {
       "id": "ev-c3972d616f",
       "kind": "live-music-free",

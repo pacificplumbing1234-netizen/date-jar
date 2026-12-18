@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-18",
+  "area": "livermore",
+  "startedAt": "2026-12-18T17:44:07.134Z",
+  "dry": false,
+  "model": "claude-haiku-5-5",
+  "tag": {
+    "input": 9,
+    "batches": 1,
+    "failedBatches": 0,
+    "skipped": 0,
+    "tagged": 9,
+    "kept": 2
+  },
+  "pages": {
+    "asked": 2,
+    "times": 0,
+    "prices": 1,
+    "places": 1,
+    "matched": 2,
+    "again": 0,
+    "off": 0,
+    "notAllowed": 0,
+    "failed": 0,
+    "waiting": 0
+  },
+  "counts": {
+    "inbox": 29,
+    "undated": 0,
+    "past": 0,
+    "tooFar": 19,
+    "hidden": 0,
+    "confirmedRules": 0,
+    "listings": 10
+  },
+  "newEvents": [
+    "8 [live-music] Carlos Reyes (tv-downtown-pleasanton)",
+    "7 [live-music] The Vigilantes (tv-livermore-wine-country)"
+  ],
+  "rejected": [
+    "0 SF Scottish Fiddlers Stravaig: Scottish fiddle event listed with no description or details, no way to",
+    "0 Jewelry Making Workshop - April 2027: Workshop with no description, not clearly a date activity",
+    "0 American Life & Vocabulary with Gary Richter: Multi-week adult language conversation class, not a date",
+    "0 Tinker Thinkers!: Plainly for children in grades 1-5",
+    "0 Adult Literacy and ESL Services: New Volunteer Training: Volunteer training shift, not a date",
+    "0 Tech Help Volunteers: Volunteer tech help shift, not a date",
+    "0 Foodie Book Club: Registration required book club, members of a library program rather than a"
+  ],
+  "confirmedRules": [],
+  "unknownZones": [],
+  "totals": {
+    "events": 48,
+    "next14Days": 17
+  },
+  "usage": {
+    "calls": 4,
+    "inputTokens": 9223,
+    "outputTokens": 21163,
+    "cacheReadTokens": 0,
+    "cacheWriteTokens": 14462,
+    "estimatedCostUsd": 0.0133
+  },
+  "warnings": [
+    "only 17 date-worthy events in the next 14 days (target 25). If this lasts three days, add sources before loosening the bar."
+  ],
+  "finishedAt": "2026-12-18T17:46:04.674Z"
+}

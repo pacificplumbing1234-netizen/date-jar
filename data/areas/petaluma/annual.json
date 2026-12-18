@@ -23,7 +23,7 @@
     ],
     "minutes": 150,
     "exceptions": [],
-    "lastConfirmed": "2026-12-13",
+    "lastConfirmed": "2026-12-18",
     "confirmPattern": "butter egg days",
     "summary": "Petaluma's hometown parade and street festival celebrating its farm history, parade at noon.",
     "note": "Rain or shine. Busy and usually warm; the organizers ask that pets stay home.",
@@ -40,7 +40,10 @@
     },
     "dailyStart": "10:00",
     "dailyEnd": "17:00",
-    "daysOfWeek": null
+    "daysOfWeek": null,
+    "confirmedDates": [
+      "2027-04-17"
+    ]
   },
   {
     "id": "petaluma-spring-antique-faire",

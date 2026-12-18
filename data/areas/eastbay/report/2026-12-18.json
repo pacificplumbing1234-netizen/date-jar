@@ -1,0 +1,80 @@
+{
+  "date": "2026-12-18",
+  "area": "eastbay",
+  "startedAt": "2026-12-18T17:44:07.134Z",
+  "dry": false,
+  "model": "claude-haiku-5-5",
+  "tag": {
+    "input": 20,
+    "batches": 1,
+    "failedBatches": 0,
+    "skipped": 0,
+    "tagged": 20,
+    "kept": 11
+  },
+  "pages": {
+    "asked": 14,
+    "times": 9,
+    "prices": 0,
+    "places": 9,
+    "matched": 4,
+    "again": 3,
+    "off": 1,
+    "notAllowed": 0,
+    "failed": 0,
+    "waiting": 0
+  },
+  "counts": {
+    "inbox": 27,
+    "undated": 0,
+    "past": 1,
+    "tooFar": 1,
+    "hidden": 0,
+    "confirmedRules": 0,
+    "listings": 25
+  },
+  "newEvents": [
+    "9 [theater] Free Theater: \"Black Heaven\" w/ Black Icons Across Time (sf-union-square)",
+    "8 [gallery-opening] Free \"Kuroshio\" Opening Celebration: Japan + NorCal Art (unknown)",
+    "8 [theater] \"Metropolis\" 100 Years Later: Free Silent Sci-Fi Classic from 1927 (sf-union-square)",
+    "7 [theater] \"Holofiction\": Free Wordless Film Montage of 3,000+ Works (sf-union-square)",
+    "8 [live-music-free] Free French Cafe Music Dinner Concert (unknown)",
+    "8 [live-music-free] Parisian French Café Songs + Gypsy Jazz (unknown)",
+    "7 [seasonal] DIY Pascalentine's Day Cards w/ Pedro Pascal Flair (san-francisco)",
+    "7 [live-music-free] Grief + Joy Chamber Concert w/ Beethoven + Strauss (sf-union-square)",
+    "7 [game-cafe] Video Game Music Jam + Magic: The Gathering (san-francisco)",
+    "6 [seasonal] 2027 New Year 5K Race + Kids Half-Mile Run (sf-golden-gate-park)",
+    "8 [holiday-market-lights] Garden of D'Lights Themed Night: Intergalactic Adventure Night (walnut-creek)"
+  ],
+  "rejected": [
+    "2 420 \"Sunset Session\" + Prize Wheel & Scavenger Hunt at 7 Stars: Brand promotion for a shop",
+    "2 2026 Macy's Holiday Windows: SF's Cutest Puppies & Kittens | Nov. 20 - Dec. 31: Long-running display listed day after day",
+    "2 2026 Macy's Holiday Windows: SF's Cutest Puppies & Kittens: Long-running display listed day after day",
+    "2 Calli: The Art of Xicanx Peoples: Long-running exhibit listed as a run of dates",
+    "2 Holidays Breads + Freshly Baked Gifts: Ongoing bakery promotion, not an event",
+    "2 Lake Chalet: After Dark Happy Hour: Standing restaurant happy hour promotion",
+    "2 The Banksy Exhibit: Long-running exhibit across many weeks",
+    "2 WinterFest: Frosty Science: Family-focused science programming for children",
+    "2 Modified Hours: BAMPFA Closed: Closure notice, not an event"
+  ],
+  "confirmedRules": [],
+  "unknownZones": [
+    "Free \"Kuroshio\" Opening Celebration: Japan + NorCal Art",
+    "Free French Cafe Music Dinner Concert",
+    "Parisian French Café Songs + Gypsy Jazz"
+  ],
+  "totals": {
+    "events": 81,
+    "next14Days": 56
+  },
+  "usage": {
+    "calls": 2,
+    "inputTokens": 4543,
+    "outputTokens": 13709,
+    "cacheReadTokens": 0,
+    "cacheWriteTokens": 7228,
+    "estimatedCostUsd": 0.0082
+  },
+  "warnings": [],
+  "finishedAt": "2026-12-18T17:45:30.317Z"
+}

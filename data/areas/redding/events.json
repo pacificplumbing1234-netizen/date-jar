@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T17:55:49.288Z",
+  "generatedAt": "2026-12-18T17:44:07.134Z",
   "events": [
     {
       "id": "ev-8495ee3600",
@@ -7,7 +7,7 @@
       "title": "Recycled Book Ornament Making",
       "occurrences": [
         {
-          "start": "2026-12-17T08:00:00.000Z"
+          "start": "2026-12-18T08:00:00.000Z"
         }
       ],
       "venue": "Baileys Book Nook",
@@ -35,12 +35,111 @@
       "firstSeen": "2026-12-17"
     },
     {
-      "id": "ev-fb39164179",
-      "kind": "theater",
-      "title": "SFF Movie Club - Jingle all the Way",
+      "id": "ev-a64658c04d",
+      "kind": "wine-cider-tasting",
+      "title": "Ugly Sweater Night at the Grape Escape",
       "occurrences": [
         {
-          "start": "2026-12-17T08:00:00.000Z"
+          "start": "2026-12-18T08:00:00.000Z"
+        }
+      ],
+      "venue": "The Grape Escape",
+      "city": "Redding",
+      "neighborhood": null,
+      "zone": "rd-redding",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "either",
+      "vibes": [
+        "social",
+        "cozy"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "Dress in your ugliest holiday knitwear for a winery party with a tasting on the Grape Escape night.",
+      "url": "https://visitredding.com/events-in-redding-ca/ugly-sweater-night-at-the-grape-escape/",
+      "source": "visitredding",
+      "sponsored": false,
+      "firstSeen": "2026-12-18"
+    },
+    {
+      "id": "ev-b5ac1715d3",
+      "kind": "seasonal",
+      "title": "Macrame Tree Garland",
+      "occurrences": [
+        {
+          "start": "2026-12-18T08:00:00.000Z"
+        }
+      ],
+      "venue": null,
+      "city": "Redding",
+      "neighborhood": null,
+      "zone": "rd-redding",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "either",
+      "vibes": [
+        "cozy",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "A holiday craft session on Churn Creek Road to make a macrame tree garland together.",
+      "url": "https://visitredding.com/events-in-redding-ca/macrame-tree-garland/",
+      "source": "visitredding",
+      "sponsored": false,
+      "firstSeen": "2026-12-18"
+    },
+    {
+      "id": "ev-1c3eaf4dec",
+      "kind": "live-music",
+      "title": "Friday Night Music with Jacob Akana",
+      "occurrences": [
+        {
+          "start": "2026-12-18T08:00:00.000Z"
+        }
+      ],
+      "venue": "Cheesecakes Unlimited",
+      "city": "Redding",
+      "neighborhood": null,
+      "zone": "rd-redding",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "cozy"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "Friday evening music with Jacob Akana at Cheesecakes Unlimited in Redding.",
+      "url": "https://visitredding.com/events-in-redding-ca/friday-night-music-with-jacob-akana/",
+      "source": "visitredding",
+      "sponsored": false,
+      "firstSeen": "2026-12-18"
+    },
+    {
+      "id": "ev-ede2b4162f",
+      "kind": "live-music",
+      "title": "Live House Concert featuring Classical Christmas Music",
+      "occurrences": [
+        {
+          "start": "2026-12-18T08:00:00.000Z"
         }
       ],
       "venue": null,
@@ -56,94 +155,16 @@
       "rsvpRequired": false,
       "setting": "inside",
       "vibes": [
-        "cozy",
-        "social"
+        "romantic",
+        "cozy"
       ],
       "minutes": null,
-      "dateScore": 7,
-      "summary": "A sci-fi and fantasy movie club screening of the holiday comedy Jingle All the Way in Redding.",
-      "url": "https://visitredding.com/events-in-redding-ca/sff-movie-club-jingle-all-the-way/",
+      "dateScore": 8,
+      "summary": "An intimate house concert of classical Christmas music in Redding.",
+      "url": "https://visitredding.com/events-in-redding-ca/live-house-concert-featuring-classical-christmas-music/",
       "source": "visitredding",
       "sponsored": false,
-      "firstSeen": "2026-12-17"
-    },
-    {
-      "id": "ev-c4e658ce16",
-      "kind": "game-cafe",
-      "title": "Magic the Gathering LFG Night",
-      "occurrences": [
-        {
-          "start": "2026-12-17T23:00:00.000Z",
-          "end": "2026-12-18T06:00:00.000Z"
-        },
-        {
-          "start": "2026-12-24T23:00:00.000Z",
-          "end": "2026-12-25T06:00:00.000Z"
-        },
-        {
-          "start": "2026-12-31T23:00:00.000Z",
-          "end": "2027-01-01T06:00:00.000Z"
-        }
-      ],
-      "venue": "Games and Brews",
-      "address": "6446 Westside Rd, Ste A, Redding",
-      "city": "Redding",
-      "neighborhood": null,
-      "zone": "rd-redding",
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "chill"
-      ],
-      "minutes": null,
-      "dateScore": 6,
-      "summary": "A Magic: The Gathering night at Games and Brews where you can challenge a stranger.",
-      "url": "https://shastascout.org/event/games-and-brews/2026-12-17/",
-      "source": "shastascout",
-      "sponsored": false,
-      "firstSeen": "2026-12-15"
-    },
-    {
-      "id": "ev-dfdbcc0695",
-      "kind": "seasonal",
-      "title": "Recycled Book Ornament Making at Bailey's Book Nook",
-      "occurrences": [
-        {
-          "start": "2026-12-18T01:00:00.000Z",
-          "end": "2026-12-18T03:00:00.000Z"
-        }
-      ],
-      "venue": "Bailey's Book Nook",
-      "address": "1330 Market Street, Redding",
-      "city": "Redding",
-      "neighborhood": null,
-      "zone": "rd-redding",
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "cozy",
-        "social"
-      ],
-      "minutes": null,
-      "dateScore": 6,
-      "summary": "Drop in at Bailey's Book Nook to make paper snowflakes and trees from old books.",
-      "url": "https://shastascout.org/event/recycled-book-ornament-making-at-baileys-book-nook/",
-      "source": "shastascout",
-      "sponsored": false,
-      "firstSeen": "2026-12-15"
+      "firstSeen": "2026-12-18"
     },
     {
       "id": "ev-3bba4ef350",
@@ -229,6 +250,10 @@
         {
           "start": "2026-12-26T15:30:00.000Z",
           "end": "2026-12-26T20:00:00.000Z"
+        },
+        {
+          "start": "2027-01-02T15:30:00.000Z",
+          "end": "2027-01-02T20:00:00.000Z"
         }
       ],
       "venue": "Redding City Hall",
@@ -328,6 +353,45 @@
       "dateScore": 6,
       "summary": "A weekly morning walk along the river at Anderson River Park, all ages welcome.",
       "url": "https://shastascout.org/event/anderson-walking-club/2026-12-16/",
+      "source": "shastascout",
+      "sponsored": false,
+      "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "ev-c4e658ce16",
+      "kind": "game-cafe",
+      "title": "Magic the Gathering LFG Night",
+      "occurrences": [
+        {
+          "start": "2026-12-24T23:00:00.000Z",
+          "end": "2026-12-25T06:00:00.000Z"
+        },
+        {
+          "start": "2026-12-31T23:00:00.000Z",
+          "end": "2027-01-01T06:00:00.000Z"
+        }
+      ],
+      "venue": "Games and Brews",
+      "address": "6446 Westside Rd, Ste A, Redding",
+      "city": "Redding",
+      "neighborhood": null,
+      "zone": "rd-redding",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "A Magic: The Gathering night at Games and Brews where you can challenge a stranger.",
+      "url": "https://shastascout.org/event/games-and-brews/2026-12-17/",
       "source": "shastascout",
       "sponsored": false,
       "firstSeen": "2026-12-15"
@@ -434,6 +498,40 @@
       "source": "shastascout",
       "sponsored": false,
       "firstSeen": "2026-12-13"
+    },
+    {
+      "id": "ev-0271e9596d",
+      "kind": "bookstore-cafe",
+      "title": "BIG Book Sale (Friends of the Libraries)",
+      "occurrences": [
+        {
+          "start": "2027-01-02T18:00:00.000Z",
+          "end": "2027-01-02T23:00:00.000Z"
+        }
+      ],
+      "venue": "Redding Library",
+      "city": "Redding",
+      "neighborhood": null,
+      "zone": "rd-redding",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "cozy",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "A library book sale where you browse the shelves and pick out books for each other.",
+      "url": "https://shastascout.org/event/big-book-sale-friends-of-the-libraries/2027-01-02/",
+      "source": "shastascout",
+      "sponsored": false,
+      "firstSeen": "2026-12-18"
     }
   ]
 }

@@ -1,152 +1,6 @@
 {
-  "generatedAt": "2026-12-17T17:55:49.288Z",
+  "generatedAt": "2026-12-18T17:44:07.134Z",
   "events": [
-    {
-      "id": "ev-762ed23fe3",
-      "kind": "theater",
-      "title": "Movie Screening: Daddy's Home",
-      "occurrences": [
-        {
-          "start": "2026-12-18T01:00:00.000Z",
-          "end": "2026-12-18T02:45:00.000Z"
-        }
-      ],
-      "venue": "Dublin Library",
-      "address": "200 Civic Plaza, Dublin",
-      "city": "Dublin",
-      "neighborhood": null,
-      "zone": "tv-dublin",
-      "lat": 37.70287,
-      "lng": -121.91889,
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": true,
-      "setting": "inside",
-      "vibes": [
-        "cozy",
-        "chill"
-      ],
-      "minutes": null,
-      "dateScore": 6,
-      "summary": "Library screening of the PG-13 comedy Daddy's Home for teens and adults.",
-      "url": "https://aclibrary.bibliocommons.com/events/6ae928bc377296003a508e36",
-      "source": "dublin-library",
-      "sponsored": false,
-      "firstSeen": "2026-12-13"
-    },
-    {
-      "id": "ev-3e71d3689d",
-      "kind": "wine-cider-tasting",
-      "title": "Two Ways to Toast! A Still and Sparkling Holiday Tasting",
-      "occurrences": [
-        {
-          "start": "2026-12-18T02:00:00.000Z",
-          "end": "2026-12-18T04:00:00.000Z"
-        }
-      ],
-      "venue": "Darcie Kent Estate Winery",
-      "address": "7000 Tesla Road, Livermore",
-      "city": "Livermore",
-      "neighborhood": null,
-      "zone": "tv-livermore-wine-country",
-      "lat": 37.6655,
-      "lng": -121.70619,
-      "cost": {
-        "free": false,
-        "minPerPerson": 50,
-        "maxPerPerson": 60,
-        "note": null
-      },
-      "rsvpRequired": true,
-      "setting": "inside",
-      "vibes": [
-        "romantic",
-        "cozy"
-      ],
-      "minutes": null,
-      "dateScore": 6,
-      "summary": "Evening side-by-side tasting of three estate wines, each poured still and sparkling, with a holiday spread.",
-      "url": "https://darciekent.wine/event/two-ways-to-taste-a-still-and-sparkling-holiday-tasting/",
-      "source": "darcie-kent-estate",
-      "sponsored": false,
-      "firstSeen": "2026-12-13"
-    },
-    {
-      "id": "ev-b5563d7b27",
-      "kind": "live-music",
-      "title": "Arroyo Live - Classic Rock Tunes and more",
-      "occurrences": [
-        {
-          "start": "2026-12-18T02:00:00.000Z",
-          "end": "2026-12-18T04:30:00.000Z"
-        }
-      ],
-      "venue": "Arroyo Cellars Winery",
-      "address": "2270 Research Dr, Livermore",
-      "city": "Livermore",
-      "neighborhood": null,
-      "zone": "tv-livermore-wine-country",
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": true,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "romantic"
-      ],
-      "minutes": 150,
-      "dateScore": 7,
-      "summary": "Classic rock trio plays a short winery set on December 17 for a limited crowd.",
-      "url": "https://www.arroyocellars.com/event/arroyo-live-classic-rock-tunes-and-more/",
-      "source": "arroyocellars",
-      "sponsored": false,
-      "firstSeen": "2026-12-13"
-    },
-    {
-      "id": "ev-68a79b5fd5",
-      "kind": "wine-cider-tasting",
-      "title": "Cuda Ridge Spotlight Pouring at First Street Wine Company",
-      "occurrences": [
-        {
-          "start": "2026-12-18T02:00:00.000Z",
-          "end": "2026-12-18T04:30:00.000Z"
-        }
-      ],
-      "venue": "First Street Wine Company",
-      "address": "2211 First Street, Livermore",
-      "city": "Livermore",
-      "neighborhood": "Downtown Livermore",
-      "zone": "tv-livermore",
-      "lat": 37.6815,
-      "lng": -121.76845,
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "cozy",
-        "social"
-      ],
-      "minutes": null,
-      "dateScore": 6,
-      "summary": "A paid evening pouring Bordeaux-style wines with the winemakers, Larry and Margie Dino, downtown.",
-      "url": "https://cudaridgewines.com/event/cuda-ridge-spotlight-pouring-at-first-street-wine-company/",
-      "source": "cuda-ridge-wines",
-      "sponsored": false,
-      "firstSeen": "2026-12-15"
-    },
     {
       "id": "ev-317dc63d7c",
       "kind": "outdoor-movie",
@@ -784,6 +638,10 @@
         {
           "start": "2027-01-01T19:30:00.000Z",
           "end": "2027-01-02T01:00:00.000Z"
+        },
+        {
+          "start": "2027-01-08T19:30:00.000Z",
+          "end": "2027-01-09T01:00:00.000Z"
         }
       ],
       "venue": "Concannon Vineyard",
@@ -895,6 +753,79 @@
       "source": "livermore-jazz-society",
       "sponsored": false,
       "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "ev-f9322ab4f3",
+      "kind": "live-music",
+      "title": "The Vigilantes",
+      "occurrences": [
+        {
+          "start": "2027-01-09T02:00:00.000Z",
+          "end": "2027-01-09T05:00:00.000Z"
+        }
+      ],
+      "venue": "Del Valle Winery",
+      "address": "4948 Tesla Road, Livermore",
+      "city": "Livermore",
+      "neighborhood": null,
+      "zone": "tv-livermore-wine-country",
+      "lat": 37.66519,
+      "lng": -121.73216,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "outside",
+      "vibes": [
+        "romantic",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "Fire Pit Fridays live music with Foam Riders at Del Valle Winery, open seating, 18+.",
+      "url": "https://delvallewinery.com/event/the-vigilantes-13/",
+      "source": "del-valle-winery",
+      "sponsored": false,
+      "firstSeen": "2026-12-18"
+    },
+    {
+      "id": "ev-f48086072d",
+      "kind": "live-music",
+      "title": "Carlos Reyes",
+      "occurrences": [
+        {
+          "start": "2027-01-09T03:30:00.000Z"
+        }
+      ],
+      "venue": "Firehouse Arts Center",
+      "address": "4444 Railroad Ave., Pleasanton",
+      "city": "Pleasanton",
+      "neighborhood": null,
+      "zone": "tv-pleasanton",
+      "lat": 37.66092,
+      "lng": -121.87364,
+      "cost": {
+        "free": false,
+        "minPerPerson": 35,
+        "maxPerPerson": 45,
+        "note": null
+      },
+      "rsvpRequired": true,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "romantic"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "Paraguayan-born musician Carlos Reyes plays violin and electric harp, mixing folk, rock, jazz and Latin.",
+      "url": "https://www.firehousearts.org/calendar-event/carlos-reyes-2027/",
+      "source": "firehouse-arts",
+      "sponsored": false,
+      "firstSeen": "2026-12-18"
     },
     {
       "id": "ev-04f8139411",

@@ -1,114 +1,6 @@
 {
-  "generatedAt": "2026-12-17T17:55:49.288Z",
+  "generatedAt": "2026-12-18T17:44:07.134Z",
   "events": [
-    {
-      "id": "ev-671a7faa5d",
-      "kind": "live-music",
-      "title": "Ugly Sweater Party Feat. Live Music w/ Michelle Lambert",
-      "occurrences": [
-        {
-          "start": "2026-12-17T17:00:00.000Z",
-          "end": "2026-12-17T19:30:00.000Z"
-        }
-      ],
-      "venue": "Adobe Road Winery",
-      "address": "1 C St, Petaluma",
-      "city": "Petaluma",
-      "neighborhood": null,
-      "zone": "pt-petaluma",
-      "lat": 38.23448,
-      "lng": -122.63697,
-      "cost": {
-        "free": true,
-        "minPerPerson": 0,
-        "maxPerPerson": 0,
-        "note": null
-      },
-      "rsvpRequired": true,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "chill"
-      ],
-      "minutes": null,
-      "dateScore": 7,
-      "summary": "An ugly sweater party at Adobe Road Winery with live music by Michelle Lambert.",
-      "url": "https://adoberoadwines.com/events/live-music-michelle-lambert-2026-12-17/",
-      "source": "adoberoadwines",
-      "sponsored": false,
-      "firstSeen": "2026-12-13"
-    },
-    {
-      "id": "ev-b488423827",
-      "kind": "dinner-out",
-      "title": "French Speakers Community Dinner",
-      "occurrences": [
-        {
-          "start": "2026-12-18T01:00:00.000Z",
-          "end": "2026-12-18T03:00:00.000Z"
-        }
-      ],
-      "venue": "Aqus Café",
-      "address": "189 H Street, Petaluma",
-      "city": "Petaluma",
-      "neighborhood": null,
-      "zone": "pt-downtown-petaluma",
-      "cost": {
-        "free": true,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "cozy"
-      ],
-      "minutes": null,
-      "dateScore": 7,
-      "summary": "A free French-speaking community dinner at a long table, open to all levels.",
-      "url": "https://www.aquscommunity.org/event/french_oct/2026-12-17/",
-      "source": "aqus-community",
-      "sponsored": false,
-      "firstSeen": "2026-12-15"
-    },
-    {
-      "id": "ev-8c3aeb6cd1",
-      "kind": "theater",
-      "title": "Talmi Entertainment Presents: Nutcracker! Magical Christmas Ballet 🔑",
-      "occurrences": [
-        {
-          "start": "2026-12-18T03:00:00.000Z"
-        }
-      ],
-      "venue": "Luther Burbank Center for the Arts",
-      "address": "50 Mark West Springs Road, Santa Rosa",
-      "city": "Santa Rosa",
-      "neighborhood": null,
-      "zone": "pt-santa-rosa",
-      "lat": 38.49304,
-      "lng": -122.74931,
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "romantic",
-        "cozy"
-      ],
-      "minutes": null,
-      "dateScore": 7,
-      "summary": "A holiday ballet production of The Nutcracker at the Luther Burbank Center.",
-      "url": "https://lutherburbankcenter.org/event/nutcracker-magical26/",
-      "source": "lutherburbankcenter",
-      "sponsored": false,
-      "firstSeen": "2026-12-13"
-    },
     {
       "id": "ev-8ed55d108d",
       "kind": "live-music",
@@ -569,6 +461,41 @@
       "source": "petalumamuseum",
       "sponsored": false,
       "firstSeen": "2026-12-13"
+    },
+    {
+      "id": "ev-08a80af4b5",
+      "kind": "live-music",
+      "title": "Barry Bisson and friends",
+      "occurrences": [
+        {
+          "start": "2027-01-09T02:00:00.000Z",
+          "end": "2027-01-09T04:00:00.000Z"
+        }
+      ],
+      "venue": "Aqus Café",
+      "address": "189 H Street, Petaluma",
+      "city": "Petaluma",
+      "neighborhood": null,
+      "zone": "pt-downtown-petaluma",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "cozy",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "Barry Bisson and friends perform live at Aqus Café on January 8. No other details are given.",
+      "url": "https://www.aquscommunity.org/event/__trashed-3/",
+      "source": "aqus-community",
+      "sponsored": false,
+      "firstSeen": "2026-12-18"
     }
   ]
 }

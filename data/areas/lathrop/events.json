@@ -1,72 +1,6 @@
 {
-  "generatedAt": "2026-12-17T17:55:49.288Z",
+  "generatedAt": "2026-12-18T17:44:07.134Z",
   "events": [
-    {
-      "id": "ev-d57488e37f",
-      "kind": "seasonal",
-      "title": "Cookies and Canvas",
-      "occurrences": [
-        {
-          "start": "2026-12-17T08:00:00.000Z"
-        }
-      ],
-      "venue": "NovelTea",
-      "city": "Stockton",
-      "neighborhood": null,
-      "zone": "downtown-stockton",
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "cozy",
-        "social"
-      ],
-      "minutes": null,
-      "dateScore": 6,
-      "summary": "Bring 24 cookies to swap, then paint a holiday picture with step-by-step guidance.",
-      "url": "https://www.downtownstockton.org/events/cookies-and-canvas/",
-      "source": "downtown-stockton",
-      "sponsored": false,
-      "firstSeen": "2026-12-16"
-    },
-    {
-      "id": "ev-b1041a511e",
-      "kind": "dance",
-      "title": "Salsa & Bachata Dance Lessons",
-      "occurrences": [
-        {
-          "start": "2026-12-17T08:00:00.000Z"
-        }
-      ],
-      "venue": null,
-      "city": "Stockton",
-      "neighborhood": null,
-      "zone": "downtown-stockton",
-      "cost": {
-        "free": true,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "either",
-      "vibes": [
-        "social",
-        "active"
-      ],
-      "minutes": null,
-      "dateScore": 8,
-      "summary": "Free salsa and bachata lessons every Thursday in Stockton, with free entry and free parking.",
-      "url": "https://www.downtownstockton.org/events/salsa-bachata-dance-lessons/",
-      "source": "downtown-stockton",
-      "sponsored": false,
-      "firstSeen": "2026-12-17"
-    },
     {
       "id": "ev-519fc93f24",
       "kind": "seasonal",
@@ -99,6 +33,76 @@
       "source": "downtown-stockton",
       "sponsored": false,
       "firstSeen": "2026-12-17"
+    },
+    {
+      "id": "ev-d0d9688abc",
+      "kind": "dance",
+      "title": "Malecon Club Night",
+      "occurrences": [
+        {
+          "start": "2026-12-18T08:00:00.000Z"
+        },
+        {
+          "start": "2026-12-19T08:00:00.000Z"
+        }
+      ],
+      "venue": "Malecon",
+      "city": "Stockton",
+      "neighborhood": null,
+      "zone": "downtown-stockton",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "active"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "Weekend club night in Stockton with live keyboards, karaoke and dancing.",
+      "url": "https://www.downtownstockton.org/events/malecon-club-night-33/",
+      "source": "downtown-stockton",
+      "sponsored": false,
+      "firstSeen": "2026-12-18"
+    },
+    {
+      "id": "ev-2a9372f40b",
+      "kind": "gallery-opening",
+      "title": "Open Studio Night",
+      "occurrences": [
+        {
+          "start": "2026-12-19T01:30:00.000Z",
+          "end": "2026-12-19T03:30:00.000Z"
+        }
+      ],
+      "venue": "Tuleburg Press",
+      "city": "Stockton",
+      "neighborhood": null,
+      "zone": "downtown-stockton",
+      "cost": {
+        "free": true,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "cozy",
+        "social"
+      ],
+      "minutes": 120,
+      "dateScore": 7,
+      "summary": "Free drop-in studio night with printmaking, zine making, collage and button machines.",
+      "url": "https://www.downtownstockton.org/events/open-studio-night-4/",
+      "source": "downtown-stockton",
+      "sponsored": false,
+      "firstSeen": "2026-12-18"
     },
     {
       "id": "ev-15a9e6906a",
@@ -136,6 +140,40 @@
       "source": "midnights-bookshop-lodi",
       "sponsored": false,
       "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "ev-23d2ac454f",
+      "kind": "live-music",
+      "title": "Live Music Fridays",
+      "occurrences": [
+        {
+          "start": "2026-12-19T02:00:00.000Z",
+          "end": "2026-12-19T04:00:00.000Z"
+        }
+      ],
+      "venue": null,
+      "city": "Stockton",
+      "neighborhood": null,
+      "zone": "downtown-stockton",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "chill"
+      ],
+      "minutes": 120,
+      "dateScore": 7,
+      "summary": "Weekly Friday evening live music mixing local favorites and fresh talent. Some Fridays may be cancelled.",
+      "url": "https://www.downtownstockton.org/events/live-music-fridays/",
+      "source": "downtown-stockton",
+      "sponsored": false,
+      "firstSeen": "2026-12-18"
     },
     {
       "id": "ev-6d74cfebe4",
@@ -276,6 +314,41 @@
       "source": "haggin-museum",
       "sponsored": false,
       "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "ev-6a2a814fd1",
+      "kind": "comedy-show",
+      "title": "Lounge Nights: Comedy with Barry Neal",
+      "occurrences": [
+        {
+          "start": "2027-01-16T03:00:00.000Z"
+        }
+      ],
+      "venue": "Grand Theatre Center for the Arts",
+      "city": "Tracy",
+      "neighborhood": null,
+      "zone": "downtown-tracy",
+      "lat": 37.73589,
+      "lng": -121.42622,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": true,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "Stand-up comedy night at the Grand Theatre in Tracy, with tickets bought ahead.",
+      "url": "https://atthegrand.org/events/lounge-nights-comedy-with-barry-neal/",
+      "source": "grand-theatre-tracy",
+      "sponsored": false,
+      "firstSeen": "2026-12-18"
     }
   ]
 }

@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-18",
+  "area": "redding",
+  "startedAt": "2026-12-18T17:44:07.134Z",
+  "dry": false,
+  "model": "claude-haiku-5-5",
+  "tag": {
+    "input": 6,
+    "batches": 1,
+    "failedBatches": 0,
+    "skipped": 0,
+    "tagged": 6,
+    "kept": 5
+  },
+  "pages": {
+    "asked": 1,
+    "times": 0,
+    "prices": 0,
+    "places": 0,
+    "matched": 0,
+    "again": 0,
+    "off": 0,
+    "notAllowed": 0,
+    "failed": 1,
+    "waiting": 0
+  },
+  "counts": {
+    "inbox": 10,
+    "undated": 2,
+    "past": 0,
+    "tooFar": 0,
+    "hidden": 0,
+    "confirmedRules": 0,
+    "listings": 8
+  },
+  "newEvents": [
+    "7 [wine-cider-tasting] Ugly Sweater Night at the Grape Escape (rd-redding)",
+    "6 [seasonal] Macrame Tree Garland (rd-redding)",
+    "7 [live-music] Friday Night Music with Jacob Akana (rd-redding)",
+    "8 [live-music] Live House Concert featuring Classical Christmas Music (rd-redding)",
+    "6 [bookstore-cafe] BIG Book Sale (Friends of the Libraries) (rd-redding)"
+  ],
+  "rejected": [
+    "1 Saturday \"Farmers Market\" River Park: Outside Shasta County, in Red Bluff"
+  ],
+  "confirmedRules": [],
+  "unknownZones": [],
+  "totals": {
+    "events": 15,
+    "next14Days": 13
+  },
+  "usage": {
+    "calls": 6,
+    "inputTokens": 10583,
+    "outputTokens": 25846,
+    "cacheReadTokens": 0,
+    "cacheWriteTokens": 21691,
+    "estimatedCostUsd": 0.0167
+  },
+  "warnings": [
+    "only 13 date-worthy events in the next 14 days (target 25). If this lasts three days, add sources before loosening the bar."
+  ],
+  "finishedAt": "2026-12-18T17:46:33.545Z"
+}

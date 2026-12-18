@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-18",
+  "area": "lathrop",
+  "startedAt": "2026-12-18T17:44:07.134Z",
+  "dry": false,
+  "model": "claude-haiku-5-5",
+  "tag": {
+    "input": 12,
+    "batches": 1,
+    "failedBatches": 0,
+    "skipped": 0,
+    "tagged": 12,
+    "kept": 4
+  },
+  "pages": {
+    "asked": 3,
+    "times": 0,
+    "prices": 0,
+    "places": 0,
+    "matched": 1,
+    "again": 0,
+    "off": 0,
+    "notAllowed": 0,
+    "failed": 0,
+    "waiting": 0
+  },
+  "counts": {
+    "inbox": 15,
+    "undated": 0,
+    "past": 0,
+    "tooFar": 1,
+    "hidden": 0,
+    "confirmedRules": 1,
+    "listings": 13
+  },
+  "newEvents": [
+    "8 [comedy-show] Lounge Nights: Comedy with Barry Neal (downtown-tracy)",
+    "7 [gallery-opening] Open Studio Night (downtown-stockton)",
+    "6 [dance] Malecon Club Night (downtown-stockton)",
+    "7 [live-music] Live Music Fridays (downtown-stockton)"
+  ],
+  "rejected": [
+    "0 New Year's Day Closure: A notice that a place is closed for the holiday",
+    "0 Free Tire Amnesty: Outside San Joaquin County",
+    "0 New Year's Day: Holiday date only, no event details",
+    "0 Transit Operations will be Closed in Observance of New Years Day: A notice that a place is closed for the holiday",
+    "0 Ladies Night: Ladies-only night out, not a couple date",
+    "0 Karaoke Nights: Ongoing weekly bar promotion, not an event",
+    "0 Story Time at Story: Kids story time, and Oakdale is outside San Joaquin County",
+    "0 McKee Art Drop Off: Volunteer drop-off for student artwork, not a date"
+  ],
+  "confirmedRules": [
+    "stockton-golden-villa-farmers-market 2026-12-19"
+  ],
+  "unknownZones": [],
+  "totals": {
+    "events": 10,
+    "next14Days": 8
+  },
+  "usage": {
+    "calls": 3,
+    "inputTokens": 6849,
+    "outputTokens": 19355,
+    "cacheReadTokens": 0,
+    "cacheWriteTokens": 10845,
+    "estimatedCostUsd": 0.0117
+  },
+  "warnings": [
+    "only 8 date-worthy events in the next 14 days (target 25). If this lasts three days, add sources before loosening the bar."
+  ],
+  "finishedAt": "2026-12-18T17:45:55.984Z"
+}

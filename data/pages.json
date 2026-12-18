@@ -1,12 +1,4 @@
 {
-  "ev-1403353ff6": {
-    "at": "2026-12-15",
-    "result": "read",
-    "time": false,
-    "price": false,
-    "place": false,
-    "looks": 2
-  },
   "ev-c3972d616f": {
     "at": "2026-12-16",
     "result": "read",
@@ -72,12 +64,12 @@
     "looks": 2
   },
   "ev-d33f93404b": {
-    "at": "2026-12-13",
+    "at": "2026-12-18",
     "result": "read",
     "time": false,
     "price": false,
     "place": false,
-    "looks": 1
+    "looks": 2
   },
   "ev-f8d025928c": {
     "at": "2026-12-15",
@@ -113,86 +105,6 @@
     "result": "read",
     "time": true,
     "price": false,
-    "looks": 1
-  },
-  "ev-02b7b017a6": {
-    "at": "2026-12-17",
-    "result": "read",
-    "time": true,
-    "price": false,
-    "place": true,
-    "looks": 1
-  },
-  "ev-83e2475892": {
-    "at": "2026-12-15",
-    "result": "read",
-    "time": false,
-    "price": false,
-    "place": false,
-    "looks": 1
-  },
-  "ev-ef42af959e": {
-    "at": "2026-12-15",
-    "result": "read",
-    "time": true,
-    "price": true,
-    "place": true,
-    "looks": 2
-  },
-  "ev-75d359f951": {
-    "at": "2026-12-15",
-    "result": "read",
-    "time": false,
-    "price": false,
-    "place": false,
-    "looks": 2
-  },
-  "ev-5c46494511": {
-    "at": "2026-12-15",
-    "result": "read",
-    "time": true,
-    "price": false,
-    "place": true,
-    "looks": 1
-  },
-  "ev-cac3958ca8": {
-    "at": "2026-12-15",
-    "result": "read",
-    "time": false,
-    "price": false,
-    "place": true,
-    "looks": 2
-  },
-  "ev-c6e7010e43": {
-    "at": "2026-12-11",
-    "result": "read",
-    "time": false,
-    "price": false,
-    "place": false,
-    "looks": 1
-  },
-  "ev-14c47d4904": {
-    "at": "2026-12-15",
-    "result": "read",
-    "time": false,
-    "price": false,
-    "place": true,
-    "looks": 2
-  },
-  "ev-de865775ab": {
-    "at": "2026-12-15",
-    "result": "read",
-    "time": false,
-    "price": false,
-    "place": false,
-    "looks": 2
-  },
-  "ev-3d50ef04ac": {
-    "at": "2026-12-15",
-    "result": "read",
-    "time": true,
-    "price": true,
-    "place": true,
     "looks": 1
   },
   "ev-d8e654c113": {
@@ -267,38 +179,6 @@
     "place": false,
     "looks": 2
   },
-  "ev-bf07d33cd5": {
-    "at": "2026-12-17",
-    "result": "read",
-    "time": true,
-    "price": true,
-    "place": true,
-    "looks": 1
-  },
-  "ev-d91420d280": {
-    "at": "2026-12-17",
-    "result": "read",
-    "time": true,
-    "price": true,
-    "place": true,
-    "looks": 1
-  },
-  "ev-62cfb5bcac": {
-    "at": "2026-12-17",
-    "result": "read",
-    "time": true,
-    "price": false,
-    "place": true,
-    "looks": 1
-  },
-  "ev-bc5d6dcbc6": {
-    "at": "2026-12-17",
-    "result": "read",
-    "time": true,
-    "price": true,
-    "place": true,
-    "looks": 1
-  },
   "ev-356c16cb48": {
     "at": "2026-12-17",
     "result": "read",
@@ -362,6 +242,14 @@
     "price": false,
     "place": false,
     "looks": 2
+  },
+  "ev-62cfb5bcac": {
+    "at": "2026-12-17",
+    "result": "read",
+    "time": true,
+    "price": false,
+    "place": true,
+    "looks": 1
   },
   "ev-b98b083f7c": {
     "at": "2026-12-17",
@@ -459,6 +347,22 @@
     "place": true,
     "looks": 2
   },
+  "ev-bf07d33cd5": {
+    "at": "2026-12-17",
+    "result": "read",
+    "time": true,
+    "price": true,
+    "place": true,
+    "looks": 1
+  },
+  "ev-d91420d280": {
+    "at": "2026-12-17",
+    "result": "read",
+    "time": true,
+    "price": true,
+    "place": true,
+    "looks": 1
+  },
   "ev-10931b933b": {
     "at": "2026-12-17",
     "result": "read",
@@ -491,29 +395,37 @@
     "place": true,
     "looks": 2
   },
+  "ev-bc5d6dcbc6": {
+    "at": "2026-12-17",
+    "result": "read",
+    "time": true,
+    "price": true,
+    "place": true,
+    "looks": 1
+  },
   "ev-69444b7d31": {
-    "at": "2026-12-11",
+    "at": "2026-12-18",
     "result": "read",
     "time": false,
     "price": false,
     "place": true,
-    "looks": 1
+    "looks": 2
   },
   "ev-90d014520e": {
-    "at": "2026-12-11",
+    "at": "2026-12-18",
     "result": "read",
     "time": false,
     "price": false,
     "place": true,
-    "looks": 1
+    "looks": 2
   },
   "ev-3d90be666c": {
-    "at": "2026-12-15",
+    "at": "2026-12-18",
     "result": "read",
     "time": true,
     "price": false,
     "place": true,
-    "looks": 1
+    "looks": 2
   },
   "ev-82421f2307": {
     "at": "2026-12-11",
@@ -539,6 +451,14 @@
     "place": true,
     "looks": 2
   },
+  "ev-75d359f951": {
+    "at": "2026-12-15",
+    "result": "read",
+    "time": false,
+    "price": false,
+    "place": false,
+    "looks": 2
+  },
   "ev-584ca6d8a4": {
     "at": "2026-12-15",
     "result": "read",
@@ -556,6 +476,14 @@
     "looks": 1
   },
   "ev-2a0d580276": {
+    "at": "2026-12-15",
+    "result": "read",
+    "time": true,
+    "price": false,
+    "place": true,
+    "looks": 1
+  },
+  "ev-5c46494511": {
     "at": "2026-12-15",
     "result": "read",
     "time": true,
@@ -634,6 +562,14 @@
     "place": true,
     "looks": 1
   },
+  "ev-7ab33dd4a1": {
+    "at": "2026-12-18",
+    "result": "read",
+    "time": true,
+    "price": false,
+    "place": true,
+    "looks": 1
+  },
   "ev-c2c3fb4fb9": {
     "at": "2026-12-16",
     "result": "read",
@@ -644,6 +580,30 @@
   },
   "ev-b22207e734": {
     "at": "2026-12-15",
+    "result": "read",
+    "time": true,
+    "price": false,
+    "place": true,
+    "looks": 1
+  },
+  "ev-180cd214f1": {
+    "at": "2026-12-18",
+    "result": "read",
+    "time": false,
+    "price": false,
+    "place": false,
+    "looks": 1
+  },
+  "ev-2a0a956cc4": {
+    "at": "2026-12-18",
+    "result": "read",
+    "time": true,
+    "price": false,
+    "place": true,
+    "looks": 1
+  },
+  "ev-85bd6e2761": {
+    "at": "2026-12-18",
     "result": "read",
     "time": true,
     "price": false,
@@ -666,6 +626,22 @@
     "place": true,
     "looks": 1
   },
+  "ev-1d2a6a8838": {
+    "at": "2026-12-18",
+    "result": "read",
+    "time": true,
+    "price": false,
+    "place": true,
+    "looks": 1
+  },
+  "ev-f789de1a43": {
+    "at": "2026-12-18",
+    "result": "read",
+    "time": true,
+    "price": false,
+    "place": true,
+    "looks": 1
+  },
   "ev-0531c3569c": {
     "at": "2026-12-15",
     "result": "read",
@@ -674,8 +650,32 @@
     "place": true,
     "looks": 1
   },
+  "ev-a52f5a734a": {
+    "at": "2026-12-18",
+    "result": "read",
+    "time": true,
+    "price": false,
+    "place": true,
+    "looks": 1
+  },
   "ev-cdb0e5c24a": {
     "at": "2026-12-15",
+    "result": "read",
+    "time": true,
+    "price": false,
+    "place": true,
+    "looks": 1
+  },
+  "ev-2c48d69a6a": {
+    "at": "2026-12-18",
+    "result": "read",
+    "time": true,
+    "price": false,
+    "place": true,
+    "looks": 1
+  },
+  "ev-a00f70e669": {
+    "at": "2026-12-18",
     "result": "read",
     "time": true,
     "price": false,
@@ -706,6 +706,14 @@
     "place": true,
     "looks": 1
   },
+  "ev-61c0a5fc87": {
+    "at": "2026-12-18",
+    "result": "read",
+    "time": true,
+    "price": false,
+    "place": true,
+    "looks": 1
+  },
   "ev-05badee4b9": {
     "at": "2026-12-11",
     "result": "read",
@@ -714,24 +722,24 @@
     "place": true,
     "looks": 1
   },
-  "ev-d57488e37f": {
-    "at": "2026-12-16",
-    "result": "read",
-    "time": false,
-    "price": false,
-    "place": false,
-    "looks": 1
-  },
-  "ev-b1041a511e": {
-    "at": "2026-12-17",
-    "result": "read",
-    "time": false,
-    "price": false,
-    "place": false,
-    "looks": 1
-  },
   "ev-519fc93f24": {
     "at": "2026-12-17",
+    "result": "read",
+    "time": false,
+    "price": false,
+    "place": false,
+    "looks": 1
+  },
+  "ev-d0d9688abc": {
+    "at": "2026-12-18",
+    "result": "read",
+    "time": false,
+    "price": false,
+    "place": false,
+    "looks": 1
+  },
+  "ev-2a9372f40b": {
+    "at": "2026-12-18",
     "result": "read",
     "time": false,
     "price": false,
@@ -745,6 +753,14 @@
     "price": true,
     "place": true,
     "looks": 2
+  },
+  "ev-23d2ac454f": {
+    "at": "2026-12-18",
+    "result": "read",
+    "time": false,
+    "price": false,
+    "place": false,
+    "looks": 1
   },
   "ev-6d74cfebe4": {
     "at": "2026-12-17",
@@ -778,36 +794,11 @@
     "place": false,
     "looks": 1
   },
-  "ev-762ed23fe3": {
-    "at": "2026-12-15",
+  "ev-6a2a814fd1": {
+    "at": "2026-12-18",
     "result": "read",
     "time": false,
     "price": false,
-    "place": true,
-    "looks": 2
-  },
-  "ev-3e71d3689d": {
-    "at": "2026-12-15",
-    "result": "read",
-    "time": false,
-    "price": true,
-    "place": false,
-    "looks": 2
-  },
-  "ev-b5563d7b27": {
-    "at": "2026-12-15",
-    "result": "read",
-    "time": false,
-    "price": false,
-    "place": true,
-    "looks": 2
-  },
-  "ev-68a79b5fd5": {
-    "at": "2026-12-15",
-    "result": "read",
-    "time": false,
-    "price": false,
-    "place": false,
     "looks": 1
   },
   "ev-317dc63d7c": {
@@ -963,6 +954,22 @@
     "result": "read",
     "time": true,
     "price": false,
+    "looks": 1
+  },
+  "ev-f9322ab4f3": {
+    "at": "2026-12-18",
+    "result": "read",
+    "time": false,
+    "price": false,
+    "place": false,
+    "looks": 1
+  },
+  "ev-f48086072d": {
+    "at": "2026-12-18",
+    "result": "read",
+    "time": false,
+    "price": true,
+    "place": true,
     "looks": 1
   },
   "ev-04f8139411": {
@@ -1147,30 +1154,6 @@
     "price": false,
     "looks": 1
   },
-  "ev-671a7faa5d": {
-    "at": "2026-12-15",
-    "result": "read",
-    "time": true,
-    "price": true,
-    "place": false,
-    "looks": 2
-  },
-  "ev-b488423827": {
-    "at": "2026-12-15",
-    "result": "read",
-    "time": false,
-    "price": false,
-    "place": true,
-    "looks": 1
-  },
-  "ev-8c3aeb6cd1": {
-    "at": "2026-12-15",
-    "result": "read",
-    "time": false,
-    "price": false,
-    "place": true,
-    "looks": 2
-  },
   "ev-8ed55d108d": {
     "at": "2026-12-16",
     "result": "read",
@@ -1236,12 +1219,12 @@
     "looks": 2
   },
   "ev-b9862058a7": {
-    "at": "2026-12-15",
+    "at": "2026-12-18",
     "result": "read",
     "time": false,
     "price": false,
     "place": false,
-    "looks": 1
+    "looks": 2
   },
   "ev-358714b9ff": {
     "at": "2026-12-13",
@@ -1275,6 +1258,14 @@
     "place": true,
     "looks": 1
   },
+  "ev-08a80af4b5": {
+    "at": "2026-12-18",
+    "result": "read",
+    "time": false,
+    "price": false,
+    "place": true,
+    "looks": 1
+  },
   "ev-8495ee3600": {
     "at": "2026-12-17",
     "result": "read",
@@ -1282,27 +1273,32 @@
     "price": false,
     "looks": 1
   },
-  "ev-fb39164179": {
-    "at": "2026-12-17",
+  "ev-a64658c04d": {
+    "at": "2026-12-18",
     "result": "read",
     "time": false,
     "price": false,
     "looks": 1
   },
-  "ev-c4e658ce16": {
-    "at": "2026-12-15",
+  "ev-b5ac1715d3": {
+    "at": "2026-12-18",
     "result": "read",
     "time": false,
     "price": false,
-    "place": true,
     "looks": 1
   },
-  "ev-dfdbcc0695": {
-    "at": "2026-12-15",
+  "ev-1c3eaf4dec": {
+    "at": "2026-12-18",
     "result": "read",
     "time": false,
     "price": false,
-    "place": true,
+    "looks": 1
+  },
+  "ev-ede2b4162f": {
+    "at": "2026-12-18",
+    "result": "read",
+    "time": false,
+    "price": false,
     "looks": 1
   },
   "ev-3bba4ef350": {
@@ -1345,6 +1341,14 @@
     "place": true,
     "looks": 1
   },
+  "ev-c4e658ce16": {
+    "at": "2026-12-15",
+    "result": "read",
+    "time": false,
+    "price": false,
+    "place": true,
+    "looks": 1
+  },
   "ev-a0bc68d61f": {
     "at": "2026-12-15",
     "result": "read",
@@ -1369,82 +1373,12 @@
     "place": true,
     "looks": 1
   },
-  "ev-e7a3ee4946": {
-    "at": "2026-12-17",
-    "result": "read",
-    "time": true,
-    "price": false,
-    "place": true,
-    "looks": 1
-  },
-  "ev-4a814feeeb": {
-    "at": "2026-12-15",
-    "result": "read",
+  "ev-0271e9596d": {
+    "at": "2026-12-18",
+    "result": "failed",
     "time": false,
     "price": false,
-    "place": false,
-    "looks": 1
-  },
-  "ev-42a69e3dc7": {
-    "at": "2026-12-15",
-    "result": "read",
-    "time": false,
-    "price": true,
-    "place": true,
-    "looks": 1
-  },
-  "ev-b3f6011a10": {
-    "at": "2026-12-15",
-    "result": "read",
-    "time": true,
-    "price": false,
-    "looks": 1
-  },
-  "ev-49423d1398": {
-    "at": "2026-12-15",
-    "result": "read",
-    "time": false,
-    "price": true,
-    "place": true,
-    "looks": 1
-  },
-  "ev-d3c338f442": {
-    "at": "2026-12-15",
-    "result": "read",
-    "time": false,
-    "price": false,
-    "looks": 1
-  },
-  "ev-bbc665b3d9": {
-    "at": "2026-12-16",
-    "result": "read",
-    "time": false,
-    "price": false,
-    "place": false,
-    "looks": 1
-  },
-  "ev-05677e017a": {
-    "at": "2026-12-15",
-    "result": "read",
-    "time": false,
-    "price": false,
-    "place": false,
-    "looks": 1
-  },
-  "ev-3f64bb977d": {
-    "at": "2026-12-15",
-    "result": "read",
-    "time": true,
-    "price": false,
-    "looks": 1
-  },
-  "ev-8b7a715dc6": {
-    "at": "2026-12-15",
-    "result": "read",
-    "time": false,
-    "price": false,
-    "place": true,
-    "looks": 1
+    "tries": 1
   },
   "ev-a4e7a9b3cb": {
     "at": "2026-12-16",
@@ -1575,42 +1509,44 @@
     "looks": 2
   },
   "ev-37cffeaefc": {
-    "at": "2026-12-15",
+    "at": "2026-12-18",
     "result": "read",
     "time": false,
     "price": false,
     "place": true,
-    "looks": 1
+    "looks": 2
   },
   "ev-0c08108ece": {
-    "at": "2026-12-15",
+    "at": "2026-12-18",
     "result": "read",
     "time": true,
     "price": false,
-    "looks": 1
+    "place": false,
+    "looks": 2
   },
   "ev-30c2db6a3a": {
-    "at": "2026-12-15",
+    "at": "2026-12-18",
     "result": "read",
     "time": true,
     "price": false,
-    "looks": 1
+    "place": false,
+    "looks": 2
   },
   "ev-52e6925c04": {
-    "at": "2026-12-15",
+    "at": "2026-12-18",
     "result": "read",
     "time": false,
     "price": false,
     "place": false,
-    "looks": 1
+    "looks": 2
   },
   "ev-0d906afd71": {
-    "at": "2026-12-15",
+    "at": "2026-12-18",
     "result": "read",
     "time": false,
     "price": false,
     "place": true,
-    "looks": 1
+    "looks": 2
   },
   "ev-28bb5e6577": {
     "at": "2026-12-15",
@@ -1655,6 +1591,13 @@
     "time": false,
     "price": false,
     "place": false,
+    "looks": 1
+  },
+  "ev-7c07e9e186": {
+    "at": "2026-12-18",
+    "result": "read",
+    "time": true,
+    "price": false,
     "looks": 1
   },
   "ev-650ac9869b": {
@@ -1711,6 +1654,14 @@
     "place": true,
     "looks": 1
   },
+  "ev-05677e017a": {
+    "at": "2026-12-15",
+    "result": "read",
+    "time": false,
+    "price": false,
+    "place": false,
+    "looks": 1
+  },
   "ev-22556bdb6a": {
     "at": "2026-12-17",
     "result": "read",
@@ -1749,6 +1700,13 @@
     "time": false,
     "price": true,
     "place": true,
+    "looks": 1
+  },
+  "ev-eeb3bde93a": {
+    "at": "2026-12-18",
+    "result": "read",
+    "time": true,
+    "price": false,
     "looks": 1
   },
   "ev-34d227a2d2": {
@@ -1834,6 +1792,13 @@
     "price": false,
     "looks": 1
   },
+  "ev-851e42c867": {
+    "at": "2026-12-18",
+    "result": "read",
+    "time": true,
+    "price": false,
+    "looks": 1
+  },
   "ev-f77205cae8": {
     "at": "2026-12-15",
     "result": "read",
@@ -1873,6 +1838,14 @@
     "price": false,
     "looks": 1
   },
+  "ev-1b3c0b9d7a": {
+    "at": "2026-12-18",
+    "result": "read",
+    "time": false,
+    "price": true,
+    "place": false,
+    "looks": 1
+  },
   "ev-21324e5744": {
     "at": "2026-12-17",
     "result": "read",
@@ -1894,6 +1867,14 @@
     "result": "read",
     "time": false,
     "price": true,
+    "place": true,
+    "looks": 1
+  },
+  "ev-7419137f54": {
+    "at": "2026-12-18",
+    "result": "read",
+    "time": true,
+    "price": false,
     "place": true,
     "looks": 1
   },
@@ -1959,11 +1940,51 @@
     "place": true,
     "looks": 1
   },
+  "ev-05a115a458": {
+    "at": "2026-12-18",
+    "result": "read",
+    "time": false,
+    "price": false,
+    "place": false,
+    "looks": 1
+  },
+  "ev-38dffe685d": {
+    "at": "2026-12-18",
+    "result": "read",
+    "time": false,
+    "price": false,
+    "place": false,
+    "looks": 1
+  },
+  "ev-01fadf5722": {
+    "at": "2026-12-18",
+    "result": "read",
+    "time": false,
+    "price": true,
+    "place": true,
+    "looks": 1
+  },
+  "ev-769cb1f8c6": {
+    "at": "2026-12-18",
+    "result": "read",
+    "time": true,
+    "price": false,
+    "place": true,
+    "looks": 1
+  },
   "ev-ecfd9ddd43": {
     "at": "2026-12-15",
     "result": "read",
     "time": false,
     "price": false,
+    "looks": 1
+  },
+  "ev-4bc3a085c9": {
+    "at": "2026-12-18",
+    "result": "read",
+    "time": true,
+    "price": false,
+    "place": true,
     "looks": 1
   },
   "ev-711819b5dc": {
@@ -1989,6 +2010,22 @@
     "price": false,
     "looks": 1
   },
+  "ev-730e528f76": {
+    "at": "2026-12-18",
+    "result": "read",
+    "time": true,
+    "price": false,
+    "place": true,
+    "looks": 1
+  },
+  "ev-1d1562f7d0": {
+    "at": "2026-12-18",
+    "result": "read",
+    "time": true,
+    "price": false,
+    "place": true,
+    "looks": 1
+  },
   "ev-040f8d41d1": {
     "at": "2026-12-15",
     "result": "read",
@@ -1997,8 +2034,32 @@
     "place": true,
     "looks": 1
   },
+  "ev-5cf1a8bb59": {
+    "at": "2026-12-18",
+    "result": "read",
+    "time": true,
+    "price": false,
+    "place": true,
+    "looks": 1
+  },
   "ev-94061df3ff": {
     "at": "2026-12-15",
+    "result": "read",
+    "time": true,
+    "price": false,
+    "place": true,
+    "looks": 1
+  },
+  "ev-0663e3f59c": {
+    "at": "2026-12-18",
+    "result": "read",
+    "time": true,
+    "price": false,
+    "place": true,
+    "looks": 1
+  },
+  "ev-0b5b8121d4": {
+    "at": "2026-12-18",
     "result": "read",
     "time": true,
     "price": false,
@@ -2023,6 +2084,14 @@
   },
   "ev-976f64e90e": {
     "at": "2026-12-15",
+    "result": "read",
+    "time": true,
+    "price": false,
+    "place": true,
+    "looks": 1
+  },
+  "ev-649a9355e1": {
+    "at": "2026-12-18",
     "result": "read",
     "time": true,
     "price": false,

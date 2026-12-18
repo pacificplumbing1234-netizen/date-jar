@@ -1,364 +1,6 @@
 {
-  "generatedAt": "2026-12-17T17:55:49.288Z",
+  "generatedAt": "2026-12-18T17:44:07.134Z",
   "events": [
-    {
-      "id": "ev-e7a3ee4946",
-      "kind": "live-music-free",
-      "title": "Rare \"BNS Unplugged\" Free Live Concert w/ Tracy Cruz",
-      "occurrences": [
-        {
-          "start": "2026-12-18T02:00:00.000Z",
-          "end": "2026-12-18T06:00:00.000Z"
-        }
-      ],
-      "venue": "Brave New Spaces Event Lab",
-      "address": "447 Minna St, San Francisco",
-      "city": "San Francisco",
-      "neighborhood": "SoMa",
-      "zone": "sf-union-square",
-      "cost": {
-        "free": true,
-        "minPerPerson": 0,
-        "maxPerPerson": 0,
-        "note": "Free GA and paid tickets available. ​Food & drink sold separately"
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "romantic"
-      ],
-      "minutes": null,
-      "dateScore": 9,
-      "summary": "An intimate, stripped-down live concert and storytelling night at Brave New Spaces Event Lab in SoMa.",
-      "url": "https://sf.funcheap.com/free-bns-unplugged-live-concert-tracy-cruz-downtown-sf/",
-      "source": "funcheap",
-      "sponsored": true,
-      "firstSeen": "2026-12-17"
-    },
-    {
-      "id": "ev-4a814feeeb",
-      "kind": "seasonal",
-      "title": "Winter Solstice",
-      "occurrences": [
-        {
-          "start": "2026-12-18T02:00:00.000Z",
-          "end": "2026-12-18T04:00:00.000Z"
-        }
-      ],
-      "venue": "Main Reading Room",
-      "city": "Mill Valley",
-      "neighborhood": null,
-      "zone": "mill-valley",
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "either",
-      "vibes": [
-        "cozy",
-        "social"
-      ],
-      "minutes": null,
-      "dateScore": 7,
-      "summary": "A winter solstice evening with wreath making, a Yule log, stories, songs and a redwood walk.",
-      "url": "https://millvalleylibrary.libcal.com/event/17260153",
-      "source": "mill-valley-library",
-      "sponsored": false,
-      "firstSeen": "2026-12-15"
-    },
-    {
-      "id": "ev-42a69e3dc7",
-      "kind": "seasonal",
-      "title": "Deck the Halls: Crafternoon Club @ Madrone",
-      "occurrences": [
-        {
-          "start": "2026-12-18T02:00:00.000Z",
-          "end": "2026-12-18T04:00:00.000Z"
-        }
-      ],
-      "venue": "Madrone Art Bar",
-      "address": "500 Divisadero Street, San Francisco",
-      "city": "San Francisco",
-      "neighborhood": null,
-      "zone": "sf-fillmore",
-      "cost": {
-        "free": false,
-        "minPerPerson": 20,
-        "maxPerPerson": 20,
-        "note": null
-      },
-      "rsvpRequired": true,
-      "setting": "inside",
-      "vibes": [
-        "cozy",
-        "social"
-      ],
-      "minutes": 120,
-      "dateScore": 7,
-      "summary": "A guided evening to craft a felt gingerbread ornament, with a drink after.",
-      "url": "https://madroneartbar.com/event/deck-the-halls-crafternoon-club-madrone/",
-      "source": "madrone-art-bar",
-      "sponsored": false,
-      "firstSeen": "2026-12-15"
-    },
-    {
-      "id": "ev-b3f6011a10",
-      "kind": "talk-lecture",
-      "title": "Speaking Axolotl presents Osmani Ochoa & anhelo",
-      "occurrences": [
-        {
-          "start": "2026-12-18T03:00:00.000Z",
-          "end": "2026-12-18T05:00:00.000Z"
-        }
-      ],
-      "venue": "Medicine for Nightmares",
-      "address": "3036 24th Street, San Francisco",
-      "city": "San Francisco",
-      "neighborhood": null,
-      "zone": "sf-potrero-hill",
-      "lat": 37.75279,
-      "lng": -122.4127,
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "cozy",
-        "social"
-      ],
-      "minutes": null,
-      "dateScore": 6,
-      "summary": "A Latine poetry reading series tonight, with an open mic and a featured pair of poets.",
-      "url": "https://medicinefornightmares.com/events/speaking-axolotl-presents-osmani-ochoa",
-      "source": "medicine-for-nightmares",
-      "sponsored": false,
-      "firstSeen": "2026-12-15"
-    },
-    {
-      "id": "ev-49423d1398",
-      "kind": "talk-lecture",
-      "title": "Walker Talks",
-      "occurrences": [
-        {
-          "start": "2026-12-18T03:30:00.000Z",
-          "end": "2026-12-18T05:00:00.000Z"
-        }
-      ],
-      "venue": "Bird & Beckett Books & Records",
-      "address": "653 Chenery Street, San Francisco",
-      "city": "San Francisco",
-      "neighborhood": null,
-      "zone": "sf-glen-park",
-      "lat": 37.7344,
-      "lng": -122.43298,
-      "cost": {
-        "free": true,
-        "minPerPerson": 0,
-        "maxPerPerson": 0,
-        "note": null
-      },
-      "rsvpRequired": true,
-      "setting": "inside",
-      "vibes": [
-        "cozy",
-        "chill"
-      ],
-      "minutes": null,
-      "dateScore": 7,
-      "summary": "A bookshop talk on poetry and philosophy, this time about farmer-writer Wendell Berry, watchable in person or live.",
-      "url": "https://birdbeckett.com/event/walker-talks_2026-12-17/",
-      "source": "bird-and-beckett",
-      "sponsored": false,
-      "firstSeen": "2026-12-15"
-    },
-    {
-      "id": "ev-d3c338f442",
-      "kind": "theater",
-      "title": "Lorraine Hansberry Theatre presents Soulful Christmas",
-      "occurrences": [
-        {
-          "start": "2026-12-18T03:30:00.000Z"
-        }
-      ],
-      "venue": "Magic Theatre",
-      "city": "San Francisco",
-      "neighborhood": null,
-      "zone": "sf-marina",
-      "lat": 37.80689,
-      "lng": -122.43221,
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "cozy",
-        "romantic"
-      ],
-      "minutes": null,
-      "dateScore": 7,
-      "summary": "Lorraine Hansberry Theatre presents Soulful Christmas at Magic Theatre.",
-      "url": "https://magictheatre.org/calendar/a-rashomon-j2a8z",
-      "source": "magic-theatre",
-      "sponsored": false,
-      "firstSeen": "2026-12-15"
-    },
-    {
-      "id": "ev-bbc665b3d9",
-      "kind": "theater",
-      "title": "CCSF Experimental Film Finals",
-      "occurrences": [
-        {
-          "start": "2026-12-18T03:30:00.000Z"
-        }
-      ],
-      "venue": "Artists' Television Access",
-      "city": "San Francisco",
-      "neighborhood": null,
-      "zone": "sf-mission",
-      "cost": {
-        "free": true,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "chill",
-        "cozy"
-      ],
-      "minutes": null,
-      "dateScore": 7,
-      "summary": "Free screening of student experimental films at Artists' Television Access, doors at 7pm.",
-      "url": "https://www.atasite.org/event/ccsf-experimental-film-finals/",
-      "source": "artists-television-access",
-      "sponsored": false,
-      "firstSeen": "2026-12-15"
-    },
-    {
-      "id": "ev-05677e017a",
-      "kind": "dance",
-      "title": "Milonga Malevaje",
-      "occurrences": [
-        {
-          "start": "2026-12-18T04:00:00.000Z",
-          "end": "2026-12-18T07:30:00.000Z"
-        },
-        {
-          "start": "2026-12-25T04:00:00.000Z",
-          "end": "2026-12-25T07:30:00.000Z"
-        }
-      ],
-      "venue": "Verdi Club",
-      "city": "San Francisco",
-      "neighborhood": null,
-      "zone": "sf-mission",
-      "lat": 37.76339,
-      "lng": -122.40792,
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "romantic",
-        "social"
-      ],
-      "minutes": null,
-      "dateScore": 6,
-      "summary": "Tango milonga social dance night at the Verdi Club, $20 entry.",
-      "url": "https://www.verdiclub.net/events/milonga-malevaje-78-2-2-2-2-2-2/2026-12-17/",
-      "source": "verdi-club",
-      "sponsored": false,
-      "firstSeen": "2026-12-15"
-    },
-    {
-      "id": "ev-3f64bb977d",
-      "kind": "dance",
-      "title": "Radio Gatsby",
-      "occurrences": [
-        {
-          "start": "2026-12-18T04:00:00.000Z",
-          "end": "2026-12-18T07:30:00.000Z"
-        }
-      ],
-      "venue": "Local Edition",
-      "address": "691 Market St, San Francisco",
-      "city": "San Francisco",
-      "neighborhood": null,
-      "zone": "san-francisco",
-      "lat": 37.78757,
-      "lng": -122.4032,
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "active"
-      ],
-      "minutes": null,
-      "dateScore": 8,
-      "summary": "Radio Gatsby plays swing, jazz and soul classics at Local Edition, built for dancing.",
-      "url": "https://www.localeditionsf.com/music-calendar/5sp2ejxrcnc79z4",
-      "source": "local-edition",
-      "sponsored": false,
-      "firstSeen": "2026-12-15"
-    },
-    {
-      "id": "ev-8b7a715dc6",
-      "kind": "dance",
-      "title": "WeWorkHere",
-      "occurrences": [
-        {
-          "start": "2026-12-18T05:00:00.000Z",
-          "end": "2026-12-18T07:30:00.000Z"
-        }
-      ],
-      "venue": "Madrone Art Bar",
-      "address": "500 Divisadero Street, San Francisco",
-      "city": "San Francisco",
-      "neighborhood": null,
-      "zone": "sf-fillmore",
-      "cost": {
-        "free": true,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "active"
-      ],
-      "minutes": null,
-      "dateScore": 7,
-      "summary": "Bar staff DJ house, techno and club music at Madrone with no cover.",
-      "url": "https://madroneartbar.com/event/weworkhere-17-2026-04-16-2026-12-17/",
-      "source": "madrone-art-bar",
-      "sponsored": false,
-      "firstSeen": "2026-12-15"
-    },
     {
       "id": "ev-a4e7a9b3cb",
       "kind": "live-music",
@@ -1332,6 +974,43 @@
       "firstSeen": "2026-12-15"
     },
     {
+      "id": "ev-7c07e9e186",
+      "kind": "live-music",
+      "title": "Daniel Herrera Quartet ft. Jonas Metsakyla",
+      "occurrences": [
+        {
+          "start": "2026-12-23T04:00:00.000Z",
+          "end": "2026-12-23T07:00:00.000Z"
+        }
+      ],
+      "venue": "The Dawn Club",
+      "address": "10 Annie St, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "san-francisco",
+      "lat": 37.78788,
+      "lng": -122.40277,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "romantic",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "Daniel Herrera's quartet, with guest Jonas Metsakyla, plays live at The Dawn Club.",
+      "url": "https://www.dawnclub.com/music/daniel-herrera-quintet-ghte9-44csb-ylafw",
+      "source": "dawn-club",
+      "sponsored": false,
+      "firstSeen": "2026-12-18"
+    },
+    {
       "id": "ev-650ac9869b",
       "kind": "dance",
       "title": "The Woodchopper's Ball",
@@ -1591,6 +1270,42 @@
       "firstSeen": "2026-12-15"
     },
     {
+      "id": "ev-05677e017a",
+      "kind": "dance",
+      "title": "Milonga Malevaje",
+      "occurrences": [
+        {
+          "start": "2026-12-25T04:00:00.000Z",
+          "end": "2026-12-25T07:30:00.000Z"
+        }
+      ],
+      "venue": "Verdi Club",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "sf-mission",
+      "lat": 37.76339,
+      "lng": -122.40792,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "romantic",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "Tango milonga social dance night at the Verdi Club, $20 entry.",
+      "url": "https://www.verdiclub.net/events/milonga-malevaje-78-2-2-2-2-2-2/2026-12-17/",
+      "source": "verdi-club",
+      "sponsored": false,
+      "firstSeen": "2026-12-15"
+    },
+    {
       "id": "ev-22556bdb6a",
       "kind": "gallery-opening",
       "title": "American Indian Cultural District -- We Are The Land: Between Earth & Sky",
@@ -1598,6 +1313,10 @@
         {
           "start": "2026-12-25T08:00:00.000Z",
           "end": "2026-12-26T07:59:00.000Z"
+        },
+        {
+          "start": "2026-12-26T08:00:00.000Z",
+          "end": "2026-12-27T07:59:00.000Z"
         }
       ],
       "venue": "Fort Mason Center",
@@ -1784,6 +1503,42 @@
       "source": "bird-and-beckett",
       "sponsored": false,
       "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "ev-eeb3bde93a",
+      "kind": "live-music",
+      "title": "Gamper drums live",
+      "occurrences": [
+        {
+          "start": "2026-12-27T04:00:00.000Z",
+          "end": "2026-12-27T07:59:00.000Z"
+        }
+      ],
+      "venue": "The Dawn Club",
+      "address": "10 Annie St, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "san-francisco",
+      "lat": 37.78788,
+      "lng": -122.40277,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "Drummer Christopher Gamper plays a live set at The Dawn Club.",
+      "url": "https://www.dawnclub.com/music/chris-gamper-1-rx7ff-zck2w-s5prl-lwdjx",
+      "source": "dawn-club",
+      "sponsored": false,
+      "firstSeen": "2026-12-18"
     },
     {
       "id": "ev-34d227a2d2",
@@ -2186,6 +1941,42 @@
       "firstSeen": "2026-12-15"
     },
     {
+      "id": "ev-851e42c867",
+      "kind": "live-music",
+      "title": "Chris Aschman Volcanic Band",
+      "occurrences": [
+        {
+          "start": "2026-12-31T04:00:00.000Z",
+          "end": "2026-12-31T07:00:00.000Z"
+        }
+      ],
+      "venue": "The Dawn Club",
+      "address": "10 Annie St, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "san-francisco",
+      "lat": 37.78788,
+      "lng": -122.40277,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "Jazz trumpeter Chris Aschman and his band play a club set at The Dawn Club.",
+      "url": "https://www.dawnclub.com/music/chris-aschman-and-sky-daddy-lkp7c-dmk9p",
+      "source": "dawn-club",
+      "sponsored": false,
+      "firstSeen": "2026-12-18"
+    },
+    {
       "id": "ev-f77205cae8",
       "kind": "dance",
       "title": "NU NOIZE NEW YEAR'S",
@@ -2358,6 +2149,39 @@
       "firstSeen": "2026-12-15"
     },
     {
+      "id": "ev-1b3c0b9d7a",
+      "kind": "seasonal",
+      "title": "Chair Yoga",
+      "occurrences": [
+        {
+          "start": "2027-01-01T22:00:00.000Z",
+          "end": "2027-01-01T23:00:00.000Z"
+        }
+      ],
+      "venue": "Sunset Dunes",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "san-francisco",
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "outside",
+      "vibes": [
+        "chill"
+      ],
+      "minutes": 60,
+      "dateScore": 6,
+      "summary": "A gentle chair yoga session on the Great Highway by the Sunset Dunes on New Year's Day.",
+      "url": "https://recpark.sf.gov/Calendar.aspx?EID=10478",
+      "source": "sf-rec-park",
+      "sponsored": false,
+      "firstSeen": "2026-12-18"
+    },
+    {
       "id": "ev-21324e5744",
       "kind": "street-fair",
       "title": "\"Oakland First Fridays\" Street Festival",
@@ -2468,6 +2292,42 @@
       "source": "bird-and-beckett",
       "sponsored": false,
       "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "ev-7419137f54",
+      "kind": "seasonal",
+      "title": "2027 New Year 5K Race + Kids Half-Mile Run",
+      "occurrences": [
+        {
+          "start": "2027-01-03T17:00:00.000Z",
+          "end": "2027-01-03T18:30:00.000Z"
+        }
+      ],
+      "venue": "Golden Gate Park",
+      "address": "Middle Dr. W at Metson Rd., San Francisco",
+      "city": null,
+      "neighborhood": null,
+      "zone": "sf-cole-valley",
+      "lat": 37.76922,
+      "lng": -122.45964,
+      "cost": {
+        "free": false,
+        "minPerPerson": 10,
+        "maxPerPerson": 10,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "outside",
+      "vibes": [
+        "active"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "A timed New Year 5K race in Golden Gate Park, with a kids' run also on the day.",
+      "url": "https://sf.funcheap.com/2027-year-5k-race-kids-halfmile-run-golden-gate-park/",
+      "source": "funcheap",
+      "sponsored": true,
+      "firstSeen": "2026-12-18"
     },
     {
       "id": "ev-26b9dfdb4a",
@@ -2765,6 +2625,145 @@
       "firstSeen": "2026-12-17"
     },
     {
+      "id": "ev-05a115a458",
+      "kind": "talk-lecture",
+      "title": "Marin Poetry Center Reading Series: Robert Hass & Brenda Hillman",
+      "occurrences": [
+        {
+          "start": "2027-01-08T02:00:00.000Z",
+          "end": "2027-01-08T04:00:00.000Z"
+        }
+      ],
+      "venue": "Creekside Room",
+      "city": "Mill Valley",
+      "neighborhood": null,
+      "zone": "mill-valley",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "cozy"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "Two celebrated poets, Robert Hass and Brenda Hillman, read in a small Mill Valley room.",
+      "url": "https://millvalleylibrary.libcal.com/event/17745750",
+      "source": "mill-valley-library",
+      "sponsored": false,
+      "firstSeen": "2026-12-18"
+    },
+    {
+      "id": "ev-38dffe685d",
+      "kind": "botanical-garden",
+      "title": "Ask A Master Gardener",
+      "occurrences": [
+        {
+          "start": "2027-01-08T18:30:00.000Z",
+          "end": "2027-01-08T21:30:00.000Z"
+        }
+      ],
+      "venue": "Helen Crocker Russell Library of Horticulture",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "sf-golden-gate-park",
+      "cost": {
+        "free": true,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": true,
+      "setting": "inside",
+      "vibes": [
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "Master gardeners answer plant questions at the botanical garden library, free to visit.",
+      "url": "https://gggp.org/event/ask-a-master-gardener-140/",
+      "source": "gardens-of-golden-gate-park",
+      "sponsored": false,
+      "firstSeen": "2026-12-18"
+    },
+    {
+      "id": "ev-01fadf5722",
+      "kind": "live-music",
+      "title": "Eric & the In Crowd",
+      "occurrences": [
+        {
+          "start": "2027-01-09T03:30:00.000Z",
+          "end": "2027-01-09T05:30:00.000Z"
+        }
+      ],
+      "venue": "Bird & Beckett Books & Records",
+      "address": "653 Chenery Street, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "sf-glen-park",
+      "lat": 37.7344,
+      "lng": -122.43298,
+      "cost": {
+        "free": false,
+        "minPerPerson": 20,
+        "maxPerPerson": 20,
+        "note": null
+      },
+      "rsvpRequired": true,
+      "setting": "inside",
+      "vibes": [
+        "romantic"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "Pianist and vocalist Eric Shifrin performs in the bookshop, with a cover charge and BYOB.",
+      "url": "https://birdbeckett.com/event/eric-the-in-crowd_2027-01-08/",
+      "source": "bird-and-beckett",
+      "sponsored": false,
+      "firstSeen": "2026-12-18"
+    },
+    {
+      "id": "ev-769cb1f8c6",
+      "kind": "live-music-free",
+      "title": "Free French Cafe Music Dinner Concert",
+      "occurrences": [
+        {
+          "start": "2027-01-12T01:00:00.000Z",
+          "end": "2027-01-12T04:00:00.000Z"
+        }
+      ],
+      "venue": "Scopo Divino",
+      "address": "2800 California Street San Francisco",
+      "city": null,
+      "neighborhood": null,
+      "zone": "sf-pacific-heights",
+      "lat": 37.78815,
+      "lng": -122.44079,
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "romantic",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 9,
+      "summary": "A French cafe band plays gypsy jazz and musette during a free dinner concert.",
+      "url": "https://sf.funcheap.com/free-french-cafe-music-dinner-concert-scopo-divino/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2026-12-18"
+    },
+    {
       "id": "ev-ecfd9ddd43",
       "kind": "live-music",
       "title": "Lunchtime Listening Session: Amos Yang Quartet",
@@ -2797,6 +2796,40 @@
       "source": "sfmoma",
       "sponsored": false,
       "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "ev-4bc3a085c9",
+      "kind": "theater",
+      "title": "\"Metropolis\" 100 Years Later: Free Silent Sci-Fi Classic from 1927",
+      "occurrences": [
+        {
+          "start": "2027-01-14T02:00:00.000Z",
+          "end": "2027-01-14T04:00:00.000Z"
+        }
+      ],
+      "venue": "Goethe-Institut San Francisco",
+      "address": "657 Howard Street San Francisco",
+      "city": "San Francisco",
+      "neighborhood": "Downtown San Francisco",
+      "zone": "sf-union-square",
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": "Free and open to the public"
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "cozy"
+      ],
+      "minutes": null,
+      "dateScore": 9,
+      "summary": "A free screening of the 1927 silent sci-fi classic Metropolis, with a live-scale feel.",
+      "url": "https://sf.funcheap.com/metropolis-100-years-free-silent-scifi-classic-1927-sf/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2026-12-18"
     },
     {
       "id": "ev-711819b5dc",
@@ -2927,6 +2960,74 @@
       "firstSeen": "2026-12-15"
     },
     {
+      "id": "ev-730e528f76",
+      "kind": "gallery-opening",
+      "title": "Free \"Kuroshio\" Opening Celebration: Japan + NorCal Art",
+      "occurrences": [
+        {
+          "start": "2027-01-17T00:00:00.000Z",
+          "end": "2027-01-17T02:00:00.000Z"
+        }
+      ],
+      "venue": "Bolinas Museum",
+      "address": "48 Wharf Road Bolinas",
+      "city": "Bolinas",
+      "neighborhood": null,
+      "zone": "unknown",
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": "Free and Open to All!"
+      },
+      "rsvpRequired": false,
+      "setting": "either",
+      "vibes": [
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 9,
+      "summary": "A free opening celebration for a Japan and Northern California art show, with food and music.",
+      "url": "https://sf.funcheap.com/free-kuroshio-opening-celebration-japan-norcal-art-bolinas/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2026-12-18"
+    },
+    {
+      "id": "ev-1d1562f7d0",
+      "kind": "game-cafe",
+      "title": "Video Game Music Jam + Magic: The Gathering",
+      "occurrences": [
+        {
+          "start": "2027-01-21T02:00:00.000Z",
+          "end": "2027-01-21T05:00:00.000Z"
+        }
+      ],
+      "venue": "Savoy Tivoli",
+      "address": "1434 Grant Ave, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "san-francisco",
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "A free jam session of video game music, with Magic: The Gathering card play.",
+      "url": "https://sf.funcheap.com/video-game-music-jam-magic-gathering-sf/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2026-12-18"
+    },
+    {
       "id": "ev-040f8d41d1",
       "kind": "gallery-opening",
       "title": "Free Art Workshop: Reimagined Landscape Collage",
@@ -2964,6 +3065,40 @@
       "firstSeen": "2026-12-15"
     },
     {
+      "id": "ev-5cf1a8bb59",
+      "kind": "theater",
+      "title": "\"Holofiction\": Free Wordless Film Montage of 3,000+ Works",
+      "occurrences": [
+        {
+          "start": "2027-01-28T02:00:00.000Z",
+          "end": "2027-01-28T04:00:00.000Z"
+        }
+      ],
+      "venue": "Goethe-Institut San Francisco",
+      "address": "657 Howard Street San Francisco",
+      "city": "San Francisco",
+      "neighborhood": "Downtown San Francisco",
+      "zone": "sf-union-square",
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": "Free and open to the public"
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "A free wordless film montage about how cinema has pictured the Holocaust, presented by Goethe-Institut.",
+      "url": "https://sf.funcheap.com/holofiction-free-wordless-film-montage-3000-works-sf/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2026-12-18"
+    },
+    {
       "id": "ev-94061df3ff",
       "kind": "gallery-opening",
       "title": "Free Art Workshop: Shadow Puppets",
@@ -2999,6 +3134,77 @@
       "source": "funcheap",
       "sponsored": false,
       "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "ev-0663e3f59c",
+      "kind": "seasonal",
+      "title": "DIY Pascalentine's Day Cards w/ Pedro Pascal Flair",
+      "occurrences": [
+        {
+          "start": "2027-02-08T00:00:00.000Z",
+          "end": "2027-02-08T01:00:00.000Z"
+        }
+      ],
+      "venue": "SF Main Library",
+      "address": "100 Larkin Street San Francisco",
+      "city": "San Francisco",
+      "neighborhood": "Downtown San Francisco",
+      "zone": "san-francisco",
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "cozy"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "A free library craft session where you make a Valentine's card with Pedro Pascal themes.",
+      "url": "https://sf.funcheap.com/diy-pascalentines-day-cards-pedro-pascal-flair-sf-main-library/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2026-12-18"
+    },
+    {
+      "id": "ev-0b5b8121d4",
+      "kind": "live-music-free",
+      "title": "Parisian French Café Songs + Gypsy Jazz",
+      "occurrences": [
+        {
+          "start": "2027-02-09T01:00:00.000Z",
+          "end": "2027-02-09T04:00:00.000Z"
+        }
+      ],
+      "venue": "Scopo Divino",
+      "address": "2800 California Street San Francisco",
+      "city": null,
+      "neighborhood": null,
+      "zone": "sf-pacific-heights",
+      "lat": 37.78815,
+      "lng": -122.44079,
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "romantic",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 9,
+      "summary": "Bistro Moustache plays Parisian cafe songs and gypsy jazz in a free concert.",
+      "url": "https://sf.funcheap.com/parisian-french-caf-songs-gypsy-jazz-scopo-divino/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2026-12-18"
     },
     {
       "id": "ev-4c0fb4cc33",
@@ -3115,6 +3321,40 @@
       "source": "funcheap",
       "sponsored": false,
       "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "ev-649a9355e1",
+      "kind": "theater",
+      "title": "Free Theater: \"Black Heaven\" w/ Black Icons Across Time",
+      "occurrences": [
+        {
+          "start": "2027-02-28T21:00:00.000Z",
+          "end": "2027-02-28T22:35:00.000Z"
+        }
+      ],
+      "venue": "SF Main Library",
+      "address": "100 Larkin Street, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": "Downtown San Francisco",
+      "zone": "sf-union-square",
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 9,
+      "summary": "A free stage play where Black artists and historical figures meet in a celestial salon.",
+      "url": "https://sf.funcheap.com/free-theater-black-heaven-black-icons-time-sf-main-library/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2026-12-18"
     },
     {
       "id": "ev-2768c0573b",

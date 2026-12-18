@@ -1,369 +1,6 @@
 {
-  "generatedAt": "2026-12-17T17:55:49.288Z",
+  "generatedAt": "2026-12-18T17:44:07.134Z",
   "events": [
-    {
-      "id": "ev-02b7b017a6",
-      "kind": "live-music-free",
-      "title": "Rare \"BNS Unplugged\" Free Live Concert w/ Tracy Cruz",
-      "occurrences": [
-        {
-          "start": "2026-12-18T02:00:00.000Z",
-          "end": "2026-12-18T06:00:00.000Z"
-        }
-      ],
-      "venue": "Brave New Spaces Event Lab",
-      "address": "447 Minna St, San Francisco",
-      "city": "San Francisco",
-      "neighborhood": "SoMa",
-      "zone": "sf-union-square",
-      "cost": {
-        "free": true,
-        "minPerPerson": 0,
-        "maxPerPerson": 0,
-        "note": "Free GA and paid tickets available. ​Food & drink sold separately"
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "romantic",
-        "social"
-      ],
-      "minutes": null,
-      "dateScore": 9,
-      "summary": "An intimate, stripped-down live music and storytelling night at a SoMa event space, free to attend.",
-      "url": "https://sf.funcheap.com/free-bns-unplugged-live-concert-tracy-cruz-downtown-sf/",
-      "source": "funcheap",
-      "sponsored": true,
-      "firstSeen": "2026-12-17"
-    },
-    {
-      "id": "ev-83e2475892",
-      "kind": "seasonal",
-      "title": "Temescal Arts Community Presents \"Artists Gone Wild\" Art Show & Holiday Fair",
-      "occurrences": [
-        {
-          "start": "2026-12-18T00:00:00.000Z",
-          "end": "2026-12-18T03:00:00.000Z"
-        }
-      ],
-      "venue": "MacArthur Commons",
-      "city": "Oakland",
-      "neighborhood": null,
-      "zone": "temescal",
-      "cost": {
-        "free": true,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "either",
-      "vibes": [
-        "social",
-        "chill"
-      ],
-      "minutes": null,
-      "dateScore": 7,
-      "summary": "A free all-ages art show and holiday fair with local artists at MacArthur Commons in Oakland.",
-      "url": "https://temescaldistrict.org/events/temescal-arts-community-presents-artists-gone-wild-art-show-holiday-fair/",
-      "source": "temescal-district",
-      "sponsored": false,
-      "firstSeen": "2026-12-15"
-    },
-    {
-      "id": "ev-ef42af959e",
-      "kind": "cheap-eats-crawl",
-      "title": "Jolly Jack London! Holiday Bar Crawl",
-      "occurrences": [
-        {
-          "start": "2026-12-18T01:00:00.000Z"
-        }
-      ],
-      "venue": "333 Broadway",
-      "address": "333 Broadway, Oakland, CA 94607, Oakland",
-      "city": "Oakland",
-      "neighborhood": "Jack London",
-      "zone": "jack-london-square",
-      "lat": 37.7973435,
-      "lng": -122.2760238,
-      "cost": {
-        "free": false,
-        "minPerPerson": 10,
-        "maxPerPerson": 10,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "either",
-      "vibes": [
-        "social",
-        "adventurous"
-      ],
-      "minutes": null,
-      "dateScore": 7,
-      "summary": "A holiday-themed food and drink crawl through Jack London's bars, breweries and restaurants.",
-      "url": "https://www.visitoakland.com/event/jolly-jack-london!-holiday-bar-crawl/36233/",
-      "source": "visit-oakland",
-      "sponsored": false,
-      "firstSeen": "2026-12-13"
-    },
-    {
-      "id": "ev-75d359f951",
-      "kind": "bike-ride",
-      "title": "Concord Thursday Night Rides",
-      "occurrences": [
-        {
-          "start": "2026-12-18T01:45:00.000Z",
-          "end": "2026-12-18T05:00:00.000Z"
-        },
-        {
-          "start": "2026-12-25T01:45:00.000Z",
-          "end": "2026-12-25T05:00:00.000Z"
-        },
-        {
-          "start": "2027-01-01T01:45:00.000Z",
-          "end": "2027-01-01T05:00:00.000Z"
-        }
-      ],
-      "venue": "Pleasant Hill BART Station",
-      "city": null,
-      "neighborhood": null,
-      "zone": "concord",
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "outside",
-      "vibes": [
-        "active",
-        "social"
-      ],
-      "minutes": null,
-      "dateScore": 6,
-      "summary": "A weekly Thursday evening bike cruise through Concord neighborhoods, with routes that change.",
-      "url": "https://bikeeastbay.org/event/concord-thursday-night-rides-17/2026-12-17/",
-      "source": "bike-east-bay",
-      "sponsored": false,
-      "firstSeen": "2026-12-11"
-    },
-    {
-      "id": "ev-5c46494511",
-      "kind": "holiday-market-lights",
-      "title": "Nights of Wonder 2026: SF's Free Holiday Market Under the Redwoods",
-      "occurrences": [
-        {
-          "start": "2026-12-18T02:00:00.000Z",
-          "end": "2026-12-18T05:00:00.000Z"
-        },
-        {
-          "start": "2026-12-26T08:00:00.000Z"
-        }
-      ],
-      "venue": "Under the Redwoods",
-      "address": "Clay Street between Montgomery and Sansome, San Francisco",
-      "city": "SF",
-      "neighborhood": null,
-      "zone": "san-francisco",
-      "cost": {
-        "free": true,
-        "minPerPerson": 0,
-        "maxPerPerson": 0,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "outside",
-      "vibes": [
-        "social",
-        "chill"
-      ],
-      "minutes": null,
-      "dateScore": 9,
-      "summary": "Free holiday night market under the redwoods, open on several nights in December.",
-      "url": "https://sf.funcheap.com/nights-of-wonder-2026-sfs-free-holiday-market-under-the-redwoods-dec-10-27/",
-      "source": "funcheap",
-      "sponsored": false,
-      "firstSeen": "2026-12-15"
-    },
-    {
-      "id": "ev-cac3958ca8",
-      "kind": "outdoor-movie",
-      "title": "Fall Movies on Red Oak Victory",
-      "occurrences": [
-        {
-          "start": "2026-12-18T02:00:00.000Z",
-          "end": "2026-12-18T06:00:00.000Z"
-        }
-      ],
-      "venue": "SS Red Oak Victory",
-      "address": "1337 Canal Boulevard, Point Richmond",
-      "city": "Richmond",
-      "neighborhood": "Point Richmond",
-      "zone": "point-richmond",
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "either",
-      "vibes": [
-        "adventurous",
-        "romantic"
-      ],
-      "minutes": null,
-      "dateScore": 6,
-      "summary": "A fall movie series aboard the Red Oak Victory ship in Point Richmond.",
-      "url": "https://www.pointrichmond.com/event/fall-movies-on-red-oak-victory/",
-      "source": "point-richmond",
-      "sponsored": false,
-      "firstSeen": "2026-12-11"
-    },
-    {
-      "id": "ev-c6e7010e43",
-      "kind": "seasonal",
-      "title": "Paint & Sip: Winter Solstice Solar Skies",
-      "occurrences": [
-        {
-          "start": "2026-12-18T02:30:00.000Z",
-          "end": "2026-12-18T04:30:00.000Z"
-        }
-      ],
-      "venue": "Chabot Space and Science Center",
-      "city": "Oakland",
-      "neighborhood": null,
-      "zone": "montclair",
-      "lat": 37.81846,
-      "lng": -122.18069,
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": true,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "cozy"
-      ],
-      "minutes": null,
-      "dateScore": 7,
-      "summary": "An adults-only solstice paint and sip night at Chabot, making an acrylic solar halo painting.",
-      "url": "https://chabotspace.org/calendar/paint-sip-winter-solstice-solar-skies/",
-      "source": "chabot",
-      "sponsored": false,
-      "firstSeen": "2026-12-11"
-    },
-    {
-      "id": "ev-14c47d4904",
-      "kind": "theater",
-      "title": "2001: A Space Odyssey",
-      "occurrences": [
-        {
-          "start": "2026-12-18T03:00:00.000Z",
-          "end": "2026-12-18T05:30:00.000Z"
-        }
-      ],
-      "venue": "BAMPFA",
-      "address": "2155 Center Street, Berkeley",
-      "city": "Berkeley",
-      "neighborhood": null,
-      "zone": "downtown-berkeley",
-      "lat": 37.87095,
-      "lng": -122.2664,
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": true,
-      "setting": "inside",
-      "vibes": [
-        "adventurous",
-        "chill"
-      ],
-      "minutes": null,
-      "dateScore": 9,
-      "summary": "A widescreen epic about space and time, designed as an experience rather than a science fiction story.",
-      "url": "https://bampfa.org/event/2001-space-odyssey",
-      "source": "bampfa",
-      "sponsored": false,
-      "firstSeen": "2026-12-11"
-    },
-    {
-      "id": "ev-de865775ab",
-      "kind": "live-music",
-      "title": "The Hot Sardines: Holiday Stomp",
-      "occurrences": [
-        {
-          "start": "2026-12-18T03:30:00.000Z",
-          "end": "2026-12-18T04:30:00.000Z"
-        }
-      ],
-      "venue": "Zellerbach Hall",
-      "city": "Berkeley",
-      "neighborhood": null,
-      "zone": "uc-berkeley",
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "romantic"
-      ],
-      "minutes": null,
-      "dateScore": 8,
-      "summary": "The Hot Sardines bring a swinging retro jazz holiday show to Zellerbach Hall.",
-      "url": "https://events.berkeley.edu/calperfs/event/323616-the-hot-sardines-holiday-stomp",
-      "source": "ucb-arts",
-      "sponsored": false,
-      "firstSeen": "2026-12-11"
-    },
-    {
-      "id": "ev-3d50ef04ac",
-      "kind": "comedy-show",
-      "title": "Thursday Comedy Workout",
-      "occurrences": [
-        {
-          "start": "2026-12-18T04:00:00.000Z"
-        }
-      ],
-      "venue": "Quinn's Lighthouse",
-      "address": "1951 Embarcadero, Oakland",
-      "city": "Oakland",
-      "neighborhood": null,
-      "zone": "alameda",
-      "lat": 37.7813531,
-      "lng": -122.2437818,
-      "cost": {
-        "free": false,
-        "minPerPerson": 25,
-        "maxPerPerson": 25,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "chill"
-      ],
-      "minutes": null,
-      "dateScore": 7,
-      "summary": "Thursday standup comedy night in Oakland, billed as a comedy workout.",
-      "url": "https://www.visitoakland.com/event/thursday-comedy-workout/36244/",
-      "source": "visit-oakland",
-      "sponsored": false,
-      "firstSeen": "2026-12-15"
-    },
     {
       "id": "ev-d8e654c113",
       "kind": "farmers-market",
@@ -690,152 +327,6 @@
       "firstSeen": "2026-12-13"
     },
     {
-      "id": "ev-bf07d33cd5",
-      "kind": "live-music",
-      "title": "Kenny Washington Quartet",
-      "occurrences": [
-        {
-          "start": "2026-12-20T03:30:00.000Z"
-        }
-      ],
-      "venue": "The Sound Room",
-      "address": "3022 Broadway, Oakland, CA 94611, Oakland",
-      "city": "Oakland",
-      "neighborhood": null,
-      "zone": "uptown-oakland",
-      "lat": 37.8191068,
-      "lng": -122.2615886,
-      "cost": {
-        "free": false,
-        "minPerPerson": 42.39,
-        "maxPerPerson": 47.73,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "romantic",
-        "chill"
-      ],
-      "minutes": null,
-      "dateScore": 8,
-      "summary": "Jazz vocalist Kenny Washington leads his quartet in an Oakland concert of soulful standards.",
-      "url": "https://www.visitoakland.com/event/kenny-washington-quartet/36312/",
-      "source": "visit-oakland",
-      "sponsored": false,
-      "firstSeen": "2026-12-17"
-    },
-    {
-      "id": "ev-d91420d280",
-      "kind": "comedy-show",
-      "title": "Oakland Improv - All Out Comedy Presents: Challenge Tonight!",
-      "occurrences": [
-        {
-          "start": "2026-12-20T03:30:00.000Z",
-          "end": "2026-12-20T05:00:00.000Z"
-        }
-      ],
-      "venue": "Oakland Improv",
-      "address": "2550 Telegraph Ave., Oakland",
-      "city": "Oakland",
-      "neighborhood": null,
-      "zone": "uptown-oakland",
-      "lat": 37.8152215,
-      "lng": -122.2679707,
-      "cost": {
-        "free": false,
-        "minPerPerson": 12,
-        "maxPerPerson": 12,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "chill"
-      ],
-      "minutes": null,
-      "dateScore": 7,
-      "summary": "A fast-paced short-form improv show where the audience suggests scenes for the players.",
-      "url": "https://www.visitoakland.com/event/oakland-improv-all-out-comedy-presents%3a-challenge-tonight!/32382/",
-      "source": "visit-oakland",
-      "sponsored": false,
-      "firstSeen": "2026-12-17"
-    },
-    {
-      "id": "ev-62cfb5bcac",
-      "kind": "roller-skating",
-      "title": "Saturdays in the Zone: BCZ Community Skate!",
-      "occurrences": [
-        {
-          "start": "2026-12-19T23:00:00.000Z",
-          "end": "2026-12-20T02:00:00.000Z"
-        }
-      ],
-      "venue": "Liberation Park",
-      "address": "7701 Foothill Boulevard, Oakland",
-      "city": "Oakland",
-      "neighborhood": null,
-      "zone": "downtown-san-leandro",
-      "lat": 37.7413764,
-      "lng": -122.1459219,
-      "cost": {
-        "free": true,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": true,
-      "setting": "outside",
-      "vibes": [
-        "active",
-        "social"
-      ],
-      "minutes": null,
-      "dateScore": 6,
-      "summary": "A free community skate session at Liberation Park in Oakland, weather permitting.",
-      "url": "https://www.visitoakland.com/event/saturdays-in-the-zone%3a-bcz-community-skate!/34051/",
-      "source": "visit-oakland",
-      "sponsored": false,
-      "firstSeen": "2026-12-17"
-    },
-    {
-      "id": "ev-bc5d6dcbc6",
-      "kind": "comedy-show",
-      "title": "The (Not So) Late Show",
-      "occurrences": [
-        {
-          "start": "2026-12-20T05:00:00.000Z"
-        }
-      ],
-      "venue": "Quinn's Lighthouse",
-      "address": "1951 Embarcadero, Oakland",
-      "city": "Oakland",
-      "neighborhood": null,
-      "zone": "alameda",
-      "lat": 37.7813531,
-      "lng": -122.2437818,
-      "cost": {
-        "free": false,
-        "minPerPerson": 25,
-        "maxPerPerson": 25,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "chill"
-      ],
-      "minutes": null,
-      "dateScore": 7,
-      "summary": "A standup comedy night with real comedians on one stage, in Oakland.",
-      "url": "https://www.visitoakland.com/event/the-(not-so)-late-show/36242/",
-      "source": "visit-oakland",
-      "sponsored": false,
-      "firstSeen": "2026-12-17"
-    },
-    {
       "id": "ev-356c16cb48",
       "kind": "live-music",
       "title": "Ritual of Endurance - Yalda Night",
@@ -1156,6 +647,43 @@
       "source": "temescal-district",
       "sponsored": false,
       "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "ev-62cfb5bcac",
+      "kind": "roller-skating",
+      "title": "Saturdays in the Zone: BCZ Community Skate!",
+      "occurrences": [
+        {
+          "start": "2026-12-19T23:00:00.000Z",
+          "end": "2026-12-20T02:00:00.000Z"
+        }
+      ],
+      "venue": "Liberation Park",
+      "address": "7701 Foothill Boulevard, Oakland",
+      "city": "Oakland",
+      "neighborhood": null,
+      "zone": "downtown-san-leandro",
+      "lat": 37.7413764,
+      "lng": -122.1459219,
+      "cost": {
+        "free": true,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": true,
+      "setting": "outside",
+      "vibes": [
+        "active",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "A free community skate session at Liberation Park in Oakland, weather permitting.",
+      "url": "https://www.visitoakland.com/event/saturdays-in-the-zone%3a-bcz-community-skate!/34051/",
+      "source": "visit-oakland",
+      "sponsored": false,
+      "firstSeen": "2026-12-17"
     },
     {
       "id": "ev-b98b083f7c",
@@ -1590,6 +1118,79 @@
       "firstSeen": "2026-12-15"
     },
     {
+      "id": "ev-bf07d33cd5",
+      "kind": "live-music",
+      "title": "Kenny Washington Quartet",
+      "occurrences": [
+        {
+          "start": "2026-12-20T03:30:00.000Z"
+        }
+      ],
+      "venue": "The Sound Room",
+      "address": "3022 Broadway, Oakland, CA 94611, Oakland",
+      "city": "Oakland",
+      "neighborhood": null,
+      "zone": "uptown-oakland",
+      "lat": 37.8191068,
+      "lng": -122.2615886,
+      "cost": {
+        "free": false,
+        "minPerPerson": 42.39,
+        "maxPerPerson": 47.73,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "romantic",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "Jazz vocalist Kenny Washington leads his quartet in an Oakland concert of soulful standards.",
+      "url": "https://www.visitoakland.com/event/kenny-washington-quartet/36312/",
+      "source": "visit-oakland",
+      "sponsored": false,
+      "firstSeen": "2026-12-17"
+    },
+    {
+      "id": "ev-d91420d280",
+      "kind": "comedy-show",
+      "title": "Oakland Improv - All Out Comedy Presents: Challenge Tonight!",
+      "occurrences": [
+        {
+          "start": "2026-12-20T03:30:00.000Z",
+          "end": "2026-12-20T05:00:00.000Z"
+        }
+      ],
+      "venue": "Oakland Improv",
+      "address": "2550 Telegraph Ave., Oakland",
+      "city": "Oakland",
+      "neighborhood": null,
+      "zone": "uptown-oakland",
+      "lat": 37.8152215,
+      "lng": -122.2679707,
+      "cost": {
+        "free": false,
+        "minPerPerson": 12,
+        "maxPerPerson": 12,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "A fast-paced short-form improv show where the audience suggests scenes for the players.",
+      "url": "https://www.visitoakland.com/event/oakland-improv-all-out-comedy-presents%3a-challenge-tonight!/32382/",
+      "source": "visit-oakland",
+      "sponsored": false,
+      "firstSeen": "2026-12-17"
+    },
+    {
       "id": "ev-10931b933b",
       "kind": "comedy-show",
       "title": "Critical Hit Comedy",
@@ -1735,6 +1336,42 @@
       "source": "visit-oakland",
       "sponsored": false,
       "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "ev-bc5d6dcbc6",
+      "kind": "comedy-show",
+      "title": "The (Not So) Late Show",
+      "occurrences": [
+        {
+          "start": "2026-12-20T05:00:00.000Z"
+        }
+      ],
+      "venue": "Quinn's Lighthouse",
+      "address": "1951 Embarcadero, Oakland",
+      "city": "Oakland",
+      "neighborhood": null,
+      "zone": "alameda",
+      "lat": 37.7813531,
+      "lng": -122.2437818,
+      "cost": {
+        "free": false,
+        "minPerPerson": 25,
+        "maxPerPerson": 25,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "A standup comedy night with real comedians on one stage, in Oakland.",
+      "url": "https://www.visitoakland.com/event/the-(not-so)-late-show/36242/",
+      "source": "visit-oakland",
+      "sponsored": false,
+      "firstSeen": "2026-12-17"
     },
     {
       "id": "ev-69444b7d31",
@@ -1963,6 +1600,44 @@
       "firstSeen": "2026-12-11"
     },
     {
+      "id": "ev-75d359f951",
+      "kind": "bike-ride",
+      "title": "Concord Thursday Night Rides",
+      "occurrences": [
+        {
+          "start": "2026-12-25T01:45:00.000Z",
+          "end": "2026-12-25T05:00:00.000Z"
+        },
+        {
+          "start": "2027-01-01T01:45:00.000Z",
+          "end": "2027-01-01T05:00:00.000Z"
+        }
+      ],
+      "venue": "Pleasant Hill BART Station",
+      "city": null,
+      "neighborhood": null,
+      "zone": "concord",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "outside",
+      "vibes": [
+        "active",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "A weekly Thursday evening bike cruise through Concord neighborhoods, with routes that change.",
+      "url": "https://bikeeastbay.org/event/concord-thursday-night-rides-17/2026-12-17/",
+      "source": "bike-east-bay",
+      "sponsored": false,
+      "firstSeen": "2026-12-11"
+    },
+    {
       "id": "ev-584ca6d8a4",
       "kind": "outdoor-movie",
       "title": "Nights of Wonder 2026: Xmas Eve \"Elf\" Outdoor Movie + Night Market Under the Redwoods",
@@ -2062,6 +1737,40 @@
       "dateScore": 7,
       "summary": "Annual Christmas and solstice variety show with DJs, live music and free food.",
       "url": "https://sf.funcheap.com/27th-annual-blackxmass-christmas-solstice-variety-show-sf/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "ev-5c46494511",
+      "kind": "holiday-market-lights",
+      "title": "Nights of Wonder 2026: SF's Free Holiday Market Under the Redwoods",
+      "occurrences": [
+        {
+          "start": "2026-12-26T08:00:00.000Z"
+        }
+      ],
+      "venue": "Under the Redwoods",
+      "address": "Clay Street between Montgomery and Sansome, San Francisco",
+      "city": "SF",
+      "neighborhood": null,
+      "zone": "san-francisco",
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "outside",
+      "vibes": [
+        "social",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 9,
+      "summary": "Free holiday night market under the redwoods, open on several nights in December.",
+      "url": "https://sf.funcheap.com/nights-of-wonder-2026-sfs-free-holiday-market-under-the-redwoods-dec-10-27/",
       "source": "funcheap",
       "sponsored": false,
       "firstSeen": "2026-12-15"
@@ -2433,6 +2142,42 @@
       "firstSeen": "2026-12-12"
     },
     {
+      "id": "ev-7ab33dd4a1",
+      "kind": "seasonal",
+      "title": "2027 New Year 5K Race + Kids Half-Mile Run",
+      "occurrences": [
+        {
+          "start": "2027-01-03T17:00:00.000Z",
+          "end": "2027-01-03T18:30:00.000Z"
+        }
+      ],
+      "venue": "Golden Gate Park",
+      "address": "Middle Dr. W at Metson Rd., San Francisco",
+      "city": null,
+      "neighborhood": null,
+      "zone": "sf-cole-valley",
+      "lat": 37.76922,
+      "lng": -122.45964,
+      "cost": {
+        "free": false,
+        "minPerPerson": 10,
+        "maxPerPerson": 10,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "outside",
+      "vibes": [
+        "active"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "A timed 5K race in Golden Gate Park in early January, with a kids half-mile run.",
+      "url": "https://sf.funcheap.com/2027-year-5k-race-kids-halfmile-run-golden-gate-park/",
+      "source": "funcheap",
+      "sponsored": true,
+      "firstSeen": "2026-12-18"
+    },
+    {
       "id": "ev-c2c3fb4fb9",
       "kind": "comedy-show",
       "title": "SF's Iconic Punchline Comedy Club: Secret Guest List",
@@ -2508,6 +2253,43 @@
       "firstSeen": "2026-12-15"
     },
     {
+      "id": "ev-180cd214f1",
+      "kind": "holiday-market-lights",
+      "title": "Garden of D'Lights Themed Night: Intergalactic Adventure Night",
+      "occurrences": [
+        {
+          "start": "2027-01-09T01:30:00.000Z",
+          "end": "2027-01-09T04:00:00.000Z"
+        }
+      ],
+      "venue": "Ruth Bancroft Garden",
+      "address": "1552 Bancroft Road, Walnut Creek",
+      "city": "Walnut Creek",
+      "neighborhood": null,
+      "zone": "walnut-creek",
+      "lat": 37.923495,
+      "lng": -122.036327,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": true,
+      "setting": "outside",
+      "vibes": [
+        "romantic",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "A themed night in a garden, lit with thousands of lights, with hot cocoa and wine.",
+      "url": "https://www.ruthbancroftgarden.org/event/garden-of-dlights-themed-night-intergalactic-adventure-night/",
+      "source": "ruth-bancroft-garden",
+      "sponsored": false,
+      "firstSeen": "2026-12-18"
+    },
+    {
       "id": "hand-bpw-2027-01-09",
       "kind": "guided-walk",
       "title": "Solano Northbrae Walk",
@@ -2539,6 +2321,78 @@
       "url": "https://www.berkeleypaths.org/upcoming-events/2027/1/9/solano-northbrae-walk",
       "source": "berkeley-path-wanderers",
       "firstSeen": "2026-12-11"
+    },
+    {
+      "id": "ev-2a0a956cc4",
+      "kind": "live-music-free",
+      "title": "Free French Cafe Music Dinner Concert",
+      "occurrences": [
+        {
+          "start": "2027-01-12T01:00:00.000Z",
+          "end": "2027-01-12T04:00:00.000Z"
+        }
+      ],
+      "venue": "Scopo Divino",
+      "address": "2800 California Street San Francisco",
+      "city": null,
+      "neighborhood": null,
+      "zone": "sf-pacific-heights",
+      "lat": 37.78815,
+      "lng": -122.44079,
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "romantic",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "Free dinner concert of French cafe music, Manouche and gypsy jazz, by Bistro Moustache.",
+      "url": "https://sf.funcheap.com/free-french-cafe-music-dinner-concert-scopo-divino/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2026-12-18"
+    },
+    {
+      "id": "ev-85bd6e2761",
+      "kind": "theater",
+      "title": "\"Metropolis\" 100 Years Later: Free Silent Sci-Fi Classic from 1927",
+      "occurrences": [
+        {
+          "start": "2027-01-14T02:00:00.000Z",
+          "end": "2027-01-14T04:00:00.000Z"
+        }
+      ],
+      "venue": "Goethe-Institut San Francisco",
+      "address": "657 Howard Street San Francisco",
+      "city": "San Francisco",
+      "neighborhood": "Downtown San Francisco",
+      "zone": "sf-union-square",
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": "Free and open to the public"
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "cozy",
+        "romantic"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "Free screening of the 1927 silent sci-fi classic Metropolis, marking its centenary.",
+      "url": "https://sf.funcheap.com/metropolis-100-years-free-silent-scifi-classic-1927-sf/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2026-12-18"
     },
     {
       "id": "ev-0cf794659e",
@@ -2633,6 +2487,76 @@
       "firstSeen": "2026-12-15"
     },
     {
+      "id": "ev-1d2a6a8838",
+      "kind": "gallery-opening",
+      "title": "Free \"Kuroshio\" Opening Celebration: Japan + NorCal Art",
+      "occurrences": [
+        {
+          "start": "2027-01-17T00:00:00.000Z",
+          "end": "2027-01-17T02:00:00.000Z"
+        }
+      ],
+      "venue": "Bolinas Museum",
+      "address": "48 Wharf Road Bolinas",
+      "city": "Bolinas",
+      "neighborhood": null,
+      "zone": "unknown",
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": "Free and Open to All!"
+      },
+      "rsvpRequired": false,
+      "setting": "either",
+      "vibes": [
+        "social",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "Free opening celebration for a new art show about Japan and Northern California art.",
+      "url": "https://sf.funcheap.com/free-kuroshio-opening-celebration-japan-norcal-art-bolinas/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2026-12-18"
+    },
+    {
+      "id": "ev-f789de1a43",
+      "kind": "game-cafe",
+      "title": "Video Game Music Jam + Magic: The Gathering",
+      "occurrences": [
+        {
+          "start": "2027-01-21T02:00:00.000Z",
+          "end": "2027-01-21T05:00:00.000Z"
+        }
+      ],
+      "venue": "Savoy Tivoli",
+      "address": "1434 Grant Ave, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "san-francisco",
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "Free night of playing video game music together, plus a Magic: The Gathering session.",
+      "url": "https://sf.funcheap.com/video-game-music-jam-magic-gathering-sf/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2026-12-18"
+    },
+    {
       "id": "ev-0531c3569c",
       "kind": "cooking-class",
       "title": "Free Art Workshop: Reimagined Landscape Collage",
@@ -2703,6 +2627,40 @@
       "firstSeen": "2026-12-11"
     },
     {
+      "id": "ev-a52f5a734a",
+      "kind": "theater",
+      "title": "\"Holofiction\": Free Wordless Film Montage of 3,000+ Works",
+      "occurrences": [
+        {
+          "start": "2027-01-28T02:00:00.000Z",
+          "end": "2027-01-28T04:00:00.000Z"
+        }
+      ],
+      "venue": "Goethe-Institut San Francisco",
+      "address": "657 Howard Street San Francisco",
+      "city": "San Francisco",
+      "neighborhood": "Downtown San Francisco",
+      "zone": "sf-union-square",
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": "Free and open to the public"
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "Free screening of a wordless film montage of over 3,000 works, about cinema and the Holocaust.",
+      "url": "https://sf.funcheap.com/holofiction-free-wordless-film-montage-3000-works-sf/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2026-12-18"
+    },
+    {
       "id": "ev-cdb0e5c24a",
       "kind": "cooking-class",
       "title": "Free Art Workshop: Shadow Puppets",
@@ -2738,6 +2696,77 @@
       "source": "funcheap",
       "sponsored": false,
       "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "ev-2c48d69a6a",
+      "kind": "seasonal",
+      "title": "DIY Pascalentine's Day Cards w/ Pedro Pascal Flair",
+      "occurrences": [
+        {
+          "start": "2027-02-08T00:00:00.000Z",
+          "end": "2027-02-08T01:00:00.000Z"
+        }
+      ],
+      "venue": "SF Main Library",
+      "address": "100 Larkin Street San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "san-francisco",
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "cozy",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "Free library craft session to make a Valentine card with playful fandom details.",
+      "url": "https://sf.funcheap.com/diy-pascalentines-day-cards-pedro-pascal-flair-sf-main-library/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2026-12-18"
+    },
+    {
+      "id": "ev-a00f70e669",
+      "kind": "live-music-free",
+      "title": "Parisian French Café Songs + Gypsy Jazz",
+      "occurrences": [
+        {
+          "start": "2027-02-09T01:00:00.000Z",
+          "end": "2027-02-09T04:00:00.000Z"
+        }
+      ],
+      "venue": "Scopo Divino",
+      "address": "2800 California Street San Francisco",
+      "city": null,
+      "neighborhood": null,
+      "zone": "sf-pacific-heights",
+      "lat": 37.78815,
+      "lng": -122.44079,
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "romantic"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "Free concert of Parisian cafe songs and gypsy jazz by Bistro Moustache.",
+      "url": "https://sf.funcheap.com/parisian-french-caf-songs-gypsy-jazz-scopo-divino/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2026-12-18"
     },
     {
       "id": "ev-1ab93a8160",
@@ -2854,6 +2883,40 @@
       "source": "funcheap",
       "sponsored": false,
       "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "ev-61c0a5fc87",
+      "kind": "theater",
+      "title": "Free Theater: \"Black Heaven\" w/ Black Icons Across Time",
+      "occurrences": [
+        {
+          "start": "2027-02-28T21:00:00.000Z",
+          "end": "2027-02-28T22:35:00.000Z"
+        }
+      ],
+      "venue": "SF Main Library",
+      "address": "100 Larkin Street, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": "Downtown San Francisco",
+      "zone": "sf-union-square",
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 9,
+      "summary": "A free experimental play set in a celestial salon where artists from across time gather.",
+      "url": "https://sf.funcheap.com/free-theater-black-heaven-black-icons-time-sf-main-library/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2026-12-18"
     },
     {
       "id": "ev-05badee4b9",
