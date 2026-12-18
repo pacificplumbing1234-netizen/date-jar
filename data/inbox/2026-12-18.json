@@ -954,5 +954,80 @@
       "location": "Creekside Room"
     },
     "fetchedAt": "2026-12-18T17:43:15.224Z"
+  },
+  {
+    "id": "70b12394b4fd",
+    "title": "Line dancing @ Dying Breed Brewing",
+    "url": "https://www.dyingbreedbrewing.com/db-events/",
+    "sourceId": "oakdale-events",
+    "sourceName": "Oakdale community calendar",
+    "rssCategories": [],
+    "publishedAt": "2027-01-22T18:30:00.000Z",
+    "description": "Strap on those boots and head over to the brewery for a stomping good time. We’ve got instructor Johnny Martinez coming out to teach us all how to line up, shake it and twirl! All ages & experience levels welcome.",
+    "event": {
+      "date": "2027-01-22",
+      "startMin": null,
+      "endMin": null,
+      "location": null
+    },
+    "fetchedAt": "2026-12-18T20:27:53.693Z"
+  },
+  {
+    "id": "d8e2f9615f7e",
+    "title": "High Intermediate ESL Book Club - The Mostly True Story of Tanner & Louise",
+    "url": "https://pleasantonlibrary.bibliocommons.com/events/6ae0fc0c89c59785520c776c",
+    "sourceId": "pleasanton-library-events",
+    "sourceName": "Pleasanton Library",
+    "rssCategories": [
+      "Adult Literacy/ESL",
+      "Books & Reading",
+      "Adult Literacy",
+      "English"
+    ],
+    "publishedAt": null,
+    "description": "Carla's high intermediate ESL Book Club will read The Mostly True Story of Tanner & Louise by Colleen Oakley. This book club is best for high intermediate English learners. Students will read at home each week. Then we will meet as a group once a week to talk about the story, learn new vocabulary, and practice conversation. Book club will be led by Carla Passero. Meeting dates: Nov 3, 10, 17; Dec 8, 15, 29; Jan 5, 12, 19, 26; Feb 2, 9, 16, 23.(No class Nov 24, Dec 1, Dec 22) Meeting time: Tuesday evenings 7pm - 8pm Where: CCC Room next to Member Services Desk Led by: Carla Passero...",
+    "imageUrl": "https://pleasantonlibrary.bibliocommons.com/events/uploads/images/full/0a03d343d0818c21f032aa51725dbc72/TheMostlyTrueStory.jpg",
+    "event": {
+      "date": "2027-01-12",
+      "startMin": 1140,
+      "endMin": 1200,
+      "location": "Pleasanton Library, 400 Old Bernal Avenue, Pleasanton, CA"
+    },
+    "fetchedAt": "2026-12-18T20:27:53.693Z"
+  },
+  {
+    "id": "dca7ad23425e",
+    "title": "Grown Folks Night Night",
+    "url": "https://www.downtownstockton.org/events/grown-folks-night-night/",
+    "sourceId": "downtown-stockton",
+    "sourceName": "Downtown Stockton Alliance",
+    "rssCategories": [],
+    "publishedAt": "2026-12-20T05:00:00.000Z",
+    "description": "*EVENT ONGOING UNTIL FURTHER NOTICE FROM moni.thebartender – Grown Folks Night Out!! 💃🏽🕺 Join us every Saturday night for food, drinks and music for the soul!! Tell a friend to tell a friend!! 🍾 🍾 🍾 We’ll be playing the best of Motown, throwbacks and today’s RNB! 21+ (25 and up recommended)",
+    "event": {
+      "date": "2026-12-19",
+      "startMin": null,
+      "endMin": null,
+      "location": null
+    },
+    "fetchedAt": "2026-12-18T20:27:53.693Z"
+  },
+  {
+    "id": "1b349980d4d9:2026-12-18",
+    "title": "Board Game LFG Night",
+    "url": "https://visitredding.com/events-in-redding-ca/board-game-lfg-night/",
+    "sourceId": "visitredding",
+    "sourceName": "Visit Redding events",
+    "rssCategories": [],
+    "publishedAt": "2026-12-18T17:53:41.000Z",
+    "description": "",
+    "pageRead": true,
+    "event": {
+      "date": "2026-12-18",
+      "startMin": null,
+      "endMin": null,
+      "location": "Games and Brews LLC, 6446 Westside Rd A, Redding"
+    },
+    "fetchedAt": "2026-12-18T20:27:53.693Z"
   }
 ]
