@@ -680,5 +680,67 @@
       "location": "1712 Duboce Avenue, San Francisco, CA 94103, Description:"
     },
     "fetchedAt": "2026-12-19T17:01:59.358Z"
+  },
+  {
+    "id": "efa93afa6d60",
+    "title": "Paper Otter Mosaic",
+    "url": "https://aclibrary.bibliocommons.com/events/6b205e95bc2a230033573c5f",
+    "sourceId": "dublin-library",
+    "sourceName": "Dublin Library",
+    "rssCategories": [
+      "Arts, Crafts, & How-To",
+      "Kids",
+      "English"
+    ],
+    "publishedAt": null,
+    "description": "Design a paper otter mosaic as we wrap up our Winter Reading Challenge. Best for kids ages 8+ as we will be working with small pieces of paper. Space is limited to the first 20 children in line the day of the program. An ASL (American Sign Language) interpreter or closed captioning can be provided for this program if requested at least seven (7) days in advance. For assistance, please contact your library or accessibility@aclibrary.org.",
+    "imageUrl": "https://aclibrary.bibliocommons.com/events/uploads/images/full/4e7b26c4d7d0a5579d0e7eb33de6f555/ArtsCraftsHowto.png",
+    "event": {
+      "date": "2027-01-09",
+      "startMin": 930,
+      "endMin": 990,
+      "location": "Dublin Library, 200 Civic Plaza, Dublin, CA"
+    },
+    "fetchedAt": "2026-12-19T22:56:41.031Z"
+  },
+  {
+    "id": "c0c8e722125a",
+    "title": "Is My Child's Speech on Track? What Every Parent Should Know",
+    "url": "https://ccclib.bibliocommons.com/events/6b11ef8f14ad16002cb835a9",
+    "sourceId": "san-ramon-library-events",
+    "sourceName": "San Ramon Library",
+    "rssCategories": [
+      "Continuing Education and College",
+      "Health, Wellness, and Fitness",
+      "Adults",
+      "English"
+    ],
+    "publishedAt": null,
+    "description": "Wondering if your child's speech is on track? This interactive workshop helps parents understand speech and language milestones, recognize early signs that additional support may be beneficial, and learn simple, evidence-based strategies to encourage communication during everyday routines. Parents will leave with practical tools, trusted resources, and time for questions and discussion. Leah Schwenk, M.S., CCC-SLP, is a Speech-Language Pathologist and owner of Speech Method Therapy. She specializes in pediatric speech, language, feeding, and early communication. Leah provides family-centered,...",
+    "event": {
+      "date": "2027-01-06",
+      "startMin": 930,
+      "endMin": 990,
+      "location": "San Ramon Library, 100 Montgomery Street, San Ramon, CA"
+    },
+    "fetchedAt": "2026-12-19T22:56:41.031Z"
+  },
+  {
+    "id": "c90cb4d11eb1:2026-12-19",
+    "title": "Do The Ugly Sweater Pub Crawl in Redding!",
+    "url": "https://visitredding.com/events-in-redding-ca/do-the-ugly-sweater-pub-crawl-in-redding/",
+    "sourceId": "visitredding",
+    "sourceName": "Visit Redding events",
+    "rssCategories": [],
+    "publishedAt": "2026-12-18T19:04:12.000Z",
+    "description": "",
+    "pageRead": true,
+    "event": {
+      "date": "2026-12-19",
+      "startMin": null,
+      "endMin": null,
+      "location": "Final Draft Brewing Company, 1600 California St, Redding"
+    },
+    "fetchedAt": "2026-12-19T22:56:41.031Z"
   }
 ]
