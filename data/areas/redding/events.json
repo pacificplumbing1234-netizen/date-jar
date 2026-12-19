@@ -1,220 +1,16 @@
 {
-  "generatedAt": "2026-12-18T17:44:07.134Z",
+  "generatedAt": "2026-12-19T17:02:47.405Z",
   "events": [
     {
-      "id": "ev-8495ee3600",
-      "kind": "seasonal",
-      "title": "Recycled Book Ornament Making",
-      "occurrences": [
-        {
-          "start": "2026-12-18T08:00:00.000Z"
-        }
-      ],
-      "venue": "Baileys Book Nook",
-      "city": "Redding",
-      "neighborhood": null,
-      "zone": "rd-redding",
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "cozy",
-        "social"
-      ],
-      "minutes": null,
-      "dateScore": 6,
-      "summary": "Make ornaments from recycled book pages at Baileys Book Nook in Redding this December.",
-      "url": "https://visitredding.com/events-in-redding-ca/recycled-book-ornament-making/",
-      "source": "visitredding",
-      "sponsored": false,
-      "firstSeen": "2026-12-17"
-    },
-    {
-      "id": "ev-a64658c04d",
-      "kind": "wine-cider-tasting",
-      "title": "Ugly Sweater Night at the Grape Escape",
-      "occurrences": [
-        {
-          "start": "2026-12-18T08:00:00.000Z"
-        }
-      ],
-      "venue": "The Grape Escape",
-      "city": "Redding",
-      "neighborhood": null,
-      "zone": "rd-redding",
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "either",
-      "vibes": [
-        "social",
-        "cozy"
-      ],
-      "minutes": null,
-      "dateScore": 7,
-      "summary": "Dress in your ugliest holiday knitwear for a winery party with a tasting on the Grape Escape night.",
-      "url": "https://visitredding.com/events-in-redding-ca/ugly-sweater-night-at-the-grape-escape/",
-      "source": "visitredding",
-      "sponsored": false,
-      "firstSeen": "2026-12-18"
-    },
-    {
-      "id": "ev-b5ac1715d3",
-      "kind": "seasonal",
-      "title": "Macrame Tree Garland",
-      "occurrences": [
-        {
-          "start": "2026-12-18T08:00:00.000Z"
-        }
-      ],
-      "venue": null,
-      "city": "Redding",
-      "neighborhood": null,
-      "zone": "rd-redding",
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "either",
-      "vibes": [
-        "cozy",
-        "social"
-      ],
-      "minutes": null,
-      "dateScore": 6,
-      "summary": "A holiday craft session on Churn Creek Road to make a macrame tree garland together.",
-      "url": "https://visitredding.com/events-in-redding-ca/macrame-tree-garland/",
-      "source": "visitredding",
-      "sponsored": false,
-      "firstSeen": "2026-12-18"
-    },
-    {
-      "id": "ev-1c3eaf4dec",
-      "kind": "live-music",
-      "title": "Friday Night Music with Jacob Akana",
-      "occurrences": [
-        {
-          "start": "2026-12-18T08:00:00.000Z"
-        }
-      ],
-      "venue": "Cheesecakes Unlimited",
-      "city": "Redding",
-      "neighborhood": null,
-      "zone": "rd-redding",
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "cozy"
-      ],
-      "minutes": null,
-      "dateScore": 7,
-      "summary": "Friday evening music with Jacob Akana at Cheesecakes Unlimited in Redding.",
-      "url": "https://visitredding.com/events-in-redding-ca/friday-night-music-with-jacob-akana/",
-      "source": "visitredding",
-      "sponsored": false,
-      "firstSeen": "2026-12-18"
-    },
-    {
-      "id": "ev-ede2b4162f",
-      "kind": "live-music",
-      "title": "Live House Concert featuring Classical Christmas Music",
-      "occurrences": [
-        {
-          "start": "2026-12-18T08:00:00.000Z"
-        }
-      ],
-      "venue": null,
-      "city": "Redding",
-      "neighborhood": null,
-      "zone": "rd-redding",
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "romantic",
-        "cozy"
-      ],
-      "minutes": null,
-      "dateScore": 8,
-      "summary": "An intimate house concert of classical Christmas music in Redding.",
-      "url": "https://visitredding.com/events-in-redding-ca/live-house-concert-featuring-classical-christmas-music/",
-      "source": "visitredding",
-      "sponsored": false,
-      "firstSeen": "2026-12-18"
-    },
-    {
-      "id": "ev-3bba4ef350",
-      "kind": "seasonal",
-      "title": "Recycled Book Ornament Making at Shop Around the Corner Books",
-      "occurrences": [
-        {
-          "start": "2026-12-19T01:00:00.000Z",
-          "end": "2026-12-19T03:00:00.000Z"
-        }
-      ],
-      "venue": "Shop Around The Corner Books",
-      "address": "1244 California Street, Redding",
-      "city": "Redding",
-      "neighborhood": null,
-      "zone": "rd-redding",
-      "lat": 40.58657,
-      "lng": -122.39346,
-      "cost": {
-        "free": true,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": true,
-      "setting": "inside",
-      "vibes": [
-        "cozy",
-        "social"
-      ],
-      "minutes": null,
-      "dateScore": 7,
-      "summary": "An evening at Shop Around the Corner Books making book-paper ornaments, with materials provided and free entry.",
-      "url": "https://shastascout.org/event/recycled-book-ornament-making-at-shop-around-the-corner-books/",
-      "source": "shastascout",
-      "sponsored": false,
-      "firstSeen": "2026-12-15"
-    },
-    {
-      "id": "ev-0878c6823a",
+      "id": "ev-31a44f1601",
       "kind": "game-cafe",
-      "title": "RAGE: Redding Area Gaming Enthusiasts Meetup",
+      "title": "Local Creator's Night",
       "occurrences": [
         {
-          "start": "2026-12-19T01:30:00.000Z",
-          "end": "2026-12-19T03:00:00.000Z"
+          "start": "2026-12-19T08:00:00.000Z"
         }
       ],
-      "venue": "Fratelli's Pizza",
-      "address": "1774 California Street, Redding",
+      "venue": "Games and Brews LLC",
       "city": "Redding",
       "neighborhood": null,
       "zone": "rd-redding",
@@ -231,12 +27,181 @@
         "chill"
       ],
       "minutes": null,
-      "dateScore": 7,
-      "summary": "A monthly board game evening at Fratelli's Pizza with open tables and good food.",
-      "url": "https://shastascout.org/event/rage-redding-area-gaming-enthusiasts-meetup/2026-12-18/",
-      "source": "shastascout",
+      "dateScore": 6,
+      "summary": "A local creators night at a games and brews spot on Westside Road.",
+      "url": "https://visitredding.com/events-in-redding-ca/local-creators-night/",
+      "source": "visitredding",
       "sponsored": false,
-      "firstSeen": "2026-12-13"
+      "firstSeen": "2026-12-19"
+    },
+    {
+      "id": "ev-60627d2920",
+      "kind": "seasonal",
+      "title": "Fleet Feet Santa Run",
+      "occurrences": [
+        {
+          "start": "2026-12-19T08:00:00.000Z"
+        }
+      ],
+      "venue": "Lake Redding Park",
+      "city": "Redding",
+      "neighborhood": null,
+      "zone": "rd-redding",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "outside",
+      "vibes": [
+        "active",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "A holiday Santa-themed run at Lake Redding Park, put on by a running shop.",
+      "url": "https://visitredding.com/events-in-redding-ca/fleet-feet-santa-run/",
+      "source": "visitredding",
+      "sponsored": false,
+      "firstSeen": "2026-12-19"
+    },
+    {
+      "id": "ev-ab6f37e6f3",
+      "kind": "seasonal",
+      "title": "Simmer Pot Bags and Fire Disc Workshop",
+      "occurrences": [
+        {
+          "start": "2026-12-19T08:00:00.000Z"
+        }
+      ],
+      "venue": "2928 Churn Creek Rd.",
+      "city": "Redding",
+      "neighborhood": null,
+      "zone": "rd-redding",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "cozy",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "A hands-on workshop making simmer pot bags and fire discs on Churn Creek Road.",
+      "url": "https://visitredding.com/events-in-redding-ca/simmer-pot-bags-and-fire-disc-workshop/",
+      "source": "visitredding",
+      "sponsored": false,
+      "firstSeen": "2026-12-19"
+    },
+    {
+      "id": "ev-9c768c0e4a",
+      "kind": "talk-lecture",
+      "title": "Science Saturday: Exploring the Wonders of Cold",
+      "occurrences": [
+        {
+          "start": "2026-12-19T08:00:00.000Z"
+        }
+      ],
+      "venue": "Turtle Bay Exploration Park",
+      "city": "Redding",
+      "neighborhood": null,
+      "zone": "rd-turtle-bay",
+      "lat": 40.58878,
+      "lng": -122.37548,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "chill",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "A Saturday science program at Turtle Bay about the wonders of cold.",
+      "url": "https://visitredding.com/events-in-redding-ca/science-saturday-exploring-the-wonders-of-cold/",
+      "source": "visitredding",
+      "sponsored": false,
+      "firstSeen": "2026-12-19"
+    },
+    {
+      "id": "ev-1fcc0c6c8a",
+      "kind": "theater",
+      "title": "California Dance Company's: A Christmas Classic",
+      "occurrences": [
+        {
+          "start": "2026-12-19T08:00:00.000Z"
+        }
+      ],
+      "venue": "Cascade Theatre",
+      "city": "Redding",
+      "neighborhood": null,
+      "zone": "rd-redding",
+      "lat": 40.58199,
+      "lng": -122.38947,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "romantic",
+        "cozy"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "A California Dance Company holiday performance at the Cascade Theatre.",
+      "url": "https://visitredding.com/events-in-redding-ca/california-dance-companys-a-christmas-classic/",
+      "source": "visitredding",
+      "sponsored": false,
+      "firstSeen": "2026-12-19"
+    },
+    {
+      "id": "ev-a1312de4d1",
+      "kind": "seasonal",
+      "title": "Mosaics with Angie",
+      "occurrences": [
+        {
+          "start": "2026-12-19T08:00:00.000Z"
+        }
+      ],
+      "venue": "Turtle Bay Arboretum & Gardens' Nursery",
+      "city": "Redding",
+      "neighborhood": null,
+      "zone": "rd-turtle-bay",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "either",
+      "vibes": [
+        "cozy",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "A mosaic making session with Angie at the Turtle Bay nursery.",
+      "url": "https://visitredding.com/events-in-redding-ca/mosaics-with-angie/",
+      "source": "visitredding",
+      "sponsored": false,
+      "firstSeen": "2026-12-19"
     },
     {
       "id": "ev-d2542d6cd2",
@@ -330,6 +295,10 @@
         {
           "start": "2026-12-30T16:45:00.000Z",
           "end": "2026-12-30T18:00:00.000Z"
+        },
+        {
+          "start": "2027-01-06T16:45:00.000Z",
+          "end": "2027-01-06T18:00:00.000Z"
         }
       ],
       "venue": "Anderson River Park",
@@ -510,6 +479,7 @@
         }
       ],
       "venue": "Redding Library",
+      "address": "1100 Parkview Ave, Redding",
       "city": "Redding",
       "neighborhood": null,
       "zone": "rd-redding",

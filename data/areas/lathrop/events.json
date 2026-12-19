@@ -1,47 +1,11 @@
 {
-  "generatedAt": "2026-12-18T17:44:07.134Z",
+  "generatedAt": "2026-12-19T17:02:47.405Z",
   "events": [
-    {
-      "id": "ev-519fc93f24",
-      "kind": "seasonal",
-      "title": "Posadas y Nacimientos",
-      "occurrences": [
-        {
-          "start": "2026-12-18T08:00:00.000Z"
-        }
-      ],
-      "venue": null,
-      "city": "Stockton",
-      "neighborhood": "Downtown Stockton",
-      "zone": "downtown-stockton",
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "outside",
-      "vibes": [
-        "social",
-        "cozy"
-      ],
-      "minutes": null,
-      "dateScore": 8,
-      "summary": "An evening walk in downtown Stockton with music, food and warm drinks for the holidays.",
-      "url": "https://www.downtownstockton.org/events/posadas-y-nacimientos-2/",
-      "source": "downtown-stockton",
-      "sponsored": false,
-      "firstSeen": "2026-12-17"
-    },
     {
       "id": "ev-d0d9688abc",
       "kind": "dance",
       "title": "Malecon Club Night",
       "occurrences": [
-        {
-          "start": "2026-12-18T08:00:00.000Z"
-        },
         {
           "start": "2026-12-19T08:00:00.000Z"
         }
@@ -71,84 +35,12 @@
       "firstSeen": "2026-12-18"
     },
     {
-      "id": "ev-2a9372f40b",
-      "kind": "gallery-opening",
-      "title": "Open Studio Night",
+      "id": "ev-613f478c0a",
+      "kind": "dance",
+      "title": "Grown Folks Night Night",
       "occurrences": [
         {
-          "start": "2026-12-19T01:30:00.000Z",
-          "end": "2026-12-19T03:30:00.000Z"
-        }
-      ],
-      "venue": "Tuleburg Press",
-      "city": "Stockton",
-      "neighborhood": null,
-      "zone": "downtown-stockton",
-      "cost": {
-        "free": true,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "cozy",
-        "social"
-      ],
-      "minutes": 120,
-      "dateScore": 7,
-      "summary": "Free drop-in studio night with printmaking, zine making, collage and button machines.",
-      "url": "https://www.downtownstockton.org/events/open-studio-night-4/",
-      "source": "downtown-stockton",
-      "sponsored": false,
-      "firstSeen": "2026-12-18"
-    },
-    {
-      "id": "ev-15a9e6906a",
-      "kind": "bookstore-cafe",
-      "title": "The Tortured Readers Department - Midnights Bookshop Book Club",
-      "occurrences": [
-        {
-          "start": "2026-12-19T02:00:00.000Z",
-          "end": "2026-12-19T03:00:00.000Z"
-        }
-      ],
-      "venue": "Midnights Bookshop",
-      "address": "400 E. Kettleman Ln., Ste 11, Lodi",
-      "city": "Lodi",
-      "neighborhood": null,
-      "zone": "lodi",
-      "lat": 38.11513,
-      "lng": -121.26503,
-      "cost": {
-        "free": true,
-        "minPerPerson": 0,
-        "maxPerPerson": 0,
-        "note": null
-      },
-      "rsvpRequired": true,
-      "setting": "inside",
-      "vibes": [
-        "cozy",
-        "social"
-      ],
-      "minutes": null,
-      "dateScore": 7,
-      "summary": "A holiday mystery book club at a Lodi bookshop, sharing theories about whodunit.",
-      "url": "https://midnightsbookshop.com/event/the-tortured-readers-department-midnights-bookshop-book-club-2/",
-      "source": "midnights-bookshop-lodi",
-      "sponsored": false,
-      "firstSeen": "2026-12-15"
-    },
-    {
-      "id": "ev-23d2ac454f",
-      "kind": "live-music",
-      "title": "Live Music Fridays",
-      "occurrences": [
-        {
-          "start": "2026-12-19T02:00:00.000Z",
-          "end": "2026-12-19T04:00:00.000Z"
+          "start": "2026-12-19T08:00:00.000Z"
         }
       ],
       "venue": null,
@@ -165,15 +57,15 @@
       "setting": "inside",
       "vibes": [
         "social",
-        "chill"
+        "romantic"
       ],
-      "minutes": 120,
-      "dateScore": 7,
-      "summary": "Weekly Friday evening live music mixing local favorites and fresh talent. Some Fridays may be cancelled.",
-      "url": "https://www.downtownstockton.org/events/live-music-fridays/",
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "A weekly Saturday night of food, drinks and Motown, throwbacks and R&B for adults.",
+      "url": "https://www.downtownstockton.org/events/grown-folks-night-night/",
       "source": "downtown-stockton",
       "sponsored": false,
-      "firstSeen": "2026-12-18"
+      "firstSeen": "2026-12-19"
     },
     {
       "id": "ev-6d74cfebe4",
@@ -245,6 +137,171 @@
       "source": "midnights-bookshop-lodi",
       "sponsored": false,
       "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "ev-abec5e2f22",
+      "kind": "holiday-market-lights",
+      "title": "Light Up Stockton",
+      "occurrences": [
+        {
+          "start": "2026-12-20T08:00:00.000Z"
+        }
+      ],
+      "venue": null,
+      "city": "Stockton",
+      "neighborhood": null,
+      "zone": "downtown-stockton",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "outside",
+      "vibes": [
+        "social",
+        "adventurous"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "A Christmas light cruise through the streets with a lowrider car and bike club.",
+      "url": "https://www.downtownstockton.org/events/light-up-stockton/",
+      "source": "downtown-stockton",
+      "sponsored": false,
+      "firstSeen": "2026-12-19"
+    },
+    {
+      "id": "ev-5fc2f75af7",
+      "kind": "festival",
+      "title": "Stockton Thunder Game",
+      "occurrences": [
+        {
+          "start": "2026-12-20T08:00:00.000Z"
+        }
+      ],
+      "venue": null,
+      "city": "Stockton",
+      "neighborhood": null,
+      "zone": "downtown-stockton",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": true,
+      "setting": "either",
+      "vibes": [
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "A home game against the Topeka Scarecrows, with tickets sold online.",
+      "url": "https://www.downtownstockton.org/events/stockton-thunder-game-10/",
+      "source": "downtown-stockton",
+      "sponsored": false,
+      "firstSeen": "2026-12-19"
+    },
+    {
+      "id": "ev-dcd381a639",
+      "kind": "theater",
+      "title": "Friends of The Fox Presents: White Christmas",
+      "occurrences": [
+        {
+          "start": "2026-12-20T21:00:00.000Z"
+        }
+      ],
+      "venue": "The Fox",
+      "city": "Stockton",
+      "neighborhood": null,
+      "zone": "downtown-stockton",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "cozy",
+        "romantic"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "A White Christmas screening with an organ concert beforehand at The Fox.",
+      "url": "https://www.downtownstockton.org/events/friends-of-the-fox-presents-white-christmas/",
+      "source": "downtown-stockton",
+      "sponsored": false,
+      "firstSeen": "2026-12-19"
+    },
+    {
+      "id": "ev-10b0ddc433",
+      "kind": "live-music",
+      "title": "Karaoke Nights",
+      "occurrences": [
+        {
+          "start": "2026-12-23T08:00:00.000Z"
+        }
+      ],
+      "venue": null,
+      "city": "Stockton",
+      "neighborhood": null,
+      "zone": "downtown-stockton",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "Weekly karaoke on Wednesdays and Fridays, with half-off drinks during happy hour.",
+      "url": "https://www.downtownstockton.org/events/karaoke-nights/",
+      "source": "downtown-stockton",
+      "sponsored": false,
+      "firstSeen": "2026-12-19"
+    },
+    {
+      "id": "ev-b1041a511e",
+      "kind": "dance",
+      "title": "Salsa & Bachata Dance Lessons",
+      "occurrences": [
+        {
+          "start": "2026-12-24T08:00:00.000Z"
+        }
+      ],
+      "venue": null,
+      "city": "Stockton",
+      "neighborhood": null,
+      "zone": "downtown-stockton",
+      "cost": {
+        "free": true,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "active",
+        "romantic"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "Free weekly salsa and bachata lessons with free entry and free parking.",
+      "url": "https://www.downtownstockton.org/events/salsa-bachata-dance-lessons/",
+      "source": "downtown-stockton",
+      "sponsored": false,
+      "firstSeen": "2026-12-19"
     },
     {
       "id": "ev-0a54492e90",

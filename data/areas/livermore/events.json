@@ -1,76 +1,6 @@
 {
-  "generatedAt": "2026-12-18T17:44:07.134Z",
+  "generatedAt": "2026-12-19T17:02:47.405Z",
   "events": [
-    {
-      "id": "ev-317dc63d7c",
-      "kind": "outdoor-movie",
-      "title": "Dive-In Movie: Grinch",
-      "occurrences": [
-        {
-          "start": "2026-12-19T02:30:00.000Z",
-          "end": "2026-12-19T05:30:00.000Z"
-        }
-      ],
-      "venue": "4201 Central Parkway",
-      "city": "Dublin",
-      "neighborhood": null,
-      "zone": "tv-dublin",
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "outside",
-      "vibes": [
-        "chill",
-        "social"
-      ],
-      "minutes": 180,
-      "dateScore": 6,
-      "summary": "Outdoor dive-in screening of Grinch, with the film shown under the open sky.",
-      "url": "https://dublin.ca.gov/m/calendar/event/detail/8058",
-      "source": "dublin-city",
-      "sponsored": false,
-      "firstSeen": "2026-12-13"
-    },
-    {
-      "id": "ev-be0cca387f",
-      "kind": "live-music",
-      "title": "Summer Night City - The ABBA Tribute",
-      "occurrences": [
-        {
-          "start": "2026-12-19T03:30:00.000Z"
-        }
-      ],
-      "venue": "Firehouse Arts Center",
-      "address": "4444 Railroad Ave., Pleasanton",
-      "city": "Pleasanton",
-      "neighborhood": null,
-      "zone": "tv-pleasanton",
-      "lat": 37.66092,
-      "lng": -121.87364,
-      "cost": {
-        "free": false,
-        "minPerPerson": 45,
-        "maxPerPerson": 52,
-        "note": null
-      },
-      "rsvpRequired": true,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "romantic"
-      ],
-      "minutes": null,
-      "dateScore": 7,
-      "summary": "ABBA tribute show with costumes, harmonies and hits from the disco era.",
-      "url": "https://www.firehousearts.org/calendar-event/summer-night-city/",
-      "source": "firehouse-arts",
-      "sponsored": false,
-      "firstSeen": "2026-12-13"
-    },
     {
       "id": "ev-1126e7d8a6",
       "kind": "game-cafe",
@@ -1732,6 +1662,76 @@
       "source": "bankhead-theater",
       "sponsored": false,
       "firstSeen": "2026-12-17"
+    },
+    {
+      "id": "ev-3f3d2c770b",
+      "kind": "live-music",
+      "title": "Donna Herula Trio",
+      "occurrences": [
+        {
+          "start": "2027-04-18T21:00:00.000Z",
+          "end": "2027-04-18T23:00:00.000Z"
+        }
+      ],
+      "venue": null,
+      "city": "Livermore",
+      "neighborhood": null,
+      "zone": "tv-livermore",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "either",
+      "vibes": [
+        "romantic",
+        "social",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "A traditional and original blues trio playing in Livermore on April 18.",
+      "url": "https://www.livermorejazzsociety.org/events/donna-herula-trio",
+      "source": "livermore-jazz-society",
+      "sponsored": false,
+      "firstSeen": "2026-12-19"
+    },
+    {
+      "id": "ev-c6105026c6",
+      "kind": "live-music",
+      "title": "Crowned: Broadway's Enchanted Voices",
+      "occurrences": [
+        {
+          "start": "2027-04-18T22:00:00.000Z"
+        }
+      ],
+      "venue": "Bankhead Theater",
+      "city": "Livermore",
+      "neighborhood": null,
+      "zone": "tv-livermore",
+      "lat": 37.68338,
+      "lng": -121.76831,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "romantic",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "A Broadway-style vocal show at the Bankhead Theater in Livermore on April 18.",
+      "url": "https://livermorearts.org/events/crowned/",
+      "source": "bankhead-theater",
+      "sponsored": false,
+      "firstSeen": "2026-12-19"
     }
   ]
 }

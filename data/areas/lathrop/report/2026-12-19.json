@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-19",
+  "area": "lathrop",
+  "startedAt": "2026-12-19T17:02:47.405Z",
+  "dry": false,
+  "model": "claude-haiku-5-5",
+  "tag": {
+    "input": 13,
+    "batches": 1,
+    "failedBatches": 0,
+    "skipped": 0,
+    "tagged": 13,
+    "kept": 6
+  },
+  "pages": {
+    "asked": 6,
+    "times": 0,
+    "prices": 0,
+    "places": 0,
+    "matched": 0,
+    "again": 0,
+    "off": 0,
+    "notAllowed": 0,
+    "failed": 0,
+    "waiting": 0
+  },
+  "counts": {
+    "inbox": 14,
+    "undated": 0,
+    "past": 0,
+    "tooFar": 0,
+    "hidden": 0,
+    "confirmedRules": 1,
+    "listings": 13
+  },
+  "newEvents": [
+    "6 [dance] Grown Folks Night Night (downtown-stockton)",
+    "7 [holiday-market-lights] Light Up Stockton (downtown-stockton)",
+    "6 [festival] Stockton Thunder Game (downtown-stockton)",
+    "8 [theater] Friends of The Fox Presents: White Christmas (downtown-stockton)",
+    "6 [live-music] Karaoke Nights (downtown-stockton)",
+    "8 [dance] Salsa & Bachata Dance Lessons (downtown-stockton)"
+  ],
+  "rejected": [
+    "2 Beading And Art Workshop: Ongoing workshop with no details given",
+    "1 Military Branch Birthday Flag Raisings - December 21st: Brief civic flag ceremony, nothing to do together",
+    "1 City of Stockton 2026 Military Branch Birthday Flag Raising - United States Space Force: Brief civic flag ceremony, nothing to do together",
+    "0 Black Friday Sale: Holiday gift sale promotion, not a date",
+    "0 Line dancing @ Dying Breed Brewing: Oakdale is outside San Joaquin County",
+    "0 2nd Saturdays For Families: Winter Animal Mobiles or Collage: Kids-only family programming",
+    "0 McKee Art Drop Off: Volunteer drop-off shift for student artwork"
+  ],
+  "confirmedRules": [
+    "tracy-saturday-farmers-market 2027-01-09"
+  ],
+  "unknownZones": [],
+  "totals": {
+    "events": 12,
+    "next14Days": 10
+  },
+  "usage": {
+    "calls": 2,
+    "inputTokens": 6881,
+    "outputTokens": 20163,
+    "cacheReadTokens": 0,
+    "cacheWriteTokens": 7233,
+    "estimatedCostUsd": 0.0117
+  },
+  "warnings": [
+    "only 10 date-worthy events in the next 14 days (target 25). If this lasts three days, add sources before loosening the bar."
+  ],
+  "finishedAt": "2026-12-19T17:04:25.427Z"
+}

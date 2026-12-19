@@ -1,133 +1,25 @@
 {
-  "generatedAt": "2026-12-18T17:44:07.134Z",
+  "generatedAt": "2026-12-19T17:02:47.405Z",
   "events": [
     {
-      "id": "ev-a4e7a9b3cb",
-      "kind": "live-music",
-      "title": "TWANG PEAKS",
+      "id": "ev-a61019ff81",
+      "kind": "live-music-free",
+      "title": "Fil Lorenz Orchestra at Nick's in Pacifica",
       "occurrences": [
         {
-          "start": "2026-12-19T02:30:00.000Z",
-          "end": "2026-12-19T04:30:00.000Z"
+          "start": "2026-12-20T03:00:00.000Z",
+          "end": "2026-12-20T06:00:00.000Z"
         }
       ],
-      "venue": "Madrone Art Bar",
-      "address": "500 Divisadero Street, San Francisco",
-      "city": "San Francisco",
+      "venue": "Nick's in Pacifica",
+      "address": "100 Rockaway Beach Ave, Pacifica",
+      "city": "Pacifica",
       "neighborhood": null,
-      "zone": "sf-fillmore",
+      "zone": "pacifica",
       "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "cozy"
-      ],
-      "minutes": 120,
-      "dateScore": 7,
-      "summary": "An evening of bluegrass and swing played live at Madrone Art Bar.",
-      "url": "https://madroneartbar.com/event/twang-peaks-4/2026-12-18/",
-      "source": "madrone-art-bar",
-      "sponsored": false,
-      "firstSeen": "2026-12-15"
-    },
-    {
-      "id": "ev-e77515f2c0",
-      "kind": "comedy-show",
-      "title": "After Hours: My Favorite Things",
-      "occurrences": [
-        {
-          "start": "2026-12-19T03:00:00.000Z",
-          "end": "2026-12-19T05:00:00.000Z"
-        }
-      ],
-      "venue": "Main Reading Room",
-      "city": "Mill Valley",
-      "neighborhood": null,
-      "zone": "mill-valley",
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "cozy",
-        "social"
-      ],
-      "minutes": null,
-      "dateScore": 7,
-      "summary": "An evening of holiday true stories told by storytellers, led by comedian Don Reed.",
-      "url": "https://millvalleylibrary.libcal.com/event/17270102",
-      "source": "mill-valley-library",
-      "sponsored": false,
-      "firstSeen": "2026-12-15"
-    },
-    {
-      "id": "ev-066771103a",
-      "kind": "live-music",
-      "title": "Scott Foster Combo",
-      "occurrences": [
-        {
-          "start": "2026-12-19T03:30:00.000Z",
-          "end": "2026-12-19T05:30:00.000Z"
-        }
-      ],
-      "venue": "Bird & Beckett Books & Records",
-      "address": "653 Chenery Street, San Francisco",
-      "city": "San Francisco",
-      "neighborhood": null,
-      "zone": "sf-glen-park",
-      "lat": 37.7344,
-      "lng": -122.43298,
-      "cost": {
-        "free": false,
-        "minPerPerson": 20,
-        "maxPerPerson": 20,
-        "note": null
-      },
-      "rsvpRequired": true,
-      "setting": "inside",
-      "vibes": [
-        "romantic",
-        "chill"
-      ],
-      "minutes": null,
-      "dateScore": 7,
-      "summary": "Guitarist Scott Foster and friends play jazz at the bookshop bandstand on the Friday before Christmas.",
-      "url": "https://birdbeckett.com/event/scott-foster_2026-12-18/",
-      "source": "bird-and-beckett",
-      "sponsored": false,
-      "firstSeen": "2026-12-15"
-    },
-    {
-      "id": "ev-ee26c0f558",
-      "kind": "live-music",
-      "title": "\"Fog City Fridays\" feat. fog city Swing",
-      "occurrences": [
-        {
-          "start": "2026-12-19T04:00:00.000Z",
-          "end": "2026-12-19T07:59:00.000Z"
-        }
-      ],
-      "venue": "The Dawn Club",
-      "address": "10 Annie St, San Francisco",
-      "city": "San Francisco",
-      "neighborhood": null,
-      "zone": "san-francisco",
-      "lat": 37.78788,
-      "lng": -122.40277,
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
         "note": null
       },
       "rsvpRequired": false,
@@ -137,84 +29,12 @@
         "romantic"
       ],
       "minutes": null,
-      "dateScore": 7,
-      "summary": "A Friday night swing and jazz residency at The Dawn Club with a big-band sound from a small group.",
-      "url": "https://www.dawnclub.com/music/2ctyct385mnhy39-tg9wh-66t2b-5jsrn-ybz7p-btef8-l3cer-ynsl3-jjzrz-hp743-wybnk-z9nak-t6pph-eacgd-dsnc4-7azxb-p6za4-9hznt-scfhn-5xg5r-8423r-a8ts2-7daya-g73fl",
-      "source": "dawn-club",
+      "dateScore": 8,
+      "summary": "Swing, Sinatra and Ellington tunes from a live orchestra with a vocalist and an open dancefloor.",
+      "url": "https://sf.funcheap.com/fil-lorenz-orchestra-nicks-pacifica/",
+      "source": "funcheap",
       "sponsored": false,
-      "firstSeen": "2026-12-15"
-    },
-    {
-      "id": "ev-6d98213c17",
-      "kind": "live-music",
-      "title": "Kamrin Ortiz & His Knock Outs",
-      "occurrences": [
-        {
-          "start": "2026-12-19T04:30:00.000Z",
-          "end": "2026-12-19T07:30:00.000Z"
-        }
-      ],
-      "venue": "Local Edition",
-      "address": "691 Market St, San Francisco",
-      "city": "San Francisco",
-      "neighborhood": null,
-      "zone": "san-francisco",
-      "lat": 37.78757,
-      "lng": -122.4032,
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "active"
-      ],
-      "minutes": null,
-      "dateScore": 7,
-      "summary": "Kamrin Ortiz and his six piece band play 1940s and 50s rhythm and blues at Local Edition.",
-      "url": "https://www.localeditionsf.com/music-calendar/nh8xw54d648wmbj-zaw38-23ttn-6pf6t-d6r26-scdya",
-      "source": "local-edition",
-      "sponsored": false,
-      "firstSeen": "2026-12-15"
-    },
-    {
-      "id": "ev-e5e39d4826",
-      "kind": "dance",
-      "title": "WILD CARD",
-      "occurrences": [
-        {
-          "start": "2026-12-19T05:00:00.000Z",
-          "end": "2026-12-19T07:30:00.000Z"
-        }
-      ],
-      "venue": "Madrone Art Bar",
-      "address": "500 Divisadero Street, San Francisco",
-      "city": "San Francisco",
-      "neighborhood": null,
-      "zone": "sf-fillmore",
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "active"
-      ],
-      "minutes": null,
-      "dateScore": 6,
-      "summary": "DJs spin hip hop, funk and dance tracks at a 21 and up night with a $10 cover.",
-      "url": "https://madroneartbar.com/event/wild-card-2026-04-17-2026-12-18/",
-      "source": "madrone-art-bar",
-      "sponsored": false,
-      "firstSeen": "2026-12-15"
+      "firstSeen": "2026-12-19"
     },
     {
       "id": "ev-7cc8bd43fa",
@@ -575,6 +395,41 @@
       "source": "madrone-art-bar",
       "sponsored": false,
       "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "ev-4dc479d791",
+      "kind": "holiday-market-lights",
+      "title": "Sucka Flea Lower Haight Holiday Market",
+      "occurrences": [
+        {
+          "start": "2026-12-20T19:00:00.000Z",
+          "end": "2026-12-21T01:00:00.000Z"
+        }
+      ],
+      "venue": "Peacock Lounge",
+      "address": "552 Haight St, San Francisco",
+      "city": null,
+      "neighborhood": "Lower Haight",
+      "zone": "sf-lower-haight",
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "either",
+      "vibes": [
+        "social",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "A free holiday market of local sellers in Lower Haight.",
+      "url": "https://sf.funcheap.com/sucka-flea-haight-holiday-market/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2026-12-19"
     },
     {
       "id": "ev-37cffeaefc",
@@ -1317,6 +1172,22 @@
         {
           "start": "2026-12-26T08:00:00.000Z",
           "end": "2026-12-27T07:59:00.000Z"
+        },
+        {
+          "start": "2026-12-27T08:00:00.000Z",
+          "end": "2026-12-28T07:59:00.000Z"
+        },
+        {
+          "start": "2026-12-28T08:00:00.000Z",
+          "end": "2026-12-29T07:59:00.000Z"
+        },
+        {
+          "start": "2026-12-29T08:00:00.000Z",
+          "end": "2026-12-30T07:59:00.000Z"
+        },
+        {
+          "start": "2026-12-30T08:00:00.000Z",
+          "end": "2026-12-31T07:59:00.000Z"
         }
       ],
       "venue": "Fort Mason Center",
@@ -2011,6 +1882,41 @@
       "firstSeen": "2026-12-15"
     },
     {
+      "id": "ev-55fe98c799",
+      "kind": "seasonal",
+      "title": "NYE Celebration: Bubbles and More at A Grape in the Fog",
+      "occurrences": [
+        {
+          "start": "2027-01-01T01:00:00.000Z",
+          "end": "2027-01-01T05:00:00.000Z"
+        }
+      ],
+      "venue": "A Grape in the Fog",
+      "address": "400 Old County Rd, Pacifica",
+      "city": null,
+      "neighborhood": null,
+      "zone": "unknown",
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": null
+      },
+      "rsvpRequired": true,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "romantic"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "A free New Year's Eve party with bubbles, live music, and bring-your-own food.",
+      "url": "https://sf.funcheap.com/nye-celebration-bubbles-grape-fog/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2026-12-19"
+    },
+    {
       "id": "ev-51fc25409e",
       "kind": "dinner-out",
       "title": "New Year's Eve Dinner Dance Party w/ The Cosmo Alleycats",
@@ -2220,6 +2126,40 @@
       "firstSeen": "2026-12-17"
     },
     {
+      "id": "ev-dfc9b0f081",
+      "kind": "dance",
+      "title": "NYE Do-Over: Bootie Mashup",
+      "occurrences": [
+        {
+          "start": "2027-01-03T05:00:00.000Z"
+        }
+      ],
+      "venue": "The Cat Club",
+      "address": "1190 Folsom Street, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": "Downtown",
+      "zone": "sf-union-square",
+      "cost": {
+        "free": false,
+        "minPerPerson": 10,
+        "maxPerPerson": 10,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "active"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "A DJ party with a midnight countdown and confetti, offered as a second chance to ring in the year.",
+      "url": "https://sf.funcheap.com/nye-doover-bootie-mashup/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2026-12-19"
+    },
+    {
       "id": "ev-8a37196e69",
       "kind": "cooking-class",
       "title": "Sketching with Sami: The Conservatory in Light & Shadow",
@@ -2294,42 +2234,6 @@
       "firstSeen": "2026-12-15"
     },
     {
-      "id": "ev-7419137f54",
-      "kind": "seasonal",
-      "title": "2027 New Year 5K Race + Kids Half-Mile Run",
-      "occurrences": [
-        {
-          "start": "2027-01-03T17:00:00.000Z",
-          "end": "2027-01-03T18:30:00.000Z"
-        }
-      ],
-      "venue": "Golden Gate Park",
-      "address": "Middle Dr. W at Metson Rd., San Francisco",
-      "city": null,
-      "neighborhood": null,
-      "zone": "sf-cole-valley",
-      "lat": 37.76922,
-      "lng": -122.45964,
-      "cost": {
-        "free": false,
-        "minPerPerson": 10,
-        "maxPerPerson": 10,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "outside",
-      "vibes": [
-        "active"
-      ],
-      "minutes": null,
-      "dateScore": 6,
-      "summary": "A timed New Year 5K race in Golden Gate Park, with a kids' run also on the day.",
-      "url": "https://sf.funcheap.com/2027-year-5k-race-kids-halfmile-run-golden-gate-park/",
-      "source": "funcheap",
-      "sponsored": true,
-      "firstSeen": "2026-12-18"
-    },
-    {
       "id": "ev-26b9dfdb4a",
       "kind": "guided-walk",
       "title": "Birding in the Garden with Golden Gate Bird Alliance",
@@ -2365,6 +2269,42 @@
       "source": "gardens-of-golden-gate-park",
       "sponsored": false,
       "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "ev-7419137f54",
+      "kind": "seasonal",
+      "title": "2027 New Year 5K Race + Kids Half-Mile Run",
+      "occurrences": [
+        {
+          "start": "2027-01-03T17:00:00.000Z",
+          "end": "2027-01-03T18:30:00.000Z"
+        }
+      ],
+      "venue": "Golden Gate Park",
+      "address": "Middle Dr. W at Metson Rd., San Francisco",
+      "city": null,
+      "neighborhood": null,
+      "zone": "sf-cole-valley",
+      "lat": 37.76922,
+      "lng": -122.45964,
+      "cost": {
+        "free": false,
+        "minPerPerson": 10,
+        "maxPerPerson": 10,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "outside",
+      "vibes": [
+        "active"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "A timed New Year 5K race in Golden Gate Park, with a kids' run also on the day.",
+      "url": "https://sf.funcheap.com/2027-year-5k-race-kids-halfmile-run-golden-gate-park/",
+      "source": "funcheap",
+      "sponsored": true,
+      "firstSeen": "2026-12-18"
     },
     {
       "id": "ev-749f14e740",
@@ -2727,6 +2667,113 @@
       "firstSeen": "2026-12-18"
     },
     {
+      "id": "ev-6dcb2ddbc4",
+      "kind": "talk-lecture",
+      "title": "Presentation: San Francisco Beginnings of Korean American Immigration -",
+      "occurrences": [
+        {
+          "start": "2027-01-09T22:00:00.000Z",
+          "end": "2027-01-09T23:30:00.000Z"
+        }
+      ],
+      "venue": "San Francisco Public Library (Main)",
+      "address": "100 Larkin Street, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "sf-civic-center",
+      "lat": 37.77919,
+      "lng": -122.41578,
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "A short presentation on the early history of Korean immigration to San Francisco.",
+      "url": "https://sf.funcheap.com/presentation-san-francisco-beginnings-korean-american-immigration/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2026-12-19"
+    },
+    {
+      "id": "ev-df669f754f",
+      "kind": "live-music",
+      "title": "Yoav Konig Quartet featuring Kazemde George",
+      "occurrences": [
+        {
+          "start": "2027-01-10T03:30:00.000Z",
+          "end": "2027-01-10T05:30:00.000Z"
+        }
+      ],
+      "venue": "SFJAZZ Center",
+      "address": "653 Chenery Street, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "sf-hayes-valley",
+      "lat": 37.77638,
+      "lng": -122.42157,
+      "cost": {
+        "free": false,
+        "minPerPerson": 20,
+        "maxPerPerson": 20,
+        "note": null
+      },
+      "rsvpRequired": true,
+      "setting": "inside",
+      "vibes": [
+        "cozy",
+        "romantic"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "A jazz quartet with a young bassist plays in a bookstore and record shop room.",
+      "url": "https://birdbeckett.com/event/yoav-konig-quartet_2027-01-09/",
+      "source": "bird-and-beckett",
+      "sponsored": false,
+      "firstSeen": "2026-12-19"
+    },
+    {
+      "id": "ev-ecfd9ddd43",
+      "kind": "live-music",
+      "title": "Lunchtime Listening Session: Amos Yang Quartet",
+      "occurrences": [
+        {
+          "start": "2027-01-11T20:00:00.000Z"
+        }
+      ],
+      "venue": "SFMOMA",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "sf-soma",
+      "lat": 37.78592,
+      "lng": -122.40074,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "The Amos Yang Quartet plays a lunchtime listening session at SFMOMA on January 11, 2027.",
+      "url": "https://www.sfmoma.org/event/lunchtime-listening-session-amos-yang-quartet/",
+      "source": "sfmoma",
+      "sponsored": false,
+      "firstSeen": "2026-12-15"
+    },
+    {
       "id": "ev-769cb1f8c6",
       "kind": "live-music-free",
       "title": "Free French Cafe Music Dinner Concert",
@@ -2764,72 +2811,39 @@
       "firstSeen": "2026-12-18"
     },
     {
-      "id": "ev-ecfd9ddd43",
-      "kind": "live-music",
-      "title": "Lunchtime Listening Session: Amos Yang Quartet",
-      "occurrences": [
-        {
-          "start": "2027-01-11T20:00:00.000Z"
-        }
-      ],
-      "venue": "SFMOMA",
-      "city": "San Francisco",
-      "neighborhood": null,
-      "zone": "sf-soma",
-      "lat": 37.78592,
-      "lng": -122.40074,
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "chill"
-      ],
-      "minutes": null,
-      "dateScore": 6,
-      "summary": "The Amos Yang Quartet plays a lunchtime listening session at SFMOMA on January 11, 2027.",
-      "url": "https://www.sfmoma.org/event/lunchtime-listening-session-amos-yang-quartet/",
-      "source": "sfmoma",
-      "sponsored": false,
-      "firstSeen": "2026-12-15"
-    },
-    {
-      "id": "ev-4bc3a085c9",
-      "kind": "theater",
-      "title": "\"Metropolis\" 100 Years Later: Free Silent Sci-Fi Classic from 1927",
+      "id": "ev-4556854a84",
+      "kind": "talk-lecture",
+      "title": "Author: Sung Sohn - The Legacy of Korean Independence and Pan-Asian Solidarity in San Francisco",
       "occurrences": [
         {
           "start": "2027-01-14T02:00:00.000Z",
-          "end": "2027-01-14T04:00:00.000Z"
+          "end": "2027-01-14T03:30:00.000Z"
         }
       ],
-      "venue": "Goethe-Institut San Francisco",
-      "address": "657 Howard Street San Francisco",
+      "venue": "San Francisco Public Library (Main) - Koret Auditorium",
+      "address": "100 Larkin Street, San Francisco",
       "city": "San Francisco",
-      "neighborhood": "Downtown San Francisco",
-      "zone": "sf-union-square",
+      "neighborhood": null,
+      "zone": "san-francisco",
       "cost": {
         "free": true,
         "minPerPerson": 0,
         "maxPerPerson": 0,
-        "note": "Free and open to the public"
+        "note": "This program is drop-in."
       },
       "rsvpRequired": false,
       "setting": "inside",
       "vibes": [
-        "cozy"
+        "cozy",
+        "chill"
       ],
       "minutes": null,
-      "dateScore": 9,
-      "summary": "A free screening of the 1927 silent sci-fi classic Metropolis, with a live-scale feel.",
-      "url": "https://sf.funcheap.com/metropolis-100-years-free-silent-scifi-classic-1927-sf/",
+      "dateScore": 7,
+      "summary": "A free talk on Korean independence and early Korean immigrants in San Francisco history.",
+      "url": "https://sf.funcheap.com/author-sung-sohnthe-legacy-korean-independence-panasian-solidarity-san-francisco/",
       "source": "funcheap",
       "sponsored": false,
-      "firstSeen": "2026-12-18"
+      "firstSeen": "2026-12-19"
     },
     {
       "id": "ev-711819b5dc",
@@ -2879,6 +2893,40 @@
       "source": "funcheap",
       "sponsored": false,
       "firstSeen": "2026-12-17"
+    },
+    {
+      "id": "ev-4bc3a085c9",
+      "kind": "theater",
+      "title": "\"Metropolis\" 100 Years Later: Free Silent Sci-Fi Classic from 1927",
+      "occurrences": [
+        {
+          "start": "2027-01-14T02:00:00.000Z",
+          "end": "2027-01-14T04:00:00.000Z"
+        }
+      ],
+      "venue": "Goethe-Institut San Francisco",
+      "address": "657 Howard Street San Francisco",
+      "city": "San Francisco",
+      "neighborhood": "Downtown San Francisco",
+      "zone": "sf-union-square",
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": "Free and open to the public"
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "cozy"
+      ],
+      "minutes": null,
+      "dateScore": 9,
+      "summary": "A free screening of the 1927 silent sci-fi classic Metropolis, with a live-scale feel.",
+      "url": "https://sf.funcheap.com/metropolis-100-years-free-silent-scifi-classic-1927-sf/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2026-12-18"
     },
     {
       "id": "ev-e96bfd9dc6",
@@ -2994,40 +3042,6 @@
       "firstSeen": "2026-12-18"
     },
     {
-      "id": "ev-1d1562f7d0",
-      "kind": "game-cafe",
-      "title": "Video Game Music Jam + Magic: The Gathering",
-      "occurrences": [
-        {
-          "start": "2027-01-21T02:00:00.000Z",
-          "end": "2027-01-21T05:00:00.000Z"
-        }
-      ],
-      "venue": "Savoy Tivoli",
-      "address": "1434 Grant Ave, San Francisco",
-      "city": "San Francisco",
-      "neighborhood": null,
-      "zone": "san-francisco",
-      "cost": {
-        "free": true,
-        "minPerPerson": 0,
-        "maxPerPerson": 0,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social"
-      ],
-      "minutes": null,
-      "dateScore": 7,
-      "summary": "A free jam session of video game music, with Magic: The Gathering card play.",
-      "url": "https://sf.funcheap.com/video-game-music-jam-magic-gathering-sf/",
-      "source": "funcheap",
-      "sponsored": false,
-      "firstSeen": "2026-12-18"
-    },
-    {
       "id": "ev-040f8d41d1",
       "kind": "gallery-opening",
       "title": "Free Art Workshop: Reimagined Landscape Collage",
@@ -3065,35 +3079,35 @@
       "firstSeen": "2026-12-15"
     },
     {
-      "id": "ev-5cf1a8bb59",
-      "kind": "theater",
-      "title": "\"Holofiction\": Free Wordless Film Montage of 3,000+ Works",
+      "id": "ev-1d1562f7d0",
+      "kind": "game-cafe",
+      "title": "Video Game Music Jam + Magic: The Gathering",
       "occurrences": [
         {
-          "start": "2027-01-28T02:00:00.000Z",
-          "end": "2027-01-28T04:00:00.000Z"
+          "start": "2027-01-21T02:00:00.000Z",
+          "end": "2027-01-21T05:00:00.000Z"
         }
       ],
-      "venue": "Goethe-Institut San Francisco",
-      "address": "657 Howard Street San Francisco",
+      "venue": "Savoy Tivoli",
+      "address": "1434 Grant Ave, San Francisco",
       "city": "San Francisco",
-      "neighborhood": "Downtown San Francisco",
-      "zone": "sf-union-square",
+      "neighborhood": null,
+      "zone": "san-francisco",
       "cost": {
         "free": true,
         "minPerPerson": 0,
         "maxPerPerson": 0,
-        "note": "Free and open to the public"
+        "note": null
       },
       "rsvpRequired": false,
       "setting": "inside",
       "vibes": [
-        "chill"
+        "social"
       ],
       "minutes": null,
       "dateScore": 7,
-      "summary": "A free wordless film montage about how cinema has pictured the Holocaust, presented by Goethe-Institut.",
-      "url": "https://sf.funcheap.com/holofiction-free-wordless-film-montage-3000-works-sf/",
+      "summary": "A free jam session of video game music, with Magic: The Gathering card play.",
+      "url": "https://sf.funcheap.com/video-game-music-jam-magic-gathering-sf/",
       "source": "funcheap",
       "sponsored": false,
       "firstSeen": "2026-12-18"
@@ -3134,6 +3148,40 @@
       "source": "funcheap",
       "sponsored": false,
       "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "ev-5cf1a8bb59",
+      "kind": "theater",
+      "title": "\"Holofiction\": Free Wordless Film Montage of 3,000+ Works",
+      "occurrences": [
+        {
+          "start": "2027-01-28T02:00:00.000Z",
+          "end": "2027-01-28T04:00:00.000Z"
+        }
+      ],
+      "venue": "Goethe-Institut San Francisco",
+      "address": "657 Howard Street San Francisco",
+      "city": "San Francisco",
+      "neighborhood": "Downtown San Francisco",
+      "zone": "sf-union-square",
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": "Free and open to the public"
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "A free wordless film montage about how cinema has pictured the Holocaust, presented by Goethe-Institut.",
+      "url": "https://sf.funcheap.com/holofiction-free-wordless-film-montage-3000-works-sf/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2026-12-18"
     },
     {
       "id": "ev-0663e3f59c",

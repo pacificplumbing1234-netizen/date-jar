@@ -1,0 +1,74 @@
+{
+  "date": "2026-12-19",
+  "area": "sf",
+  "startedAt": "2026-12-19T17:02:47.405Z",
+  "dry": false,
+  "model": "claude-haiku-5-5",
+  "tag": {
+    "input": 14,
+    "batches": 1,
+    "failedBatches": 0,
+    "skipped": 0,
+    "tagged": 14,
+    "kept": 8
+  },
+  "pages": {
+    "asked": 10,
+    "times": 5,
+    "prices": 2,
+    "places": 7,
+    "matched": 2,
+    "again": 2,
+    "off": 1,
+    "notAllowed": 0,
+    "failed": 0,
+    "waiting": 0
+  },
+  "counts": {
+    "inbox": 27,
+    "undated": 0,
+    "past": 1,
+    "tooFar": 4,
+    "hidden": 0,
+    "confirmedRules": 2,
+    "listings": 20
+  },
+  "newEvents": [
+    "8 [live-music-free] Fil Lorenz Orchestra at Nick's in Pacifica (pacifica)",
+    "7 [theater] Monday Night PlayGround (san-francisco)",
+    "8 [seasonal] NYE Celebration: Bubbles and More at A Grape in the Fog (unknown)",
+    "7 [dance] NYE Do-Over: Bootie Mashup (sf-union-square)",
+    "7 [talk-lecture] Author: Sung Sohn - The Legacy of Korean Independence and Pan-Asian Solidarity in San Francisco (san-francisco)",
+    "6 [talk-lecture] Presentation: San Francisco Beginnings of Korean American Immigration - (san-francisco)",
+    "7 [holiday-market-lights] Sucka Flea Lower Haight Holiday Market (sf-lower-haight)",
+    "8 [live-music] Yoav Konig Quartet featuring Kazemde George (sf-hayes-valley)"
+  ],
+  "rejected": [
+    "4 Almaden Valley Athletic Club's Annual New Year Kickoff Event: Club fitness kickoff, family-oriented and promotional",
+    "4 Fiber Arts Club: Recurring craft meetup, not a date",
+    "4 Mobile Rec at SOMA Skatepark: Parks rec session, unclear for two adults",
+    "3 Matt Passmore: Tied / Untied: Long-running sculpture installation, not a one-night event",
+    "3 Lower Haight Social Club: Only a name given, nothing to judge",
+    "2 Aging Well: AI & Health with Bridget Burke: Health and AI class, not a date idea"
+  ],
+  "confirmedRules": [
+    "sf-fort-mason-center-farmers-market 2026-12-27"
+  ],
+  "unknownZones": [
+    "NYE Celebration: Bubbles and More at A Grape in the Fog"
+  ],
+  "totals": {
+    "events": 95,
+    "next14Days": 58
+  },
+  "usage": {
+    "calls": 5,
+    "inputTokens": 12726,
+    "outputTokens": 39624,
+    "cacheReadTokens": 0,
+    "cacheWriteTokens": 18079,
+    "estimatedCostUsd": 0.0233
+  },
+  "warnings": [],
+  "finishedAt": "2026-12-19T17:05:55.972Z"
+}

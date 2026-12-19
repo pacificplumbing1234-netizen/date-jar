@@ -1,0 +1,80 @@
+{
+  "date": "2026-12-19",
+  "area": "eastbay",
+  "startedAt": "2026-12-19T17:02:47.405Z",
+  "dry": false,
+  "model": "claude-haiku-5-5",
+  "tag": {
+    "input": 21,
+    "batches": 1,
+    "failedBatches": 0,
+    "skipped": 0,
+    "tagged": 21,
+    "kept": 13
+  },
+  "pages": {
+    "asked": 14,
+    "times": 6,
+    "prices": 1,
+    "places": 7,
+    "matched": 1,
+    "again": 1,
+    "off": 1,
+    "notAllowed": 0,
+    "failed": 5,
+    "waiting": 0
+  },
+  "counts": {
+    "inbox": 23,
+    "undated": 0,
+    "past": 1,
+    "tooFar": 1,
+    "hidden": 0,
+    "confirmedRules": 0,
+    "listings": 21
+  },
+  "newEvents": [
+    "9 [live-music-free] Fil Lorenz Orchestra at Nick's in Pacifica (pacifica)",
+    "7 [theater] Monday Night PlayGround (san-francisco)",
+    "7 [seasonal] Almaden Valley Athletic Club's Annual New Year Kickoff Event (unknown)",
+    "9 [seasonal] NYE Celebration: Bubbles and More at A Grape in the Fog (unknown)",
+    "7 [dance] NYE Do-Over: Bootie Mashup (sf-union-square)",
+    "8 [talk-lecture] Author: Sung Sohn - The Legacy of Korean Independence and Pan-Asian Solidarity in San Francisco (san-francisco)",
+    "6 [talk-lecture] Presentation: San Francisco Beginnings of Korean American Immigration - (san-francisco)",
+    "7 [holiday-market-lights] Sucka Flea Lower Haight Holiday Market (sf-lower-haight)",
+    "6 [cooking-class] A Flower.Crown Workshop - Bloom & Adorn (oakland)",
+    "8 [live-music] FIRST SUNDAY SHOWTIME JAZZ and R&B CELEBRITY SUPPER CLUB (oakland)",
+    "6 [street-fair] The Wardrobe Project Flea (oakland)",
+    "7 [holiday-market-lights] Winter Outpost Holiday Market at West Oakland's Pacific Pipe (oakland)",
+    "7 [live-music] YG with Mozzy (oakland)"
+  ],
+  "rejected": [
+    "3 Lake Chalet: After Dark Happy Hour: Regular restaurant happy hour, not an event.",
+    "3 The Banksy Exhibit: Long-running exhibit listed across weeks, not an opening.",
+    "2 Lower Haight Social Club: Only a name is listed, with no details to judge.",
+    "2 Calli: The Art of Xicanx Peoples: Long-running exhibit listed day after day, not an opening.",
+    "2 Holidays Breads + Freshly Baked Gifts: Bakery promotion over a long run, ordinary shop hours.",
+    "2 WinterFest: Frosty Science: Plainly family and kids programming.",
+    "1 Cameron Stanford House - Docent Program: Volunteer docent program, not a date.",
+    "1 Modified Hours: BAMPFA Closed: Museum closure notice, not an event."
+  ],
+  "confirmedRules": [],
+  "unknownZones": [
+    "Almaden Valley Athletic Club's Annual New Year Kickoff Event",
+    "NYE Celebration: Bubbles and More at A Grape in the Fog"
+  ],
+  "totals": {
+    "events": 85,
+    "next14Days": 58
+  },
+  "usage": {
+    "calls": 1,
+    "inputTokens": 4414,
+    "outputTokens": 13493,
+    "cacheReadTokens": 0,
+    "cacheWriteTokens": 3616,
+    "estimatedCostUsd": 0.0076
+  },
+  "warnings": [],
+  "finishedAt": "2026-12-19T17:03:52.376Z"
+}

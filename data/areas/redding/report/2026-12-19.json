@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-19",
+  "area": "redding",
+  "startedAt": "2026-12-19T17:02:47.405Z",
+  "dry": false,
+  "model": "claude-haiku-5-5",
+  "tag": {
+    "input": 8,
+    "batches": 1,
+    "failedBatches": 0,
+    "skipped": 0,
+    "tagged": 8,
+    "kept": 6
+  },
+  "pages": {
+    "asked": 1,
+    "times": 0,
+    "prices": 0,
+    "places": 1,
+    "matched": 2,
+    "again": 0,
+    "off": 0,
+    "notAllowed": 0,
+    "failed": 0,
+    "waiting": 0
+  },
+  "counts": {
+    "inbox": 14,
+    "undated": 2,
+    "past": 3,
+    "tooFar": 0,
+    "hidden": 0,
+    "confirmedRules": 0,
+    "listings": 9
+  },
+  "newEvents": [
+    "6 [game-cafe] Local Creator's Night (rd-redding)",
+    "6 [seasonal] Fleet Feet Santa Run (rd-redding)",
+    "6 [seasonal] Simmer Pot Bags and Fire Disc Workshop (rd-redding)",
+    "6 [talk-lecture] Science Saturday: Exploring the Wonders of Cold (rd-turtle-bay)",
+    "8 [theater] California Dance Company's: A Christmas Classic (rd-downtown-redding)",
+    "6 [seasonal] Mosaics with Angie (rd-turtle-bay)"
+  ],
+  "rejected": [
+    "0 StoryWalk: Storybook walk, likely family-only",
+    "0 Conversations of Hope: Peer support group for survivors, not a date"
+  ],
+  "confirmedRules": [],
+  "unknownZones": [],
+  "totals": {
+    "events": 14,
+    "next14Days": 13
+  },
+  "usage": {
+    "calls": 4,
+    "inputTokens": 9218,
+    "outputTokens": 28690,
+    "cacheReadTokens": 0,
+    "cacheWriteTokens": 14463,
+    "estimatedCostUsd": 0.0171
+  },
+  "warnings": [
+    "only 13 date-worthy events in the next 14 days (target 25). If this lasts three days, add sources before loosening the bar."
+  ],
+  "finishedAt": "2026-12-19T17:05:06.438Z"
+}

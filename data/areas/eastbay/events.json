@@ -1,296 +1,6 @@
 {
-  "generatedAt": "2026-12-18T17:44:07.134Z",
+  "generatedAt": "2026-12-19T17:02:47.405Z",
   "events": [
-    {
-      "id": "ev-d8e654c113",
-      "kind": "farmers-market",
-      "title": "Richmond Certified Farmers' Market",
-      "occurrences": [
-        {
-          "start": "2026-12-18T15:00:00.000Z",
-          "end": "2026-12-18T21:00:00.000Z"
-        }
-      ],
-      "venue": "Civic Center Plaza",
-      "address": "Civic Center Plaza, Richmond",
-      "city": "Richmond",
-      "neighborhood": null,
-      "zone": "richmond",
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "outside",
-      "vibes": [
-        "chill",
-        "social"
-      ],
-      "minutes": null,
-      "dateScore": 6,
-      "summary": "A weekly Friday farmers market at Civic Center Plaza with affordable fruit and vegetables.",
-      "url": "https://www.pointrichmond.com/event/richmond-certified-farmers-market-28/",
-      "source": "point-richmond",
-      "sponsored": false,
-      "firstSeen": "2026-12-11"
-    },
-    {
-      "id": "ev-b4721f25a9",
-      "kind": "guided-walk",
-      "title": "Explore Conifers of the Garden",
-      "occurrences": [
-        {
-          "start": "2026-12-18T20:15:00.000Z",
-          "end": "2026-12-18T21:30:00.000Z"
-        }
-      ],
-      "venue": "UC Botanical Garden",
-      "address": "200 Centennial Dr, Berkeley",
-      "city": "Berkeley",
-      "neighborhood": null,
-      "zone": "uc-berkeley",
-      "lat": 37.87567,
-      "lng": -122.23924,
-      "cost": {
-        "free": false,
-        "minPerPerson": 5,
-        "maxPerPerson": 20,
-        "note": null
-      },
-      "rsvpRequired": true,
-      "setting": "either",
-      "vibes": [
-        "chill",
-        "adventurous"
-      ],
-      "minutes": null,
-      "dateScore": 7,
-      "summary": "A slideshow on unusual conifers, then a guided or self-guided walk through the UC Botanical Garden.",
-      "url": "https://botanicalgarden.berkeley.edu/event/explore-conifers-of-the-garden/",
-      "source": "uc-botanical-garden",
-      "sponsored": false,
-      "firstSeen": "2026-12-11"
-    },
-    {
-      "id": "ev-d5e6e3249e",
-      "kind": "food-truck-night",
-      "title": "Friday Nights at OMCA with Off The Grid",
-      "occurrences": [
-        {
-          "start": "2026-12-19T01:00:00.000Z",
-          "end": "2026-12-19T05:00:00.000Z"
-        }
-      ],
-      "venue": "Oakland Museum of California",
-      "address": "1000 Oak St., Oakland",
-      "city": "Oakland",
-      "neighborhood": null,
-      "zone": "oakland-chinatown",
-      "lat": 37.7981254,
-      "lng": -122.2645611,
-      "cost": {
-        "free": true,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "either",
-      "vibes": [
-        "social",
-        "chill"
-      ],
-      "minutes": null,
-      "dateScore": 8,
-      "summary": "Season launch party at OMCA with live music, hands-on activities and Off the Grid food.",
-      "url": "https://www.visitoakland.com/event/friday-nights-at-omca-with-off-the-grid/32416/",
-      "source": "visit-oakland",
-      "sponsored": false,
-      "firstSeen": "2026-12-15"
-    },
-    {
-      "id": "ev-bfec53d05b",
-      "kind": "holiday-market-lights",
-      "title": "Garden of D'Lights Themed Night: Holiday Sweater Night",
-      "occurrences": [
-        {
-          "start": "2026-12-19T01:30:00.000Z",
-          "end": "2026-12-19T04:00:00.000Z"
-        }
-      ],
-      "venue": "Ruth Bancroft Garden",
-      "address": "1552 Bancroft Road, Walnut Creek",
-      "city": "Walnut Creek",
-      "neighborhood": null,
-      "zone": "walnut-creek",
-      "lat": 37.923495,
-      "lng": -122.036327,
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": true,
-      "setting": "outside",
-      "vibes": [
-        "social",
-        "romantic"
-      ],
-      "minutes": null,
-      "dateScore": 8,
-      "summary": "Ugly sweater night among thousands of garden lights, with hot cocoa and spiced wine.",
-      "url": "https://www.ruthbancroftgarden.org/event/garden-of-dlights-themed-night-holiday-sweater-night/",
-      "source": "ruth-bancroft-garden",
-      "sponsored": false,
-      "firstSeen": "2026-12-11"
-    },
-    {
-      "id": "ev-d0dfe2adca",
-      "kind": "live-music-free",
-      "title": "Nights of Wonder 2026: Billie Holiday Xmas Jazz Concert + Night Market Under the Redwoods",
-      "occurrences": [
-        {
-          "start": "2026-12-19T02:00:00.000Z",
-          "end": "2026-12-19T05:00:00.000Z"
-        }
-      ],
-      "venue": "Under the Redwoods",
-      "address": "Clay Street between Montgomery and Sansome, San Francisco",
-      "city": "SF",
-      "neighborhood": null,
-      "zone": "san-francisco",
-      "cost": {
-        "free": true,
-        "minPerPerson": 0,
-        "maxPerPerson": 0,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "outside",
-      "vibes": [
-        "romantic",
-        "social"
-      ],
-      "minutes": null,
-      "dateScore": 9,
-      "summary": "Free Billie Holiday Christmas jazz concert at an outdoor night market under the redwoods.",
-      "url": "https://sf.funcheap.com/nights-of-wonder-2026-billie-holiday-xmas-jazz-concert-night-market-under-the-redwoods-sf/",
-      "source": "funcheap",
-      "sponsored": false,
-      "firstSeen": "2026-12-15"
-    },
-    {
-      "id": "ev-b6d0c6ba37",
-      "kind": "theater",
-      "title": "Ninotchka",
-      "occurrences": [
-        {
-          "start": "2026-12-19T03:00:00.000Z",
-          "end": "2026-12-19T05:00:00.000Z"
-        }
-      ],
-      "venue": "BAMPFA",
-      "address": "2155 Center Street, Berkeley",
-      "city": "Berkeley",
-      "neighborhood": null,
-      "zone": "downtown-berkeley",
-      "lat": 37.87095,
-      "lng": -122.2664,
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": true,
-      "setting": "inside",
-      "vibes": [
-        "romantic",
-        "social"
-      ],
-      "minutes": null,
-      "dateScore": 8,
-      "summary": "A Cold War comedy where a stern Soviet commissar falls for a dashing capitalist.",
-      "url": "https://bampfa.org/event/ninotchka",
-      "source": "bampfa",
-      "sponsored": false,
-      "firstSeen": "2026-12-11"
-    },
-    {
-      "id": "ev-5b610819a0",
-      "kind": "comedy-show",
-      "title": "HELLA510 Oakland Comedy Nights",
-      "occurrences": [
-        {
-          "start": "2026-12-19T03:00:00.000Z"
-        }
-      ],
-      "venue": "FLUID510",
-      "address": "1544 Broadway, Oakland",
-      "city": "Oakland",
-      "neighborhood": null,
-      "zone": "oakland",
-      "lat": 37.8059696,
-      "lng": -122.269972,
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "chill"
-      ],
-      "minutes": null,
-      "dateScore": 7,
-      "summary": "Weekly Friday 7pm comedy night at FLUID510 in Oakland, with Bay Area and national comics.",
-      "url": "https://www.visitoakland.com/event/hella510-oakland-comedy-nights/36292/",
-      "source": "visit-oakland",
-      "sponsored": false,
-      "firstSeen": "2026-12-15"
-    },
-    {
-      "id": "ev-012b640fbd",
-      "kind": "comedy-show",
-      "title": "Friday Night Funnies",
-      "occurrences": [
-        {
-          "start": "2026-12-19T04:30:00.000Z"
-        }
-      ],
-      "venue": "Quinn's Lighthouse",
-      "address": "1951 Embarcadero, Oakland",
-      "city": "Oakland",
-      "neighborhood": null,
-      "zone": "alameda",
-      "lat": 37.7813531,
-      "lng": -122.2437818,
-      "cost": {
-        "free": false,
-        "minPerPerson": 25,
-        "maxPerPerson": 25,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "chill"
-      ],
-      "minutes": null,
-      "dateScore": 7,
-      "summary": "Standup comedy night in Oakland, voted best comedy night in a local reader's poll.",
-      "url": "https://www.visitoakland.com/event/friday-night-funnies/36243/",
-      "source": "visit-oakland",
-      "sponsored": false,
-      "firstSeen": "2026-12-15"
-    },
     {
       "id": "ev-e18ec483f5",
       "kind": "seasonal",
@@ -325,6 +35,140 @@
       "source": "lawrence-hall-of-science",
       "sponsored": false,
       "firstSeen": "2026-12-13"
+    },
+    {
+      "id": "ev-5b61a517b3",
+      "kind": "live-music-free",
+      "title": "Fil Lorenz Orchestra at Nick's in Pacifica",
+      "occurrences": [
+        {
+          "start": "2026-12-20T03:00:00.000Z",
+          "end": "2026-12-20T06:00:00.000Z"
+        }
+      ],
+      "venue": "Nick's",
+      "address": "100 Rockaway Beach Ave, Pacifica",
+      "city": "Pacifica",
+      "neighborhood": null,
+      "zone": "pacifica",
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "romantic"
+      ],
+      "minutes": null,
+      "dateScore": 9,
+      "summary": "A swing orchestra plays Sinatra, Basie and Ellington with holiday tunes and an open dancefloor.",
+      "url": "https://sf.funcheap.com/fil-lorenz-orchestra-nicks-pacifica/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2026-12-19"
+    },
+    {
+      "id": "ev-d42869f414",
+      "kind": "street-fair",
+      "title": "The Wardrobe Project Flea",
+      "occurrences": [
+        {
+          "start": "2026-12-19T08:00:00.000Z"
+        }
+      ],
+      "venue": "The Wardrobe Project",
+      "city": "Oakland",
+      "neighborhood": null,
+      "zone": "oakland",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "either",
+      "vibes": [
+        "social",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "A monthly vintage and makers market run by an Oakland vintage shop.",
+      "url": "https://www.visitoakland.com/event/the-wardrobe-project-flea/36044/",
+      "source": "visit-oakland",
+      "sponsored": false,
+      "firstSeen": "2026-12-19"
+    },
+    {
+      "id": "ev-ba9529f21b",
+      "kind": "holiday-market-lights",
+      "title": "Winter Outpost Holiday Market at West Oakland's Pacific Pipe",
+      "occurrences": [
+        {
+          "start": "2026-12-19T08:00:00.000Z"
+        }
+      ],
+      "venue": "Pacific Pipe",
+      "city": "Oakland",
+      "neighborhood": "West Oakland",
+      "zone": "oakland",
+      "cost": {
+        "free": true,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "active"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "A free winter market at a large climbing gym, aimed at climbers, runners and hikers.",
+      "url": "https://www.visitoakland.com/event/winter-outpost-holiday-market-at-west-oaklands-pacific-pipe/36223/",
+      "source": "visit-oakland",
+      "sponsored": false,
+      "firstSeen": "2026-12-19"
+    },
+    {
+      "id": "ev-242dc6e8bf",
+      "kind": "live-music",
+      "title": "YG with Mozzy",
+      "occurrences": [
+        {
+          "start": "2026-12-19T08:00:00.000Z"
+        }
+      ],
+      "venue": null,
+      "city": "Oakland",
+      "neighborhood": null,
+      "zone": "oakland",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "adventurous"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "A rap concert by YG and Mozzy rooted in California hip-hop.",
+      "url": "https://www.visitoakland.com/event/yg-with-mozzy/36252/",
+      "source": "visit-oakland",
+      "sponsored": false,
+      "firstSeen": "2026-12-19"
     },
     {
       "id": "ev-356c16cb48",
@@ -1374,6 +1218,107 @@
       "firstSeen": "2026-12-17"
     },
     {
+      "id": "ev-ca39d43514",
+      "kind": "holiday-market-lights",
+      "title": "Sucka Flea Lower Haight Holiday Market",
+      "occurrences": [
+        {
+          "start": "2026-12-20T19:00:00.000Z",
+          "end": "2026-12-21T01:00:00.000Z"
+        }
+      ],
+      "venue": "Peacock Lounge",
+      "address": "552 Haight St, San Francisco",
+      "city": null,
+      "neighborhood": "Lower Haight",
+      "zone": "sf-lower-haight",
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "either",
+      "vibes": [
+        "social",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "A holiday market of vintage finds, crafts and food in the Lower Haight.",
+      "url": "https://sf.funcheap.com/sucka-flea-haight-holiday-market/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2026-12-19"
+    },
+    {
+      "id": "ev-2566592aa9",
+      "kind": "cooking-class",
+      "title": "A Flower.Crown Workshop - Bloom & Adorn",
+      "occurrences": [
+        {
+          "start": "2026-12-20T08:00:00.000Z"
+        }
+      ],
+      "venue": null,
+      "city": "Oakland",
+      "neighborhood": null,
+      "zone": "oakland",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "cozy"
+      ],
+      "minutes": 90,
+      "dateScore": 6,
+      "summary": "A 90-minute hands-on workshop to make a flower crown with a glue gun.",
+      "url": "https://www.visitoakland.com/event/a-flower-crown-workshop-bloom-%26-adorn/33587/",
+      "source": "visit-oakland",
+      "sponsored": false,
+      "firstSeen": "2026-12-19"
+    },
+    {
+      "id": "ev-972364b565",
+      "kind": "live-music",
+      "title": "FIRST SUNDAY SHOWTIME JAZZ and R&B CELEBRITY SUPPER CLUB",
+      "occurrences": [
+        {
+          "start": "2026-12-20T08:00:00.000Z"
+        }
+      ],
+      "venue": "Dragon Gate",
+      "city": "Oakland",
+      "neighborhood": "Jack London Square",
+      "zone": "oakland",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "romantic",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "A recurring Sunday jazz and R&B supper club at Dragon Gate in Jack London Square.",
+      "url": "https://www.visitoakland.com/event/first-sunday-showtime-jazz-and-r%26b-celebrity-supper-club/35488/",
+      "source": "visit-oakland",
+      "sponsored": false,
+      "firstSeen": "2026-12-19"
+    },
+    {
       "id": "ev-69444b7d31",
       "kind": "theater",
       "title": "The Shop Around the Corner",
@@ -1933,6 +1878,41 @@
       "firstSeen": "2026-12-13"
     },
     {
+      "id": "ev-dd8ab472b3",
+      "kind": "seasonal",
+      "title": "NYE Celebration: Bubbles and More at A Grape in the Fog",
+      "occurrences": [
+        {
+          "start": "2027-01-01T01:00:00.000Z",
+          "end": "2027-01-01T05:00:00.000Z"
+        }
+      ],
+      "venue": "A Grape in the Fog",
+      "address": "400 Old County Rd, Pacifica",
+      "city": null,
+      "neighborhood": null,
+      "zone": "unknown",
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": null
+      },
+      "rsvpRequired": true,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "romantic"
+      ],
+      "minutes": null,
+      "dateScore": 9,
+      "summary": "A New Year's Eve party with bubbles, live music and bring-your-own food, 5 to 9 PM.",
+      "url": "https://sf.funcheap.com/nye-celebration-bubbles-grape-fog/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2026-12-19"
+    },
+    {
       "id": "ev-957d7dd068",
       "kind": "dance",
       "title": "Midnight at Nine: New Year's Eve at Park Station",
@@ -2103,6 +2083,40 @@
       "source": "ruth-bancroft-garden",
       "sponsored": false,
       "firstSeen": "2026-12-11"
+    },
+    {
+      "id": "ev-bbbcfaf48d",
+      "kind": "dance",
+      "title": "NYE Do-Over: Bootie Mashup",
+      "occurrences": [
+        {
+          "start": "2027-01-03T05:00:00.000Z"
+        }
+      ],
+      "venue": "The Cat Club",
+      "address": "1190 Folsom Street, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": "Downtown",
+      "zone": "sf-union-square",
+      "cost": {
+        "free": false,
+        "minPerPerson": 10,
+        "maxPerPerson": 10,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "active"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "A second New Year's Eve party with a DJ, midnight countdown and confetti for $10.",
+      "url": "https://sf.funcheap.com/nye-doover-bootie-mashup/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2026-12-19"
     },
     {
       "id": "ev-804fba134d",
@@ -2290,6 +2304,78 @@
       "firstSeen": "2026-12-18"
     },
     {
+      "id": "ev-46c1958e2d",
+      "kind": "seasonal",
+      "title": "Almaden Valley Athletic Club's Annual New Year Kickoff Event",
+      "occurrences": [
+        {
+          "start": "2027-01-09T17:00:00.000Z",
+          "end": "2027-01-09T21:00:00.000Z"
+        }
+      ],
+      "venue": "Almaden Valley Athletic Club",
+      "address": "5400 Camden Avenue, San Jose",
+      "city": null,
+      "neighborhood": null,
+      "zone": "unknown",
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": "Event is free. RSVP is required."
+      },
+      "rsvpRequired": true,
+      "setting": "either",
+      "vibes": [
+        "active",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "An annual New Year movement event open to members, nonmembers and families.",
+      "url": "https://sf.funcheap.com/almaden-valley-athletic-clubs-annual-year-kickoff-event/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2026-12-19"
+    },
+    {
+      "id": "ev-3f59522c2f",
+      "kind": "talk-lecture",
+      "title": "Presentation: San Francisco Beginnings of Korean American Immigration -",
+      "occurrences": [
+        {
+          "start": "2027-01-09T22:00:00.000Z",
+          "end": "2027-01-09T23:30:00.000Z"
+        }
+      ],
+      "venue": "San Francisco Public Library (Main)",
+      "address": "100 Larkin Street, San Francisco",
+      "city": null,
+      "neighborhood": null,
+      "zone": "sf-civic-center",
+      "lat": 37.77919,
+      "lng": -122.41578,
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "chill",
+        "cozy"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "A short presentation on how Korean immigration to San Francisco began.",
+      "url": "https://sf.funcheap.com/presentation-san-francisco-beginnings-korean-american-immigration/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2026-12-19"
+    },
+    {
       "id": "hand-bpw-2027-01-09",
       "kind": "guided-walk",
       "title": "Solano Northbrae Walk",
@@ -2360,39 +2446,39 @@
       "firstSeen": "2026-12-18"
     },
     {
-      "id": "ev-85bd6e2761",
-      "kind": "theater",
-      "title": "\"Metropolis\" 100 Years Later: Free Silent Sci-Fi Classic from 1927",
+      "id": "ev-638d54a24f",
+      "kind": "talk-lecture",
+      "title": "Author: Sung Sohn - The Legacy of Korean Independence and Pan-Asian Solidarity in San Francisco",
       "occurrences": [
         {
           "start": "2027-01-14T02:00:00.000Z",
-          "end": "2027-01-14T04:00:00.000Z"
+          "end": "2027-01-14T03:30:00.000Z"
         }
       ],
-      "venue": "Goethe-Institut San Francisco",
-      "address": "657 Howard Street San Francisco",
-      "city": "San Francisco",
-      "neighborhood": "Downtown San Francisco",
-      "zone": "sf-union-square",
+      "venue": "San Francisco Public Library (Main) - Koret Auditorium",
+      "address": "100 Larkin Street, San Francisco",
+      "city": null,
+      "neighborhood": null,
+      "zone": "san-francisco",
       "cost": {
         "free": true,
         "minPerPerson": 0,
         "maxPerPerson": 0,
-        "note": "Free and open to the public"
+        "note": "This program is drop-in."
       },
       "rsvpRequired": false,
       "setting": "inside",
       "vibes": [
-        "cozy",
-        "romantic"
+        "chill",
+        "cozy"
       ],
       "minutes": null,
       "dateScore": 8,
-      "summary": "Free screening of the 1927 silent sci-fi classic Metropolis, marking its centenary.",
-      "url": "https://sf.funcheap.com/metropolis-100-years-free-silent-scifi-classic-1927-sf/",
+      "summary": "An author talks about early Korean immigrants and independence activism in San Francisco.",
+      "url": "https://sf.funcheap.com/author-sung-sohnthe-legacy-korean-independence-panasian-solidarity-san-francisco/",
       "source": "funcheap",
       "sponsored": false,
-      "firstSeen": "2026-12-18"
+      "firstSeen": "2026-12-19"
     },
     {
       "id": "ev-0cf794659e",
@@ -2442,6 +2528,41 @@
       "source": "funcheap",
       "sponsored": false,
       "firstSeen": "2026-12-17"
+    },
+    {
+      "id": "ev-85bd6e2761",
+      "kind": "theater",
+      "title": "\"Metropolis\" 100 Years Later: Free Silent Sci-Fi Classic from 1927",
+      "occurrences": [
+        {
+          "start": "2027-01-14T02:00:00.000Z",
+          "end": "2027-01-14T04:00:00.000Z"
+        }
+      ],
+      "venue": "Goethe-Institut San Francisco",
+      "address": "657 Howard Street San Francisco",
+      "city": "San Francisco",
+      "neighborhood": "Downtown San Francisco",
+      "zone": "sf-union-square",
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": "Free and open to the public"
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "cozy",
+        "romantic"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "Free screening of the 1927 silent sci-fi classic Metropolis, marking its centenary.",
+      "url": "https://sf.funcheap.com/metropolis-100-years-free-silent-scifi-classic-1927-sf/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2026-12-18"
     },
     {
       "id": "ev-8b30dc7717",
@@ -2522,41 +2643,6 @@
       "firstSeen": "2026-12-18"
     },
     {
-      "id": "ev-f789de1a43",
-      "kind": "game-cafe",
-      "title": "Video Game Music Jam + Magic: The Gathering",
-      "occurrences": [
-        {
-          "start": "2027-01-21T02:00:00.000Z",
-          "end": "2027-01-21T05:00:00.000Z"
-        }
-      ],
-      "venue": "Savoy Tivoli",
-      "address": "1434 Grant Ave, San Francisco",
-      "city": "San Francisco",
-      "neighborhood": null,
-      "zone": "san-francisco",
-      "cost": {
-        "free": true,
-        "minPerPerson": 0,
-        "maxPerPerson": 0,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "chill"
-      ],
-      "minutes": null,
-      "dateScore": 7,
-      "summary": "Free night of playing video game music together, plus a Magic: The Gathering session.",
-      "url": "https://sf.funcheap.com/video-game-music-jam-magic-gathering-sf/",
-      "source": "funcheap",
-      "sponsored": false,
-      "firstSeen": "2026-12-18"
-    },
-    {
       "id": "ev-0531c3569c",
       "kind": "cooking-class",
       "title": "Free Art Workshop: Reimagined Landscape Collage",
@@ -2594,6 +2680,41 @@
       "firstSeen": "2026-12-15"
     },
     {
+      "id": "ev-f789de1a43",
+      "kind": "game-cafe",
+      "title": "Video Game Music Jam + Magic: The Gathering",
+      "occurrences": [
+        {
+          "start": "2027-01-21T02:00:00.000Z",
+          "end": "2027-01-21T05:00:00.000Z"
+        }
+      ],
+      "venue": "Savoy Tivoli",
+      "address": "1434 Grant Ave, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "san-francisco",
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "Free night of playing video game music together, plus a Magic: The Gathering session.",
+      "url": "https://sf.funcheap.com/video-game-music-jam-magic-gathering-sf/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2026-12-18"
+    },
+    {
       "id": "hand-bpw-2027-01-23",
       "kind": "guided-walk",
       "title": "Berkeley in the '60s",
@@ -2625,40 +2746,6 @@
       "url": "https://www.berkeleypaths.org/upcoming-events/2027/1/23/berkeley-in-the-60s",
       "source": "berkeley-path-wanderers",
       "firstSeen": "2026-12-11"
-    },
-    {
-      "id": "ev-a52f5a734a",
-      "kind": "theater",
-      "title": "\"Holofiction\": Free Wordless Film Montage of 3,000+ Works",
-      "occurrences": [
-        {
-          "start": "2027-01-28T02:00:00.000Z",
-          "end": "2027-01-28T04:00:00.000Z"
-        }
-      ],
-      "venue": "Goethe-Institut San Francisco",
-      "address": "657 Howard Street San Francisco",
-      "city": "San Francisco",
-      "neighborhood": "Downtown San Francisco",
-      "zone": "sf-union-square",
-      "cost": {
-        "free": true,
-        "minPerPerson": 0,
-        "maxPerPerson": 0,
-        "note": "Free and open to the public"
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "chill"
-      ],
-      "minutes": null,
-      "dateScore": 7,
-      "summary": "Free screening of a wordless film montage of over 3,000 works, about cinema and the Holocaust.",
-      "url": "https://sf.funcheap.com/holofiction-free-wordless-film-montage-3000-works-sf/",
-      "source": "funcheap",
-      "sponsored": false,
-      "firstSeen": "2026-12-18"
     },
     {
       "id": "ev-cdb0e5c24a",
@@ -2696,6 +2783,40 @@
       "source": "funcheap",
       "sponsored": false,
       "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "ev-a52f5a734a",
+      "kind": "theater",
+      "title": "\"Holofiction\": Free Wordless Film Montage of 3,000+ Works",
+      "occurrences": [
+        {
+          "start": "2027-01-28T02:00:00.000Z",
+          "end": "2027-01-28T04:00:00.000Z"
+        }
+      ],
+      "venue": "Goethe-Institut San Francisco",
+      "address": "657 Howard Street San Francisco",
+      "city": "San Francisco",
+      "neighborhood": "Downtown San Francisco",
+      "zone": "sf-union-square",
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": "Free and open to the public"
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "Free screening of a wordless film montage of over 3,000 works, about cinema and the Holocaust.",
+      "url": "https://sf.funcheap.com/holofiction-free-wordless-film-montage-3000-works-sf/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2026-12-18"
     },
     {
       "id": "ev-2c48d69a6a",
