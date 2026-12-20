@@ -742,5 +742,45 @@
       "location": "Final Draft Brewing Company, 1600 California St, Redding"
     },
     "fetchedAt": "2026-12-19T22:56:41.031Z"
+  },
+  {
+    "id": "ef9b2bfc92b1",
+    "title": "ABC to Drawing",
+    "url": "https://aclibrary.bibliocommons.com/events/6a57b0cbdaaaf4f51a1fd903",
+    "sourceId": "dublin-library",
+    "sourceName": "Dublin Library",
+    "rssCategories": [
+      "Arts, Crafts, & How-To",
+      "Kids",
+      "English"
+    ],
+    "publishedAt": null,
+    "description": "Welcome to ABC to Drawing! Drawing is made easy with writing ABCs and 123s. Learn new drawing skills while working on writing letters and numbers. Kids ages 3-7 are invited to join a mother/daughter duo that are passionate about drawing in this free workshop. Limited to 24 kids per session. All supplies will be provided. Library staff may take photos, videos, or audio recordings at our events. Please tell us if you do not wish to be photographed, video-recorded, or audio-recorded. We will always respect your requests. An ASL (American Sign Language) interpreter or closed captioning can be...",
+    "imageUrl": "https://aclibrary.bibliocommons.com/events/uploads/images/full/4e7b26c4d7d0a5579d0e7eb33de6f555/ArtsCraftsHowto.png",
+    "event": {
+      "date": "2027-01-10",
+      "startMin": 840,
+      "endMin": 900,
+      "location": "Dublin Library, 200 Civic Plaza, Dublin, CA"
+    },
+    "fetchedAt": "2026-12-20T04:45:49.003Z"
+  },
+  {
+    "id": "a950d3d96f03:2026-12-19",
+    "title": "Xtreme Music Bingo at the Taphouse",
+    "url": "https://visitredding.com/events-in-redding-ca/xtreme-music-bingo-at-the-taphouse/",
+    "sourceId": "visitredding",
+    "sourceName": "Visit Redding events",
+    "rssCategories": [],
+    "publishedAt": "2026-04-21T21:16:15.000Z",
+    "description": "",
+    "pageRead": true,
+    "event": {
+      "date": "2026-12-19",
+      "startMin": null,
+      "endMin": null,
+      "location": "Fall River Brewing Co. Taphouse, 1030 E Cypress Ave suite d, Redding"
+    },
+    "fetchedAt": "2026-12-20T04:45:49.003Z"
   }
 ]
