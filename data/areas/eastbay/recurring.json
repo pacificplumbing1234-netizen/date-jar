@@ -313,9 +313,7 @@
     "monthsOff": [],
     "seasonStart": null,
     "seasonEnd": null,
-    "confirmedDates": [
-      "2026-12-19"
-    ]
+    "confirmedDates": []
   },
   {
     "id": "downtown-berkeley-saturday-farmers-market",
@@ -479,7 +477,7 @@
     "exceptions": [
       "2026-12-27"
     ],
-    "lastConfirmed": "2026-12-13",
+    "lastConfirmed": "2026-12-20",
     "confirmPattern": "jack london square farmers market",
     "summary": "Sunday waterfront farmers market with produce and prepared food.",
     "note": "Page lists Dec 27 as an excluded date. Page does not say whether it runs year round.",
@@ -495,7 +493,9 @@
     "monthsOff": [],
     "seasonStart": null,
     "seasonEnd": null,
-    "confirmedDates": []
+    "confirmedDates": [
+      "2026-12-20"
+    ]
   },
   {
     "id": "alameda-point-antiques-faire",

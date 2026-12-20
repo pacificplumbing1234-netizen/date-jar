@@ -1,291 +1,11 @@
 {
-  "generatedAt": "2026-12-19T17:02:47.405Z",
+  "generatedAt": "2026-12-20T17:20:44.361Z",
   "events": [
-    {
-      "id": "ev-e18ec483f5",
-      "kind": "seasonal",
-      "title": "Winter Weeks",
-      "occurrences": [
-        {
-          "start": "2026-12-19T08:00:00.000Z"
-        }
-      ],
-      "venue": "Lawrence Hall of Science",
-      "address": "1 Centennial Drive, Berkeley",
-      "city": "Berkeley",
-      "neighborhood": null,
-      "zone": "uc-berkeley",
-      "lat": 37.87949,
-      "lng": -122.24697,
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "either",
-      "vibes": [
-        "social"
-      ],
-      "minutes": null,
-      "dateScore": 6,
-      "summary": "Lawrence Hall of Science hosts its annual Winter Weeks, a seasonal celebration built around science activities.",
-      "url": "https://lawrencehallofscience.org/events/winter-weeks-2026/",
-      "source": "lawrence-hall-of-science",
-      "sponsored": false,
-      "firstSeen": "2026-12-13"
-    },
-    {
-      "id": "ev-5b61a517b3",
-      "kind": "live-music-free",
-      "title": "Fil Lorenz Orchestra at Nick's in Pacifica",
-      "occurrences": [
-        {
-          "start": "2026-12-20T03:00:00.000Z",
-          "end": "2026-12-20T06:00:00.000Z"
-        }
-      ],
-      "venue": "Nick's",
-      "address": "100 Rockaway Beach Ave, Pacifica",
-      "city": "Pacifica",
-      "neighborhood": null,
-      "zone": "pacifica",
-      "cost": {
-        "free": true,
-        "minPerPerson": 0,
-        "maxPerPerson": 0,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "romantic"
-      ],
-      "minutes": null,
-      "dateScore": 9,
-      "summary": "A swing orchestra plays Sinatra, Basie and Ellington with holiday tunes and an open dancefloor.",
-      "url": "https://sf.funcheap.com/fil-lorenz-orchestra-nicks-pacifica/",
-      "source": "funcheap",
-      "sponsored": false,
-      "firstSeen": "2026-12-19"
-    },
-    {
-      "id": "ev-d42869f414",
-      "kind": "street-fair",
-      "title": "The Wardrobe Project Flea",
-      "occurrences": [
-        {
-          "start": "2026-12-19T08:00:00.000Z"
-        }
-      ],
-      "venue": "The Wardrobe Project",
-      "city": "Oakland",
-      "neighborhood": null,
-      "zone": "oakland",
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "either",
-      "vibes": [
-        "social",
-        "chill"
-      ],
-      "minutes": null,
-      "dateScore": 6,
-      "summary": "A monthly vintage and makers market run by an Oakland vintage shop.",
-      "url": "https://www.visitoakland.com/event/the-wardrobe-project-flea/36044/",
-      "source": "visit-oakland",
-      "sponsored": false,
-      "firstSeen": "2026-12-19"
-    },
-    {
-      "id": "ev-ba9529f21b",
-      "kind": "holiday-market-lights",
-      "title": "Winter Outpost Holiday Market at West Oakland's Pacific Pipe",
-      "occurrences": [
-        {
-          "start": "2026-12-19T08:00:00.000Z"
-        }
-      ],
-      "venue": "Pacific Pipe",
-      "city": "Oakland",
-      "neighborhood": "West Oakland",
-      "zone": "oakland",
-      "cost": {
-        "free": true,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "active"
-      ],
-      "minutes": null,
-      "dateScore": 7,
-      "summary": "A free winter market at a large climbing gym, aimed at climbers, runners and hikers.",
-      "url": "https://www.visitoakland.com/event/winter-outpost-holiday-market-at-west-oaklands-pacific-pipe/36223/",
-      "source": "visit-oakland",
-      "sponsored": false,
-      "firstSeen": "2026-12-19"
-    },
-    {
-      "id": "ev-242dc6e8bf",
-      "kind": "live-music",
-      "title": "YG with Mozzy",
-      "occurrences": [
-        {
-          "start": "2026-12-19T08:00:00.000Z"
-        }
-      ],
-      "venue": null,
-      "city": "Oakland",
-      "neighborhood": null,
-      "zone": "oakland",
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "adventurous"
-      ],
-      "minutes": null,
-      "dateScore": 7,
-      "summary": "A rap concert by YG and Mozzy rooted in California hip-hop.",
-      "url": "https://www.visitoakland.com/event/yg-with-mozzy/36252/",
-      "source": "visit-oakland",
-      "sponsored": false,
-      "firstSeen": "2026-12-19"
-    },
-    {
-      "id": "ev-356c16cb48",
-      "kind": "live-music",
-      "title": "Ritual of Endurance - Yalda Night",
-      "occurrences": [
-        {
-          "start": "2026-12-19T15:00:00.000Z"
-        }
-      ],
-      "venue": "Rhythmix Cultural Works",
-      "address": "2513 Blanding Ave, Alameda",
-      "city": "Alameda",
-      "neighborhood": null,
-      "zone": "alameda",
-      "lat": 37.76945,
-      "lng": -122.23513,
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "romantic",
-        "cozy"
-      ],
-      "minutes": null,
-      "dateScore": 8,
-      "summary": "A winter solstice evening of Persian poetry and music with Mahsa Vahdat and Atabak Elyasi in Alameda.",
-      "url": "https://downtownalameda.com/calendar/ritual-of-endurance-yalda-night/",
-      "source": "downtown-alameda",
-      "sponsored": false,
-      "firstSeen": "2026-12-15"
-    },
-    {
-      "id": "ev-beb9f2cb5a",
-      "kind": "guided-walk",
-      "title": "Wellness Walk - Point Pinole Regional Shoreline",
-      "occurrences": [
-        {
-          "start": "2026-12-19T18:00:00.000Z",
-          "end": "2026-12-19T20:00:00.000Z"
-        }
-      ],
-      "venue": "Point Pinole Regional Shoreline",
-      "address": "5551 Giant Hwy, Richmond",
-      "city": "Richmond",
-      "neighborhood": null,
-      "zone": "richmond",
-      "lat": 37.99575,
-      "lng": -122.35904,
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "outside",
-      "vibes": [
-        "active",
-        "chill"
-      ],
-      "minutes": null,
-      "dateScore": 6,
-      "summary": "A ranger-led walk at Point Pinole covering trail prep, Leave No Trace, and a guided hike.",
-      "url": "https://www.pointrichmond.com/event/wellness-walk-point-pinole-regional-shoreline/",
-      "source": "point-richmond",
-      "sponsored": false,
-      "firstSeen": "2026-12-11"
-    },
-    {
-      "id": "ev-e3d830b1a3",
-      "kind": "botanical-garden",
-      "title": "Tour the Gardens at the Alameda County Agricultural History Center",
-      "occurrences": [
-        {
-          "start": "2026-12-19T18:00:00.000Z",
-          "end": "2026-12-19T22:00:00.000Z"
-        }
-      ],
-      "venue": "Alameda County Agricultural History Center",
-      "city": "Hayward",
-      "neighborhood": null,
-      "zone": "hayward",
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "outside",
-      "vibes": [
-        "chill",
-        "adventurous"
-      ],
-      "minutes": null,
-      "dateScore": 6,
-      "summary": "A guided tour of the gardens at the Alameda County Agricultural History Center in Hayward.",
-      "url": "https://www.haywardrec.org/m/calendar/event/detail/2609",
-      "source": "hayward-rec",
-      "sponsored": false,
-      "firstSeen": "2026-12-15"
-    },
     {
       "id": "ev-41fb810c30",
       "kind": "holiday-market-lights",
       "title": "Very Merry Valencia: Free Snowy Holiday Weekend in the Mission",
       "occurrences": [
-        {
-          "start": "2026-12-19T20:00:00.000Z",
-          "end": "2026-12-20T04:00:00.000Z"
-        },
         {
           "start": "2026-12-20T08:00:00.000Z"
         }
@@ -316,13 +36,85 @@
       "firstSeen": "2026-12-16"
     },
     {
-      "id": "ev-261d782251",
-      "kind": "talk-lecture",
-      "title": "Gallery Chats at OMCA",
+      "id": "ev-2566592aa9",
+      "kind": "cooking-class",
+      "title": "A Flower.Crown Workshop - Bloom & Adorn",
       "occurrences": [
         {
-          "start": "2026-12-19T21:00:00.000Z",
-          "end": "2026-12-19T23:00:00.000Z"
+          "start": "2026-12-20T22:00:00.000Z",
+          "end": "2026-12-20T23:30:00.000Z"
+        }
+      ],
+      "venue": "Mannequin Madness",
+      "city": "Oakland",
+      "neighborhood": null,
+      "zone": "oakland",
+      "lat": 37.8043514,
+      "lng": -122.2711639,
+      "cost": {
+        "free": false,
+        "minPerPerson": 40,
+        "maxPerPerson": 60,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "cozy"
+      ],
+      "minutes": 90,
+      "dateScore": 6,
+      "summary": "A 90-minute hands-on workshop to make a flower crown with a glue gun.",
+      "url": "https://www.visitoakland.com/event/a-flower-crown-workshop-bloom-%26-adorn/33587/",
+      "source": "visit-oakland",
+      "sponsored": false,
+      "firstSeen": "2026-12-19"
+    },
+    {
+      "id": "ev-972364b565",
+      "kind": "live-music",
+      "title": "FIRST SUNDAY SHOWTIME JAZZ and R&B CELEBRITY SUPPER CLUB",
+      "occurrences": [
+        {
+          "start": "2026-12-20T23:00:00.000Z",
+          "end": "2026-12-21T05:00:00.000Z"
+        }
+      ],
+      "venue": "Dragon Gate",
+      "address": "1 Franklin St, Oakland",
+      "city": "Oakland",
+      "neighborhood": "Jack London Square",
+      "zone": "jack-london-square",
+      "lat": 37.7935672,
+      "lng": -122.2762293,
+      "cost": {
+        "free": false,
+        "minPerPerson": 30,
+        "maxPerPerson": 30,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "romantic",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "A recurring Sunday jazz and R&B supper club at Dragon Gate in Jack London Square.",
+      "url": "https://www.visitoakland.com/event/first-sunday-showtime-jazz-and-r%26b-celebrity-supper-club/35488/",
+      "source": "visit-oakland",
+      "sponsored": false,
+      "firstSeen": "2026-12-19"
+    },
+    {
+      "id": "ev-2e21819510",
+      "kind": "gallery-opening",
+      "title": "Calli: The Art of Xicanx Peoples",
+      "occurrences": [
+        {
+          "start": "2026-12-20T08:00:00.000Z"
         }
       ],
       "venue": "Oakland Museum of California",
@@ -341,288 +133,37 @@
       "rsvpRequired": false,
       "setting": "inside",
       "vibes": [
-        "chill",
-        "social"
-      ],
-      "minutes": null,
-      "dateScore": 6,
-      "summary": "Conversational gallery walk with OMCA facilitators who take your questions.",
-      "url": "https://www.visitoakland.com/event/gallery-chats-at-omca/33286/",
-      "source": "visit-oakland",
-      "sponsored": false,
-      "firstSeen": "2026-12-16"
-    },
-    {
-      "id": "ev-8cbbe91a7d",
-      "kind": "seasonal",
-      "title": "San Francisco Gay Men's Chorus: Holiday Spectacular 2026!",
-      "occurrences": [
-        {
-          "start": "2026-12-19T21:00:00.000Z",
-          "end": "2026-12-19T22:00:00.000Z"
-        },
-        {
-          "start": "2026-12-20T01:00:00.000Z",
-          "end": "2026-12-20T02:00:00.000Z"
-        }
-      ],
-      "venue": "Zellerbach Hall",
-      "city": "Berkeley",
-      "neighborhood": null,
-      "zone": "uc-berkeley",
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "cozy"
-      ],
-      "minutes": null,
-      "dateScore": 7,
-      "summary": "San Francisco Gay Men's Chorus holiday show at Zellerbach Hall with campy sketches and seasonal songs.",
-      "url": "https://events.berkeley.edu/calperfs/event/323617-san-francisco-gay-mens-chorus-holiday-spectacular",
-      "source": "ucb-arts",
-      "sponsored": false,
-      "firstSeen": "2026-12-11"
-    },
-    {
-      "id": "ev-7e72cdc991",
-      "kind": "street-fair",
-      "title": "Saturday @ The Avenue: Holiday Edition",
-      "occurrences": [
-        {
-          "start": "2026-12-19T21:00:00.000Z",
-          "end": "2026-12-20T01:00:00.000Z"
-        }
-      ],
-      "venue": "Alameda Avenue",
-      "address": "2324 Alameda Avenue",
-      "city": "Alameda",
-      "neighborhood": null,
-      "zone": "park-street-alameda",
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "outside",
-      "vibes": [
-        "social",
         "chill"
       ],
       "minutes": null,
       "dateScore": 6,
-      "summary": "A holiday vendor market with live music and games on Alameda Avenue in Alameda.",
-      "url": "https://downtownalameda.com/calendar/saturday-the-avenue-holiday-edition-3/",
-      "source": "downtown-alameda",
-      "sponsored": false,
-      "firstSeen": "2026-12-15"
-    },
-    {
-      "id": "hand-bpw-2026-12-19",
-      "kind": "guided-walk",
-      "title": "Murals, History and Poetry Walk",
-      "occurrences": [
-        {
-          "start": "2026-12-19T22:00:00.000Z",
-          "end": "2026-12-20T00:00:00.000Z"
-        }
-      ],
-      "venue": "Ohlone Park",
-      "city": "Berkeley",
-      "neighborhood": null,
-      "zone": "downtown-berkeley",
-      "cost": {
-        "free": true,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "outside",
-      "vibes": [
-        "chill",
-        "adventurous"
-      ],
-      "minutes": 120,
-      "dateScore": 8,
-      "summary": "A free guided walk from Ohlone Park through downtown Berkeley, past murals, sidewalk poetry and landmark buildings.",
-      "url": "https://www.berkeleypaths.org/upcoming-events/2027/1/1/murals-history-poetry-walk",
-      "source": "berkeley-path-wanderers",
-      "firstSeen": "2026-12-11"
-    },
-    {
-      "id": "ev-05e5383851",
-      "kind": "seasonal",
-      "title": "Temescal Arts Community Presents: Holiday Fun & Art Show",
-      "occurrences": [
-        {
-          "start": "2026-12-19T22:00:00.000Z",
-          "end": "2026-12-20T01:00:00.000Z"
-        }
-      ],
-      "venue": "MacArthur Commons",
-      "city": "Oakland",
-      "neighborhood": null,
-      "zone": "temescal",
-      "cost": {
-        "free": true,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "either",
-      "vibes": [
-        "social",
-        "chill"
-      ],
-      "minutes": null,
-      "dateScore": 7,
-      "summary": "A free holiday art show and fun afternoon with local artists at MacArthur Commons in Oakland.",
-      "url": "https://temescaldistrict.org/events/temescal-arts-community-presents-holiday-fun-art-show/",
-      "source": "temescal-district",
-      "sponsored": false,
-      "firstSeen": "2026-12-15"
-    },
-    {
-      "id": "ev-62cfb5bcac",
-      "kind": "roller-skating",
-      "title": "Saturdays in the Zone: BCZ Community Skate!",
-      "occurrences": [
-        {
-          "start": "2026-12-19T23:00:00.000Z",
-          "end": "2026-12-20T02:00:00.000Z"
-        }
-      ],
-      "venue": "Liberation Park",
-      "address": "7701 Foothill Boulevard, Oakland",
-      "city": "Oakland",
-      "neighborhood": null,
-      "zone": "downtown-san-leandro",
-      "lat": 37.7413764,
-      "lng": -122.1459219,
-      "cost": {
-        "free": true,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": true,
-      "setting": "outside",
-      "vibes": [
-        "active",
-        "social"
-      ],
-      "minutes": null,
-      "dateScore": 6,
-      "summary": "A free community skate session at Liberation Park in Oakland, weather permitting.",
-      "url": "https://www.visitoakland.com/event/saturdays-in-the-zone%3a-bcz-community-skate!/34051/",
+      "summary": "Opening of an exhibit of Xicanx and Indigenous artworks on healing and liberation.",
+      "url": "https://www.visitoakland.com/event/calli%3a-the-art-of-xicanx-peoples/32605/",
       "source": "visit-oakland",
       "sponsored": false,
-      "firstSeen": "2026-12-17"
+      "firstSeen": "2026-12-20"
     },
     {
-      "id": "ev-b98b083f7c",
-      "kind": "live-music",
-      "title": "A Chanticleer Christmas - Oakland",
-      "occurrences": [
-        {
-          "start": "2026-12-19T23:00:00.000Z"
-        }
-      ],
-      "venue": "The Cathedral of Christ the Light",
-      "address": "The Cathedral of Christ The Light, Oakland",
-      "city": "Oakland",
-      "neighborhood": null,
-      "zone": "uptown-oakland",
-      "lat": 37.8103499,
-      "lng": -122.2631018,
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "romantic",
-        "cozy"
-      ],
-      "minutes": null,
-      "dateScore": 8,
-      "summary": "A holiday concert filling the Cathedral of Christ the Light with seasonal music.",
-      "url": "https://www.visitoakland.com/event/a-chanticleer-christmas-oakland/35707/",
-      "source": "visit-oakland",
-      "sponsored": false,
-      "firstSeen": "2026-12-15"
-    },
-    {
-      "id": "ev-c3e0525697",
-      "kind": "theater",
-      "title": "The Flight of the Eagle",
-      "occurrences": [
-        {
-          "start": "2026-12-19T23:00:00.000Z",
-          "end": "2026-12-20T01:30:00.000Z"
-        }
-      ],
-      "venue": "BAMPFA",
-      "address": "2155 Center Street, Berkeley",
-      "city": "Berkeley",
-      "neighborhood": null,
-      "zone": "downtown-berkeley",
-      "lat": 37.87095,
-      "lng": -122.2664,
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": true,
-      "setting": "inside",
-      "vibes": [
-        "adventurous",
-        "cozy"
-      ],
-      "minutes": null,
-      "dateScore": 7,
-      "summary": "A film about an ill-fated 1897 balloon expedition to the North Pole, starring Max von Sydow.",
-      "url": "https://bampfa.org/event/flight-eagle",
-      "source": "bampfa",
-      "sponsored": false,
-      "firstSeen": "2026-12-11"
-    },
-    {
-      "id": "ev-3f5df8f8e9",
+      "id": "ev-1494b02151",
       "kind": "holiday-market-lights",
-      "title": "For the People Holiday Night Market",
+      "title": "Holigay Queer Market",
       "occurrences": [
         {
-          "start": "2026-12-20T01:00:00.000Z",
-          "end": "2026-12-20T05:00:00.000Z"
+          "start": "2026-12-20T21:00:00.000Z",
+          "end": "2026-12-21T01:00:00.000Z"
         }
       ],
-      "venue": "Understory Oakland",
-      "address": "3340 international blvd, oakland",
+      "venue": "Gold Palm",
+      "address": "1900 Telegraph Avenue, Oakland",
       "city": "Oakland",
-      "neighborhood": null,
-      "zone": "fruitvale",
-      "lat": 37.7768606,
-      "lng": -122.223911,
+      "neighborhood": "Downtown",
+      "zone": "uptown-oakland",
+      "lat": 37.8082133,
+      "lng": -122.2696923,
       "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
         "note": null
       },
       "rsvpRequired": false,
@@ -633,206 +174,66 @@
       ],
       "minutes": null,
       "dateScore": 8,
-      "summary": "Holiday night market in Oakland with small, local, artist-run stalls on December 19.",
-      "url": "https://www.visitoakland.com/event/for-the-people-holiday-night-market/36289/",
+      "summary": "A one day holiday market of LGBTQ+ makers, artists and small vendors downtown.",
+      "url": "https://www.visitoakland.com/event/holigay-queer-market/36290/",
       "source": "visit-oakland",
       "sponsored": false,
-      "firstSeen": "2026-12-16"
+      "firstSeen": "2026-12-20"
     },
     {
-      "id": "ev-2386044163",
+      "id": "ev-14602d5a0d",
       "kind": "live-music",
-      "title": "Fireside Jazz for the Season Concert",
+      "title": "Rachel Breen & Friends",
       "occurrences": [
         {
-          "start": "2026-12-20T01:30:00.000Z",
-          "end": "2026-12-20T02:30:00.000Z"
+          "start": "2026-12-21T01:00:00.000Z",
+          "end": "2026-12-21T02:30:00.000Z"
         }
       ],
-      "venue": "Julia Morgan Hall",
-      "city": "Berkeley",
-      "neighborhood": null,
-      "zone": "berkeley",
-      "cost": {
-        "free": false,
-        "minPerPerson": 40,
-        "maxPerPerson": 45,
-        "note": null
-      },
-      "rsvpRequired": true,
-      "setting": "inside",
-      "vibes": [
-        "cozy",
-        "romantic"
-      ],
-      "minutes": null,
-      "dateScore": 8,
-      "summary": "Warm jazz by John Brothers Piano Company in Julia Morgan Hall, with festive drinks and nibbles first.",
-      "url": "https://botanicalgarden.berkeley.edu/event/fireside-jazz-for-the-season-concert/",
-      "source": "uc-botanical-garden",
-      "sponsored": false,
-      "firstSeen": "2026-12-11"
-    },
-    {
-      "id": "ev-06fa6714f8",
-      "kind": "outdoor-movie",
-      "title": "Nights of Wonder 2026: \"Home Alone\" Outdoor Movie Night + Night Market Under the Redwoods",
-      "occurrences": [
-        {
-          "start": "2026-12-20T02:00:00.000Z",
-          "end": "2026-12-20T05:00:00.000Z"
-        }
-      ],
-      "venue": "Under the Redwoods",
-      "address": "Clay Street between Montgomery and Sansome, San Francisco",
-      "city": "SF",
-      "neighborhood": null,
-      "zone": "san-francisco",
-      "cost": {
-        "free": true,
-        "minPerPerson": 0,
-        "maxPerPerson": 0,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "outside",
-      "vibes": [
-        "cozy",
-        "social"
-      ],
-      "minutes": null,
-      "dateScore": 9,
-      "summary": "Free Home Alone outdoor movie night with a night market under the redwoods.",
-      "url": "https://sf.funcheap.com/nights-of-wonder-2026-home-alone-outdoor-movie-night-night-market-under-the-redwoods-sf/",
-      "source": "funcheap",
-      "sponsored": false,
-      "firstSeen": "2026-12-15"
-    },
-    {
-      "id": "ev-65c413fcc9",
-      "kind": "gallery-opening",
-      "title": "Charles Goldman: Bellow",
-      "occurrences": [
-        {
-          "start": "2026-12-20T02:00:00.000Z",
-          "end": "2026-12-20T05:00:00.000Z"
-        }
-      ],
-      "venue": "The David Ireland House",
-      "address": "500 Capp St., San Francisco",
-      "city": null,
-      "neighborhood": null,
-      "zone": "san-francisco",
-      "cost": {
-        "free": true,
-        "minPerPerson": 0,
-        "maxPerPerson": 0,
-        "note": "Free, Donation optional. RSVP"
-      },
-      "rsvpRequired": true,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "chill"
-      ],
-      "minutes": null,
-      "dateScore": 9,
-      "summary": "Opening reception for BELLOW, a solo show by San Francisco-born artist Charles Goldman, in a small shop room.",
-      "url": "https://sf.funcheap.com/charles-goldman-bellow/",
-      "source": "funcheap",
-      "sponsored": false,
-      "firstSeen": "2026-12-15"
-    },
-    {
-      "id": "ev-363052a523",
-      "kind": "live-music",
-      "title": "2026 Christmas at the Cathedral",
-      "occurrences": [
-        {
-          "start": "2026-12-20T02:00:00.000Z"
-        }
-      ],
-      "venue": "Beebe Memorial Cathedral",
-      "address": "3900 Telegraph Avenue, Oakland",
-      "city": "Oakland",
-      "neighborhood": null,
-      "zone": "temescal",
-      "lat": 37.8280953,
-      "lng": -122.2645025,
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "romantic",
-        "cozy"
-      ],
-      "minutes": null,
-      "dateScore": 8,
-      "summary": "Holiday celebration concert at Beebe Memorial Cathedral in Oakland with seasonal spirit.",
-      "url": "https://www.visitoakland.com/event/2026-christmas-at-the-cathedral/36189/",
-      "source": "visit-oakland",
-      "sponsored": false,
-      "firstSeen": "2026-12-15"
-    },
-    {
-      "id": "ev-5834df3c1c",
-      "kind": "live-music",
-      "title": "Christmas at the Cathedral Featuring Jamal Roberts",
-      "occurrences": [
-        {
-          "start": "2026-12-20T02:00:00.000Z",
-          "end": "2026-12-20T05:00:00.000Z"
-        }
-      ],
-      "venue": "Beebe Memorial Cathedral",
-      "address": "3900 Telegraph Avenue, Oakland",
-      "city": "Oakland",
-      "neighborhood": null,
-      "zone": "temescal",
-      "lat": 37.8280953,
-      "lng": -122.2645025,
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "cozy"
-      ],
-      "minutes": null,
-      "dateScore": 8,
-      "summary": "A Christmas evening at Beebe Memorial Cathedral with 2025 American Idol winner Jamal Roberts and comedian J-Red.",
-      "url": "https://temescaldistrict.org/events/christmas-at-the-cathedral-featuring-jamal-roberts/",
-      "source": "temescal-district",
-      "sponsored": false,
-      "firstSeen": "2026-12-15"
-    },
-    {
-      "id": "ev-01bc87816c",
-      "kind": "live-music",
-      "title": "Candlelight: Christmas Carols on Strings",
-      "occurrences": [
-        {
-          "start": "2026-12-20T02:30:00.000Z",
-          "end": "2026-12-20T03:45:00.000Z"
-        }
-      ],
-      "venue": "First Presbyterian Church of Oakland",
-      "address": "First Presbyterian Church of Oakland",
+      "venue": "Piedmont Piano Company",
+      "address": "1728 San Pablo Ave, Oakland",
       "city": "Oakland",
       "neighborhood": null,
       "zone": "uptown-oakland",
-      "lat": 37.8153967,
-      "lng": -122.2645786,
+      "lat": 37.8076924,
+      "lng": -122.2720349,
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "romantic",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "Two musicians play six sonatas with a holiday twist, a cozy classical evening.",
+      "url": "https://www.visitoakland.com/event/rachel-breen-%26-friends/36166/",
+      "source": "visit-oakland",
+      "sponsored": false,
+      "firstSeen": "2026-12-20"
+    },
+    {
+      "id": "ev-9aeee47bbd",
+      "kind": "live-music",
+      "title": "Robert Glasper - Oakland",
+      "occurrences": [
+        {
+          "start": "2026-12-21T05:00:00.000Z",
+          "end": "2026-12-21T07:00:00.000Z"
+        }
+      ],
+      "venue": "Yoshi's",
+      "address": "510 Embarcadero West, Oakland",
+      "city": "Oakland",
+      "neighborhood": null,
+      "zone": "jack-london-square",
+      "lat": 37.7962134,
+      "lng": -122.2786053,
       "cost": {
         "free": false,
         "minPerPerson": null,
@@ -843,40 +244,40 @@
       "setting": "inside",
       "vibes": [
         "romantic",
-        "cozy"
+        "social"
       ],
       "minutes": null,
       "dateScore": 8,
-      "summary": "Candlelit concert of Christmas carols played on strings in an Oakland location.",
-      "url": "https://www.visitoakland.com/event/candlelight%3a-christmas-carols-on-strings/36069/",
+      "summary": "Pianist Robert Glasper performs an evening show at Yoshi's jazz club in Oakland.",
+      "url": "https://www.visitoakland.com/event/robert-glasper-oakland/36306/",
       "source": "visit-oakland",
       "sponsored": false,
-      "firstSeen": "2026-12-15"
+      "firstSeen": "2026-12-20"
     },
     {
-      "id": "ev-d00a3398b9",
+      "id": "ev-7cb3685025",
       "kind": "theater",
-      "title": "Blade Runner: The Final Cut",
+      "title": "The Dollmaker: an Immersive Musical",
       "occurrences": [
         {
-          "start": "2026-12-20T02:30:00.000Z",
-          "end": "2026-12-20T04:30:00.000Z"
+          "start": "2026-12-21T02:00:00.000Z",
+          "end": "2026-12-21T05:00:00.000Z"
         }
       ],
-      "venue": "BAMPFA",
-      "address": "2155 Center Street, Berkeley",
-      "city": "Berkeley",
+      "venue": "The Oakland Grove",
+      "address": "3630 Telegraph Ave, Oakland",
+      "city": "Oakland",
       "neighborhood": null,
-      "zone": "downtown-berkeley",
-      "lat": 37.87095,
-      "lng": -122.2664,
+      "zone": "temescal",
+      "lat": 37.8251263,
+      "lng": -122.2650786,
       "cost": {
         "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
+        "minPerPerson": 20,
+        "maxPerPerson": 40,
         "note": null
       },
-      "rsvpRequired": true,
+      "rsvpRequired": false,
       "setting": "inside",
       "vibes": [
         "adventurous",
@@ -884,338 +285,11 @@
       ],
       "minutes": null,
       "dateScore": 8,
-      "summary": "Ridley Scott's definitive Final Cut, drawing on Philip K. Dick's uncanny insights about the future.",
-      "url": "https://bampfa.org/event/blade-runner-final-cut",
-      "source": "bampfa",
-      "sponsored": false,
-      "firstSeen": "2026-12-11"
-    },
-    {
-      "id": "ev-e1e4ee494f",
-      "kind": "comedy-show",
-      "title": "Comedy Machine",
-      "occurrences": [
-        {
-          "start": "2026-12-20T03:00:00.000Z"
-        }
-      ],
-      "venue": "Quinn's Lighthouse",
-      "address": "1951 Embarcadero, Oakland",
-      "city": "Oakland",
-      "neighborhood": null,
-      "zone": "alameda",
-      "lat": 37.7813531,
-      "lng": -122.2437818,
-      "cost": {
-        "free": false,
-        "minPerPerson": 25,
-        "maxPerPerson": 25,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "chill"
-      ],
-      "minutes": null,
-      "dateScore": 7,
-      "summary": "Standup comedy night in Oakland with working comics and a full stage of laughs.",
-      "url": "https://www.visitoakland.com/event/comedy-machine/36238/",
+      "summary": "An immersive musical where a dollmaker tumbles into his own handmade doll world.",
+      "url": "https://www.visitoakland.com/event/the-dollmaker%3a-an-immersive-musical/36296/",
       "source": "visit-oakland",
       "sponsored": false,
-      "firstSeen": "2026-12-15"
-    },
-    {
-      "id": "ev-d92d0b95c2",
-      "kind": "gallery-opening",
-      "title": "Tangent: A Survey Exhibition of Bay Area Photojournalists",
-      "occurrences": [
-        {
-          "start": "2026-12-20T03:00:00.000Z",
-          "end": "2026-12-20T06:00:00.000Z"
-        }
-      ],
-      "venue": "2211 Bush Street",
-      "address": "2211 Bush Street, San Francisco",
-      "city": null,
-      "neighborhood": null,
-      "zone": "unknown",
-      "cost": {
-        "free": true,
-        "minPerPerson": 0,
-        "maxPerPerson": 0,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "chill",
-        "cozy"
-      ],
-      "minutes": null,
-      "dateScore": 7,
-      "summary": "Survey exhibition of work by more than 20 Bay Area photojournalists.",
-      "url": "https://sf.funcheap.com/tangent-survey-exhibition-bay-area-photojournalists/",
-      "source": "funcheap",
-      "sponsored": false,
-      "firstSeen": "2026-12-15"
-    },
-    {
-      "id": "ev-bf07d33cd5",
-      "kind": "live-music",
-      "title": "Kenny Washington Quartet",
-      "occurrences": [
-        {
-          "start": "2026-12-20T03:30:00.000Z"
-        }
-      ],
-      "venue": "The Sound Room",
-      "address": "3022 Broadway, Oakland, CA 94611, Oakland",
-      "city": "Oakland",
-      "neighborhood": null,
-      "zone": "uptown-oakland",
-      "lat": 37.8191068,
-      "lng": -122.2615886,
-      "cost": {
-        "free": false,
-        "minPerPerson": 42.39,
-        "maxPerPerson": 47.73,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "romantic",
-        "chill"
-      ],
-      "minutes": null,
-      "dateScore": 8,
-      "summary": "Jazz vocalist Kenny Washington leads his quartet in an Oakland concert of soulful standards.",
-      "url": "https://www.visitoakland.com/event/kenny-washington-quartet/36312/",
-      "source": "visit-oakland",
-      "sponsored": false,
-      "firstSeen": "2026-12-17"
-    },
-    {
-      "id": "ev-d91420d280",
-      "kind": "comedy-show",
-      "title": "Oakland Improv - All Out Comedy Presents: Challenge Tonight!",
-      "occurrences": [
-        {
-          "start": "2026-12-20T03:30:00.000Z",
-          "end": "2026-12-20T05:00:00.000Z"
-        }
-      ],
-      "venue": "Oakland Improv",
-      "address": "2550 Telegraph Ave., Oakland",
-      "city": "Oakland",
-      "neighborhood": null,
-      "zone": "uptown-oakland",
-      "lat": 37.8152215,
-      "lng": -122.2679707,
-      "cost": {
-        "free": false,
-        "minPerPerson": 12,
-        "maxPerPerson": 12,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "chill"
-      ],
-      "minutes": null,
-      "dateScore": 7,
-      "summary": "A fast-paced short-form improv show where the audience suggests scenes for the players.",
-      "url": "https://www.visitoakland.com/event/oakland-improv-all-out-comedy-presents%3a-challenge-tonight!/32382/",
-      "source": "visit-oakland",
-      "sponsored": false,
-      "firstSeen": "2026-12-17"
-    },
-    {
-      "id": "ev-10931b933b",
-      "kind": "comedy-show",
-      "title": "Critical Hit Comedy",
-      "occurrences": [
-        {
-          "start": "2026-12-20T04:00:00.000Z",
-          "end": "2026-12-20T06:00:00.000Z"
-        }
-      ],
-      "venue": null,
-      "address": "4920 Telegraph Avenue Suite B, Oakland",
-      "city": "Oakland",
-      "neighborhood": null,
-      "zone": "temescal",
-      "lat": 37.8361963,
-      "lng": -122.2622427,
-      "cost": {
-        "free": false,
-        "minPerPerson": 12,
-        "maxPerPerson": 15,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social"
-      ],
-      "minutes": null,
-      "dateScore": 6,
-      "summary": "Weekly Saturday standup show in Oakland with new comics and touring headliners each week.",
-      "url": "https://www.visitoakland.com/event/critical-hit-comedy/32331/",
-      "source": "visit-oakland",
-      "sponsored": false,
-      "firstSeen": "2026-12-15"
-    },
-    {
-      "id": "ev-9103419f77",
-      "kind": "comedy-show",
-      "title": "Ali Siddiq: The Custom Fit Tour",
-      "occurrences": [
-        {
-          "start": "2026-12-20T04:00:00.000Z",
-          "end": "2026-12-20T06:00:00.000Z"
-        }
-      ],
-      "venue": "Fox Theater",
-      "address": "1807 Telegraph Ave, Oakland",
-      "city": "Oakland",
-      "neighborhood": null,
-      "zone": "uptown-oakland",
-      "lat": 37.8081061,
-      "lng": -122.2703215,
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "romantic"
-      ],
-      "minutes": null,
-      "dateScore": 8,
-      "summary": "Stand-up comedian Ali Siddiq performs at the Fox Theater in Oakland.",
-      "url": "https://www.visitoakland.com/event/ali-siddiq%3a-the-custom-fit-tour/35605/",
-      "source": "visit-oakland",
-      "sponsored": false,
-      "firstSeen": "2026-12-15"
-    },
-    {
-      "id": "ev-113945cb96",
-      "kind": "comedy-show",
-      "title": "All Out Comedy Soft Opening Shows",
-      "occurrences": [
-        {
-          "start": "2026-12-20T04:00:00.000Z",
-          "end": "2026-12-20T05:30:00.000Z"
-        }
-      ],
-      "venue": "All Out Comedy",
-      "address": "2550 Telegraph Avenue, Oakland",
-      "city": "Oakland",
-      "neighborhood": null,
-      "zone": "uptown-oakland",
-      "lat": 37.8152215,
-      "lng": -122.2679707,
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "chill"
-      ],
-      "minutes": null,
-      "dateScore": 7,
-      "summary": "Main Stage cast performs Challenge Tonight, a fast improv show built on audience suggestions.",
-      "url": "https://www.visitoakland.com/event/all-out-comedy-soft-opening-shows/29734/",
-      "source": "visit-oakland",
-      "sponsored": false,
-      "firstSeen": "2026-12-15"
-    },
-    {
-      "id": "ev-b8bd765990",
-      "kind": "live-music",
-      "title": "Candlelight: Christmas Classics",
-      "occurrences": [
-        {
-          "start": "2026-12-20T04:45:00.000Z",
-          "end": "2026-12-20T06:00:00.000Z"
-        }
-      ],
-      "venue": "First Presbyterian Church of Oakland",
-      "address": "First Presbyterian Church of Oakland",
-      "city": "Oakland",
-      "neighborhood": null,
-      "zone": "uptown-oakland",
-      "lat": 37.8153967,
-      "lng": -122.2645786,
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "romantic",
-        "cozy"
-      ],
-      "minutes": null,
-      "dateScore": 8,
-      "summary": "Candlelit concert of Christmas classics in an Oakland location.",
-      "url": "https://www.visitoakland.com/event/candlelight%3a-christmas-classics/36070/",
-      "source": "visit-oakland",
-      "sponsored": false,
-      "firstSeen": "2026-12-15"
-    },
-    {
-      "id": "ev-bc5d6dcbc6",
-      "kind": "comedy-show",
-      "title": "The (Not So) Late Show",
-      "occurrences": [
-        {
-          "start": "2026-12-20T05:00:00.000Z"
-        }
-      ],
-      "venue": "Quinn's Lighthouse",
-      "address": "1951 Embarcadero, Oakland",
-      "city": "Oakland",
-      "neighborhood": null,
-      "zone": "alameda",
-      "lat": 37.7813531,
-      "lng": -122.2437818,
-      "cost": {
-        "free": false,
-        "minPerPerson": 25,
-        "maxPerPerson": 25,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "chill"
-      ],
-      "minutes": null,
-      "dateScore": 7,
-      "summary": "A standup comedy night with real comedians on one stage, in Oakland.",
-      "url": "https://www.visitoakland.com/event/the-(not-so)-late-show/36242/",
-      "source": "visit-oakland",
-      "sponsored": false,
-      "firstSeen": "2026-12-17"
+      "firstSeen": "2026-12-20"
     },
     {
       "id": "ev-ca39d43514",
@@ -1253,70 +327,41 @@
       "firstSeen": "2026-12-19"
     },
     {
-      "id": "ev-2566592aa9",
-      "kind": "cooking-class",
-      "title": "A Flower.Crown Workshop - Bloom & Adorn",
+      "id": "ev-4d1afb63b2",
+      "kind": "talk-lecture",
+      "title": "Spotlight Sundays: The Enduring Spirit of Japanese Performing Arts",
       "occurrences": [
         {
-          "start": "2026-12-20T08:00:00.000Z"
+          "start": "2026-12-20T21:00:00.000Z",
+          "end": "2026-12-20T23:45:00.000Z"
         }
       ],
-      "venue": null,
+      "venue": "Oakland Museum of California",
+      "address": "1000 Oak St., Oakland",
       "city": "Oakland",
       "neighborhood": null,
-      "zone": "oakland",
+      "zone": "oakland-chinatown",
+      "lat": 37.7987194,
+      "lng": -122.2636163,
       "cost": {
         "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
+        "minPerPerson": 10,
+        "maxPerPerson": 10,
         "note": null
       },
       "rsvpRequired": false,
       "setting": "inside",
       "vibes": [
-        "social",
+        "chill",
         "cozy"
       ],
-      "minutes": 90,
-      "dateScore": 6,
-      "summary": "A 90-minute hands-on workshop to make a flower crown with a glue gun.",
-      "url": "https://www.visitoakland.com/event/a-flower-crown-workshop-bloom-%26-adorn/33587/",
+      "minutes": 165,
+      "dateScore": 7,
+      "summary": "A koto artist and cultural historian explore Japanese performing arts, then a gathering.",
+      "url": "https://www.visitoakland.com/event/spotlight-sundays%3a-the-enduring-spirit-of-japanese-performing-arts/36192/",
       "source": "visit-oakland",
       "sponsored": false,
-      "firstSeen": "2026-12-19"
-    },
-    {
-      "id": "ev-972364b565",
-      "kind": "live-music",
-      "title": "FIRST SUNDAY SHOWTIME JAZZ and R&B CELEBRITY SUPPER CLUB",
-      "occurrences": [
-        {
-          "start": "2026-12-20T08:00:00.000Z"
-        }
-      ],
-      "venue": "Dragon Gate",
-      "city": "Oakland",
-      "neighborhood": "Jack London Square",
-      "zone": "oakland",
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "romantic",
-        "social"
-      ],
-      "minutes": null,
-      "dateScore": 8,
-      "summary": "A recurring Sunday jazz and R&B supper club at Dragon Gate in Jack London Square.",
-      "url": "https://www.visitoakland.com/event/first-sunday-showtime-jazz-and-r%26b-celebrity-supper-club/35488/",
-      "source": "visit-oakland",
-      "sponsored": false,
-      "firstSeen": "2026-12-19"
+      "firstSeen": "2026-12-20"
     },
     {
       "id": "ev-69444b7d31",
@@ -1429,6 +474,43 @@
       "firstSeen": "2026-12-15"
     },
     {
+      "id": "ev-3994c53b8a",
+      "kind": "dinner-out",
+      "title": "FORGE FESTIVITIES: HOLIDAY MOVIE MONDAYS",
+      "occurrences": [
+        {
+          "start": "2026-12-22T01:00:00.000Z",
+          "end": "2026-12-22T04:00:00.000Z"
+        }
+      ],
+      "venue": "Forge",
+      "address": "5900 COLLEGE AVENUE, Oakland",
+      "city": "Oakland",
+      "neighborhood": null,
+      "zone": "rockridge",
+      "lat": 37.8472926,
+      "lng": -122.2518899,
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "cozy",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "Monday dinner and drinks at Forge with a showing of holiday movies.",
+      "url": "https://www.visitoakland.com/event/forge-festivities%3a-holiday-movie-mondays/36206/",
+      "source": "visit-oakland",
+      "sponsored": false,
+      "firstSeen": "2026-12-20"
+    },
+    {
       "id": "ev-82421f2307",
       "kind": "seasonal",
       "title": "Solstice Bells",
@@ -1506,6 +588,116 @@
       "firstSeen": "2026-12-11"
     },
     {
+      "id": "ev-b8a3a449d1",
+      "kind": "live-music",
+      "title": "Low-volume intimate piano performances at Bar Shiru's Monday Happy Hour",
+      "occurrences": [
+        {
+          "start": "2026-12-22T01:00:00.000Z",
+          "end": "2026-12-22T03:00:00.000Z"
+        }
+      ],
+      "venue": "Bar Shiru",
+      "address": "1611 Telegraph Ave #100, Oakland",
+      "city": "Oakland",
+      "neighborhood": null,
+      "zone": "oakland",
+      "lat": 37.8063737,
+      "lng": -122.2706835,
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "romantic",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "Quiet piano played on a vintage Fender Rhodes during Monday happy hour at Bar Shiru.",
+      "url": "https://www.visitoakland.com/event/low-volume-intimate-piano-performances-at-bar-shirus-monday-happy-hour/32470/",
+      "source": "visit-oakland",
+      "sponsored": false,
+      "firstSeen": "2026-12-20"
+    },
+    {
+      "id": "ev-91d425fb2a",
+      "kind": "live-music",
+      "title": "Mindi Abair - Oakland",
+      "occurrences": [
+        {
+          "start": "2026-12-23T03:30:00.000Z",
+          "end": "2026-12-23T05:30:00.000Z"
+        }
+      ],
+      "venue": "Yoshi's",
+      "address": "510 Embarcadero West, Oakland",
+      "city": "Oakland",
+      "neighborhood": null,
+      "zone": "jack-london-square",
+      "lat": 37.7962134,
+      "lng": -122.2786053,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "romantic",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "Saxophonist Mindi Abair plays an evening show at Yoshi's jazz club in Oakland.",
+      "url": "https://www.visitoakland.com/event/mindi-abair-oakland/36309/",
+      "source": "visit-oakland",
+      "sponsored": false,
+      "firstSeen": "2026-12-20"
+    },
+    {
+      "id": "ev-61abf42170",
+      "kind": "game-cafe",
+      "title": "Trivia Night",
+      "occurrences": [
+        {
+          "start": "2026-12-23T03:00:00.000Z",
+          "end": "2026-12-23T05:00:00.000Z"
+        }
+      ],
+      "venue": "Drake's Dealership",
+      "address": "2325 Broadway, Oakland",
+      "city": "Oakland",
+      "neighborhood": null,
+      "zone": "uptown-oakland",
+      "lat": 37.8129915,
+      "lng": -122.2661605,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "A weekly Tuesday trivia night hosted by King Trivia at Drake's Dealership.",
+      "url": "https://www.visitoakland.com/event/trivia-night/33060/",
+      "source": "visit-oakland",
+      "sponsored": false,
+      "firstSeen": "2026-12-20"
+    },
+    {
       "id": "ev-d2c256751f",
       "kind": "bike-ride",
       "title": "Bikes Burgers Brews",
@@ -1543,6 +735,41 @@
       "source": "bike-east-bay",
       "sponsored": false,
       "firstSeen": "2026-12-11"
+    },
+    {
+      "id": "ev-3d50ef04ac",
+      "kind": "comedy-show",
+      "title": "Thursday Comedy Workout",
+      "occurrences": [
+        {
+          "start": "2026-12-25T04:00:00.000Z"
+        }
+      ],
+      "venue": "Quinn's Lighthouse",
+      "address": "1951 Embarcadero, Oakland",
+      "city": "Oakland",
+      "neighborhood": null,
+      "zone": "alameda",
+      "lat": 37.7813531,
+      "lng": -122.2437818,
+      "cost": {
+        "free": false,
+        "minPerPerson": 25,
+        "maxPerPerson": 25,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "A standup comedy night with real comedians on one stage, an East Bay award winner.",
+      "url": "https://www.visitoakland.com/event/thursday-comedy-workout/36241/",
+      "source": "visit-oakland",
+      "sponsored": false,
+      "firstSeen": "2026-12-20"
     },
     {
       "id": "ev-75d359f951",
@@ -1616,6 +843,43 @@
       "source": "funcheap",
       "sponsored": false,
       "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "ev-d5e6e3249e",
+      "kind": "food-truck-night",
+      "title": "Friday Nights at OMCA with Off The Grid",
+      "occurrences": [
+        {
+          "start": "2026-12-26T01:00:00.000Z",
+          "end": "2026-12-26T05:00:00.000Z"
+        }
+      ],
+      "venue": "Oakland Museum of California",
+      "address": "1000 Oak St., Oakland",
+      "city": "Oakland",
+      "neighborhood": null,
+      "zone": "oakland-chinatown",
+      "lat": 37.7981254,
+      "lng": -122.2645611,
+      "cost": {
+        "free": true,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "either",
+      "vibes": [
+        "social",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "A weekly museum night with live music, food trucks and hands-on activities, free to enter.",
+      "url": "https://www.visitoakland.com/event/friday-nights-at-omca-with-off-the-grid/32416/",
+      "source": "visit-oakland",
+      "sponsored": false,
+      "firstSeen": "2026-12-20"
     },
     {
       "id": "ev-17d9c53e87",
@@ -2085,40 +1349,6 @@
       "firstSeen": "2026-12-11"
     },
     {
-      "id": "ev-bbbcfaf48d",
-      "kind": "dance",
-      "title": "NYE Do-Over: Bootie Mashup",
-      "occurrences": [
-        {
-          "start": "2027-01-03T05:00:00.000Z"
-        }
-      ],
-      "venue": "The Cat Club",
-      "address": "1190 Folsom Street, San Francisco",
-      "city": "San Francisco",
-      "neighborhood": "Downtown",
-      "zone": "sf-union-square",
-      "cost": {
-        "free": false,
-        "minPerPerson": 10,
-        "maxPerPerson": 10,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "active"
-      ],
-      "minutes": null,
-      "dateScore": 7,
-      "summary": "A second New Year's Eve party with a DJ, midnight countdown and confetti for $10.",
-      "url": "https://sf.funcheap.com/nye-doover-bootie-mashup/",
-      "source": "funcheap",
-      "sponsored": false,
-      "firstSeen": "2026-12-19"
-    },
-    {
       "id": "ev-804fba134d",
       "kind": "talk-lecture",
       "title": "Panel Discussion - Mercury 20 at 20",
@@ -2154,6 +1384,40 @@
       "source": "oakland-art-murmur",
       "sponsored": false,
       "firstSeen": "2026-12-12"
+    },
+    {
+      "id": "ev-bbbcfaf48d",
+      "kind": "dance",
+      "title": "NYE Do-Over: Bootie Mashup",
+      "occurrences": [
+        {
+          "start": "2027-01-03T05:00:00.000Z"
+        }
+      ],
+      "venue": "The Cat Club",
+      "address": "1190 Folsom Street, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": "Downtown",
+      "zone": "sf-union-square",
+      "cost": {
+        "free": false,
+        "minPerPerson": 10,
+        "maxPerPerson": 10,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "active"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "A second New Year's Eve party with a DJ, midnight countdown and confetti for $10.",
+      "url": "https://sf.funcheap.com/nye-doover-bootie-mashup/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2026-12-19"
     },
     {
       "id": "ev-7ab33dd4a1",
@@ -2339,6 +1603,39 @@
       "firstSeen": "2026-12-19"
     },
     {
+      "id": "hand-bpw-2027-01-09",
+      "kind": "guided-walk",
+      "title": "Solano Northbrae Walk",
+      "occurrences": [
+        {
+          "start": "2027-01-09T18:00:00.000Z",
+          "end": "2027-01-09T20:00:00.000Z"
+        }
+      ],
+      "venue": "941 The Alameda",
+      "city": "Berkeley",
+      "neighborhood": null,
+      "zone": "north-berkeley",
+      "cost": {
+        "free": true,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "outside",
+      "vibes": [
+        "chill",
+        "adventurous"
+      ],
+      "minutes": 120,
+      "dateScore": 8,
+      "summary": "A free guided walk through Northbrae: early houses, street trees, rock parks and the Marin Circle.",
+      "url": "https://www.berkeleypaths.org/upcoming-events/2027/1/9/solano-northbrae-walk",
+      "source": "berkeley-path-wanderers",
+      "firstSeen": "2026-12-11"
+    },
+    {
       "id": "ev-3f59522c2f",
       "kind": "talk-lecture",
       "title": "Presentation: San Francisco Beginnings of Korean American Immigration -",
@@ -2376,37 +1673,40 @@
       "firstSeen": "2026-12-19"
     },
     {
-      "id": "hand-bpw-2027-01-09",
-      "kind": "guided-walk",
-      "title": "Solano Northbrae Walk",
+      "id": "ev-076a42d684",
+      "kind": "dance",
+      "title": "Erik Hoffman Bon Voyage Party: Cavalcade of Callers",
       "occurrences": [
         {
-          "start": "2027-01-09T18:00:00.000Z",
-          "end": "2027-01-09T20:00:00.000Z"
+          "start": "2027-01-10T22:30:00.000Z",
+          "end": "2027-01-11T06:00:00.000Z"
         }
       ],
-      "venue": "941 The Alameda",
-      "city": "Berkeley",
+      "venue": "Freight & Salvage",
+      "city": "Albany",
       "neighborhood": null,
-      "zone": "north-berkeley",
+      "zone": "downtown-berkeley",
+      "lat": 37.87076,
+      "lng": -122.26953,
       "cost": {
-        "free": true,
+        "free": false,
         "minPerPerson": null,
         "maxPerPerson": null,
         "note": null
       },
       "rsvpRequired": false,
-      "setting": "outside",
+      "setting": "inside",
       "vibes": [
-        "chill",
-        "adventurous"
+        "social",
+        "active"
       ],
-      "minutes": 120,
-      "dateScore": 8,
-      "summary": "A free guided walk through Northbrae: early houses, street trees, rock parks and the Marin Circle.",
-      "url": "https://www.berkeleypaths.org/upcoming-events/2027/1/9/solano-northbrae-walk",
-      "source": "berkeley-path-wanderers",
-      "firstSeen": "2026-12-11"
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "A farewell contra dance with live band music, celebrating caller Erik Hoffman before he moves away.",
+      "url": "https://www.bacds.org/series/contra/berkeley_wed/",
+      "source": "bacds-berkeley-contra",
+      "sponsored": false,
+      "firstSeen": "2026-12-20"
     },
     {
       "id": "ev-2a0a956cc4",
@@ -2444,41 +1744,6 @@
       "source": "funcheap",
       "sponsored": false,
       "firstSeen": "2026-12-18"
-    },
-    {
-      "id": "ev-638d54a24f",
-      "kind": "talk-lecture",
-      "title": "Author: Sung Sohn - The Legacy of Korean Independence and Pan-Asian Solidarity in San Francisco",
-      "occurrences": [
-        {
-          "start": "2027-01-14T02:00:00.000Z",
-          "end": "2027-01-14T03:30:00.000Z"
-        }
-      ],
-      "venue": "San Francisco Public Library (Main) - Koret Auditorium",
-      "address": "100 Larkin Street, San Francisco",
-      "city": null,
-      "neighborhood": null,
-      "zone": "san-francisco",
-      "cost": {
-        "free": true,
-        "minPerPerson": 0,
-        "maxPerPerson": 0,
-        "note": "This program is drop-in."
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "chill",
-        "cozy"
-      ],
-      "minutes": null,
-      "dateScore": 8,
-      "summary": "An author talks about early Korean immigrants and independence activism in San Francisco.",
-      "url": "https://sf.funcheap.com/author-sung-sohnthe-legacy-korean-independence-panasian-solidarity-san-francisco/",
-      "source": "funcheap",
-      "sponsored": false,
-      "firstSeen": "2026-12-19"
     },
     {
       "id": "ev-0cf794659e",
@@ -2528,6 +1793,41 @@
       "source": "funcheap",
       "sponsored": false,
       "firstSeen": "2026-12-17"
+    },
+    {
+      "id": "ev-638d54a24f",
+      "kind": "talk-lecture",
+      "title": "Author: Sung Sohn - The Legacy of Korean Independence and Pan-Asian Solidarity in San Francisco",
+      "occurrences": [
+        {
+          "start": "2027-01-14T02:00:00.000Z",
+          "end": "2027-01-14T03:30:00.000Z"
+        }
+      ],
+      "venue": "San Francisco Public Library (Main) - Koret Auditorium",
+      "address": "100 Larkin Street, San Francisco",
+      "city": null,
+      "neighborhood": null,
+      "zone": "san-francisco",
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": "This program is drop-in."
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "chill",
+        "cozy"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "An author talks about early Korean immigrants and independence activism in San Francisco.",
+      "url": "https://sf.funcheap.com/author-sung-sohnthe-legacy-korean-independence-panasian-solidarity-san-francisco/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2026-12-19"
     },
     {
       "id": "ev-85bd6e2761",

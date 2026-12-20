@@ -1,85 +1,11 @@
 {
-  "generatedAt": "2026-12-19T17:02:47.405Z",
+  "generatedAt": "2026-12-20T17:20:44.361Z",
   "events": [
-    {
-      "id": "ev-a61019ff81",
-      "kind": "live-music-free",
-      "title": "Fil Lorenz Orchestra at Nick's in Pacifica",
-      "occurrences": [
-        {
-          "start": "2026-12-20T03:00:00.000Z",
-          "end": "2026-12-20T06:00:00.000Z"
-        }
-      ],
-      "venue": "Nick's in Pacifica",
-      "address": "100 Rockaway Beach Ave, Pacifica",
-      "city": "Pacifica",
-      "neighborhood": null,
-      "zone": "pacifica",
-      "cost": {
-        "free": true,
-        "minPerPerson": 0,
-        "maxPerPerson": 0,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "romantic"
-      ],
-      "minutes": null,
-      "dateScore": 8,
-      "summary": "Swing, Sinatra and Ellington tunes from a live orchestra with a vocalist and an open dancefloor.",
-      "url": "https://sf.funcheap.com/fil-lorenz-orchestra-nicks-pacifica/",
-      "source": "funcheap",
-      "sponsored": false,
-      "firstSeen": "2026-12-19"
-    },
-    {
-      "id": "ev-7cc8bd43fa",
-      "kind": "seasonal",
-      "title": "Holiday Fiesta & Toy Drive at Café Suspiro",
-      "occurrences": [
-        {
-          "start": "2026-12-19T17:00:00.000Z",
-          "end": "2026-12-19T23:00:00.000Z"
-        }
-      ],
-      "venue": "Cafe Suspiro",
-      "address": "1246 Folsom St, San Francisco",
-      "city": "San Francisco",
-      "neighborhood": null,
-      "zone": "san-francisco",
-      "cost": {
-        "free": true,
-        "minPerPerson": 0,
-        "maxPerPerson": 0,
-        "note": "Event is free with RSVP. Food/drink for purchase"
-      },
-      "rsvpRequired": true,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "cozy"
-      ],
-      "minutes": null,
-      "dateScore": 6,
-      "summary": "Holiday party at Cafe Suspiro with live DJs, pan dulce, drink specials and a toy drive.",
-      "url": "https://sf.funcheap.com/holiday-fiesta-and-toy-drive-at-cafe-suspiro-sf/",
-      "source": "funcheap",
-      "sponsored": true,
-      "firstSeen": "2026-12-15"
-    },
     {
       "id": "ev-1afc9fdb37",
       "kind": "holiday-market-lights",
       "title": "Very Merry Valencia: Free Snowy Holiday Weekend in the Mission",
       "occurrences": [
-        {
-          "start": "2026-12-19T20:00:00.000Z",
-          "end": "2026-12-20T04:00:00.000Z"
-        },
         {
           "start": "2026-12-20T08:00:00.000Z"
         }
@@ -108,293 +34,6 @@
       "source": "funcheap",
       "sponsored": false,
       "firstSeen": "2026-12-16"
-    },
-    {
-      "id": "ev-faefd20cbd",
-      "kind": "dance",
-      "title": "Holiday Dinner Dance Party w/ Halsey & The Hi-Hats",
-      "occurrences": [
-        {
-          "start": "2026-12-20T01:30:00.000Z",
-          "end": "2026-12-20T06:30:00.000Z"
-        }
-      ],
-      "venue": "Verdi Club",
-      "city": "San Francisco",
-      "neighborhood": null,
-      "zone": "sf-mission",
-      "lat": 37.76339,
-      "lng": -122.40792,
-      "cost": {
-        "free": false,
-        "minPerPerson": 55,
-        "maxPerPerson": 82,
-        "note": null
-      },
-      "rsvpRequired": true,
-      "setting": "inside",
-      "vibes": [
-        "romantic",
-        "social"
-      ],
-      "minutes": null,
-      "dateScore": 8,
-      "summary": "Holiday dinner dance party with Halsey and The Hi-Hats playing retro holiday songs and jazz.",
-      "url": "https://www.verdiclub.net/events/holiday-dinner-dance-party-w-halsey-the-hi-hats-4/",
-      "source": "verdi-club",
-      "sponsored": false,
-      "firstSeen": "2026-12-15"
-    },
-    {
-      "id": "ev-459d3c5650",
-      "kind": "gallery-opening",
-      "title": "Charles Goldman: Bellow",
-      "occurrences": [
-        {
-          "start": "2026-12-20T02:00:00.000Z",
-          "end": "2026-12-20T05:00:00.000Z"
-        }
-      ],
-      "venue": "The David Ireland House",
-      "address": "500 Capp St., San Francisco",
-      "city": null,
-      "neighborhood": null,
-      "zone": "san-francisco",
-      "cost": {
-        "free": true,
-        "minPerPerson": 0,
-        "maxPerPerson": 0,
-        "note": "Free, Donation optional. RSVP"
-      },
-      "rsvpRequired": true,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "romantic"
-      ],
-      "minutes": null,
-      "dateScore": 9,
-      "summary": "Opening reception for Charles Goldman's solo show BELLOW at the David Ireland House, with free entry.",
-      "url": "https://sf.funcheap.com/charles-goldman-bellow/",
-      "source": "funcheap",
-      "sponsored": false,
-      "firstSeen": "2026-12-15"
-    },
-    {
-      "id": "ev-ef6efc601d",
-      "kind": "live-music",
-      "title": "Jim Washington",
-      "occurrences": [
-        {
-          "start": "2026-12-20T02:30:00.000Z",
-          "end": "2026-12-20T04:30:00.000Z"
-        }
-      ],
-      "venue": "Madrone Art Bar",
-      "address": "500 Divisadero Street, San Francisco",
-      "city": "San Francisco",
-      "neighborhood": null,
-      "zone": "sf-fillmore",
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "cozy",
-        "romantic"
-      ],
-      "minutes": 120,
-      "dateScore": 7,
-      "summary": "Jazz piano played live by Jim Washington at Madrone Art Bar.",
-      "url": "https://madroneartbar.com/event/jim-washington-6-2025-12-20-2026-06-20-2026-07-18-2026-08-15/2026-12-19/",
-      "source": "madrone-art-bar",
-      "sponsored": false,
-      "firstSeen": "2026-12-15"
-    },
-    {
-      "id": "ev-31e1e50b31",
-      "kind": "gallery-opening",
-      "title": "Tangent: A Survey Exhibition of Bay Area Photojournalists",
-      "occurrences": [
-        {
-          "start": "2026-12-20T03:00:00.000Z",
-          "end": "2026-12-20T06:00:00.000Z"
-        }
-      ],
-      "venue": "2211 Bush Street",
-      "address": "2211 Bush Street, San Francisco",
-      "city": null,
-      "neighborhood": null,
-      "zone": "unknown",
-      "cost": {
-        "free": true,
-        "minPerPerson": 0,
-        "maxPerPerson": 0,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "chill",
-        "cozy"
-      ],
-      "minutes": null,
-      "dateScore": 7,
-      "summary": "A free survey show of work by more than 20 Bay Area photojournalists, exploring regional stories and experiences.",
-      "url": "https://sf.funcheap.com/tangent-survey-exhibition-bay-area-photojournalists/",
-      "source": "funcheap",
-      "sponsored": false,
-      "firstSeen": "2026-12-15"
-    },
-    {
-      "id": "ev-2f6806df81",
-      "kind": "live-music",
-      "title": "Nick Otis",
-      "occurrences": [
-        {
-          "start": "2026-12-20T03:30:00.000Z",
-          "end": "2026-12-20T05:30:00.000Z"
-        }
-      ],
-      "venue": "Bird & Beckett Books & Records",
-      "address": "653 Chenery Street, San Francisco",
-      "city": "San Francisco",
-      "neighborhood": null,
-      "zone": "sf-glen-park",
-      "lat": 37.7344,
-      "lng": -122.43298,
-      "cost": {
-        "free": false,
-        "minPerPerson": 20,
-        "maxPerPerson": 20,
-        "note": null
-      },
-      "rsvpRequired": true,
-      "setting": "inside",
-      "vibes": [
-        "romantic",
-        "social"
-      ],
-      "minutes": null,
-      "dateScore": 7,
-      "summary": "Nick Otis brings a swinging big-beat band with vocals to the bookshop, with a $20 cover and BYOB.",
-      "url": "https://birdbeckett.com/event/nick-otis_2026-12-19/",
-      "source": "bird-and-beckett",
-      "sponsored": false,
-      "firstSeen": "2026-12-15"
-    },
-    {
-      "id": "ev-0ba31ddd4e",
-      "kind": "live-music",
-      "title": "N.T.B. Collective",
-      "occurrences": [
-        {
-          "start": "2026-12-20T04:00:00.000Z",
-          "end": "2026-12-20T07:59:00.000Z"
-        }
-      ],
-      "venue": "The Dawn Club",
-      "address": "10 Annie St, San Francisco",
-      "city": "San Francisco",
-      "neighborhood": null,
-      "zone": "san-francisco",
-      "lat": 37.78788,
-      "lng": -122.40277,
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "cozy",
-        "romantic"
-      ],
-      "minutes": null,
-      "dateScore": 7,
-      "summary": "A Bay Area jazz fusion trio plays a night at The Dawn Club, a long-running San Francisco jazz room.",
-      "url": "https://www.dawnclub.com/music/ntb-2-tg8l8-8z5ns-x5cc8-hr275-w85cj-ka8fh-jglw9-me2wk-hen78-j35pb-tb2p9-6h6tn-chf7a-ll85s-j622n-pxmp7-h4yas",
-      "source": "dawn-club",
-      "sponsored": false,
-      "firstSeen": "2026-12-15"
-    },
-    {
-      "id": "ev-716bf81d36",
-      "kind": "live-music",
-      "title": "OAKLAND JAZZ FUNK PROJECT",
-      "occurrences": [
-        {
-          "start": "2026-12-20T04:30:00.000Z",
-          "end": "2026-12-20T07:59:00.000Z"
-        }
-      ],
-      "venue": "Local Edition",
-      "address": "691 Market St, San Francisco",
-      "city": "San Francisco",
-      "neighborhood": null,
-      "zone": "san-francisco",
-      "lat": 37.78757,
-      "lng": -122.4032,
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "active"
-      ],
-      "minutes": 240,
-      "dateScore": 8,
-      "summary": "Oakland Jazz Funk Project plays funk, neo-soul and jazz late at Local Edition.",
-      "url": "https://www.localeditionsf.com/music-calendar/2026/3/21/oakland-jazz-funk-project-2zy4t-3r2gt-5l58e-mnwsj-xbxhm",
-      "source": "local-edition",
-      "sponsored": false,
-      "firstSeen": "2026-12-15"
-    },
-    {
-      "id": "ev-8b176d6ba0",
-      "kind": "dance",
-      "title": "Fringe, the Indie Music Video Dance Party! Holidaze Party!",
-      "occurrences": [
-        {
-          "start": "2026-12-20T05:00:00.000Z",
-          "end": "2026-12-20T07:30:00.000Z"
-        }
-      ],
-      "venue": "Madrone Art Bar",
-      "address": "500 Divisadero Street, San Francisco",
-      "city": "San Francisco",
-      "neighborhood": null,
-      "zone": "sf-fillmore",
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "active"
-      ],
-      "minutes": null,
-      "dateScore": 8,
-      "summary": "A holiday indie music video dance party with DJs spinning famous indie hits at Madrone.",
-      "url": "https://madroneartbar.com/event/fringe-the-indie-rock-dance-party-9-2021-08-21-2026-02-21-2026-04-18-2026-08-15-2026-12-19/",
-      "source": "madrone-art-bar",
-      "sponsored": false,
-      "firstSeen": "2026-12-15"
     },
     {
       "id": "ev-4dc479d791",
@@ -1188,6 +827,18 @@
         {
           "start": "2026-12-30T08:00:00.000Z",
           "end": "2026-12-31T07:59:00.000Z"
+        },
+        {
+          "start": "2026-12-31T08:00:00.000Z",
+          "end": "2027-01-01T07:59:00.000Z"
+        },
+        {
+          "start": "2027-01-01T08:00:00.000Z",
+          "end": "2027-01-02T07:59:00.000Z"
+        },
+        {
+          "start": "2027-01-02T08:00:00.000Z",
+          "end": "2027-01-03T07:59:00.000Z"
         }
       ],
       "venue": "Fort Mason Center",
@@ -2126,40 +1777,6 @@
       "firstSeen": "2026-12-17"
     },
     {
-      "id": "ev-dfc9b0f081",
-      "kind": "dance",
-      "title": "NYE Do-Over: Bootie Mashup",
-      "occurrences": [
-        {
-          "start": "2027-01-03T05:00:00.000Z"
-        }
-      ],
-      "venue": "The Cat Club",
-      "address": "1190 Folsom Street, San Francisco",
-      "city": "San Francisco",
-      "neighborhood": "Downtown",
-      "zone": "sf-union-square",
-      "cost": {
-        "free": false,
-        "minPerPerson": 10,
-        "maxPerPerson": 10,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "active"
-      ],
-      "minutes": null,
-      "dateScore": 7,
-      "summary": "A DJ party with a midnight countdown and confetti, offered as a second chance to ring in the year.",
-      "url": "https://sf.funcheap.com/nye-doover-bootie-mashup/",
-      "source": "funcheap",
-      "sponsored": false,
-      "firstSeen": "2026-12-19"
-    },
-    {
       "id": "ev-8a37196e69",
       "kind": "cooking-class",
       "title": "Sketching with Sami: The Conservatory in Light & Shadow",
@@ -2232,6 +1849,40 @@
       "source": "bird-and-beckett",
       "sponsored": false,
       "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "ev-dfc9b0f081",
+      "kind": "dance",
+      "title": "NYE Do-Over: Bootie Mashup",
+      "occurrences": [
+        {
+          "start": "2027-01-03T05:00:00.000Z"
+        }
+      ],
+      "venue": "The Cat Club",
+      "address": "1190 Folsom Street, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": "Downtown",
+      "zone": "sf-union-square",
+      "cost": {
+        "free": false,
+        "minPerPerson": 10,
+        "maxPerPerson": 10,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "active"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "A DJ party with a midnight countdown and confetti, offered as a second chance to ring in the year.",
+      "url": "https://sf.funcheap.com/nye-doover-bootie-mashup/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2026-12-19"
     },
     {
       "id": "ev-26b9dfdb4a",
@@ -2740,6 +2391,43 @@
       "firstSeen": "2026-12-19"
     },
     {
+      "id": "ev-5db55d4525",
+      "kind": "live-music",
+      "title": "Nashville Honeymoon",
+      "occurrences": [
+        {
+          "start": "2027-01-11T01:00:00.000Z",
+          "end": "2027-01-11T03:00:00.000Z"
+        }
+      ],
+      "venue": "Bird & Beckett Books & Records",
+      "address": "653 Chenery Street, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "sf-glen-park",
+      "lat": 37.7344,
+      "lng": -122.43298,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": true,
+      "setting": "inside",
+      "vibes": [
+        "cozy",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "Live music at a bookstore and records shop, with happy hour.",
+      "url": "https://birdbeckett.com/event/nashville-honeymoon_2027-01-10/",
+      "source": "bird-and-beckett",
+      "sponsored": false,
+      "firstSeen": "2026-12-20"
+    },
+    {
       "id": "ev-ecfd9ddd43",
       "kind": "live-music",
       "title": "Lunchtime Listening Session: Amos Yang Quartet",
@@ -2811,41 +2499,6 @@
       "firstSeen": "2026-12-18"
     },
     {
-      "id": "ev-4556854a84",
-      "kind": "talk-lecture",
-      "title": "Author: Sung Sohn - The Legacy of Korean Independence and Pan-Asian Solidarity in San Francisco",
-      "occurrences": [
-        {
-          "start": "2027-01-14T02:00:00.000Z",
-          "end": "2027-01-14T03:30:00.000Z"
-        }
-      ],
-      "venue": "San Francisco Public Library (Main) - Koret Auditorium",
-      "address": "100 Larkin Street, San Francisco",
-      "city": "San Francisco",
-      "neighborhood": null,
-      "zone": "san-francisco",
-      "cost": {
-        "free": true,
-        "minPerPerson": 0,
-        "maxPerPerson": 0,
-        "note": "This program is drop-in."
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "cozy",
-        "chill"
-      ],
-      "minutes": null,
-      "dateScore": 7,
-      "summary": "A free talk on Korean independence and early Korean immigrants in San Francisco history.",
-      "url": "https://sf.funcheap.com/author-sung-sohnthe-legacy-korean-independence-panasian-solidarity-san-francisco/",
-      "source": "funcheap",
-      "sponsored": false,
-      "firstSeen": "2026-12-19"
-    },
-    {
       "id": "ev-711819b5dc",
       "kind": "free-museum-day",
       "title": "Free Admission Day at Yerba Buena Center for the Arts",
@@ -2893,6 +2546,41 @@
       "source": "funcheap",
       "sponsored": false,
       "firstSeen": "2026-12-17"
+    },
+    {
+      "id": "ev-4556854a84",
+      "kind": "talk-lecture",
+      "title": "Author: Sung Sohn - The Legacy of Korean Independence and Pan-Asian Solidarity in San Francisco",
+      "occurrences": [
+        {
+          "start": "2027-01-14T02:00:00.000Z",
+          "end": "2027-01-14T03:30:00.000Z"
+        }
+      ],
+      "venue": "San Francisco Public Library (Main) - Koret Auditorium",
+      "address": "100 Larkin Street, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "san-francisco",
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": "This program is drop-in."
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "cozy",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "A free talk on Korean independence and early Korean immigrants in San Francisco history.",
+      "url": "https://sf.funcheap.com/author-sung-sohnthe-legacy-korean-independence-panasian-solidarity-san-francisco/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2026-12-19"
     },
     {
       "id": "ev-4bc3a085c9",

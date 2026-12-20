@@ -1,19 +1,22 @@
 {
-  "generatedAt": "2026-12-19T17:02:47.405Z",
+  "generatedAt": "2026-12-20T17:20:44.361Z",
   "events": [
     {
-      "id": "ev-31a44f1601",
-      "kind": "game-cafe",
-      "title": "Local Creator's Night",
+      "id": "ev-e7de048725",
+      "kind": "live-music",
+      "title": "Blues Society Jam Session at Fall River Brewing Co.",
       "occurrences": [
         {
-          "start": "2026-12-19T08:00:00.000Z"
+          "start": "2026-12-20T08:00:00.000Z"
         }
       ],
-      "venue": "Games and Brews LLC",
+      "venue": "Fall River Brewing Co.",
+      "address": "4001 Eastside Road, Redding",
       "city": "Redding",
       "neighborhood": null,
-      "zone": "rd-redding",
+      "zone": "rd-downtown-redding",
+      "lat": 40.55836,
+      "lng": -122.38666,
       "cost": {
         "free": false,
         "minPerPerson": null,
@@ -27,224 +30,12 @@
         "chill"
       ],
       "minutes": null,
-      "dateScore": 6,
-      "summary": "A local creators night at a games and brews spot on Westside Road.",
-      "url": "https://visitredding.com/events-in-redding-ca/local-creators-night/",
+      "dateScore": 7,
+      "summary": "A blues jam session at a Redding brewery, with local players trading songs and a pint in hand.",
+      "url": "https://visitredding.com/events-in-redding-ca/blues-society-jam-session-at-fall-river-brewing-co/",
       "source": "visitredding",
       "sponsored": false,
-      "firstSeen": "2026-12-19"
-    },
-    {
-      "id": "ev-60627d2920",
-      "kind": "seasonal",
-      "title": "Fleet Feet Santa Run",
-      "occurrences": [
-        {
-          "start": "2026-12-19T08:00:00.000Z"
-        }
-      ],
-      "venue": "Lake Redding Park",
-      "city": "Redding",
-      "neighborhood": null,
-      "zone": "rd-redding",
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "outside",
-      "vibes": [
-        "active",
-        "social"
-      ],
-      "minutes": null,
-      "dateScore": 6,
-      "summary": "A holiday Santa-themed run at Lake Redding Park, put on by a running shop.",
-      "url": "https://visitredding.com/events-in-redding-ca/fleet-feet-santa-run/",
-      "source": "visitredding",
-      "sponsored": false,
-      "firstSeen": "2026-12-19"
-    },
-    {
-      "id": "ev-ab6f37e6f3",
-      "kind": "seasonal",
-      "title": "Simmer Pot Bags and Fire Disc Workshop",
-      "occurrences": [
-        {
-          "start": "2026-12-19T08:00:00.000Z"
-        }
-      ],
-      "venue": "2928 Churn Creek Rd.",
-      "city": "Redding",
-      "neighborhood": null,
-      "zone": "rd-redding",
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "cozy",
-        "social"
-      ],
-      "minutes": null,
-      "dateScore": 6,
-      "summary": "A hands-on workshop making simmer pot bags and fire discs on Churn Creek Road.",
-      "url": "https://visitredding.com/events-in-redding-ca/simmer-pot-bags-and-fire-disc-workshop/",
-      "source": "visitredding",
-      "sponsored": false,
-      "firstSeen": "2026-12-19"
-    },
-    {
-      "id": "ev-9c768c0e4a",
-      "kind": "talk-lecture",
-      "title": "Science Saturday: Exploring the Wonders of Cold",
-      "occurrences": [
-        {
-          "start": "2026-12-19T08:00:00.000Z"
-        }
-      ],
-      "venue": "Turtle Bay Exploration Park",
-      "city": "Redding",
-      "neighborhood": null,
-      "zone": "rd-turtle-bay",
-      "lat": 40.58878,
-      "lng": -122.37548,
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "chill",
-        "social"
-      ],
-      "minutes": null,
-      "dateScore": 6,
-      "summary": "A Saturday science program at Turtle Bay about the wonders of cold.",
-      "url": "https://visitredding.com/events-in-redding-ca/science-saturday-exploring-the-wonders-of-cold/",
-      "source": "visitredding",
-      "sponsored": false,
-      "firstSeen": "2026-12-19"
-    },
-    {
-      "id": "ev-1fcc0c6c8a",
-      "kind": "theater",
-      "title": "California Dance Company's: A Christmas Classic",
-      "occurrences": [
-        {
-          "start": "2026-12-19T08:00:00.000Z"
-        }
-      ],
-      "venue": "Cascade Theatre",
-      "city": "Redding",
-      "neighborhood": null,
-      "zone": "rd-redding",
-      "lat": 40.58199,
-      "lng": -122.38947,
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "romantic",
-        "cozy"
-      ],
-      "minutes": null,
-      "dateScore": 8,
-      "summary": "A California Dance Company holiday performance at the Cascade Theatre.",
-      "url": "https://visitredding.com/events-in-redding-ca/california-dance-companys-a-christmas-classic/",
-      "source": "visitredding",
-      "sponsored": false,
-      "firstSeen": "2026-12-19"
-    },
-    {
-      "id": "ev-a1312de4d1",
-      "kind": "seasonal",
-      "title": "Mosaics with Angie",
-      "occurrences": [
-        {
-          "start": "2026-12-19T08:00:00.000Z"
-        }
-      ],
-      "venue": "Turtle Bay Arboretum & Gardens' Nursery",
-      "city": "Redding",
-      "neighborhood": null,
-      "zone": "rd-turtle-bay",
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "either",
-      "vibes": [
-        "cozy",
-        "social"
-      ],
-      "minutes": null,
-      "dateScore": 6,
-      "summary": "A mosaic making session with Angie at the Turtle Bay nursery.",
-      "url": "https://visitredding.com/events-in-redding-ca/mosaics-with-angie/",
-      "source": "visitredding",
-      "sponsored": false,
-      "firstSeen": "2026-12-19"
-    },
-    {
-      "id": "ev-d2542d6cd2",
-      "kind": "farmers-market",
-      "title": "Redding Certified Farmer's Market",
-      "occurrences": [
-        {
-          "start": "2026-12-19T15:30:00.000Z",
-          "end": "2026-12-19T20:00:00.000Z"
-        },
-        {
-          "start": "2026-12-26T15:30:00.000Z",
-          "end": "2026-12-26T20:00:00.000Z"
-        },
-        {
-          "start": "2027-01-02T15:30:00.000Z",
-          "end": "2027-01-02T20:00:00.000Z"
-        }
-      ],
-      "venue": "Redding City Hall",
-      "address": "777 Cypress Street, Redding",
-      "city": "Redding",
-      "neighborhood": null,
-      "zone": "rd-redding",
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "either",
-      "vibes": [
-        "chill",
-        "social"
-      ],
-      "minutes": null,
-      "dateScore": 6,
-      "summary": "A certified farmers market at Redding City Hall on Saturdays in late December.",
-      "url": "https://shastascout.org/event/redding-certified-farmers-market/2026-12-19/",
-      "source": "shastascout",
-      "sponsored": false,
-      "firstSeen": "2026-12-13"
+      "firstSeen": "2026-12-20"
     },
     {
       "id": "ev-9ab1e89323",
@@ -338,6 +129,10 @@
         {
           "start": "2026-12-31T23:00:00.000Z",
           "end": "2027-01-01T06:00:00.000Z"
+        },
+        {
+          "start": "2027-01-07T23:00:00.000Z",
+          "end": "2027-01-08T06:00:00.000Z"
         }
       ],
       "venue": "Games and Brews",
@@ -364,6 +159,49 @@
       "source": "shastascout",
       "sponsored": false,
       "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "ev-d2542d6cd2",
+      "kind": "farmers-market",
+      "title": "Redding Certified Farmer's Market",
+      "occurrences": [
+        {
+          "start": "2026-12-26T15:30:00.000Z",
+          "end": "2026-12-26T20:00:00.000Z"
+        },
+        {
+          "start": "2027-01-02T15:30:00.000Z",
+          "end": "2027-01-02T20:00:00.000Z"
+        },
+        {
+          "start": "2027-01-09T15:30:00.000Z",
+          "end": "2027-01-09T20:00:00.000Z"
+        }
+      ],
+      "venue": "Redding City Hall",
+      "address": "777 Cypress Street, Redding",
+      "city": "Redding",
+      "neighborhood": null,
+      "zone": "rd-redding",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "either",
+      "vibes": [
+        "chill",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "A certified farmers market at Redding City Hall on Saturdays in late December.",
+      "url": "https://shastascout.org/event/redding-certified-farmers-market/2026-12-19/",
+      "source": "shastascout",
+      "sponsored": false,
+      "firstSeen": "2026-12-13"
     },
     {
       "id": "ev-a0bc68d61f",
@@ -502,6 +340,77 @@
       "source": "shastascout",
       "sponsored": false,
       "firstSeen": "2026-12-18"
+    },
+    {
+      "id": "ev-b690b4d771",
+      "kind": "guided-walk",
+      "title": "Second Saturday Turtle Bay Walk",
+      "occurrences": [
+        {
+          "start": "2027-01-09T17:00:00.000Z",
+          "end": "2027-01-09T18:00:00.000Z"
+        }
+      ],
+      "venue": "Turtle Bay Exploration Park",
+      "address": "826 Sundial Bridge Drive, Redding",
+      "city": "Redding",
+      "neighborhood": null,
+      "zone": "rd-turtle-bay",
+      "lat": 40.58878,
+      "lng": -122.37548,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "outside",
+      "vibes": [
+        "chill"
+      ],
+      "minutes": 60,
+      "dateScore": 6,
+      "summary": "A beginner-friendly bird walk led by the Shasta Birding Society along the Turtle Bay Sanctuary Trail.",
+      "url": "https://shastascout.org/event/second-saturday-turtle-bay-walk-2/2027-01-09/",
+      "source": "shastascout",
+      "sponsored": false,
+      "firstSeen": "2026-12-20"
+    },
+    {
+      "id": "ev-6a819af730",
+      "kind": "street-fair",
+      "title": "Grange Craft Market",
+      "occurrences": [
+        {
+          "start": "2027-01-10T19:00:00.000Z",
+          "end": "2027-01-11T00:00:00.000Z"
+        }
+      ],
+      "venue": "Grange",
+      "address": "8085 Airport Road, Redding",
+      "city": "Redding",
+      "neighborhood": null,
+      "zone": "rd-redding",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "either",
+      "vibes": [
+        "chill",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "A craft market at the Grange on Airport Road, with local makers and handmade goods to browse.",
+      "url": "https://shastascout.org/event/grange-craft-market/2027-01-10/",
+      "source": "shastascout",
+      "sponsored": false,
+      "firstSeen": "2026-12-20"
     }
   ]
 }

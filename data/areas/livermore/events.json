@@ -1,194 +1,6 @@
 {
-  "generatedAt": "2026-12-19T17:02:47.405Z",
+  "generatedAt": "2026-12-20T17:20:44.361Z",
   "events": [
-    {
-      "id": "ev-1126e7d8a6",
-      "kind": "game-cafe",
-      "title": "Chess Hour",
-      "occurrences": [
-        {
-          "start": "2026-12-19T19:00:00.000Z",
-          "end": "2026-12-19T20:00:00.000Z"
-        },
-        {
-          "start": "2026-12-26T19:00:00.000Z",
-          "end": "2026-12-26T20:00:00.000Z"
-        },
-        {
-          "start": "2027-01-02T19:00:00.000Z",
-          "end": "2027-01-02T20:00:00.000Z"
-        }
-      ],
-      "venue": "San Ramon Library",
-      "address": "100 Montgomery Street, San Ramon",
-      "city": "San Ramon",
-      "neighborhood": null,
-      "zone": "tv-san-ramon",
-      "lat": 37.76437,
-      "lng": -121.95329,
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": true,
-      "setting": "inside",
-      "vibes": [
-        "chill",
-        "social"
-      ],
-      "minutes": null,
-      "dateScore": 6,
-      "summary": "Drop-in chess games at the library, with boards provided, open to all ages and levels.",
-      "url": "https://ccclib.bibliocommons.com/events/68bf2a554d5cf93f10282874",
-      "source": "san-ramon-library-events",
-      "sponsored": false,
-      "firstSeen": "2026-12-13"
-    },
-    {
-      "id": "ev-d4b8892366",
-      "kind": "seasonal",
-      "title": "Moo-y Christmas!",
-      "occurrences": [
-        {
-          "start": "2026-12-19T19:00:00.000Z",
-          "end": "2026-12-20T00:00:00.000Z"
-        }
-      ],
-      "venue": "Charles R Vineyards",
-      "address": "8195 Crane Ridge Road, Livermore",
-      "city": "Livermore",
-      "neighborhood": null,
-      "zone": "tv-del-valle",
-      "lat": 37.6235,
-      "lng": -121.6583,
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": true,
-      "setting": "either",
-      "vibes": [
-        "social",
-        "chill"
-      ],
-      "minutes": null,
-      "dateScore": 8,
-      "summary": "A holiday visit with cows at a vineyard, with tickets bought ahead; wine is extra.",
-      "url": "https://charlesrwinery.com/event/moo-y-christmas/",
-      "source": "charlesrwinery",
-      "sponsored": false,
-      "firstSeen": "2026-12-13"
-    },
-    {
-      "id": "ev-699d30dbac",
-      "kind": "theater",
-      "title": "Golden Follies Holiday Performance at the Dublin Senior Center",
-      "occurrences": [
-        {
-          "start": "2026-12-19T21:00:00.000Z",
-          "end": "2026-12-20T00:00:00.000Z"
-        }
-      ],
-      "venue": "Dublin Senior Center",
-      "city": "Dublin",
-      "neighborhood": null,
-      "zone": "tv-dublin",
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "cozy"
-      ],
-      "minutes": 180,
-      "dateScore": 6,
-      "summary": "Afternoon holiday show by the Golden Follies at the Dublin Senior Center.",
-      "url": "https://dublin.ca.gov/m/calendar/event/detail/8038",
-      "source": "dublin-city",
-      "sponsored": false,
-      "firstSeen": "2026-12-13"
-    },
-    {
-      "id": "ev-83f39bc660",
-      "kind": "live-music",
-      "title": "Mitch Polzak is Coming to Town a Christmas Concert for Culinary Angels",
-      "occurrences": [
-        {
-          "start": "2026-12-20T02:00:00.000Z",
-          "end": "2026-12-20T05:30:00.000Z"
-        }
-      ],
-      "venue": "3 Steves Winery",
-      "address": "5700 Greenville Rd, Livermore",
-      "city": "Livermore",
-      "neighborhood": null,
-      "zone": "tv-livermore-wine-country",
-      "lat": 37.65019,
-      "lng": -121.6965,
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": true,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "active"
-      ],
-      "minutes": null,
-      "dateScore": 8,
-      "summary": "Rockabilly Christmas show with twangy guitar and honky-tonk swing at a winery.",
-      "url": "https://3steveswinery.com/event/mitch-polzak-is-coming-to-town-a-christmas-concert/",
-      "source": "three-steves-winery",
-      "sponsored": false,
-      "firstSeen": "2026-12-13"
-    },
-    {
-      "id": "ev-bcdd97ccc9",
-      "kind": "live-music",
-      "title": "Phil of Genesis - A Musical Tribute to Phil Collins & Genesis",
-      "occurrences": [
-        {
-          "start": "2026-12-20T03:30:00.000Z"
-        }
-      ],
-      "venue": "Firehouse Arts Center",
-      "address": "4444 Railroad Ave., Pleasanton",
-      "city": "Pleasanton",
-      "neighborhood": null,
-      "zone": "tv-pleasanton",
-      "lat": 37.66092,
-      "lng": -121.87364,
-      "cost": {
-        "free": false,
-        "minPerPerson": 29,
-        "maxPerPerson": 38,
-        "note": null
-      },
-      "rsvpRequired": true,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "chill"
-      ],
-      "minutes": null,
-      "dateScore": 6,
-      "summary": "Tribute band playing Phil Collins and Genesis hits for a singalong crowd.",
-      "url": "https://www.firehousearts.org/calendar-event/phil-of-genesis/",
-      "source": "firehouse-arts",
-      "sponsored": false,
-      "firstSeen": "2026-12-13"
-    },
     {
       "id": "ev-c32fedc91d",
       "kind": "seasonal",
@@ -398,6 +210,47 @@
       "summary": "Campana Sobre Campana performs at the Bankhead Theater, per the title only.",
       "url": "https://livermorearts.org/events/campana-sobre-campana/",
       "source": "bankhead-theater",
+      "sponsored": false,
+      "firstSeen": "2026-12-13"
+    },
+    {
+      "id": "ev-1126e7d8a6",
+      "kind": "game-cafe",
+      "title": "Chess Hour",
+      "occurrences": [
+        {
+          "start": "2026-12-26T19:00:00.000Z",
+          "end": "2026-12-26T20:00:00.000Z"
+        },
+        {
+          "start": "2027-01-02T19:00:00.000Z",
+          "end": "2027-01-02T20:00:00.000Z"
+        }
+      ],
+      "venue": "San Ramon Library",
+      "address": "100 Montgomery Street, San Ramon",
+      "city": "San Ramon",
+      "neighborhood": null,
+      "zone": "tv-san-ramon",
+      "lat": 37.76437,
+      "lng": -121.95329,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": true,
+      "setting": "inside",
+      "vibes": [
+        "chill",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "Drop-in chess games at the library, with boards provided, open to all ages and levels.",
+      "url": "https://ccclib.bibliocommons.com/events/68bf2a554d5cf93f10282874",
+      "source": "san-ramon-library-events",
       "sponsored": false,
       "firstSeen": "2026-12-13"
     },
@@ -791,6 +644,43 @@
       "source": "bankhead-theater",
       "sponsored": false,
       "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "ev-43316d83b1",
+      "kind": "dance",
+      "title": "Vinyl Night: Y2K Throwbacks",
+      "occurrences": [
+        {
+          "start": "2027-01-10T02:00:00.000Z",
+          "end": "2027-01-10T05:00:00.000Z"
+        }
+      ],
+      "venue": "Darcie Kent Estate Winery",
+      "address": "7000 Tesla Road, Livermore",
+      "city": "Livermore",
+      "neighborhood": null,
+      "zone": "tv-livermore-wine-country",
+      "lat": 37.6655,
+      "lng": -121.70619,
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": null
+      },
+      "rsvpRequired": true,
+      "setting": "either",
+      "vibes": [
+        "social",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "A Y2K-themed vinyl night at Darcie Kent Winery, spinning late-90s and early-2000s hits with wine.",
+      "url": "https://darciekent.wine/event/vinyl-night-y2k-throwbacks/",
+      "source": "darcie-kent-estate",
+      "sponsored": false,
+      "firstSeen": "2026-12-20"
     },
     {
       "id": "ev-264101b687",

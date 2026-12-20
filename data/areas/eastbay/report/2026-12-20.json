@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-20",
+  "area": "eastbay",
+  "startedAt": "2026-12-20T17:20:44.361Z",
+  "dry": false,
+  "model": "claude-haiku-5-5",
+  "tag": {
+    "input": 30,
+    "batches": 2,
+    "failedBatches": 0,
+    "skipped": 0,
+    "tagged": 30,
+    "kept": 13
+  },
+  "pages": {
+    "asked": 15,
+    "times": 11,
+    "prices": 9,
+    "places": 14,
+    "matched": 1,
+    "again": 0,
+    "off": 0,
+    "notAllowed": 0,
+    "failed": 0,
+    "waiting": 0
+  },
+  "counts": {
+    "inbox": 37,
+    "undated": 0,
+    "past": 0,
+    "tooFar": 1,
+    "hidden": 0,
+    "confirmedRules": 2,
+    "listings": 34
+  },
+  "newEvents": [
+    "8 [food-truck-night] Friday Nights at OMCA with Off The Grid (oakland-chinatown)",
+    "8 [comedy-show] Thursday Comedy Workout (oakland)",
+    "8 [live-music] Mindi Abair - Oakland (jack-london-square)",
+    "6 [game-cafe] Trivia Night (oakland)",
+    "6 [dinner-out] FORGE FESTIVITIES: HOLIDAY MOVIE MONDAYS (oakland)",
+    "7 [live-music] Low-volume intimate piano performances at Bar Shiru's Monday Happy Hour (oakland)",
+    "6 [gallery-opening] Calli: The Art of Xicanx Peoples (oakland)",
+    "8 [holiday-market-lights] Holigay Queer Market (oakland)",
+    "8 [live-music] Rachel Breen & Friends (oakland)",
+    "8 [live-music] Robert Glasper - Oakland (jack-london-square)",
+    "7 [talk-lecture] Spotlight Sundays: The Enduring Spirit of Japanese Performing Arts (oakland)",
+    "8 [theater] The Dollmaker: an Immersive Musical (oakland)",
+    "7 [dance] Erik Hoffman Bon Voyage Party: Cavalcade of Callers (downtown-berkeley)"
+  ],
+  "rejected": [
+    "4 Karaoke Night with Root'd in the 510: dispensary promotion night",
+    "4 Lake Chalet: After Dark Happy Hour: restaurant happy hour promotion",
+    "4 Wednesday Locals Night Out: restaurant discount promotion",
+    "3 Community Yoga: routine wellness class, not a date",
+    "3 Valentino Mr. Que Rico: restaurant taco deal promotion",
+    "2 Lake Merritt Insitute - Lake Merritt Clean-Up: volunteer work shift",
+    "2 Holidays Breads + Freshly Baked Gifts: bakery holiday promotion",
+    "2 Rockin' Holiday at the Henry J. ft. Alphabet Rockers and More: family holiday show",
+    "2 The Banksy Exhibit: long-running exhibit listed daily",
+    "2 Trash Falcons: volunteer work shift",
+    "2 WinterFest: Frosty Science: family-only science event",
+    "2 Open 12pm-7pm (Fairy Winterland): Regular park hours, kids-focused",
+    "1 Fairyland Toddler Storytime: kids-only storytime",
+    "1 Teen Crafternoons @ Main Library TeenZone: teen program, not for adults",
+    "1 Modified Hours: BAMPFA Closed: Venue closed notice",
+    "1 Open 10am-4pm: Regular park hours, kids-focused",
+    "1 Closed: Notice that place is closed"
+  ],
+  "confirmedRules": [
+    "jack-london-square-farmers-market 2026-12-20",
+    "oakland-ballet-nutcracker-oakland 2026-12-20"
+  ],
+  "unknownZones": [],
+  "totals": {
+    "events": 65,
+    "next14Days": 39
+  },
+  "usage": {
+    "calls": 2,
+    "inputTokens": 6141,
+    "outputTokens": 11176,
+    "cacheReadTokens": 0,
+    "cacheWriteTokens": 7232,
+    "estimatedCostUsd": 0.0071
+  },
+  "warnings": [],
+  "finishedAt": "2026-12-20T17:21:40.643Z"
+}

@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-20",
+  "area": "redding",
+  "startedAt": "2026-12-20T17:20:44.361Z",
+  "dry": false,
+  "model": "claude-haiku-5-5",
+  "tag": {
+    "input": 7,
+    "batches": 1,
+    "failedBatches": 0,
+    "skipped": 0,
+    "tagged": 7,
+    "kept": 3
+  },
+  "pages": {
+    "asked": 3,
+    "times": 0,
+    "prices": 0,
+    "places": 2,
+    "matched": 2,
+    "again": 1,
+    "off": 0,
+    "notAllowed": 0,
+    "failed": 0,
+    "waiting": 0
+  },
+  "counts": {
+    "inbox": 11,
+    "undated": 0,
+    "past": 2,
+    "tooFar": 0,
+    "hidden": 0,
+    "confirmedRules": 0,
+    "listings": 9
+  },
+  "newEvents": [
+    "7 [live-music] Blues Society Jam Session at Fall River Brewing Co. (rd-redding)",
+    "6 [guided-walk] Second Saturday Turtle Bay Walk (rd-turtle-bay)",
+    "6 [street-fair] Grange Craft Market (rd-redding)"
+  ],
+  "rejected": [
+    "0 NorCal OUTReach Youth Group: Youth group, plainly for kids and teens",
+    "0 Saturday \"Farmers Market\" River Park: Held in Red Bluff, outside Shasta County",
+    "0 NorCal OUTreach Coffee and Sweets: Community social hour, weak date fit",
+    "0 Family Story Time: Family story time, plainly for young children"
+  ],
+  "confirmedRules": [],
+  "unknownZones": [],
+  "totals": {
+    "events": 11,
+    "next14Days": 9
+  },
+  "usage": {
+    "calls": 6,
+    "inputTokens": 9927,
+    "outputTokens": 21758,
+    "cacheReadTokens": 0,
+    "cacheWriteTokens": 21695,
+    "estimatedCostUsd": 0.0146
+  },
+  "warnings": [
+    "only 9 date-worthy events in the next 14 days (target 25). If this lasts three days, add sources before loosening the bar."
+  ],
+  "finishedAt": "2026-12-20T17:22:41.959Z"
+}

@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-20",
+  "area": "sf",
+  "startedAt": "2026-12-20T17:20:44.361Z",
+  "dry": false,
+  "model": "claude-haiku-5-5",
+  "tag": {
+    "input": 4,
+    "batches": 1,
+    "failedBatches": 0,
+    "skipped": 0,
+    "tagged": 4,
+    "kept": 1
+  },
+  "pages": {
+    "asked": 8,
+    "times": 0,
+    "prices": 0,
+    "places": 1,
+    "matched": 1,
+    "again": 7,
+    "off": 0,
+    "notAllowed": 0,
+    "failed": 0,
+    "waiting": 0
+  },
+  "counts": {
+    "inbox": 13,
+    "undated": 0,
+    "past": 0,
+    "tooFar": 4,
+    "hidden": 0,
+    "confirmedRules": 0,
+    "listings": 9
+  },
+  "newEvents": [
+    "7 [live-music] Nashville Honeymoon (sf-glen-park)"
+  ],
+  "rejected": [
+    "4 Mending Meetup: Chore-style mending session, not really a date",
+    "3 Matt Passmore: Tied / Untied: Long-running installation listed across several days",
+    "3 2027 Vision Board Workshop: Solo self-reflection workshop, not a shared date"
+  ],
+  "confirmedRules": [],
+  "unknownZones": [],
+  "totals": {
+    "events": 86,
+    "next14Days": 51
+  },
+  "usage": {
+    "calls": 7,
+    "inputTokens": 11125,
+    "outputTokens": 24747,
+    "cacheReadTokens": 0,
+    "cacheWriteTokens": 25311,
+    "estimatedCostUsd": 0.0166
+  },
+  "warnings": [],
+  "finishedAt": "2026-12-20T17:23:03.617Z"
+}

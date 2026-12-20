@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-20",
+  "area": "petaluma",
+  "startedAt": "2026-12-20T17:20:44.361Z",
+  "dry": false,
+  "model": "claude-haiku-5-5",
+  "tag": {
+    "input": 2,
+    "batches": 1,
+    "failedBatches": 0,
+    "skipped": 0,
+    "tagged": 2,
+    "kept": 2
+  },
+  "pages": {
+    "asked": 2,
+    "times": 0,
+    "prices": 0,
+    "places": 1,
+    "matched": 2,
+    "again": 0,
+    "off": 0,
+    "notAllowed": 0,
+    "failed": 0,
+    "waiting": 0
+  },
+  "counts": {
+    "inbox": 25,
+    "undated": 0,
+    "past": 0,
+    "tooFar": 22,
+    "hidden": 0,
+    "confirmedRules": 0,
+    "listings": 3
+  },
+  "newEvents": [
+    "7 [talk-lecture] Second Saturday Cartoonist: Emil Wilson (pt-railroad-square)",
+    "6 [talk-lecture] EvolvePlusTV.com Presents: Psychic Medium John Edward (pt-santa-rosa)"
+  ],
+  "rejected": [],
+  "confirmedRules": [],
+  "unknownZones": [],
+  "totals": {
+    "events": 9,
+    "next14Days": 6
+  },
+  "usage": {
+    "calls": 5,
+    "inputTokens": 8777,
+    "outputTokens": 17556,
+    "cacheReadTokens": 0,
+    "cacheWriteTokens": 18082,
+    "estimatedCostUsd": 0.0119
+  },
+  "warnings": [
+    "only 6 date-worthy events in the next 14 days (target 25). If this lasts three days, add sources before loosening the bar."
+  ],
+  "finishedAt": "2026-12-20T17:22:19.115Z"
+}
