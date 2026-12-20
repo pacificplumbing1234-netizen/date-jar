@@ -1224,5 +1224,77 @@
       "location": "Creekside Room"
     },
     "fetchedAt": "2026-12-20T17:20:10.196Z"
+  },
+  {
+    "id": "8f745c829243",
+    "title": "Live Music Fridays",
+    "url": "https://www.downtownstockton.org/events/live-music-fridays/",
+    "sourceId": "downtown-stockton",
+    "sourceName": "Downtown Stockton Alliance",
+    "rssCategories": [],
+    "publishedAt": "2026-12-26T02:00:00.000Z",
+    "description": "Catch their LIVE MUSIC every Friday from 6 PM – 8 PM with a mix of local favorites and fresh talents. Check website for up-to-date information. Some Fridays may be cancelled. Website",
+    "event": {
+      "date": "2026-12-25",
+      "startMin": null,
+      "endMin": null,
+      "location": null
+    },
+    "fetchedAt": "2026-12-20T21:28:11.543Z"
+  },
+  {
+    "id": "ad7cd61a43f1:2026-12-21",
+    "title": "Skate With Santa",
+    "url": "https://visitredding.com/events-in-redding-ca/skate-with-santa/",
+    "sourceId": "visitredding",
+    "sourceName": "Visit Redding events",
+    "rssCategories": [],
+    "publishedAt": "2026-12-18T18:28:47.000Z",
+    "description": "",
+    "pageRead": true,
+    "event": {
+      "date": "2026-12-21",
+      "startMin": null,
+      "endMin": null,
+      "location": "Viking Skate Country, 735 Auditorium Dr, Redding"
+    },
+    "fetchedAt": "2026-12-20T21:28:11.543Z"
+  },
+  {
+    "id": "b249454c5744:2027-01-23",
+    "title": "(Re)Source: An Activation in the Halprin Lineage",
+    "url": "https://www.sfmoma.org/event/resource-an-activation-in-the-halprin-lineage/",
+    "sourceId": "sfmoma",
+    "sourceName": "SFMOMA",
+    "rssCategories": [],
+    "publishedAt": "2026-12-18T18:49:53.000Z",
+    "description": "",
+    "pageRead": true,
+    "event": {
+      "date": "2027-01-23",
+      "startMin": 660,
+      "endMin": null,
+      "location": "SFMOMA, 151 3rd. Street, San Francisco"
+    },
+    "fetchedAt": "2026-12-20T21:28:11.543Z"
+  },
+  {
+    "id": "bd0428d88a77:2027-01-10",
+    "title": "Magic Theatre MasterClass",
+    "url": "https://magictheatre.org/calendar/pollinated-cjagk",
+    "sourceId": "magic-theatre",
+    "sourceName": "Magic Theatre",
+    "rssCategories": [],
+    "publishedAt": "2026-12-20T18:29:41.000Z",
+    "description": "Magic Theatre’s Masterclass with Carolyn Michelle Smith’s TAKE 2",
+    "imageUrl": "https://images.squarespace-cdn.com/content/v1/6334e74511aa00727b1b2dbb/1797790974762-86O06SMEVRIU9CU02BV0/AspireHigher+Coaching+Logo.png?format=1500w",
+    "pageRead": true,
+    "event": {
+      "date": "2027-01-10",
+      "startMin": 960,
+      "endMin": null,
+      "location": null
+    },
+    "fetchedAt": "2026-12-20T21:28:11.543Z"
   }
 ]
