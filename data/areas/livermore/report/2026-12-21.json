@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-21",
+  "area": "livermore",
+  "startedAt": "2026-12-21T21:04:37.955Z",
+  "dry": false,
+  "model": "claude-haiku-5-5",
+  "tag": {
+    "input": 3,
+    "batches": 1,
+    "failedBatches": 0,
+    "skipped": 0,
+    "tagged": 3,
+    "kept": 0
+  },
+  "pages": {
+    "asked": 0,
+    "times": 0,
+    "prices": 0,
+    "places": 0,
+    "matched": 0,
+    "again": 0,
+    "off": 0,
+    "notAllowed": 0,
+    "failed": 0,
+    "waiting": 0
+  },
+  "counts": {
+    "inbox": 20,
+    "undated": 0,
+    "past": 0,
+    "tooFar": 17,
+    "hidden": 0,
+    "confirmedRules": 0,
+    "listings": 3
+  },
+  "newEvents": [],
+  "rejected": [
+    "0 Lunar New Year Craft: Kids-only craft program for ages 8+",
+    "0 Kids Day Out: Kids-only day program",
+    "0 Family Storytime: Family and children programming"
+  ],
+  "confirmedRules": [],
+  "unknownZones": [],
+  "totals": {
+    "events": 45,
+    "next14Days": 14
+  },
+  "usage": {
+    "calls": 4,
+    "inputTokens": 7341,
+    "outputTokens": 16063,
+    "cacheReadTokens": 0,
+    "cacheWriteTokens": 14462,
+    "estimatedCostUsd": 0.0106
+  },
+  "warnings": [
+    "only 14 date-worthy events in the next 14 days (target 25). If this lasts three days, add sources before loosening the bar."
+  ],
+  "finishedAt": "2026-12-21T21:05:55.826Z"
+}

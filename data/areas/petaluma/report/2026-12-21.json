@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-21",
+  "area": "petaluma",
+  "startedAt": "2026-12-21T21:04:37.955Z",
+  "dry": false,
+  "model": "claude-haiku-5-5",
+  "tag": {
+    "input": 1,
+    "batches": 1,
+    "failedBatches": 0,
+    "skipped": 0,
+    "tagged": 1,
+    "kept": 0
+  },
+  "pages": {
+    "asked": 1,
+    "times": 0,
+    "prices": 0,
+    "places": 1,
+    "matched": 0,
+    "again": 1,
+    "off": 0,
+    "notAllowed": 0,
+    "failed": 0,
+    "waiting": 0
+  },
+  "counts": {
+    "inbox": 24,
+    "undated": 0,
+    "past": 0,
+    "tooFar": 22,
+    "hidden": 0,
+    "confirmedRules": 1,
+    "listings": 1
+  },
+  "newEvents": [],
+  "rejected": [
+    "1 Teachers Helping Teachers - 2nd and 4th Mondays: Recurring professional support meetup for teachers, not a date"
+  ],
+  "confirmedRules": [
+    "aqus-cafe-monday-game-night-petaluma 2027-01-11"
+  ],
+  "unknownZones": [],
+  "totals": {
+    "events": 7,
+    "next14Days": 4
+  },
+  "usage": {
+    "calls": 5,
+    "inputTokens": 7556,
+    "outputTokens": 16604,
+    "cacheReadTokens": 0,
+    "cacheWriteTokens": 18078,
+    "estimatedCostUsd": 0.0113
+  },
+  "warnings": [
+    "only 4 date-worthy events in the next 14 days (target 25). If this lasts three days, add sources before loosening the bar."
+  ],
+  "finishedAt": "2026-12-21T21:06:00.602Z"
+}

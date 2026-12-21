@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-21",
+  "area": "eastbay",
+  "startedAt": "2026-12-21T21:04:37.955Z",
+  "dry": false,
+  "model": "claude-haiku-5-5",
+  "tag": {
+    "input": 14,
+    "batches": 1,
+    "failedBatches": 0,
+    "skipped": 0,
+    "tagged": 14,
+    "kept": 9
+  },
+  "pages": {
+    "asked": 9,
+    "times": 8,
+    "prices": 4,
+    "places": 9,
+    "matched": 0,
+    "again": 0,
+    "off": 0,
+    "notAllowed": 0,
+    "failed": 0,
+    "waiting": 0
+  },
+  "counts": {
+    "inbox": 23,
+    "undated": 0,
+    "past": 0,
+    "tooFar": 1,
+    "hidden": 0,
+    "confirmedRules": 1,
+    "listings": 21
+  },
+  "newEvents": [
+    "8 [comedy-show] All Out Comedy Soft Opening Shows (oakland)",
+    "8 [comedy-show] Comedy Machine (oakland)",
+    "8 [comedy-show] Critical Hit Comedy (oakland)",
+    "8 [live-music] DJ QUIK WITH BAND (oakland)",
+    "7 [talk-lecture] Gallery Chats at OMCA (oakland-chinatown)",
+    "8 [comedy-show] Oakland Improv - All Out Comedy Presents: Challenge Tonight! (oakland)",
+    "7 [seasonal] Oakland Kwanzaa Gathering 2026 (oakland)",
+    "6 [roller-skating] Saturdays in the Zone: BCZ Community Skate! (oakland)",
+    "8 [comedy-show] The (Not So) Late Show (oakland)"
+  ],
+  "rejected": [
+    "2 Gardens at Lake Merritt: Standing garden schedule, not a specific event",
+    "2 Holidays Breads + Freshly Baked Gifts: Bakery holiday menu, shop promotion",
+    "2 The Banksy Exhibit: Long-running exhibit, not a dated event",
+    "2 WinterFest: Frosty Science: Kids-oriented science activities, multi-week run",
+    "1 Lower Nob Hill Weekly Cleanup w/ Free Lunch for Volunteers: Volunteer cleanup shift, not a date"
+  ],
+  "confirmedRules": [
+    "grand-lake-farmers-market 2026-12-26"
+  ],
+  "unknownZones": [],
+  "totals": {
+    "events": 61,
+    "next14Days": 37
+  },
+  "usage": {
+    "calls": 2,
+    "inputTokens": 3831,
+    "outputTokens": 8763,
+    "cacheReadTokens": 0,
+    "cacheWriteTokens": 7228,
+    "estimatedCostUsd": 0.0057
+  },
+  "warnings": [],
+  "finishedAt": "2026-12-21T21:05:24.791Z"
+}

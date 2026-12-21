@@ -1,258 +1,6 @@
 {
-  "generatedAt": "2026-12-20T17:20:44.361Z",
+  "generatedAt": "2026-12-21T21:04:37.955Z",
   "events": [
-    {
-      "id": "ev-1afc9fdb37",
-      "kind": "holiday-market-lights",
-      "title": "Very Merry Valencia: Free Snowy Holiday Weekend in the Mission",
-      "occurrences": [
-        {
-          "start": "2026-12-20T08:00:00.000Z"
-        }
-      ],
-      "venue": "Valencia Street Corridor (Very Snowy Wonderland at 17th & Valencia)",
-      "address": "17th St & Valencia St, San Francisco",
-      "city": null,
-      "neighborhood": "Mission",
-      "zone": "sf-mission",
-      "cost": {
-        "free": true,
-        "minPerPerson": 0,
-        "maxPerPerson": 0,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "either",
-      "vibes": [
-        "social",
-        "cozy"
-      ],
-      "minutes": null,
-      "dateScore": 9,
-      "summary": "A free snowy holiday weekend on Valencia Street with fairs, festivals and holiday shopping.",
-      "url": "https://sf.funcheap.com/merry-valencia-free-snowy-holiday-weekend-mission-dec-1920/",
-      "source": "funcheap",
-      "sponsored": false,
-      "firstSeen": "2026-12-16"
-    },
-    {
-      "id": "ev-4dc479d791",
-      "kind": "holiday-market-lights",
-      "title": "Sucka Flea Lower Haight Holiday Market",
-      "occurrences": [
-        {
-          "start": "2026-12-20T19:00:00.000Z",
-          "end": "2026-12-21T01:00:00.000Z"
-        }
-      ],
-      "venue": "Peacock Lounge",
-      "address": "552 Haight St, San Francisco",
-      "city": null,
-      "neighborhood": "Lower Haight",
-      "zone": "sf-lower-haight",
-      "cost": {
-        "free": true,
-        "minPerPerson": 0,
-        "maxPerPerson": 0,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "either",
-      "vibes": [
-        "social",
-        "chill"
-      ],
-      "minutes": null,
-      "dateScore": 7,
-      "summary": "A free holiday market of local sellers in Lower Haight.",
-      "url": "https://sf.funcheap.com/sucka-flea-haight-holiday-market/",
-      "source": "funcheap",
-      "sponsored": false,
-      "firstSeen": "2026-12-19"
-    },
-    {
-      "id": "ev-37cffeaefc",
-      "kind": "live-music",
-      "title": "Tony Johnson's 230 Jones Street Literary Jazz Band",
-      "occurrences": [
-        {
-          "start": "2026-12-21T01:00:00.000Z",
-          "end": "2026-12-21T03:00:00.000Z"
-        }
-      ],
-      "venue": "Bird & Beckett Books & Records",
-      "address": "653 Chenery Street, San Francisco",
-      "city": "San Francisco",
-      "neighborhood": null,
-      "zone": "sf-glen-park",
-      "lat": 37.7344,
-      "lng": -122.43298,
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": true,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "chill"
-      ],
-      "minutes": null,
-      "dateScore": 7,
-      "summary": "A literary jazz band plays bop and swing at the bookshop, with pay-what-you-like tickets and BYOB.",
-      "url": "https://birdbeckett.com/event/230-jones-street_2026-12-20/",
-      "source": "bird-and-beckett",
-      "sponsored": false,
-      "firstSeen": "2026-12-15"
-    },
-    {
-      "id": "ev-0c08108ece",
-      "kind": "live-music",
-      "title": "James Gallagher's NYC Jazz Trio",
-      "occurrences": [
-        {
-          "start": "2026-12-21T01:00:00.000Z",
-          "end": "2026-12-21T04:00:00.000Z"
-        }
-      ],
-      "venue": "Yoshi's",
-      "city": "San Francisco",
-      "neighborhood": null,
-      "zone": "jack-london-square",
-      "lat": 37.79623,
-      "lng": -122.2786,
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "cozy",
-        "romantic"
-      ],
-      "minutes": null,
-      "dateScore": 7,
-      "summary": "A jazz drummer from Northern California plays a trio set at Specs' Twelve Adler Museum Cafe.",
-      "url": "https://www.specsbarsf.com/events/james-gallagher-fire-in-the-west-jazz-trio",
-      "source": "specs-bar",
-      "sponsored": false,
-      "firstSeen": "2026-12-15"
-    },
-    {
-      "id": "ev-30c2db6a3a",
-      "kind": "live-music",
-      "title": "Bay Area Queer Open Mic",
-      "occurrences": [
-        {
-          "start": "2026-12-21T02:00:00.000Z",
-          "end": "2026-12-21T05:00:00.000Z"
-        }
-      ],
-      "venue": "Medicine for Nightmares",
-      "address": "3036 24th Street, San Francisco",
-      "city": "San Francisco",
-      "neighborhood": null,
-      "zone": "sf-potrero-hill",
-      "lat": 37.75279,
-      "lng": -122.4127,
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "chill"
-      ],
-      "minutes": null,
-      "dateScore": 6,
-      "summary": "A welcoming open mic for queer musicians and songwriters, with a featured artist each month.",
-      "url": "https://medicinefornightmares.com/events/wznyxhgjg7trwph8w24kzgr8f5spb3",
-      "source": "medicine-for-nightmares",
-      "sponsored": false,
-      "firstSeen": "2026-12-15"
-    },
-    {
-      "id": "ev-52e6925c04",
-      "kind": "dance",
-      "title": "Mucha Salsa+",
-      "occurrences": [
-        {
-          "start": "2026-12-21T02:30:00.000Z",
-          "end": "2026-12-21T07:00:00.000Z"
-        }
-      ],
-      "venue": "Verdi Club",
-      "city": "San Francisco",
-      "neighborhood": "Mission",
-      "zone": "sf-mission",
-      "lat": 37.76339,
-      "lng": -122.40792,
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "active"
-      ],
-      "minutes": 270,
-      "dateScore": 7,
-      "summary": "Beginner salsa classes then social dancing to a live DJ at the Verdi Club in the Mission.",
-      "url": "https://www.verdiclub.net/events/mucha-salsa-5-2/2026-12-20/",
-      "source": "verdi-club",
-      "sponsored": false,
-      "firstSeen": "2026-12-15"
-    },
-    {
-      "id": "ev-0d906afd71",
-      "kind": "live-music",
-      "title": "SUNDAY B3 SESSIONS",
-      "occurrences": [
-        {
-          "start": "2026-12-21T05:00:00.000Z"
-        },
-        {
-          "start": "2026-12-28T05:00:00.000Z"
-        }
-      ],
-      "venue": "Madrone Art Bar",
-      "address": "500 Divisadero Street, San Francisco",
-      "city": "San Francisco",
-      "neighborhood": null,
-      "zone": "sf-fillmore",
-      "cost": {
-        "free": true,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "chill"
-      ],
-      "minutes": null,
-      "dateScore": 8,
-      "summary": "Swinging soul jazz night with a jam session after 9pm, no cover charge.",
-      "url": "https://madroneartbar.com/event/spikes-open-mic-sunday-b3-sessions-2025-11-23/2026-12-20/",
-      "source": "madrone-art-bar",
-      "sponsored": false,
-      "firstSeen": "2026-12-15"
-    },
     {
       "id": "ev-28bb5e6577",
       "kind": "live-music",
@@ -693,6 +441,43 @@
       "firstSeen": "2026-12-15"
     },
     {
+      "id": "ev-ab5d94b73c",
+      "kind": "live-music",
+      "title": "Farzad & His Flamenco Fusion Quartet",
+      "occurrences": [
+        {
+          "start": "2026-12-24T04:00:00.000Z",
+          "end": "2026-12-24T07:00:00.000Z"
+        }
+      ],
+      "venue": "Local Edition",
+      "address": "691 Market St, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "san-francisco",
+      "lat": 37.78757,
+      "lng": -122.4032,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "either",
+      "vibes": [
+        "romantic",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "Bay Area guitarist Farzad Arjmand and his quartet play dance-driven Persian flamenco jazz fusion.",
+      "url": "https://www.localeditionsf.com/music-calendar/2026/12/23/farzad-amp-his-flamenco-fusion-quartet",
+      "source": "local-edition",
+      "sponsored": false,
+      "firstSeen": "2026-12-21"
+    },
+    {
       "id": "ev-b09ae83ac6",
       "kind": "live-music",
       "title": "Verve Quintet",
@@ -839,6 +624,10 @@
         {
           "start": "2027-01-02T08:00:00.000Z",
           "end": "2027-01-03T07:59:00.000Z"
+        },
+        {
+          "start": "2027-01-03T08:00:00.000Z",
+          "end": "2027-01-04T07:59:00.000Z"
         }
       ],
       "venue": "Fort Mason Center",
@@ -1241,6 +1030,40 @@
       "summary": "A NYC Latin and Brazilian drummer with a quartet plays at the bookshop, with a $20 cover and reservations advised.",
       "url": "https://birdbeckett.com/event/beans-on-the-left_2026-12-27/",
       "source": "bird-and-beckett",
+      "sponsored": false,
+      "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "ev-0d906afd71",
+      "kind": "live-music",
+      "title": "SUNDAY B3 SESSIONS",
+      "occurrences": [
+        {
+          "start": "2026-12-28T05:00:00.000Z"
+        }
+      ],
+      "venue": "Madrone Art Bar",
+      "address": "500 Divisadero Street, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "sf-fillmore",
+      "cost": {
+        "free": true,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "Swinging soul jazz night with a jam session after 9pm, no cover charge.",
+      "url": "https://madroneartbar.com/event/spikes-open-mic-sunday-b3-sessions-2025-11-23/2026-12-20/",
+      "source": "madrone-art-bar",
       "sponsored": false,
       "firstSeen": "2026-12-15"
     },
@@ -2799,6 +2622,41 @@
       "source": "funcheap",
       "sponsored": false,
       "firstSeen": "2026-12-18"
+    },
+    {
+      "id": "ev-ce3e933dff",
+      "kind": "gallery-opening",
+      "title": "(Re)Source: An Activation in the Halprin Lineage",
+      "occurrences": [
+        {
+          "start": "2027-01-23T19:00:00.000Z"
+        }
+      ],
+      "venue": "SFMOMA",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "sf-soma",
+      "lat": 37.78592,
+      "lng": -122.40074,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "adventurous",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "A one-off art activation at SFMOMA, based on the Halprin dance and landscape lineage.",
+      "url": "https://www.sfmoma.org/event/resource-an-activation-in-the-halprin-lineage/",
+      "source": "sfmoma",
+      "sponsored": false,
+      "firstSeen": "2026-12-21"
     },
     {
       "id": "ev-94061df3ff",

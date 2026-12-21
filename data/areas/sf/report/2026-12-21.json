@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-21",
+  "area": "sf",
+  "startedAt": "2026-12-21T21:04:37.955Z",
+  "dry": false,
+  "model": "claude-haiku-5-5",
+  "tag": {
+    "input": 7,
+    "batches": 1,
+    "failedBatches": 0,
+    "skipped": 0,
+    "tagged": 7,
+    "kept": 2
+  },
+  "pages": {
+    "asked": 5,
+    "times": 0,
+    "prices": 0,
+    "places": 0,
+    "matched": 2,
+    "again": 5,
+    "off": 0,
+    "notAllowed": 0,
+    "failed": 0,
+    "waiting": 0
+  },
+  "counts": {
+    "inbox": 16,
+    "undated": 0,
+    "past": 0,
+    "tooFar": 4,
+    "hidden": 0,
+    "confirmedRules": 0,
+    "listings": 12
+  },
+  "newEvents": [
+    "6 [gallery-opening] (Re)Source: An Activation in the Halprin Lineage (sf-soma)",
+    "8 [live-music] Farzad & His Flamenco Fusion Quartet (sf-financial-district)"
+  ],
+  "rejected": [
+    "1 Magic Theatre MasterClass: Specialist masterclass for theater practitioners, not a date",
+    "1 Matt Passmore: Tied / Untied: Long-running installation on view, not a one-off event",
+    "1 Lower Nob Hill Weekly Cleanup w/ Free Lunch for Volunteers: Volunteer work shift, not a date",
+    "1 January Member Mornings: Members-only event",
+    "1 Ingrid's Spanish Storytime: Kids and toddlers storytime, plainly for children"
+  ],
+  "confirmedRules": [],
+  "unknownZones": [],
+  "totals": {
+    "events": 82,
+    "next14Days": 51
+  },
+  "usage": {
+    "calls": 7,
+    "inputTokens": 9543,
+    "outputTokens": 22540,
+    "cacheReadTokens": 0,
+    "cacheWriteTokens": 25307,
+    "estimatedCostUsd": 0.0154
+  },
+  "warnings": [],
+  "finishedAt": "2026-12-21T21:06:30.251Z"
+}

@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-21",
+  "area": "lathrop",
+  "startedAt": "2026-12-21T21:04:37.955Z",
+  "dry": false,
+  "model": "claude-haiku-5-5",
+  "tag": {
+    "input": 12,
+    "batches": 1,
+    "failedBatches": 0,
+    "skipped": 0,
+    "tagged": 12,
+    "kept": 1
+  },
+  "pages": {
+    "asked": 2,
+    "times": 0,
+    "prices": 0,
+    "places": 0,
+    "matched": 0,
+    "again": 1,
+    "off": 0,
+    "notAllowed": 0,
+    "failed": 0,
+    "waiting": 0
+  },
+  "counts": {
+    "inbox": 15,
+    "undated": 0,
+    "past": 0,
+    "tooFar": 0,
+    "hidden": 0,
+    "confirmedRules": 1,
+    "listings": 14
+  },
+  "newEvents": [
+    "6 [live-music] Live Music Fridays (downtown-stockton)"
+  ],
+  "rejected": [
+    "3 Christmas Night Party: Bar party framed for people with no family plans, promotional",
+    "2 Ladies Night: Ladies-only bar night aimed at groups of women, not couples",
+    "2 Chess: Bare listing with no details to judge as a date",
+    "2 Juiced and Fit Kitchen: Business promotion with no event described",
+    "1 Recycling Collection - Even Numbered Addresses: Municipal recycling collection notice, not an outing",
+    "1 Modified Aerobics- #31543, 60+: Fitness class for adults 60 and over",
+    "1 Strength Training - Young at Heart (60+ years): Fitness class for adults 60 and over",
+    "1 Zumba Gold #31568- 60+years: Fitness class for adults 60 and over",
+    "1 Zumba Gold #31576- 60+years: Fitness class for adults 60 and over",
+    "1 Hatha Yoga - 60+ years: Yoga class for adults 60 and over",
+    "1 Planning Commission: Government commission meeting, not a social event"
+  ],
+  "confirmedRules": [
+    "stockton-golden-villa-farmers-market 2026-12-26"
+  ],
+  "unknownZones": [],
+  "totals": {
+    "events": 7,
+    "next14Days": 6
+  },
+  "usage": {
+    "calls": 3,
+    "inputTokens": 6468,
+    "outputTokens": 14619,
+    "cacheReadTokens": 0,
+    "cacheWriteTokens": 10845,
+    "estimatedCostUsd": 0.0093
+  },
+  "warnings": [
+    "only 6 date-worthy events in the next 14 days (target 25). If this lasts three days, add sources before loosening the bar."
+  ],
+  "finishedAt": "2026-12-21T21:05:49.027Z"
+}

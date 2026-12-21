@@ -1,22 +1,52 @@
 {
-  "generatedAt": "2026-12-20T17:20:44.361Z",
+  "generatedAt": "2026-12-21T21:04:37.955Z",
   "events": [
     {
-      "id": "ev-e7de048725",
-      "kind": "live-music",
-      "title": "Blues Society Jam Session at Fall River Brewing Co.",
+      "id": "ev-461f096fd9",
+      "kind": "seasonal",
+      "title": "Solstice Moon Wreath Workshop",
       "occurrences": [
         {
-          "start": "2026-12-20T08:00:00.000Z"
+          "start": "2026-12-21T08:00:00.000Z"
         }
       ],
-      "venue": "Fall River Brewing Co.",
-      "address": "4001 Eastside Road, Redding",
+      "venue": null,
       "city": "Redding",
       "neighborhood": null,
-      "zone": "rd-downtown-redding",
-      "lat": 40.55836,
-      "lng": -122.38666,
+      "zone": "rd-redding",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "either",
+      "vibes": [
+        "cozy",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "A hands-on workshop on the winter solstice where you make a moon wreath together.",
+      "url": "https://visitredding.com/events-in-redding-ca/solstice-moon-wreath-workshop/",
+      "source": "visitredding",
+      "sponsored": false,
+      "firstSeen": "2026-12-21"
+    },
+    {
+      "id": "ev-523f52f8b5",
+      "kind": "live-music",
+      "title": "Winter Solstice Concert \"Reflection and Light\"",
+      "occurrences": [
+        {
+          "start": "2026-12-21T08:00:00.000Z"
+        }
+      ],
+      "venue": "Pilgrim Congregational Church",
+      "city": "Redding",
+      "neighborhood": null,
+      "zone": "rd-redding",
       "cost": {
         "free": false,
         "minPerPerson": null,
@@ -26,16 +56,16 @@
       "rsvpRequired": false,
       "setting": "inside",
       "vibes": [
-        "social",
-        "chill"
+        "cozy",
+        "romantic"
       ],
       "minutes": null,
       "dateScore": 7,
-      "summary": "A blues jam session at a Redding brewery, with local players trading songs and a pint in hand.",
-      "url": "https://visitredding.com/events-in-redding-ca/blues-society-jam-session-at-fall-river-brewing-co/",
+      "summary": "A winter solstice concert called Reflection and Light at Pilgrim Congregational Church in Redding.",
+      "url": "https://visitredding.com/events-in-redding-ca/winter-solstice-concert-reflection-and-light/",
       "source": "visitredding",
       "sponsored": false,
-      "firstSeen": "2026-12-20"
+      "firstSeen": "2026-12-21"
     },
     {
       "id": "ev-9ab1e89323",
