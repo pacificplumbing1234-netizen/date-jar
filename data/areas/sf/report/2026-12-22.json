@@ -1,0 +1,83 @@
+{
+  "date": "2026-12-22",
+  "area": "sf",
+  "startedAt": "2026-12-22T19:19:41.275Z",
+  "dry": false,
+  "model": "claude-haiku-5-5",
+  "tag": {
+    "input": 23,
+    "batches": 1,
+    "failedBatches": 0,
+    "skipped": 0,
+    "tagged": 23,
+    "kept": 17
+  },
+  "pages": {
+    "asked": 8,
+    "times": 3,
+    "prices": 0,
+    "places": 5,
+    "matched": 12,
+    "again": 2,
+    "off": 0,
+    "notAllowed": 0,
+    "failed": 0,
+    "waiting": 0
+  },
+  "counts": {
+    "inbox": 38,
+    "undated": 0,
+    "past": 0,
+    "tooFar": 4,
+    "hidden": 0,
+    "confirmedRules": 3,
+    "listings": 31
+  },
+  "newEvents": [
+    "8 [live-music] Victor Little's Big Hit (sf-financial-district)",
+    "7 [seasonal] San Francisco's Iconic 12 ft. Tall \"Sugar Castle\" (san-francisco)",
+    "7 [holiday-market-lights] San Jose's 2026 \"Christmas in the Park\" (san-jose)",
+    "7 [street-fair] 2026 Parade of Fools: Costumes + Silly Sidewalk Parade (alameda)",
+    "7 [seasonal] 2026 Christmas GeoRace: Free GPS Scavenger Hunt (sf-union-square)",
+    "7 [roller-skating] Naughty Or N-Ice Holiday Skate Night (sf-union-square)",
+    "7 [botanical-garden] Free Day: San Francisco Botanical Garden (sf-golden-gate-park)",
+    "7 [live-music] Tomoko Funaki (sf-financial-district)",
+    "7 [live-music] Arthur khu bAND (sf-financial-district)",
+    "8 [live-music] Ben Misterka and Collectivity (sf-financial-district)",
+    "7 [live-music] Mike Olmos Quintet (sf-financial-district)",
+    "8 [live-music] \"Fog City Fridays\" feat. fog city Swing (sf-financial-district)",
+    "7 [live-music] Adam Klipple Soul Jazz Quintet (sf-financial-district)",
+    "7 [live-music] Patrick Wolff Quartet (sf-financial-district)",
+    "7 [live-music] Fault Line Trio (sf-financial-district)",
+    "7 [live-music] Midnight blue organ trio (sf-financial-district)",
+    "7 [live-music] Daniel Herrera Quartet ft. Tom Catanzaro (sf-financial-district)"
+  ],
+  "rejected": [
+    "4 Saxophones Colossus Free Masterclass featuring Craig Handy, Sunday, January 3rd - 8-10pm: Specialist masterclass series for musicians",
+    "3 Try a Free Walking Exoskeleton on SF Hills: Product demo, mostly promotion for one company",
+    "3 Matt Passmore: Tied / Untied: Ongoing installation, not a one-off event",
+    "1 Getting Started on the Mac with Jon Hartman: Tech class series, not a date",
+    "1 Mahjong for Tweens: Kids-only class series for ages 10 to 14",
+    "1 Closed For New year's day: Notice that the venue is closed"
+  ],
+  "confirmedRules": [
+    "sf-alliance-francaise-movie-night 2027-01-05",
+    "sf-fort-mason-center-farmers-market 2027-01-03",
+    "sf-specs-first-tuesday-jazz-jam 2027-01-19"
+  ],
+  "unknownZones": [],
+  "totals": {
+    "events": 97,
+    "next14Days": 57
+  },
+  "usage": {
+    "calls": 6,
+    "inputTokens": 13078,
+    "outputTokens": 28448,
+    "cacheReadTokens": 0,
+    "cacheWriteTokens": 21695,
+    "estimatedCostUsd": 0.0182
+  },
+  "warnings": [],
+  "finishedAt": "2026-12-22T19:22:00.166Z"
+}

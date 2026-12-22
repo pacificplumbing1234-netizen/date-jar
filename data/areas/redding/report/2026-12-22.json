@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-22",
+  "area": "redding",
+  "startedAt": "2026-12-22T19:19:41.275Z",
+  "dry": false,
+  "model": "claude-haiku-5-5",
+  "tag": {
+    "input": 4,
+    "batches": 1,
+    "failedBatches": 0,
+    "skipped": 0,
+    "tagged": 4,
+    "kept": 1
+  },
+  "pages": {
+    "asked": 1,
+    "times": 0,
+    "prices": 0,
+    "places": 0,
+    "matched": 1,
+    "again": 1,
+    "off": 0,
+    "notAllowed": 0,
+    "failed": 0,
+    "waiting": 0
+  },
+  "counts": {
+    "inbox": 4,
+    "undated": 0,
+    "past": 0,
+    "tooFar": 0,
+    "hidden": 0,
+    "confirmedRules": 0,
+    "listings": 4
+  },
+  "newEvents": [
+    "8 [game-cafe] Free Bunco Night at the Brewery! (rd-redding)"
+  ],
+  "rejected": [
+    "1 Ventriloquist Marc Griffiths - The Big Family Christmas Show!: Family-only holiday show for children",
+    "1 Conversations of Hope: Peer support group, not a social date",
+    "1 NAMI Family-to-Family Class: Multi-week class series"
+  ],
+  "confirmedRules": [],
+  "unknownZones": [],
+  "totals": {
+    "events": 11,
+    "next14Days": 9
+  },
+  "usage": {
+    "calls": 5,
+    "inputTokens": 6942,
+    "outputTokens": 13518,
+    "cacheReadTokens": 0,
+    "cacheWriteTokens": 18079,
+    "estimatedCostUsd": 0.0097
+  },
+  "warnings": [
+    "only 9 date-worthy events in the next 14 days (target 25). If this lasts three days, add sources before loosening the bar."
+  ],
+  "finishedAt": "2026-12-22T19:20:56.894Z"
+}

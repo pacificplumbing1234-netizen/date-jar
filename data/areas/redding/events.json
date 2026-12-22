@@ -1,54 +1,24 @@
 {
-  "generatedAt": "2026-12-21T21:04:37.955Z",
+  "generatedAt": "2026-12-22T19:19:41.275Z",
   "events": [
     {
-      "id": "ev-461f096fd9",
-      "kind": "seasonal",
-      "title": "Solstice Moon Wreath Workshop",
+      "id": "ev-0af2250e62",
+      "kind": "game-cafe",
+      "title": "Free Bunco Night at the Brewery!",
       "occurrences": [
         {
-          "start": "2026-12-21T08:00:00.000Z"
+          "start": "2026-12-22T08:00:00.000Z"
         }
       ],
-      "venue": null,
+      "venue": "Fall River Brewing Co. Brewery",
+      "address": "4001 Eastside Road, Redding",
       "city": "Redding",
       "neighborhood": null,
-      "zone": "rd-redding",
+      "zone": "rd-downtown-redding",
+      "lat": 40.55836,
+      "lng": -122.38666,
       "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "either",
-      "vibes": [
-        "cozy",
-        "social"
-      ],
-      "minutes": null,
-      "dateScore": 7,
-      "summary": "A hands-on workshop on the winter solstice where you make a moon wreath together.",
-      "url": "https://visitredding.com/events-in-redding-ca/solstice-moon-wreath-workshop/",
-      "source": "visitredding",
-      "sponsored": false,
-      "firstSeen": "2026-12-21"
-    },
-    {
-      "id": "ev-523f52f8b5",
-      "kind": "live-music",
-      "title": "Winter Solstice Concert \"Reflection and Light\"",
-      "occurrences": [
-        {
-          "start": "2026-12-21T08:00:00.000Z"
-        }
-      ],
-      "venue": "Pilgrim Congregational Church",
-      "city": "Redding",
-      "neighborhood": null,
-      "zone": "rd-redding",
-      "cost": {
-        "free": false,
+        "free": true,
         "minPerPerson": null,
         "maxPerPerson": null,
         "note": null
@@ -56,16 +26,16 @@
       "rsvpRequired": false,
       "setting": "inside",
       "vibes": [
-        "cozy",
-        "romantic"
+        "social",
+        "chill"
       ],
       "minutes": null,
-      "dateScore": 7,
-      "summary": "A winter solstice concert called Reflection and Light at Pilgrim Congregational Church in Redding.",
-      "url": "https://visitredding.com/events-in-redding-ca/winter-solstice-concert-reflection-and-light/",
+      "dateScore": 8,
+      "summary": "A free Bunco dice night at a brewery, with a round of games and a drink in hand.",
+      "url": "https://visitredding.com/events-in-redding-ca/free-bunco-night-at-the-brewery/",
       "source": "visitredding",
       "sponsored": false,
-      "firstSeen": "2026-12-21"
+      "firstSeen": "2026-12-22"
     },
     {
       "id": "ev-9ab1e89323",

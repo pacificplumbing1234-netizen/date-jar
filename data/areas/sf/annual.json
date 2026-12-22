@@ -94,7 +94,6 @@
     "dailyEnd": "19:00",
     "daysOfWeek": null,
     "confirmedDates": [
-      "2026-12-21",
       "2026-12-26"
     ]
   },
@@ -1368,7 +1367,7 @@
     ],
     "minutes": 120,
     "exceptions": [],
-    "lastConfirmed": "2026-12-15",
+    "lastConfirmed": "2026-12-22",
     "confirmPattern": "movie night",
     "summary": "French films on selected Tuesdays at 6 in the Alliance's own small theater.",
     "note": "January 12 is a $25 special with a live Q&A, until 8:30 PM. Then January 26 and February 9 and 23, 6 to 8 PM. About 75 seats; register ahead.",
@@ -1394,7 +1393,10 @@
     },
     "dailyStart": "18:00",
     "dailyEnd": "20:30",
-    "daysOfWeek": null
+    "daysOfWeek": null,
+    "confirmedDates": [
+      "2027-01-05"
+    ]
   },
   {
     "id": "sweetwater-open-mic-mill-valley-sf",

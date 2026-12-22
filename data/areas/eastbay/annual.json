@@ -135,7 +135,7 @@
     ],
     "minutes": 90,
     "exceptions": [],
-    "lastConfirmed": "2026-12-10",
+    "lastConfirmed": "2026-12-22",
     "confirmPattern": "christmas in the park",
     "summary": "Free downtown San Jose holiday park with lights, trees and animated displays.",
     "note": "Official page does not give daily hours (it links to an Hours and Events section). Blinky's Drive-Thru is paused for 2026. About 45 minutes from Oakland.",
@@ -154,7 +154,10 @@
     },
     "dailyStart": null,
     "dailyEnd": null,
-    "daysOfWeek": null
+    "daysOfWeek": null,
+    "confirmedDates": [
+      "2027-01-03"
+    ]
   },
   {
     "id": "telegraph-holiday-street-fair",

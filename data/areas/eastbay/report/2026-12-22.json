@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-22",
+  "area": "eastbay",
+  "startedAt": "2026-12-22T19:19:41.275Z",
+  "dry": false,
+  "model": "claude-haiku-5-5",
+  "tag": {
+    "input": 12,
+    "batches": 1,
+    "failedBatches": 0,
+    "skipped": 0,
+    "tagged": 12,
+    "kept": 6
+  },
+  "pages": {
+    "asked": 8,
+    "times": 3,
+    "prices": 2,
+    "places": 6,
+    "matched": 0,
+    "again": 2,
+    "off": 0,
+    "notAllowed": 0,
+    "failed": 0,
+    "waiting": 0
+  },
+  "counts": {
+    "inbox": 19,
+    "undated": 0,
+    "past": 0,
+    "tooFar": 1,
+    "hidden": 0,
+    "confirmedRules": 1,
+    "listings": 17
+  },
+  "newEvents": [
+    "9 [seasonal] San Francisco's Iconic 12 ft. Tall \"Sugar Castle\" (san-francisco)",
+    "7 [street-fair] 2026 Parade of Fools: Costumes + Silly Sidewalk Parade (alameda)",
+    "7 [seasonal] 2026 Christmas GeoRace: Free GPS Scavenger Hunt (sf-union-square)",
+    "7 [roller-skating] Naughty Or N-Ice Holiday Skate Night (sf-union-square)",
+    "6 [seasonal] A Flower.Crown Workshop - Bloom & Adorn (oakland)",
+    "6 [live-music] Sound Bath (1/12) (walnut-creek)"
+  ],
+  "rejected": [
+    "3 Try a Free Walking Exoskeleton on SF Hills: Product demo for a company's exoskeleton, mostly a sales pitch",
+    "2 Holidays Breads + Freshly Baked Gifts: Bakery promotion for a seasonal menu, not an event",
+    "2 The Banksy Exhibit: Long-running exhibit listed for weeks",
+    "2 WinterFest: Frosty Science: Family-only science programming, long-running",
+    "2 Designer in the Nursery: Promotion for the garden's design services",
+    "1 Cameron Stanford House - Docent Program: Volunteer docent recruitment, not an outing for two"
+  ],
+  "confirmedRules": [
+    "christmas-in-the-park-san-jose 2027-01-03"
+  ],
+  "unknownZones": [],
+  "totals": {
+    "events": 65,
+    "next14Days": 40
+  },
+  "usage": {
+    "calls": 1,
+    "inputTokens": 2930,
+    "outputTokens": 7877,
+    "cacheReadTokens": 0,
+    "cacheWriteTokens": 3616,
+    "estimatedCostUsd": 0.0047
+  },
+  "warnings": [],
+  "finishedAt": "2026-12-22T19:20:21.130Z"
+}

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T21:04:37.955Z",
+  "generatedAt": "2026-12-22T19:19:41.275Z",
   "events": [
     {
       "id": "ev-358714b9ff",
@@ -144,6 +144,43 @@
       "source": "petalumamuseum",
       "sponsored": false,
       "firstSeen": "2026-12-13"
+    },
+    {
+      "id": "ev-e978e58293",
+      "kind": "seasonal",
+      "title": "East Coast New Years Eve Party",
+      "occurrences": [
+        {
+          "start": "2027-01-01T03:00:00.000Z",
+          "end": "2027-01-01T07:00:00.000Z"
+        }
+      ],
+      "venue": "Barber Lee Spirits",
+      "address": "120 Washington St, Petaluma",
+      "city": "Petaluma",
+      "neighborhood": null,
+      "zone": "pt-petaluma",
+      "lat": 38.23547,
+      "lng": -122.64227,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": true,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "romantic"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "A New Year's Eve party at a distillery, with the ball drop shown early and a ticketed seat.",
+      "url": "https://www.barberleespirits.com/events/east-coast-new-years-eve-party",
+      "source": "barberleespirits",
+      "sponsored": false,
+      "firstSeen": "2026-12-22"
     },
     {
       "id": "ev-08a80af4b5",

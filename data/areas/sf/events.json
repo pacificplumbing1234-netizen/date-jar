@@ -1,80 +1,6 @@
 {
-  "generatedAt": "2026-12-21T21:04:37.955Z",
+  "generatedAt": "2026-12-22T19:19:41.275Z",
   "events": [
-    {
-      "id": "ev-28bb5e6577",
-      "kind": "live-music",
-      "title": "Barbary Coast Jazz Band",
-      "occurrences": [
-        {
-          "start": "2026-12-22T04:00:00.000Z",
-          "end": "2026-12-22T07:00:00.000Z"
-        }
-      ],
-      "venue": "Local Edition",
-      "address": "691 Market St, San Francisco",
-      "city": "San Francisco",
-      "neighborhood": null,
-      "zone": "san-francisco",
-      "lat": 37.78757,
-      "lng": -122.4032,
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "chill"
-      ],
-      "minutes": null,
-      "dateScore": 7,
-      "summary": "Barbary Coast Jazz Band plays lively traditional jazz at Local Edition, every other Monday.",
-      "url": "https://www.localeditionsf.com/music-calendar/2ttzfhe3geh6ftj-xjknk-fef4f-bera7-t7bc5-4lma3-sbh4r-fwkyz-w5l9c-gn73d-7wmf9-cjj7e-ahsrj-2amd9-yxk8g-5mdpc-hjp8x-geygn-sndge",
-      "source": "local-edition",
-      "sponsored": false,
-      "firstSeen": "2026-12-15"
-    },
-    {
-      "id": "ev-d473a79de4",
-      "kind": "live-music",
-      "title": "Joe Warner",
-      "occurrences": [
-        {
-          "start": "2026-12-22T04:00:00.000Z",
-          "end": "2026-12-22T07:00:00.000Z"
-        }
-      ],
-      "venue": "The Dawn Club",
-      "address": "10 Annie St, San Francisco",
-      "city": "San Francisco",
-      "neighborhood": null,
-      "zone": "san-francisco",
-      "lat": 37.78788,
-      "lng": -122.40277,
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "romantic",
-        "cozy"
-      ],
-      "minutes": null,
-      "dateScore": 7,
-      "summary": "Joe Warner Trio plays soul jazz and grooves at the Dawn Club.",
-      "url": "https://www.dawnclub.com/music/joe-warner-1",
-      "source": "dawn-club",
-      "sponsored": false,
-      "firstSeen": "2026-12-15"
-    },
     {
       "id": "ev-2726ea1009",
       "kind": "live-music",
@@ -411,6 +337,10 @@
         {
           "start": "2026-12-24T04:00:00.000Z",
           "end": "2026-12-24T07:00:00.000Z"
+        },
+        {
+          "start": "2027-01-14T04:00:00.000Z",
+          "end": "2027-01-14T07:00:00.000Z"
         }
       ],
       "venue": "The Dawn Club",
@@ -515,6 +445,40 @@
       "firstSeen": "2026-12-15"
     },
     {
+      "id": "ev-e21294de93",
+      "kind": "roller-skating",
+      "title": "Naughty Or N-Ice Holiday Skate Night",
+      "occurrences": [
+        {
+          "start": "2026-12-24T04:30:00.000Z"
+        }
+      ],
+      "venue": "The Safeway Holiday Ice Rink in Union Square presented by Kaiser Permanente",
+      "address": "333 Post Street, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": "Union Square",
+      "zone": "sf-union-square",
+      "cost": {
+        "free": false,
+        "minPerPerson": 22,
+        "maxPerPerson": 22,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "active",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "Themed Wednesday night ice skating at Union Square, with a new music theme each week.",
+      "url": "https://sf.funcheap.com/naughty-nice-holiday-skate-night-union-square/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2026-12-22"
+    },
+    {
       "id": "ev-9cd7025b60",
       "kind": "dance",
       "title": "Holiday VYBZ",
@@ -547,6 +511,87 @@
       "source": "madrone-art-bar",
       "sponsored": false,
       "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "ev-e5b07b79b1",
+      "kind": "seasonal",
+      "title": "San Francisco's Iconic 12 ft. Tall \"Sugar Castle\"",
+      "occurrences": [
+        {
+          "start": "2026-12-24T18:00:00.000Z",
+          "end": "2026-12-25T04:00:00.000Z"
+        },
+        {
+          "start": "2026-12-25T08:00:00.000Z"
+        },
+        {
+          "start": "2026-12-31T08:00:00.000Z"
+        },
+        {
+          "start": "2027-01-01T08:00:00.000Z"
+        },
+        {
+          "start": "2027-01-02T08:00:00.000Z"
+        }
+      ],
+      "venue": "The Westin St. Francis",
+      "address": "335 Powell Street San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "san-francisco",
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "either",
+      "vibes": [
+        "chill",
+        "romantic"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "A towering holiday sugar castle on its final day, free to see.",
+      "url": "https://sf.funcheap.com/san-franciscos-iconic-12-ft-tall-sugar-castle-nov-25-jan-2/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2026-12-22"
+    },
+    {
+      "id": "ev-5e99fed155",
+      "kind": "seasonal",
+      "title": "2026 Christmas GeoRace: Free GPS Scavenger Hunt",
+      "occurrences": [
+        {
+          "start": "2026-12-24T18:00:00.000Z"
+        }
+      ],
+      "venue": "Sue Bierman Park",
+      "address": "Drumm St. and Washington St., San Francisco",
+      "city": "San Francisco",
+      "neighborhood": "Downtown",
+      "zone": "sf-union-square",
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": null
+      },
+      "rsvpRequired": true,
+      "setting": "outside",
+      "vibes": [
+        "active",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "A GPS scavenger hunt through Sue Bierman Park, starting Christmas Eve morning.",
+      "url": "https://sf.funcheap.com/2026-christmas-georace-free-gps-scavenger-hunt-sf/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2026-12-22"
     },
     {
       "id": "ev-05677e017a",
@@ -852,6 +897,43 @@
       "firstSeen": "2026-12-18"
     },
     {
+      "id": "ev-dcf95e540b",
+      "kind": "live-music",
+      "title": "Victor Little's Big Hit",
+      "occurrences": [
+        {
+          "start": "2026-12-27T04:30:00.000Z",
+          "end": "2026-12-27T07:59:00.000Z"
+        }
+      ],
+      "venue": "Local Edition",
+      "address": "691 Market St, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "san-francisco",
+      "lat": 37.78757,
+      "lng": -122.4032,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "romantic"
+      ],
+      "minutes": 240,
+      "dateScore": 8,
+      "summary": "A late-night band of session players built around classic soul and funk names.",
+      "url": "https://www.localeditionsf.com/music-calendar/2026/5/23/victor-little-amp-band-8gwx5-5nhpf-9nchd-tc35m-9c9y9-t843f",
+      "source": "local-edition",
+      "sponsored": false,
+      "firstSeen": "2026-12-22"
+    },
+    {
       "id": "ev-34d227a2d2",
       "kind": "dance",
       "title": "PASSPORT SOUND 🏝️",
@@ -884,6 +966,41 @@
       "source": "madrone-art-bar",
       "sponsored": false,
       "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "ev-bca0f31044",
+      "kind": "street-fair",
+      "title": "2026 Parade of Fools: Costumes + Silly Sidewalk Parade",
+      "occurrences": [
+        {
+          "start": "2026-12-27T23:00:00.000Z",
+          "end": "2026-12-28T02:00:00.000Z"
+        }
+      ],
+      "venue": "Webster Street Park",
+      "address": "1435 Webster St, Alameda",
+      "city": "Alameda",
+      "neighborhood": null,
+      "zone": "alameda",
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": "Sliding scale donation"
+      },
+      "rsvpRequired": false,
+      "setting": "outside",
+      "vibes": [
+        "social",
+        "active"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "A silly costume parade on Webster Street, with trash-art tutus and sidewalk fun.",
+      "url": "https://sf.funcheap.com/2026-parade-fools-costumes-silly-sidewalk-parade-alameda/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2026-12-22"
     },
     {
       "id": "ev-1322410669",
@@ -1674,6 +1791,43 @@
       "firstSeen": "2026-12-15"
     },
     {
+      "id": "ev-1557c94b54",
+      "kind": "live-music",
+      "title": "Daniel Herrera Quartet ft. Tom Catanzaro",
+      "occurrences": [
+        {
+          "start": "2027-01-03T04:00:00.000Z",
+          "end": "2027-01-03T07:59:00.000Z"
+        }
+      ],
+      "venue": "The Dawn Club",
+      "address": "10 Annie St, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "san-francisco",
+      "lat": 37.78788,
+      "lng": -122.40277,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "romantic",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "Trumpeter Daniel Herrera leads his quartet with guest Tom Catanzaro at The Dawn Club.",
+      "url": "https://www.dawnclub.com/music/daniel-herrera-quintet-ghte9-44csb-ylafw-kn4en",
+      "source": "dawn-club",
+      "sponsored": false,
+      "firstSeen": "2026-12-22"
+    },
+    {
       "id": "ev-dfc9b0f081",
       "kind": "dance",
       "title": "NYE Do-Over: Bootie Mashup",
@@ -1706,6 +1860,41 @@
       "source": "funcheap",
       "sponsored": false,
       "firstSeen": "2026-12-19"
+    },
+    {
+      "id": "ev-b7426a90e7",
+      "kind": "holiday-market-lights",
+      "title": "San Jose's 2026 \"Christmas in the Park\"",
+      "occurrences": [
+        {
+          "start": "2027-01-03T20:00:00.000Z",
+          "end": "2027-01-04T07:00:00.000Z"
+        }
+      ],
+      "venue": "Plaza de Cesar Chavez",
+      "address": "194 South Market St., San Jose",
+      "city": "San Jose",
+      "neighborhood": null,
+      "zone": "san-jose",
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": "Free, but donations are accepted"
+      },
+      "rsvpRequired": false,
+      "setting": "outside",
+      "vibes": [
+        "chill",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "Final day of San Jose's holiday park event, free, with lights and holiday displays.",
+      "url": "https://sf.funcheap.com/san-joses-2026-christmas-in-the-park-final-day/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2026-12-22"
     },
     {
       "id": "ev-26b9dfdb4a",
@@ -1892,6 +2081,79 @@
       "firstSeen": "2026-12-16"
     },
     {
+      "id": "ev-afabd85f91",
+      "kind": "live-music",
+      "title": "Midnight blue organ trio",
+      "occurrences": [
+        {
+          "start": "2027-01-05T04:00:00.000Z",
+          "end": "2027-01-05T07:00:00.000Z"
+        }
+      ],
+      "venue": "The Dawn Club",
+      "address": "10 Annie St, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "san-francisco",
+      "lat": 37.78788,
+      "lng": -122.40277,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "cozy",
+        "romantic"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "A hard-swinging organ trio that keeps the classic jazz organ sound alive.",
+      "url": "https://www.dawnclub.com/music/gqr1vh0krxe39ixo2mhb11pee1ecvr-9se45-jpw6f",
+      "source": "dawn-club",
+      "sponsored": false,
+      "firstSeen": "2026-12-22"
+    },
+    {
+      "id": "ev-79dce63d1d",
+      "kind": "live-music",
+      "title": "Fault Line Trio",
+      "occurrences": [
+        {
+          "start": "2027-01-06T04:00:00.000Z"
+        }
+      ],
+      "venue": "The Dawn Club",
+      "address": "10 Annie St, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "san-francisco",
+      "lat": 37.78788,
+      "lng": -122.40277,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "A crossover jazz trio mixing swing, R&B and sophisticated grooves.",
+      "url": "https://www.dawnclub.com/music/fault-line-trio-2-6n78a-5ahn3-f9mtk-6j3g4-ffwlm-a44l6-82gjh-yj9t8-zea6k-w5ch2-ta6x8-36wkr-ys5kd-fmb6g-ml3rc-p7wjc-9hjmx-rg688-63d6z-wrrw6",
+      "source": "dawn-club",
+      "sponsored": false,
+      "firstSeen": "2026-12-22"
+    },
+    {
       "id": "ev-2693bcdfaa",
       "kind": "gallery-opening",
       "title": "Free Art Workshop: Identity Maps",
@@ -1964,6 +2226,43 @@
       "source": "bird-and-beckett",
       "sponsored": false,
       "firstSeen": "2026-12-16"
+    },
+    {
+      "id": "ev-11dcf80d4c",
+      "kind": "live-music",
+      "title": "Patrick Wolff Quartet",
+      "occurrences": [
+        {
+          "start": "2027-01-07T04:00:00.000Z",
+          "end": "2027-01-07T07:00:00.000Z"
+        }
+      ],
+      "venue": "The Dawn Club",
+      "address": "10 Annie St, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "san-francisco",
+      "lat": 37.78788,
+      "lng": -122.40277,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "romantic",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "Saxophonist and clarinetist Patrick Wolff leads a quartet with deep New York and Bay Area roots.",
+      "url": "https://www.dawnclub.com/music/patrick-wolff-quartet-3-sbbl3-6t87h-zcwfr-n682d-dyl4j-rlcc4-hc4cs-2384d-gnhw5-zzp37-f24re-cg29c-47zsr-hyx7d-rkhb4-ksbt9-mtp5n-2243g-p7w29-cslxb-52x3y-cwlny",
+      "source": "dawn-club",
+      "sponsored": false,
+      "firstSeen": "2026-12-22"
     },
     {
       "id": "ev-444c18a6a7",
@@ -2072,6 +2371,43 @@
       "firstSeen": "2026-12-18"
     },
     {
+      "id": "ev-44b11512a5",
+      "kind": "live-music",
+      "title": "Adam Klipple Soul Jazz Quintet",
+      "occurrences": [
+        {
+          "start": "2027-01-08T04:00:00.000Z",
+          "end": "2027-01-08T07:59:00.000Z"
+        }
+      ],
+      "venue": "The Dawn Club",
+      "address": "10 Annie St, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "san-francisco",
+      "lat": 37.78788,
+      "lng": -122.40277,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "romantic",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "Adam Klipple leads a soul jazz quintet with piano, Hammond organ and vintage keys.",
+      "url": "https://www.dawnclub.com/music/adam-klipple-quartet-1-swwlf-2redx-gwtbp-9ak3n-p8442-jxlfs-nckgz-ykzks-tgb8m-rttcz-jbwpt-3bnnk-kw3np-mhbk9-2p9h4-ccrkp-tzpjk-cejr9-ln2wg-5pe6f-d22sw-whsmj-9rk74-663re-3pm9w-sral3-n9m5h-dm9pn-tcnf3",
+      "source": "dawn-club",
+      "sponsored": false,
+      "firstSeen": "2026-12-22"
+    },
+    {
       "id": "ev-38dffe685d",
       "kind": "botanical-garden",
       "title": "Ask A Master Gardener",
@@ -2139,6 +2475,55 @@
       "source": "bird-and-beckett",
       "sponsored": false,
       "firstSeen": "2026-12-18"
+    },
+    {
+      "id": "ev-ee26c0f558",
+      "kind": "live-music",
+      "title": "\"Fog City Fridays\" feat. fog city Swing",
+      "occurrences": [
+        {
+          "start": "2027-01-09T04:00:00.000Z",
+          "end": "2027-01-09T07:59:00.000Z"
+        },
+        {
+          "start": "2027-01-16T04:00:00.000Z",
+          "end": "2027-01-16T07:59:00.000Z"
+        },
+        {
+          "start": "2027-01-23T04:00:00.000Z",
+          "end": "2027-01-23T07:59:00.000Z"
+        },
+        {
+          "start": "2027-01-30T04:00:00.000Z",
+          "end": "2027-01-30T07:59:00.000Z"
+        }
+      ],
+      "venue": "The Dawn Club",
+      "address": "10 Annie St, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "san-francisco",
+      "lat": 37.78788,
+      "lng": -122.40277,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "romantic"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "A weekly Friday swing big band residency with a crowd-pleasing song list.",
+      "url": "https://www.dawnclub.com/music/2ctyct385mnhy39-tg9wh-66t2b-5jsrn-ybz7p-btef8-l3cer-ynsl3-jjzrz-hp743-wybnk-z9nak-t6pph-eacgd-dsnc4-7azxb-p6za4-9hznt-scfhn-5xg5r-8423r-a8ts2-7daya-jmnlk",
+      "source": "dawn-club",
+      "sponsored": false,
+      "firstSeen": "2026-12-22"
     },
     {
       "id": "ev-6dcb2ddbc4",
@@ -2320,6 +2705,43 @@
       "source": "funcheap",
       "sponsored": false,
       "firstSeen": "2026-12-18"
+    },
+    {
+      "id": "ev-66a2e1b604",
+      "kind": "botanical-garden",
+      "title": "Free Day: San Francisco Botanical Garden",
+      "occurrences": [
+        {
+          "start": "2027-01-12T15:30:00.000Z",
+          "end": "2027-01-13T01:00:00.000Z"
+        }
+      ],
+      "venue": "San Francisco Botanical Garden",
+      "address": "1199 9th Avenue, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "sf-inner-sunset",
+      "lat": 37.76659,
+      "lng": -122.46728,
+      "cost": {
+        "free": true,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": true,
+      "setting": "outside",
+      "vibes": [
+        "chill",
+        "romantic"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "Free admission on the second Tuesday of the month, with over 8,000 plant kinds to wander.",
+      "url": "https://gggp.org/event/free-day-san-francisco-botanical-garden-19/",
+      "source": "gardens-of-golden-gate-park",
+      "sponsored": false,
+      "firstSeen": "2026-12-22"
     },
     {
       "id": "ev-711819b5dc",
@@ -2519,6 +2941,43 @@
       "firstSeen": "2026-12-15"
     },
     {
+      "id": "ev-ae3dcd09c2",
+      "kind": "live-music",
+      "title": "Mike Olmos Quintet",
+      "occurrences": [
+        {
+          "start": "2027-01-15T04:00:00.000Z",
+          "end": "2027-01-15T07:59:00.000Z"
+        }
+      ],
+      "venue": "The Dawn Club",
+      "address": "10 Annie St, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "san-francisco",
+      "lat": 37.78788,
+      "lng": -122.40277,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "romantic",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "Bay Area jazz star Mike Olmos leads his quintet at The Dawn Club.",
+      "url": "https://www.dawnclub.com/music/mike-olmos-quintet-1-tmadk-jz535-cwpmt-52csh-8cllg-zj9h4-bbrtp-bh4nk-55rrn-tfbhj-a56jl-42rlj-jf29y-skxfm",
+      "source": "dawn-club",
+      "sponsored": false,
+      "firstSeen": "2026-12-22"
+    },
+    {
       "id": "ev-730e528f76",
       "kind": "gallery-opening",
       "title": "Free \"Kuroshio\" Opening Celebration: Japan + NorCal Art",
@@ -2551,6 +3010,80 @@
       "source": "funcheap",
       "sponsored": false,
       "firstSeen": "2026-12-18"
+    },
+    {
+      "id": "ev-c8f402f146",
+      "kind": "live-music",
+      "title": "Ben Misterka and Collectivity",
+      "occurrences": [
+        {
+          "start": "2027-01-17T04:00:00.000Z",
+          "end": "2027-01-17T07:59:00.000Z"
+        }
+      ],
+      "venue": "The Dawn Club",
+      "address": "10 Annie St, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "san-francisco",
+      "lat": 37.78788,
+      "lng": -122.40277,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "active"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "Ben Misterka and Collectivity play jazz, funk and psychedelic soul with high-energy grooves.",
+      "url": "https://www.dawnclub.com/music/ben-misterka-and-collectivity-4-h3dyl-92mfb-plbpr-4z97p-pt567-2y2e4-2xlg9-lwjw2-c77gh",
+      "source": "dawn-club",
+      "sponsored": false,
+      "firstSeen": "2026-12-22"
+    },
+    {
+      "id": "ev-1ca0695fe4",
+      "kind": "live-music",
+      "title": "Arthur khu bAND",
+      "occurrences": [
+        {
+          "start": "2027-01-19T04:00:00.000Z",
+          "end": "2027-01-19T07:00:00.000Z"
+        }
+      ],
+      "venue": "The Dawn Club",
+      "address": "10 Annie St, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "san-francisco",
+      "lat": 37.78788,
+      "lng": -122.40277,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "romantic",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "Pianist Arthur Khu leads an intense, emotional jazz band at The Dawn Club.",
+      "url": "https://www.dawnclub.com/music/u6c5l171gjfotudx46qt09ro9d8bo1-mxrc8-nc83h-p9s86-46xh6-perej",
+      "source": "dawn-club",
+      "sponsored": false,
+      "firstSeen": "2026-12-22"
     },
     {
       "id": "ev-040f8d41d1",
@@ -2622,6 +3155,43 @@
       "source": "funcheap",
       "sponsored": false,
       "firstSeen": "2026-12-18"
+    },
+    {
+      "id": "ev-2d70dfd8ca",
+      "kind": "live-music",
+      "title": "Tomoko Funaki",
+      "occurrences": [
+        {
+          "start": "2027-01-21T04:00:00.000Z",
+          "end": "2027-01-21T07:00:00.000Z"
+        }
+      ],
+      "venue": "The Dawn Club",
+      "address": "10 Annie St, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "san-francisco",
+      "lat": 37.78788,
+      "lng": -122.40277,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "romantic",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "Jazz bassist Tomoko Funaki plays a set at The Dawn Club in San Francisco.",
+      "url": "https://www.dawnclub.com/music/tomoko-funaki-tfm3a-k6hec-ph4cy-st8jb-a7h55-fd235-xtmbz-4f9s7-t43y6-dzxcy-mjbhm-cxc7y-rhna8-2yghs-rk33y-z9w5r-jtmpx-tmdw5",
+      "source": "dawn-club",
+      "sponsored": false,
+      "firstSeen": "2026-12-22"
     },
     {
       "id": "ev-ce3e933dff",

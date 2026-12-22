@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T21:04:37.955Z",
+  "generatedAt": "2026-12-22T19:19:41.275Z",
   "events": [
     {
       "id": "ev-2e21819510",
@@ -7,7 +7,7 @@
       "title": "Calli: The Art of Xicanx Peoples",
       "occurrences": [
         {
-          "start": "2026-12-21T08:00:00.000Z"
+          "start": "2026-12-22T08:00:00.000Z"
         }
       ],
       "venue": "Oakland Museum of California",
@@ -32,127 +32,6 @@
       "dateScore": 6,
       "summary": "Opening of an exhibit of Xicanx and Indigenous artworks on healing and liberation.",
       "url": "https://www.visitoakland.com/event/calli%3a-the-art-of-xicanx-peoples/32605/",
-      "source": "visit-oakland",
-      "sponsored": false,
-      "firstSeen": "2026-12-20"
-    },
-    {
-      "id": "ev-3994c53b8a",
-      "kind": "dinner-out",
-      "title": "FORGE FESTIVITIES: HOLIDAY MOVIE MONDAYS",
-      "occurrences": [
-        {
-          "start": "2026-12-22T01:00:00.000Z",
-          "end": "2026-12-22T04:00:00.000Z"
-        }
-      ],
-      "venue": "Forge",
-      "address": "5900 COLLEGE AVENUE, Oakland",
-      "city": "Oakland",
-      "neighborhood": null,
-      "zone": "rockridge",
-      "lat": 37.8472926,
-      "lng": -122.2518899,
-      "cost": {
-        "free": true,
-        "minPerPerson": 0,
-        "maxPerPerson": 0,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "cozy",
-        "social"
-      ],
-      "minutes": null,
-      "dateScore": 6,
-      "summary": "Monday dinner and drinks at Forge with a showing of holiday movies.",
-      "url": "https://www.visitoakland.com/event/forge-festivities%3a-holiday-movie-mondays/36206/",
-      "source": "visit-oakland",
-      "sponsored": false,
-      "firstSeen": "2026-12-20"
-    },
-    {
-      "id": "ev-e17e2ce0e1",
-      "kind": "bowling-arcade",
-      "title": "Point Richmond Table Tennis",
-      "occurrences": [
-        {
-          "start": "2026-12-22T01:00:00.000Z",
-          "end": "2026-12-22T04:00:00.000Z"
-        },
-        {
-          "start": "2026-12-29T01:00:00.000Z",
-          "end": "2026-12-29T04:00:00.000Z"
-        },
-        {
-          "start": "2027-01-05T01:00:00.000Z",
-          "end": "2027-01-05T04:00:00.000Z"
-        },
-        {
-          "start": "2027-01-12T01:00:00.000Z",
-          "end": "2027-01-12T04:00:00.000Z"
-        }
-      ],
-      "venue": "Point San Pablo Yacht Club",
-      "address": "700 W. Cutting Blvd, Richmond",
-      "city": "Richmond",
-      "neighborhood": null,
-      "zone": "richmond",
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "either",
-      "vibes": [
-        "social",
-        "chill"
-      ],
-      "minutes": null,
-      "dateScore": 6,
-      "summary": "Weekly Monday ping pong at a yacht club with two tables, a bar and snacks.",
-      "url": "https://www.pointrichmond.com/event/point-richmond-table-tennis/2026-12-14/",
-      "source": "point-richmond",
-      "sponsored": false,
-      "firstSeen": "2026-12-11"
-    },
-    {
-      "id": "ev-b8a3a449d1",
-      "kind": "live-music",
-      "title": "Low-volume intimate piano performances at Bar Shiru's Monday Happy Hour",
-      "occurrences": [
-        {
-          "start": "2026-12-22T01:00:00.000Z",
-          "end": "2026-12-22T03:00:00.000Z"
-        }
-      ],
-      "venue": "Bar Shiru",
-      "address": "1611 Telegraph Ave #100, Oakland",
-      "city": "Oakland",
-      "neighborhood": null,
-      "zone": "oakland",
-      "lat": 37.8063737,
-      "lng": -122.2706835,
-      "cost": {
-        "free": true,
-        "minPerPerson": 0,
-        "maxPerPerson": 0,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "romantic",
-        "chill"
-      ],
-      "minutes": null,
-      "dateScore": 7,
-      "summary": "Quiet piano played on a vintage Fender Rhodes during Monday happy hour at Bar Shiru.",
-      "url": "https://www.visitoakland.com/event/low-volume-intimate-piano-performances-at-bar-shirus-monday-happy-hour/32470/",
       "source": "visit-oakland",
       "sponsored": false,
       "firstSeen": "2026-12-20"
@@ -268,6 +147,121 @@
       "source": "visit-oakland",
       "sponsored": false,
       "firstSeen": "2026-12-20"
+    },
+    {
+      "id": "ev-d5e6da1e8e",
+      "kind": "roller-skating",
+      "title": "Naughty Or N-Ice Holiday Skate Night",
+      "occurrences": [
+        {
+          "start": "2026-12-24T04:30:00.000Z"
+        }
+      ],
+      "venue": "Union Square",
+      "address": "333 Post Street, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": "Downtown San Francisco",
+      "zone": "sf-union-square",
+      "cost": {
+        "free": false,
+        "minPerPerson": 22,
+        "maxPerPerson": 22,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "either",
+      "vibes": [
+        "social",
+        "active"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "Wednesday night ice skating at Union Square with themed music nights.",
+      "url": "https://sf.funcheap.com/naughty-nice-holiday-skate-night-union-square/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2026-12-22"
+    },
+    {
+      "id": "ev-796aafc8f7",
+      "kind": "seasonal",
+      "title": "San Francisco's Iconic 12 ft. Tall \"Sugar Castle\"",
+      "occurrences": [
+        {
+          "start": "2026-12-24T18:00:00.000Z",
+          "end": "2026-12-25T04:00:00.000Z"
+        },
+        {
+          "start": "2026-12-25T08:00:00.000Z"
+        },
+        {
+          "start": "2026-12-31T08:00:00.000Z"
+        },
+        {
+          "start": "2027-01-01T08:00:00.000Z"
+        },
+        {
+          "start": "2027-01-02T08:00:00.000Z"
+        }
+      ],
+      "venue": "The Westin St. Francis",
+      "address": "335 Powell Street San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "san-francisco",
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "either",
+      "vibes": [
+        "chill",
+        "romantic"
+      ],
+      "minutes": null,
+      "dateScore": 9,
+      "summary": "A giant 12-foot sugar castle display in San Francisco, free on its final day.",
+      "url": "https://sf.funcheap.com/san-franciscos-iconic-12-ft-tall-sugar-castle-nov-25-jan-2/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2026-12-22"
+    },
+    {
+      "id": "ev-c04c1c4119",
+      "kind": "seasonal",
+      "title": "2026 Christmas GeoRace: Free GPS Scavenger Hunt",
+      "occurrences": [
+        {
+          "start": "2026-12-24T18:00:00.000Z"
+        }
+      ],
+      "venue": "Sue Bierman Park",
+      "address": "Drumm St. and Washington St., San Francisco",
+      "city": "San Francisco",
+      "neighborhood": "Downtown San Francisco",
+      "zone": "sf-union-square",
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": null
+      },
+      "rsvpRequired": true,
+      "setting": "outside",
+      "vibes": [
+        "active",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "A free GPS scavenger hunt through Sue Bierman Park, starting Christmas Eve morning.",
+      "url": "https://sf.funcheap.com/2026-christmas-georace-free-gps-scavenger-hunt-sf/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2026-12-22"
     },
     {
       "id": "ev-75d359f951",
@@ -518,152 +512,6 @@
       "firstSeen": "2026-12-15"
     },
     {
-      "id": "ev-113945cb96",
-      "kind": "comedy-show",
-      "title": "All Out Comedy Soft Opening Shows",
-      "occurrences": [
-        {
-          "start": "2026-12-27T04:00:00.000Z",
-          "end": "2026-12-27T05:30:00.000Z"
-        }
-      ],
-      "venue": "All Out Comedy Theater",
-      "address": "2550 Telegraph Avenue, Oakland",
-      "city": "Oakland",
-      "neighborhood": null,
-      "zone": "uptown-oakland",
-      "lat": 37.8152215,
-      "lng": -122.2679707,
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "chill"
-      ],
-      "minutes": null,
-      "dateScore": 8,
-      "summary": "Fast, unscripted improv from the Main Stage cast of a new Oakland comedy club.",
-      "url": "https://www.visitoakland.com/event/all-out-comedy-soft-opening-shows/29734/",
-      "source": "visit-oakland",
-      "sponsored": false,
-      "firstSeen": "2026-12-21"
-    },
-    {
-      "id": "ev-e1e4ee494f",
-      "kind": "comedy-show",
-      "title": "Comedy Machine",
-      "occurrences": [
-        {
-          "start": "2026-12-27T03:00:00.000Z"
-        }
-      ],
-      "venue": "Quinn's Lighthouse",
-      "address": "1951 Embarcadero, Oakland",
-      "city": "Oakland",
-      "neighborhood": null,
-      "zone": "alameda",
-      "lat": 37.7813531,
-      "lng": -122.2437818,
-      "cost": {
-        "free": false,
-        "minPerPerson": 25,
-        "maxPerPerson": 25,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "chill"
-      ],
-      "minutes": null,
-      "dateScore": 8,
-      "summary": "Standup comedy night with a lineup of real comedians, voted best in the East Bay.",
-      "url": "https://www.visitoakland.com/event/comedy-machine/36240/",
-      "source": "visit-oakland",
-      "sponsored": false,
-      "firstSeen": "2026-12-21"
-    },
-    {
-      "id": "ev-10931b933b",
-      "kind": "comedy-show",
-      "title": "Critical Hit Comedy",
-      "occurrences": [
-        {
-          "start": "2026-12-27T04:00:00.000Z",
-          "end": "2026-12-27T06:00:00.000Z"
-        }
-      ],
-      "venue": "Critical Hit Comedy",
-      "address": "4920 Telegraph Avenue Suite B, Oakland",
-      "city": "Oakland",
-      "neighborhood": null,
-      "zone": "temescal",
-      "lat": 37.8361963,
-      "lng": -122.2622427,
-      "cost": {
-        "free": false,
-        "minPerPerson": 12,
-        "maxPerPerson": 15,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "chill"
-      ],
-      "minutes": null,
-      "dateScore": 8,
-      "summary": "Weekly Saturday standup show with new comers and visiting headliners.",
-      "url": "https://www.visitoakland.com/event/critical-hit-comedy/32331/",
-      "source": "visit-oakland",
-      "sponsored": false,
-      "firstSeen": "2026-12-21"
-    },
-    {
-      "id": "ev-760ce68ac9",
-      "kind": "live-music",
-      "title": "DJ QUIK WITH BAND",
-      "occurrences": [
-        {
-          "start": "2026-12-27T03:00:00.000Z"
-        }
-      ],
-      "venue": "Yoshi's Jazz Club & Japanese Restaurant",
-      "address": "510 Embarcadero West, Oakland",
-      "city": "Oakland",
-      "neighborhood": null,
-      "zone": "jack-london-square",
-      "lat": 37.7962134,
-      "lng": -122.2786053,
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "active"
-      ],
-      "minutes": null,
-      "dateScore": 8,
-      "summary": "DJ Quik, a famous West Coast producer and rapper, performs with a live band.",
-      "url": "https://www.visitoakland.com/event/dj-quik-with-band/36250/",
-      "source": "visit-oakland",
-      "sponsored": false,
-      "firstSeen": "2026-12-21"
-    },
-    {
       "id": "ev-261d782251",
       "kind": "talk-lecture",
       "title": "Gallery Chats at OMCA",
@@ -701,43 +549,6 @@
       "firstSeen": "2026-12-21"
     },
     {
-      "id": "ev-d91420d280",
-      "kind": "comedy-show",
-      "title": "Oakland Improv - All Out Comedy Presents: Challenge Tonight!",
-      "occurrences": [
-        {
-          "start": "2026-12-27T03:30:00.000Z",
-          "end": "2026-12-27T05:00:00.000Z"
-        }
-      ],
-      "venue": "All Out Comedy Theater",
-      "address": "2550 Telegraph Ave., Oakland",
-      "city": "Oakland",
-      "neighborhood": null,
-      "zone": "uptown-oakland",
-      "lat": 37.8152215,
-      "lng": -122.2679707,
-      "cost": {
-        "free": false,
-        "minPerPerson": 12,
-        "maxPerPerson": 12,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "chill"
-      ],
-      "minutes": null,
-      "dateScore": 8,
-      "summary": "Fast, unscripted short-form improv from the Main Stage players, built on audience suggestions.",
-      "url": "https://www.visitoakland.com/event/oakland-improv-all-out-comedy-presents%3a-challenge-tonight!/32382/",
-      "source": "visit-oakland",
-      "sponsored": false,
-      "firstSeen": "2026-12-21"
-    },
-    {
       "id": "ev-e27c6d52fd",
       "kind": "seasonal",
       "title": "Oakland Kwanzaa Gathering 2026",
@@ -770,42 +581,6 @@
       "dateScore": 7,
       "summary": "An intergenerational community Kwanzaa celebration honoring tradition and the generations keeping it alive.",
       "url": "https://www.visitoakland.com/event/oakland-kwanzaa-gathering-2026/36286/",
-      "source": "visit-oakland",
-      "sponsored": false,
-      "firstSeen": "2026-12-21"
-    },
-    {
-      "id": "ev-bc5d6dcbc6",
-      "kind": "comedy-show",
-      "title": "The (Not So) Late Show",
-      "occurrences": [
-        {
-          "start": "2026-12-27T05:00:00.000Z"
-        }
-      ],
-      "venue": "Quinn's Lighthouse",
-      "address": "1951 Embarcadero, Oakland",
-      "city": "Oakland",
-      "neighborhood": null,
-      "zone": "alameda",
-      "lat": 37.7813531,
-      "lng": -122.2437818,
-      "cost": {
-        "free": false,
-        "minPerPerson": 25,
-        "maxPerPerson": 25,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "chill"
-      ],
-      "minutes": null,
-      "dateScore": 8,
-      "summary": "Standup comedy night with a lineup of real comedians, voted best in the East Bay.",
-      "url": "https://www.visitoakland.com/event/the-(not-so)-late-show/36239/",
       "source": "visit-oakland",
       "sponsored": false,
       "firstSeen": "2026-12-21"
@@ -934,6 +709,296 @@
       "firstSeen": "2026-12-12"
     },
     {
+      "id": "ev-e1e4ee494f",
+      "kind": "comedy-show",
+      "title": "Comedy Machine",
+      "occurrences": [
+        {
+          "start": "2026-12-27T03:00:00.000Z"
+        }
+      ],
+      "venue": "Quinn's Lighthouse",
+      "address": "1951 Embarcadero, Oakland",
+      "city": "Oakland",
+      "neighborhood": null,
+      "zone": "alameda",
+      "lat": 37.7813531,
+      "lng": -122.2437818,
+      "cost": {
+        "free": false,
+        "minPerPerson": 25,
+        "maxPerPerson": 25,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "Standup comedy night with a lineup of real comedians, voted best in the East Bay.",
+      "url": "https://www.visitoakland.com/event/comedy-machine/36240/",
+      "source": "visit-oakland",
+      "sponsored": false,
+      "firstSeen": "2026-12-21"
+    },
+    {
+      "id": "ev-760ce68ac9",
+      "kind": "live-music",
+      "title": "DJ QUIK WITH BAND",
+      "occurrences": [
+        {
+          "start": "2026-12-27T03:00:00.000Z"
+        }
+      ],
+      "venue": "Yoshi's Jazz Club & Japanese Restaurant",
+      "address": "510 Embarcadero West, Oakland",
+      "city": "Oakland",
+      "neighborhood": null,
+      "zone": "jack-london-square",
+      "lat": 37.7962134,
+      "lng": -122.2786053,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "active"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "DJ Quik, a famous West Coast producer and rapper, performs with a live band.",
+      "url": "https://www.visitoakland.com/event/dj-quik-with-band/36250/",
+      "source": "visit-oakland",
+      "sponsored": false,
+      "firstSeen": "2026-12-21"
+    },
+    {
+      "id": "ev-d91420d280",
+      "kind": "comedy-show",
+      "title": "Oakland Improv - All Out Comedy Presents: Challenge Tonight!",
+      "occurrences": [
+        {
+          "start": "2026-12-27T03:30:00.000Z",
+          "end": "2026-12-27T05:00:00.000Z"
+        }
+      ],
+      "venue": "All Out Comedy Theater",
+      "address": "2550 Telegraph Ave., Oakland",
+      "city": "Oakland",
+      "neighborhood": null,
+      "zone": "uptown-oakland",
+      "lat": 37.8152215,
+      "lng": -122.2679707,
+      "cost": {
+        "free": false,
+        "minPerPerson": 12,
+        "maxPerPerson": 12,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "Fast, unscripted short-form improv from the Main Stage players, built on audience suggestions.",
+      "url": "https://www.visitoakland.com/event/oakland-improv-all-out-comedy-presents%3a-challenge-tonight!/32382/",
+      "source": "visit-oakland",
+      "sponsored": false,
+      "firstSeen": "2026-12-21"
+    },
+    {
+      "id": "ev-113945cb96",
+      "kind": "comedy-show",
+      "title": "All Out Comedy Soft Opening Shows",
+      "occurrences": [
+        {
+          "start": "2026-12-27T04:00:00.000Z",
+          "end": "2026-12-27T05:30:00.000Z"
+        }
+      ],
+      "venue": "All Out Comedy Theater",
+      "address": "2550 Telegraph Avenue, Oakland",
+      "city": "Oakland",
+      "neighborhood": null,
+      "zone": "uptown-oakland",
+      "lat": 37.8152215,
+      "lng": -122.2679707,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "Fast, unscripted improv from the Main Stage cast of a new Oakland comedy club.",
+      "url": "https://www.visitoakland.com/event/all-out-comedy-soft-opening-shows/29734/",
+      "source": "visit-oakland",
+      "sponsored": false,
+      "firstSeen": "2026-12-21"
+    },
+    {
+      "id": "ev-10931b933b",
+      "kind": "comedy-show",
+      "title": "Critical Hit Comedy",
+      "occurrences": [
+        {
+          "start": "2026-12-27T04:00:00.000Z",
+          "end": "2026-12-27T06:00:00.000Z"
+        }
+      ],
+      "venue": "Critical Hit Comedy",
+      "address": "4920 Telegraph Avenue Suite B, Oakland",
+      "city": "Oakland",
+      "neighborhood": null,
+      "zone": "temescal",
+      "lat": 37.8361963,
+      "lng": -122.2622427,
+      "cost": {
+        "free": false,
+        "minPerPerson": 12,
+        "maxPerPerson": 15,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "Weekly Saturday standup show with new comers and visiting headliners.",
+      "url": "https://www.visitoakland.com/event/critical-hit-comedy/32331/",
+      "source": "visit-oakland",
+      "sponsored": false,
+      "firstSeen": "2026-12-21"
+    },
+    {
+      "id": "ev-bc5d6dcbc6",
+      "kind": "comedy-show",
+      "title": "The (Not So) Late Show",
+      "occurrences": [
+        {
+          "start": "2026-12-27T05:00:00.000Z"
+        }
+      ],
+      "venue": "Quinn's Lighthouse",
+      "address": "1951 Embarcadero, Oakland",
+      "city": "Oakland",
+      "neighborhood": null,
+      "zone": "alameda",
+      "lat": 37.7813531,
+      "lng": -122.2437818,
+      "cost": {
+        "free": false,
+        "minPerPerson": 25,
+        "maxPerPerson": 25,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "Standup comedy night with a lineup of real comedians, voted best in the East Bay.",
+      "url": "https://www.visitoakland.com/event/the-(not-so)-late-show/36239/",
+      "source": "visit-oakland",
+      "sponsored": false,
+      "firstSeen": "2026-12-21"
+    },
+    {
+      "id": "ev-c792b13042",
+      "kind": "street-fair",
+      "title": "2026 Parade of Fools: Costumes + Silly Sidewalk Parade",
+      "occurrences": [
+        {
+          "start": "2026-12-27T23:00:00.000Z",
+          "end": "2026-12-28T02:00:00.000Z"
+        }
+      ],
+      "venue": "Webster Street Park",
+      "address": "1435 Webster St, Alameda",
+      "city": "Alameda",
+      "neighborhood": null,
+      "zone": "alameda",
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": "Sliding scale donation"
+      },
+      "rsvpRequired": false,
+      "setting": "outside",
+      "vibes": [
+        "social",
+        "active"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "A free silly sidewalk parade in costumes at Webster Street Park in Alameda.",
+      "url": "https://sf.funcheap.com/2026-parade-fools-costumes-silly-sidewalk-parade-alameda/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2026-12-22"
+    },
+    {
+      "id": "ev-2566592aa9",
+      "kind": "seasonal",
+      "title": "A Flower.Crown Workshop - Bloom & Adorn",
+      "occurrences": [
+        {
+          "start": "2026-12-27T22:00:00.000Z",
+          "end": "2026-12-27T23:30:00.000Z"
+        }
+      ],
+      "venue": "Mannequin Madness",
+      "city": "Oakland",
+      "neighborhood": null,
+      "zone": "oakland",
+      "lat": 37.8043514,
+      "lng": -122.2711639,
+      "cost": {
+        "free": false,
+        "minPerPerson": 40,
+        "maxPerPerson": 60,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "cozy",
+        "social"
+      ],
+      "minutes": 90,
+      "dateScore": 6,
+      "summary": "Make a flower crown or fascinator in 90 minutes using a glue gun and faux flowers.",
+      "url": "https://www.visitoakland.com/event/a-flower-crown-workshop-bloom-%26-adorn/33587/",
+      "source": "visit-oakland",
+      "sponsored": false,
+      "firstSeen": "2026-12-22"
+    },
+    {
       "id": "ev-9a19ee00ac",
       "kind": "holiday-market-lights",
       "title": "\"Nights of Wonder\" Rob Garza (Thievery Corporation) DJs at SF's Free Holiday Market Under the Redwoods",
@@ -967,6 +1032,49 @@
       "source": "funcheap",
       "sponsored": false,
       "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "ev-e17e2ce0e1",
+      "kind": "bowling-arcade",
+      "title": "Point Richmond Table Tennis",
+      "occurrences": [
+        {
+          "start": "2026-12-29T01:00:00.000Z",
+          "end": "2026-12-29T04:00:00.000Z"
+        },
+        {
+          "start": "2027-01-05T01:00:00.000Z",
+          "end": "2027-01-05T04:00:00.000Z"
+        },
+        {
+          "start": "2027-01-12T01:00:00.000Z",
+          "end": "2027-01-12T04:00:00.000Z"
+        }
+      ],
+      "venue": "Point San Pablo Yacht Club",
+      "address": "700 W. Cutting Blvd, Richmond",
+      "city": "Richmond",
+      "neighborhood": null,
+      "zone": "richmond",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "either",
+      "vibes": [
+        "social",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "Weekly Monday ping pong at a yacht club with two tables, a bar and snacks.",
+      "url": "https://www.pointrichmond.com/event/point-richmond-table-tennis/2026-12-14/",
+      "source": "point-richmond",
+      "sponsored": false,
+      "firstSeen": "2026-12-11"
     },
     {
       "id": "ev-74bb1bba94",
@@ -1607,6 +1715,43 @@
       "source": "funcheap",
       "sponsored": false,
       "firstSeen": "2026-12-18"
+    },
+    {
+      "id": "ev-bf1f493b9e",
+      "kind": "live-music",
+      "title": "Sound Bath (1/12)",
+      "occurrences": [
+        {
+          "start": "2027-01-13T02:00:00.000Z",
+          "end": "2027-01-13T03:00:00.000Z"
+        }
+      ],
+      "venue": "The Ruth Bancroft Garden",
+      "address": "1552 Bancroft Road, Walnut Creek",
+      "city": "Walnut Creek",
+      "neighborhood": null,
+      "zone": "walnut-creek",
+      "lat": 37.923495,
+      "lng": -122.036327,
+      "cost": {
+        "free": false,
+        "minPerPerson": 35,
+        "maxPerPerson": 52,
+        "note": null
+      },
+      "rsvpRequired": true,
+      "setting": "outside",
+      "vibes": [
+        "chill",
+        "romantic"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "A meditative sound bath class in the Ruth Bancroft Garden, with mats and blankets provided.",
+      "url": "https://www.ruthbancroftgarden.org/event/sound-bath-1-12/",
+      "source": "ruth-bancroft-garden",
+      "sponsored": false,
+      "firstSeen": "2026-12-22"
     },
     {
       "id": "ev-0cf794659e",

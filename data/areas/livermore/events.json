@@ -1,78 +1,6 @@
 {
-  "generatedAt": "2026-12-21T21:04:37.955Z",
+  "generatedAt": "2026-12-22T19:19:41.275Z",
   "events": [
-    {
-      "id": "ev-c32fedc91d",
-      "kind": "seasonal",
-      "title": "Winter Craft Festival",
-      "occurrences": [
-        {
-          "start": "2026-12-21T23:00:00.000Z",
-          "end": "2026-12-22T01:00:00.000Z"
-        }
-      ],
-      "venue": "Dublin Library",
-      "address": "200 Civic Plaza, Dublin",
-      "city": "Dublin",
-      "neighborhood": null,
-      "zone": "tv-dublin",
-      "lat": 37.70287,
-      "lng": -121.91889,
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": true,
-      "setting": "inside",
-      "vibes": [
-        "cozy",
-        "chill"
-      ],
-      "minutes": null,
-      "dateScore": 6,
-      "summary": "Library craft festival for last minute holiday gifts, with wrapping and goody bags.",
-      "url": "https://aclibrary.bibliocommons.com/events/6ae92872901b02002cc6fe43",
-      "source": "dublin-library",
-      "sponsored": false,
-      "firstSeen": "2026-12-13"
-    },
-    {
-      "id": "ev-5f73b64ccf",
-      "kind": "seasonal",
-      "title": "An Evening with Peter Billingsley and A Christmas Story",
-      "occurrences": [
-        {
-          "start": "2026-12-22T03:30:00.000Z"
-        }
-      ],
-      "venue": "Bankhead Theater",
-      "city": "Livermore",
-      "neighborhood": null,
-      "zone": "tv-livermore",
-      "lat": 37.68338,
-      "lng": -121.76831,
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "cozy"
-      ],
-      "minutes": null,
-      "dateScore": 7,
-      "summary": "An evening with Peter Billingsley and A Christmas Story at the Bankhead Theater.",
-      "url": "https://livermorearts.org/events/an-evening-with-peter-billingsley/",
-      "source": "bankhead-theater",
-      "sponsored": false,
-      "firstSeen": "2026-12-13"
-    },
     {
       "id": "ev-b341c74965",
       "kind": "dinner-out",
@@ -538,6 +466,77 @@
       "firstSeen": "2026-12-15"
     },
     {
+      "id": "ev-f60cdbba9e",
+      "kind": "dance",
+      "title": "Afternoon Social Ballroom Dance",
+      "occurrences": [
+        {
+          "start": "2027-01-05T21:00:00.000Z",
+          "end": "2027-01-05T23:30:00.000Z"
+        }
+      ],
+      "venue": null,
+      "city": "Danville",
+      "neighborhood": null,
+      "zone": "tv-danville",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "romantic"
+      ],
+      "minutes": 150,
+      "dateScore": 7,
+      "summary": "An afternoon social ballroom dance session in Danville on January 5, 2027.",
+      "url": "https://www.danville.ca.gov/Calendar.aspx?EID=4161",
+      "source": "danville-town",
+      "sponsored": false,
+      "firstSeen": "2026-12-22"
+    },
+    {
+      "id": "ev-332a58c07b",
+      "kind": "seasonal",
+      "title": "Verses & Voices Poetry Workshop",
+      "occurrences": [
+        {
+          "start": "2027-01-07T01:30:00.000Z",
+          "end": "2027-01-07T02:30:00.000Z"
+        }
+      ],
+      "venue": "San Ramon Library",
+      "address": "100 Montgomery Street, San Ramon",
+      "city": "San Ramon",
+      "neighborhood": null,
+      "zone": "tv-san-ramon",
+      "lat": 37.76437,
+      "lng": -121.95329,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": true,
+      "setting": "inside",
+      "vibes": [
+        "cozy",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "A poetry workshop led by San Ramon's Poet Laureate, with guided writing and discussion for adults and teens.",
+      "url": "https://ccclib.bibliocommons.com/events/6b11eb032c76170041d0d2f5",
+      "source": "san-ramon-library-events",
+      "sponsored": false,
+      "firstSeen": "2026-12-22"
+    },
+    {
       "id": "ev-f9322ab4f3",
       "kind": "live-music",
       "title": "The Vigilantes",
@@ -681,6 +680,43 @@
       "source": "darcie-kent-estate",
       "sponsored": false,
       "firstSeen": "2026-12-20"
+    },
+    {
+      "id": "ev-c15b2841e4",
+      "kind": "seasonal",
+      "title": "Mender's Drop-in Academy",
+      "occurrences": [
+        {
+          "start": "2027-01-11T23:00:00.000Z",
+          "end": "2027-01-12T02:00:00.000Z"
+        }
+      ],
+      "venue": "Dublin Library",
+      "address": "200 Civic Plaza, Dublin",
+      "city": "Dublin",
+      "neighborhood": null,
+      "zone": "tv-dublin",
+      "lat": 37.70287,
+      "lng": -121.91889,
+      "cost": {
+        "free": true,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": true,
+      "setting": "inside",
+      "vibes": [
+        "cozy",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "A free drop-in mending session where a library mender helps repair torn or damaged clothing.",
+      "url": "https://aclibrary.bibliocommons.com/events/6b0e33066aa6bd003a318dc8",
+      "source": "dublin-library",
+      "sponsored": false,
+      "firstSeen": "2026-12-22"
     },
     {
       "id": "ev-264101b687",

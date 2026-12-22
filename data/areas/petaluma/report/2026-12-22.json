@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-22",
+  "area": "petaluma",
+  "startedAt": "2026-12-22T19:19:41.275Z",
+  "dry": false,
+  "model": "claude-haiku-5-5",
+  "tag": {
+    "input": 3,
+    "batches": 1,
+    "failedBatches": 0,
+    "skipped": 0,
+    "tagged": 3,
+    "kept": 1
+  },
+  "pages": {
+    "asked": 0,
+    "times": 0,
+    "prices": 0,
+    "places": 0,
+    "matched": 1,
+    "again": 0,
+    "off": 0,
+    "notAllowed": 0,
+    "failed": 0,
+    "waiting": 0
+  },
+  "counts": {
+    "inbox": 25,
+    "undated": 0,
+    "past": 0,
+    "tooFar": 22,
+    "hidden": 0,
+    "confirmedRules": 0,
+    "listings": 3
+  },
+  "newEvents": [
+    "7 [seasonal] East Coast New Years Eve Party (pt-downtown-petaluma)"
+  ],
+  "rejected": [
+    "2 Mixed Level Improv: Multi-week class series",
+    "1 Nonprofit Table Talk: Networking for nonprofit leaders"
+  ],
+  "confirmedRules": [],
+  "unknownZones": [],
+  "totals": {
+    "events": 8,
+    "next14Days": 5
+  },
+  "usage": {
+    "calls": 4,
+    "inputTokens": 6090,
+    "outputTokens": 11681,
+    "cacheReadTokens": 0,
+    "cacheWriteTokens": 14466,
+    "estimatedCostUsd": 0.0083
+  },
+  "warnings": [
+    "only 5 date-worthy events in the next 14 days (target 25). If this lasts three days, add sources before loosening the bar."
+  ],
+  "finishedAt": "2026-12-22T19:20:48.619Z"
+}
