@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-23",
+  "area": "sf",
+  "startedAt": "2026-12-23T18:59:53.216Z",
+  "dry": false,
+  "model": "claude-haiku-5-5",
+  "tag": {
+    "input": 12,
+    "batches": 1,
+    "failedBatches": 0,
+    "skipped": 0,
+    "tagged": 12,
+    "kept": 9
+  },
+  "pages": {
+    "asked": 7,
+    "times": 2,
+    "prices": 0,
+    "places": 2,
+    "matched": 7,
+    "again": 3,
+    "off": 0,
+    "notAllowed": 0,
+    "failed": 0,
+    "waiting": 0
+  },
+  "counts": {
+    "inbox": 22,
+    "undated": 0,
+    "past": 0,
+    "tooFar": 4,
+    "hidden": 0,
+    "confirmedRules": 0,
+    "listings": 18
+  },
+  "newEvents": [
+    "8 [live-music] GAVIN HALORAN QUARTET (sf-japantown)",
+    "8 [live-music] THE HOGAN BROTHERS (sf-financial-district)",
+    "7 [live-music] Graham Messer (sf-financial-district)",
+    "8 [live-music] Oaklando (sf-financial-district)",
+    "7 [live-music] Chris Aschman'S VOLCANIC BAND (sf-financial-district)",
+    "8 [live-music] \"Avatar\" Live in Concert with SF Symphony (san-francisco)",
+    "7 [talk-lecture] Poets Michael Schuffler and Yates cessna, with introductions by Andrew Joron & Solomon Rino (sf-glen-park)",
+    "6 [talk-lecture] Louann Brizendine in conversation with Karen Meckstroth: Your Brain on Menopause (mill-valley)",
+    "9 [comedy-show] FREE TIX: \"Drunk Theatre\" SF's Wildest Holiday Comedy Show (san-francisco)"
+  ],
+  "rejected": [
+    "0 Closed For Private Event: Closed for a private event",
+    "0 Matt Passmore: Tied / Untied: Long-running outdoor installation, not a one-off event",
+    "0 Poetry Round Table Workshop: Online-only workshop"
+  ],
+  "confirmedRules": [],
+  "unknownZones": [],
+  "totals": {
+    "events": 102,
+    "next14Days": 54
+  },
+  "usage": {
+    "calls": 5,
+    "inputTokens": 8293,
+    "outputTokens": 15572,
+    "cacheReadTokens": 0,
+    "cacheWriteTokens": 18079,
+    "estimatedCostUsd": 0.0109
+  },
+  "warnings": [],
+  "finishedAt": "2026-12-23T19:01:10.498Z"
+}

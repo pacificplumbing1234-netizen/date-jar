@@ -1,122 +1,6 @@
 {
-  "generatedAt": "2026-12-22T19:19:41.275Z",
+  "generatedAt": "2026-12-23T18:59:53.216Z",
   "events": [
-    {
-      "id": "ev-0af2250e62",
-      "kind": "game-cafe",
-      "title": "Free Bunco Night at the Brewery!",
-      "occurrences": [
-        {
-          "start": "2026-12-22T08:00:00.000Z"
-        }
-      ],
-      "venue": "Fall River Brewing Co. Brewery",
-      "address": "4001 Eastside Road, Redding",
-      "city": "Redding",
-      "neighborhood": null,
-      "zone": "rd-downtown-redding",
-      "lat": 40.55836,
-      "lng": -122.38666,
-      "cost": {
-        "free": true,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "chill"
-      ],
-      "minutes": null,
-      "dateScore": 8,
-      "summary": "A free Bunco dice night at a brewery, with a round of games and a drink in hand.",
-      "url": "https://visitredding.com/events-in-redding-ca/free-bunco-night-at-the-brewery/",
-      "source": "visitredding",
-      "sponsored": false,
-      "firstSeen": "2026-12-22"
-    },
-    {
-      "id": "ev-9ab1e89323",
-      "kind": "game-cafe",
-      "title": "Community Board Game Night",
-      "occurrences": [
-        {
-          "start": "2026-12-23T01:30:00.000Z",
-          "end": "2026-12-23T05:00:00.000Z"
-        }
-      ],
-      "venue": "Redding Public Market",
-      "address": "1551 Market St, Redding",
-      "city": "Redding",
-      "neighborhood": null,
-      "zone": "rd-redding",
-      "lat": 40.5843,
-      "lng": -122.3905,
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "chill"
-      ],
-      "minutes": null,
-      "dateScore": 7,
-      "summary": "A relaxed monthly game night at the Redding Public Market with borrowable games and snacks.",
-      "url": "https://shastascout.org/event/community-board-game-night/2026-12-22/",
-      "source": "shastascout",
-      "sponsored": false,
-      "firstSeen": "2026-12-13"
-    },
-    {
-      "id": "ev-a7549b4c67",
-      "kind": "hike-short",
-      "title": "Anderson Walking Club",
-      "occurrences": [
-        {
-          "start": "2026-12-23T16:45:00.000Z",
-          "end": "2026-12-23T18:00:00.000Z"
-        },
-        {
-          "start": "2026-12-30T16:45:00.000Z",
-          "end": "2026-12-30T18:00:00.000Z"
-        },
-        {
-          "start": "2027-01-06T16:45:00.000Z",
-          "end": "2027-01-06T18:00:00.000Z"
-        }
-      ],
-      "venue": "Anderson River Park",
-      "address": "2800 Rupert Rd, Anderson",
-      "city": "Anderson",
-      "neighborhood": null,
-      "zone": "rd-anderson",
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "outside",
-      "vibes": [
-        "active",
-        "social"
-      ],
-      "minutes": null,
-      "dateScore": 6,
-      "summary": "A weekly morning walk along the river at Anderson River Park, all ages welcome.",
-      "url": "https://shastascout.org/event/anderson-walking-club/2026-12-16/",
-      "source": "shastascout",
-      "sponsored": false,
-      "firstSeen": "2026-12-15"
-    },
     {
       "id": "ev-c4e658ce16",
       "kind": "game-cafe",
@@ -270,6 +154,49 @@
       "source": "cityofshastalake",
       "sponsored": false,
       "firstSeen": "2026-12-13"
+    },
+    {
+      "id": "ev-a7549b4c67",
+      "kind": "hike-short",
+      "title": "Anderson Walking Club",
+      "occurrences": [
+        {
+          "start": "2026-12-30T16:45:00.000Z",
+          "end": "2026-12-30T18:00:00.000Z"
+        },
+        {
+          "start": "2027-01-06T16:45:00.000Z",
+          "end": "2027-01-06T18:00:00.000Z"
+        },
+        {
+          "start": "2027-01-13T16:45:00.000Z",
+          "end": "2027-01-13T18:00:00.000Z"
+        }
+      ],
+      "venue": "Anderson River Park",
+      "address": "2800 Rupert Rd, Anderson",
+      "city": "Anderson",
+      "neighborhood": null,
+      "zone": "rd-anderson",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "outside",
+      "vibes": [
+        "active",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "A weekly morning walk along the river at Anderson River Park, all ages welcome.",
+      "url": "https://shastascout.org/event/anderson-walking-club/2026-12-16/",
+      "source": "shastascout",
+      "sponsored": false,
+      "firstSeen": "2026-12-15"
     },
     {
       "id": "ev-3dd01fe9a1",

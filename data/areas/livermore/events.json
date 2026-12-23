@@ -1,146 +1,6 @@
 {
-  "generatedAt": "2026-12-22T19:19:41.275Z",
+  "generatedAt": "2026-12-23T18:59:53.216Z",
   "events": [
-    {
-      "id": "ev-b341c74965",
-      "kind": "dinner-out",
-      "title": "Cabernet Franc Feast",
-      "occurrences": [
-        {
-          "start": "2026-12-22T20:00:00.000Z",
-          "end": "2026-12-23T01:00:00.000Z"
-        }
-      ],
-      "venue": "Locanda Wine Bar",
-      "address": "2293 First Street, Livermore",
-      "city": "Livermore",
-      "neighborhood": null,
-      "zone": "tv-livermore-wine-country",
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "romantic",
-        "cozy"
-      ],
-      "minutes": null,
-      "dateScore": 7,
-      "summary": "A five-course Cabernet Franc dinner with local wines paired to each dish.",
-      "url": "https://www.arroyocellars.com/event/cabernet-franc-feast/",
-      "source": "arroyocellars",
-      "sponsored": false,
-      "firstSeen": "2026-12-13"
-    },
-    {
-      "id": "ev-6f073dba22",
-      "kind": "talk-lecture",
-      "title": "Intro to Meditation",
-      "occurrences": [
-        {
-          "start": "2026-12-22T20:15:00.000Z",
-          "end": "2026-12-22T21:15:00.000Z"
-        }
-      ],
-      "venue": "San Ramon Library",
-      "address": "100 Montgomery Street, San Ramon",
-      "city": "San Ramon",
-      "neighborhood": null,
-      "zone": "tv-san-ramon",
-      "lat": 37.76437,
-      "lng": -121.95329,
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": true,
-      "setting": "inside",
-      "vibes": [
-        "chill"
-      ],
-      "minutes": null,
-      "dateScore": 6,
-      "summary": "Intro meditation session exploring seated techniques, their history and benefits, with guided practice.",
-      "url": "https://ccclib.bibliocommons.com/events/6a613099f494c55649ead436",
-      "source": "san-ramon-library-events",
-      "sponsored": false,
-      "firstSeen": "2026-12-15"
-    },
-    {
-      "id": "ev-7d8de4f5ca",
-      "kind": "dinner-out",
-      "title": "Cabernet Franc Feast at Locanda Wine Bar",
-      "occurrences": [
-        {
-          "start": "2026-12-23T02:00:00.000Z",
-          "end": "2026-12-23T05:30:00.000Z"
-        }
-      ],
-      "venue": "Locanda Wine Bar",
-      "city": "Livermore",
-      "neighborhood": "Downtown Livermore",
-      "zone": "tv-livermore-wine-country",
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "romantic",
-        "social"
-      ],
-      "minutes": null,
-      "dateScore": 7,
-      "summary": "Five-course Italian dinner with four Livermore wineries pouring Cabernet Franc pairings.",
-      "url": "https://cudaridgewines.com/event/cabernet-franc-feast-at-locanda-wine-bar/",
-      "source": "cuda-ridge-wines",
-      "sponsored": false,
-      "firstSeen": "2026-12-13"
-    },
-    {
-      "id": "ev-ec4a6539e2",
-      "kind": "live-music",
-      "title": "Campana Sobre Campana",
-      "occurrences": [
-        {
-          "start": "2026-12-23T03:30:00.000Z"
-        }
-      ],
-      "venue": "Bankhead Theater",
-      "city": "Livermore",
-      "neighborhood": null,
-      "zone": "tv-livermore",
-      "lat": 37.68338,
-      "lng": -121.76831,
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "adventurous",
-        "social"
-      ],
-      "minutes": null,
-      "dateScore": 6,
-      "summary": "Campana Sobre Campana performs at the Bankhead Theater, per the title only.",
-      "url": "https://livermorearts.org/events/campana-sobre-campana/",
-      "source": "bankhead-theater",
-      "sponsored": false,
-      "firstSeen": "2026-12-13"
-    },
     {
       "id": "ev-1126e7d8a6",
       "kind": "game-cafe",
@@ -153,6 +13,10 @@
         {
           "start": "2027-01-02T19:00:00.000Z",
           "end": "2027-01-02T20:00:00.000Z"
+        },
+        {
+          "start": "2027-01-09T19:00:00.000Z",
+          "end": "2027-01-09T20:00:00.000Z"
         }
       ],
       "venue": "San Ramon Library",

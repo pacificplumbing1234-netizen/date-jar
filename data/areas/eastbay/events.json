@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T19:19:41.275Z",
+  "generatedAt": "2026-12-23T18:59:53.216Z",
   "events": [
     {
       "id": "ev-2e21819510",
@@ -7,7 +7,7 @@
       "title": "Calli: The Art of Xicanx Peoples",
       "occurrences": [
         {
-          "start": "2026-12-22T08:00:00.000Z"
+          "start": "2026-12-23T08:00:00.000Z"
         }
       ],
       "venue": "Oakland Museum of California",
@@ -32,118 +32,6 @@
       "dateScore": 6,
       "summary": "Opening of an exhibit of Xicanx and Indigenous artworks on healing and liberation.",
       "url": "https://www.visitoakland.com/event/calli%3a-the-art-of-xicanx-peoples/32605/",
-      "source": "visit-oakland",
-      "sponsored": false,
-      "firstSeen": "2026-12-20"
-    },
-    {
-      "id": "ev-d2c256751f",
-      "kind": "bike-ride",
-      "title": "Bikes Burgers Brews",
-      "occurrences": [
-        {
-          "start": "2026-12-23T01:45:00.000Z",
-          "end": "2026-12-23T05:45:00.000Z"
-        },
-        {
-          "start": "2026-12-30T01:45:00.000Z",
-          "end": "2026-12-30T05:45:00.000Z"
-        }
-      ],
-      "venue": "El Cerrito Del Norte BART",
-      "address": "6400 Cutting Boulevard, El Cerrito",
-      "city": "El Cerrito",
-      "neighborhood": null,
-      "zone": "el-cerrito",
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "outside",
-      "vibes": [
-        "active",
-        "social"
-      ],
-      "minutes": 225,
-      "dateScore": 8,
-      "summary": "A relaxed weekly Tuesday night group ride ending with burgers and beers, all rider levels welcome.",
-      "url": "https://bikeeastbay.org/event/bike-burgers-brews/2026-12-15/",
-      "source": "bike-east-bay",
-      "sponsored": false,
-      "firstSeen": "2026-12-11"
-    },
-    {
-      "id": "ev-61abf42170",
-      "kind": "game-cafe",
-      "title": "Trivia Night",
-      "occurrences": [
-        {
-          "start": "2026-12-23T03:00:00.000Z",
-          "end": "2026-12-23T05:00:00.000Z"
-        }
-      ],
-      "venue": "Drake's Dealership",
-      "address": "2325 Broadway, Oakland",
-      "city": "Oakland",
-      "neighborhood": null,
-      "zone": "uptown-oakland",
-      "lat": 37.8129915,
-      "lng": -122.2661605,
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social"
-      ],
-      "minutes": null,
-      "dateScore": 6,
-      "summary": "A weekly Tuesday trivia night hosted by King Trivia at Drake's Dealership.",
-      "url": "https://www.visitoakland.com/event/trivia-night/33060/",
-      "source": "visit-oakland",
-      "sponsored": false,
-      "firstSeen": "2026-12-20"
-    },
-    {
-      "id": "ev-91d425fb2a",
-      "kind": "live-music",
-      "title": "Mindi Abair - Oakland",
-      "occurrences": [
-        {
-          "start": "2026-12-23T03:30:00.000Z",
-          "end": "2026-12-23T05:30:00.000Z"
-        }
-      ],
-      "venue": "Yoshi's",
-      "address": "510 Embarcadero West, Oakland",
-      "city": "Oakland",
-      "neighborhood": null,
-      "zone": "jack-london-square",
-      "lat": 37.7962134,
-      "lng": -122.2786053,
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "romantic",
-        "social"
-      ],
-      "minutes": null,
-      "dateScore": 8,
-      "summary": "Saxophonist Mindi Abair plays an evening show at Yoshi's jazz club in Oakland.",
-      "url": "https://www.visitoakland.com/event/mindi-abair-oakland/36309/",
       "source": "visit-oakland",
       "sponsored": false,
       "firstSeen": "2026-12-20"
@@ -928,39 +816,40 @@
       "firstSeen": "2026-12-21"
     },
     {
-      "id": "ev-c792b13042",
-      "kind": "street-fair",
-      "title": "2026 Parade of Fools: Costumes + Silly Sidewalk Parade",
+      "id": "ev-77c3b2bfb1",
+      "kind": "comedy-show",
+      "title": "Colin Mochrie & Asad Mecci: HYPROV - Improv Under Hypnosis",
       "occurrences": [
         {
-          "start": "2026-12-27T23:00:00.000Z",
-          "end": "2026-12-28T02:00:00.000Z"
+          "start": "2026-12-28T00:00:00.000Z"
         }
       ],
-      "venue": "Webster Street Park",
-      "address": "1435 Webster St, Alameda",
-      "city": "Alameda",
+      "venue": "Henry J. Kaiser Center for the Arts",
+      "address": "10 10TH ST, Oakland",
+      "city": "Oakland",
       "neighborhood": null,
-      "zone": "alameda",
+      "zone": "old-oakland",
+      "lat": 37.8053523,
+      "lng": -122.2814604,
       "cost": {
-        "free": true,
-        "minPerPerson": 0,
-        "maxPerPerson": 0,
-        "note": "Sliding scale donation"
+        "free": false,
+        "minPerPerson": 80,
+        "maxPerPerson": 80,
+        "note": null
       },
       "rsvpRequired": false,
-      "setting": "outside",
+      "setting": "inside",
       "vibes": [
         "social",
-        "active"
+        "chill"
       ],
       "minutes": null,
-      "dateScore": 7,
-      "summary": "A free silly sidewalk parade in costumes at Webster Street Park in Alameda.",
-      "url": "https://sf.funcheap.com/2026-parade-fools-costumes-silly-sidewalk-parade-alameda/",
-      "source": "funcheap",
+      "dateScore": 8,
+      "summary": "Improv comedians build scenes from the audience while a hypnotist puts them under.",
+      "url": "https://www.visitoakland.com/event/colin-mochrie-%26-asad-mecci%3a-hyprov-%26%238211%3b-improv-under-hypnosis/36145/",
+      "source": "visit-oakland",
       "sponsored": false,
-      "firstSeen": "2026-12-22"
+      "firstSeen": "2026-12-23"
     },
     {
       "id": "ev-2566592aa9",
@@ -995,6 +884,41 @@
       "summary": "Make a flower crown or fascinator in 90 minutes using a glue gun and faux flowers.",
       "url": "https://www.visitoakland.com/event/a-flower-crown-workshop-bloom-%26-adorn/33587/",
       "source": "visit-oakland",
+      "sponsored": false,
+      "firstSeen": "2026-12-22"
+    },
+    {
+      "id": "ev-c792b13042",
+      "kind": "street-fair",
+      "title": "2026 Parade of Fools: Costumes + Silly Sidewalk Parade",
+      "occurrences": [
+        {
+          "start": "2026-12-27T23:00:00.000Z",
+          "end": "2026-12-28T02:00:00.000Z"
+        }
+      ],
+      "venue": "Webster Street Park",
+      "address": "1435 Webster St, Alameda",
+      "city": "Alameda",
+      "neighborhood": null,
+      "zone": "alameda",
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": "Sliding scale donation"
+      },
+      "rsvpRequired": false,
+      "setting": "outside",
+      "vibes": [
+        "social",
+        "active"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "A free silly sidewalk parade in costumes at Webster Street Park in Alameda.",
+      "url": "https://sf.funcheap.com/2026-parade-fools-costumes-silly-sidewalk-parade-alameda/",
+      "source": "funcheap",
       "sponsored": false,
       "firstSeen": "2026-12-22"
     },
@@ -1073,6 +997,41 @@
       "summary": "Weekly Monday ping pong at a yacht club with two tables, a bar and snacks.",
       "url": "https://www.pointrichmond.com/event/point-richmond-table-tennis/2026-12-14/",
       "source": "point-richmond",
+      "sponsored": false,
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "id": "ev-d2c256751f",
+      "kind": "bike-ride",
+      "title": "Bikes Burgers Brews",
+      "occurrences": [
+        {
+          "start": "2026-12-30T01:45:00.000Z",
+          "end": "2026-12-30T05:45:00.000Z"
+        }
+      ],
+      "venue": "El Cerrito Del Norte BART",
+      "address": "6400 Cutting Boulevard, El Cerrito",
+      "city": "El Cerrito",
+      "neighborhood": null,
+      "zone": "el-cerrito",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "outside",
+      "vibes": [
+        "active",
+        "social"
+      ],
+      "minutes": 225,
+      "dateScore": 8,
+      "summary": "A relaxed weekly Tuesday night group ride ending with burgers and beers, all rider levels welcome.",
+      "url": "https://bikeeastbay.org/event/bike-burgers-brews/2026-12-15/",
+      "source": "bike-east-bay",
       "sponsored": false,
       "firstSeen": "2026-12-11"
     },
@@ -1502,6 +1461,46 @@
       "firstSeen": "2026-12-15"
     },
     {
+      "id": "ev-5baa2b908c",
+      "kind": "live-music",
+      "title": "\"Avatar\" Live in Concert with SF Symphony",
+      "occurrences": [
+        {
+          "start": "2027-01-09T03:30:00.000Z",
+          "end": "2027-01-09T06:30:00.000Z"
+        },
+        {
+          "start": "2027-01-09T08:00:00.000Z"
+        }
+      ],
+      "venue": "Davies Symphony Hall",
+      "address": "201 Van Ness Ave, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "sf-hayes-valley",
+      "lat": 37.77765,
+      "lng": -122.42049,
+      "cost": {
+        "free": false,
+        "minPerPerson": 49.5,
+        "maxPerPerson": 49.5,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "romantic",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "Avatar plays on screen while the SF Symphony performs its score live in concert.",
+      "url": "https://sf.funcheap.com/avatar-live-in-concert-with-sf-symphony-january-8-9/",
+      "source": "funcheap",
+      "sponsored": true,
+      "firstSeen": "2026-12-23"
+    },
+    {
       "id": "ev-180cd214f1",
       "kind": "holiday-market-lights",
       "title": "Garden of D'Lights Themed Night: Intergalactic Adventure Night",
@@ -1642,6 +1641,43 @@
       "source": "funcheap",
       "sponsored": false,
       "firstSeen": "2026-12-19"
+    },
+    {
+      "id": "ev-971f7e1033",
+      "kind": "gallery-opening",
+      "title": "Opening Reception - The Sacred Ordinary",
+      "occurrences": [
+        {
+          "start": "2027-01-09T23:00:00.000Z",
+          "end": "2027-01-10T01:00:00.000Z"
+        }
+      ],
+      "venue": "Mercury 20 Gallery",
+      "address": "475 25th Street, Oakland",
+      "city": "Oakland",
+      "neighborhood": null,
+      "zone": "oakland",
+      "lat": 37.804829,
+      "lng": -122.272476,
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": null
+      },
+      "rsvpRequired": true,
+      "setting": "inside",
+      "vibes": [
+        "chill",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "Opening reception for a juried show of ceramics, gouache and earth works at Mercury 20.",
+      "url": "https://oaklandartmurmur.org/event/opening-reception-the-sacred-ordinary/",
+      "source": "oakland-art-murmur",
+      "sponsored": false,
+      "firstSeen": "2026-12-23"
     },
     {
       "id": "ev-076a42d684",
@@ -2125,6 +2161,50 @@
       "source": "funcheap",
       "sponsored": false,
       "firstSeen": "2026-12-18"
+    },
+    {
+      "id": "ev-c01f0654c1",
+      "kind": "comedy-show",
+      "title": "FREE TIX: \"Drunk Theatre\" SF's Wildest Holiday Comedy Show",
+      "occurrences": [
+        {
+          "start": "2027-02-07T04:00:00.000Z",
+          "end": "2027-02-07T05:30:00.000Z"
+        },
+        {
+          "start": "2027-02-20T08:00:00.000Z"
+        },
+        {
+          "start": "2027-03-06T08:00:00.000Z"
+        },
+        {
+          "start": "2027-03-20T07:00:00.000Z"
+        }
+      ],
+      "venue": "Eclectic Box",
+      "address": "446 Valencia Street San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "san-francisco",
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": null
+      },
+      "rsvpRequired": true,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "An improv show where a comedian drinks five shots and performs with sober comedians.",
+      "url": "https://sf.funcheap.com/drunk-theatre-sf-wildest-comedy-show-feb-6/",
+      "source": "funcheap",
+      "sponsored": true,
+      "firstSeen": "2026-12-23"
     },
     {
       "id": "ev-2c48d69a6a",

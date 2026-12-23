@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-23",
+  "area": "eastbay",
+  "startedAt": "2026-12-23T18:59:53.216Z",
+  "dry": false,
+  "model": "claude-haiku-5-5",
+  "tag": {
+    "input": 11,
+    "batches": 1,
+    "failedBatches": 0,
+    "skipped": 0,
+    "tagged": 11,
+    "kept": 4
+  },
+  "pages": {
+    "asked": 8,
+    "times": 3,
+    "prices": 2,
+    "places": 4,
+    "matched": 1,
+    "again": 4,
+    "off": 0,
+    "notAllowed": 0,
+    "failed": 0,
+    "waiting": 0
+  },
+  "counts": {
+    "inbox": 18,
+    "undated": 0,
+    "past": 0,
+    "tooFar": 1,
+    "hidden": 0,
+    "confirmedRules": 1,
+    "listings": 16
+  },
+  "newEvents": [
+    "8 [live-music] \"Avatar\" Live in Concert with SF Symphony (san-francisco)",
+    "8 [comedy-show] Colin Mochrie & Asad Mecci: HYPROV - Improv Under Hypnosis (oakland)",
+    "8 [gallery-opening] Opening Reception - The Sacred Ordinary (oakland)",
+    "8 [comedy-show] FREE TIX: \"Drunk Theatre\" SF's Wildest Holiday Comedy Show (san-francisco)"
+  ],
+  "rejected": [
+    "2 Holidays Breads + Freshly Baked Gifts: Ongoing bakery holiday menu promotion",
+    "1 Modified Hours: BAMPFA Closes Early at 5 PM: Schedule notice for early closing, not an event",
+    "1 Trash Falcons: Volunteer trash pickup shift",
+    "1 Lake Merritt Insitute - Lake Merritt Clean-Up: Volunteer clean-up work shift",
+    "1 The Banksy Exhibit: Long-running exhibit listed as a date range",
+    "1 WinterFest: Frosty Science: Family science event for kids",
+    "1 (Webinar) Introduction to Pruning - Applied Horticulture Series: Online-only webinar in a course series"
+  ],
+  "confirmedRules": [
+    "jack-london-square-farmers-market 2026-12-27"
+  ],
+  "unknownZones": [],
+  "totals": {
+    "events": 67,
+    "next14Days": 39
+  },
+  "usage": {
+    "calls": 1,
+    "inputTokens": 2438,
+    "outputTokens": 4607,
+    "cacheReadTokens": 0,
+    "cacheWriteTokens": 3616,
+    "estimatedCostUsd": 0.003
+  },
+  "warnings": [],
+  "finishedAt": "2026-12-23T19:00:22.147Z"
+}

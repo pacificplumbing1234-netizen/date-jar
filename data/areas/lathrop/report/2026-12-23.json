@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-23",
+  "area": "lathrop",
+  "startedAt": "2026-12-23T18:59:53.216Z",
+  "dry": false,
+  "model": "claude-haiku-5-5",
+  "tag": {
+    "input": 7,
+    "batches": 1,
+    "failedBatches": 0,
+    "skipped": 0,
+    "tagged": 7,
+    "kept": 0
+  },
+  "pages": {
+    "asked": 1,
+    "times": 0,
+    "prices": 0,
+    "places": 0,
+    "matched": 0,
+    "again": 1,
+    "off": 0,
+    "notAllowed": 0,
+    "failed": 0,
+    "waiting": 0
+  },
+  "counts": {
+    "inbox": 7,
+    "undated": 0,
+    "past": 0,
+    "tooFar": 0,
+    "hidden": 0,
+    "confirmedRules": 0,
+    "listings": 7
+  },
+  "newEvents": [],
+  "rejected": [
+    "0 Docent Board Meeting: Board meeting, not a date",
+    "0 McKee Art Installation | Session One: Volunteer work shift",
+    "0 McKee Art Installation | Session Two: Volunteer work shift",
+    "0 Paws to Read: Plainly for children",
+    "0 Modified Aerobics- #31543, 60+: Modesto is outside San Joaquin County",
+    "0 Strength Training - Young at Heart (60+ years): Modesto is outside San Joaquin County",
+    "0 Movie Matinee: Modesto is outside San Joaquin County"
+  ],
+  "confirmedRules": [],
+  "unknownZones": [],
+  "totals": {
+    "events": 7,
+    "next14Days": 6
+  },
+  "usage": {
+    "calls": 2,
+    "inputTokens": 3677,
+    "outputTokens": 7471,
+    "cacheReadTokens": 0,
+    "cacheWriteTokens": 7233,
+    "estimatedCostUsd": 0.005
+  },
+  "warnings": [
+    "only 6 date-worthy events in the next 14 days (target 25). If this lasts three days, add sources before loosening the bar."
+  ],
+  "finishedAt": "2026-12-23T19:00:34.238Z"
+}

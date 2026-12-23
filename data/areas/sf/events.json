@@ -1,259 +1,6 @@
 {
-  "generatedAt": "2026-12-22T19:19:41.275Z",
+  "generatedAt": "2026-12-23T18:59:53.216Z",
   "events": [
-    {
-      "id": "ev-2726ea1009",
-      "kind": "live-music",
-      "title": "Valeriana Q & The Swingin' Gatos",
-      "occurrences": [
-        {
-          "start": "2026-12-23T00:30:00.000Z",
-          "end": "2026-12-23T03:30:00.000Z"
-        }
-      ],
-      "venue": "Specs' Twelve Adler Museum Cafe",
-      "city": "San Francisco",
-      "neighborhood": null,
-      "zone": "sf-north-beach",
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "romantic",
-        "social"
-      ],
-      "minutes": null,
-      "dateScore": 7,
-      "summary": "A Bay Area vocalist brings her band to Specs' for jazz, Latin, blues and Great American Songbook.",
-      "url": "https://www.specsbarsf.com/events/valeriana-quevedo-band",
-      "source": "specs-bar",
-      "sponsored": false,
-      "firstSeen": "2026-12-15"
-    },
-    {
-      "id": "ev-4a585d15ca",
-      "kind": "theater",
-      "title": "Glen Park Tuesday Movie Night",
-      "occurrences": [
-        {
-          "start": "2026-12-23T02:00:00.000Z",
-          "end": "2026-12-23T05:00:00.000Z"
-        }
-      ],
-      "venue": "Glen Canyon Recreation Center",
-      "city": "San Francisco",
-      "neighborhood": "Glen Park",
-      "zone": "san-francisco",
-      "cost": {
-        "free": true,
-        "minPerPerson": 0,
-        "maxPerPerson": 0,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "either",
-      "vibes": [
-        "cozy",
-        "chill"
-      ],
-      "minutes": 180,
-      "dateScore": 6,
-      "summary": "Tuesday movie night at Glen Canyon Recreation Center, 6 to 9 pm.",
-      "url": "https://recpark.sf.gov/Calendar.aspx?EID=10863",
-      "source": "sf-rec-park",
-      "sponsored": false,
-      "firstSeen": "2026-12-15"
-    },
-    {
-      "id": "ev-a3a0c7ceff",
-      "kind": "live-music",
-      "title": "TWANGO",
-      "occurrences": [
-        {
-          "start": "2026-12-23T02:30:00.000Z",
-          "end": "2026-12-23T04:30:00.000Z"
-        },
-        {
-          "start": "2026-12-30T02:30:00.000Z",
-          "end": "2026-12-30T04:30:00.000Z"
-        }
-      ],
-      "venue": "Madrone Art Bar",
-      "address": "500 Divisadero Street, San Francisco",
-      "city": "San Francisco",
-      "neighborhood": null,
-      "zone": "sf-fillmore",
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "chill",
-        "social"
-      ],
-      "minutes": 120,
-      "dateScore": 7,
-      "summary": "Live music by Twango at Madrone Art Bar in the early evening.",
-      "url": "https://madroneartbar.com/event/twango-7/2026-12-22/",
-      "source": "madrone-art-bar",
-      "sponsored": false,
-      "firstSeen": "2026-12-15"
-    },
-    {
-      "id": "ev-80a1357b46",
-      "kind": "theater",
-      "title": "CCSF Advanced Cinematography Film Finals",
-      "occurrences": [
-        {
-          "start": "2026-12-23T03:30:00.000Z"
-        }
-      ],
-      "venue": "Artists' Television Access",
-      "city": "San Francisco",
-      "neighborhood": null,
-      "zone": "sf-mission",
-      "cost": {
-        "free": true,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "chill",
-        "cozy"
-      ],
-      "minutes": null,
-      "dateScore": 7,
-      "summary": "Free screening of student cinematography films at Artists' Television Access on Tuesday, December 22.",
-      "url": "https://www.atasite.org/event/ccsf-advanced-cinematography-film-finals/",
-      "source": "artists-television-access",
-      "sponsored": false,
-      "firstSeen": "2026-12-15"
-    },
-    {
-      "id": "ev-7c07e9e186",
-      "kind": "live-music",
-      "title": "Daniel Herrera Quartet ft. Jonas Metsakyla",
-      "occurrences": [
-        {
-          "start": "2026-12-23T04:00:00.000Z",
-          "end": "2026-12-23T07:00:00.000Z"
-        }
-      ],
-      "venue": "The Dawn Club",
-      "address": "10 Annie St, San Francisco",
-      "city": "San Francisco",
-      "neighborhood": null,
-      "zone": "san-francisco",
-      "lat": 37.78788,
-      "lng": -122.40277,
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "romantic",
-        "social"
-      ],
-      "minutes": null,
-      "dateScore": 7,
-      "summary": "Daniel Herrera's quartet, with guest Jonas Metsakyla, plays live at The Dawn Club.",
-      "url": "https://www.dawnclub.com/music/daniel-herrera-quintet-ghte9-44csb-ylafw",
-      "source": "dawn-club",
-      "sponsored": false,
-      "firstSeen": "2026-12-18"
-    },
-    {
-      "id": "ev-650ac9869b",
-      "kind": "dance",
-      "title": "The Woodchopper's Ball",
-      "occurrences": [
-        {
-          "start": "2026-12-23T05:00:00.000Z",
-          "end": "2026-12-23T07:30:00.000Z"
-        },
-        {
-          "start": "2026-12-30T05:00:00.000Z",
-          "end": "2026-12-30T07:30:00.000Z"
-        }
-      ],
-      "venue": "Verdi Club",
-      "city": "San Francisco",
-      "neighborhood": "Mission",
-      "zone": "sf-mission",
-      "lat": 37.76339,
-      "lng": -122.40792,
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "active"
-      ],
-      "minutes": 150,
-      "dateScore": 8,
-      "summary": "Weekly Tuesday swing dance at the Verdi Club with a drop-in lesson and a different band each week.",
-      "url": "https://www.verdiclub.net/events/the-woodchoppers-ball-42-3-2/2026-12-15/",
-      "source": "verdi-club",
-      "sponsored": false,
-      "firstSeen": "2026-12-15"
-    },
-    {
-      "id": "ev-1bfc1cacc2",
-      "kind": "live-music",
-      "title": "Karaoke",
-      "occurrences": [
-        {
-          "start": "2026-12-23T05:30:00.000Z"
-        },
-        {
-          "start": "2026-12-30T05:30:00.000Z"
-        }
-      ],
-      "venue": "Madrone Art Bar",
-      "address": "500 Divisadero Street, San Francisco",
-      "city": "San Francisco",
-      "neighborhood": null,
-      "zone": "sf-fillmore",
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social"
-      ],
-      "minutes": null,
-      "dateScore": 6,
-      "summary": "A weekly karaoke night hosted by Lauren Yellow at Madrone Art Bar.",
-      "url": "https://madroneartbar.com/event/glitter-tears-karaoke-18-2026-02-04-2026-02-04-2026-04-07-2026-04-21/2026-12-15/",
-      "source": "madrone-art-bar",
-      "sponsored": false,
-      "firstSeen": "2026-12-15"
-    },
     {
       "id": "ev-f0ef4cdd87",
       "kind": "live-music",
@@ -673,6 +420,10 @@
         {
           "start": "2027-01-03T08:00:00.000Z",
           "end": "2027-01-04T07:59:00.000Z"
+        },
+        {
+          "start": "2027-01-04T08:00:00.000Z",
+          "end": "2027-01-05T07:59:00.000Z"
         }
       ],
       "venue": "Fort Mason Center",
@@ -968,41 +719,6 @@
       "firstSeen": "2026-12-15"
     },
     {
-      "id": "ev-bca0f31044",
-      "kind": "street-fair",
-      "title": "2026 Parade of Fools: Costumes + Silly Sidewalk Parade",
-      "occurrences": [
-        {
-          "start": "2026-12-27T23:00:00.000Z",
-          "end": "2026-12-28T02:00:00.000Z"
-        }
-      ],
-      "venue": "Webster Street Park",
-      "address": "1435 Webster St, Alameda",
-      "city": "Alameda",
-      "neighborhood": null,
-      "zone": "alameda",
-      "cost": {
-        "free": true,
-        "minPerPerson": 0,
-        "maxPerPerson": 0,
-        "note": "Sliding scale donation"
-      },
-      "rsvpRequired": false,
-      "setting": "outside",
-      "vibes": [
-        "social",
-        "active"
-      ],
-      "minutes": null,
-      "dateScore": 7,
-      "summary": "A silly costume parade on Webster Street, with trash-art tutus and sidewalk fun.",
-      "url": "https://sf.funcheap.com/2026-parade-fools-costumes-silly-sidewalk-parade-alameda/",
-      "source": "funcheap",
-      "sponsored": false,
-      "firstSeen": "2026-12-22"
-    },
-    {
       "id": "ev-1322410669",
       "kind": "live-music",
       "title": "Morning Ragas: Bansuri player Akshay Naresh, with tabla accompaniment",
@@ -1037,6 +753,41 @@
       "source": "bird-and-beckett",
       "sponsored": false,
       "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "ev-bca0f31044",
+      "kind": "street-fair",
+      "title": "2026 Parade of Fools: Costumes + Silly Sidewalk Parade",
+      "occurrences": [
+        {
+          "start": "2026-12-27T23:00:00.000Z",
+          "end": "2026-12-28T02:00:00.000Z"
+        }
+      ],
+      "venue": "Webster Street Park",
+      "address": "1435 Webster St, Alameda",
+      "city": "Alameda",
+      "neighborhood": null,
+      "zone": "alameda",
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": "Sliding scale donation"
+      },
+      "rsvpRequired": false,
+      "setting": "outside",
+      "vibes": [
+        "social",
+        "active"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "A silly costume parade on Webster Street, with trash-art tutus and sidewalk fun.",
+      "url": "https://sf.funcheap.com/2026-parade-fools-costumes-silly-sidewalk-parade-alameda/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2026-12-22"
     },
     {
       "id": "ev-68d801bbc3",
@@ -1292,6 +1043,41 @@
       "firstSeen": "2026-12-15"
     },
     {
+      "id": "ev-a3a0c7ceff",
+      "kind": "live-music",
+      "title": "TWANGO",
+      "occurrences": [
+        {
+          "start": "2026-12-30T02:30:00.000Z",
+          "end": "2026-12-30T04:30:00.000Z"
+        }
+      ],
+      "venue": "Madrone Art Bar",
+      "address": "500 Divisadero Street, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "sf-fillmore",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "chill",
+        "social"
+      ],
+      "minutes": 120,
+      "dateScore": 7,
+      "summary": "Live music by Twango at Madrone Art Bar in the early evening.",
+      "url": "https://madroneartbar.com/event/twango-7/2026-12-22/",
+      "source": "madrone-art-bar",
+      "sponsored": false,
+      "firstSeen": "2026-12-15"
+    },
+    {
       "id": "ev-62dc95c68c",
       "kind": "live-music",
       "title": "Graham Messer Band",
@@ -1325,6 +1111,75 @@
       "summary": "Graham Messer, a young bebop pianist, plays a jazz set at the Dawn Club.",
       "url": "https://www.dawnclub.com/music/graham-messer-1-7kdk8-n6jlc-ff5dz-8axal-adelr-dbhew-6h2fg-5mz99-necym-myh5r-kmsl6-6esj6-k4crc-zp6ah",
       "source": "dawn-club",
+      "sponsored": false,
+      "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "ev-650ac9869b",
+      "kind": "dance",
+      "title": "The Woodchopper's Ball",
+      "occurrences": [
+        {
+          "start": "2026-12-30T05:00:00.000Z",
+          "end": "2026-12-30T07:30:00.000Z"
+        }
+      ],
+      "venue": "Verdi Club",
+      "city": "San Francisco",
+      "neighborhood": "Mission",
+      "zone": "sf-mission",
+      "lat": 37.76339,
+      "lng": -122.40792,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "active"
+      ],
+      "minutes": 150,
+      "dateScore": 8,
+      "summary": "Weekly Tuesday swing dance at the Verdi Club with a drop-in lesson and a different band each week.",
+      "url": "https://www.verdiclub.net/events/the-woodchoppers-ball-42-3-2/2026-12-15/",
+      "source": "verdi-club",
+      "sponsored": false,
+      "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "ev-1bfc1cacc2",
+      "kind": "live-music",
+      "title": "Karaoke",
+      "occurrences": [
+        {
+          "start": "2026-12-30T05:30:00.000Z"
+        }
+      ],
+      "venue": "Madrone Art Bar",
+      "address": "500 Divisadero Street, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "sf-fillmore",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "A weekly karaoke night hosted by Lauren Yellow at Madrone Art Bar.",
+      "url": "https://madroneartbar.com/event/glitter-tears-karaoke-18-2026-02-04-2026-02-04-2026-04-07-2026-04-21/2026-12-15/",
+      "source": "madrone-art-bar",
       "sponsored": false,
       "firstSeen": "2026-12-15"
     },
@@ -1862,41 +1717,6 @@
       "firstSeen": "2026-12-19"
     },
     {
-      "id": "ev-b7426a90e7",
-      "kind": "holiday-market-lights",
-      "title": "San Jose's 2026 \"Christmas in the Park\"",
-      "occurrences": [
-        {
-          "start": "2027-01-03T20:00:00.000Z",
-          "end": "2027-01-04T07:00:00.000Z"
-        }
-      ],
-      "venue": "Plaza de Cesar Chavez",
-      "address": "194 South Market St., San Jose",
-      "city": "San Jose",
-      "neighborhood": null,
-      "zone": "san-jose",
-      "cost": {
-        "free": true,
-        "minPerPerson": 0,
-        "maxPerPerson": 0,
-        "note": "Free, but donations are accepted"
-      },
-      "rsvpRequired": false,
-      "setting": "outside",
-      "vibes": [
-        "chill",
-        "social"
-      ],
-      "minutes": null,
-      "dateScore": 7,
-      "summary": "Final day of San Jose's holiday park event, free, with lights and holiday displays.",
-      "url": "https://sf.funcheap.com/san-joses-2026-christmas-in-the-park-final-day/",
-      "source": "funcheap",
-      "sponsored": false,
-      "firstSeen": "2026-12-22"
-    },
-    {
       "id": "ev-26b9dfdb4a",
       "kind": "guided-walk",
       "title": "Birding in the Garden with Golden Gate Bird Alliance",
@@ -2004,6 +1824,41 @@
       "source": "sfmoma",
       "sponsored": false,
       "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "ev-b7426a90e7",
+      "kind": "holiday-market-lights",
+      "title": "San Jose's 2026 \"Christmas in the Park\"",
+      "occurrences": [
+        {
+          "start": "2027-01-03T20:00:00.000Z",
+          "end": "2027-01-04T07:00:00.000Z"
+        }
+      ],
+      "venue": "Plaza de Cesar Chavez",
+      "address": "194 South Market St., San Jose",
+      "city": "San Jose",
+      "neighborhood": null,
+      "zone": "san-jose",
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": "Free, but donations are accepted"
+      },
+      "rsvpRequired": false,
+      "setting": "outside",
+      "vibes": [
+        "chill",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "Final day of San Jose's holiday park event, free, with lights and holiday displays.",
+      "url": "https://sf.funcheap.com/san-joses-2026-christmas-in-the-park-final-day/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2026-12-22"
     },
     {
       "id": "ev-d1f7751ee5",
@@ -2235,6 +2090,10 @@
         {
           "start": "2027-01-07T04:00:00.000Z",
           "end": "2027-01-07T07:00:00.000Z"
+        },
+        {
+          "start": "2027-01-26T04:00:00.000Z",
+          "end": "2027-01-26T07:00:00.000Z"
         }
       ],
       "venue": "The Dawn Club",
@@ -2406,6 +2265,46 @@
       "source": "dawn-club",
       "sponsored": false,
       "firstSeen": "2026-12-22"
+    },
+    {
+      "id": "ev-487ef8f328",
+      "kind": "live-music",
+      "title": "\"Avatar\" Live in Concert with SF Symphony",
+      "occurrences": [
+        {
+          "start": "2027-01-09T03:30:00.000Z",
+          "end": "2027-01-09T06:30:00.000Z"
+        },
+        {
+          "start": "2027-01-09T08:00:00.000Z"
+        }
+      ],
+      "venue": "Davies Symphony Hall",
+      "address": "201 Van Ness Ave, San Francisco",
+      "city": null,
+      "neighborhood": null,
+      "zone": "sf-hayes-valley",
+      "lat": 37.77765,
+      "lng": -122.42049,
+      "cost": {
+        "free": false,
+        "minPerPerson": 49.5,
+        "maxPerPerson": 49.5,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "romantic",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "Avatar plays on screen while the SF Symphony performs its score live.",
+      "url": "https://sf.funcheap.com/avatar-live-in-concert-with-sf-symphony-january-8-9/",
+      "source": "funcheap",
+      "sponsored": true,
+      "firstSeen": "2026-12-23"
     },
     {
       "id": "ev-38dffe685d",
@@ -2707,6 +2606,40 @@
       "firstSeen": "2026-12-18"
     },
     {
+      "id": "ev-994f146c91",
+      "kind": "talk-lecture",
+      "title": "Louann Brizendine in conversation with Karen Meckstroth: Your Brain on Menopause",
+      "occurrences": [
+        {
+          "start": "2027-01-12T02:30:00.000Z",
+          "end": "2027-01-12T04:00:00.000Z"
+        }
+      ],
+      "venue": "Creekside Room",
+      "city": "Mill Valley",
+      "neighborhood": null,
+      "zone": "mill-valley",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "cozy",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "A neuroscientist talks about how menopause reshapes the brain.",
+      "url": "https://millvalleylibrary.libcal.com/event/17607704",
+      "source": "mill-valley-library",
+      "sponsored": false,
+      "firstSeen": "2026-12-23"
+    },
+    {
       "id": "ev-66a2e1b604",
       "kind": "botanical-garden",
       "title": "Free Day: San Francisco Botanical Garden",
@@ -2903,6 +2836,42 @@
       "source": "funcheap",
       "sponsored": true,
       "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "ev-632563eb2b",
+      "kind": "talk-lecture",
+      "title": "Poets Michael Schuffler and Yates cessna, with introductions by Andrew Joron & Solomon Rino",
+      "occurrences": [
+        {
+          "start": "2027-01-14T03:30:00.000Z"
+        }
+      ],
+      "venue": "Bird and Beckett",
+      "address": "653 Chenery Street, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "sf-glen-park",
+      "lat": 37.7344,
+      "lng": -122.43298,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "cozy",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "Two poets read their work, introduced by fellow local writers at a bookstore.",
+      "url": "https://birdbeckett.com/event/poet-michael-schuffler-prose-writer-yates-cessna-with-andrew-joron-solomon-rino/",
+      "source": "bird-and-beckett",
+      "sponsored": false,
+      "firstSeen": "2026-12-23"
     },
     {
       "id": "ev-ecaf8a7c93",
@@ -3194,6 +3163,43 @@
       "firstSeen": "2026-12-22"
     },
     {
+      "id": "ev-543a6d8788",
+      "kind": "live-music",
+      "title": "Chris Aschman'S VOLCANIC BAND",
+      "occurrences": [
+        {
+          "start": "2027-01-22T04:00:00.000Z",
+          "end": "2027-01-22T07:59:00.000Z"
+        }
+      ],
+      "venue": "The Dawn Club",
+      "address": "10 Annie St, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "san-francisco",
+      "lat": 37.78788,
+      "lng": -122.40277,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "cozy",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "A trumpeter and steelpan player leads his own band at a jazz club.",
+      "url": "https://www.dawnclub.com/music/chris-aschman-and-sky-daddy-3l982",
+      "source": "dawn-club",
+      "sponsored": false,
+      "firstSeen": "2026-12-23"
+    },
+    {
       "id": "ev-ce3e933dff",
       "kind": "gallery-opening",
       "title": "(Re)Source: An Activation in the Halprin Lineage",
@@ -3227,6 +3233,80 @@
       "source": "sfmoma",
       "sponsored": false,
       "firstSeen": "2026-12-21"
+    },
+    {
+      "id": "ev-2cdd49248f",
+      "kind": "live-music",
+      "title": "Oaklando",
+      "occurrences": [
+        {
+          "start": "2027-01-24T04:00:00.000Z",
+          "end": "2027-01-24T07:59:00.000Z"
+        }
+      ],
+      "venue": "The Dawn Club",
+      "address": "10 Annie St, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "san-francisco",
+      "lat": 37.78788,
+      "lng": -122.40277,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "active"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "A new genre fusing Afro-Peruvian grooves with Oakland funk, built for dancing.",
+      "url": "https://www.dawnclub.com/music/oaklando-latin-wednesdays-6k4cm-dm8gp-e8kzc-slen5-w6zr9-zt9hj-nkzfm-8e3gw-65a6g-3thg3-zhsts-b2ypl",
+      "source": "dawn-club",
+      "sponsored": false,
+      "firstSeen": "2026-12-23"
+    },
+    {
+      "id": "ev-bd11baf886",
+      "kind": "live-music",
+      "title": "Graham Messer",
+      "occurrences": [
+        {
+          "start": "2027-01-27T04:00:00.000Z",
+          "end": "2027-01-27T07:00:00.000Z"
+        }
+      ],
+      "venue": "The Dawn Club",
+      "address": "10 Annie St, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "san-francisco",
+      "lat": 37.78788,
+      "lng": -122.40277,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "cozy",
+        "romantic"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "A young bebop pianist plays in the tradition of Bud Powell and Charlie Parker.",
+      "url": "https://www.dawnclub.com/music/graham-messer-1-7kdk8-n6jlc-ff5dz-8axal-adelr-dbhew-6h2fg-5mz99-necym-myh5r-kmsl6-xcez5-3gaba",
+      "source": "dawn-club",
+      "sponsored": false,
+      "firstSeen": "2026-12-23"
     },
     {
       "id": "ev-94061df3ff",
@@ -3298,6 +3378,123 @@
       "source": "funcheap",
       "sponsored": false,
       "firstSeen": "2026-12-18"
+    },
+    {
+      "id": "ev-deb3de25b2",
+      "kind": "live-music",
+      "title": "GAVIN HALORAN QUARTET",
+      "occurrences": [
+        {
+          "start": "2027-01-28T04:00:00.000Z",
+          "end": "2027-01-28T07:00:00.000Z"
+        }
+      ],
+      "venue": "The Fillmore",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "sf-japantown",
+      "lat": 37.78408,
+      "lng": -122.43317,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "cozy",
+        "romantic"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "A East Bay saxophonist leads a straight-ahead jazz quartet at a small club.",
+      "url": "https://www.dawnclub.com/music/late-night-set-gavin-haloran-lf74w-2pga7",
+      "source": "dawn-club",
+      "sponsored": false,
+      "firstSeen": "2026-12-23"
+    },
+    {
+      "id": "ev-3854baacfa",
+      "kind": "live-music",
+      "title": "THE HOGAN BROTHERS",
+      "occurrences": [
+        {
+          "start": "2027-01-29T04:00:00.000Z",
+          "end": "2027-01-29T07:59:00.000Z"
+        }
+      ],
+      "venue": "The Dawn Club",
+      "address": "10 Annie St, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "san-francisco",
+      "lat": 37.78788,
+      "lng": -122.40277,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "active"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "An Oakland jazz fusion trio blends funk, R&B and world rhythms into one set.",
+      "url": "https://www.dawnclub.com/music/the-hogan-brothers-2-rk292",
+      "source": "dawn-club",
+      "sponsored": false,
+      "firstSeen": "2026-12-23"
+    },
+    {
+      "id": "ev-d126df4ec7",
+      "kind": "comedy-show",
+      "title": "FREE TIX: \"Drunk Theatre\" SF's Wildest Holiday Comedy Show",
+      "occurrences": [
+        {
+          "start": "2027-02-07T04:00:00.000Z",
+          "end": "2027-02-07T05:30:00.000Z"
+        },
+        {
+          "start": "2027-02-20T08:00:00.000Z"
+        },
+        {
+          "start": "2027-03-06T08:00:00.000Z"
+        },
+        {
+          "start": "2027-03-20T07:00:00.000Z"
+        }
+      ],
+      "venue": "Eclectic Box",
+      "address": "446 Valencia Street San Francisco",
+      "city": null,
+      "neighborhood": null,
+      "zone": "san-francisco",
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": null
+      },
+      "rsvpRequired": true,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 9,
+      "summary": "A comedian drinks five whiskeys, then improvises with sober comedians.",
+      "url": "https://sf.funcheap.com/drunk-theatre-sf-wildest-comedy-show-feb-6/",
+      "source": "funcheap",
+      "sponsored": true,
+      "firstSeen": "2026-12-23"
     },
     {
       "id": "ev-0663e3f59c",
