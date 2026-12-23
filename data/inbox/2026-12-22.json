@@ -1181,5 +1181,67 @@
       "location": null
     },
     "fetchedAt": "2026-12-22T22:56:44.458Z"
+  },
+  {
+    "id": "238c3a3e7f3e",
+    "title": "Advanced ESL Book Club - Breakfast at Tiffany's",
+    "url": "https://pleasantonlibrary.bibliocommons.com/events/6afe0a8ac58b38184c078aac",
+    "sourceId": "pleasanton-library-events",
+    "sourceName": "Pleasanton Library",
+    "rssCategories": [
+      "Adult Literacy/ESL",
+      "Books & Reading",
+      "Adult Literacy",
+      "English"
+    ],
+    "publishedAt": null,
+    "description": "ESL Book Club will read Breakfast at Tiffany's by Truman Capote. This book club is best for advanced English learners. Students will read at home each week. Then you will meet as a group once a week to talk about the story, learn new vocabulary, and practice conversation. Book club will be led by Fernando Lopez. Meeting dates: January 7, 14, 21, February 4 (No class January 28) Meeting time: Thursdays, 10:30am - 12:00n Where: Literacy Table Registration is open now! Book club is limited to 11 participants. Books will be provided for registered participants to keep. Please consider your...",
+    "imageUrl": "https://pleasantonlibrary.bibliocommons.com/events/uploads/images/full/efe298c16d4d3fcfa4ab0773a24a3cd8/BreakfastatTiffany'sCover.jpg",
+    "event": {
+      "date": "2027-01-14",
+      "startMin": 630,
+      "endMin": 720,
+      "location": "Pleasanton Library, 400 Old Bernal Avenue, Pleasanton, CA"
+    },
+    "fetchedAt": "2026-12-23T05:49:43.855Z"
+  },
+  {
+    "id": "2dc62944616f",
+    "title": "Dungeons & Dragons®",
+    "url": "https://ccclib.bibliocommons.com/events/69a5e655403a4e5652ddf49c",
+    "sourceId": "san-ramon-library-events",
+    "sourceName": "San Ramon Library",
+    "rssCategories": [
+      "Games and Gaming",
+      "Teens (13 to 18 years)",
+      "English"
+    ],
+    "publishedAt": null,
+    "description": "Join a Dungeons & Dragons® adventure with other teens. Our teen volunteers will create the one-shots. D&D at the San Ramon Library plays at level 5. Get a jump start on the game by bringing a level 5 character sheet! Middle schoolers and high schoolers only, please. Programming is made possible thanks to support from the San Ramon Library Foundation.",
+    "event": {
+      "date": "2027-01-11",
+      "startMin": 960,
+      "endMin": 1050,
+      "location": "San Ramon Library, 100 Montgomery Street, San Ramon, CA"
+    },
+    "fetchedAt": "2026-12-23T05:49:43.855Z"
+  },
+  {
+    "id": "d66e4e982002:2026-12-23",
+    "title": "Sip & Shop at Baileys Book Nook",
+    "url": "https://visitredding.com/events-in-redding-ca/sip-shop-at-baileys-book-nook/",
+    "sourceId": "visitredding",
+    "sourceName": "Visit Redding events",
+    "rssCategories": [],
+    "publishedAt": "2026-12-07T17:09:24.000Z",
+    "description": "",
+    "pageRead": true,
+    "event": {
+      "date": "2026-12-23",
+      "startMin": null,
+      "endMin": null,
+      "location": "Baileys Book Nook, 1330 Market St, Redding"
+    },
+    "fetchedAt": "2026-12-23T05:49:43.855Z"
   }
 ]
