@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T18:59:53.216Z",
+  "generatedAt": "2026-12-24T18:44:28.091Z",
   "events": [
     {
       "id": "ev-1126e7d8a6",
@@ -1522,6 +1522,41 @@
       "source": "bankhead-theater",
       "sponsored": false,
       "firstSeen": "2026-12-19"
+    },
+    {
+      "id": "ev-a8cd80a5a5",
+      "kind": "live-music",
+      "title": "BritBeat • The Multimedia Beatles Experience",
+      "occurrences": [
+        {
+          "start": "2027-04-24T03:00:00.000Z"
+        }
+      ],
+      "venue": "Bankhead Theater",
+      "city": "Livermore",
+      "neighborhood": null,
+      "zone": "tv-livermore",
+      "lat": 37.68338,
+      "lng": -121.76831,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "romantic"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "A multimedia Beatles tribute show at the Bankhead Theater in Livermore, on April 23, 2027.",
+      "url": "https://livermorearts.org/events/britbeat/",
+      "source": "bankhead-theater",
+      "sponsored": false,
+      "firstSeen": "2026-12-24"
     }
   ]
 }

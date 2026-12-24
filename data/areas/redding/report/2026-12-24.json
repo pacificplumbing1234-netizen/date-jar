@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-24",
+  "area": "redding",
+  "startedAt": "2026-12-24T18:44:28.091Z",
+  "dry": false,
+  "model": "claude-haiku-5-5",
+  "tag": {
+    "input": 3,
+    "batches": 1,
+    "failedBatches": 0,
+    "skipped": 0,
+    "tagged": 3,
+    "kept": 1
+  },
+  "pages": {
+    "asked": 1,
+    "times": 0,
+    "prices": 0,
+    "places": 0,
+    "matched": 0,
+    "again": 1,
+    "off": 0,
+    "notAllowed": 0,
+    "failed": 0,
+    "waiting": 0
+  },
+  "counts": {
+    "inbox": 4,
+    "undated": 1,
+    "past": 0,
+    "tooFar": 0,
+    "hidden": 0,
+    "confirmedRules": 0,
+    "listings": 3
+  },
+  "newEvents": [
+    "6 [dance] Hyperpop 'N Lollipops (rd-redding)"
+  ],
+  "rejected": [
+    "0 Movie Bingo!: Too little detail to judge; no description",
+    "0 Mother to Mother Group: Support group for mothers, not a date"
+  ],
+  "confirmedRules": [],
+  "unknownZones": [],
+  "totals": {
+    "events": 10,
+    "next14Days": 8
+  },
+  "usage": {
+    "calls": 5,
+    "inputTokens": 8200,
+    "outputTokens": 18892,
+    "cacheReadTokens": 0,
+    "cacheWriteTokens": 18079,
+    "estimatedCostUsd": 0.0125
+  },
+  "warnings": [
+    "only 8 date-worthy events in the next 14 days (target 25). If this lasts three days, add sources before loosening the bar."
+  ],
+  "finishedAt": "2026-12-24T18:46:17.987Z"
+}

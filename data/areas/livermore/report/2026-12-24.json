@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-24",
+  "area": "livermore",
+  "startedAt": "2026-12-24T18:44:28.091Z",
+  "dry": false,
+  "model": "claude-haiku-5-5",
+  "tag": {
+    "input": 3,
+    "batches": 1,
+    "failedBatches": 0,
+    "skipped": 0,
+    "tagged": 3,
+    "kept": 1
+  },
+  "pages": {
+    "asked": 0,
+    "times": 0,
+    "prices": 0,
+    "places": 0,
+    "matched": 1,
+    "again": 0,
+    "off": 0,
+    "notAllowed": 0,
+    "failed": 0,
+    "waiting": 0
+  },
+  "counts": {
+    "inbox": 19,
+    "undated": 0,
+    "past": 0,
+    "tooFar": 16,
+    "hidden": 0,
+    "confirmedRules": 0,
+    "listings": 3
+  },
+  "newEvents": [
+    "7 [live-music] BritBeat • The Multimedia Beatles Experience (tv-downtown-livermore)"
+  ],
+  "rejected": [
+    "2 Tai Chi: Multi-week class series",
+    "1 Insiders: Support program for adults with disabilities, not a date"
+  ],
+  "confirmedRules": [],
+  "unknownZones": [],
+  "totals": {
+    "events": 43,
+    "next14Days": 10
+  },
+  "usage": {
+    "calls": 3,
+    "inputTokens": 6310,
+    "outputTokens": 14218,
+    "cacheReadTokens": 0,
+    "cacheWriteTokens": 10850,
+    "estimatedCostUsd": 0.0091
+  },
+  "warnings": [
+    "only 10 date-worthy events in the next 14 days (target 25). If this lasts three days, add sources before loosening the bar."
+  ],
+  "finishedAt": "2026-12-24T18:45:50.161Z"
+}

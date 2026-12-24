@@ -1,0 +1,80 @@
+{
+  "date": "2026-12-24",
+  "area": "eastbay",
+  "startedAt": "2026-12-24T18:44:28.091Z",
+  "dry": false,
+  "model": "claude-haiku-5-5",
+  "tag": {
+    "input": 20,
+    "batches": 1,
+    "failedBatches": 0,
+    "skipped": 0,
+    "tagged": 20,
+    "kept": 10
+  },
+  "pages": {
+    "asked": 22,
+    "times": 7,
+    "prices": 1,
+    "places": 10,
+    "matched": 4,
+    "again": 12,
+    "off": 0,
+    "notAllowed": 0,
+    "failed": 0,
+    "waiting": 0
+  },
+  "counts": {
+    "inbox": 24,
+    "undated": 0,
+    "past": 0,
+    "tooFar": 1,
+    "hidden": 0,
+    "confirmedRules": 0,
+    "listings": 23
+  },
+  "newEvents": [
+    "9 [guided-walk] Christmas Weekend 2026: 40 Free Guided Walking Tours in SF (san-francisco)",
+    "9 [guided-walk] Christmas Day 2026: 4 Free Guided Walking Tours in SF (san-francisco)",
+    "9 [guided-walk] Christmas Eve 2026: 3 Free Guided Walking Tours in SF (san-francisco)",
+    "7 [theater] Street Magic Live (unknown)",
+    "7 [live-music-free] Christmas Eve Karaoke Night at Bottom's Up (unknown)",
+    "8 [live-music] 9th Annual Merry Christmas From a Jewish Atheist Pianist (unknown)",
+    "8 [live-music] What to do on Christmas Eve? Holiday Bluegrass in Sausalito (sausalito)",
+    "7 [live-music] Low-volume intimate piano performances at Bar Shiru's Monday Happy Hour (oakland)",
+    "8 [free-museum-day] Free First Thursdays (downtown-berkeley)",
+    "6 [guided-walk] Exhibition Tour / Some Particular Heaven: Ideas of Utopia in the BAMPFA Collection (downtown-berkeley)"
+  ],
+  "rejected": [
+    "5 San Francisco Yoga - Soft Opening & Holiday Flow: Studio soft-opening promo, mostly a sales pitch",
+    "4 The Holidays Taste Better at DACHA: Restaurant promo with no real event",
+    "4 FORGE FESTIVITIES: HOLIDAY MOVIE MONDAYS: Weekly restaurant promo, not a one-off event",
+    "3 Guided Meditation And Live Harp Music: Religious or spiritual service with sharing",
+    "3 The Banksy Exhibit: Long-running exhibit, not a dated event",
+    "2 San Francisco Christmas Day Premier Dinner Cruise: Passes over $150 a person",
+    "2 Christmas Eve by Candlelight: Religious worship service",
+    "2 WinterFest: Frosty Science: Kids' hands-on science activities",
+    "2 Holidays Breads + Freshly Baked Gifts: Bakery's regular holiday menu, not an event",
+    "1 Modified Hours: BAMPFA Closes Early at 5 PM: Hours change notice, not an event"
+  ],
+  "confirmedRules": [],
+  "unknownZones": [
+    "Street Magic Live",
+    "Christmas Eve Karaoke Night at Bottom's Up",
+    "9th Annual Merry Christmas From a Jewish Atheist Pianist"
+  ],
+  "totals": {
+    "events": 76,
+    "next14Days": 47
+  },
+  "usage": {
+    "calls": 1,
+    "inputTokens": 3745,
+    "outputTokens": 8854,
+    "cacheReadTokens": 0,
+    "cacheWriteTokens": 3616,
+    "estimatedCostUsd": 0.0053
+  },
+  "warnings": [],
+  "finishedAt": "2026-12-24T18:45:26.844Z"
+}

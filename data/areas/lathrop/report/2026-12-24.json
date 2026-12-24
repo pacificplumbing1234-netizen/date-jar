@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-24",
+  "area": "lathrop",
+  "startedAt": "2026-12-24T18:44:28.091Z",
+  "dry": false,
+  "model": "claude-haiku-5-5",
+  "tag": {
+    "input": 9,
+    "batches": 1,
+    "failedBatches": 0,
+    "skipped": 0,
+    "tagged": 9,
+    "kept": 1
+  },
+  "pages": {
+    "asked": 2,
+    "times": 0,
+    "prices": 0,
+    "places": 1,
+    "matched": 0,
+    "again": 1,
+    "off": 0,
+    "notAllowed": 0,
+    "failed": 0,
+    "waiting": 0
+  },
+  "counts": {
+    "inbox": 9,
+    "undated": 0,
+    "past": 0,
+    "tooFar": 0,
+    "hidden": 0,
+    "confirmedRules": 0,
+    "listings": 9
+  },
+  "newEvents": [
+    "7 [live-music] Jazz Night ~ sponsored by The Law Offices of Gary C. Nelson: Ed M (downtown-modesto)"
+  ],
+  "rejected": [
+    "0 Zumba Gold #31568- 60+years: Exercise class for adults 60 and over",
+    "0 Housing Rehabilitation Loan Committee Meeting: Committee meeting",
+    "0 Zumba Gold #31576- 60+years: Exercise class for adults 60 and over",
+    "0 Fiber Arts Thursdays (Ages 8 and Up): Kids program, ages 8 and up",
+    "0 Regular Planning Commission Meeting: Government commission meeting",
+    "0 Grown Folks Night Night: Recurring bar night, mostly promotion",
+    "0 McKee Art Installation | Session One: Student art installation, volunteer shift",
+    "0 McKee Art Installation | Session Two: Student art installation, volunteer shift"
+  ],
+  "confirmedRules": [],
+  "unknownZones": [],
+  "totals": {
+    "events": 8,
+    "next14Days": 6
+  },
+  "usage": {
+    "calls": 2,
+    "inputTokens": 5556,
+    "outputTokens": 12494,
+    "cacheReadTokens": 0,
+    "cacheWriteTokens": 7233,
+    "estimatedCostUsd": 0.0077
+  },
+  "warnings": [
+    "only 6 date-worthy events in the next 14 days (target 25). If this lasts three days, add sources before loosening the bar."
+  ],
+  "finishedAt": "2026-12-24T18:45:42.265Z"
+}

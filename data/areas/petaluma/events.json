@@ -1,42 +1,6 @@
 {
-  "generatedAt": "2026-12-23T18:59:53.216Z",
+  "generatedAt": "2026-12-24T18:44:28.091Z",
   "events": [
-    {
-      "id": "ev-358714b9ff",
-      "kind": "live-music",
-      "title": "Dave Koz and Friends Christmas Tour 2026 🔑",
-      "occurrences": [
-        {
-          "start": "2026-12-24T03:30:00.000Z"
-        }
-      ],
-      "venue": "Luther Burbank Center for the Arts",
-      "address": "50 Mark West Springs Road, Santa Rosa",
-      "city": "Santa Rosa",
-      "neighborhood": null,
-      "zone": "pt-santa-rosa",
-      "lat": 38.49304,
-      "lng": -122.74931,
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "romantic",
-        "chill"
-      ],
-      "minutes": null,
-      "dateScore": 8,
-      "summary": "Saxophonist Dave Koz and friends play a holiday concert at the Luther Burbank Center.",
-      "url": "https://lutherburbankcenter.org/event/dave-koz-and-friends-2026/",
-      "source": "lutherburbankcenter",
-      "sponsored": false,
-      "firstSeen": "2026-12-13"
-    },
     {
       "id": "ev-b45920c84a",
       "kind": "live-music",
@@ -289,6 +253,111 @@
       "source": "lutherburbankcenter",
       "sponsored": false,
       "firstSeen": "2026-12-20"
+    },
+    {
+      "id": "ev-f5cfe94e69",
+      "kind": "dinner-out",
+      "title": "Comhrá Gaeilge",
+      "occurrences": [
+        {
+          "start": "2027-01-14T00:30:00.000Z",
+          "end": "2027-01-14T01:30:00.000Z"
+        }
+      ],
+      "venue": "Aqus Café",
+      "address": "189 H Street, Petaluma",
+      "city": "Petaluma",
+      "neighborhood": null,
+      "zone": "pt-downtown-petaluma",
+      "cost": {
+        "free": true,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "chill"
+      ],
+      "minutes": 60,
+      "dateScore": 7,
+      "summary": "A relaxed hour of Irish conversation over dinner or a glass of wine at Aqus Café, free to join.",
+      "url": "https://www.aquscommunity.org/event/comhra-gaeilge-2/2027-01-13/",
+      "source": "aqus-community",
+      "sponsored": false,
+      "firstSeen": "2026-12-24"
+    },
+    {
+      "id": "ev-d65a298c62",
+      "kind": "theater",
+      "title": "JOIN OR DIE - Free Screening",
+      "occurrences": [
+        {
+          "start": "2027-01-14T01:30:00.000Z",
+          "end": "2027-01-14T03:30:00.000Z"
+        }
+      ],
+      "venue": "Petaluma Regional Library",
+      "address": "100 Fairgrounds Drive, Petaluma",
+      "city": "Petaluma",
+      "neighborhood": null,
+      "zone": "pt-downtown-petaluma",
+      "cost": {
+        "free": true,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "cozy",
+        "chill"
+      ],
+      "minutes": 120,
+      "dateScore": 7,
+      "summary": "A free screening of the Netflix documentary JOIN OR DIE at the Petaluma Regional Library, followed by discussion.",
+      "url": "https://www.aquscommunity.org/event/join-or-die-free-screening/",
+      "source": "aqus-community",
+      "sponsored": false,
+      "firstSeen": "2026-12-24"
+    },
+    {
+      "id": "ev-667b1f5c9e",
+      "kind": "dinner-out",
+      "title": "LGBTQ+ Community Dinner",
+      "occurrences": [
+        {
+          "start": "2027-01-15T01:00:00.000Z",
+          "end": "2027-01-15T03:00:00.000Z"
+        }
+      ],
+      "venue": "Aqus Café",
+      "address": "189 H Street, Petaluma",
+      "city": "Petaluma",
+      "neighborhood": null,
+      "zone": "pt-downtown-petaluma",
+      "cost": {
+        "free": true,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": true,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "cozy"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "A free community dinner at Aqus Café, shared at a long table, with seats switched every half hour.",
+      "url": "https://www.aquscommunity.org/event/lgbtq/",
+      "source": "aqus-community",
+      "sponsored": false,
+      "firstSeen": "2026-12-24"
     }
   ]
 }

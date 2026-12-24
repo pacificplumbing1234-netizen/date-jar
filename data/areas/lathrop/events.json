@@ -1,42 +1,6 @@
 {
-  "generatedAt": "2026-12-23T18:59:53.216Z",
+  "generatedAt": "2026-12-24T18:44:28.091Z",
   "events": [
-    {
-      "id": "ev-10b0ddc433",
-      "kind": "live-music",
-      "title": "Karaoke Nights",
-      "occurrences": [
-        {
-          "start": "2026-12-23T08:00:00.000Z"
-        },
-        {
-          "start": "2026-12-25T08:00:00.000Z"
-        }
-      ],
-      "venue": null,
-      "city": "Stockton",
-      "neighborhood": null,
-      "zone": "downtown-stockton",
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "chill"
-      ],
-      "minutes": null,
-      "dateScore": 6,
-      "summary": "Weekly karaoke on Wednesdays and Fridays, with half-off drinks during happy hour.",
-      "url": "https://www.downtownstockton.org/events/karaoke-nights/",
-      "source": "downtown-stockton",
-      "sponsored": false,
-      "firstSeen": "2026-12-19"
-    },
     {
       "id": "ev-b1041a511e",
       "kind": "dance",
@@ -67,6 +31,39 @@
       "dateScore": 8,
       "summary": "Free weekly salsa and bachata lessons with free entry and free parking.",
       "url": "https://www.downtownstockton.org/events/salsa-bachata-dance-lessons/",
+      "source": "downtown-stockton",
+      "sponsored": false,
+      "firstSeen": "2026-12-19"
+    },
+    {
+      "id": "ev-10b0ddc433",
+      "kind": "live-music",
+      "title": "Karaoke Nights",
+      "occurrences": [
+        {
+          "start": "2026-12-25T08:00:00.000Z"
+        }
+      ],
+      "venue": null,
+      "city": "Stockton",
+      "neighborhood": null,
+      "zone": "downtown-stockton",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "Weekly karaoke on Wednesdays and Fridays, with half-off drinks during happy hour.",
+      "url": "https://www.downtownstockton.org/events/karaoke-nights/",
       "source": "downtown-stockton",
       "sponsored": false,
       "firstSeen": "2026-12-19"
@@ -205,6 +202,41 @@
       "source": "haggin-museum",
       "sponsored": false,
       "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "ev-d011a6c99e",
+      "kind": "live-music",
+      "title": "Jazz Night ~ sponsored by The Law Offices of Gary C. Nelson: Ed M",
+      "occurrences": [
+        {
+          "start": "2027-01-15T02:00:00.000Z",
+          "end": "2027-01-15T04:00:00.000Z"
+        }
+      ],
+      "venue": "Intermission",
+      "address": "1301 J Street, Modesto",
+      "city": "Modesto",
+      "neighborhood": null,
+      "zone": "downtown-modesto",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "romantic",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "An evening of solo jazz and melodic guitar and keys at Intermission in Modesto.",
+      "url": "https://thestate.org/event-intermission/jazz-night-45/",
+      "source": "state-theatre-modesto",
+      "sponsored": false,
+      "firstSeen": "2026-12-24"
     },
     {
       "id": "ev-6a2a814fd1",

@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-24",
+  "area": "chico",
+  "startedAt": "2026-12-24T18:44:28.091Z",
+  "dry": false,
+  "model": "claude-haiku-5-5",
+  "pages": {
+    "asked": 1,
+    "times": 0,
+    "prices": 0,
+    "places": 0,
+    "matched": 0,
+    "again": 1,
+    "off": 0,
+    "notAllowed": 0,
+    "failed": 0,
+    "waiting": 0
+  },
+  "counts": {
+    "inbox": 1,
+    "undated": 0,
+    "past": 0,
+    "tooFar": 1,
+    "hidden": 0,
+    "confirmedRules": 0,
+    "listings": 0
+  },
+  "newEvents": [],
+  "rejected": [],
+  "confirmedRules": [],
+  "unknownZones": [],
+  "totals": {
+    "events": 11,
+    "next14Days": 5
+  },
+  "usage": {
+    "calls": 0,
+    "inputTokens": 0,
+    "outputTokens": 0,
+    "cacheReadTokens": 0,
+    "cacheWriteTokens": 0,
+    "estimatedCostUsd": 0
+  },
+  "warnings": [
+    "only 5 date-worthy events in the next 14 days (target 25). If this lasts three days, add sources before loosening the bar."
+  ],
+  "finishedAt": "2026-12-24T18:44:29.706Z"
+}

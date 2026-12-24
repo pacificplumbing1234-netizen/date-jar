@@ -1,248 +1,165 @@
 {
-  "generatedAt": "2026-12-23T18:59:53.216Z",
+  "generatedAt": "2026-12-24T18:44:28.091Z",
   "events": [
     {
-      "id": "ev-f0ef4cdd87",
-      "kind": "live-music",
-      "title": "GELF ON A SHELF🎄",
+      "id": "ev-7052c492e4",
+      "kind": "guided-walk",
+      "title": "Christmas Eve 2026: 3 Free Guided Walking Tours in SF",
       "occurrences": [
         {
-          "start": "2026-12-24T03:00:00.000Z",
-          "end": "2026-12-24T05:00:00.000Z"
+          "start": "2026-12-24T17:30:00.000Z",
+          "end": "2026-12-24T22:30:00.000Z"
         }
       ],
-      "venue": "Madrone Art Bar",
-      "address": "500 Divisadero Street, San Francisco",
-      "city": "San Francisco",
-      "neighborhood": null,
-      "zone": "sf-fillmore",
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "cozy",
-        "chill"
-      ],
-      "minutes": 120,
-      "dateScore": 7,
-      "summary": "Josh Gelfand plays holiday playlist songs live on piano at Madrone.",
-      "url": "https://madroneartbar.com/event/gelf-on-a-shelf%f0%9f%8e%84/",
-      "source": "madrone-art-bar",
-      "sponsored": false,
-      "firstSeen": "2026-12-15"
-    },
-    {
-      "id": "ev-9b80db84a5",
-      "kind": "dance",
-      "title": "Scuff Queer Line Dancing & Two-Stepping",
-      "occurrences": [
-        {
-          "start": "2026-12-24T04:00:00.000Z",
-          "end": "2026-12-24T07:00:00.000Z"
-        },
-        {
-          "start": "2026-12-31T04:00:00.000Z",
-          "end": "2026-12-31T07:00:00.000Z"
-        }
-      ],
-      "venue": "Verdi Club",
-      "city": "San Francisco",
-      "neighborhood": null,
-      "zone": "sf-mission",
-      "lat": 37.76339,
-      "lng": -122.40792,
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "active"
-      ],
-      "minutes": null,
-      "dateScore": 7,
-      "summary": "Queer-friendly line dancing and two-stepping with instructors, classic and pop songs, all levels welcome.",
-      "url": "https://www.verdiclub.net/events/stud-country-queer-line-dancing-two-stepping-42-2-2-3-2-2-2/2026-12-16/",
-      "source": "verdi-club",
-      "sponsored": false,
-      "firstSeen": "2026-12-15"
-    },
-    {
-      "id": "ev-c7a16b54bf",
-      "kind": "live-music",
-      "title": "Jinx Jones",
-      "occurrences": [
-        {
-          "start": "2026-12-24T04:00:00.000Z",
-          "end": "2026-12-24T07:00:00.000Z"
-        },
-        {
-          "start": "2027-01-14T04:00:00.000Z",
-          "end": "2027-01-14T07:00:00.000Z"
-        }
-      ],
-      "venue": "The Dawn Club",
-      "address": "10 Annie St, San Francisco",
+      "venue": "All Over San Francisco",
+      "address": "San Francisco",
       "city": "San Francisco",
       "neighborhood": null,
       "zone": "san-francisco",
-      "lat": 37.78788,
-      "lng": -122.40277,
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "romantic"
-      ],
-      "minutes": null,
-      "dateScore": 8,
-      "summary": "Jinx Jones plays rockabilly, jazz and soul guitar at the Dawn Club.",
-      "url": "https://www.dawnclub.com/music/jinx-jones-nbljb-e66tl-c2r2h-pceah-p6mej-msdc8-9gsjz-zc7m8-75x7f-m3yej-wjfs5-8zl7w-nwjdf-apr99-h258b-wehpw-mgwsa-m76ts-mwhtn-nzpgb-3ekdm-t9mdz-ajjaj-ht8th",
-      "source": "dawn-club",
-      "sponsored": false,
-      "firstSeen": "2026-12-15"
-    },
-    {
-      "id": "ev-ab5d94b73c",
-      "kind": "live-music",
-      "title": "Farzad & His Flamenco Fusion Quartet",
-      "occurrences": [
-        {
-          "start": "2026-12-24T04:00:00.000Z",
-          "end": "2026-12-24T07:00:00.000Z"
-        }
-      ],
-      "venue": "Local Edition",
-      "address": "691 Market St, San Francisco",
-      "city": "San Francisco",
-      "neighborhood": null,
-      "zone": "san-francisco",
-      "lat": 37.78757,
-      "lng": -122.4032,
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "either",
-      "vibes": [
-        "romantic",
-        "social"
-      ],
-      "minutes": null,
-      "dateScore": 8,
-      "summary": "Bay Area guitarist Farzad Arjmand and his quartet play dance-driven Persian flamenco jazz fusion.",
-      "url": "https://www.localeditionsf.com/music-calendar/2026/12/23/farzad-amp-his-flamenco-fusion-quartet",
-      "source": "local-edition",
-      "sponsored": false,
-      "firstSeen": "2026-12-21"
-    },
-    {
-      "id": "ev-b09ae83ac6",
-      "kind": "live-music",
-      "title": "Verve Quintet",
-      "occurrences": [
-        {
-          "start": "2026-12-24T04:30:00.000Z",
-          "end": "2026-12-24T07:30:00.000Z"
-        }
-      ],
-      "venue": "Local Edition",
-      "address": "691 Market St, San Francisco",
-      "city": "San Francisco",
-      "neighborhood": null,
-      "zone": "san-francisco",
-      "lat": 37.78757,
-      "lng": -122.4032,
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "cozy",
-        "romantic"
-      ],
-      "minutes": null,
-      "dateScore": 7,
-      "summary": "Verve Quintet plays 1960s blue note and hard bop jazz at Local Edition.",
-      "url": "https://www.localeditionsf.com/music-calendar/cnmjty7k787eg5k-4ghsp-7rpz5",
-      "source": "local-edition",
-      "sponsored": false,
-      "firstSeen": "2026-12-15"
-    },
-    {
-      "id": "ev-e21294de93",
-      "kind": "roller-skating",
-      "title": "Naughty Or N-Ice Holiday Skate Night",
-      "occurrences": [
-        {
-          "start": "2026-12-24T04:30:00.000Z"
-        }
-      ],
-      "venue": "The Safeway Holiday Ice Rink in Union Square presented by Kaiser Permanente",
-      "address": "333 Post Street, San Francisco",
-      "city": "San Francisco",
-      "neighborhood": "Union Square",
-      "zone": "sf-union-square",
-      "cost": {
-        "free": false,
-        "minPerPerson": 22,
-        "maxPerPerson": 22,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "active",
-        "social"
-      ],
-      "minutes": null,
-      "dateScore": 7,
-      "summary": "Themed Wednesday night ice skating at Union Square, with a new music theme each week.",
-      "url": "https://sf.funcheap.com/naughty-nice-holiday-skate-night-union-square/",
-      "source": "funcheap",
-      "sponsored": false,
-      "firstSeen": "2026-12-22"
-    },
-    {
-      "id": "ev-9cd7025b60",
-      "kind": "dance",
-      "title": "Holiday VYBZ",
-      "occurrences": [
-        {
-          "start": "2026-12-24T05:30:00.000Z"
-        }
-      ],
-      "venue": "Madrone Art Bar",
-      "address": "500 Divisadero Street, San Francisco",
-      "city": "San Francisco",
-      "neighborhood": null,
-      "zone": "sf-fillmore",
       "cost": {
         "free": true,
-        "minPerPerson": null,
-        "maxPerPerson": null,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "outside",
+      "vibes": [
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "Three free guided walking tours around San Francisco on Christmas Eve.",
+      "url": "https://sf.funcheap.com/christmas-weekend-2026-40-free-guided-walking-tours-in-sf/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2026-12-24"
+    },
+    {
+      "id": "ev-9fae48ca58",
+      "kind": "dance",
+      "title": "Christmas Eve Karaoke Night at Bottom's Up",
+      "occurrences": [
+        {
+          "start": "2026-12-25T06:00:00.000Z"
+        }
+      ],
+      "venue": "Bottom's Up",
+      "address": "4704 Mission St, San Francisco",
+      "city": null,
+      "neighborhood": null,
+      "zone": "unknown",
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": "Free All Night"
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "Christmas Eve karaoke at Bottom's Up, a free night of singing with friends.",
+      "url": "https://sf.funcheap.com/christmas-eve-karaoke-night-bottoms/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2026-12-24"
+    },
+    {
+      "id": "ev-99002074f2",
+      "kind": "comedy-show",
+      "title": "Thursday Comedy Workout",
+      "occurrences": [
+        {
+          "start": "2026-12-25T04:00:00.000Z",
+          "end": "2026-12-25T07:00:00.000Z"
+        }
+      ],
+      "venue": "Quinn's Lighthouse",
+      "address": "1951 Embarcadero, Oakland",
+      "city": null,
+      "neighborhood": null,
+      "zone": "unknown",
+      "cost": {
+        "free": false,
+        "minPerPerson": 25,
+        "maxPerPerson": 25,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "A Thursday night of standup comedy from working comics, on Christmas Eve.",
+      "url": "https://sf.funcheap.com/thursday-comedy-workout-5/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2026-12-24"
+    },
+    {
+      "id": "ev-8366345def",
+      "kind": "live-music",
+      "title": "9th Annual Merry Christmas From a Jewish Atheist Pianist",
+      "occurrences": [
+        {
+          "start": "2026-12-25T04:00:00.000Z",
+          "end": "2026-12-25T06:00:00.000Z"
+        }
+      ],
+      "venue": "The Back Room",
+      "address": "1984 Bonita Ave., Berkeley",
+      "city": null,
+      "neighborhood": null,
+      "zone": "berkeley",
+      "lat": 37.87208,
+      "lng": -122.27205,
+      "cost": {
+        "free": false,
+        "minPerPerson": 15,
+        "maxPerPerson": 15,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "cozy",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "A ninth annual holiday piano show with a cheeky title, hosted by The Back Room's owner.",
+      "url": "https://sf.funcheap.com/9th-annual-merry-christmas-jewish-atheist-pianist/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2026-12-24"
+    },
+    {
+      "id": "ev-9a46b77fac",
+      "kind": "live-music",
+      "title": "What to do on Christmas Eve? Holiday Bluegrass in Sausalito",
+      "occurrences": [
+        {
+          "start": "2026-12-25T03:00:00.000Z",
+          "end": "2026-12-25T06:00:00.000Z"
+        }
+      ],
+      "venue": "Sausalito Seahorse",
+      "address": "305 Harbor Dr, Sausalito",
+      "city": "Sausalito",
+      "neighborhood": null,
+      "zone": "sausalito",
+      "lat": 37.86858,
+      "lng": -122.49854,
+      "cost": {
+        "free": false,
+        "minPerPerson": 20,
+        "maxPerPerson": 20,
         "note": null
       },
       "rsvpRequired": false,
@@ -252,12 +169,12 @@
         "active"
       ],
       "minutes": null,
-      "dateScore": 7,
-      "summary": "DJ Kevvy Kev spins holiday vibes at Madrone, with no cover charge.",
-      "url": "https://madroneartbar.com/event/holiday-vybz/",
-      "source": "madrone-art-bar",
+      "dateScore": 8,
+      "summary": "Dirty Cello plays a high energy bluegrass holiday show at the Sausalito Seahorse on Christmas Eve.",
+      "url": "https://sf.funcheap.com/christmas-eve-holiday-bluegrass-sausalito/",
+      "source": "funcheap",
       "sponsored": false,
-      "firstSeen": "2026-12-15"
+      "firstSeen": "2026-12-24"
     },
     {
       "id": "ev-e5b07b79b1",
@@ -424,6 +341,10 @@
         {
           "start": "2027-01-04T08:00:00.000Z",
           "end": "2027-01-05T07:59:00.000Z"
+        },
+        {
+          "start": "2027-01-05T08:00:00.000Z",
+          "end": "2027-01-06T07:59:00.000Z"
         }
       ],
       "venue": "Fort Mason Center",
@@ -451,6 +372,40 @@
       "source": "fort-mason-center",
       "sponsored": false,
       "firstSeen": "2026-12-17"
+    },
+    {
+      "id": "ev-867dddef12",
+      "kind": "guided-walk",
+      "title": "Christmas Day 2026: 4 Free Guided Walking Tours in SF",
+      "occurrences": [
+        {
+          "start": "2026-12-25T17:30:00.000Z",
+          "end": "2026-12-25T22:30:00.000Z"
+        }
+      ],
+      "venue": "All Over San Francisco",
+      "address": "San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "san-francisco",
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "outside",
+      "vibes": [
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "Four free guided walking tours around San Francisco on Christmas Day.",
+      "url": "https://sf.funcheap.com/christmas-day-2026-4-free-guided-walking-tours-in-sf/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2026-12-24"
     },
     {
       "id": "ev-0374ba2c7c",
@@ -485,6 +440,78 @@
       "source": "funcheap",
       "sponsored": false,
       "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "ev-2c5d48fedb",
+      "kind": "guided-walk",
+      "title": "Christmas Weekend 2026: 40 Free Guided Walking Tours in SF",
+      "occurrences": [
+        {
+          "start": "2026-12-26T17:30:00.000Z",
+          "end": "2026-12-26T22:30:00.000Z"
+        },
+        {
+          "start": "2026-12-27T08:00:00.000Z"
+        }
+      ],
+      "venue": "All Over San Francisco",
+      "address": "San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "san-francisco",
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "outside",
+      "vibes": [
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "Free guided walking tours around San Francisco over the Christmas weekend, with many routes to choose from.",
+      "url": "https://sf.funcheap.com/christmas-weekend-2026-40-free-guided-walking-tours-in-sf-2/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2026-12-24"
+    },
+    {
+      "id": "ev-ecbb3ae8b4",
+      "kind": "theater",
+      "title": "Street Magic Live",
+      "occurrences": [
+        {
+          "start": "2026-12-26T22:00:00.000Z",
+          "end": "2026-12-26T23:00:00.000Z"
+        }
+      ],
+      "venue": "Church of Clown",
+      "address": "2400 Bayshore Blvd",
+      "city": null,
+      "neighborhood": null,
+      "zone": "unknown",
+      "cost": {
+        "free": false,
+        "minPerPerson": 20,
+        "maxPerPerson": 20,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "either",
+      "vibes": [
+        "social",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "A live street magic show for the awkward holiday week between Christmas and New Year.",
+      "url": "https://sf.funcheap.com/street-magic-live/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2026-12-24"
     },
     {
       "id": "ev-4068f80778",
@@ -1217,6 +1244,42 @@
       "summary": "Owner Spike Krouse spins rare Fillmore jazz records at Madrone.",
       "url": "https://madroneartbar.com/event/madrone-presents-fillmore-sessions-4/",
       "source": "madrone-art-bar",
+      "sponsored": false,
+      "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "ev-9b80db84a5",
+      "kind": "dance",
+      "title": "Scuff Queer Line Dancing & Two-Stepping",
+      "occurrences": [
+        {
+          "start": "2026-12-31T04:00:00.000Z",
+          "end": "2026-12-31T07:00:00.000Z"
+        }
+      ],
+      "venue": "Verdi Club",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "sf-mission",
+      "lat": 37.76339,
+      "lng": -122.40792,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "active"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "Queer-friendly line dancing and two-stepping with instructors, classic and pop songs, all levels welcome.",
+      "url": "https://www.verdiclub.net/events/stud-country-queer-line-dancing-two-stepping-42-2-2-3-2-2-2/2026-12-16/",
+      "source": "verdi-club",
       "sponsored": false,
       "firstSeen": "2026-12-15"
     },
@@ -2267,6 +2330,39 @@
       "firstSeen": "2026-12-22"
     },
     {
+      "id": "ev-38dffe685d",
+      "kind": "botanical-garden",
+      "title": "Ask A Master Gardener",
+      "occurrences": [
+        {
+          "start": "2027-01-08T18:30:00.000Z",
+          "end": "2027-01-08T21:30:00.000Z"
+        }
+      ],
+      "venue": "Helen Crocker Russell Library of Horticulture",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "sf-golden-gate-park",
+      "cost": {
+        "free": true,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": true,
+      "setting": "inside",
+      "vibes": [
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "Master gardeners answer plant questions at the botanical garden library, free to visit.",
+      "url": "https://gggp.org/event/ask-a-master-gardener-140/",
+      "source": "gardens-of-golden-gate-park",
+      "sponsored": false,
+      "firstSeen": "2026-12-18"
+    },
+    {
       "id": "ev-487ef8f328",
       "kind": "live-music",
       "title": "\"Avatar\" Live in Concert with SF Symphony",
@@ -2305,39 +2401,6 @@
       "source": "funcheap",
       "sponsored": true,
       "firstSeen": "2026-12-23"
-    },
-    {
-      "id": "ev-38dffe685d",
-      "kind": "botanical-garden",
-      "title": "Ask A Master Gardener",
-      "occurrences": [
-        {
-          "start": "2027-01-08T18:30:00.000Z",
-          "end": "2027-01-08T21:30:00.000Z"
-        }
-      ],
-      "venue": "Helen Crocker Russell Library of Horticulture",
-      "city": "San Francisco",
-      "neighborhood": null,
-      "zone": "sf-golden-gate-park",
-      "cost": {
-        "free": true,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": true,
-      "setting": "inside",
-      "vibes": [
-        "chill"
-      ],
-      "minutes": null,
-      "dateScore": 6,
-      "summary": "Master gardeners answer plant questions at the botanical garden library, free to visit.",
-      "url": "https://gggp.org/event/ask-a-master-gardener-140/",
-      "source": "gardens-of-golden-gate-park",
-      "sponsored": false,
-      "firstSeen": "2026-12-18"
     },
     {
       "id": "ev-01fadf5722",
@@ -2874,6 +2937,43 @@
       "firstSeen": "2026-12-23"
     },
     {
+      "id": "ev-c7a16b54bf",
+      "kind": "live-music",
+      "title": "Jinx Jones",
+      "occurrences": [
+        {
+          "start": "2027-01-14T04:00:00.000Z",
+          "end": "2027-01-14T07:00:00.000Z"
+        }
+      ],
+      "venue": "The Dawn Club",
+      "address": "10 Annie St, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "san-francisco",
+      "lat": 37.78788,
+      "lng": -122.40277,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "romantic"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "Jinx Jones plays rockabilly, jazz and soul guitar at the Dawn Club.",
+      "url": "https://www.dawnclub.com/music/jinx-jones-nbljb-e66tl-c2r2h-pceah-p6mej-msdc8-9gsjz-zc7m8-75x7f-m3yej-wjfs5-8zl7w-nwjdf-apr99-h258b-wehpw-mgwsa-m76ts-mwhtn-nzpgb-3ekdm-t9mdz-ajjaj-ht8th",
+      "source": "dawn-club",
+      "sponsored": false,
+      "firstSeen": "2026-12-15"
+    },
+    {
       "id": "ev-ecaf8a7c93",
       "kind": "theater",
       "title": "SF Cinematheque: This Isn't What it Appears",
@@ -2908,6 +3008,43 @@
       "source": "sfmoma",
       "sponsored": false,
       "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "ev-2c040d0d34",
+      "kind": "live-music",
+      "title": "Freddie Bryant, solo guitar",
+      "occurrences": [
+        {
+          "start": "2027-01-15T03:30:00.000Z",
+          "end": "2027-01-15T05:30:00.000Z"
+        }
+      ],
+      "venue": "Bird & Beckett Books & Records",
+      "address": "653 Chenery Street, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "sf-glen-park",
+      "lat": 37.7344,
+      "lng": -122.43298,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "cozy",
+        "romantic"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "Freddie Bryant plays his solo bossa nova guitar album live at a bookstore.",
+      "url": "https://birdbeckett.com/event/freddie-bryant_2027-01-14/",
+      "source": "bird-and-beckett",
+      "sponsored": false,
+      "firstSeen": "2026-12-24"
     },
     {
       "id": "ev-ae3dcd09c2",

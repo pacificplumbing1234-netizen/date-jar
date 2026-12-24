@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-24",
+  "area": "sf",
+  "startedAt": "2026-12-24T18:44:28.091Z",
+  "dry": false,
+  "model": "claude-haiku-5-5",
+  "tag": {
+    "input": 16,
+    "batches": 1,
+    "failedBatches": 0,
+    "skipped": 0,
+    "tagged": 16,
+    "kept": 9
+  },
+  "pages": {
+    "asked": 15,
+    "times": 8,
+    "prices": 0,
+    "places": 9,
+    "matched": 3,
+    "again": 6,
+    "off": 0,
+    "notAllowed": 0,
+    "failed": 0,
+    "waiting": 0
+  },
+  "counts": {
+    "inbox": 23,
+    "undated": 0,
+    "past": 0,
+    "tooFar": 4,
+    "hidden": 0,
+    "confirmedRules": 0,
+    "listings": 19
+  },
+  "newEvents": [
+    "7 [guided-walk] Christmas Weekend 2026: 40 Free Guided Walking Tours in SF (san-francisco)",
+    "7 [guided-walk] Christmas Day 2026: 4 Free Guided Walking Tours in SF (san-francisco)",
+    "7 [guided-walk] Christmas Eve 2026: 3 Free Guided Walking Tours in SF (san-francisco)",
+    "7 [theater] Street Magic Live (unknown)",
+    "7 [dance] Christmas Eve Karaoke Night at Bottom's Up (unknown)",
+    "7 [comedy-show] Thursday Comedy Workout (unknown)",
+    "8 [live-music] 9th Annual Merry Christmas From a Jewish Atheist Pianist (unknown)",
+    "8 [live-music] What to do on Christmas Eve? Holiday Bluegrass in Sausalito (sausalito)",
+    "8 [live-music] Freddie Bryant, solo guitar (sf-glen-park)"
+  ],
+  "rejected": [
+    "4 San Francisco Yoga - Soft Opening & Holiday Flow: Studio promotion; a regular yoga class",
+    "4 The Holidays Taste Better at DACHA: Business promotion with few event details",
+    "3 Matt Passmore: Tied / Untied: Ongoing installation, not a dated event",
+    "3 Guided Meditation And Live Harp Music: Spiritual gathering with meditation and sharing",
+    "3 San Francisco Christmas Day Premier Dinner Cruise: Price over $150 a person",
+    "2 Christmas Eve by Candlelight: Religious Christmas Eve service",
+    "1 Sing & Stomp: Kids-only music class for infants and toddlers"
+  ],
+  "confirmedRules": [],
+  "unknownZones": [
+    "Street Magic Live",
+    "Christmas Eve Karaoke Night at Bottom's Up",
+    "Thursday Comedy Workout",
+    "9th Annual Merry Christmas From a Jewish Atheist Pianist"
+  ],
+  "totals": {
+    "events": 106,
+    "next14Days": 59
+  },
+  "usage": {
+    "calls": 6,
+    "inputTokens": 11418,
+    "outputTokens": 28795,
+    "cacheReadTokens": 0,
+    "cacheWriteTokens": 21695,
+    "estimatedCostUsd": 0.0183
+  },
+  "warnings": [],
+  "finishedAt": "2026-12-24T18:47:08.625Z"
+}

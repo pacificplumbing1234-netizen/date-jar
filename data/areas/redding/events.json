@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T18:59:53.216Z",
+  "generatedAt": "2026-12-24T18:44:28.091Z",
   "events": [
     {
       "id": "ev-c4e658ce16",
@@ -43,6 +43,39 @@
       "source": "shastascout",
       "sponsored": false,
       "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "ev-d7871e9674",
+      "kind": "dance",
+      "title": "Hyperpop 'N Lollipops",
+      "occurrences": [
+        {
+          "start": "2026-12-26T08:00:00.000Z"
+        }
+      ],
+      "venue": "The Dip",
+      "city": "Redding",
+      "neighborhood": null,
+      "zone": "rd-redding",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "active"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "A hyperpop music night at The Dip in Redding, with no further details given.",
+      "url": "https://visitredding.com/events-in-redding-ca/hyperpop-n-lollipops/",
+      "source": "visitredding",
+      "sponsored": false,
+      "firstSeen": "2026-12-24"
     },
     {
       "id": "ev-d2542d6cd2",
