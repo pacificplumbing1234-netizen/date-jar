@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-25",
+  "area": "redding",
+  "startedAt": "2026-12-25T18:43:23.120Z",
+  "dry": false,
+  "model": "claude-haiku-5-5",
+  "tag": {
+    "input": 1,
+    "batches": 1,
+    "failedBatches": 0,
+    "skipped": 0,
+    "tagged": 1,
+    "kept": 1
+  },
+  "pages": {
+    "asked": 1,
+    "times": 0,
+    "prices": 0,
+    "places": 0,
+    "matched": 0,
+    "again": 1,
+    "off": 0,
+    "notAllowed": 0,
+    "failed": 0,
+    "waiting": 0
+  },
+  "counts": {
+    "inbox": 2,
+    "undated": 0,
+    "past": 0,
+    "tooFar": 0,
+    "hidden": 0,
+    "confirmedRules": 0,
+    "listings": 2
+  },
+  "newEvents": [
+    "7 [game-cafe] TTRPG One Shots! (rd-redding)"
+  ],
+  "rejected": [],
+  "confirmedRules": [],
+  "unknownZones": [],
+  "totals": {
+    "events": 11,
+    "next14Days": 9
+  },
+  "usage": {
+    "calls": 5,
+    "inputTokens": 3633,
+    "outputTokens": 9558,
+    "cacheReadTokens": 0,
+    "cacheWriteTokens": 18079,
+    "estimatedCostUsd": 0.0074
+  },
+  "warnings": [
+    "only 9 date-worthy events in the next 14 days (target 25). If this lasts three days, add sources before loosening the bar."
+  ],
+  "finishedAt": "2026-12-25T18:44:25.695Z"
+}

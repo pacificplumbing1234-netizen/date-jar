@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T18:44:28.091Z",
+  "generatedAt": "2026-12-25T18:43:23.120Z",
   "events": [
     {
       "id": "ev-b45920c84a",
@@ -358,6 +358,41 @@
       "source": "aqus-community",
       "sponsored": false,
       "firstSeen": "2026-12-24"
+    },
+    {
+      "id": "ev-86b794da00",
+      "kind": "live-music",
+      "title": "Sugar Moon with Larry Goldfield",
+      "occurrences": [
+        {
+          "start": "2027-01-16T02:00:00.000Z",
+          "end": "2027-01-16T04:00:00.000Z"
+        }
+      ],
+      "venue": "Aqus Café",
+      "address": "189 H Street, Petaluma",
+      "city": "Petaluma",
+      "neighborhood": null,
+      "zone": "pt-downtown-petaluma",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "active"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "Sugar Moon plays western swing, gypsy jazz, country and blues at Aqus Cafe in Petaluma.",
+      "url": "https://www.aquscommunity.org/event/__trashed-9/2027-01-15/",
+      "source": "aqus-community",
+      "sponsored": false,
+      "firstSeen": "2026-12-25"
     }
   ]
 }

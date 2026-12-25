@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-25",
+  "area": "lathrop",
+  "startedAt": "2026-12-25T18:43:23.120Z",
+  "dry": false,
+  "model": "claude-haiku-5-5",
+  "tag": {
+    "input": 3,
+    "batches": 1,
+    "failedBatches": 0,
+    "skipped": 0,
+    "tagged": 3,
+    "kept": 1
+  },
+  "pages": {
+    "asked": 1,
+    "times": 0,
+    "prices": 0,
+    "places": 0,
+    "matched": 0,
+    "again": 0,
+    "off": 0,
+    "notAllowed": 0,
+    "failed": 0,
+    "waiting": 0
+  },
+  "counts": {
+    "inbox": 4,
+    "undated": 0,
+    "past": 0,
+    "tooFar": 0,
+    "hidden": 0,
+    "confirmedRules": 0,
+    "listings": 4
+  },
+  "newEvents": [
+    "6 [dance] Grown & Sexy New Year's Eve Party (downtown-stockton)"
+  ],
+  "rejected": [
+    "2 Beading And Art Workshop: Open-ended ongoing listing, unclear date and purpose",
+    "1 History School Tour: School group tour for third graders"
+  ],
+  "confirmedRules": [],
+  "unknownZones": [],
+  "totals": {
+    "events": 8,
+    "next14Days": 6
+  },
+  "usage": {
+    "calls": 2,
+    "inputTokens": 1847,
+    "outputTokens": 6278,
+    "cacheReadTokens": 0,
+    "cacheWriteTokens": 7233,
+    "estimatedCostUsd": 0.0042
+  },
+  "warnings": [
+    "only 6 date-worthy events in the next 14 days (target 25). If this lasts three days, add sources before loosening the bar."
+  ],
+  "finishedAt": "2026-12-25T18:44:03.499Z"
+}

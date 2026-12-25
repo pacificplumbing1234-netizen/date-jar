@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-25",
+  "area": "sf",
+  "startedAt": "2026-12-25T18:43:23.120Z",
+  "dry": false,
+  "model": "claude-haiku-5-5",
+  "tag": {
+    "input": 4,
+    "batches": 1,
+    "failedBatches": 0,
+    "skipped": 0,
+    "tagged": 4,
+    "kept": 3
+  },
+  "pages": {
+    "asked": 9,
+    "times": 2,
+    "prices": 1,
+    "places": 3,
+    "matched": 1,
+    "again": 6,
+    "off": 0,
+    "notAllowed": 0,
+    "failed": 0,
+    "waiting": 0
+  },
+  "counts": {
+    "inbox": 15,
+    "undated": 0,
+    "past": 0,
+    "tooFar": 4,
+    "hidden": 0,
+    "confirmedRules": 0,
+    "listings": 11
+  },
+  "newEvents": [
+    "8 [comedy-show] $10 Tix: SF's New Year's Eve Comedy Bash 2027 + FREE After Party (sf-union-square)",
+    "6 [dance] Crazy Karaoke: SF's Wild New Thursday Night Party + $3 Shots (sf-union-square)",
+    "9 [live-music] Scott Foster Combo (sf-glen-park)"
+  ],
+  "rejected": [
+    "3 Matt Passmore: Tied / Untied: long-running installation, not a dated event"
+  ],
+  "confirmedRules": [],
+  "unknownZones": [],
+  "totals": {
+    "events": 102,
+    "next14Days": 57
+  },
+  "usage": {
+    "calls": 6,
+    "inputTokens": 4655,
+    "outputTokens": 12511,
+    "cacheReadTokens": 0,
+    "cacheWriteTokens": 21695,
+    "estimatedCostUsd": 0.0094
+  },
+  "warnings": [],
+  "finishedAt": "2026-12-25T18:44:43.132Z"
+}

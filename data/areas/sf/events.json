@@ -1,190 +1,11 @@
 {
-  "generatedAt": "2026-12-24T18:44:28.091Z",
+  "generatedAt": "2026-12-25T18:43:23.120Z",
   "events": [
-    {
-      "id": "ev-7052c492e4",
-      "kind": "guided-walk",
-      "title": "Christmas Eve 2026: 3 Free Guided Walking Tours in SF",
-      "occurrences": [
-        {
-          "start": "2026-12-24T17:30:00.000Z",
-          "end": "2026-12-24T22:30:00.000Z"
-        }
-      ],
-      "venue": "All Over San Francisco",
-      "address": "San Francisco",
-      "city": "San Francisco",
-      "neighborhood": null,
-      "zone": "san-francisco",
-      "cost": {
-        "free": true,
-        "minPerPerson": 0,
-        "maxPerPerson": 0,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "outside",
-      "vibes": [
-        "chill"
-      ],
-      "minutes": null,
-      "dateScore": 7,
-      "summary": "Three free guided walking tours around San Francisco on Christmas Eve.",
-      "url": "https://sf.funcheap.com/christmas-weekend-2026-40-free-guided-walking-tours-in-sf/",
-      "source": "funcheap",
-      "sponsored": false,
-      "firstSeen": "2026-12-24"
-    },
-    {
-      "id": "ev-9fae48ca58",
-      "kind": "dance",
-      "title": "Christmas Eve Karaoke Night at Bottom's Up",
-      "occurrences": [
-        {
-          "start": "2026-12-25T06:00:00.000Z"
-        }
-      ],
-      "venue": "Bottom's Up",
-      "address": "4704 Mission St, San Francisco",
-      "city": null,
-      "neighborhood": null,
-      "zone": "unknown",
-      "cost": {
-        "free": true,
-        "minPerPerson": 0,
-        "maxPerPerson": 0,
-        "note": "Free All Night"
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social"
-      ],
-      "minutes": null,
-      "dateScore": 7,
-      "summary": "Christmas Eve karaoke at Bottom's Up, a free night of singing with friends.",
-      "url": "https://sf.funcheap.com/christmas-eve-karaoke-night-bottoms/",
-      "source": "funcheap",
-      "sponsored": false,
-      "firstSeen": "2026-12-24"
-    },
-    {
-      "id": "ev-99002074f2",
-      "kind": "comedy-show",
-      "title": "Thursday Comedy Workout",
-      "occurrences": [
-        {
-          "start": "2026-12-25T04:00:00.000Z",
-          "end": "2026-12-25T07:00:00.000Z"
-        }
-      ],
-      "venue": "Quinn's Lighthouse",
-      "address": "1951 Embarcadero, Oakland",
-      "city": null,
-      "neighborhood": null,
-      "zone": "unknown",
-      "cost": {
-        "free": false,
-        "minPerPerson": 25,
-        "maxPerPerson": 25,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social"
-      ],
-      "minutes": null,
-      "dateScore": 7,
-      "summary": "A Thursday night of standup comedy from working comics, on Christmas Eve.",
-      "url": "https://sf.funcheap.com/thursday-comedy-workout-5/",
-      "source": "funcheap",
-      "sponsored": false,
-      "firstSeen": "2026-12-24"
-    },
-    {
-      "id": "ev-8366345def",
-      "kind": "live-music",
-      "title": "9th Annual Merry Christmas From a Jewish Atheist Pianist",
-      "occurrences": [
-        {
-          "start": "2026-12-25T04:00:00.000Z",
-          "end": "2026-12-25T06:00:00.000Z"
-        }
-      ],
-      "venue": "The Back Room",
-      "address": "1984 Bonita Ave., Berkeley",
-      "city": null,
-      "neighborhood": null,
-      "zone": "berkeley",
-      "lat": 37.87208,
-      "lng": -122.27205,
-      "cost": {
-        "free": false,
-        "minPerPerson": 15,
-        "maxPerPerson": 15,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "cozy",
-        "social"
-      ],
-      "minutes": null,
-      "dateScore": 8,
-      "summary": "A ninth annual holiday piano show with a cheeky title, hosted by The Back Room's owner.",
-      "url": "https://sf.funcheap.com/9th-annual-merry-christmas-jewish-atheist-pianist/",
-      "source": "funcheap",
-      "sponsored": false,
-      "firstSeen": "2026-12-24"
-    },
-    {
-      "id": "ev-9a46b77fac",
-      "kind": "live-music",
-      "title": "What to do on Christmas Eve? Holiday Bluegrass in Sausalito",
-      "occurrences": [
-        {
-          "start": "2026-12-25T03:00:00.000Z",
-          "end": "2026-12-25T06:00:00.000Z"
-        }
-      ],
-      "venue": "Sausalito Seahorse",
-      "address": "305 Harbor Dr, Sausalito",
-      "city": "Sausalito",
-      "neighborhood": null,
-      "zone": "sausalito",
-      "lat": 37.86858,
-      "lng": -122.49854,
-      "cost": {
-        "free": false,
-        "minPerPerson": 20,
-        "maxPerPerson": 20,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "active"
-      ],
-      "minutes": null,
-      "dateScore": 8,
-      "summary": "Dirty Cello plays a high energy bluegrass holiday show at the Sausalito Seahorse on Christmas Eve.",
-      "url": "https://sf.funcheap.com/christmas-eve-holiday-bluegrass-sausalito/",
-      "source": "funcheap",
-      "sponsored": false,
-      "firstSeen": "2026-12-24"
-    },
     {
       "id": "ev-e5b07b79b1",
       "kind": "seasonal",
       "title": "San Francisco's Iconic 12 ft. Tall \"Sugar Castle\"",
       "occurrences": [
-        {
-          "start": "2026-12-24T18:00:00.000Z",
-          "end": "2026-12-25T04:00:00.000Z"
-        },
         {
           "start": "2026-12-25T08:00:00.000Z"
         },
@@ -222,76 +43,6 @@
       "source": "funcheap",
       "sponsored": false,
       "firstSeen": "2026-12-22"
-    },
-    {
-      "id": "ev-5e99fed155",
-      "kind": "seasonal",
-      "title": "2026 Christmas GeoRace: Free GPS Scavenger Hunt",
-      "occurrences": [
-        {
-          "start": "2026-12-24T18:00:00.000Z"
-        }
-      ],
-      "venue": "Sue Bierman Park",
-      "address": "Drumm St. and Washington St., San Francisco",
-      "city": "San Francisco",
-      "neighborhood": "Downtown",
-      "zone": "sf-union-square",
-      "cost": {
-        "free": true,
-        "minPerPerson": 0,
-        "maxPerPerson": 0,
-        "note": null
-      },
-      "rsvpRequired": true,
-      "setting": "outside",
-      "vibes": [
-        "active",
-        "social"
-      ],
-      "minutes": null,
-      "dateScore": 7,
-      "summary": "A GPS scavenger hunt through Sue Bierman Park, starting Christmas Eve morning.",
-      "url": "https://sf.funcheap.com/2026-christmas-georace-free-gps-scavenger-hunt-sf/",
-      "source": "funcheap",
-      "sponsored": false,
-      "firstSeen": "2026-12-22"
-    },
-    {
-      "id": "ev-05677e017a",
-      "kind": "dance",
-      "title": "Milonga Malevaje",
-      "occurrences": [
-        {
-          "start": "2026-12-25T04:00:00.000Z",
-          "end": "2026-12-25T07:30:00.000Z"
-        }
-      ],
-      "venue": "Verdi Club",
-      "city": "San Francisco",
-      "neighborhood": null,
-      "zone": "sf-mission",
-      "lat": 37.76339,
-      "lng": -122.40792,
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "romantic",
-        "social"
-      ],
-      "minutes": null,
-      "dateScore": 6,
-      "summary": "Tango milonga social dance night at the Verdi Club, $20 entry.",
-      "url": "https://www.verdiclub.net/events/milonga-malevaje-78-2-2-2-2-2-2/2026-12-17/",
-      "source": "verdi-club",
-      "sponsored": false,
-      "firstSeen": "2026-12-15"
     },
     {
       "id": "ev-22556bdb6a",
@@ -345,6 +96,10 @@
         {
           "start": "2027-01-05T08:00:00.000Z",
           "end": "2027-01-06T07:59:00.000Z"
+        },
+        {
+          "start": "2027-01-06T08:00:00.000Z",
+          "end": "2027-01-07T07:59:00.000Z"
         }
       ],
       "venue": "Fort Mason Center",
@@ -824,6 +579,10 @@
         {
           "start": "2026-12-28T01:00:00.000Z",
           "end": "2026-12-28T02:00:00.000Z"
+        },
+        {
+          "start": "2027-01-16T01:30:00.000Z",
+          "end": "2027-01-16T02:30:00.000Z"
         }
       ],
       "venue": "Conservatory of Flowers",
@@ -1389,6 +1148,41 @@
       "source": "madrone-art-bar",
       "sponsored": false,
       "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "ev-5d47855de3",
+      "kind": "comedy-show",
+      "title": "$10 Tix: SF's New Year's Eve Comedy Bash 2027 + FREE After Party",
+      "occurrences": [
+        {
+          "start": "2027-01-01T03:00:00.000Z",
+          "end": "2027-01-01T06:00:00.000Z"
+        }
+      ],
+      "venue": "The Function",
+      "address": "1414 Market Street, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": "Downtown San Francisco",
+      "zone": "sf-union-square",
+      "cost": {
+        "free": false,
+        "minPerPerson": 10,
+        "maxPerPerson": 10,
+        "note": null
+      },
+      "rsvpRequired": true,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "active"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "A New Year's Eve comedy bash at The Function, with a free after party included.",
+      "url": "https://sf.funcheap.com/10-tix-sfs-new-years-eve-comedy-bash-2027-free-after-party-the-function/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2026-12-25"
     },
     {
       "id": "ev-55fe98c799",
@@ -2337,6 +2131,10 @@
         {
           "start": "2027-01-08T18:30:00.000Z",
           "end": "2027-01-08T21:30:00.000Z"
+        },
+        {
+          "start": "2027-01-15T18:30:00.000Z",
+          "end": "2027-01-15T21:30:00.000Z"
         }
       ],
       "venue": "Helen Crocker Russell Library of Horticulture",
@@ -3084,6 +2882,43 @@
       "firstSeen": "2026-12-22"
     },
     {
+      "id": "ev-066771103a",
+      "kind": "live-music",
+      "title": "Scott Foster Combo",
+      "occurrences": [
+        {
+          "start": "2027-01-16T03:30:00.000Z",
+          "end": "2027-01-16T05:30:00.000Z"
+        }
+      ],
+      "venue": "Bird & Beckett Books & Records",
+      "address": "653 Chenery Street, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "sf-glen-park",
+      "lat": 37.7344,
+      "lng": -122.43298,
+      "cost": {
+        "free": false,
+        "minPerPerson": 20,
+        "maxPerPerson": 20,
+        "note": null
+      },
+      "rsvpRequired": true,
+      "setting": "inside",
+      "vibes": [
+        "cozy",
+        "romantic"
+      ],
+      "minutes": null,
+      "dateScore": 9,
+      "summary": "Guitarist Scott Foster plays with rotating collaborators at a Chenery Street bookshop on the third Friday monthly.",
+      "url": "https://birdbeckett.com/event/scott-foster_2027-01-15/",
+      "source": "bird-and-beckett",
+      "sponsored": false,
+      "firstSeen": "2026-12-25"
+    },
+    {
       "id": "ev-730e528f76",
       "kind": "gallery-opening",
       "title": "Free \"Kuroshio\" Opening Celebration: Japan + NorCal Art",
@@ -3298,6 +3133,51 @@
       "source": "dawn-club",
       "sponsored": false,
       "firstSeen": "2026-12-22"
+    },
+    {
+      "id": "ev-bae6b905d8",
+      "kind": "dance",
+      "title": "Crazy Karaoke: SF's Wild New Thursday Night Party + $3 Shots",
+      "occurrences": [
+        {
+          "start": "2027-01-22T05:00:00.000Z"
+        },
+        {
+          "start": "2027-01-28T08:00:00.000Z"
+        },
+        {
+          "start": "2027-02-04T08:00:00.000Z"
+        },
+        {
+          "start": "2027-02-11T08:00:00.000Z"
+        },
+        {
+          "start": "2027-02-18T08:00:00.000Z"
+        }
+      ],
+      "venue": "The Function",
+      "address": "1414 Market Street, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": "Downtown San Francisco",
+      "zone": "sf-union-square",
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": "Free with RSVP. - 21+"
+      },
+      "rsvpRequired": true,
+      "setting": "inside",
+      "vibes": [
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "A weekly Thursday karaoke party in Downtown SF with cheap shots and free entry.",
+      "url": "https://sf.funcheap.com/crazy-karaoke-sfs-wild-new-thursday-night-party-3-shots-sf-8/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2026-12-25"
     },
     {
       "id": "ev-543a6d8788",

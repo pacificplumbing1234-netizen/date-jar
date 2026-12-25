@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-25",
+  "area": "livermore",
+  "startedAt": "2026-12-25T18:43:23.120Z",
+  "dry": false,
+  "model": "claude-haiku-5-5",
+  "tag": {
+    "input": 6,
+    "batches": 1,
+    "failedBatches": 0,
+    "skipped": 0,
+    "tagged": 6,
+    "kept": 2
+  },
+  "pages": {
+    "asked": 2,
+    "times": 0,
+    "prices": 0,
+    "places": 0,
+    "matched": 2,
+    "again": 1,
+    "off": 0,
+    "notAllowed": 0,
+    "failed": 0,
+    "waiting": 0
+  },
+  "counts": {
+    "inbox": 22,
+    "undated": 0,
+    "past": 0,
+    "tooFar": 15,
+    "hidden": 0,
+    "confirmedRules": 0,
+    "listings": 7
+  },
+  "newEvents": [
+    "8 [live-music] Del Valle Fine Arts Jupiter String Quartet (tv-downtown-livermore)",
+    "8 [comedy-show] Laughs in a Glass January 8, 2027 7:30 pm Starring Joe Hill (tv-livermore-wine-country)"
+  ],
+  "rejected": [
+    "1 Bookworms: San Ramon Library Kid's Book Club: Kids book club for grades 3 to 5",
+    "1 Whatever Wednesdays: DIY Cupcakes: Teens and middle schoolers only",
+    "1 Toddler Storytime: Toddler storytime, plainly for children",
+    "1 Kids Night Out: Children's night out program"
+  ],
+  "confirmedRules": [],
+  "unknownZones": [],
+  "totals": {
+    "events": 45,
+    "next14Days": 10
+  },
+  "usage": {
+    "calls": 3,
+    "inputTokens": 3235,
+    "outputTokens": 8675,
+    "cacheReadTokens": 0,
+    "cacheWriteTokens": 10850,
+    "estimatedCostUsd": 0.006
+  },
+  "warnings": [
+    "only 10 date-worthy events in the next 14 days (target 25). If this lasts three days, add sources before loosening the bar."
+  ],
+  "finishedAt": "2026-12-25T18:44:17.696Z"
+}

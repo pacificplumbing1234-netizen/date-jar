@@ -1,49 +1,6 @@
 {
-  "generatedAt": "2026-12-24T18:44:28.091Z",
+  "generatedAt": "2026-12-25T18:43:23.120Z",
   "events": [
-    {
-      "id": "ev-c4e658ce16",
-      "kind": "game-cafe",
-      "title": "Magic the Gathering LFG Night",
-      "occurrences": [
-        {
-          "start": "2026-12-24T23:00:00.000Z",
-          "end": "2026-12-25T06:00:00.000Z"
-        },
-        {
-          "start": "2026-12-31T23:00:00.000Z",
-          "end": "2027-01-01T06:00:00.000Z"
-        },
-        {
-          "start": "2027-01-07T23:00:00.000Z",
-          "end": "2027-01-08T06:00:00.000Z"
-        }
-      ],
-      "venue": "Games and Brews",
-      "address": "6446 Westside Rd, Ste A, Redding",
-      "city": "Redding",
-      "neighborhood": null,
-      "zone": "rd-redding",
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "chill"
-      ],
-      "minutes": null,
-      "dateScore": 6,
-      "summary": "A Magic: The Gathering night at Games and Brews where you can challenge a stranger.",
-      "url": "https://shastascout.org/event/games-and-brews/2026-12-17/",
-      "source": "shastascout",
-      "sponsored": false,
-      "firstSeen": "2026-12-15"
-    },
     {
       "id": "ev-d7871e9674",
       "kind": "dance",
@@ -155,6 +112,39 @@
       "firstSeen": "2026-12-15"
     },
     {
+      "id": "ev-d76da4b26b",
+      "kind": "game-cafe",
+      "title": "TTRPG One Shots!",
+      "occurrences": [
+        {
+          "start": "2026-12-27T08:00:00.000Z"
+        }
+      ],
+      "venue": "Games and Brews LLC",
+      "city": "Redding",
+      "neighborhood": null,
+      "zone": "rd-redding",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "Single-session tabletop roleplaying games held at Games and Brews in Redding, with drinks available.",
+      "url": "https://visitredding.com/events-in-redding-ca/ttrpg-one-shots/",
+      "source": "visitredding",
+      "sponsored": false,
+      "firstSeen": "2026-12-25"
+    },
+    {
       "id": "ev-76301dca93",
       "kind": "live-music",
       "title": "Community Ukulele Club Meetup",
@@ -227,6 +217,49 @@
       "dateScore": 6,
       "summary": "A weekly morning walk along the river at Anderson River Park, all ages welcome.",
       "url": "https://shastascout.org/event/anderson-walking-club/2026-12-16/",
+      "source": "shastascout",
+      "sponsored": false,
+      "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "ev-c4e658ce16",
+      "kind": "game-cafe",
+      "title": "Magic the Gathering LFG Night",
+      "occurrences": [
+        {
+          "start": "2026-12-31T23:00:00.000Z",
+          "end": "2027-01-01T06:00:00.000Z"
+        },
+        {
+          "start": "2027-01-07T23:00:00.000Z",
+          "end": "2027-01-08T06:00:00.000Z"
+        },
+        {
+          "start": "2027-01-14T23:00:00.000Z",
+          "end": "2027-01-15T06:00:00.000Z"
+        }
+      ],
+      "venue": "Games and Brews",
+      "address": "6446 Westside Rd, Ste A, Redding",
+      "city": "Redding",
+      "neighborhood": null,
+      "zone": "rd-redding",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "A Magic: The Gathering night at Games and Brews where you can challenge a stranger.",
+      "url": "https://shastascout.org/event/games-and-brews/2026-12-17/",
       "source": "shastascout",
       "sponsored": false,
       "firstSeen": "2026-12-15"

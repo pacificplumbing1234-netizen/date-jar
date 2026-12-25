@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T18:44:28.091Z",
+  "generatedAt": "2026-12-25T18:43:23.120Z",
   "events": [
     {
       "id": "ev-2e21819510",
@@ -7,7 +7,7 @@
       "title": "Calli: The Art of Xicanx Peoples",
       "occurrences": [
         {
-          "start": "2026-12-24T08:00:00.000Z"
+          "start": "2026-12-25T08:00:00.000Z"
         }
       ],
       "venue": "Oakland Museum of California",
@@ -37,157 +37,10 @@
       "firstSeen": "2026-12-20"
     },
     {
-      "id": "ev-c93cd7e72a",
-      "kind": "guided-walk",
-      "title": "Christmas Eve 2026: 3 Free Guided Walking Tours in SF",
-      "occurrences": [
-        {
-          "start": "2026-12-24T17:30:00.000Z",
-          "end": "2026-12-24T22:30:00.000Z"
-        }
-      ],
-      "venue": "All Over San Francisco",
-      "address": "San Francisco",
-      "city": "San Francisco",
-      "neighborhood": null,
-      "zone": "san-francisco",
-      "cost": {
-        "free": true,
-        "minPerPerson": 0,
-        "maxPerPerson": 0,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "outside",
-      "vibes": [
-        "active",
-        "chill"
-      ],
-      "minutes": null,
-      "dateScore": 9,
-      "summary": "Three free guided walking tours in San Francisco on Christmas Eve, a low-key outing before the holiday.",
-      "url": "https://sf.funcheap.com/christmas-weekend-2026-40-free-guided-walking-tours-in-sf/",
-      "source": "funcheap",
-      "sponsored": false,
-      "firstSeen": "2026-12-24"
-    },
-    {
-      "id": "ev-8c7b306dae",
-      "kind": "live-music-free",
-      "title": "Christmas Eve Karaoke Night at Bottom's Up",
-      "occurrences": [
-        {
-          "start": "2026-12-25T06:00:00.000Z"
-        }
-      ],
-      "venue": "Bottom's Up",
-      "address": "4704 Mission St, San Francisco",
-      "city": null,
-      "neighborhood": null,
-      "zone": "unknown",
-      "cost": {
-        "free": true,
-        "minPerPerson": 0,
-        "maxPerPerson": 0,
-        "note": "Free All Night"
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "chill"
-      ],
-      "minutes": null,
-      "dateScore": 7,
-      "summary": "Christmas Eve karaoke night at a bar, a free chance to sing badly together.",
-      "url": "https://sf.funcheap.com/christmas-eve-karaoke-night-bottoms/",
-      "source": "funcheap",
-      "sponsored": false,
-      "firstSeen": "2026-12-24"
-    },
-    {
-      "id": "ev-6549dac92f",
-      "kind": "live-music",
-      "title": "9th Annual Merry Christmas From a Jewish Atheist Pianist",
-      "occurrences": [
-        {
-          "start": "2026-12-25T04:00:00.000Z",
-          "end": "2026-12-25T06:00:00.000Z"
-        }
-      ],
-      "venue": "The Back Room",
-      "address": "1984 Bonita Ave., Berkeley",
-      "city": null,
-      "neighborhood": null,
-      "zone": "berkeley",
-      "lat": 37.87208,
-      "lng": -122.27205,
-      "cost": {
-        "free": false,
-        "minPerPerson": 15,
-        "maxPerPerson": 15,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "cozy"
-      ],
-      "minutes": null,
-      "dateScore": 8,
-      "summary": "A ninth annual holiday piano show with a comic twist, performed by a local pianist and bar owner.",
-      "url": "https://sf.funcheap.com/9th-annual-merry-christmas-jewish-atheist-pianist/",
-      "source": "funcheap",
-      "sponsored": false,
-      "firstSeen": "2026-12-24"
-    },
-    {
-      "id": "ev-039379823a",
-      "kind": "live-music",
-      "title": "What to do on Christmas Eve? Holiday Bluegrass in Sausalito",
-      "occurrences": [
-        {
-          "start": "2026-12-25T03:00:00.000Z",
-          "end": "2026-12-25T06:00:00.000Z"
-        }
-      ],
-      "venue": "Sausalito Seahorse",
-      "address": "305 Harbor Dr, Sausalito",
-      "city": "Sausalito",
-      "neighborhood": null,
-      "zone": "sausalito",
-      "lat": 37.86858,
-      "lng": -122.49854,
-      "cost": {
-        "free": false,
-        "minPerPerson": 20,
-        "maxPerPerson": 20,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "active"
-      ],
-      "minutes": null,
-      "dateScore": 8,
-      "summary": "Dirty Cello plays a high-energy bluegrass holiday show at the Sausalito Seahorse on Christmas Eve.",
-      "url": "https://sf.funcheap.com/christmas-eve-holiday-bluegrass-sausalito/",
-      "source": "funcheap",
-      "sponsored": false,
-      "firstSeen": "2026-12-24"
-    },
-    {
       "id": "ev-796aafc8f7",
       "kind": "seasonal",
       "title": "San Francisco's Iconic 12 ft. Tall \"Sugar Castle\"",
       "occurrences": [
-        {
-          "start": "2026-12-24T18:00:00.000Z",
-          "end": "2026-12-25T04:00:00.000Z"
-        },
         {
           "start": "2026-12-25T08:00:00.000Z"
         },
@@ -225,148 +78,6 @@
       "source": "funcheap",
       "sponsored": false,
       "firstSeen": "2026-12-22"
-    },
-    {
-      "id": "ev-c04c1c4119",
-      "kind": "seasonal",
-      "title": "2026 Christmas GeoRace: Free GPS Scavenger Hunt",
-      "occurrences": [
-        {
-          "start": "2026-12-24T18:00:00.000Z"
-        }
-      ],
-      "venue": "Sue Bierman Park",
-      "address": "Drumm St. and Washington St., San Francisco",
-      "city": "San Francisco",
-      "neighborhood": "Downtown San Francisco",
-      "zone": "sf-union-square",
-      "cost": {
-        "free": true,
-        "minPerPerson": 0,
-        "maxPerPerson": 0,
-        "note": null
-      },
-      "rsvpRequired": true,
-      "setting": "outside",
-      "vibes": [
-        "active",
-        "social"
-      ],
-      "minutes": null,
-      "dateScore": 7,
-      "summary": "A free GPS scavenger hunt through Sue Bierman Park, starting Christmas Eve morning.",
-      "url": "https://sf.funcheap.com/2026-christmas-georace-free-gps-scavenger-hunt-sf/",
-      "source": "funcheap",
-      "sponsored": false,
-      "firstSeen": "2026-12-22"
-    },
-    {
-      "id": "ev-75d359f951",
-      "kind": "bike-ride",
-      "title": "Concord Thursday Night Rides",
-      "occurrences": [
-        {
-          "start": "2026-12-25T01:45:00.000Z",
-          "end": "2026-12-25T05:00:00.000Z"
-        },
-        {
-          "start": "2027-01-01T01:45:00.000Z",
-          "end": "2027-01-01T05:00:00.000Z"
-        }
-      ],
-      "venue": "Pleasant Hill BART Station",
-      "city": null,
-      "neighborhood": null,
-      "zone": "concord",
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "outside",
-      "vibes": [
-        "active",
-        "social"
-      ],
-      "minutes": null,
-      "dateScore": 6,
-      "summary": "A weekly Thursday evening bike cruise through Concord neighborhoods, with routes that change.",
-      "url": "https://bikeeastbay.org/event/concord-thursday-night-rides-17/2026-12-17/",
-      "source": "bike-east-bay",
-      "sponsored": false,
-      "firstSeen": "2026-12-11"
-    },
-    {
-      "id": "ev-584ca6d8a4",
-      "kind": "outdoor-movie",
-      "title": "Nights of Wonder 2026: Xmas Eve \"Elf\" Outdoor Movie + Night Market Under the Redwoods",
-      "occurrences": [
-        {
-          "start": "2026-12-25T02:00:00.000Z",
-          "end": "2026-12-25T05:00:00.000Z"
-        }
-      ],
-      "venue": "Under the Redwoods",
-      "address": "Clay Street between Montgomery and Sansome, San Francisco",
-      "city": "SF",
-      "neighborhood": null,
-      "zone": "san-francisco",
-      "cost": {
-        "free": true,
-        "minPerPerson": 0,
-        "maxPerPerson": 0,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "outside",
-      "vibes": [
-        "cozy",
-        "romantic"
-      ],
-      "minutes": null,
-      "dateScore": 9,
-      "summary": "Free Elf outdoor movie on Christmas Eve with a night market under the redwoods.",
-      "url": "https://sf.funcheap.com/nights-of-wonder-2026-xmas-eve-elf-outdoor-movie-night-market-under-the-redwoods-sf/",
-      "source": "funcheap",
-      "sponsored": false,
-      "firstSeen": "2026-12-15"
-    },
-    {
-      "id": "ev-3d50ef04ac",
-      "kind": "comedy-show",
-      "title": "Thursday Comedy Workout",
-      "occurrences": [
-        {
-          "start": "2026-12-25T04:00:00.000Z"
-        }
-      ],
-      "venue": "Quinn's Lighthouse",
-      "address": "1951 Embarcadero, Oakland",
-      "city": "Oakland",
-      "neighborhood": null,
-      "zone": "alameda",
-      "lat": 37.7813531,
-      "lng": -122.2437818,
-      "cost": {
-        "free": false,
-        "minPerPerson": 25,
-        "maxPerPerson": 25,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social"
-      ],
-      "minutes": null,
-      "dateScore": 8,
-      "summary": "A standup comedy night with real comedians on one stage, an East Bay award winner.",
-      "url": "https://www.visitoakland.com/event/thursday-comedy-workout/36241/",
-      "source": "visit-oakland",
-      "sponsored": false,
-      "firstSeen": "2026-12-20"
     },
     {
       "id": "ev-bed295bd25",
@@ -582,41 +293,6 @@
       "firstSeen": "2026-12-24"
     },
     {
-      "id": "ev-81a98b79a0",
-      "kind": "theater",
-      "title": "Street Magic Live",
-      "occurrences": [
-        {
-          "start": "2026-12-26T22:00:00.000Z",
-          "end": "2026-12-26T23:00:00.000Z"
-        }
-      ],
-      "venue": "Church of Clown",
-      "address": "2400 Bayshore Blvd",
-      "city": null,
-      "neighborhood": null,
-      "zone": "unknown",
-      "cost": {
-        "free": false,
-        "minPerPerson": 20,
-        "maxPerPerson": 20,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "either",
-      "vibes": [
-        "social",
-        "chill"
-      ],
-      "minutes": null,
-      "dateScore": 7,
-      "summary": "A live street magic show for the awkward holiday week, offering a playful night out for two.",
-      "url": "https://sf.funcheap.com/street-magic-live/",
-      "source": "funcheap",
-      "sponsored": false,
-      "firstSeen": "2026-12-24"
-    },
-    {
       "id": "ev-261d782251",
       "kind": "talk-lecture",
       "title": "Gallery Chats at OMCA",
@@ -652,6 +328,41 @@
       "source": "visit-oakland",
       "sponsored": false,
       "firstSeen": "2026-12-21"
+    },
+    {
+      "id": "ev-81a98b79a0",
+      "kind": "theater",
+      "title": "Street Magic Live",
+      "occurrences": [
+        {
+          "start": "2026-12-26T22:00:00.000Z",
+          "end": "2026-12-26T23:00:00.000Z"
+        }
+      ],
+      "venue": "Church of Clown",
+      "address": "2400 Bayshore Blvd",
+      "city": null,
+      "neighborhood": null,
+      "zone": "unknown",
+      "cost": {
+        "free": false,
+        "minPerPerson": 20,
+        "maxPerPerson": 20,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "either",
+      "vibes": [
+        "social",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "A live street magic show for the awkward holiday week, offering a playful night out for two.",
+      "url": "https://sf.funcheap.com/street-magic-live/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2026-12-24"
     },
     {
       "id": "ev-e27c6d52fd",
@@ -1255,6 +966,43 @@
       "firstSeen": "2026-12-24"
     },
     {
+      "id": "ev-61abf42170",
+      "kind": "game-cafe",
+      "title": "Trivia Night",
+      "occurrences": [
+        {
+          "start": "2026-12-30T03:00:00.000Z",
+          "end": "2026-12-30T05:00:00.000Z"
+        }
+      ],
+      "venue": "Drake's Dealership",
+      "address": "2325 Broadway, Oakland",
+      "city": "Oakland",
+      "neighborhood": null,
+      "zone": "uptown-oakland",
+      "lat": 37.8129915,
+      "lng": -122.2661605,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "Weekly trivia night at Drake's Dealership in Oakland, hosted by King Trivia.",
+      "url": "https://www.visitoakland.com/event/trivia-night/33060/",
+      "source": "visit-oakland",
+      "sponsored": false,
+      "firstSeen": "2026-12-25"
+    },
+    {
       "id": "ev-d2c256751f",
       "kind": "bike-ride",
       "title": "Bikes Burgers Brews",
@@ -1326,6 +1074,41 @@
       "firstSeen": "2026-12-13"
     },
     {
+      "id": "ev-df0740a406",
+      "kind": "comedy-show",
+      "title": "$10 Tix: SF's New Year's Eve Comedy Bash 2027 + FREE After Party",
+      "occurrences": [
+        {
+          "start": "2027-01-01T03:00:00.000Z",
+          "end": "2027-01-01T06:00:00.000Z"
+        }
+      ],
+      "venue": "The Function",
+      "address": "1414 Market Street, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": "Downtown San Francisco",
+      "zone": "sf-union-square",
+      "cost": {
+        "free": false,
+        "minPerPerson": 10,
+        "maxPerPerson": 10,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "either",
+      "vibes": [
+        "social",
+        "active"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "New Year's Eve comedy show in San Francisco with a free after party included.",
+      "url": "https://sf.funcheap.com/10-tix-sfs-new-years-eve-comedy-bash-2027-free-after-party-the-function/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2026-12-25"
+    },
+    {
       "id": "ev-dd8ab472b3",
       "kind": "seasonal",
       "title": "NYE Celebration: Bubbles and More at A Grape in the Fog",
@@ -1359,6 +1142,40 @@
       "source": "funcheap",
       "sponsored": false,
       "firstSeen": "2026-12-19"
+    },
+    {
+      "id": "ev-75d359f951",
+      "kind": "bike-ride",
+      "title": "Concord Thursday Night Rides",
+      "occurrences": [
+        {
+          "start": "2027-01-01T01:45:00.000Z",
+          "end": "2027-01-01T05:00:00.000Z"
+        }
+      ],
+      "venue": "Pleasant Hill BART Station",
+      "city": null,
+      "neighborhood": null,
+      "zone": "concord",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "outside",
+      "vibes": [
+        "active",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "A weekly Thursday evening bike cruise through Concord neighborhoods, with routes that change.",
+      "url": "https://bikeeastbay.org/event/concord-thursday-night-rides-17/2026-12-17/",
+      "source": "bike-east-bay",
+      "sponsored": false,
+      "firstSeen": "2026-12-11"
     },
     {
       "id": "ev-957d7dd068",
@@ -1822,6 +1639,43 @@
       "source": "ruth-bancroft-garden",
       "sponsored": false,
       "firstSeen": "2026-12-18"
+    },
+    {
+      "id": "ev-244bc1ee0d",
+      "kind": "theater",
+      "title": "The Matrix",
+      "occurrences": [
+        {
+          "start": "2027-01-09T03:00:00.000Z",
+          "end": "2027-01-09T05:30:00.000Z"
+        }
+      ],
+      "venue": "BAMPFA",
+      "address": "2155 Center Street, Berkeley",
+      "city": "Berkeley",
+      "neighborhood": null,
+      "zone": "downtown-berkeley",
+      "lat": 37.87095,
+      "lng": -122.2664,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": true,
+      "setting": "inside",
+      "vibes": [
+        "cozy",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "The cyberpunk classic The Matrix screens at BAMPFA in Berkeley.",
+      "url": "https://bampfa.org/event/matrix",
+      "source": "bampfa",
+      "sponsored": false,
+      "firstSeen": "2026-12-25"
     },
     {
       "id": "ev-5baa2b908c",
@@ -2383,6 +2237,52 @@
       "source": "funcheap",
       "sponsored": false,
       "firstSeen": "2026-12-18"
+    },
+    {
+      "id": "ev-959fc157c3",
+      "kind": "dance",
+      "title": "Crazy Karaoke: SF's Wild New Thursday Night Party + $3 Shots",
+      "occurrences": [
+        {
+          "start": "2027-01-22T05:00:00.000Z"
+        },
+        {
+          "start": "2027-01-28T08:00:00.000Z"
+        },
+        {
+          "start": "2027-02-04T08:00:00.000Z"
+        },
+        {
+          "start": "2027-02-11T08:00:00.000Z"
+        },
+        {
+          "start": "2027-02-18T08:00:00.000Z"
+        }
+      ],
+      "venue": "The Function",
+      "address": "1414 Market Street, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": "Downtown San Francisco",
+      "zone": "sf-union-square",
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": "Free with RSVP. - 21+"
+      },
+      "rsvpRequired": true,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "active"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "Weekly Thursday karaoke party in downtown San Francisco with cheap shots.",
+      "url": "https://sf.funcheap.com/crazy-karaoke-sfs-wild-new-thursday-night-party-3-shots-sf-8/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2026-12-25"
     },
     {
       "id": "hand-bpw-2027-01-23",

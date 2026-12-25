@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-25",
+  "area": "petaluma",
+  "startedAt": "2026-12-25T18:43:23.120Z",
+  "dry": false,
+  "model": "claude-haiku-5-5",
+  "tag": {
+    "input": 1,
+    "batches": 1,
+    "failedBatches": 0,
+    "skipped": 0,
+    "tagged": 1,
+    "kept": 1
+  },
+  "pages": {
+    "asked": 1,
+    "times": 0,
+    "prices": 0,
+    "places": 1,
+    "matched": 0,
+    "again": 0,
+    "off": 0,
+    "notAllowed": 0,
+    "failed": 0,
+    "waiting": 0
+  },
+  "counts": {
+    "inbox": 26,
+    "undated": 0,
+    "past": 0,
+    "tooFar": 25,
+    "hidden": 0,
+    "confirmedRules": 0,
+    "listings": 1
+  },
+  "newEvents": [
+    "7 [live-music] Sugar Moon with Larry Goldfield (pt-downtown-petaluma)"
+  ],
+  "rejected": [],
+  "confirmedRules": [],
+  "unknownZones": [],
+  "totals": {
+    "events": 11,
+    "next14Days": 4
+  },
+  "usage": {
+    "calls": 4,
+    "inputTokens": 3494,
+    "outputTokens": 8888,
+    "cacheReadTokens": 0,
+    "cacheWriteTokens": 14466,
+    "estimatedCostUsd": 0.0066
+  },
+  "warnings": [
+    "only 4 date-worthy events in the next 14 days (target 25). If this lasts three days, add sources before loosening the bar."
+  ],
+  "finishedAt": "2026-12-25T18:44:21.784Z"
+}

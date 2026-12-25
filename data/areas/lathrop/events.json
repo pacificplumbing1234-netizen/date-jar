@@ -1,40 +1,6 @@
 {
-  "generatedAt": "2026-12-24T18:44:28.091Z",
+  "generatedAt": "2026-12-25T18:43:23.120Z",
   "events": [
-    {
-      "id": "ev-b1041a511e",
-      "kind": "dance",
-      "title": "Salsa & Bachata Dance Lessons",
-      "occurrences": [
-        {
-          "start": "2026-12-24T08:00:00.000Z"
-        }
-      ],
-      "venue": null,
-      "city": "Stockton",
-      "neighborhood": null,
-      "zone": "downtown-stockton",
-      "cost": {
-        "free": true,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "active",
-        "romantic"
-      ],
-      "minutes": null,
-      "dateScore": 8,
-      "summary": "Free weekly salsa and bachata lessons with free entry and free parking.",
-      "url": "https://www.downtownstockton.org/events/salsa-bachata-dance-lessons/",
-      "source": "downtown-stockton",
-      "sponsored": false,
-      "firstSeen": "2026-12-19"
-    },
     {
       "id": "ev-10b0ddc433",
       "kind": "live-music",
@@ -42,6 +8,9 @@
       "occurrences": [
         {
           "start": "2026-12-25T08:00:00.000Z"
+        },
+        {
+          "start": "2026-12-30T08:00:00.000Z"
         }
       ],
       "venue": null,
@@ -167,6 +136,39 @@
       "source": "lodi-city",
       "sponsored": false,
       "firstSeen": "2026-12-16"
+    },
+    {
+      "id": "ev-38fe30b838",
+      "kind": "dance",
+      "title": "Grown & Sexy New Year's Eve Party",
+      "occurrences": [
+        {
+          "start": "2026-12-31T08:00:00.000Z"
+        }
+      ],
+      "venue": null,
+      "city": "Stockton",
+      "neighborhood": null,
+      "zone": "downtown-stockton",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "either",
+      "vibes": [
+        "social",
+        "active"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "An adult New Year's Eve party in Stockton, with no time or price listed.",
+      "url": "https://www.downtownstockton.org/events/grown-sexy-new-years-eve-party/",
+      "source": "downtown-stockton",
+      "sponsored": false,
+      "firstSeen": "2026-12-25"
     },
     {
       "id": "ev-1a1f8d2074",

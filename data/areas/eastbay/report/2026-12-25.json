@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-25",
+  "area": "eastbay",
+  "startedAt": "2026-12-25T18:43:23.120Z",
+  "dry": false,
+  "model": "claude-haiku-5-5",
+  "tag": {
+    "input": 7,
+    "batches": 1,
+    "failedBatches": 0,
+    "skipped": 0,
+    "tagged": 7,
+    "kept": 4
+  },
+  "pages": {
+    "asked": 9,
+    "times": 3,
+    "prices": 0,
+    "places": 4,
+    "matched": 1,
+    "again": 5,
+    "off": 0,
+    "notAllowed": 0,
+    "failed": 0,
+    "waiting": 0
+  },
+  "counts": {
+    "inbox": 14,
+    "undated": 0,
+    "past": 0,
+    "tooFar": 1,
+    "hidden": 0,
+    "confirmedRules": 1,
+    "listings": 12
+  },
+  "newEvents": [
+    "8 [comedy-show] $10 Tix: SF's New Year's Eve Comedy Bash 2027 + FREE After Party (sf-union-square)",
+    "6 [dance] Crazy Karaoke: SF's Wild New Thursday Night Party + $3 Shots (sf-union-square)",
+    "8 [theater] The Matrix (downtown-berkeley)",
+    "6 [game-cafe] Trivia Night (oakland)"
+  ],
+  "rejected": [
+    "4 Lake Chalet: After Dark Happy Hour: Restaurant happy hour promotion, not an event",
+    "3 Holidays Breads + Freshly Baked Gifts: Shop promotion for holiday bakery menu",
+    "1 Modified Hours: BAMPFA Closes Early at 5 PM: Early closing notice, not an event"
+  ],
+  "confirmedRules": [
+    "east-bay-old-time-square-dance-berkeley 2027-01-15"
+  ],
+  "unknownZones": [],
+  "totals": {
+    "events": 73,
+    "next14Days": 44
+  },
+  "usage": {
+    "calls": 1,
+    "inputTokens": 1423,
+    "outputTokens": 4433,
+    "cacheReadTokens": 0,
+    "cacheWriteTokens": 3616,
+    "estimatedCostUsd": 0.0028
+  },
+  "warnings": [],
+  "finishedAt": "2026-12-25T18:43:55.081Z"
+}
