@@ -1,76 +1,6 @@
 {
-  "generatedAt": "2026-12-25T18:43:23.120Z",
+  "generatedAt": "2026-12-26T17:41:26.976Z",
   "events": [
-    {
-      "id": "ev-10b0ddc433",
-      "kind": "live-music",
-      "title": "Karaoke Nights",
-      "occurrences": [
-        {
-          "start": "2026-12-25T08:00:00.000Z"
-        },
-        {
-          "start": "2026-12-30T08:00:00.000Z"
-        }
-      ],
-      "venue": null,
-      "city": "Stockton",
-      "neighborhood": null,
-      "zone": "downtown-stockton",
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "chill"
-      ],
-      "minutes": null,
-      "dateScore": 6,
-      "summary": "Weekly karaoke on Wednesdays and Fridays, with half-off drinks during happy hour.",
-      "url": "https://www.downtownstockton.org/events/karaoke-nights/",
-      "source": "downtown-stockton",
-      "sponsored": false,
-      "firstSeen": "2026-12-19"
-    },
-    {
-      "id": "ev-23d2ac454f",
-      "kind": "live-music",
-      "title": "Live Music Fridays",
-      "occurrences": [
-        {
-          "start": "2026-12-26T02:00:00.000Z",
-          "end": "2026-12-26T04:00:00.000Z"
-        }
-      ],
-      "venue": null,
-      "city": "Stockton",
-      "neighborhood": null,
-      "zone": "downtown-stockton",
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "either",
-      "vibes": [
-        "social",
-        "chill"
-      ],
-      "minutes": 120,
-      "dateScore": 6,
-      "summary": "Weekly Friday live music from local favorites and newer performers, 6 to 8 PM.",
-      "url": "https://www.downtownstockton.org/events/live-music-fridays/",
-      "source": "downtown-stockton",
-      "sponsored": false,
-      "firstSeen": "2026-12-21"
-    },
     {
       "id": "ev-5fc2f75af7",
       "kind": "festival",
@@ -99,6 +29,39 @@
       "dateScore": 6,
       "summary": "A home game against the Topeka Scarecrows, with tickets sold online.",
       "url": "https://www.downtownstockton.org/events/stockton-thunder-game-10/",
+      "source": "downtown-stockton",
+      "sponsored": false,
+      "firstSeen": "2026-12-19"
+    },
+    {
+      "id": "ev-10b0ddc433",
+      "kind": "live-music",
+      "title": "Karaoke Nights",
+      "occurrences": [
+        {
+          "start": "2026-12-30T08:00:00.000Z"
+        }
+      ],
+      "venue": null,
+      "city": "Stockton",
+      "neighborhood": null,
+      "zone": "downtown-stockton",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "Weekly karaoke on Wednesdays and Fridays, with half-off drinks during happy hour.",
+      "url": "https://www.downtownstockton.org/events/karaoke-nights/",
       "source": "downtown-stockton",
       "sponsored": false,
       "firstSeen": "2026-12-19"
@@ -169,6 +132,106 @@
       "source": "downtown-stockton",
       "sponsored": false,
       "firstSeen": "2026-12-25"
+    },
+    {
+      "id": "ev-b1041a511e",
+      "kind": "dance",
+      "title": "Salsa & Bachata Dance Lessons",
+      "occurrences": [
+        {
+          "start": "2026-12-31T08:00:00.000Z"
+        }
+      ],
+      "venue": null,
+      "city": "Stockton",
+      "neighborhood": null,
+      "zone": "downtown-stockton",
+      "cost": {
+        "free": true,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "either",
+      "vibes": [
+        "social",
+        "active"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "Free weekly salsa and bachata lessons every Thursday, open to walk in, with free parking.",
+      "url": "https://www.downtownstockton.org/events/salsa-bachata-dance-lessons/",
+      "source": "downtown-stockton",
+      "sponsored": false,
+      "firstSeen": "2026-12-26"
+    },
+    {
+      "id": "ev-f05b362551",
+      "kind": "live-music",
+      "title": "Live Jam Session",
+      "occurrences": [
+        {
+          "start": "2026-12-31T08:00:00.000Z"
+        }
+      ],
+      "venue": "Tap That Ash Lounge",
+      "city": "Stockton",
+      "neighborhood": null,
+      "zone": "downtown-stockton",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "Weekly live jam session at Tap That Ash Lounge, with local musicians playing together.",
+      "url": "https://www.downtownstockton.org/events/live-jam-session/",
+      "source": "downtown-stockton",
+      "sponsored": false,
+      "firstSeen": "2026-12-26"
+    },
+    {
+      "id": "ev-df24e78625",
+      "kind": "dance",
+      "title": "NYE Stockton 2027",
+      "occurrences": [
+        {
+          "start": "2027-01-01T04:00:00.000Z",
+          "end": "2027-01-01T09:00:00.000Z"
+        }
+      ],
+      "venue": "University Plaza Waterfront Hotel",
+      "city": "Stockton",
+      "neighborhood": null,
+      "zone": "downtown-stockton",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": true,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "romantic"
+      ],
+      "minutes": 300,
+      "dateScore": 7,
+      "summary": "New Year's Eve party at University Plaza Waterfront Hotel in Stockton, tickets $43.14.",
+      "url": "https://www.downtownstockton.org/events/nye-stockton-2027/",
+      "source": "downtown-stockton",
+      "sponsored": false,
+      "firstSeen": "2026-12-26"
     },
     {
       "id": "ev-1a1f8d2074",

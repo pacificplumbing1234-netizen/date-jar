@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-26",
+  "area": "livermore",
+  "startedAt": "2026-12-26T17:41:26.976Z",
+  "dry": false,
+  "model": "claude-haiku-5-5",
+  "tag": {
+    "input": 2,
+    "batches": 1,
+    "failedBatches": 0,
+    "skipped": 0,
+    "tagged": 2,
+    "kept": 0
+  },
+  "pages": {
+    "asked": 0,
+    "times": 0,
+    "prices": 0,
+    "places": 0,
+    "matched": 0,
+    "again": 0,
+    "off": 0,
+    "notAllowed": 0,
+    "failed": 0,
+    "waiting": 0
+  },
+  "counts": {
+    "inbox": 17,
+    "undated": 0,
+    "past": 0,
+    "tooFar": 15,
+    "hidden": 0,
+    "confirmedRules": 0,
+    "listings": 2
+  },
+  "newEvents": [],
+  "rejected": [
+    "2 American Life & Vocabulary with Gary Richter: Multi-week class series, not a date",
+    "1 PYTC | Shrek the Musical KIDS: Kids-only musical, youth program"
+  ],
+  "confirmedRules": [],
+  "unknownZones": [],
+  "totals": {
+    "events": 45,
+    "next14Days": 13
+  },
+  "usage": {
+    "calls": 3,
+    "inputTokens": 4157,
+    "outputTokens": 6829,
+    "cacheReadTokens": 0,
+    "cacheWriteTokens": 10850,
+    "estimatedCostUsd": 0.0052
+  },
+  "warnings": [
+    "only 13 date-worthy events in the next 14 days (target 25). If this lasts three days, add sources before loosening the bar."
+  ],
+  "finishedAt": "2026-12-26T17:42:03.496Z"
+}

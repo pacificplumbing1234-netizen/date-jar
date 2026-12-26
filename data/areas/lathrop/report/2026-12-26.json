@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-26",
+  "area": "lathrop",
+  "startedAt": "2026-12-26T17:41:26.976Z",
+  "dry": false,
+  "model": "claude-haiku-5-5",
+  "tag": {
+    "input": 5,
+    "batches": 1,
+    "failedBatches": 0,
+    "skipped": 0,
+    "tagged": 5,
+    "kept": 3
+  },
+  "pages": {
+    "asked": 3,
+    "times": 0,
+    "prices": 0,
+    "places": 0,
+    "matched": 0,
+    "again": 0,
+    "off": 0,
+    "notAllowed": 0,
+    "failed": 0,
+    "waiting": 0
+  },
+  "counts": {
+    "inbox": 6,
+    "undated": 0,
+    "past": 0,
+    "tooFar": 0,
+    "hidden": 0,
+    "confirmedRules": 1,
+    "listings": 5
+  },
+  "newEvents": [
+    "8 [dance] Salsa & Bachata Dance Lessons (downtown-stockton)",
+    "6 [live-music] Live Jam Session (downtown-stockton)",
+    "7 [dance] NYE Stockton 2027 (downtown-stockton)"
+  ],
+  "rejected": [
+    "4 Emerys Karaoke Night: Mostly promotion for a barbecue restaurant",
+    "4 Malecon Club Night: Mostly promotion for a club's nights"
+  ],
+  "confirmedRules": [
+    "tracy-saturday-farmers-market 2027-01-16"
+  ],
+  "unknownZones": [],
+  "totals": {
+    "events": 10,
+    "next14Days": 8
+  },
+  "usage": {
+    "calls": 2,
+    "inputTokens": 3423,
+    "outputTokens": 5816,
+    "cacheReadTokens": 0,
+    "cacheWriteTokens": 7233,
+    "estimatedCostUsd": 0.0042
+  },
+  "warnings": [
+    "only 8 date-worthy events in the next 14 days (target 25). If this lasts three days, add sources before loosening the bar."
+  ],
+  "finishedAt": "2026-12-26T17:41:58.633Z"
+}

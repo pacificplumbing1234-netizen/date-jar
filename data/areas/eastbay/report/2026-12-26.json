@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-26",
+  "area": "eastbay",
+  "startedAt": "2026-12-26T17:41:26.976Z",
+  "dry": false,
+  "model": "claude-haiku-5-5",
+  "tag": {
+    "input": 11,
+    "batches": 1,
+    "failedBatches": 0,
+    "skipped": 0,
+    "tagged": 11,
+    "kept": 6
+  },
+  "pages": {
+    "asked": 7,
+    "times": 2,
+    "prices": 2,
+    "places": 6,
+    "matched": 2,
+    "again": 1,
+    "off": 0,
+    "notAllowed": 0,
+    "failed": 0,
+    "waiting": 0
+  },
+  "counts": {
+    "inbox": 17,
+    "undated": 0,
+    "past": 0,
+    "tooFar": 1,
+    "hidden": 0,
+    "confirmedRules": 0,
+    "listings": 16
+  },
+  "newEvents": [
+    "8 [comedy-show] \"Rush Hour Comedy Night\" w/ SFs Best Black & Asian Comedians (sf-union-square)",
+    "9 [theater] Sherlock Jr. (downtown-berkeley)",
+    "8 [theater] The Love Parade (downtown-berkeley)",
+    "7 [gallery-opening] Sophie-Yen Bretez // Mornings Before the World (telegraph-berkeley)",
+    "7 [live-music] Boney James (oakland)",
+    "6 [food-truck-night] Wednesday Locals Night Out (oakland)"
+  ],
+  "rejected": [
+    "0 Modified Hours: BAMPFA Closes Early at 5 PM: Notice that place closes early",
+    "0 Teen Crafternoons @ Main Library TeenZone: Teen-only programming",
+    "0 Valentino Mr. Que Rico: Takeout and delivery promotion for one restaurant",
+    "0 Holidays Breads + Freshly Baked Gifts: Ordinary bakery holiday menu, business promotion",
+    "0 Lake Chalet: After Dark Happy Hour: Restaurant happy hour promotion, not a date event"
+  ],
+  "confirmedRules": [],
+  "unknownZones": [],
+  "totals": {
+    "events": 75,
+    "next14Days": 45
+  },
+  "usage": {
+    "calls": 1,
+    "inputTokens": 2337,
+    "outputTokens": 2186,
+    "cacheReadTokens": 0,
+    "cacheWriteTokens": 3616,
+    "estimatedCostUsd": 0.0018
+  },
+  "warnings": [],
+  "finishedAt": "2026-12-26T17:41:40.473Z"
+}

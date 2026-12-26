@@ -1,58 +1,11 @@
 {
-  "generatedAt": "2026-12-25T18:43:23.120Z",
+  "generatedAt": "2026-12-26T17:41:26.976Z",
   "events": [
-    {
-      "id": "ev-e5b07b79b1",
-      "kind": "seasonal",
-      "title": "San Francisco's Iconic 12 ft. Tall \"Sugar Castle\"",
-      "occurrences": [
-        {
-          "start": "2026-12-25T08:00:00.000Z"
-        },
-        {
-          "start": "2026-12-31T08:00:00.000Z"
-        },
-        {
-          "start": "2027-01-01T08:00:00.000Z"
-        },
-        {
-          "start": "2027-01-02T08:00:00.000Z"
-        }
-      ],
-      "venue": "The Westin St. Francis",
-      "address": "335 Powell Street San Francisco",
-      "city": "San Francisco",
-      "neighborhood": null,
-      "zone": "san-francisco",
-      "cost": {
-        "free": true,
-        "minPerPerson": 0,
-        "maxPerPerson": 0,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "either",
-      "vibes": [
-        "chill",
-        "romantic"
-      ],
-      "minutes": null,
-      "dateScore": 7,
-      "summary": "A towering holiday sugar castle on its final day, free to see.",
-      "url": "https://sf.funcheap.com/san-franciscos-iconic-12-ft-tall-sugar-castle-nov-25-jan-2/",
-      "source": "funcheap",
-      "sponsored": false,
-      "firstSeen": "2026-12-22"
-    },
     {
       "id": "ev-22556bdb6a",
       "kind": "gallery-opening",
       "title": "American Indian Cultural District -- We Are The Land: Between Earth & Sky",
       "occurrences": [
-        {
-          "start": "2026-12-25T08:00:00.000Z",
-          "end": "2026-12-26T07:59:00.000Z"
-        },
         {
           "start": "2026-12-26T08:00:00.000Z",
           "end": "2026-12-27T07:59:00.000Z"
@@ -100,6 +53,10 @@
         {
           "start": "2027-01-06T08:00:00.000Z",
           "end": "2027-01-07T07:59:00.000Z"
+        },
+        {
+          "start": "2027-01-07T08:00:00.000Z",
+          "end": "2027-01-08T07:59:00.000Z"
         }
       ],
       "venue": "Fort Mason Center",
@@ -127,74 +84,6 @@
       "source": "fort-mason-center",
       "sponsored": false,
       "firstSeen": "2026-12-17"
-    },
-    {
-      "id": "ev-867dddef12",
-      "kind": "guided-walk",
-      "title": "Christmas Day 2026: 4 Free Guided Walking Tours in SF",
-      "occurrences": [
-        {
-          "start": "2026-12-25T17:30:00.000Z",
-          "end": "2026-12-25T22:30:00.000Z"
-        }
-      ],
-      "venue": "All Over San Francisco",
-      "address": "San Francisco",
-      "city": "San Francisco",
-      "neighborhood": null,
-      "zone": "san-francisco",
-      "cost": {
-        "free": true,
-        "minPerPerson": 0,
-        "maxPerPerson": 0,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "outside",
-      "vibes": [
-        "chill"
-      ],
-      "minutes": null,
-      "dateScore": 7,
-      "summary": "Four free guided walking tours around San Francisco on Christmas Day.",
-      "url": "https://sf.funcheap.com/christmas-day-2026-4-free-guided-walking-tours-in-sf/",
-      "source": "funcheap",
-      "sponsored": false,
-      "firstSeen": "2026-12-24"
-    },
-    {
-      "id": "ev-0374ba2c7c",
-      "kind": "live-music",
-      "title": "27th Annual \"BlackXMass\" Christmas/ Solstice Variety Show",
-      "occurrences": [
-        {
-          "start": "2026-12-26T05:00:00.000Z"
-        }
-      ],
-      "venue": "The Knockout",
-      "address": "3223 Mission St, San Francisco",
-      "city": "San Francisco",
-      "neighborhood": null,
-      "zone": "san-francisco",
-      "cost": {
-        "free": false,
-        "minPerPerson": 13,
-        "maxPerPerson": 13,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "adventurous"
-      ],
-      "minutes": null,
-      "dateScore": 7,
-      "summary": "An annual holiday variety show on December 25 with music and DJs, presented by a church group.",
-      "url": "https://sf.funcheap.com/27th-annual-blackxmass-christmas-solstice-variety-show-sf/",
-      "source": "funcheap",
-      "sponsored": false,
-      "firstSeen": "2026-12-15"
     },
     {
       "id": "ev-2c5d48fedb",
@@ -1150,39 +1039,44 @@
       "firstSeen": "2026-12-15"
     },
     {
-      "id": "ev-5d47855de3",
-      "kind": "comedy-show",
-      "title": "$10 Tix: SF's New Year's Eve Comedy Bash 2027 + FREE After Party",
+      "id": "ev-e5b07b79b1",
+      "kind": "seasonal",
+      "title": "San Francisco's Iconic 12 ft. Tall \"Sugar Castle\"",
       "occurrences": [
         {
-          "start": "2027-01-01T03:00:00.000Z",
-          "end": "2027-01-01T06:00:00.000Z"
+          "start": "2026-12-31T08:00:00.000Z"
+        },
+        {
+          "start": "2027-01-01T08:00:00.000Z"
+        },
+        {
+          "start": "2027-01-02T08:00:00.000Z"
         }
       ],
-      "venue": "The Function",
-      "address": "1414 Market Street, San Francisco",
+      "venue": "The Westin St. Francis",
+      "address": "335 Powell Street San Francisco",
       "city": "San Francisco",
-      "neighborhood": "Downtown San Francisco",
-      "zone": "sf-union-square",
+      "neighborhood": null,
+      "zone": "san-francisco",
       "cost": {
-        "free": false,
-        "minPerPerson": 10,
-        "maxPerPerson": 10,
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
         "note": null
       },
-      "rsvpRequired": true,
-      "setting": "inside",
+      "rsvpRequired": false,
+      "setting": "either",
       "vibes": [
-        "social",
-        "active"
+        "chill",
+        "romantic"
       ],
       "minutes": null,
-      "dateScore": 8,
-      "summary": "A New Year's Eve comedy bash at The Function, with a free after party included.",
-      "url": "https://sf.funcheap.com/10-tix-sfs-new-years-eve-comedy-bash-2027-free-after-party-the-function/",
+      "dateScore": 7,
+      "summary": "A towering holiday sugar castle on its final day, free to see.",
+      "url": "https://sf.funcheap.com/san-franciscos-iconic-12-ft-tall-sugar-castle-nov-25-jan-2/",
       "source": "funcheap",
       "sponsored": false,
-      "firstSeen": "2026-12-25"
+      "firstSeen": "2026-12-22"
     },
     {
       "id": "ev-55fe98c799",
@@ -1218,6 +1112,41 @@
       "source": "funcheap",
       "sponsored": false,
       "firstSeen": "2026-12-19"
+    },
+    {
+      "id": "ev-5d47855de3",
+      "kind": "comedy-show",
+      "title": "$10 Tix: SF's New Year's Eve Comedy Bash 2027 + FREE After Party",
+      "occurrences": [
+        {
+          "start": "2027-01-01T03:00:00.000Z",
+          "end": "2027-01-01T06:00:00.000Z"
+        }
+      ],
+      "venue": "The Function",
+      "address": "1414 Market Street, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": "Downtown San Francisco",
+      "zone": "sf-union-square",
+      "cost": {
+        "free": false,
+        "minPerPerson": 10,
+        "maxPerPerson": 10,
+        "note": null
+      },
+      "rsvpRequired": true,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "active"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "A New Year's Eve comedy bash at The Function, with a free after party included.",
+      "url": "https://sf.funcheap.com/10-tix-sfs-new-years-eve-comedy-bash-2027-free-after-party-the-function/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2026-12-25"
     },
     {
       "id": "ev-51fc25409e",
@@ -1356,6 +1285,47 @@
       "source": "dawn-club",
       "sponsored": false,
       "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "ev-66a2e1b604",
+      "kind": "botanical-garden",
+      "title": "Free Day: San Francisco Botanical Garden",
+      "occurrences": [
+        {
+          "start": "2027-01-01T15:30:00.000Z",
+          "end": "2027-01-02T00:00:00.000Z"
+        },
+        {
+          "start": "2027-01-12T15:30:00.000Z",
+          "end": "2027-01-13T01:00:00.000Z"
+        }
+      ],
+      "venue": "San Francisco Botanical Garden",
+      "address": "1199 9th Avenue, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "sf-inner-sunset",
+      "lat": 37.76659,
+      "lng": -122.46728,
+      "cost": {
+        "free": true,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": true,
+      "setting": "outside",
+      "vibes": [
+        "chill",
+        "romantic"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "Free admission on the second Tuesday of the month, with over 8,000 plant kinds to wander.",
+      "url": "https://gggp.org/event/free-day-san-francisco-botanical-garden-19/",
+      "source": "gardens-of-golden-gate-park",
+      "sponsored": false,
+      "firstSeen": "2026-12-22"
     },
     {
       "id": "ev-1b3c0b9d7a",
@@ -1981,6 +1951,42 @@
       "firstSeen": "2026-12-22"
     },
     {
+      "id": "ev-63bc9302a4",
+      "kind": "seasonal",
+      "title": "Matt Passmore: Tied / Untied",
+      "occurrences": [
+        {
+          "start": "2027-01-07T08:00:00.000Z",
+          "end": "2027-01-08T07:59:00.000Z"
+        }
+      ],
+      "venue": "Fort Mason Center",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "sf-marina",
+      "lat": 37.80674,
+      "lng": -122.43138,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "outside",
+      "vibes": [
+        "chill",
+        "adventurous"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "A sculpture installation at Fort Mason Center that visitors can walk through, sit on and explore.",
+      "url": "https://fortmason.org/event/matt-passmore-tied-untied/2027-01-07/",
+      "source": "fort-mason-center",
+      "sponsored": false,
+      "firstSeen": "2026-12-26"
+    },
+    {
       "id": "ev-444c18a6a7",
       "kind": "gallery-opening",
       "title": "New Year Reset: Gallery Drawing, Meditation, Awe Walk + Book Swap",
@@ -2286,6 +2292,40 @@
       "firstSeen": "2026-12-22"
     },
     {
+      "id": "ev-b2f53516f8",
+      "kind": "seasonal",
+      "title": "Zumba and Shake The Fog",
+      "occurrences": [
+        {
+          "start": "2027-01-09T18:30:00.000Z",
+          "end": "2027-01-09T19:15:00.000Z"
+        }
+      ],
+      "venue": "Sunset Dunes",
+      "city": "San Francisco",
+      "neighborhood": "Sunset",
+      "zone": "san-francisco",
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "outside",
+      "vibes": [
+        "active",
+        "social"
+      ],
+      "minutes": 45,
+      "dateScore": 6,
+      "summary": "A morning Zumba class held on the Great Highway at Sunset Dunes, repeated every second Saturday.",
+      "url": "https://recpark.sf.gov/Calendar.aspx?EID=10465",
+      "source": "sf-rec-park",
+      "sponsored": false,
+      "firstSeen": "2026-12-26"
+    },
+    {
       "id": "ev-6dcb2ddbc4",
       "kind": "talk-lecture",
       "title": "Presentation: San Francisco Beginnings of Korean American Immigration -",
@@ -2499,43 +2539,6 @@
       "source": "mill-valley-library",
       "sponsored": false,
       "firstSeen": "2026-12-23"
-    },
-    {
-      "id": "ev-66a2e1b604",
-      "kind": "botanical-garden",
-      "title": "Free Day: San Francisco Botanical Garden",
-      "occurrences": [
-        {
-          "start": "2027-01-12T15:30:00.000Z",
-          "end": "2027-01-13T01:00:00.000Z"
-        }
-      ],
-      "venue": "San Francisco Botanical Garden",
-      "address": "1199 9th Avenue, San Francisco",
-      "city": "San Francisco",
-      "neighborhood": null,
-      "zone": "sf-inner-sunset",
-      "lat": 37.76659,
-      "lng": -122.46728,
-      "cost": {
-        "free": true,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": true,
-      "setting": "outside",
-      "vibes": [
-        "chill",
-        "romantic"
-      ],
-      "minutes": null,
-      "dateScore": 7,
-      "summary": "Free admission on the second Tuesday of the month, with over 8,000 plant kinds to wander.",
-      "url": "https://gggp.org/event/free-day-san-francisco-botanical-garden-19/",
-      "source": "gardens-of-golden-gate-park",
-      "sponsored": false,
-      "firstSeen": "2026-12-22"
     },
     {
       "id": "ev-711819b5dc",
@@ -2953,6 +2956,43 @@
       "firstSeen": "2026-12-18"
     },
     {
+      "id": "ev-a0af1a42b6",
+      "kind": "live-music",
+      "title": "Sandor Y Su Mecanica: Cuban & traditional salsa, Musica Tipica, and folkloric music",
+      "occurrences": [
+        {
+          "start": "2027-01-17T03:30:00.000Z",
+          "end": "2027-01-17T05:30:00.000Z"
+        }
+      ],
+      "venue": "Bird & Beckett Books & Records",
+      "address": "653 Chenery Street, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": "Bernal Heights",
+      "zone": "sf-glen-park",
+      "lat": 37.7344,
+      "lng": -122.43298,
+      "cost": {
+        "free": false,
+        "minPerPerson": 25,
+        "maxPerPerson": 25,
+        "note": null
+      },
+      "rsvpRequired": true,
+      "setting": "inside",
+      "vibes": [
+        "romantic",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "A live Cuban and traditional salsa show at a Bernal-area bookshop, with a cover charge and BYOB.",
+      "url": "https://birdbeckett.com/event/sandor-y-su-mecanica_2027-01-16/",
+      "source": "bird-and-beckett",
+      "sponsored": false,
+      "firstSeen": "2026-12-26"
+    },
+    {
       "id": "ev-c8f402f146",
       "kind": "live-music",
       "title": "Ben Misterka and Collectivity",
@@ -3135,6 +3175,43 @@
       "firstSeen": "2026-12-22"
     },
     {
+      "id": "ev-543a6d8788",
+      "kind": "live-music",
+      "title": "Chris Aschman'S VOLCANIC BAND",
+      "occurrences": [
+        {
+          "start": "2027-01-22T04:00:00.000Z",
+          "end": "2027-01-22T07:59:00.000Z"
+        }
+      ],
+      "venue": "The Dawn Club",
+      "address": "10 Annie St, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "san-francisco",
+      "lat": 37.78788,
+      "lng": -122.40277,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "cozy",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "A trumpeter and steelpan player leads his own band at a jazz club.",
+      "url": "https://www.dawnclub.com/music/chris-aschman-and-sky-daddy-3l982",
+      "source": "dawn-club",
+      "sponsored": false,
+      "firstSeen": "2026-12-23"
+    },
+    {
       "id": "ev-bae6b905d8",
       "kind": "dance",
       "title": "Crazy Karaoke: SF's Wild New Thursday Night Party + $3 Shots",
@@ -3180,41 +3257,51 @@
       "firstSeen": "2026-12-25"
     },
     {
-      "id": "ev-543a6d8788",
-      "kind": "live-music",
-      "title": "Chris Aschman'S VOLCANIC BAND",
+      "id": "ev-2927679894",
+      "kind": "comedy-show",
+      "title": "\"Rush Hour Comedy Night\" w/ SFs Best Black & Asian Comedians",
       "occurrences": [
         {
-          "start": "2027-01-22T04:00:00.000Z",
-          "end": "2027-01-22T07:59:00.000Z"
+          "start": "2027-01-23T03:00:00.000Z",
+          "end": "2027-01-23T06:00:00.000Z"
+        },
+        {
+          "start": "2027-01-29T08:00:00.000Z"
+        },
+        {
+          "start": "2027-02-05T08:00:00.000Z"
+        },
+        {
+          "start": "2027-02-12T08:00:00.000Z"
+        },
+        {
+          "start": "2027-02-19T08:00:00.000Z"
         }
       ],
-      "venue": "The Dawn Club",
-      "address": "10 Annie St, San Francisco",
+      "venue": "The Function",
+      "address": "1414 Market Street, San Francisco",
       "city": "San Francisco",
-      "neighborhood": null,
-      "zone": "san-francisco",
-      "lat": 37.78788,
-      "lng": -122.40277,
+      "neighborhood": "Downtown",
+      "zone": "sf-union-square",
       "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": "RSVP Required"
       },
-      "rsvpRequired": false,
+      "rsvpRequired": true,
       "setting": "inside",
       "vibes": [
-        "cozy",
-        "social"
+        "social",
+        "chill"
       ],
       "minutes": null,
-      "dateScore": 7,
-      "summary": "A trumpeter and steelpan player leads his own band at a jazz club.",
-      "url": "https://www.dawnclub.com/music/chris-aschman-and-sky-daddy-3l982",
-      "source": "dawn-club",
+      "dateScore": 8,
+      "summary": "Free comedy night featuring well-known Black and Asian comedians at a downtown San Francisco venue, on several Friday dates.",
+      "url": "https://sf.funcheap.com/rush-hour-comedy-night-w-sfs-best-black-asian-comedians-the-function-151/",
+      "source": "funcheap",
       "sponsored": false,
-      "firstSeen": "2026-12-23"
+      "firstSeen": "2026-12-26"
     },
     {
       "id": "ev-ce3e933dff",

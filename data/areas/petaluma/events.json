@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T18:43:23.120Z",
+  "generatedAt": "2026-12-26T17:41:26.976Z",
   "events": [
     {
       "id": "ev-b45920c84a",
@@ -393,6 +393,75 @@
       "source": "aqus-community",
       "sponsored": false,
       "firstSeen": "2026-12-25"
+    },
+    {
+      "id": "ev-55a67df5a2",
+      "kind": "talk-lecture",
+      "title": "The Kickoff Social",
+      "occurrences": [
+        {
+          "start": "2027-01-16T21:00:00.000Z",
+          "end": "2027-01-16T23:00:00.000Z"
+        }
+      ],
+      "venue": "Aqus Café, 189 H Street, Petaluma, CA 94952",
+      "city": "Petaluma",
+      "neighborhood": null,
+      "zone": "pt-downtown-petaluma",
+      "cost": {
+        "free": true,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": true,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "Soccer fans gather at Aqus Cafe for coffee, drinks and talk before Match Day.",
+      "url": "https://www.aquscommunity.org/event/the-kickoff-social/",
+      "source": "aqus-community",
+      "sponsored": false,
+      "firstSeen": "2026-12-26"
+    },
+    {
+      "id": "ev-b3b2399d72",
+      "kind": "live-music",
+      "title": "Beth Hart 🔑",
+      "occurrences": [
+        {
+          "start": "2027-01-17T04:00:00.000Z"
+        }
+      ],
+      "venue": "Luther Burbank Center for the Arts",
+      "city": "Santa Rosa",
+      "neighborhood": null,
+      "zone": "pt-santa-rosa",
+      "lat": 38.49304,
+      "lng": -122.74931,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "romantic",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "Beth Hart performs live at the Luther Burbank Center in Santa Rosa.",
+      "url": "https://lutherburbankcenter.org/event/beth-hart27/",
+      "source": "lutherburbankcenter",
+      "sponsored": false,
+      "firstSeen": "2026-12-26"
     }
   ]
 }

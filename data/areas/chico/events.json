@@ -1,84 +1,6 @@
 {
-  "generatedAt": "2026-12-25T18:43:23.120Z",
+  "generatedAt": "2026-12-26T17:41:26.976Z",
   "events": [
-    {
-      "id": "ev-fa15c3b01c",
-      "kind": "dance",
-      "title": "DJ LeRoy Scott",
-      "occurrences": [
-        {
-          "start": "2026-12-26T05:00:00.000Z",
-          "end": "2026-12-26T07:59:00.000Z"
-        },
-        {
-          "start": "2027-01-01T05:00:00.000Z",
-          "end": "2027-01-01T07:59:00.000Z"
-        }
-      ],
-      "venue": "Feather Falls Brewing Co.",
-      "address": "3 Alverda Drive, Oroville",
-      "city": "Oroville",
-      "neighborhood": null,
-      "zone": "ch-oroville",
-      "lat": 39.46649,
-      "lng": -121.51779,
-      "cost": {
-        "free": true,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "active"
-      ],
-      "minutes": null,
-      "dateScore": 7,
-      "summary": "Free dance party with DJ LeRoy Scott in the Bow and Arrow Lounge at Feather Falls Brewing Co.",
-      "url": "https://featherfallscasino.com/events/dj-leroy-scott-87/",
-      "source": "featherfallscasino",
-      "sponsored": false,
-      "firstSeen": "2026-12-13"
-    },
-    {
-      "id": "ev-e239b81b1a",
-      "kind": "live-music-free",
-      "title": "Nathan Owens Detroit Motown Legends",
-      "occurrences": [
-        {
-          "start": "2026-12-26T06:00:00.000Z",
-          "end": "2026-12-26T07:59:00.000Z"
-        }
-      ],
-      "venue": "Feather Falls Brewing Co.",
-      "address": "3 Alverda Drive, Oroville",
-      "city": "Oroville",
-      "neighborhood": null,
-      "zone": "ch-oroville",
-      "lat": 39.46649,
-      "lng": -121.51779,
-      "cost": {
-        "free": true,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "romantic"
-      ],
-      "minutes": 120,
-      "dateScore": 8,
-      "summary": "Free Motown and soul revue by Nathan Owens at Feather Falls Brewing Co. on Christmas night.",
-      "url": "https://featherfallscasino.com/events/nathan-owens-detroit-motown-legends-2/",
-      "source": "featherfallscasino",
-      "sponsored": false,
-      "firstSeen": "2026-12-13"
-    },
     {
       "id": "ev-02ad1a9a9a",
       "kind": "dance",
@@ -195,6 +117,43 @@
       "summary": "Weekly trivia night at the Golden Beaver Distillery's Park Avenue Still House in Chico.",
       "url": "https://goldenbeaverdistillery.com/event/trivia-night-64/",
       "source": "goldenbeaverdistillery",
+      "sponsored": false,
+      "firstSeen": "2026-12-13"
+    },
+    {
+      "id": "ev-fa15c3b01c",
+      "kind": "dance",
+      "title": "DJ LeRoy Scott",
+      "occurrences": [
+        {
+          "start": "2027-01-01T05:00:00.000Z",
+          "end": "2027-01-01T07:59:00.000Z"
+        }
+      ],
+      "venue": "Feather Falls Brewing Co.",
+      "address": "3 Alverda Drive, Oroville",
+      "city": "Oroville",
+      "neighborhood": null,
+      "zone": "ch-oroville",
+      "lat": 39.46649,
+      "lng": -121.51779,
+      "cost": {
+        "free": true,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "active"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "Free dance party with DJ LeRoy Scott in the Bow and Arrow Lounge at Feather Falls Brewing Co.",
+      "url": "https://featherfallscasino.com/events/dj-leroy-scott-87/",
+      "source": "featherfallscasino",
       "sponsored": false,
       "firstSeen": "2026-12-13"
     },

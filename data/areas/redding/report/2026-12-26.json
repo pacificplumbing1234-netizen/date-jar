@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-26",
+  "area": "redding",
+  "startedAt": "2026-12-26T17:41:26.976Z",
+  "dry": false,
+  "model": "claude-haiku-5-5",
+  "pages": {
+    "asked": 0,
+    "times": 0,
+    "prices": 0,
+    "places": 0,
+    "matched": 0,
+    "again": 0,
+    "off": 0,
+    "notAllowed": 0,
+    "failed": 0,
+    "waiting": 0
+  },
+  "counts": {
+    "inbox": 0,
+    "undated": 0,
+    "past": 0,
+    "tooFar": 0,
+    "hidden": 0,
+    "confirmedRules": 0,
+    "listings": 0
+  },
+  "newEvents": [],
+  "rejected": [],
+  "confirmedRules": [],
+  "unknownZones": [],
+  "totals": {
+    "events": 11,
+    "next14Days": 9
+  },
+  "usage": {
+    "calls": 4,
+    "inputTokens": 4669,
+    "outputTokens": 8422,
+    "cacheReadTokens": 0,
+    "cacheWriteTokens": 14466,
+    "estimatedCostUsd": 0.0065
+  },
+  "warnings": [
+    "only 9 date-worthy events in the next 14 days (target 25). If this lasts three days, add sources before loosening the bar."
+  ],
+  "finishedAt": "2026-12-26T17:42:29.238Z"
+}
