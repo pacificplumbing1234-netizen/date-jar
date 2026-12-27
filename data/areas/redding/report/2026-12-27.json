@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-27",
+  "area": "redding",
+  "startedAt": "2026-12-27T18:04:16.284Z",
+  "dry": false,
+  "model": "claude-haiku-5-5",
+  "tag": {
+    "input": 3,
+    "batches": 1,
+    "failedBatches": 0,
+    "skipped": 0,
+    "tagged": 3,
+    "kept": 1
+  },
+  "pages": {
+    "asked": 1,
+    "times": 0,
+    "prices": 0,
+    "places": 1,
+    "matched": 0,
+    "again": 0,
+    "off": 0,
+    "notAllowed": 0,
+    "failed": 0,
+    "waiting": 0
+  },
+  "counts": {
+    "inbox": 4,
+    "undated": 0,
+    "past": 0,
+    "tooFar": 0,
+    "hidden": 0,
+    "confirmedRules": 0,
+    "listings": 4
+  },
+  "newEvents": [
+    "6 [game-cafe] RAGE: Redding Area Gaming Enthusiasts Meetup (rd-redding)"
+  ],
+  "rejected": [
+    "2 Prescription Pets: No details given; not clearly a date",
+    "1 Saturday \"Farmers Market\" River Park: Red Bluff is outside Shasta County"
+  ],
+  "confirmedRules": [],
+  "unknownZones": [],
+  "totals": {
+    "events": 10,
+    "next14Days": 8
+  },
+  "usage": {
+    "calls": 5,
+    "inputTokens": 6433,
+    "outputTokens": 17109,
+    "cacheReadTokens": 0,
+    "cacheWriteTokens": 18079,
+    "estimatedCostUsd": 0.0115
+  },
+  "warnings": [
+    "only 8 date-worthy events in the next 14 days (target 25). If this lasts three days, add sources before loosening the bar."
+  ],
+  "finishedAt": "2026-12-27T18:05:48.603Z"
+}

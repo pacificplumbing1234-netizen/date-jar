@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T17:41:26.976Z",
+  "generatedAt": "2026-12-27T18:04:16.284Z",
   "events": [
     {
       "id": "ev-2e21819510",
@@ -7,7 +7,7 @@
       "title": "Calli: The Art of Xicanx Peoples",
       "occurrences": [
         {
-          "start": "2026-12-26T08:00:00.000Z"
+          "start": "2026-12-27T08:00:00.000Z"
         }
       ],
       "venue": "Oakland Museum of California",
@@ -37,48 +37,10 @@
       "firstSeen": "2026-12-20"
     },
     {
-      "id": "ev-5c46494511",
-      "kind": "holiday-market-lights",
-      "title": "Nights of Wonder 2026: SF's Free Holiday Market Under the Redwoods",
-      "occurrences": [
-        {
-          "start": "2026-12-26T08:00:00.000Z"
-        }
-      ],
-      "venue": "Under the Redwoods",
-      "address": "Clay Street between Montgomery and Sansome, San Francisco",
-      "city": "SF",
-      "neighborhood": null,
-      "zone": "san-francisco",
-      "cost": {
-        "free": true,
-        "minPerPerson": 0,
-        "maxPerPerson": 0,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "outside",
-      "vibes": [
-        "social",
-        "chill"
-      ],
-      "minutes": null,
-      "dateScore": 9,
-      "summary": "Free holiday night market under the redwoods, open on several nights in December.",
-      "url": "https://sf.funcheap.com/nights-of-wonder-2026-sfs-free-holiday-market-under-the-redwoods-dec-10-27/",
-      "source": "funcheap",
-      "sponsored": false,
-      "firstSeen": "2026-12-15"
-    },
-    {
       "id": "ev-75aa5e0564",
       "kind": "guided-walk",
       "title": "Christmas Weekend 2026: 40 Free Guided Walking Tours in SF",
       "occurrences": [
-        {
-          "start": "2026-12-26T17:30:00.000Z",
-          "end": "2026-12-26T22:30:00.000Z"
-        },
         {
           "start": "2026-12-27T08:00:00.000Z"
         }
@@ -109,194 +71,10 @@
       "firstSeen": "2026-12-24"
     },
     {
-      "id": "ev-261d782251",
-      "kind": "talk-lecture",
-      "title": "Gallery Chats at OMCA",
-      "occurrences": [
-        {
-          "start": "2026-12-26T21:00:00.000Z",
-          "end": "2026-12-26T23:00:00.000Z"
-        }
-      ],
-      "venue": "Oakland Museum of California",
-      "address": "1000 Oak St., Oakland",
-      "city": "Oakland",
-      "neighborhood": null,
-      "zone": "oakland-chinatown",
-      "lat": 37.7981254,
-      "lng": -122.2645611,
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "chill",
-        "social"
-      ],
-      "minutes": null,
-      "dateScore": 7,
-      "summary": "Gallery talks where museum facilitators answer your questions about the displays.",
-      "url": "https://www.visitoakland.com/event/gallery-chats-at-omca/33286/",
-      "source": "visit-oakland",
-      "sponsored": false,
-      "firstSeen": "2026-12-21"
-    },
-    {
-      "id": "ev-81a98b79a0",
-      "kind": "theater",
-      "title": "Street Magic Live",
-      "occurrences": [
-        {
-          "start": "2026-12-26T22:00:00.000Z",
-          "end": "2026-12-26T23:00:00.000Z"
-        }
-      ],
-      "venue": "Church of Clown",
-      "address": "2400 Bayshore Blvd",
-      "city": null,
-      "neighborhood": null,
-      "zone": "unknown",
-      "cost": {
-        "free": false,
-        "minPerPerson": 20,
-        "maxPerPerson": 20,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "either",
-      "vibes": [
-        "social",
-        "chill"
-      ],
-      "minutes": null,
-      "dateScore": 7,
-      "summary": "A live street magic show for the awkward holiday week, offering a playful night out for two.",
-      "url": "https://sf.funcheap.com/street-magic-live/",
-      "source": "funcheap",
-      "sponsored": false,
-      "firstSeen": "2026-12-24"
-    },
-    {
-      "id": "ev-e27c6d52fd",
-      "kind": "seasonal",
-      "title": "Oakland Kwanzaa Gathering 2026",
-      "occurrences": [
-        {
-          "start": "2026-12-26T22:00:00.000Z",
-          "end": "2026-12-27T00:00:00.000Z"
-        }
-      ],
-      "venue": "African American Museum and Library",
-      "address": "659 14th St., Oakland",
-      "city": "Oakland",
-      "neighborhood": null,
-      "zone": "oakland",
-      "lat": 37.8061383,
-      "lng": -122.2764199,
-      "cost": {
-        "free": true,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "either",
-      "vibes": [
-        "cozy",
-        "social"
-      ],
-      "minutes": null,
-      "dateScore": 7,
-      "summary": "An intergenerational community Kwanzaa celebration honoring tradition and the generations keeping it alive.",
-      "url": "https://www.visitoakland.com/event/oakland-kwanzaa-gathering-2026/36286/",
-      "source": "visit-oakland",
-      "sponsored": false,
-      "firstSeen": "2026-12-21"
-    },
-    {
-      "id": "ev-62cfb5bcac",
-      "kind": "roller-skating",
-      "title": "Saturdays in the Zone: BCZ Community Skate!",
-      "occurrences": [
-        {
-          "start": "2026-12-26T23:00:00.000Z",
-          "end": "2026-12-27T02:00:00.000Z"
-        }
-      ],
-      "venue": "Liberation Park",
-      "address": "7701 Foothill Boulevard, Oakland",
-      "city": "Oakland",
-      "neighborhood": null,
-      "zone": "downtown-san-leandro",
-      "lat": 37.7413764,
-      "lng": -122.1459219,
-      "cost": {
-        "free": true,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": true,
-      "setting": "outside",
-      "vibes": [
-        "active",
-        "social"
-      ],
-      "minutes": null,
-      "dateScore": 6,
-      "summary": "Weekly community skate in Liberation Park, weather permitting, with music and open skating.",
-      "url": "https://www.visitoakland.com/event/saturdays-in-the-zone%3a-bcz-community-skate!/34051/",
-      "source": "visit-oakland",
-      "sponsored": false,
-      "firstSeen": "2026-12-21"
-    },
-    {
-      "id": "ev-400f621c2f",
-      "kind": "seasonal",
-      "title": "Kwanzaa Celebration",
-      "occurrences": [
-        {
-          "start": "2026-12-27T00:00:00.000Z",
-          "end": "2026-12-27T03:00:00.000Z"
-        }
-      ],
-      "venue": "East Bay Church of Religious Science",
-      "city": "Oakland",
-      "neighborhood": null,
-      "zone": "temescal",
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "cozy"
-      ],
-      "minutes": null,
-      "dateScore": 6,
-      "summary": "A Kwanzaa celebration with music, food and cultural traditions for all ages in Oakland.",
-      "url": "https://temescaldistrict.org/events/kwanzaa-celebration/",
-      "source": "temescal-district",
-      "sponsored": false,
-      "firstSeen": "2026-12-15"
-    },
-    {
       "id": "ev-2be0c05901",
       "kind": "festival",
       "title": "SF's 20th Annual City-Wide Kwanzaa Celebration",
       "occurrences": [
-        {
-          "start": "2026-12-27T02:00:00.000Z",
-          "end": "2026-12-27T06:00:00.000Z"
-        },
         {
           "start": "2026-12-27T08:00:00.000Z"
         },
@@ -339,225 +117,6 @@
       "source": "funcheap",
       "sponsored": true,
       "firstSeen": "2026-12-12"
-    },
-    {
-      "id": "ev-e1e4ee494f",
-      "kind": "comedy-show",
-      "title": "Comedy Machine",
-      "occurrences": [
-        {
-          "start": "2026-12-27T03:00:00.000Z"
-        }
-      ],
-      "venue": "Quinn's Lighthouse",
-      "address": "1951 Embarcadero, Oakland",
-      "city": "Oakland",
-      "neighborhood": null,
-      "zone": "alameda",
-      "lat": 37.7813531,
-      "lng": -122.2437818,
-      "cost": {
-        "free": false,
-        "minPerPerson": 25,
-        "maxPerPerson": 25,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "chill"
-      ],
-      "minutes": null,
-      "dateScore": 8,
-      "summary": "Standup comedy night with a lineup of real comedians, voted best in the East Bay.",
-      "url": "https://www.visitoakland.com/event/comedy-machine/36240/",
-      "source": "visit-oakland",
-      "sponsored": false,
-      "firstSeen": "2026-12-21"
-    },
-    {
-      "id": "ev-760ce68ac9",
-      "kind": "live-music",
-      "title": "DJ QUIK WITH BAND",
-      "occurrences": [
-        {
-          "start": "2026-12-27T03:00:00.000Z"
-        }
-      ],
-      "venue": "Yoshi's Jazz Club & Japanese Restaurant",
-      "address": "510 Embarcadero West, Oakland",
-      "city": "Oakland",
-      "neighborhood": null,
-      "zone": "jack-london-square",
-      "lat": 37.7962134,
-      "lng": -122.2786053,
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "active"
-      ],
-      "minutes": null,
-      "dateScore": 8,
-      "summary": "DJ Quik, a famous West Coast producer and rapper, performs with a live band.",
-      "url": "https://www.visitoakland.com/event/dj-quik-with-band/36250/",
-      "source": "visit-oakland",
-      "sponsored": false,
-      "firstSeen": "2026-12-21"
-    },
-    {
-      "id": "ev-d91420d280",
-      "kind": "comedy-show",
-      "title": "Oakland Improv - All Out Comedy Presents: Challenge Tonight!",
-      "occurrences": [
-        {
-          "start": "2026-12-27T03:30:00.000Z",
-          "end": "2026-12-27T05:00:00.000Z"
-        }
-      ],
-      "venue": "All Out Comedy Theater",
-      "address": "2550 Telegraph Ave., Oakland",
-      "city": "Oakland",
-      "neighborhood": null,
-      "zone": "uptown-oakland",
-      "lat": 37.8152215,
-      "lng": -122.2679707,
-      "cost": {
-        "free": false,
-        "minPerPerson": 12,
-        "maxPerPerson": 12,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "chill"
-      ],
-      "minutes": null,
-      "dateScore": 8,
-      "summary": "Fast, unscripted short-form improv from the Main Stage players, built on audience suggestions.",
-      "url": "https://www.visitoakland.com/event/oakland-improv-all-out-comedy-presents%3a-challenge-tonight!/32382/",
-      "source": "visit-oakland",
-      "sponsored": false,
-      "firstSeen": "2026-12-21"
-    },
-    {
-      "id": "ev-113945cb96",
-      "kind": "comedy-show",
-      "title": "All Out Comedy Soft Opening Shows",
-      "occurrences": [
-        {
-          "start": "2026-12-27T04:00:00.000Z",
-          "end": "2026-12-27T05:30:00.000Z"
-        }
-      ],
-      "venue": "All Out Comedy Theater",
-      "address": "2550 Telegraph Avenue, Oakland",
-      "city": "Oakland",
-      "neighborhood": null,
-      "zone": "uptown-oakland",
-      "lat": 37.8152215,
-      "lng": -122.2679707,
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "chill"
-      ],
-      "minutes": null,
-      "dateScore": 8,
-      "summary": "Fast, unscripted improv from the Main Stage cast of a new Oakland comedy club.",
-      "url": "https://www.visitoakland.com/event/all-out-comedy-soft-opening-shows/29734/",
-      "source": "visit-oakland",
-      "sponsored": false,
-      "firstSeen": "2026-12-21"
-    },
-    {
-      "id": "ev-10931b933b",
-      "kind": "comedy-show",
-      "title": "Critical Hit Comedy",
-      "occurrences": [
-        {
-          "start": "2026-12-27T04:00:00.000Z",
-          "end": "2026-12-27T06:00:00.000Z"
-        }
-      ],
-      "venue": "Critical Hit Comedy",
-      "address": "4920 Telegraph Avenue Suite B, Oakland",
-      "city": "Oakland",
-      "neighborhood": null,
-      "zone": "temescal",
-      "lat": 37.8361963,
-      "lng": -122.2622427,
-      "cost": {
-        "free": false,
-        "minPerPerson": 12,
-        "maxPerPerson": 15,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "chill"
-      ],
-      "minutes": null,
-      "dateScore": 8,
-      "summary": "Weekly Saturday standup show with new comers and visiting headliners.",
-      "url": "https://www.visitoakland.com/event/critical-hit-comedy/32331/",
-      "source": "visit-oakland",
-      "sponsored": false,
-      "firstSeen": "2026-12-21"
-    },
-    {
-      "id": "ev-bc5d6dcbc6",
-      "kind": "comedy-show",
-      "title": "The (Not So) Late Show",
-      "occurrences": [
-        {
-          "start": "2026-12-27T05:00:00.000Z"
-        }
-      ],
-      "venue": "Quinn's Lighthouse",
-      "address": "1951 Embarcadero, Oakland",
-      "city": "Oakland",
-      "neighborhood": null,
-      "zone": "alameda",
-      "lat": 37.7813531,
-      "lng": -122.2437818,
-      "cost": {
-        "free": false,
-        "minPerPerson": 25,
-        "maxPerPerson": 25,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "chill"
-      ],
-      "minutes": null,
-      "dateScore": 8,
-      "summary": "Standup comedy night with a lineup of real comedians, voted best in the East Bay.",
-      "url": "https://www.visitoakland.com/event/the-(not-so)-late-show/36239/",
-      "source": "visit-oakland",
-      "sponsored": false,
-      "firstSeen": "2026-12-21"
     },
     {
       "id": "ev-2566592aa9",
@@ -700,6 +259,42 @@
       "source": "funcheap",
       "sponsored": false,
       "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "ev-760ce68ac9",
+      "kind": "live-music",
+      "title": "DJ QUIK WITH BAND",
+      "occurrences": [
+        {
+          "start": "2026-12-28T03:00:00.000Z"
+        }
+      ],
+      "venue": "Yoshi's Jazz Club & Japanese Restaurant",
+      "address": "510 Embarcadero West, Oakland",
+      "city": "Oakland",
+      "neighborhood": null,
+      "zone": "jack-london-square",
+      "lat": 37.7962134,
+      "lng": -122.2786053,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "active"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "DJ Quik, a famous West Coast producer and rapper, performs with a live band.",
+      "url": "https://www.visitoakland.com/event/dj-quik-with-band/36250/",
+      "source": "visit-oakland",
+      "sponsored": false,
+      "firstSeen": "2026-12-21"
     },
     {
       "id": "ev-e17e2ce0e1",
@@ -854,42 +449,6 @@
       "firstSeen": "2026-12-25"
     },
     {
-      "id": "ev-ab8b262a4f",
-      "kind": "live-music",
-      "title": "Boney James",
-      "occurrences": [
-        {
-          "start": "2026-12-31T03:30:00.000Z"
-        }
-      ],
-      "venue": "Yoshi's Jazz Club & Japanese Restaurant",
-      "address": "510 Embarcadero West, Oakland",
-      "city": "Oakland",
-      "neighborhood": null,
-      "zone": "jack-london-square",
-      "lat": 37.7962134,
-      "lng": -122.2786053,
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "romantic",
-        "social"
-      ],
-      "minutes": null,
-      "dateScore": 7,
-      "summary": "Saxophonist Boney James plays contemporary jazz shaped by R&B in Oakland.",
-      "url": "https://www.visitoakland.com/event/boney-james/36253/",
-      "source": "visit-oakland",
-      "sponsored": false,
-      "firstSeen": "2026-12-26"
-    },
-    {
       "id": "ev-efd3b0aab7",
       "kind": "food-truck-night",
       "title": "Wednesday Locals Night Out",
@@ -922,6 +481,42 @@
       "dateScore": 6,
       "summary": "Weekly Wednesday evening night out with AfroCaribbean and Jamaican food, drinks at 10% off, and DJ music.",
       "url": "https://www.visitoakland.com/event/wednesday-locals-night-out/32979/",
+      "source": "visit-oakland",
+      "sponsored": false,
+      "firstSeen": "2026-12-26"
+    },
+    {
+      "id": "ev-ab8b262a4f",
+      "kind": "live-music",
+      "title": "Boney James",
+      "occurrences": [
+        {
+          "start": "2026-12-31T03:30:00.000Z"
+        }
+      ],
+      "venue": "Yoshi's Jazz Club & Japanese Restaurant",
+      "address": "510 Embarcadero West, Oakland",
+      "city": "Oakland",
+      "neighborhood": null,
+      "zone": "jack-london-square",
+      "lat": 37.7962134,
+      "lng": -122.2786053,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "romantic",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "Saxophonist Boney James plays contemporary jazz shaped by R&B in Oakland.",
+      "url": "https://www.visitoakland.com/event/boney-james/36253/",
       "source": "visit-oakland",
       "sponsored": false,
       "firstSeen": "2026-12-26"
@@ -1001,6 +596,116 @@
       "source": "lawrence-hall-of-science",
       "sponsored": false,
       "firstSeen": "2026-12-13"
+    },
+    {
+      "id": "ev-8622dbfed4",
+      "kind": "dinner-out",
+      "title": "Bardo NYE Dinner",
+      "occurrences": [
+        {
+          "start": "2027-01-01T01:00:00.000Z",
+          "end": "2027-01-01T09:00:00.000Z"
+        }
+      ],
+      "venue": "Bardo",
+      "address": "3343 Lakeshore Ave, Oakland",
+      "city": "Oakland",
+      "neighborhood": null,
+      "zone": "grand-lake",
+      "lat": 37.8112057,
+      "lng": -122.2435645,
+      "cost": {
+        "free": false,
+        "minPerPerson": 130,
+        "maxPerPerson": 130,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "romantic",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "New Year's Eve dinner with amuse bouche, appetizers, entree and dessert, plus a midnight countdown.",
+      "url": "https://www.visitoakland.com/event/bardo-nye-dinner/36287/",
+      "source": "visit-oakland",
+      "sponsored": false,
+      "firstSeen": "2026-12-27"
+    },
+    {
+      "id": "ev-9e91279d63",
+      "kind": "live-music",
+      "title": "Boney James - Oakland",
+      "occurrences": [
+        {
+          "start": "2027-01-01T07:00:00.000Z",
+          "end": "2027-01-01T09:00:00.000Z"
+        }
+      ],
+      "venue": "Yoshi's",
+      "address": "510 Embarcadero West, Oakland",
+      "city": "Oakland",
+      "neighborhood": null,
+      "zone": "jack-london-square",
+      "lat": 37.7962134,
+      "lng": -122.2786053,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "romantic",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "Smooth jazz and R&B from Boney James on New Year's Eve at Yoshi's in Oakland.",
+      "url": "https://www.visitoakland.com/event/boney-james-oakland/36305/",
+      "source": "visit-oakland",
+      "sponsored": false,
+      "firstSeen": "2026-12-27"
+    },
+    {
+      "id": "ev-2ccad7eaf8",
+      "kind": "dance",
+      "title": "Nuvo Noir NYE 2027",
+      "occurrences": [
+        {
+          "start": "2027-01-01T04:00:00.000Z"
+        }
+      ],
+      "venue": "Geoffrey's Inner Circle",
+      "address": "410 14th Street Suite 2, Oakland",
+      "city": "Oakland",
+      "neighborhood": null,
+      "zone": "oakland",
+      "lat": 37.8040762,
+      "lng": -122.2701957,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "active"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "A big New Year's Eve party at Geoffrey's Inner Circle, back by popular demand.",
+      "url": "https://www.visitoakland.com/event/nuvo-noir-nye-2027/36267/",
+      "source": "visit-oakland",
+      "sponsored": false,
+      "firstSeen": "2026-12-27"
     },
     {
       "id": "ev-dd8ab472b3",
@@ -1107,6 +812,43 @@
       "firstSeen": "2026-12-15"
     },
     {
+      "id": "ev-abe736c269",
+      "kind": "dinner-out",
+      "title": "Nine Is the New Midnight: New Year's Eve at alaMar Dominican Kitchen",
+      "occurrences": [
+        {
+          "start": "2027-01-01T02:00:00.000Z",
+          "end": "2027-01-01T06:00:00.000Z"
+        }
+      ],
+      "venue": "alaMar Dominican Kitchen",
+      "address": "100 Grand Ave, Suite 111, Oakland",
+      "city": "Oakland",
+      "neighborhood": null,
+      "zone": "uptown-oakland",
+      "lat": 37.8115,
+      "lng": -122.264514,
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "romantic"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "Dominican-style New Year's Eve party dinner at alaMar Dominican Kitchen in Oakland.",
+      "url": "https://www.visitoakland.com/event/nine-is-the-new-midnight%3a-new-years-eve-at-alamar-dominican-kitchen/36324/",
+      "source": "visit-oakland",
+      "sponsored": false,
+      "firstSeen": "2026-12-27"
+    },
+    {
       "id": "ev-df0740a406",
       "kind": "comedy-show",
       "title": "$10 Tix: SF's New Year's Eve Comedy Bash 2027 + FREE After Party",
@@ -1207,6 +949,116 @@
       "source": "funcheap",
       "sponsored": false,
       "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "ev-d5e6e3249e",
+      "kind": "food-truck-night",
+      "title": "Friday Nights at OMCA with Off The Grid",
+      "occurrences": [
+        {
+          "start": "2027-01-02T01:00:00.000Z",
+          "end": "2027-01-02T05:00:00.000Z"
+        }
+      ],
+      "venue": "Oakland Museum of California",
+      "address": "1000 Oak St., Oakland",
+      "city": "Oakland",
+      "neighborhood": null,
+      "zone": "oakland-chinatown",
+      "lat": 37.7981254,
+      "lng": -122.2645611,
+      "cost": {
+        "free": true,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "either",
+      "vibes": [
+        "social",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 9,
+      "summary": "Weekly Friday night at OMCA with live music, hands-on activities and Off the Grid food trucks.",
+      "url": "https://www.visitoakland.com/event/friday-nights-at-omca-with-off-the-grid/32416/",
+      "source": "visit-oakland",
+      "sponsored": false,
+      "firstSeen": "2026-12-27"
+    },
+    {
+      "id": "ev-3635c947e7",
+      "kind": "live-music",
+      "title": "Karaoke Night with Root'd in the 510",
+      "occurrences": [
+        {
+          "start": "2027-01-02T02:00:00.000Z",
+          "end": "2027-01-02T05:00:00.000Z"
+        }
+      ],
+      "venue": "Root'd in the 510",
+      "address": "4444 Telegraph Ave, Oakland",
+      "city": "Oakland",
+      "neighborhood": null,
+      "zone": "temescal",
+      "lat": 37.8329508,
+      "lng": -122.2629628,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": "Make a purchase inside the store."
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "A 21 and over karaoke night every fourth Friday at Root'd in the 510 in Oakland.",
+      "url": "https://www.visitoakland.com/event/karaoke-night-with-rootd-in-the-510/33676/",
+      "source": "visit-oakland",
+      "sponsored": false,
+      "firstSeen": "2026-12-27"
+    },
+    {
+      "id": "ev-efaebc1ac4",
+      "kind": "game-cafe",
+      "title": "Puff N Paint 🖌",
+      "occurrences": [
+        {
+          "start": "2027-01-02T01:30:00.000Z",
+          "end": "2027-01-02T03:30:00.000Z"
+        }
+      ],
+      "venue": "4444 Telegraph Ave",
+      "address": "4444 Telegraph Ave, Oakland",
+      "city": "Oakland",
+      "neighborhood": null,
+      "zone": "temescal",
+      "lat": 37.8329482,
+      "lng": -122.2629814,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "cozy"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "Creative evening of painting at 4444 Telegraph Ave, for beginners and seasoned painters alike.",
+      "url": "https://www.visitoakland.com/event/puff-n-paint-%f0%9f%96%8c/35789/",
+      "source": "visit-oakland",
+      "sponsored": false,
+      "firstSeen": "2026-12-27"
     },
     {
       "id": "hand-bpw-2027-01-01",
@@ -1863,6 +1715,43 @@
       "firstSeen": "2026-12-26"
     },
     {
+      "id": "ev-afb5ce9597",
+      "kind": "theater",
+      "title": "The Emigrants",
+      "occurrences": [
+        {
+          "start": "2027-01-10T21:00:00.000Z",
+          "end": "2027-01-11T00:15:00.000Z"
+        }
+      ],
+      "venue": "BAMPFA",
+      "address": "2155 Center Street, Berkeley",
+      "city": "Berkeley",
+      "neighborhood": null,
+      "zone": "downtown-berkeley",
+      "lat": 37.87095,
+      "lng": -122.2664,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": true,
+      "setting": "inside",
+      "vibes": [
+        "cozy",
+        "romantic"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "Liv Ullmann and Max von Sydow star in a sweeping Swedish migration story screening at BAMPFA.",
+      "url": "https://bampfa.org/event/emigrants",
+      "source": "bampfa",
+      "sponsored": false,
+      "firstSeen": "2026-12-27"
+    },
+    {
       "id": "ev-076a42d684",
       "kind": "dance",
       "title": "Erik Hoffman Bon Voyage Party: Cavalcade of Callers",
@@ -1897,6 +1786,43 @@
       "source": "bacds-berkeley-contra",
       "sponsored": false,
       "firstSeen": "2026-12-20"
+    },
+    {
+      "id": "ev-5d8a17f899",
+      "kind": "theater",
+      "title": "Metropolis",
+      "occurrences": [
+        {
+          "start": "2027-01-11T01:00:00.000Z",
+          "end": "2027-01-11T03:30:00.000Z"
+        }
+      ],
+      "venue": "BAMPFA",
+      "address": "2155 Center Street, Berkeley",
+      "city": "Berkeley",
+      "neighborhood": null,
+      "zone": "downtown-berkeley",
+      "lat": 37.87095,
+      "lng": -122.2664,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": true,
+      "setting": "inside",
+      "vibes": [
+        "cozy",
+        "adventurous"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "Fritz Lang's futuristic science fiction film screens at BAMPFA in Berkeley.",
+      "url": "https://bampfa.org/event/metropolis",
+      "source": "bampfa",
+      "sponsored": false,
+      "firstSeen": "2026-12-27"
     },
     {
       "id": "ev-2a0a956cc4",
@@ -2370,6 +2296,53 @@
       "source": "funcheap",
       "sponsored": false,
       "firstSeen": "2026-12-26"
+    },
+    {
+      "id": "ev-618ac63e7a",
+      "kind": "comedy-show",
+      "title": "\"Crazy Funny Asians\" Free Comedy Showcase",
+      "occurrences": [
+        {
+          "start": "2027-01-24T03:00:00.000Z",
+          "end": "2027-01-24T06:30:00.000Z"
+        },
+        {
+          "start": "2027-01-30T08:00:00.000Z"
+        },
+        {
+          "start": "2027-02-06T08:00:00.000Z"
+        },
+        {
+          "start": "2027-02-13T08:00:00.000Z"
+        },
+        {
+          "start": "2027-02-20T08:00:00.000Z"
+        }
+      ],
+      "venue": "The Function",
+      "address": "1414 Market Street, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": "Downtown",
+      "zone": "sf-union-square",
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": null
+      },
+      "rsvpRequired": true,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 9,
+      "summary": "Free comedy showcase on Saturday nights in downtown San Francisco through February 2027.",
+      "url": "https://sf.funcheap.com/crazy-funny-asians-free-comedy-showcase-sf-114/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2026-12-27"
     },
     {
       "id": "hand-bpw-2027-01-23",

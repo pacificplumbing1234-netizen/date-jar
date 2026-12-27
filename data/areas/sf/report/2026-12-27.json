@@ -1,0 +1,83 @@
+{
+  "date": "2026-12-27",
+  "area": "sf",
+  "startedAt": "2026-12-27T18:04:16.284Z",
+  "dry": false,
+  "model": "claude-haiku-5-5",
+  "tag": {
+    "input": 21,
+    "batches": 1,
+    "failedBatches": 0,
+    "skipped": 0,
+    "tagged": 21,
+    "kept": 16
+  },
+  "pages": {
+    "asked": 10,
+    "times": 1,
+    "prices": 3,
+    "places": 5,
+    "matched": 13,
+    "again": 3,
+    "off": 0,
+    "notAllowed": 0,
+    "failed": 0,
+    "waiting": 0
+  },
+  "counts": {
+    "inbox": 39,
+    "undated": 0,
+    "past": 0,
+    "tooFar": 4,
+    "hidden": 0,
+    "confirmedRules": 5,
+    "listings": 30
+  },
+  "newEvents": [
+    "6 [theater] Naza Movie Screening (sf-mission)",
+    "7 [talk-lecture] On darkness and dance floors with author Julie Calderon and filmaker H.P. Mendoza (sf-mission)",
+    "6 [talk-lecture] Ali Dadgar Art Talk (sf-mission)",
+    "6 [talk-lecture] Molcajete Poets reading and open mic (sf-mission)",
+    "7 [talk-lecture] Speaking Axolotl (sf-mission)",
+    "6 [talk-lecture] SF BAY AREA TATREEZ CIRCLE (sf-mission)",
+    "8 [talk-lecture] Kitchen Table featuring Adrienne Chung, Azucena Rasilla, & Genny Lim (sf-mission)",
+    "6 [game-cafe] No Kings No Queens Chess Club (sf-mission)",
+    "7 [gallery-opening] Opening for \"Precious Mundane\" solo art show Ali Dadgar (sf-mission)",
+    "6 [seasonal] Embers in the Dark: Incense Crafting Workshop for Winter (sf-golden-gate-park)",
+    "6 [talk-lecture] Simplifying for Successful Painting (sf-golden-gate-park)",
+    "6 [live-music] 2nd Sunday Serenades (san-francisco)",
+    "8 [live-music] Vince Lateano Trio (sf-glen-park)",
+    "7 [talk-lecture] Tate Swindell/Thomas Antonic on Allen Ginsberg/William Burroughs (sf-glen-park)",
+    "8 [live-music-free] MACY BLACKMAN (sf-fillmore)",
+    "7 [comedy-show] \"Crazy Funny Asians\" Free Comedy Showcase (sf-union-square)"
+  ],
+  "rejected": [
+    "4 Drop In Block Printing Workshop with Fernando Marti: Recurring printmaking series, not a single date.",
+    "4 CICATRICES A space to share the stories behind the scars.: Women's health sharing circle, not a couple's outing.",
+    "3 Zapatista Communiqué Reading Circles: Part 2: Political reading circle for a movement, not a date.",
+    "3 Kinam y Sabiduría Tolteca: Multi-week class series.",
+    "3 Our Third Act: Conversation on Longevity, Aging, & the Journey Ahead.: Senior-focused talk on aging and grief, not date fare"
+  ],
+  "confirmedRules": [
+    "sf-medicine-for-nightmares-friday-music 2027-01-29",
+    "sf-medicine-for-nightmares-friday-music 2027-01-22",
+    "sf-medicine-for-nightmares-friday-music 2027-01-15",
+    "sf-medicine-for-nightmares-friday-music 2027-01-08",
+    "sf-medicine-for-nightmares-friday-music 2027-01-01"
+  ],
+  "unknownZones": [],
+  "totals": {
+    "events": 114,
+    "next14Days": 63
+  },
+  "usage": {
+    "calls": 7,
+    "inputTokens": 12776,
+    "outputTokens": 29492,
+    "cacheReadTokens": 7232,
+    "cacheWriteTokens": 18079,
+    "estimatedCostUsd": 0.0184
+  },
+  "warnings": [],
+  "finishedAt": "2026-12-27T18:07:45.774Z"
+}

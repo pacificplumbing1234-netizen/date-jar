@@ -1,116 +1,6 @@
 {
-  "generatedAt": "2026-12-26T17:41:26.976Z",
+  "generatedAt": "2026-12-27T18:04:16.284Z",
   "events": [
-    {
-      "id": "ev-d7871e9674",
-      "kind": "dance",
-      "title": "Hyperpop 'N Lollipops",
-      "occurrences": [
-        {
-          "start": "2026-12-26T08:00:00.000Z"
-        }
-      ],
-      "venue": "The Dip",
-      "city": "Redding",
-      "neighborhood": null,
-      "zone": "rd-redding",
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "active"
-      ],
-      "minutes": null,
-      "dateScore": 6,
-      "summary": "A hyperpop music night at The Dip in Redding, with no further details given.",
-      "url": "https://visitredding.com/events-in-redding-ca/hyperpop-n-lollipops/",
-      "source": "visitredding",
-      "sponsored": false,
-      "firstSeen": "2026-12-24"
-    },
-    {
-      "id": "ev-d2542d6cd2",
-      "kind": "farmers-market",
-      "title": "Redding Certified Farmer's Market",
-      "occurrences": [
-        {
-          "start": "2026-12-26T15:30:00.000Z",
-          "end": "2026-12-26T20:00:00.000Z"
-        },
-        {
-          "start": "2027-01-02T15:30:00.000Z",
-          "end": "2027-01-02T20:00:00.000Z"
-        },
-        {
-          "start": "2027-01-09T15:30:00.000Z",
-          "end": "2027-01-09T20:00:00.000Z"
-        }
-      ],
-      "venue": "Redding City Hall",
-      "address": "777 Cypress Street, Redding",
-      "city": "Redding",
-      "neighborhood": null,
-      "zone": "rd-redding",
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "either",
-      "vibes": [
-        "chill",
-        "social"
-      ],
-      "minutes": null,
-      "dateScore": 6,
-      "summary": "A certified farmers market at Redding City Hall on Saturdays in late December.",
-      "url": "https://shastascout.org/event/redding-certified-farmers-market/2026-12-19/",
-      "source": "shastascout",
-      "sponsored": false,
-      "firstSeen": "2026-12-13"
-    },
-    {
-      "id": "ev-a0bc68d61f",
-      "kind": "botanical-garden",
-      "title": "Guided Garden Walk",
-      "occurrences": [
-        {
-          "start": "2026-12-26T18:00:00.000Z",
-          "end": "2026-12-26T19:00:00.000Z"
-        }
-      ],
-      "venue": "Botanical Garden West Gate at Turtle Bay",
-      "address": "1100 Arboretum Drive, Redding",
-      "city": "Redding",
-      "neighborhood": null,
-      "zone": "rd-turtle-bay",
-      "cost": {
-        "free": true,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "outside",
-      "vibes": [
-        "chill"
-      ],
-      "minutes": 60,
-      "dateScore": 7,
-      "summary": "A free monthly guided garden walk at Turtle Bay, with plant talk and a nursery stop.",
-      "url": "https://shastascout.org/event/guided-garden-walk/2026-12-26/",
-      "source": "shastascout",
-      "sponsored": false,
-      "firstSeen": "2026-12-15"
-    },
     {
       "id": "ev-d76da4b26b",
       "kind": "game-cafe",
@@ -300,6 +190,49 @@
       "firstSeen": "2026-12-13"
     },
     {
+      "id": "ev-d2542d6cd2",
+      "kind": "farmers-market",
+      "title": "Redding Certified Farmer's Market",
+      "occurrences": [
+        {
+          "start": "2027-01-02T15:30:00.000Z",
+          "end": "2027-01-02T20:00:00.000Z"
+        },
+        {
+          "start": "2027-01-09T15:30:00.000Z",
+          "end": "2027-01-09T20:00:00.000Z"
+        },
+        {
+          "start": "2027-01-16T15:30:00.000Z",
+          "end": "2027-01-16T20:00:00.000Z"
+        }
+      ],
+      "venue": "Redding City Hall",
+      "address": "777 Cypress Street, Redding",
+      "city": "Redding",
+      "neighborhood": null,
+      "zone": "rd-redding",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "either",
+      "vibes": [
+        "chill",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "A certified farmers market at Redding City Hall on Saturdays in late December.",
+      "url": "https://shastascout.org/event/redding-certified-farmers-market/2026-12-19/",
+      "source": "shastascout",
+      "sponsored": false,
+      "firstSeen": "2026-12-13"
+    },
+    {
       "id": "ev-0271e9596d",
       "kind": "bookstore-cafe",
       "title": "BIG Book Sale (Friends of the Libraries)",
@@ -404,6 +337,41 @@
       "source": "shastascout",
       "sponsored": false,
       "firstSeen": "2026-12-20"
+    },
+    {
+      "id": "ev-0878c6823a",
+      "kind": "game-cafe",
+      "title": "RAGE: Redding Area Gaming Enthusiasts Meetup",
+      "occurrences": [
+        {
+          "start": "2027-01-16T01:30:00.000Z",
+          "end": "2027-01-16T03:00:00.000Z"
+        }
+      ],
+      "venue": "Fratelli's Pizza",
+      "address": "1774 California Street, Redding",
+      "city": "Redding",
+      "neighborhood": null,
+      "zone": "rd-redding",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "Monthly board game night at Fratelli's Pizza with open tables, strategy games and new players welcome.",
+      "url": "https://shastascout.org/event/rage-redding-area-gaming-enthusiasts-meetup/2027-01-15/",
+      "source": "shastascout",
+      "sponsored": false,
+      "firstSeen": "2026-12-27"
     }
   ]
 }

@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-27",
+  "area": "livermore",
+  "startedAt": "2026-12-27T18:04:16.284Z",
+  "dry": false,
+  "model": "claude-haiku-5-5",
+  "tag": {
+    "input": 3,
+    "batches": 1,
+    "failedBatches": 0,
+    "skipped": 0,
+    "tagged": 3,
+    "kept": 1
+  },
+  "pages": {
+    "asked": 2,
+    "times": 0,
+    "prices": 0,
+    "places": 0,
+    "matched": 1,
+    "again": 1,
+    "off": 0,
+    "notAllowed": 0,
+    "failed": 0,
+    "waiting": 0
+  },
+  "counts": {
+    "inbox": 18,
+    "undated": 0,
+    "past": 0,
+    "tooFar": 15,
+    "hidden": 0,
+    "confirmedRules": 0,
+    "listings": 3
+  },
+  "newEvents": [
+    "7 [wine-cider-tasting] Vision Board & Vino (tv-livermore-wine-country)"
+  ],
+  "rejected": [
+    "3 2nd Mondays Adult Manga & Manhwa Club: Monthly book club with book pickup, not a date",
+    "1 Baby Storytime: Baby storytime, plainly for infants and caregivers"
+  ],
+  "confirmedRules": [],
+  "unknownZones": [],
+  "totals": {
+    "events": 46,
+    "next14Days": 15
+  },
+  "usage": {
+    "calls": 3,
+    "inputTokens": 5437,
+    "outputTokens": 14394,
+    "cacheReadTokens": 0,
+    "cacheWriteTokens": 10850,
+    "estimatedCostUsd": 0.0091
+  },
+  "warnings": [
+    "only 15 date-worthy events in the next 14 days (target 25). If this lasts three days, add sources before loosening the bar."
+  ],
+  "finishedAt": "2026-12-27T18:05:29.031Z"
+}

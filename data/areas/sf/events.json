@@ -1,15 +1,11 @@
 {
-  "generatedAt": "2026-12-26T17:41:26.976Z",
+  "generatedAt": "2026-12-27T18:04:16.284Z",
   "events": [
     {
       "id": "ev-22556bdb6a",
       "kind": "gallery-opening",
       "title": "American Indian Cultural District -- We Are The Land: Between Earth & Sky",
       "occurrences": [
-        {
-          "start": "2026-12-26T08:00:00.000Z",
-          "end": "2026-12-27T07:59:00.000Z"
-        },
         {
           "start": "2026-12-27T08:00:00.000Z",
           "end": "2026-12-28T07:59:00.000Z"
@@ -57,6 +53,14 @@
         {
           "start": "2027-01-07T08:00:00.000Z",
           "end": "2027-01-08T07:59:00.000Z"
+        },
+        {
+          "start": "2027-01-08T08:00:00.000Z",
+          "end": "2027-01-09T07:59:00.000Z"
+        },
+        {
+          "start": "2027-01-09T08:00:00.000Z",
+          "end": "2027-01-10T07:59:00.000Z"
         }
       ],
       "venue": "Fort Mason Center",
@@ -91,10 +95,6 @@
       "title": "Christmas Weekend 2026: 40 Free Guided Walking Tours in SF",
       "occurrences": [
         {
-          "start": "2026-12-26T17:30:00.000Z",
-          "end": "2026-12-26T22:30:00.000Z"
-        },
-        {
           "start": "2026-12-27T08:00:00.000Z"
         }
       ],
@@ -123,49 +123,10 @@
       "firstSeen": "2026-12-24"
     },
     {
-      "id": "ev-ecbb3ae8b4",
-      "kind": "theater",
-      "title": "Street Magic Live",
-      "occurrences": [
-        {
-          "start": "2026-12-26T22:00:00.000Z",
-          "end": "2026-12-26T23:00:00.000Z"
-        }
-      ],
-      "venue": "Church of Clown",
-      "address": "2400 Bayshore Blvd",
-      "city": null,
-      "neighborhood": null,
-      "zone": "unknown",
-      "cost": {
-        "free": false,
-        "minPerPerson": 20,
-        "maxPerPerson": 20,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "either",
-      "vibes": [
-        "social",
-        "chill"
-      ],
-      "minutes": null,
-      "dateScore": 7,
-      "summary": "A live street magic show for the awkward holiday week between Christmas and New Year.",
-      "url": "https://sf.funcheap.com/street-magic-live/",
-      "source": "funcheap",
-      "sponsored": false,
-      "firstSeen": "2026-12-24"
-    },
-    {
       "id": "ev-4068f80778",
       "kind": "festival",
       "title": "SF's 20th Annual City-Wide Kwanzaa Celebration",
       "occurrences": [
-        {
-          "start": "2026-12-27T02:00:00.000Z",
-          "end": "2026-12-27T06:00:00.000Z"
-        },
         {
           "start": "2026-12-27T08:00:00.000Z"
         },
@@ -208,185 +169,6 @@
       "url": "https://sf.funcheap.com/sfs-20th-annual-citywide-kwanzaa-celebration-20262027/",
       "source": "funcheap",
       "sponsored": true,
-      "firstSeen": "2026-12-15"
-    },
-    {
-      "id": "ev-6d070ffb63",
-      "kind": "dance",
-      "title": "Garage O'Clock Rock",
-      "occurrences": [
-        {
-          "start": "2026-12-27T02:00:00.000Z",
-          "end": "2026-12-27T05:00:00.000Z"
-        }
-      ],
-      "venue": "Madrone Art Bar",
-      "address": "500 Divisadero Street, San Francisco",
-      "city": "San Francisco",
-      "neighborhood": null,
-      "zone": "sf-fillmore",
-      "cost": {
-        "free": true,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "active"
-      ],
-      "minutes": 180,
-      "dateScore": 8,
-      "summary": "Garage O'Clock Rock DJs spin 80s, reggae, surf and garage at Madrone.",
-      "url": "https://madroneartbar.com/event/garage-oclock-rock/2026-12-26/",
-      "source": "madrone-art-bar",
-      "sponsored": false,
-      "firstSeen": "2026-12-15"
-    },
-    {
-      "id": "ev-b91d80edd9",
-      "kind": "live-music",
-      "title": "Duncan James Memorial Trio",
-      "occurrences": [
-        {
-          "start": "2026-12-27T03:30:00.000Z",
-          "end": "2026-12-27T05:30:00.000Z"
-        }
-      ],
-      "venue": "Bird & Beckett Books & Records",
-      "address": "653 Chenery Street, San Francisco",
-      "city": "San Francisco",
-      "neighborhood": null,
-      "zone": "sf-glen-park",
-      "lat": 37.7344,
-      "lng": -122.43298,
-      "cost": {
-        "free": false,
-        "minPerPerson": 20,
-        "maxPerPerson": 20,
-        "note": null
-      },
-      "rsvpRequired": true,
-      "setting": "inside",
-      "vibes": [
-        "romantic",
-        "chill"
-      ],
-      "minutes": null,
-      "dateScore": 6,
-      "summary": "A piano, bass and drums trio plays at the bookshop, with a $20 cover and BYOB.",
-      "url": "https://birdbeckett.com/event/duncan-james_2026-12-26/",
-      "source": "bird-and-beckett",
-      "sponsored": false,
-      "firstSeen": "2026-12-15"
-    },
-    {
-      "id": "ev-eeb3bde93a",
-      "kind": "live-music",
-      "title": "Gamper drums live",
-      "occurrences": [
-        {
-          "start": "2026-12-27T04:00:00.000Z",
-          "end": "2026-12-27T07:59:00.000Z"
-        }
-      ],
-      "venue": "The Dawn Club",
-      "address": "10 Annie St, San Francisco",
-      "city": "San Francisco",
-      "neighborhood": null,
-      "zone": "san-francisco",
-      "lat": 37.78788,
-      "lng": -122.40277,
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social"
-      ],
-      "minutes": null,
-      "dateScore": 6,
-      "summary": "Drummer Christopher Gamper plays a live set at The Dawn Club.",
-      "url": "https://www.dawnclub.com/music/chris-gamper-1-rx7ff-zck2w-s5prl-lwdjx",
-      "source": "dawn-club",
-      "sponsored": false,
-      "firstSeen": "2026-12-18"
-    },
-    {
-      "id": "ev-dcf95e540b",
-      "kind": "live-music",
-      "title": "Victor Little's Big Hit",
-      "occurrences": [
-        {
-          "start": "2026-12-27T04:30:00.000Z",
-          "end": "2026-12-27T07:59:00.000Z"
-        }
-      ],
-      "venue": "Local Edition",
-      "address": "691 Market St, San Francisco",
-      "city": "San Francisco",
-      "neighborhood": null,
-      "zone": "san-francisco",
-      "lat": 37.78757,
-      "lng": -122.4032,
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "romantic"
-      ],
-      "minutes": 240,
-      "dateScore": 8,
-      "summary": "A late-night band of session players built around classic soul and funk names.",
-      "url": "https://www.localeditionsf.com/music-calendar/2026/5/23/victor-little-amp-band-8gwx5-5nhpf-9nchd-tc35m-9c9y9-t843f",
-      "source": "local-edition",
-      "sponsored": false,
-      "firstSeen": "2026-12-22"
-    },
-    {
-      "id": "ev-34d227a2d2",
-      "kind": "dance",
-      "title": "PASSPORT SOUND 🏝️",
-      "occurrences": [
-        {
-          "start": "2026-12-27T05:00:00.000Z"
-        }
-      ],
-      "venue": "Madrone Art Bar",
-      "address": "500 Divisadero Street, San Francisco",
-      "city": "San Francisco",
-      "neighborhood": null,
-      "zone": "sf-fillmore",
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": true,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "active"
-      ],
-      "minutes": null,
-      "dateScore": 6,
-      "summary": "Passport Sound world club and global disco night at Madrone for $10.",
-      "url": "https://madroneartbar.com/event/passport-sound/",
-      "source": "madrone-art-bar",
-      "sponsored": false,
       "firstSeen": "2026-12-15"
     },
     {
@@ -896,6 +678,42 @@
       "firstSeen": "2026-12-15"
     },
     {
+      "id": "ev-eb0dabfe5e",
+      "kind": "theater",
+      "title": "Naza Movie Screening",
+      "occurrences": [
+        {
+          "start": "2026-12-31T03:00:00.000Z",
+          "end": "2026-12-31T05:00:00.000Z"
+        }
+      ],
+      "venue": "Medicine for Nightmares",
+      "address": "3036 24th Street, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "sf-potrero-hill",
+      "lat": 37.75279,
+      "lng": -122.4127,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "Documentary screening about Israeli airstrikes in Gaza, followed by a group discussion.",
+      "url": "https://medicinefornightmares.com/events/naza-movie-screening",
+      "source": "medicine-for-nightmares",
+      "sponsored": false,
+      "firstSeen": "2026-12-27"
+    },
+    {
       "id": "ev-9b80db84a5",
       "kind": "dance",
       "title": "Scuff Queer Line Dancing & Two-Stepping",
@@ -1112,6 +930,41 @@
       "source": "funcheap",
       "sponsored": false,
       "firstSeen": "2026-12-19"
+    },
+    {
+      "id": "ev-9c5e904ab2",
+      "kind": "live-music-free",
+      "title": "MACY BLACKMAN",
+      "occurrences": [
+        {
+          "start": "2027-01-01T02:00:00.000Z",
+          "end": "2027-01-01T04:00:00.000Z"
+        }
+      ],
+      "venue": "Madrone Art Bar",
+      "address": "500 Divisadero Street, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "sf-fillmore",
+      "cost": {
+        "free": true,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "romantic",
+        "cozy"
+      ],
+      "minutes": 120,
+      "dateScore": 8,
+      "summary": "Macy Blackman plays New Orleans R&B on the piano at a bar, with no cover charge.",
+      "url": "https://madroneartbar.com/event/macy-blackman-5-2027-01-21/",
+      "source": "madrone-art-bar",
+      "sponsored": false,
+      "firstSeen": "2026-12-27"
     },
     {
       "id": "ev-5d47855de3",
@@ -1436,6 +1289,43 @@
       "firstSeen": "2026-12-15"
     },
     {
+      "id": "ev-0afcce1b10",
+      "kind": "gallery-opening",
+      "title": "Opening for \"Precious Mundane\" solo art show Ali Dadgar",
+      "occurrences": [
+        {
+          "start": "2027-01-03T03:00:00.000Z",
+          "end": "2027-01-03T06:00:00.000Z"
+        }
+      ],
+      "venue": "Medicine for Nightmares",
+      "address": "3036 24th Street, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "sf-potrero-hill",
+      "lat": 37.75279,
+      "lng": -122.4127,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "cozy",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "Opening night for an Iranian artist's solo show of stained, washed canvases influenced by wabi-sabi.",
+      "url": "https://medicinefornightmares.com/events/opening-for-precious-mundane-solo-art-show-ali-dadger",
+      "source": "medicine-for-nightmares",
+      "sponsored": false,
+      "firstSeen": "2026-12-27"
+    },
+    {
       "id": "ev-b42854c501",
       "kind": "live-music",
       "title": "Noel Jewkes Septet",
@@ -1686,6 +1576,43 @@
       "source": "funcheap",
       "sponsored": false,
       "firstSeen": "2026-12-22"
+    },
+    {
+      "id": "ev-b68c7621dd",
+      "kind": "game-cafe",
+      "title": "No Kings No Queens Chess Club",
+      "occurrences": [
+        {
+          "start": "2027-01-04T00:00:00.000Z",
+          "end": "2027-01-04T03:00:00.000Z"
+        }
+      ],
+      "venue": "Medicine for Nightmares",
+      "address": "3036 24th Street, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "sf-potrero-hill",
+      "lat": 37.75279,
+      "lng": -122.4127,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "chill",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "A relaxed monthly chess club where newcomers are taught and everyone plays a few games together.",
+      "url": "https://medicinefornightmares.com/events/fh35empu4kl2vlhi01zd8bje3uxect",
+      "source": "medicine-for-nightmares",
+      "sponsored": false,
+      "firstSeen": "2026-12-27"
     },
     {
       "id": "ev-d1f7751ee5",
@@ -1958,6 +1885,10 @@
         {
           "start": "2027-01-07T08:00:00.000Z",
           "end": "2027-01-08T07:59:00.000Z"
+        },
+        {
+          "start": "2027-01-08T08:00:00.000Z",
+          "end": "2027-01-09T07:59:00.000Z"
         }
       ],
       "venue": "Fort Mason Center",
@@ -2091,6 +2022,44 @@
       "source": "mill-valley-library",
       "sponsored": false,
       "firstSeen": "2026-12-18"
+    },
+    {
+      "id": "ev-8d55f8bda2",
+      "kind": "talk-lecture",
+      "title": "Kitchen Table featuring Adrienne Chung, Azucena Rasilla, & Genny Lim",
+      "occurrences": [
+        {
+          "start": "2027-01-08T03:00:00.000Z",
+          "end": "2027-01-08T05:00:00.000Z"
+        }
+      ],
+      "venue": "Medicine for Nightmares",
+      "address": "3036 24th Street, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "sf-potrero-hill",
+      "lat": 37.75279,
+      "lng": -122.4127,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "cozy",
+        "romantic",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "Salon-style evening of three writers reading poetry, with a local pop-up sharing food or drink.",
+      "url": "https://medicinefornightmares.com/events/kitchen-table-reading-series",
+      "source": "medicine-for-nightmares",
+      "sponsored": false,
+      "firstSeen": "2026-12-27"
     },
     {
       "id": "ev-44b11512a5",
@@ -2397,6 +2366,40 @@
       "source": "bird-and-beckett",
       "sponsored": false,
       "firstSeen": "2026-12-19"
+    },
+    {
+      "id": "ev-dd82cde218",
+      "kind": "live-music",
+      "title": "2nd Sunday Serenades",
+      "occurrences": [
+        {
+          "start": "2027-01-10T20:00:00.000Z",
+          "end": "2027-01-10T22:00:00.000Z"
+        }
+      ],
+      "venue": "Sunset Dunes",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "san-francisco",
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "outside",
+      "vibes": [
+        "chill",
+        "social"
+      ],
+      "minutes": 120,
+      "dateScore": 6,
+      "summary": "A noon-to-2pm monthly outdoor series of serenades at the Sunset Dunes on the Great Highway.",
+      "url": "https://recpark.sf.gov/Calendar.aspx?EID=10472",
+      "source": "sf-rec-park",
+      "sponsored": false,
+      "firstSeen": "2026-12-27"
     },
     {
       "id": "ev-5db55d4525",
@@ -2922,6 +2925,43 @@
       "firstSeen": "2026-12-25"
     },
     {
+      "id": "ev-8c35ffb451",
+      "kind": "talk-lecture",
+      "title": "SF BAY AREA TATREEZ CIRCLE",
+      "occurrences": [
+        {
+          "start": "2027-01-16T21:00:00.000Z",
+          "end": "2027-01-16T23:00:00.000Z"
+        }
+      ],
+      "venue": "Medicine for Nightmares",
+      "address": "3036 24th Street, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "sf-potrero-hill",
+      "lat": 37.75279,
+      "lng": -122.4127,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "cozy",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "Afternoon stitching circle for Palestinian embroidery, open to all levels; bring your own project.",
+      "url": "https://medicinefornightmares.com/events/uyiqxrmizmnlmi3m8eu19nufac2irz",
+      "source": "medicine-for-nightmares",
+      "sponsored": false,
+      "firstSeen": "2026-12-27"
+    },
+    {
       "id": "ev-730e528f76",
       "kind": "gallery-opening",
       "title": "Free \"Kuroshio\" Opening Celebration: Japan + NorCal Art",
@@ -3028,6 +3068,153 @@
       "source": "dawn-club",
       "sponsored": false,
       "firstSeen": "2026-12-22"
+    },
+    {
+      "id": "ev-5d0f3154a9",
+      "kind": "seasonal",
+      "title": "Embers in the Dark: Incense Crafting Workshop for Winter",
+      "occurrences": [
+        {
+          "start": "2027-01-17T20:00:00.000Z",
+          "end": "2027-01-17T21:30:00.000Z"
+        }
+      ],
+      "venue": "Conservatory of Flowers",
+      "address": "100 John F Kennedy Dr, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "sf-inner-richmond",
+      "lat": 37.77261,
+      "lng": -122.46023,
+      "cost": {
+        "free": false,
+        "minPerPerson": 55,
+        "maxPerPerson": 75,
+        "note": null
+      },
+      "rsvpRequired": true,
+      "setting": "inside",
+      "vibes": [
+        "cozy",
+        "adventurous"
+      ],
+      "minutes": 90,
+      "dateScore": 6,
+      "summary": "A winter workshop where you blend your own incense from resins and powders at the conservatory.",
+      "url": "https://gggp.org/event/embers-in-the-dark-incense-crafting-workshop-for-winter/",
+      "source": "gardens-of-golden-gate-park",
+      "sponsored": false,
+      "firstSeen": "2026-12-27"
+    },
+    {
+      "id": "ev-c0899d4883",
+      "kind": "talk-lecture",
+      "title": "Simplifying for Successful Painting",
+      "occurrences": [
+        {
+          "start": "2027-01-18T00:00:00.000Z",
+          "end": "2027-01-18T01:30:00.000Z"
+        }
+      ],
+      "venue": "San Francisco Botanical Garden",
+      "address": "1199 9th Avenue, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "sf-inner-sunset",
+      "lat": 37.76659,
+      "lng": -122.46728,
+      "cost": {
+        "free": false,
+        "minPerPerson": 12,
+        "maxPerPerson": 12,
+        "note": null
+      },
+      "rsvpRequired": true,
+      "setting": "inside",
+      "vibes": [
+        "cozy",
+        "chill"
+      ],
+      "minutes": 90,
+      "dateScore": 6,
+      "summary": "Watercolor artist Anselm Yew discusses simplifying a scene, then gives a live painting demonstration.",
+      "url": "https://gggp.org/event/simplifying-for-successful-painting/",
+      "source": "gardens-of-golden-gate-park",
+      "sponsored": false,
+      "firstSeen": "2026-12-27"
+    },
+    {
+      "id": "ev-55a5158a13",
+      "kind": "live-music",
+      "title": "Vince Lateano Trio",
+      "occurrences": [
+        {
+          "start": "2027-01-18T01:00:00.000Z",
+          "end": "2027-01-18T03:00:00.000Z"
+        }
+      ],
+      "venue": "Bird & Beckett Books & Records",
+      "address": "653 Chenery Street, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "sf-glen-park",
+      "lat": 37.7344,
+      "lng": -122.43298,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": true,
+      "setting": "inside",
+      "vibes": [
+        "cozy",
+        "romantic"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "Drummer Vince Lateano leads his trio with piano and bass in a bookstore, every other month.",
+      "url": "https://birdbeckett.com/event/vince-lateano_2027-01-17/",
+      "source": "bird-and-beckett",
+      "sponsored": false,
+      "firstSeen": "2026-12-27"
+    },
+    {
+      "id": "ev-7667ed438b",
+      "kind": "talk-lecture",
+      "title": "Tate Swindell/Thomas Antonic on Allen Ginsberg/William Burroughs",
+      "occurrences": [
+        {
+          "start": "2027-01-18T03:30:00.000Z"
+        }
+      ],
+      "venue": "Bird & Beckett Books & Records",
+      "address": "653 Chenery Street, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "sf-glen-park",
+      "lat": 37.7344,
+      "lng": -122.43298,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "cozy",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "Two archive divers present a Ginsberg and Burroughs recording and a new book about Burroughs.",
+      "url": "https://birdbeckett.com/event/tate-swindell-thomas-antonic-on-allen-ginsberg-william-burroughs/",
+      "source": "bird-and-beckett",
+      "sponsored": false,
+      "firstSeen": "2026-12-27"
     },
     {
       "id": "ev-1ca0695fe4",
@@ -3175,6 +3362,43 @@
       "firstSeen": "2026-12-22"
     },
     {
+      "id": "ev-f267e99e2e",
+      "kind": "talk-lecture",
+      "title": "Speaking Axolotl",
+      "occurrences": [
+        {
+          "start": "2027-01-22T03:00:00.000Z",
+          "end": "2027-01-22T05:00:00.000Z"
+        }
+      ],
+      "venue": "Medicine for Nightmares",
+      "address": "3036 24th Street, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "sf-potrero-hill",
+      "lat": 37.75279,
+      "lng": -122.4127,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "cozy"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "Monthly Latine reading series with spoken word, open mic, and a night of Bay Area poets reading each other.",
+      "url": "https://medicinefornightmares.com/events/kb95t7dadw9wp9gaf9xrz79ax7gecg",
+      "source": "medicine-for-nightmares",
+      "sponsored": false,
+      "firstSeen": "2026-12-27"
+    },
+    {
       "id": "ev-543a6d8788",
       "kind": "live-music",
       "title": "Chris Aschman'S VOLCANIC BAND",
@@ -3304,6 +3528,53 @@
       "firstSeen": "2026-12-26"
     },
     {
+      "id": "ev-56703aacc9",
+      "kind": "comedy-show",
+      "title": "\"Crazy Funny Asians\" Free Comedy Showcase",
+      "occurrences": [
+        {
+          "start": "2027-01-24T03:00:00.000Z",
+          "end": "2027-01-24T06:30:00.000Z"
+        },
+        {
+          "start": "2027-01-30T08:00:00.000Z"
+        },
+        {
+          "start": "2027-02-06T08:00:00.000Z"
+        },
+        {
+          "start": "2027-02-13T08:00:00.000Z"
+        },
+        {
+          "start": "2027-02-20T08:00:00.000Z"
+        }
+      ],
+      "venue": "The Function",
+      "address": "1414 Market Street, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": "Downtown San Francisco",
+      "zone": "sf-union-square",
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": null
+      },
+      "rsvpRequired": true,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "A free comedy showcase featuring Asian American comics, running on several Monday nights in winter.",
+      "url": "https://sf.funcheap.com/crazy-funny-asians-free-comedy-showcase-sf-114/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2026-12-27"
+    },
+    {
       "id": "ev-ce3e933dff",
       "kind": "gallery-opening",
       "title": "(Re)Source: An Activation in the Halprin Lineage",
@@ -3337,6 +3608,43 @@
       "source": "sfmoma",
       "sponsored": false,
       "firstSeen": "2026-12-21"
+    },
+    {
+      "id": "ev-8d483627a4",
+      "kind": "talk-lecture",
+      "title": "Molcajete Poets reading and open mic",
+      "occurrences": [
+        {
+          "start": "2027-01-24T03:00:00.000Z",
+          "end": "2027-01-24T05:00:00.000Z"
+        }
+      ],
+      "venue": "Medicine for Nightmares",
+      "address": "3036 24th Street, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "sf-potrero-hill",
+      "lat": 37.75279,
+      "lng": -122.4127,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "Poetry reading followed by an open mic for local poets at Medicine for Nightmares.",
+      "url": "https://medicinefornightmares.com/events/o4tl1pbg5aav52wuu7ur3i5z10jjth",
+      "source": "medicine-for-nightmares",
+      "sponsored": false,
+      "firstSeen": "2026-12-27"
     },
     {
       "id": "ev-2cdd49248f",
@@ -3520,6 +3828,43 @@
       "firstSeen": "2026-12-23"
     },
     {
+      "id": "ev-24c1150e51",
+      "kind": "talk-lecture",
+      "title": "On darkness and dance floors with author Julie Calderon and filmaker H.P. Mendoza",
+      "occurrences": [
+        {
+          "start": "2027-01-29T03:00:00.000Z",
+          "end": "2027-01-29T05:00:00.000Z"
+        }
+      ],
+      "venue": "Medicine for Nightmares",
+      "address": "3036 24th Street, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "sf-potrero-hill",
+      "lat": 37.75279,
+      "lng": -122.4127,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "Author and filmmaker talk about a horror novella and 1990s underground house music, with Q&A and signing.",
+      "url": "https://medicinefornightmares.com/events/on-darkness-and-dance-floors-with-author-julie-calderon",
+      "source": "medicine-for-nightmares",
+      "sponsored": false,
+      "firstSeen": "2026-12-27"
+    },
+    {
       "id": "ev-3854baacfa",
       "kind": "live-music",
       "title": "THE HOGAN BROTHERS",
@@ -3555,6 +3900,43 @@
       "source": "dawn-club",
       "sponsored": false,
       "firstSeen": "2026-12-23"
+    },
+    {
+      "id": "ev-b4670e7620",
+      "kind": "talk-lecture",
+      "title": "Ali Dadgar Art Talk",
+      "occurrences": [
+        {
+          "start": "2027-02-01T01:00:00.000Z",
+          "end": "2027-02-01T03:00:00.000Z"
+        }
+      ],
+      "venue": "Medicine for Nightmares",
+      "address": "3036 24th Street, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "sf-potrero-hill",
+      "lat": 37.75279,
+      "lng": -122.4127,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "chill",
+        "cozy"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "Afternoon artist talk with Ali Dadgar about his solo show Precious Mundane, on view now.",
+      "url": "https://medicinefornightmares.com/events/ali-dadger-art-talk-1",
+      "source": "medicine-for-nightmares",
+      "sponsored": false,
+      "firstSeen": "2026-12-27"
     },
     {
       "id": "ev-d126df4ec7",
