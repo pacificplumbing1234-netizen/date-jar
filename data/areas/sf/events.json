@@ -1,15 +1,11 @@
 {
-  "generatedAt": "2026-12-27T18:04:16.284Z",
+  "generatedAt": "2026-12-28T22:27:23.988Z",
   "events": [
     {
       "id": "ev-22556bdb6a",
       "kind": "gallery-opening",
       "title": "American Indian Cultural District -- We Are The Land: Between Earth & Sky",
       "occurrences": [
-        {
-          "start": "2026-12-27T08:00:00.000Z",
-          "end": "2026-12-28T07:59:00.000Z"
-        },
         {
           "start": "2026-12-28T08:00:00.000Z",
           "end": "2026-12-29T07:59:00.000Z"
@@ -90,46 +86,10 @@
       "firstSeen": "2026-12-17"
     },
     {
-      "id": "ev-2c5d48fedb",
-      "kind": "guided-walk",
-      "title": "Christmas Weekend 2026: 40 Free Guided Walking Tours in SF",
-      "occurrences": [
-        {
-          "start": "2026-12-27T08:00:00.000Z"
-        }
-      ],
-      "venue": "All Over San Francisco",
-      "address": "San Francisco",
-      "city": "San Francisco",
-      "neighborhood": null,
-      "zone": "san-francisco",
-      "cost": {
-        "free": true,
-        "minPerPerson": 0,
-        "maxPerPerson": 0,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "outside",
-      "vibes": [
-        "chill"
-      ],
-      "minutes": null,
-      "dateScore": 7,
-      "summary": "Free guided walking tours around San Francisco over the Christmas weekend, with many routes to choose from.",
-      "url": "https://sf.funcheap.com/christmas-weekend-2026-40-free-guided-walking-tours-in-sf-2/",
-      "source": "funcheap",
-      "sponsored": false,
-      "firstSeen": "2026-12-24"
-    },
-    {
       "id": "ev-4068f80778",
       "kind": "festival",
       "title": "SF's 20th Annual City-Wide Kwanzaa Celebration",
       "occurrences": [
-        {
-          "start": "2026-12-27T08:00:00.000Z"
-        },
         {
           "start": "2026-12-28T08:00:00.000Z"
         },
@@ -169,227 +129,6 @@
       "url": "https://sf.funcheap.com/sfs-20th-annual-citywide-kwanzaa-celebration-20262027/",
       "source": "funcheap",
       "sponsored": true,
-      "firstSeen": "2026-12-15"
-    },
-    {
-      "id": "ev-1322410669",
-      "kind": "live-music",
-      "title": "Morning Ragas: Bansuri player Akshay Naresh, with tabla accompaniment",
-      "occurrences": [
-        {
-          "start": "2026-12-27T17:00:00.000Z",
-          "end": "2026-12-27T19:00:00.000Z"
-        }
-      ],
-      "venue": "Bird & Beckett Books & Records",
-      "address": "653 Chenery Street, San Francisco",
-      "city": "San Francisco",
-      "neighborhood": null,
-      "zone": "sf-glen-park",
-      "lat": 37.7344,
-      "lng": -122.43298,
-      "cost": {
-        "free": false,
-        "minPerPerson": 20,
-        "maxPerPerson": 20,
-        "note": null
-      },
-      "rsvpRequired": true,
-      "setting": "inside",
-      "vibes": [
-        "chill"
-      ],
-      "minutes": null,
-      "dateScore": 7,
-      "summary": "A live Sunday morning raga concert with bansuri flute and tabla at the bookshop, in the traditional morning hours.",
-      "url": "https://birdbeckett.com/event/morning-ragas-bansuri-player-akshay-naresh-with-tabla-accompaniment/",
-      "source": "bird-and-beckett",
-      "sponsored": false,
-      "firstSeen": "2026-12-15"
-    },
-    {
-      "id": "ev-bca0f31044",
-      "kind": "street-fair",
-      "title": "2026 Parade of Fools: Costumes + Silly Sidewalk Parade",
-      "occurrences": [
-        {
-          "start": "2026-12-27T23:00:00.000Z",
-          "end": "2026-12-28T02:00:00.000Z"
-        }
-      ],
-      "venue": "Webster Street Park",
-      "address": "1435 Webster St, Alameda",
-      "city": "Alameda",
-      "neighborhood": null,
-      "zone": "alameda",
-      "cost": {
-        "free": true,
-        "minPerPerson": 0,
-        "maxPerPerson": 0,
-        "note": "Sliding scale donation"
-      },
-      "rsvpRequired": false,
-      "setting": "outside",
-      "vibes": [
-        "social",
-        "active"
-      ],
-      "minutes": null,
-      "dateScore": 7,
-      "summary": "A silly costume parade on Webster Street, with trash-art tutus and sidewalk fun.",
-      "url": "https://sf.funcheap.com/2026-parade-fools-costumes-silly-sidewalk-parade-alameda/",
-      "source": "funcheap",
-      "sponsored": false,
-      "firstSeen": "2026-12-22"
-    },
-    {
-      "id": "ev-68d801bbc3",
-      "kind": "botanical-garden",
-      "title": "Blue Muse & The Celestial Voice: Sound Bath Experience",
-      "occurrences": [
-        {
-          "start": "2026-12-28T01:00:00.000Z",
-          "end": "2026-12-28T02:00:00.000Z"
-        },
-        {
-          "start": "2027-01-16T01:30:00.000Z",
-          "end": "2027-01-16T02:30:00.000Z"
-        }
-      ],
-      "venue": "Conservatory of Flowers",
-      "address": "100 John F Kennedy Dr, San Francisco",
-      "city": "San Francisco",
-      "neighborhood": null,
-      "zone": "sf-inner-richmond",
-      "lat": 37.77261,
-      "lng": -122.46023,
-      "cost": {
-        "free": false,
-        "minPerPerson": 45,
-        "maxPerPerson": 45,
-        "note": null
-      },
-      "rsvpRequired": true,
-      "setting": "inside",
-      "vibes": [
-        "cozy",
-        "chill",
-        "romantic"
-      ],
-      "minutes": 60,
-      "dateScore": 6,
-      "summary": "A sound bath meditation in the Conservatory of Flowers orchid pavilion on December 27, after early access.",
-      "url": "https://gggp.org/event/blue-muse-the-celestial-voice-sound-bath-experience-7/",
-      "source": "gardens-of-golden-gate-park",
-      "sponsored": false,
-      "firstSeen": "2026-12-15"
-    },
-    {
-      "id": "ev-c09e3f9e76",
-      "kind": "live-music",
-      "title": "Jam Session, hosted by the Vince Lateano Trio",
-      "occurrences": [
-        {
-          "start": "2026-12-28T01:00:00.000Z",
-          "end": "2026-12-28T03:00:00.000Z"
-        }
-      ],
-      "venue": "Bird & Beckett Books & Records",
-      "address": "653 Chenery Street, San Francisco",
-      "city": "San Francisco",
-      "neighborhood": null,
-      "zone": "sf-glen-park",
-      "lat": 37.7344,
-      "lng": -122.43298,
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": true,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "chill"
-      ],
-      "minutes": null,
-      "dateScore": 7,
-      "summary": "An open jam session hosted by the Vince Lateano Trio at the bookshop, with a Sunday happy hour.",
-      "url": "https://birdbeckett.com/event/jam-session_2026-12-20/",
-      "source": "bird-and-beckett",
-      "sponsored": false,
-      "firstSeen": "2026-12-15"
-    },
-    {
-      "id": "ev-e68436aeab",
-      "kind": "live-music",
-      "title": "Annette A Aguilar Beans on the Left",
-      "occurrences": [
-        {
-          "start": "2026-12-28T03:30:00.000Z",
-          "end": "2026-12-28T05:30:00.000Z"
-        }
-      ],
-      "venue": "Bird & Beckett Books & Records",
-      "address": "653 Chenery Street, San Francisco",
-      "city": "San Francisco",
-      "neighborhood": null,
-      "zone": "sf-glen-park",
-      "lat": 37.7344,
-      "lng": -122.43298,
-      "cost": {
-        "free": false,
-        "minPerPerson": 25,
-        "maxPerPerson": 35,
-        "note": null
-      },
-      "rsvpRequired": true,
-      "setting": "inside",
-      "vibes": [
-        "romantic",
-        "social"
-      ],
-      "minutes": null,
-      "dateScore": 7,
-      "summary": "A NYC Latin and Brazilian drummer with a quartet plays at the bookshop, with a $20 cover and reservations advised.",
-      "url": "https://birdbeckett.com/event/beans-on-the-left_2026-12-27/",
-      "source": "bird-and-beckett",
-      "sponsored": false,
-      "firstSeen": "2026-12-15"
-    },
-    {
-      "id": "ev-0d906afd71",
-      "kind": "live-music",
-      "title": "SUNDAY B3 SESSIONS",
-      "occurrences": [
-        {
-          "start": "2026-12-28T05:00:00.000Z"
-        }
-      ],
-      "venue": "Madrone Art Bar",
-      "address": "500 Divisadero Street, San Francisco",
-      "city": "San Francisco",
-      "neighborhood": null,
-      "zone": "sf-fillmore",
-      "cost": {
-        "free": true,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "chill"
-      ],
-      "minutes": null,
-      "dateScore": 8,
-      "summary": "Swinging soul jazz night with a jam session after 9pm, no cover charge.",
-      "url": "https://madroneartbar.com/event/spikes-open-mic-sunday-b3-sessions-2025-11-23/2026-12-20/",
-      "source": "madrone-art-bar",
-      "sponsored": false,
       "firstSeen": "2026-12-15"
     },
     {
@@ -897,6 +636,220 @@
       "firstSeen": "2026-12-22"
     },
     {
+      "id": "ev-883527a900",
+      "kind": "live-music",
+      "title": "NYE 2027 Journey Tribute \"Rockin' Into The New Year\" + Carnival",
+      "occurrences": [
+        {
+          "start": "2027-01-01T03:00:00.000Z"
+        }
+      ],
+      "venue": "Alameda Theatre",
+      "address": "2317 Central Ave, Alameda",
+      "city": "Alameda",
+      "neighborhood": null,
+      "zone": "alameda",
+      "cost": {
+        "free": false,
+        "minPerPerson": 41.75,
+        "maxPerPerson": 41.75,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "active"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "A Journey tribute band plays New Year's Eve at the Alameda Theatre, with a carnival alongside.",
+      "url": "https://sf.funcheap.com/nye-2027-journey-tribute-rockin-year-carnival-alameda/",
+      "source": "funcheap",
+      "sponsored": true,
+      "firstSeen": "2026-12-28"
+    },
+    {
+      "id": "ev-0d00113e57",
+      "kind": "guided-walk",
+      "title": "New Year's Eve 2026: 5 Free Guided Walking Tours of SF",
+      "occurrences": [
+        {
+          "start": "2026-12-31T18:30:00.000Z",
+          "end": "2027-01-01T00:00:00.000Z"
+        }
+      ],
+      "venue": "All Over San Francisco",
+      "address": "San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "san-francisco",
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": "Free tours but donations appreciated."
+      },
+      "rsvpRequired": false,
+      "setting": "outside",
+      "vibes": [
+        "active",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "Five free guided walking tours of San Francisco on New Year's Eve, listed as a peaceful option.",
+      "url": "https://sf.funcheap.com/new-years-eve-2026-5-free-guided-walking-tours-of-sf/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2026-12-28"
+    },
+    {
+      "id": "ev-840bc6b89a",
+      "kind": "seasonal",
+      "title": "SF's Epic \"Photosynthesis\" Light Show | Conservatory of Flowers",
+      "occurrences": [
+        {
+          "start": "2027-01-01T01:00:00.000Z",
+          "end": "2027-01-01T07:59:00.000Z"
+        },
+        {
+          "start": "2027-01-01T08:00:00.000Z"
+        }
+      ],
+      "venue": "Conservatory of Flowers",
+      "address": "100 John F. Kennedy Dr., San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "sf-inner-richmond",
+      "lat": 37.77261,
+      "lng": -122.46023,
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": "Free to watch from outside the building."
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "romantic",
+        "cozy"
+      ],
+      "minutes": null,
+      "dateScore": 9,
+      "summary": "A free light show called Photosynthesis at the Conservatory of Flowers over New Year's Eve and Day.",
+      "url": "https://sf.funcheap.com/sfs-epic-photosynthesis-light-show-conservatory-of-flowers-12/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2026-12-28"
+    },
+    {
+      "id": "ev-5f6df63052",
+      "kind": "holiday-market-lights",
+      "title": "New Year's Eve at Oakland Zoo's \"Glowfari\" 2026 Lights Festival",
+      "occurrences": [
+        {
+          "start": "2027-01-01T00:30:00.000Z",
+          "end": "2027-01-01T05:00:00.000Z"
+        }
+      ],
+      "venue": "Oakland Zoo",
+      "address": "9777 Golf Links Rd, Oakland",
+      "city": "Oakland",
+      "neighborhood": null,
+      "zone": "downtown-san-leandro",
+      "lat": 37.75079,
+      "lng": -122.14515,
+      "cost": {
+        "free": false,
+        "minPerPerson": 29.75,
+        "maxPerPerson": 29.75,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "outside",
+      "vibes": [
+        "social",
+        "adventurous"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "Oakland Zoo's Glowfari lights festival on New Year's Eve, a paid evening of zoo lights.",
+      "url": "https://sf.funcheap.com/new-years-eve-at-oakland-zoos-glowfari-2026-lights-festival/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2026-12-28"
+    },
+    {
+      "id": "ev-2334b46923",
+      "kind": "comedy-show",
+      "title": "HellaSecret Oakland New Year's Eve Comedy Bash 2027",
+      "occurrences": [
+        {
+          "start": "2027-01-01T04:00:00.000Z"
+        }
+      ],
+      "venue": "Mesa Maguey",
+      "address": "4031 Broadway Oakland",
+      "city": "Oakland",
+      "neighborhood": "Temescal",
+      "zone": "temescal",
+      "cost": {
+        "free": false,
+        "minPerPerson": 15,
+        "maxPerPerson": 15,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "romantic"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "A New Year's Eve comedy night in Temescal with Bay Area comedians, Oaxacan tacos and mezcal.",
+      "url": "https://sf.funcheap.com/oakland-nye-hellasecret/",
+      "source": "funcheap",
+      "sponsored": true,
+      "firstSeen": "2026-12-28"
+    },
+    {
+      "id": "ev-5ecf69cc05",
+      "kind": "seasonal",
+      "title": "Escape Into 2027: New Year's Eve at Zombie Village",
+      "occurrences": [
+        {
+          "start": "2027-01-01T01:00:00.000Z"
+        }
+      ],
+      "venue": "Zombie Village",
+      "address": "441 Jones St. San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "san-francisco",
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": "Free all day, no RSVP required, 21+"
+      },
+      "rsvpRequired": true,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "romantic"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "A free New Year's Eve countdown with tropical cocktails at a tiki bar in San Francisco, 21 and over.",
+      "url": "https://sf.funcheap.com/escape-2027-years-eve-zombie-village-sf/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2026-12-28"
+    },
+    {
       "id": "ev-55fe98c799",
       "kind": "seasonal",
       "title": "NYE Celebration: Bubbles and More at A Grape in the Fog",
@@ -1140,6 +1093,78 @@
       "firstSeen": "2026-12-15"
     },
     {
+      "id": "ev-fe8dfdd12e",
+      "kind": "guided-walk",
+      "title": "New Year's Day 2027: 7 Free Guided Walking Tours of SF",
+      "occurrences": [
+        {
+          "start": "2027-01-01T17:30:00.000Z",
+          "end": "2027-01-01T23:00:00.000Z"
+        }
+      ],
+      "venue": "All Over San Francisco",
+      "address": "San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "san-francisco",
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": "Free tours but donations appreciated."
+      },
+      "rsvpRequired": false,
+      "setting": "outside",
+      "vibes": [
+        "active",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "Seven free guided walking tours of San Francisco on New Year's Day.",
+      "url": "https://sf.funcheap.com/new-years-day-2027-7-free-guided-walking-tours-of-sf/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2026-12-28"
+    },
+    {
+      "id": "ev-c178da8c08",
+      "kind": "holiday-market-lights",
+      "title": "New Year's Day at Oakland Zoo's \"Glowfari\" 2026 Lights Festival",
+      "occurrences": [
+        {
+          "start": "2027-01-02T00:30:00.000Z",
+          "end": "2027-01-02T05:00:00.000Z"
+        }
+      ],
+      "venue": "Oakland Zoo",
+      "address": "9777 Golf Links Rd, Oakland",
+      "city": "Oakland",
+      "neighborhood": null,
+      "zone": "downtown-san-leandro",
+      "lat": 37.75079,
+      "lng": -122.14515,
+      "cost": {
+        "free": false,
+        "minPerPerson": 29.75,
+        "maxPerPerson": 29.75,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "outside",
+      "vibes": [
+        "social",
+        "adventurous"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "Oakland Zoo's Glowfari lights festival on New Year's Day, a paid evening of zoo lights.",
+      "url": "https://sf.funcheap.com/new-years-day-at-oakland-zoos-glowfari-2026-lights-festival/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2026-12-28"
+    },
+    {
       "id": "ev-66a2e1b604",
       "kind": "botanical-garden",
       "title": "Free Day: San Francisco Botanical Garden",
@@ -1250,6 +1275,41 @@
       "source": "funcheap",
       "sponsored": false,
       "firstSeen": "2026-12-17"
+    },
+    {
+      "id": "ev-dbbc01811a",
+      "kind": "guided-walk",
+      "title": "New Year's 2027: SF's Free Guided Walking Tour Weekend",
+      "occurrences": [
+        {
+          "start": "2027-01-02T18:00:00.000Z",
+          "end": "2027-01-02T22:00:00.000Z"
+        }
+      ],
+      "venue": "All Over San Francisco",
+      "address": "San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "san-francisco",
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": "Free tours but donations appreciated."
+      },
+      "rsvpRequired": false,
+      "setting": "outside",
+      "vibes": [
+        "active",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "Free guided walking tours of San Francisco across a New Year's weekend, with dozens of routes to choose from.",
+      "url": "https://sf.funcheap.com/new-years-2027-sfs-free-guided-walking-tour-weekend-49-tours-2/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2026-12-28"
     },
     {
       "id": "ev-8a37196e69",
@@ -1727,6 +1787,41 @@
       "firstSeen": "2026-12-22"
     },
     {
+      "id": "ev-fd25131cf9",
+      "kind": "talk-lecture",
+      "title": "The Cigarette Surfboard - Screening & Director Q&A",
+      "occurrences": [
+        {
+          "start": "2027-01-06T02:30:00.000Z",
+          "end": "2027-01-06T04:30:00.000Z"
+        }
+      ],
+      "venue": "KALW",
+      "address": "220 Montgomery Street, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": "Downtown",
+      "zone": "sf-union-square",
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "cozy",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "A free screening of a documentary about a surfboard built from cigarette butts, followed by a director Q&A.",
+      "url": "https://sf.funcheap.com/cigarette-surfboard-screening-director-qa/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2026-12-28"
+    },
+    {
       "id": "ev-79dce63d1d",
       "kind": "live-music",
       "title": "Fault Line Trio",
@@ -1761,6 +1856,41 @@
       "source": "dawn-club",
       "sponsored": false,
       "firstSeen": "2026-12-22"
+    },
+    {
+      "id": "ev-fbae748ee8",
+      "kind": "live-music-free",
+      "title": "Free Mutants Concert + 1970s Bay Area Photo Exhibit",
+      "occurrences": [
+        {
+          "start": "2027-01-07T01:30:00.000Z",
+          "end": "2027-01-07T02:15:00.000Z"
+        }
+      ],
+      "venue": "San Francisco Public Library Koret Auditorium",
+      "address": "100 Larkin Street, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "san-francisco",
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "cozy"
+      ],
+      "minutes": null,
+      "dateScore": 9,
+      "summary": "Legendary San Francisco band Mutants plays a free concert at the library for a 1970s Bay Area photo show.",
+      "url": "https://sf.funcheap.com/free-mutants-concert-1970s-bay-area-photo-exhibit-sf-main-library/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2026-12-28"
     },
     {
       "id": "ev-2693bcdfaa",
@@ -1889,6 +2019,10 @@
         {
           "start": "2027-01-08T08:00:00.000Z",
           "end": "2027-01-09T07:59:00.000Z"
+        },
+        {
+          "start": "2027-01-09T08:00:00.000Z",
+          "end": "2027-01-10T07:59:00.000Z"
         }
       ],
       "venue": "Fort Mason Center",
@@ -2097,6 +2231,41 @@
       "source": "dawn-club",
       "sponsored": false,
       "firstSeen": "2026-12-22"
+    },
+    {
+      "id": "ev-625274f53b",
+      "kind": "live-music-free",
+      "title": "\"In The Mix\" Live Music + Dance Night w/ DJs",
+      "occurrences": [
+        {
+          "start": "2027-01-09T01:00:00.000Z",
+          "end": "2027-01-09T04:00:00.000Z"
+        }
+      ],
+      "venue": "The Faight Collective",
+      "address": "473A Haight St, San Francisco",
+      "city": null,
+      "neighborhood": "Lower Haight",
+      "zone": "sf-lower-haight",
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": null
+      },
+      "rsvpRequired": true,
+      "setting": "either",
+      "vibes": [
+        "social",
+        "active"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "A free live music and DJ dance night in the Lower Haight, with a big event promised.",
+      "url": "https://sf.funcheap.com/mix-live-music-dance-night-djs-haight/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2026-12-28"
     },
     {
       "id": "ev-38dffe685d",
@@ -2329,6 +2498,41 @@
       "source": "funcheap",
       "sponsored": false,
       "firstSeen": "2026-12-19"
+    },
+    {
+      "id": "ev-4efca76aa1",
+      "kind": "gallery-opening",
+      "title": "You're Invited: 50 Years of Bay Area Art, Community, and Reinvention, a Fort Mason Center 50th Anniversary Exhibition",
+      "occurrences": [
+        {
+          "start": "2027-01-10T01:00:00.000Z"
+        }
+      ],
+      "venue": "Fort Mason Center",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "sf-marina",
+      "lat": 37.80674,
+      "lng": -122.43138,
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": null
+      },
+      "rsvpRequired": true,
+      "setting": "inside",
+      "vibes": [
+        "cozy",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "Fort Mason Center's 50th anniversary show of Bay Area artists, makers and neighbors on the northern waterfront.",
+      "url": "https://fortmason.org/event/fort-mason-center-for-arts-culture-anniversary-event-50th-anniversary-exhibition-2/",
+      "source": "fort-mason-center",
+      "sponsored": false,
+      "firstSeen": "2026-12-28"
     },
     {
       "id": "ev-df669f754f",
@@ -2886,6 +3090,44 @@
       "source": "dawn-club",
       "sponsored": false,
       "firstSeen": "2026-12-22"
+    },
+    {
+      "id": "ev-68d801bbc3",
+      "kind": "botanical-garden",
+      "title": "Blue Muse & The Celestial Voice: Sound Bath Experience",
+      "occurrences": [
+        {
+          "start": "2027-01-16T01:30:00.000Z",
+          "end": "2027-01-16T02:30:00.000Z"
+        }
+      ],
+      "venue": "Conservatory of Flowers",
+      "address": "100 John F Kennedy Dr, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "sf-inner-richmond",
+      "lat": 37.77261,
+      "lng": -122.46023,
+      "cost": {
+        "free": false,
+        "minPerPerson": 45,
+        "maxPerPerson": 45,
+        "note": null
+      },
+      "rsvpRequired": true,
+      "setting": "inside",
+      "vibes": [
+        "cozy",
+        "chill",
+        "romantic"
+      ],
+      "minutes": 60,
+      "dateScore": 6,
+      "summary": "A sound bath meditation in the Conservatory of Flowers orchid pavilion on December 27, after early access.",
+      "url": "https://gggp.org/event/blue-muse-the-celestial-voice-sound-bath-experience-7/",
+      "source": "gardens-of-golden-gate-park",
+      "sponsored": false,
+      "firstSeen": "2026-12-15"
     },
     {
       "id": "ev-066771103a",
@@ -3481,6 +3723,43 @@
       "firstSeen": "2026-12-25"
     },
     {
+      "id": "ev-a23fe14e40",
+      "kind": "theater",
+      "title": "Pro Women's Volleyball: SF Signal vs. Madison",
+      "occurrences": [
+        {
+          "start": "2027-01-23T03:00:00.000Z",
+          "end": "2027-01-23T06:00:00.000Z"
+        }
+      ],
+      "venue": "Bill Graham Civic Auditorium",
+      "address": "99 Grove Street, San Francisco",
+      "city": null,
+      "neighborhood": null,
+      "zone": "sf-civic-center",
+      "lat": 37.77805,
+      "lng": -122.41731,
+      "cost": {
+        "free": false,
+        "minPerPerson": 30,
+        "maxPerPerson": 30,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "active"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "A paid pro women's volleyball match, San Francisco Signal against Madison, in a historic civic auditorium.",
+      "url": "https://sf.funcheap.com/pro-womens-volleyball-sf-signal-madison-bill-graham-civic-auditorium/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2026-12-28"
+    },
+    {
       "id": "ev-2927679894",
       "kind": "comedy-show",
       "title": "\"Rush Hour Comedy Night\" w/ SFs Best Black & Asian Comedians",
@@ -3528,6 +3807,41 @@
       "firstSeen": "2026-12-26"
     },
     {
+      "id": "ev-ce3e933dff",
+      "kind": "gallery-opening",
+      "title": "(Re)Source: An Activation in the Halprin Lineage",
+      "occurrences": [
+        {
+          "start": "2027-01-23T19:00:00.000Z"
+        }
+      ],
+      "venue": "SFMOMA",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "sf-soma",
+      "lat": 37.78592,
+      "lng": -122.40074,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "adventurous",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "A one-off art activation at SFMOMA, based on the Halprin dance and landscape lineage.",
+      "url": "https://www.sfmoma.org/event/resource-an-activation-in-the-halprin-lineage/",
+      "source": "sfmoma",
+      "sponsored": false,
+      "firstSeen": "2026-12-21"
+    },
+    {
       "id": "ev-56703aacc9",
       "kind": "comedy-show",
       "title": "\"Crazy Funny Asians\" Free Comedy Showcase",
@@ -3573,41 +3887,6 @@
       "source": "funcheap",
       "sponsored": false,
       "firstSeen": "2026-12-27"
-    },
-    {
-      "id": "ev-ce3e933dff",
-      "kind": "gallery-opening",
-      "title": "(Re)Source: An Activation in the Halprin Lineage",
-      "occurrences": [
-        {
-          "start": "2027-01-23T19:00:00.000Z"
-        }
-      ],
-      "venue": "SFMOMA",
-      "city": "San Francisco",
-      "neighborhood": null,
-      "zone": "sf-soma",
-      "lat": 37.78592,
-      "lng": -122.40074,
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "adventurous",
-        "chill"
-      ],
-      "minutes": null,
-      "dateScore": 6,
-      "summary": "A one-off art activation at SFMOMA, based on the Halprin dance and landscape lineage.",
-      "url": "https://www.sfmoma.org/event/resource-an-activation-in-the-halprin-lineage/",
-      "source": "sfmoma",
-      "sponsored": false,
-      "firstSeen": "2026-12-21"
     },
     {
       "id": "ev-8d483627a4",
@@ -3828,6 +4107,78 @@
       "firstSeen": "2026-12-23"
     },
     {
+      "id": "ev-c486306fa7",
+      "kind": "theater",
+      "title": "2027 Pro Women's Volleyball: SF Signal vs. Austin",
+      "occurrences": [
+        {
+          "start": "2027-01-29T03:00:00.000Z",
+          "end": "2027-01-29T06:00:00.000Z"
+        }
+      ],
+      "venue": "Bill Graham Civic Auditorium",
+      "address": "99 Grove Street, San Francisco",
+      "city": null,
+      "neighborhood": null,
+      "zone": "sf-civic-center",
+      "lat": 37.77805,
+      "lng": -122.41731,
+      "cost": {
+        "free": false,
+        "minPerPerson": 30,
+        "maxPerPerson": 30,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "active"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "A paid pro women's volleyball match, San Francisco Signal against Austin, in a historic civic auditorium.",
+      "url": "https://sf.funcheap.com/2027-pro-womens-volleyball-sf-signal-austin-bill-graham-civic-auditorium/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2026-12-28"
+    },
+    {
+      "id": "ev-3920b3bda2",
+      "kind": "cooking-class",
+      "title": "Costumed Figure Drawing with Sketchboard",
+      "occurrences": [
+        {
+          "start": "2027-01-29T01:30:00.000Z",
+          "end": "2027-01-29T03:30:00.000Z"
+        }
+      ],
+      "venue": "San Francisco Main Public Library",
+      "address": "100 Larkin St, San Francisco",
+      "city": null,
+      "neighborhood": null,
+      "zone": "unknown",
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": "Free for all, basic materials provided"
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "cozy",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "A free drop-in figure drawing session with a live costumed model and instructor feedback for all levels.",
+      "url": "https://sf.funcheap.com/costumed-figure-drawing-sketchboard/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2026-12-28"
+    },
+    {
       "id": "ev-24c1150e51",
       "kind": "talk-lecture",
       "title": "On darkness and dance floors with author Julie Calderon and filmaker H.P. Mendoza",
@@ -3900,6 +4251,41 @@
       "source": "dawn-club",
       "sponsored": false,
       "firstSeen": "2026-12-23"
+    },
+    {
+      "id": "ev-f9f48cfcdd",
+      "kind": "live-music-free",
+      "title": "Live Classical Performance with Ensemble Humanité",
+      "occurrences": [
+        {
+          "start": "2027-01-30T21:00:00.000Z",
+          "end": "2027-01-30T22:00:00.000Z"
+        }
+      ],
+      "venue": "San Francisco Main Public Library",
+      "address": "100 Larkin St, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": "Downtown",
+      "zone": "sf-union-square",
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": "Free to all"
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "cozy",
+        "romantic"
+      ],
+      "minutes": 60,
+      "dateScore": 8,
+      "summary": "A free hour-long classical concert by a duo of blind pianist and sighted violinist, with a Braille talk.",
+      "url": "https://sf.funcheap.com/live-classical-performance-ensemble-humanit/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2026-12-28"
     },
     {
       "id": "ev-b4670e7620",

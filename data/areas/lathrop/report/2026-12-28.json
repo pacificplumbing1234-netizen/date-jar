@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-28",
+  "area": "lathrop",
+  "startedAt": "2026-12-28T22:27:23.988Z",
+  "dry": false,
+  "model": "claude-haiku-5-5",
+  "tag": {
+    "input": 8,
+    "batches": 1,
+    "failedBatches": 0,
+    "skipped": 0,
+    "tagged": 8,
+    "kept": 1
+  },
+  "pages": {
+    "asked": 2,
+    "times": 0,
+    "prices": 1,
+    "places": 0,
+    "matched": 0,
+    "again": 1,
+    "off": 0,
+    "notAllowed": 0,
+    "failed": 0,
+    "waiting": 0
+  },
+  "counts": {
+    "inbox": 9,
+    "undated": 0,
+    "past": 0,
+    "tooFar": 0,
+    "hidden": 0,
+    "confirmedRules": 1,
+    "listings": 8
+  },
+  "newEvents": [
+    "6 [game-cafe] Chess (lodi)"
+  ],
+  "rejected": [
+    "1 Recycling Collection - Odd Numbered Addresses: Municipal recycling service notice, not an outing",
+    "1 Modified Aerobics- #31543, 60+: Outside San Joaquin County; senior fitness class",
+    "1 Strength Training - Young at Heart (60+ years): Outside San Joaquin County; senior fitness class",
+    "1 Zumba Gold #31568- 60+years: Outside San Joaquin County; senior dance class",
+    "1 Zumba Gold #31576- 60+years: Outside San Joaquin County; senior dance class",
+    "1 Hatha Yoga - 60+ years: Outside San Joaquin County; senior yoga class",
+    "1 Safety & Communities Committee: Committee meeting, outside San Joaquin County"
+  ],
+  "confirmedRules": [
+    "stockton-golden-villa-farmers-market 2027-01-02"
+  ],
+  "unknownZones": [],
+  "totals": {
+    "events": 11,
+    "next14Days": 8
+  },
+  "usage": {
+    "calls": 4,
+    "inputTokens": 7933,
+    "outputTokens": 21981,
+    "cacheReadTokens": 0,
+    "cacheWriteTokens": 14461,
+    "estimatedCostUsd": 0.0136
+  },
+  "warnings": [
+    "only 8 date-worthy events in the next 14 days (target 25). If this lasts three days, add sources before loosening the bar."
+  ],
+  "finishedAt": "2026-12-28T22:29:03.202Z"
+}

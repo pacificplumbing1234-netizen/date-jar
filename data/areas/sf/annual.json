@@ -447,7 +447,7 @@
     "exceptions": [
       "2026-12-24"
     ],
-    "lastConfirmed": "2026-12-14",
+    "lastConfirmed": "2026-12-28",
     "confirmPattern": "lightscape",
     "summary": "A one-mile trail of a million lights, light art and sound through the Botanical Garden after dark.",
     "note": "Entry is by 15-minute timed windows from 5 PM, last entry 8:30 PM; no show on December 24. Most nights sell out ahead. Allow at least 45 minutes on the trail; dress in layers.",
@@ -466,7 +466,11 @@
     },
     "dailyStart": null,
     "dailyEnd": null,
-    "daysOfWeek": null
+    "daysOfWeek": null,
+    "confirmedDates": [
+      "2026-12-31",
+      "2027-01-01"
+    ]
   },
   {
     "id": "sf-zoolights",
@@ -1144,9 +1148,7 @@
       5,
       6
     ],
-    "confirmedDates": [
-      "2026-12-27"
-    ]
+    "confirmedDates": []
   },
   {
     "id": "sf-circus-bella-bravura",

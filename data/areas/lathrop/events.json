@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T18:04:16.284Z",
+  "generatedAt": "2026-12-28T22:27:23.988Z",
   "events": [
     {
       "id": "ev-10b0ddc433",
@@ -272,6 +272,40 @@
       "source": "haggin-museum",
       "sponsored": false,
       "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "ev-3e9676f2f0",
+      "kind": "game-cafe",
+      "title": "Chess",
+      "occurrences": [
+        {
+          "start": "2027-01-11T22:30:00.000Z",
+          "end": "2027-01-12T01:00:00.000Z"
+        }
+      ],
+      "venue": null,
+      "city": "Lodi",
+      "neighborhood": null,
+      "zone": "lodi",
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "either",
+      "vibes": [
+        "chill",
+        "social"
+      ],
+      "minutes": 150,
+      "dateScore": 6,
+      "summary": "An afternoon chess session at a Lodi location, with no cost stated.",
+      "url": "https://www.lodi.gov/Calendar.aspx?EID=2406",
+      "source": "lodi-city",
+      "sponsored": false,
+      "firstSeen": "2026-12-28"
     },
     {
       "id": "ev-d011a6c99e",

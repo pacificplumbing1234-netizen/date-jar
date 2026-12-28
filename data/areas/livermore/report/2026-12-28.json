@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-28",
+  "area": "livermore",
+  "startedAt": "2026-12-28T22:27:23.988Z",
+  "dry": false,
+  "model": "claude-haiku-5-5",
+  "tag": {
+    "input": 3,
+    "batches": 1,
+    "failedBatches": 0,
+    "skipped": 0,
+    "tagged": 3,
+    "kept": 0
+  },
+  "pages": {
+    "asked": 0,
+    "times": 0,
+    "prices": 0,
+    "places": 0,
+    "matched": 0,
+    "again": 0,
+    "off": 0,
+    "notAllowed": 0,
+    "failed": 0,
+    "waiting": 0
+  },
+  "counts": {
+    "inbox": 18,
+    "undated": 0,
+    "past": 0,
+    "tooFar": 15,
+    "hidden": 0,
+    "confirmedRules": 0,
+    "listings": 3
+  },
+  "newEvents": [],
+  "rejected": [
+    "1 Heritage Resource Commission - Regular Meeting: Board, council or committee meeting",
+    "1 Senior Bingo: Senior-only programming, not for a couple of adults",
+    "1 Insiders: Program for adults with disabilities, not a date"
+  ],
+  "confirmedRules": [],
+  "unknownZones": [],
+  "totals": {
+    "events": 45,
+    "next14Days": 14
+  },
+  "usage": {
+    "calls": 5,
+    "inputTokens": 8546,
+    "outputTokens": 22570,
+    "cacheReadTokens": 0,
+    "cacheWriteTokens": 18078,
+    "estimatedCostUsd": 0.0144
+  },
+  "warnings": [
+    "only 14 date-worthy events in the next 14 days (target 25). If this lasts three days, add sources before loosening the bar."
+  ],
+  "finishedAt": "2026-12-28T22:29:06.206Z"
+}

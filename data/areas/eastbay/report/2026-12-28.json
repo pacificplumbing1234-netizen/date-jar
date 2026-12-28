@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-28",
+  "area": "eastbay",
+  "startedAt": "2026-12-28T22:27:23.988Z",
+  "dry": false,
+  "model": "claude-haiku-5-5",
+  "tag": {
+    "input": 28,
+    "batches": 2,
+    "failedBatches": 0,
+    "skipped": 0,
+    "tagged": 28,
+    "kept": 22
+  },
+  "pages": {
+    "asked": 23,
+    "times": 21,
+    "prices": 1,
+    "places": 21,
+    "matched": 5,
+    "again": 2,
+    "off": 0,
+    "notAllowed": 0,
+    "failed": 0,
+    "waiting": 0
+  },
+  "counts": {
+    "inbox": 36,
+    "undated": 0,
+    "past": 0,
+    "tooFar": 1,
+    "hidden": 0,
+    "confirmedRules": 2,
+    "listings": 33
+  },
+  "newEvents": [
+    "7 [live-music] NYE 2027 Journey Tribute \"Rockin' Into The New Year\" + Carnival (alameda)",
+    "8 [guided-walk] New Year's 2027: SF's Free Guided Walking Tour Weekend (san-francisco)",
+    "8 [guided-walk] New Year's Day 2027: 7 Free Guided Walking Tours of SF (san-francisco)",
+    "8 [guided-walk] New Year's Eve 2026: 5 Free Guided Walking Tours of SF (san-francisco)",
+    "7 [comedy-show] All Out Comedy Soft Opening Shows (oakland)",
+    "6 [comedy-show] Critical Hit Comedy (oakland)",
+    "7 [talk-lecture] Gallery Chats at OMCA (oakland-chinatown)",
+    "6 [botanical-garden] Gardens at Lake Merritt (oakland)",
+    "7 [live-music] The Karaoke Paint & Sip (oakland)",
+    "8 [holiday-market-lights] SF's Epic \"Photosynthesis\" Light Show | Conservatory of Flowers (san-francisco)",
+    "7 [holiday-market-lights] New Year's Day at \"Lightscape\": Immersive Holiday Light Trail (unknown)",
+    "7 [holiday-market-lights] NYE at \"Lightscape\": Immersive Holiday Light Trail (sf-golden-gate-park)",
+    "8 [comedy-show] HellaSecret Oakland New Year's Eve Comedy Bash 2027 (temescal)",
+    "8 [dance] \"In The Mix\" Live Music + Dance Night w/ DJs (sf-lower-haight)",
+    "9 [live-music-free] Free Mutants Concert + 1970s Bay Area Photo Exhibit (san-francisco)",
+    "6 [wine-cider-tasting] Spread the Love: Big Spoon Roasters Tasting (unknown)",
+    "6 [seasonal] Escape Into 2027: New Year's Eve at Zombie Village (san-francisco)",
+    "6 [festival] Pro Women's Volleyball: SF Signal vs. Madison (sf-civic-center)",
+    "6 [festival] 2027 Pro Women's Volleyball: SF Signal vs. Austin (sf-civic-center)",
+    "8 [talk-lecture] The Cigarette Surfboard - Screening & Director Q&A (sf-union-square)",
+    "8 [live-music-free] Live Classical Performance with Ensemble Humanité (sf-union-square)",
+    "9 [gallery-opening] Costumed Figure Drawing with Sketchboard (unknown)"
+  ],
+  "rejected": [
+    "3 The Banksy Exhibit: Long-running exhibit listed day after day",
+    "3 2027 New Year's Day \"Hatsumode\" Japanese Shrine Visit: Religious New Year ritual at a church",
+    "2 Holidays Breads + Freshly Baked Gifts: Bakery holiday menu promotion",
+    "2 WinterFest: Frosty Science: Family science programming for kids",
+    "0 Garden Closed Due to Storm Advisory: Notice that garden is closed",
+    "0 Open 10am-4pm: Regular hours, kids park"
+  ],
+  "confirmedRules": [
+    "oakland-zoo-glowfari 2027-01-01",
+    "oakland-zoo-glowfari 2026-12-31"
+  ],
+  "unknownZones": [
+    "New Year's Day at \"Lightscape\": Immersive Holiday Light Trail",
+    "Spread the Love: Big Spoon Roasters Tasting",
+    "Costumed Figure Drawing with Sketchboard"
+  ],
+  "totals": {
+    "events": 89,
+    "next14Days": 60
+  },
+  "usage": {
+    "calls": 3,
+    "inputTokens": 6318,
+    "outputTokens": 18794,
+    "cacheReadTokens": 0,
+    "cacheWriteTokens": 10844,
+    "estimatedCostUsd": 0.0114
+  },
+  "warnings": [],
+  "finishedAt": "2026-12-28T22:28:47.732Z"
+}

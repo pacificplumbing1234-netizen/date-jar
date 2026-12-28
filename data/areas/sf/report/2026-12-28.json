@@ -1,0 +1,80 @@
+{
+  "date": "2026-12-28",
+  "area": "sf",
+  "startedAt": "2026-12-28T22:27:23.988Z",
+  "dry": false,
+  "model": "claude-haiku-5-5",
+  "tag": {
+    "input": 19,
+    "batches": 1,
+    "failedBatches": 0,
+    "skipped": 0,
+    "tagged": 19,
+    "kept": 17
+  },
+  "pages": {
+    "asked": 22,
+    "times": 16,
+    "prices": 1,
+    "places": 16,
+    "matched": 6,
+    "again": 5,
+    "off": 0,
+    "notAllowed": 0,
+    "failed": 0,
+    "waiting": 0
+  },
+  "counts": {
+    "inbox": 28,
+    "undated": 0,
+    "past": 0,
+    "tooFar": 4,
+    "hidden": 0,
+    "confirmedRules": 2,
+    "listings": 22
+  },
+  "newEvents": [
+    "7 [live-music] NYE 2027 Journey Tribute \"Rockin' Into The New Year\" + Carnival (alameda)",
+    "8 [guided-walk] New Year's 2027: SF's Free Guided Walking Tour Weekend (san-francisco)",
+    "8 [guided-walk] New Year's Day 2027: 7 Free Guided Walking Tours of SF (san-francisco)",
+    "8 [guided-walk] New Year's Eve 2026: 5 Free Guided Walking Tours of SF (san-francisco)",
+    "9 [seasonal] SF's Epic \"Photosynthesis\" Light Show | Conservatory of Flowers (san-francisco)",
+    "7 [holiday-market-lights] New Year's Day at Oakland Zoo's \"Glowfari\" 2026 Lights Festival (oakland)",
+    "7 [holiday-market-lights] New Year's Eve at Oakland Zoo's \"Glowfari\" 2026 Lights Festival (oakland)",
+    "7 [comedy-show] HellaSecret Oakland New Year's Eve Comedy Bash 2027 (temescal)",
+    "6 [live-music-free] \"In The Mix\" Live Music + Dance Night w/ DJs (sf-lower-haight)",
+    "9 [live-music-free] Free Mutants Concert + 1970s Bay Area Photo Exhibit (san-francisco)",
+    "6 [seasonal] Escape Into 2027: New Year's Eve at Zombie Village (san-francisco)",
+    "6 [theater] Pro Women's Volleyball: SF Signal vs. Madison (sf-civic-center)",
+    "6 [theater] 2027 Pro Women's Volleyball: SF Signal vs. Austin (sf-civic-center)",
+    "7 [talk-lecture] The Cigarette Surfboard - Screening & Director Q&A (sf-union-square)",
+    "8 [live-music-free] Live Classical Performance with Ensemble Humanité (sf-union-square)",
+    "7 [cooking-class] Costumed Figure Drawing with Sketchboard (unknown)",
+    "7 [gallery-opening] You're Invited: 50 Years of Bay Area Art, Community, and Reinvention, a Fort Mason Center 50th Anniversary Exhibition (sf-marina)"
+  ],
+  "rejected": [
+    "3 Spread the Love: Big Spoon Roasters Tasting: Promotional sampling for one coffee roaster",
+    "2 2027 New Year's Day \"Hatsumode\" Japanese Shrine Visit: Religious observance at a church"
+  ],
+  "confirmedRules": [
+    "sf-lightscape-botanical-garden 2027-01-01",
+    "sf-lightscape-botanical-garden 2026-12-31"
+  ],
+  "unknownZones": [
+    "Costumed Figure Drawing with Sketchboard"
+  ],
+  "totals": {
+    "events": 125,
+    "next14Days": 71
+  },
+  "usage": {
+    "calls": 8,
+    "inputTokens": 12840,
+    "outputTokens": 34221,
+    "cacheReadTokens": 0,
+    "cacheWriteTokens": 28923,
+    "estimatedCostUsd": 0.022
+  },
+  "warnings": [],
+  "finishedAt": "2026-12-28T22:30:17.223Z"
+}

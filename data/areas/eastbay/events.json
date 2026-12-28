@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T18:04:16.284Z",
+  "generatedAt": "2026-12-28T22:27:23.988Z",
   "events": [
     {
       "id": "ev-2e21819510",
@@ -7,7 +7,7 @@
       "title": "Calli: The Art of Xicanx Peoples",
       "occurrences": [
         {
-          "start": "2026-12-27T08:00:00.000Z"
+          "start": "2026-12-28T08:00:00.000Z"
         }
       ],
       "venue": "Oakland Museum of California",
@@ -37,47 +37,10 @@
       "firstSeen": "2026-12-20"
     },
     {
-      "id": "ev-75aa5e0564",
-      "kind": "guided-walk",
-      "title": "Christmas Weekend 2026: 40 Free Guided Walking Tours in SF",
-      "occurrences": [
-        {
-          "start": "2026-12-27T08:00:00.000Z"
-        }
-      ],
-      "venue": "All Over San Francisco",
-      "address": "San Francisco",
-      "city": "San Francisco",
-      "neighborhood": null,
-      "zone": "san-francisco",
-      "cost": {
-        "free": true,
-        "minPerPerson": 0,
-        "maxPerPerson": 0,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "outside",
-      "vibes": [
-        "active",
-        "adventurous"
-      ],
-      "minutes": null,
-      "dateScore": 9,
-      "summary": "Forty free guided walking tours around San Francisco across Christmas weekend, so pick one and wander.",
-      "url": "https://sf.funcheap.com/christmas-weekend-2026-40-free-guided-walking-tours-in-sf-2/",
-      "source": "funcheap",
-      "sponsored": false,
-      "firstSeen": "2026-12-24"
-    },
-    {
       "id": "ev-2be0c05901",
       "kind": "festival",
       "title": "SF's 20th Annual City-Wide Kwanzaa Celebration",
       "occurrences": [
-        {
-          "start": "2026-12-27T08:00:00.000Z"
-        },
         {
           "start": "2026-12-28T08:00:00.000Z"
         },
@@ -119,184 +82,6 @@
       "firstSeen": "2026-12-12"
     },
     {
-      "id": "ev-2566592aa9",
-      "kind": "seasonal",
-      "title": "A Flower.Crown Workshop - Bloom & Adorn",
-      "occurrences": [
-        {
-          "start": "2026-12-27T22:00:00.000Z",
-          "end": "2026-12-27T23:30:00.000Z"
-        }
-      ],
-      "venue": "Mannequin Madness",
-      "city": "Oakland",
-      "neighborhood": null,
-      "zone": "oakland",
-      "lat": 37.8043514,
-      "lng": -122.2711639,
-      "cost": {
-        "free": false,
-        "minPerPerson": 40,
-        "maxPerPerson": 60,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "cozy",
-        "social"
-      ],
-      "minutes": 90,
-      "dateScore": 6,
-      "summary": "Make a flower crown or fascinator in 90 minutes using a glue gun and faux flowers.",
-      "url": "https://www.visitoakland.com/event/a-flower-crown-workshop-bloom-%26-adorn/33587/",
-      "source": "visit-oakland",
-      "sponsored": false,
-      "firstSeen": "2026-12-22"
-    },
-    {
-      "id": "ev-c792b13042",
-      "kind": "street-fair",
-      "title": "2026 Parade of Fools: Costumes + Silly Sidewalk Parade",
-      "occurrences": [
-        {
-          "start": "2026-12-27T23:00:00.000Z",
-          "end": "2026-12-28T02:00:00.000Z"
-        }
-      ],
-      "venue": "Webster Street Park",
-      "address": "1435 Webster St, Alameda",
-      "city": "Alameda",
-      "neighborhood": null,
-      "zone": "alameda",
-      "cost": {
-        "free": true,
-        "minPerPerson": 0,
-        "maxPerPerson": 0,
-        "note": "Sliding scale donation"
-      },
-      "rsvpRequired": false,
-      "setting": "outside",
-      "vibes": [
-        "social",
-        "active"
-      ],
-      "minutes": null,
-      "dateScore": 7,
-      "summary": "A free silly sidewalk parade in costumes at Webster Street Park in Alameda.",
-      "url": "https://sf.funcheap.com/2026-parade-fools-costumes-silly-sidewalk-parade-alameda/",
-      "source": "funcheap",
-      "sponsored": false,
-      "firstSeen": "2026-12-22"
-    },
-    {
-      "id": "ev-77c3b2bfb1",
-      "kind": "comedy-show",
-      "title": "Colin Mochrie & Asad Mecci: HYPROV - Improv Under Hypnosis",
-      "occurrences": [
-        {
-          "start": "2026-12-28T00:00:00.000Z"
-        }
-      ],
-      "venue": "Henry J. Kaiser Center for the Arts",
-      "address": "10 10TH ST, Oakland",
-      "city": "Oakland",
-      "neighborhood": null,
-      "zone": "old-oakland",
-      "lat": 37.8053523,
-      "lng": -122.2814604,
-      "cost": {
-        "free": false,
-        "minPerPerson": 80,
-        "maxPerPerson": 80,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "chill"
-      ],
-      "minutes": null,
-      "dateScore": 8,
-      "summary": "Improv comedians build scenes from the audience while a hypnotist puts them under.",
-      "url": "https://www.visitoakland.com/event/colin-mochrie-%26-asad-mecci%3a-hyprov-%26%238211%3b-improv-under-hypnosis/36145/",
-      "source": "visit-oakland",
-      "sponsored": false,
-      "firstSeen": "2026-12-23"
-    },
-    {
-      "id": "ev-9a19ee00ac",
-      "kind": "holiday-market-lights",
-      "title": "\"Nights of Wonder\" Rob Garza (Thievery Corporation) DJs at SF's Free Holiday Market Under the Redwoods",
-      "occurrences": [
-        {
-          "start": "2026-12-28T02:00:00.000Z",
-          "end": "2026-12-28T05:00:00.000Z"
-        }
-      ],
-      "venue": "Under the Redwoods",
-      "address": "Clay Street between Montgomery and Sansome, San Francisco",
-      "city": "SF",
-      "neighborhood": null,
-      "zone": "san-francisco",
-      "cost": {
-        "free": true,
-        "minPerPerson": 0,
-        "maxPerPerson": 0,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "outside",
-      "vibes": [
-        "social",
-        "romantic"
-      ],
-      "minutes": null,
-      "dateScore": 9,
-      "summary": "Free final-night holiday market under the redwoods with a DJ set from Rob Garza.",
-      "url": "https://sf.funcheap.com/nights-of-wonder-rob-garza-thievery-corporation-djs-at-sfs-free-holiday-market-under-the-redwoods-final-night-of-2026/",
-      "source": "funcheap",
-      "sponsored": false,
-      "firstSeen": "2026-12-15"
-    },
-    {
-      "id": "ev-760ce68ac9",
-      "kind": "live-music",
-      "title": "DJ QUIK WITH BAND",
-      "occurrences": [
-        {
-          "start": "2026-12-28T03:00:00.000Z"
-        }
-      ],
-      "venue": "Yoshi's Jazz Club & Japanese Restaurant",
-      "address": "510 Embarcadero West, Oakland",
-      "city": "Oakland",
-      "neighborhood": null,
-      "zone": "jack-london-square",
-      "lat": 37.7962134,
-      "lng": -122.2786053,
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "active"
-      ],
-      "minutes": null,
-      "dateScore": 8,
-      "summary": "DJ Quik, a famous West Coast producer and rapper, performs with a live band.",
-      "url": "https://www.visitoakland.com/event/dj-quik-with-band/36250/",
-      "source": "visit-oakland",
-      "sponsored": false,
-      "firstSeen": "2026-12-21"
-    },
-    {
       "id": "ev-e17e2ce0e1",
       "kind": "bowling-arcade",
       "title": "Point Richmond Table Tennis",
@@ -312,6 +97,10 @@
         {
           "start": "2027-01-12T01:00:00.000Z",
           "end": "2027-01-12T04:00:00.000Z"
+        },
+        {
+          "start": "2027-01-19T01:00:00.000Z",
+          "end": "2027-01-19T04:00:00.000Z"
         }
       ],
       "venue": "Point San Pablo Yacht Club",
@@ -598,6 +387,220 @@
       "firstSeen": "2026-12-13"
     },
     {
+      "id": "ev-9ccc2f1b37",
+      "kind": "live-music",
+      "title": "NYE 2027 Journey Tribute \"Rockin' Into The New Year\" + Carnival",
+      "occurrences": [
+        {
+          "start": "2027-01-01T03:00:00.000Z"
+        }
+      ],
+      "venue": "Alameda Theatre",
+      "address": "2317 Central Ave, Alameda",
+      "city": "Alameda",
+      "neighborhood": null,
+      "zone": "alameda",
+      "cost": {
+        "free": false,
+        "minPerPerson": 41.75,
+        "maxPerPerson": 41.75,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "active"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "A Journey tribute concert and carnival at Alameda Theatre on New Year's Eve.",
+      "url": "https://sf.funcheap.com/nye-2027-journey-tribute-rockin-year-carnival-alameda/",
+      "source": "funcheap",
+      "sponsored": true,
+      "firstSeen": "2026-12-28"
+    },
+    {
+      "id": "ev-ccf0549d20",
+      "kind": "guided-walk",
+      "title": "New Year's Eve 2026: 5 Free Guided Walking Tours of SF",
+      "occurrences": [
+        {
+          "start": "2026-12-31T18:30:00.000Z",
+          "end": "2027-01-01T00:00:00.000Z"
+        }
+      ],
+      "venue": "All Over San Francisco",
+      "address": "San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "san-francisco",
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": "Free tours but donations appreciated."
+      },
+      "rsvpRequired": false,
+      "setting": "outside",
+      "vibes": [
+        "chill",
+        "adventurous"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "Five free guided walking tours of San Francisco on New Year's Eve.",
+      "url": "https://sf.funcheap.com/new-years-eve-2026-5-free-guided-walking-tours-of-sf/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2026-12-28"
+    },
+    {
+      "id": "ev-3d232e50a7",
+      "kind": "holiday-market-lights",
+      "title": "SF's Epic \"Photosynthesis\" Light Show | Conservatory of Flowers",
+      "occurrences": [
+        {
+          "start": "2027-01-01T01:00:00.000Z",
+          "end": "2027-01-01T07:59:00.000Z"
+        },
+        {
+          "start": "2027-01-01T08:00:00.000Z"
+        }
+      ],
+      "venue": "Conservatory of Flowers",
+      "address": "100 John F. Kennedy Dr., San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "sf-inner-richmond",
+      "lat": 37.77261,
+      "lng": -122.46023,
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": "Free to watch from outside the building."
+      },
+      "rsvpRequired": false,
+      "setting": "either",
+      "vibes": [
+        "romantic",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "A Photosynthesis light show at the Conservatory of Flowers over New Year's Eve and Day.",
+      "url": "https://sf.funcheap.com/sfs-epic-photosynthesis-light-show-conservatory-of-flowers-12/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2026-12-28"
+    },
+    {
+      "id": "ev-81a8f1e592",
+      "kind": "holiday-market-lights",
+      "title": "NYE at \"Lightscape\": Immersive Holiday Light Trail",
+      "occurrences": [
+        {
+          "start": "2027-01-01T01:00:00.000Z",
+          "end": "2027-01-01T04:15:00.000Z"
+        }
+      ],
+      "venue": "Golden Gate Park",
+      "address": "1199 9th Avenue, San Francisco",
+      "city": null,
+      "neighborhood": null,
+      "zone": "sf-cole-valley",
+      "lat": 37.76922,
+      "lng": -122.45964,
+      "cost": {
+        "free": false,
+        "minPerPerson": 32,
+        "maxPerPerson": 32,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "outside",
+      "vibes": [
+        "romantic",
+        "adventurous"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "An immersive light trail at Golden Gate Park on New Year's Eve, with art installations.",
+      "url": "https://sf.funcheap.com/nye-at-lightscape-immersive-holiday-light-trail-golden-gate-park-2/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2026-12-28"
+    },
+    {
+      "id": "ev-c28b87e931",
+      "kind": "comedy-show",
+      "title": "HellaSecret Oakland New Year's Eve Comedy Bash 2027",
+      "occurrences": [
+        {
+          "start": "2027-01-01T04:00:00.000Z"
+        }
+      ],
+      "venue": "Mesa Maguey",
+      "address": "4031 Broadway Oakland",
+      "city": "Oakland",
+      "neighborhood": "Temescal",
+      "zone": "temescal",
+      "cost": {
+        "free": false,
+        "minPerPerson": 15,
+        "maxPerPerson": 15,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "romantic"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "New Year's Eve comedy night at a Temescal pop-up with tacos, mezcal, and a countdown.",
+      "url": "https://sf.funcheap.com/oakland-nye-hellasecret/",
+      "source": "funcheap",
+      "sponsored": true,
+      "firstSeen": "2026-12-28"
+    },
+    {
+      "id": "ev-e3af2f8614",
+      "kind": "seasonal",
+      "title": "Escape Into 2027: New Year's Eve at Zombie Village",
+      "occurrences": [
+        {
+          "start": "2027-01-01T01:00:00.000Z"
+        }
+      ],
+      "venue": "Zombie Village",
+      "address": "441 Jones St. San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "san-francisco",
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": "Free all day, no RSVP required, 21+"
+      },
+      "rsvpRequired": true,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "romantic"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "A tiki bar New Year's Eve countdown with rum cocktails, 21 and over.",
+      "url": "https://sf.funcheap.com/escape-2027-years-eve-zombie-village-sf/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2026-12-28"
+    },
+    {
       "id": "ev-8622dbfed4",
       "kind": "dinner-out",
       "title": "Bardo NYE Dinner",
@@ -630,79 +633,6 @@
       "dateScore": 8,
       "summary": "New Year's Eve dinner with amuse bouche, appetizers, entree and dessert, plus a midnight countdown.",
       "url": "https://www.visitoakland.com/event/bardo-nye-dinner/36287/",
-      "source": "visit-oakland",
-      "sponsored": false,
-      "firstSeen": "2026-12-27"
-    },
-    {
-      "id": "ev-9e91279d63",
-      "kind": "live-music",
-      "title": "Boney James - Oakland",
-      "occurrences": [
-        {
-          "start": "2027-01-01T07:00:00.000Z",
-          "end": "2027-01-01T09:00:00.000Z"
-        }
-      ],
-      "venue": "Yoshi's",
-      "address": "510 Embarcadero West, Oakland",
-      "city": "Oakland",
-      "neighborhood": null,
-      "zone": "jack-london-square",
-      "lat": 37.7962134,
-      "lng": -122.2786053,
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "romantic",
-        "social"
-      ],
-      "minutes": null,
-      "dateScore": 8,
-      "summary": "Smooth jazz and R&B from Boney James on New Year's Eve at Yoshi's in Oakland.",
-      "url": "https://www.visitoakland.com/event/boney-james-oakland/36305/",
-      "source": "visit-oakland",
-      "sponsored": false,
-      "firstSeen": "2026-12-27"
-    },
-    {
-      "id": "ev-2ccad7eaf8",
-      "kind": "dance",
-      "title": "Nuvo Noir NYE 2027",
-      "occurrences": [
-        {
-          "start": "2027-01-01T04:00:00.000Z"
-        }
-      ],
-      "venue": "Geoffrey's Inner Circle",
-      "address": "410 14th Street Suite 2, Oakland",
-      "city": "Oakland",
-      "neighborhood": null,
-      "zone": "oakland",
-      "lat": 37.8040762,
-      "lng": -122.2701957,
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "active"
-      ],
-      "minutes": null,
-      "dateScore": 7,
-      "summary": "A big New Year's Eve party at Geoffrey's Inner Circle, back by popular demand.",
-      "url": "https://www.visitoakland.com/event/nuvo-noir-nye-2027/36267/",
       "source": "visit-oakland",
       "sponsored": false,
       "firstSeen": "2026-12-27"
@@ -918,6 +848,42 @@
       "firstSeen": "2026-12-15"
     },
     {
+      "id": "ev-2ccad7eaf8",
+      "kind": "dance",
+      "title": "Nuvo Noir NYE 2027",
+      "occurrences": [
+        {
+          "start": "2027-01-01T04:00:00.000Z"
+        }
+      ],
+      "venue": "Geoffrey's Inner Circle",
+      "address": "410 14th Street Suite 2, Oakland",
+      "city": "Oakland",
+      "neighborhood": null,
+      "zone": "oakland",
+      "lat": 37.8040762,
+      "lng": -122.2701957,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "active"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "A big New Year's Eve party at Geoffrey's Inner Circle, back by popular demand.",
+      "url": "https://www.visitoakland.com/event/nuvo-noir-nye-2027/36267/",
+      "source": "visit-oakland",
+      "sponsored": false,
+      "firstSeen": "2026-12-27"
+    },
+    {
       "id": "ev-8b81470386",
       "kind": "dance",
       "title": "Sober New Year's Eve Party 2027",
@@ -949,6 +915,185 @@
       "source": "funcheap",
       "sponsored": false,
       "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "ev-9e91279d63",
+      "kind": "live-music",
+      "title": "Boney James - Oakland",
+      "occurrences": [
+        {
+          "start": "2027-01-01T07:00:00.000Z",
+          "end": "2027-01-01T09:00:00.000Z"
+        }
+      ],
+      "venue": "Yoshi's",
+      "address": "510 Embarcadero West, Oakland",
+      "city": "Oakland",
+      "neighborhood": null,
+      "zone": "jack-london-square",
+      "lat": 37.7962134,
+      "lng": -122.2786053,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "romantic",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "Smooth jazz and R&B from Boney James on New Year's Eve at Yoshi's in Oakland.",
+      "url": "https://www.visitoakland.com/event/boney-james-oakland/36305/",
+      "source": "visit-oakland",
+      "sponsored": false,
+      "firstSeen": "2026-12-27"
+    },
+    {
+      "id": "ev-a68ed535ba",
+      "kind": "guided-walk",
+      "title": "New Year's Day 2027: 7 Free Guided Walking Tours of SF",
+      "occurrences": [
+        {
+          "start": "2027-01-01T17:30:00.000Z",
+          "end": "2027-01-01T23:00:00.000Z"
+        }
+      ],
+      "venue": "All Over San Francisco",
+      "address": "San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "san-francisco",
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": "Free tours but donations appreciated."
+      },
+      "rsvpRequired": false,
+      "setting": "outside",
+      "vibes": [
+        "adventurous",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "Seven free guided walking tours of San Francisco on New Year's Day.",
+      "url": "https://sf.funcheap.com/new-years-day-2027-7-free-guided-walking-tours-of-sf/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2026-12-28"
+    },
+    {
+      "id": "ev-13633ac7a7",
+      "kind": "live-music",
+      "title": "The Karaoke Paint & Sip",
+      "occurrences": [
+        {
+          "start": "2027-01-02T01:00:00.000Z",
+          "end": "2027-01-02T03:00:00.000Z"
+        }
+      ],
+      "venue": "M2 Mimosa on Grand",
+      "address": "3320 Grand Ave, Oakland",
+      "city": "Oakland",
+      "neighborhood": null,
+      "zone": "grand-lake",
+      "lat": 37.8130152,
+      "lng": -122.2465838,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "active"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "A karaoke and paint night where you sing and paint at the same time.",
+      "url": "https://www.visitoakland.com/event/the-karaoke-paint-%26-sip/34186/",
+      "source": "visit-oakland",
+      "sponsored": false,
+      "firstSeen": "2026-12-28"
+    },
+    {
+      "id": "ev-02d6e6e07c",
+      "kind": "holiday-market-lights",
+      "title": "New Year's Day at \"Lightscape\": Immersive Holiday Light Trail",
+      "occurrences": [
+        {
+          "start": "2027-01-02T01:00:00.000Z",
+          "end": "2027-01-02T04:15:00.000Z"
+        }
+      ],
+      "venue": "San Francisco Botanical Garden",
+      "address": "1199 9th Avenue, San Francisco",
+      "city": null,
+      "neighborhood": null,
+      "zone": "sf-inner-sunset",
+      "lat": 37.76659,
+      "lng": -122.46728,
+      "cost": {
+        "free": false,
+        "minPerPerson": 32,
+        "maxPerPerson": 32,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "outside",
+      "vibes": [
+        "romantic",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "An immersive light trail on New Year's Day, with art installations along the path.",
+      "url": "https://sf.funcheap.com/new-years-day-at-lightscape-immersive-holiday-light-trail-2/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2026-12-28"
+    },
+    {
+      "id": "hand-bpw-2027-01-01",
+      "kind": "guided-walk",
+      "title": "Step Into the New Year",
+      "occurrences": [
+        {
+          "start": "2027-01-01T18:00:00.000Z",
+          "end": "2027-01-01T21:00:00.000Z"
+        }
+      ],
+      "venue": "Live Oak Park Community Center",
+      "city": "Berkeley",
+      "neighborhood": null,
+      "zone": "north-berkeley",
+      "cost": {
+        "free": true,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "outside",
+      "vibes": [
+        "active",
+        "chill"
+      ],
+      "minutes": 180,
+      "dateScore": 9,
+      "summary": "A free New Year's Day walk up Berkeley's stairways, from Live Oak Park to Indian Rock and the Rose Garden.",
+      "url": "https://www.berkeleypaths.org/upcoming-events/2027/1/1/step-into-new-year",
+      "source": "berkeley-path-wanderers",
+      "firstSeen": "2026-12-11"
     },
     {
       "id": "ev-d5e6e3249e",
@@ -983,42 +1128,6 @@
       "dateScore": 9,
       "summary": "Weekly Friday night at OMCA with live music, hands-on activities and Off the Grid food trucks.",
       "url": "https://www.visitoakland.com/event/friday-nights-at-omca-with-off-the-grid/32416/",
-      "source": "visit-oakland",
-      "sponsored": false,
-      "firstSeen": "2026-12-27"
-    },
-    {
-      "id": "ev-3635c947e7",
-      "kind": "live-music",
-      "title": "Karaoke Night with Root'd in the 510",
-      "occurrences": [
-        {
-          "start": "2027-01-02T02:00:00.000Z",
-          "end": "2027-01-02T05:00:00.000Z"
-        }
-      ],
-      "venue": "Root'd in the 510",
-      "address": "4444 Telegraph Ave, Oakland",
-      "city": "Oakland",
-      "neighborhood": null,
-      "zone": "temescal",
-      "lat": 37.8329508,
-      "lng": -122.2629628,
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": "Make a purchase inside the store."
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social"
-      ],
-      "minutes": null,
-      "dateScore": 6,
-      "summary": "A 21 and over karaoke night every fourth Friday at Root'd in the 510 in Oakland.",
-      "url": "https://www.visitoakland.com/event/karaoke-night-with-rootd-in-the-510/33676/",
       "source": "visit-oakland",
       "sponsored": false,
       "firstSeen": "2026-12-27"
@@ -1061,39 +1170,6 @@
       "firstSeen": "2026-12-27"
     },
     {
-      "id": "hand-bpw-2027-01-01",
-      "kind": "guided-walk",
-      "title": "Step Into the New Year",
-      "occurrences": [
-        {
-          "start": "2027-01-01T18:00:00.000Z",
-          "end": "2027-01-01T21:00:00.000Z"
-        }
-      ],
-      "venue": "Live Oak Park Community Center",
-      "city": "Berkeley",
-      "neighborhood": null,
-      "zone": "north-berkeley",
-      "cost": {
-        "free": true,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "outside",
-      "vibes": [
-        "active",
-        "chill"
-      ],
-      "minutes": 180,
-      "dateScore": 9,
-      "summary": "A free New Year's Day walk up Berkeley's stairways, from Live Oak Park to Indian Rock and the Rose Garden.",
-      "url": "https://www.berkeleypaths.org/upcoming-events/2027/1/1/step-into-new-year",
-      "source": "berkeley-path-wanderers",
-      "firstSeen": "2026-12-11"
-    },
-    {
       "id": "ev-eba07d552e",
       "kind": "holiday-market-lights",
       "title": "Garden of D'Lights Themed Night: Disco Night",
@@ -1129,6 +1205,188 @@
       "source": "ruth-bancroft-garden",
       "sponsored": false,
       "firstSeen": "2026-12-11"
+    },
+    {
+      "id": "ev-3635c947e7",
+      "kind": "live-music",
+      "title": "Karaoke Night with Root'd in the 510",
+      "occurrences": [
+        {
+          "start": "2027-01-02T02:00:00.000Z",
+          "end": "2027-01-02T05:00:00.000Z"
+        }
+      ],
+      "venue": "Root'd in the 510",
+      "address": "4444 Telegraph Ave, Oakland",
+      "city": "Oakland",
+      "neighborhood": null,
+      "zone": "temescal",
+      "lat": 37.8329508,
+      "lng": -122.2629628,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": "Make a purchase inside the store."
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "A 21 and over karaoke night every fourth Friday at Root'd in the 510 in Oakland.",
+      "url": "https://www.visitoakland.com/event/karaoke-night-with-rootd-in-the-510/33676/",
+      "source": "visit-oakland",
+      "sponsored": false,
+      "firstSeen": "2026-12-27"
+    },
+    {
+      "id": "ev-8fc66bbf90",
+      "kind": "guided-walk",
+      "title": "New Year's 2027: SF's Free Guided Walking Tour Weekend",
+      "occurrences": [
+        {
+          "start": "2027-01-02T18:00:00.000Z",
+          "end": "2027-01-02T22:00:00.000Z"
+        }
+      ],
+      "venue": "All Over San Francisco",
+      "address": "San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "san-francisco",
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": "Free tours but donations appreciated."
+      },
+      "rsvpRequired": false,
+      "setting": "outside",
+      "vibes": [
+        "adventurous",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "Free guided walking tours across San Francisco over New Year's weekend, dozens of routes.",
+      "url": "https://sf.funcheap.com/new-years-2027-sfs-free-guided-walking-tour-weekend-49-tours-2/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2026-12-28"
+    },
+    {
+      "id": "ev-113945cb96",
+      "kind": "comedy-show",
+      "title": "All Out Comedy Soft Opening Shows",
+      "occurrences": [
+        {
+          "start": "2027-01-03T04:00:00.000Z",
+          "end": "2027-01-03T05:30:00.000Z"
+        }
+      ],
+      "venue": "All Out Comedy Theater",
+      "address": "2550 Telegraph Avenue, Oakland",
+      "city": "Oakland",
+      "neighborhood": null,
+      "zone": "uptown-oakland",
+      "lat": 37.8152215,
+      "lng": -122.2679707,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "Soft opening shows for a new Oakland improv comedy club, built on audience suggestions.",
+      "url": "https://www.visitoakland.com/event/all-out-comedy-soft-opening-shows/29734/",
+      "source": "visit-oakland",
+      "sponsored": false,
+      "firstSeen": "2026-12-28"
+    },
+    {
+      "id": "ev-10931b933b",
+      "kind": "comedy-show",
+      "title": "Critical Hit Comedy",
+      "occurrences": [
+        {
+          "start": "2027-01-03T04:00:00.000Z",
+          "end": "2027-01-03T06:00:00.000Z"
+        }
+      ],
+      "venue": null,
+      "address": "4920 Telegraph Avenue Suite B, Oakland",
+      "city": "Oakland",
+      "neighborhood": null,
+      "zone": "temescal",
+      "lat": 37.8361963,
+      "lng": -122.2622427,
+      "cost": {
+        "free": false,
+        "minPerPerson": 12,
+        "maxPerPerson": 15,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "Weekly Saturday stand-up night with new comics each week and touring headliners.",
+      "url": "https://www.visitoakland.com/event/critical-hit-comedy/32331/",
+      "source": "visit-oakland",
+      "sponsored": false,
+      "firstSeen": "2026-12-28"
+    },
+    {
+      "id": "ev-261d782251",
+      "kind": "talk-lecture",
+      "title": "Gallery Chats at OMCA",
+      "occurrences": [
+        {
+          "start": "2027-01-02T21:00:00.000Z",
+          "end": "2027-01-02T23:00:00.000Z"
+        }
+      ],
+      "venue": "Oakland Museum of California",
+      "address": "1000 Oak St., Oakland",
+      "city": "Oakland",
+      "neighborhood": null,
+      "zone": "oakland-chinatown",
+      "lat": 37.7981254,
+      "lng": -122.2645611,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "chill",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "Conversational gallery tours led by OMCA facilitators who welcome your questions.",
+      "url": "https://www.visitoakland.com/event/gallery-chats-at-omca/34133/",
+      "source": "visit-oakland",
+      "sponsored": false,
+      "firstSeen": "2026-12-28"
     },
     {
       "id": "ev-804fba134d",
@@ -1276,6 +1534,76 @@
       "firstSeen": "2026-12-16"
     },
     {
+      "id": "ev-41dfde467a",
+      "kind": "talk-lecture",
+      "title": "The Cigarette Surfboard - Screening & Director Q&A",
+      "occurrences": [
+        {
+          "start": "2027-01-06T02:30:00.000Z",
+          "end": "2027-01-06T04:30:00.000Z"
+        }
+      ],
+      "venue": "KALW",
+      "address": "220 Montgomery Street, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": "Downtown San Francisco",
+      "zone": "sf-union-square",
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "chill",
+        "social"
+      ],
+      "minutes": 93,
+      "dateScore": 8,
+      "summary": "Documentary screening about a surfboard built from cigarette butts, with the director answering questions.",
+      "url": "https://sf.funcheap.com/cigarette-surfboard-screening-director-qa/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2026-12-28"
+    },
+    {
+      "id": "ev-e13a1ce649",
+      "kind": "live-music-free",
+      "title": "Free Mutants Concert + 1970s Bay Area Photo Exhibit",
+      "occurrences": [
+        {
+          "start": "2027-01-07T01:30:00.000Z",
+          "end": "2027-01-07T02:15:00.000Z"
+        }
+      ],
+      "venue": "Koret Auditorium, San Francisco Public Library",
+      "address": "100 Larkin Street, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "san-francisco",
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 9,
+      "summary": "Mutants play the library's Koret Auditorium at a 1970s Bay Area photo exhibit opening.",
+      "url": "https://sf.funcheap.com/free-mutants-concert-1970s-bay-area-photo-exhibit-sf-main-library/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2026-12-28"
+    },
+    {
       "id": "ev-b22207e734",
       "kind": "cooking-class",
       "title": "Free Art Workshop: Identity Maps",
@@ -1383,6 +1711,41 @@
       "source": "bampfa",
       "sponsored": false,
       "firstSeen": "2026-12-24"
+    },
+    {
+      "id": "ev-facd354b4a",
+      "kind": "dance",
+      "title": "\"In The Mix\" Live Music + Dance Night w/ DJs",
+      "occurrences": [
+        {
+          "start": "2027-01-09T01:00:00.000Z",
+          "end": "2027-01-09T04:00:00.000Z"
+        }
+      ],
+      "venue": "The Faight Collective",
+      "address": "473A Haight St, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": "Lower Haight",
+      "zone": "sf-lower-haight",
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": null
+      },
+      "rsvpRequired": true,
+      "setting": "either",
+      "vibes": [
+        "social",
+        "active"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "A free live music and DJ dance night taking over the Faight, Anchor's biggest event yet.",
+      "url": "https://sf.funcheap.com/mix-live-music-dance-night-djs-haight/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2026-12-28"
     },
     {
       "id": "ev-180cd214f1",
@@ -2061,6 +2424,41 @@
       "firstSeen": "2026-12-15"
     },
     {
+      "id": "ev-51246d484b",
+      "kind": "wine-cider-tasting",
+      "title": "Spread the Love: Big Spoon Roasters Tasting",
+      "occurrences": [
+        {
+          "start": "2027-01-16T18:00:00.000Z",
+          "end": "2027-01-16T20:00:00.000Z"
+        }
+      ],
+      "venue": "San Francisco Ferry Building",
+      "address": "1 Ferry Bldg., San Francisco",
+      "city": null,
+      "neighborhood": null,
+      "zone": "unknown",
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "either",
+      "vibes": [
+        "chill",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "Free coffee tasting from Big Spoon Roasters.",
+      "url": "https://sf.funcheap.com/spread-love-big-spoon-roasters-tasting/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2026-12-28"
+    },
+    {
       "id": "ev-7bbf2fda53",
       "kind": "gallery-opening",
       "title": "Sophie-Yen Bretez // Mornings Before the World",
@@ -2251,6 +2649,43 @@
       "firstSeen": "2026-12-25"
     },
     {
+      "id": "ev-975586cf0d",
+      "kind": "festival",
+      "title": "Pro Women's Volleyball: SF Signal vs. Madison",
+      "occurrences": [
+        {
+          "start": "2027-01-23T03:00:00.000Z",
+          "end": "2027-01-23T06:00:00.000Z"
+        }
+      ],
+      "venue": "Bill Graham Civic Auditorium",
+      "address": "99 Grove Street, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "sf-civic-center",
+      "lat": 37.77805,
+      "lng": -122.41731,
+      "cost": {
+        "free": false,
+        "minPerPerson": 30,
+        "maxPerPerson": 30,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "active"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "Pro women's volleyball, San Francisco Signal against LOVB Madison, at Bill Graham Civic.",
+      "url": "https://sf.funcheap.com/pro-womens-volleyball-sf-signal-madison-bill-graham-civic-auditorium/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2026-12-28"
+    },
+    {
       "id": "ev-1826724ffc",
       "kind": "comedy-show",
       "title": "\"Rush Hour Comedy Night\" w/ SFs Best Black & Asian Comedians",
@@ -2298,6 +2733,39 @@
       "firstSeen": "2026-12-26"
     },
     {
+      "id": "hand-bpw-2027-01-23",
+      "kind": "guided-walk",
+      "title": "Berkeley in the '60s",
+      "occurrences": [
+        {
+          "start": "2027-01-23T18:00:00.000Z",
+          "end": "2027-01-23T20:00:00.000Z"
+        }
+      ],
+      "venue": "Sproul Hall",
+      "city": "Berkeley",
+      "neighborhood": null,
+      "zone": "uc-berkeley",
+      "cost": {
+        "free": true,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": true,
+      "setting": "outside",
+      "vibes": [
+        "adventurous",
+        "chill"
+      ],
+      "minutes": 120,
+      "dateScore": 8,
+      "summary": "A free guided walk to the sites of the Free Speech Movement, starting at Sproul Hall. Signup needed.",
+      "url": "https://www.berkeleypaths.org/upcoming-events/2027/1/23/berkeley-in-the-60s",
+      "source": "berkeley-path-wanderers",
+      "firstSeen": "2026-12-11"
+    },
+    {
       "id": "ev-618ac63e7a",
       "kind": "comedy-show",
       "title": "\"Crazy Funny Asians\" Free Comedy Showcase",
@@ -2343,39 +2811,6 @@
       "source": "funcheap",
       "sponsored": false,
       "firstSeen": "2026-12-27"
-    },
-    {
-      "id": "hand-bpw-2027-01-23",
-      "kind": "guided-walk",
-      "title": "Berkeley in the '60s",
-      "occurrences": [
-        {
-          "start": "2027-01-23T18:00:00.000Z",
-          "end": "2027-01-23T20:00:00.000Z"
-        }
-      ],
-      "venue": "Sproul Hall",
-      "city": "Berkeley",
-      "neighborhood": null,
-      "zone": "uc-berkeley",
-      "cost": {
-        "free": true,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": true,
-      "setting": "outside",
-      "vibes": [
-        "adventurous",
-        "chill"
-      ],
-      "minutes": 120,
-      "dateScore": 8,
-      "summary": "A free guided walk to the sites of the Free Speech Movement, starting at Sproul Hall. Signup needed.",
-      "url": "https://www.berkeleypaths.org/upcoming-events/2027/1/23/berkeley-in-the-60s",
-      "source": "berkeley-path-wanderers",
-      "firstSeen": "2026-12-11"
     },
     {
       "id": "ev-cdb0e5c24a",
@@ -2447,6 +2882,113 @@
       "source": "funcheap",
       "sponsored": false,
       "firstSeen": "2026-12-18"
+    },
+    {
+      "id": "ev-b3274aaa0f",
+      "kind": "festival",
+      "title": "2027 Pro Women's Volleyball: SF Signal vs. Austin",
+      "occurrences": [
+        {
+          "start": "2027-01-29T03:00:00.000Z",
+          "end": "2027-01-29T06:00:00.000Z"
+        }
+      ],
+      "venue": "Bill Graham Civic Auditorium",
+      "address": "99 Grove Street, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "sf-civic-center",
+      "lat": 37.77805,
+      "lng": -122.41731,
+      "cost": {
+        "free": false,
+        "minPerPerson": 30,
+        "maxPerPerson": 30,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "active"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "San Francisco Signal faces LOVB Austin at the Bill Graham Civic Auditorium.",
+      "url": "https://sf.funcheap.com/2027-pro-womens-volleyball-sf-signal-austin-bill-graham-civic-auditorium/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2026-12-28"
+    },
+    {
+      "id": "ev-d0cc61b137",
+      "kind": "gallery-opening",
+      "title": "Costumed Figure Drawing with Sketchboard",
+      "occurrences": [
+        {
+          "start": "2027-01-29T01:30:00.000Z",
+          "end": "2027-01-29T03:30:00.000Z"
+        }
+      ],
+      "venue": "San Francisco Main Public Library",
+      "address": "100 Larkin St, San Francisco",
+      "city": null,
+      "neighborhood": null,
+      "zone": "unknown",
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": "Free for all, basic materials provided"
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 9,
+      "summary": "A drop-in figure drawing session with a live costumed model and instructor feedback for every skill level.",
+      "url": "https://sf.funcheap.com/costumed-figure-drawing-sketchboard/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2026-12-28"
+    },
+    {
+      "id": "ev-f34299bf35",
+      "kind": "live-music-free",
+      "title": "Live Classical Performance with Ensemble Humanité",
+      "occurrences": [
+        {
+          "start": "2027-01-30T21:00:00.000Z",
+          "end": "2027-01-30T22:00:00.000Z"
+        }
+      ],
+      "venue": "San Francisco Main Public Library",
+      "address": "100 Larkin St, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": "Downtown San Francisco",
+      "zone": "sf-union-square",
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": "Free to all"
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "chill",
+        "romantic"
+      ],
+      "minutes": 60,
+      "dateScore": 8,
+      "summary": "A free hour of classical music by a duo, one of them a blind pianist.",
+      "url": "https://sf.funcheap.com/live-classical-performance-ensemble-humanit/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2026-12-28"
     },
     {
       "id": "ev-c01f0654c1",

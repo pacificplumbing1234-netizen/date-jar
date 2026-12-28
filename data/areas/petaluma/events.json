@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T18:04:16.284Z",
+  "generatedAt": "2026-12-28T22:27:23.988Z",
   "events": [
     {
       "id": "ev-97ba6fac0c",
@@ -110,6 +110,41 @@
       "source": "barberleespirits",
       "sponsored": false,
       "firstSeen": "2026-12-22"
+    },
+    {
+      "id": "ev-ea8bc38fbf",
+      "kind": "hike-short",
+      "title": "New Year's Day Hike",
+      "occurrences": [
+        {
+          "start": "2027-01-01T18:00:00.000Z",
+          "end": "2027-01-01T20:00:00.000Z"
+        }
+      ],
+      "venue": "Windsor St. Tennis Courts",
+      "address": "149 Windsor Dr, Petaluma",
+      "city": "Petaluma",
+      "neighborhood": null,
+      "zone": "pt-downtown-petaluma",
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": null
+      },
+      "rsvpRequired": true,
+      "setting": "outside",
+      "vibes": [
+        "active",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "A New Year's Day hike starting at the Windsor Street tennis courts in Petaluma, a simple way to begin the",
+      "url": "https://www.aquscommunity.org/event/new-years-day-hike/",
+      "source": "aqus-community",
+      "sponsored": false,
+      "firstSeen": "2026-12-28"
     },
     {
       "id": "ev-08a80af4b5",

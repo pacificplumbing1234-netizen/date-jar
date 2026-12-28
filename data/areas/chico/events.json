@@ -1,55 +1,6 @@
 {
-  "generatedAt": "2026-12-27T18:04:16.284Z",
+  "generatedAt": "2026-12-28T22:27:23.988Z",
   "events": [
-    {
-      "id": "ev-d33f93404b",
-      "kind": "brunch",
-      "title": "Brunch with Live Music",
-      "occurrences": [
-        {
-          "start": "2026-12-27T19:00:00.000Z",
-          "end": "2026-12-27T22:00:00.000Z"
-        },
-        {
-          "start": "2027-01-03T19:00:00.000Z",
-          "end": "2027-01-03T22:00:00.000Z"
-        },
-        {
-          "start": "2027-01-10T19:00:00.000Z",
-          "end": "2027-01-10T22:00:00.000Z"
-        },
-        {
-          "start": "2027-01-17T19:00:00.000Z",
-          "end": "2027-01-17T22:00:00.000Z"
-        }
-      ],
-      "venue": "Golden Beaver Distillery, Park Avenue Still House",
-      "address": "2420 Park Ave., Chico",
-      "city": "Chico",
-      "neighborhood": null,
-      "zone": "ch-chico",
-      "lat": 39.71727,
-      "lng": -121.81968,
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "cozy"
-      ],
-      "minutes": null,
-      "dateScore": 6,
-      "summary": "Late brunch with live music at the Golden Beaver Distillery's Park Avenue Still House in Chico.",
-      "url": "https://goldenbeaverdistillery.com/event/brunch-with-live-music-63/",
-      "source": "goldenbeaverdistillery",
-      "sponsored": false,
-      "firstSeen": "2026-12-13"
-    },
     {
       "id": "ev-f8d025928c",
       "kind": "game-cafe",
@@ -95,6 +46,14 @@
         {
           "start": "2027-01-01T05:00:00.000Z",
           "end": "2027-01-01T07:59:00.000Z"
+        },
+        {
+          "start": "2027-01-02T05:00:00.000Z",
+          "end": "2027-01-02T07:59:00.000Z"
+        },
+        {
+          "start": "2027-01-09T05:00:00.000Z",
+          "end": "2027-01-09T07:59:00.000Z"
         }
       ],
       "venue": "Feather Falls Brewing Co.",
@@ -121,6 +80,92 @@
       "summary": "Free dance party with DJ LeRoy Scott in the Bow and Arrow Lounge at Feather Falls Brewing Co.",
       "url": "https://featherfallscasino.com/events/dj-leroy-scott-87/",
       "source": "featherfallscasino",
+      "sponsored": false,
+      "firstSeen": "2026-12-13"
+    },
+    {
+      "id": "ev-b178635841",
+      "kind": "dance",
+      "title": "DJ Juan Gonzalez",
+      "occurrences": [
+        {
+          "start": "2027-01-03T05:00:00.000Z",
+          "end": "2027-01-03T07:59:00.000Z"
+        },
+        {
+          "start": "2027-01-16T05:00:00.000Z",
+          "end": "2027-01-16T07:59:00.000Z"
+        }
+      ],
+      "venue": "Feather Falls Brewing Co., Bow & Arrow Lounge",
+      "address": "3 Alverda Drive, Oroville",
+      "city": "Oroville",
+      "neighborhood": null,
+      "zone": "ch-oroville",
+      "lat": 39.46649,
+      "lng": -121.51779,
+      "cost": {
+        "free": true,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "active",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "A free Saturday night dance party with DJ Juan Gonzalez in the brewery's Bow & Arrow Lounge. Must be 21.",
+      "url": "https://featherfallscasino.com/events/dj-juan-gonzalez-11/",
+      "source": "featherfallscasino",
+      "sponsored": false,
+      "firstSeen": "2026-12-28"
+    },
+    {
+      "id": "ev-d33f93404b",
+      "kind": "brunch",
+      "title": "Brunch with Live Music",
+      "occurrences": [
+        {
+          "start": "2027-01-03T19:00:00.000Z",
+          "end": "2027-01-03T22:00:00.000Z"
+        },
+        {
+          "start": "2027-01-10T19:00:00.000Z",
+          "end": "2027-01-10T22:00:00.000Z"
+        },
+        {
+          "start": "2027-01-17T19:00:00.000Z",
+          "end": "2027-01-17T22:00:00.000Z"
+        }
+      ],
+      "venue": "Golden Beaver Distillery, Park Avenue Still House",
+      "address": "2420 Park Ave., Chico",
+      "city": "Chico",
+      "neighborhood": null,
+      "zone": "ch-chico",
+      "lat": 39.71727,
+      "lng": -121.81968,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "cozy"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "Late brunch with live music at the Golden Beaver Distillery's Park Avenue Still House in Chico.",
+      "url": "https://goldenbeaverdistillery.com/event/brunch-with-live-music-63/",
+      "source": "goldenbeaverdistillery",
       "sponsored": false,
       "firstSeen": "2026-12-13"
     },
@@ -193,6 +238,51 @@
       "firstSeen": "2026-12-21"
     },
     {
+      "id": "ev-02ad1a9a9a",
+      "kind": "dance",
+      "title": "DJ Az Redsmoke",
+      "occurrences": [
+        {
+          "start": "2027-01-10T05:00:00.000Z",
+          "end": "2027-01-10T07:59:00.000Z"
+        },
+        {
+          "start": "2027-01-24T05:00:00.000Z",
+          "end": "2027-01-24T07:59:00.000Z"
+        },
+        {
+          "start": "2027-01-31T05:00:00.000Z",
+          "end": "2027-01-31T07:59:00.000Z"
+        }
+      ],
+      "venue": "Feather Falls Brewing Co., Bow & Arrow Lounge",
+      "address": "3 Alverda Drive, Oroville",
+      "city": "Oroville",
+      "neighborhood": null,
+      "zone": "ch-oroville",
+      "lat": 39.46649,
+      "lng": -121.51779,
+      "cost": {
+        "free": true,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "active",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "A free Saturday night dance party with DJ Az Redsmoke in the brewery's Bow & Arrow Lounge. Must be 21.",
+      "url": "https://featherfallscasino.com/events/dj-az-redsmoke-68/",
+      "source": "featherfallscasino",
+      "sponsored": false,
+      "firstSeen": "2026-12-28"
+    },
+    {
       "id": "ev-42dce216dc",
       "kind": "live-music-free",
       "title": "Mumblefinger",
@@ -225,6 +315,43 @@
       "source": "meriam-park-chico",
       "sponsored": false,
       "firstSeen": "2026-12-21"
+    },
+    {
+      "id": "ev-247503ff17",
+      "kind": "dance",
+      "title": "DJ Issa",
+      "occurrences": [
+        {
+          "start": "2027-01-17T05:00:00.000Z",
+          "end": "2027-01-17T07:59:00.000Z"
+        }
+      ],
+      "venue": "Feather Falls Brewing Co., Bow & Arrow Lounge",
+      "address": "3 Alverda Drive, Oroville",
+      "city": "Oroville",
+      "neighborhood": null,
+      "zone": "ch-oroville",
+      "lat": 39.46649,
+      "lng": -121.51779,
+      "cost": {
+        "free": true,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "active",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "A free Saturday night dance party with DJ Issa in the brewery's Bow & Arrow Lounge. Must be 21.",
+      "url": "https://featherfallscasino.com/events/dj-issa/",
+      "source": "featherfallscasino",
+      "sponsored": false,
+      "firstSeen": "2026-12-28"
     },
     {
       "id": "ev-f2505a7a8e",
@@ -261,6 +388,43 @@
       "firstSeen": "2026-12-21"
     },
     {
+      "id": "ev-470768ee63",
+      "kind": "dance",
+      "title": "DJ UNeK",
+      "occurrences": [
+        {
+          "start": "2027-01-23T05:00:00.000Z",
+          "end": "2027-01-23T07:59:00.000Z"
+        }
+      ],
+      "venue": "Feather Falls Brewing Co., Bow & Arrow Lounge",
+      "address": "3 Alverda Drive, Oroville",
+      "city": "Oroville",
+      "neighborhood": null,
+      "zone": "ch-oroville",
+      "lat": 39.46649,
+      "lng": -121.51779,
+      "cost": {
+        "free": true,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "active",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "A free Friday night dance party with DJ UNeK in the brewery's Bow & Arrow Lounge. Must be 21.",
+      "url": "https://featherfallscasino.com/events/dj-unek-99/",
+      "source": "featherfallscasino",
+      "sponsored": false,
+      "firstSeen": "2026-12-28"
+    },
+    {
       "id": "ev-86aed112ea",
       "kind": "live-music-free",
       "title": "Standard Deluxe",
@@ -293,6 +457,43 @@
       "source": "meriam-park-chico",
       "sponsored": false,
       "firstSeen": "2026-12-21"
+    },
+    {
+      "id": "ev-2395872751",
+      "kind": "dance",
+      "title": "DJ Blzrd",
+      "occurrences": [
+        {
+          "start": "2027-01-30T05:00:00.000Z",
+          "end": "2027-01-30T07:59:00.000Z"
+        }
+      ],
+      "venue": "Feather Falls Brewing Co., Bow & Arrow Lounge",
+      "address": "3 Alverda Drive, Oroville",
+      "city": "Oroville",
+      "neighborhood": null,
+      "zone": "ch-oroville",
+      "lat": 39.46649,
+      "lng": -121.51779,
+      "cost": {
+        "free": true,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "active",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "A free Friday night dance party with DJ Blzrd in the brewery's Bow & Arrow Lounge. Must be 21.",
+      "url": "https://featherfallscasino.com/events/dj-blzrd/",
+      "source": "featherfallscasino",
+      "sponsored": false,
+      "firstSeen": "2026-12-28"
     },
     {
       "id": "ev-c70b3a4d64",

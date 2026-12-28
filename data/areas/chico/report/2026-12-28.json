@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-28",
+  "area": "chico",
+  "startedAt": "2026-12-28T22:27:23.988Z",
+  "dry": false,
+  "model": "claude-haiku-5-5",
+  "tag": {
+    "input": 5,
+    "batches": 1,
+    "failedBatches": 0,
+    "skipped": 0,
+    "tagged": 5,
+    "kept": 5
+  },
+  "pages": {
+    "asked": 0,
+    "times": 0,
+    "prices": 0,
+    "places": 0,
+    "matched": 5,
+    "again": 0,
+    "off": 0,
+    "notAllowed": 0,
+    "failed": 0,
+    "waiting": 0
+  },
+  "counts": {
+    "inbox": 11,
+    "undated": 0,
+    "past": 0,
+    "tooFar": 1,
+    "hidden": 0,
+    "confirmedRules": 0,
+    "listings": 10
+  },
+  "newEvents": [
+    "7 [dance] DJ Blzrd (ch-oroville)",
+    "7 [dance] DJ Issa (ch-oroville)",
+    "7 [dance] DJ UNeK (ch-oroville)",
+    "7 [dance] DJ Az Redsmoke (ch-oroville)",
+    "7 [dance] DJ Juan Gonzalez (ch-oroville)"
+  ],
+  "rejected": [],
+  "confirmedRules": [],
+  "unknownZones": [],
+  "totals": {
+    "events": 14,
+    "next14Days": 7
+  },
+  "usage": {
+    "calls": 1,
+    "inputTokens": 859,
+    "outputTokens": 2009,
+    "cacheReadTokens": 0,
+    "cacheWriteTokens": 3612,
+    "estimatedCostUsd": 0.0015
+  },
+  "warnings": [
+    "only 7 date-worthy events in the next 14 days (target 25). If this lasts three days, add sources before loosening the bar."
+  ],
+  "finishedAt": "2026-12-28T22:27:33.245Z"
+}
