@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-29",
+  "area": "redding",
+  "startedAt": "2026-12-29T19:57:00.133Z",
+  "dry": false,
+  "model": "claude-haiku-5-5",
+  "tag": {
+    "input": 2,
+    "batches": 1,
+    "failedBatches": 0,
+    "skipped": 0,
+    "tagged": 2,
+    "kept": 1
+  },
+  "pages": {
+    "asked": 0,
+    "times": 0,
+    "prices": 0,
+    "places": 0,
+    "matched": 1,
+    "again": 0,
+    "off": 0,
+    "notAllowed": 0,
+    "failed": 0,
+    "waiting": 0
+  },
+  "counts": {
+    "inbox": 2,
+    "undated": 0,
+    "past": 0,
+    "tooFar": 0,
+    "hidden": 0,
+    "confirmedRules": 0,
+    "listings": 2
+  },
+  "newEvents": [
+    "6 [seasonal] Noon Year's Eve (rd-turtle-bay)"
+  ],
+  "rejected": [
+    "2 NorCal OUTReach Project Potluck: Community potluck, not a date-night outing"
+  ],
+  "confirmedRules": [],
+  "unknownZones": [],
+  "totals": {
+    "events": 9,
+    "next14Days": 8
+  },
+  "usage": {
+    "calls": 6,
+    "inputTokens": 5890,
+    "outputTokens": 13473,
+    "cacheReadTokens": 0,
+    "cacheWriteTokens": 21691,
+    "estimatedCostUsd": 0.01
+  },
+  "warnings": [
+    "only 8 date-worthy events in the next 14 days (target 25). If this lasts three days, add sources before loosening the bar."
+  ],
+  "finishedAt": "2026-12-29T19:58:18.189Z"
+}

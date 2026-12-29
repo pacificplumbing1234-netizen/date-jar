@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-29",
+  "area": "eastbay",
+  "startedAt": "2026-12-29T19:57:00.133Z",
+  "dry": false,
+  "model": "claude-haiku-5-5",
+  "tag": {
+    "input": 7,
+    "batches": 1,
+    "failedBatches": 0,
+    "skipped": 0,
+    "tagged": 7,
+    "kept": 2
+  },
+  "pages": {
+    "asked": 18,
+    "times": 2,
+    "prices": 1,
+    "places": 2,
+    "matched": 0,
+    "again": 16,
+    "off": 0,
+    "notAllowed": 0,
+    "failed": 0,
+    "waiting": 0
+  },
+  "counts": {
+    "inbox": 23,
+    "undated": 0,
+    "past": 0,
+    "tooFar": 11,
+    "hidden": 0,
+    "confirmedRules": 1,
+    "listings": 11
+  },
+  "newEvents": [
+    "8 [comedy-show] Laugh City: Oakland New Year's Eve Comedy Show (oakland)",
+    "8 [comedy-show] \"Mortified Live\" 21st Anniversary Show at Sketchfest (berkeley)"
+  ],
+  "rejected": [
+    "4 The Banksy Exhibit: Long-running exhibit listed for weeks",
+    "3 Holidays Breads + Freshly Baked Gifts: Bakery holiday menu promotion, not an outing",
+    "2 WinterFest: Frosty Science: Family science activities aimed at children",
+    "1 $35 for Locally-Run Independent Internet Service: Sales pitch for an internet service",
+    "1 Monthly BIPOC Support Group: Online-only support group for staff"
+  ],
+  "confirmedRules": [
+    "grand-lake-farmers-market 2027-01-02"
+  ],
+  "unknownZones": [],
+  "totals": {
+    "events": 90,
+    "next14Days": 62
+  },
+  "usage": {
+    "calls": 2,
+    "inputTokens": 1803,
+    "outputTokens": 4908,
+    "cacheReadTokens": 0,
+    "cacheWriteTokens": 7228,
+    "estimatedCostUsd": 0.0035
+  },
+  "warnings": [],
+  "finishedAt": "2026-12-29T19:57:30.916Z"
+}

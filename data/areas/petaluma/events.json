@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T22:27:23.988Z",
+  "generatedAt": "2026-12-29T19:57:00.133Z",
   "events": [
     {
       "id": "ev-97ba6fac0c",
@@ -147,6 +147,43 @@
       "firstSeen": "2026-12-28"
     },
     {
+      "id": "ev-7380089a15",
+      "kind": "live-music",
+      "title": "Live Music - Michelle Lambert",
+      "occurrences": [
+        {
+          "start": "2027-01-07T17:00:00.000Z",
+          "end": "2027-01-07T19:00:00.000Z"
+        }
+      ],
+      "venue": "Adobe Road Winery",
+      "address": "1 C St, Petaluma",
+      "city": "Petaluma",
+      "neighborhood": null,
+      "zone": "pt-petaluma",
+      "lat": 38.23448,
+      "lng": -122.63697,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "Michelle Lambert performs live music at Adobe Road Winery on this date.",
+      "url": "https://adoberoadwines.com/events/live-music-michelle-lambert-2027-01-07/",
+      "source": "adoberoadwines",
+      "sponsored": false,
+      "firstSeen": "2026-12-29"
+    },
+    {
       "id": "ev-08a80af4b5",
       "kind": "live-music",
       "title": "Barry Bisson and friends",
@@ -180,6 +217,43 @@
       "source": "aqus-community",
       "sponsored": false,
       "firstSeen": "2026-12-18"
+    },
+    {
+      "id": "ev-0ec4ab94db",
+      "kind": "live-music",
+      "title": "Live Music - Jeremy Gorman",
+      "occurrences": [
+        {
+          "start": "2027-01-09T17:00:00.000Z",
+          "end": "2027-01-09T19:00:00.000Z"
+        }
+      ],
+      "venue": "Adobe Road Winery",
+      "address": "1 C St, Petaluma",
+      "city": "Petaluma",
+      "neighborhood": null,
+      "zone": "pt-petaluma",
+      "lat": 38.23448,
+      "lng": -122.63697,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "Jeremy Gorman plays an evening of live music at Adobe Road Winery.",
+      "url": "https://adoberoadwines.com/events/live-music-jeremy-gorman-2027-01-09/",
+      "source": "adoberoadwines",
+      "sponsored": false,
+      "firstSeen": "2026-12-29"
     },
     {
       "id": "ev-03e1291e50",
@@ -325,6 +399,43 @@
       "firstSeen": "2026-12-24"
     },
     {
+      "id": "ev-22be502c10",
+      "kind": "live-music",
+      "title": "Live Music - Callie Watts",
+      "occurrences": [
+        {
+          "start": "2027-01-14T17:00:00.000Z",
+          "end": "2027-01-14T19:00:00.000Z"
+        }
+      ],
+      "venue": "Adobe Road Winery",
+      "address": "1 C St, Petaluma",
+      "city": "Petaluma",
+      "neighborhood": null,
+      "zone": "pt-petaluma",
+      "lat": 38.23448,
+      "lng": -122.63697,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "romantic"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "Callie Watts plays live at Adobe Road Winery on this date.",
+      "url": "https://adoberoadwines.com/events/live-music-callie-watts-2027-01-14/",
+      "source": "adoberoadwines",
+      "sponsored": false,
+      "firstSeen": "2026-12-29"
+    },
+    {
       "id": "ev-667b1f5c9e",
       "kind": "dinner-out",
       "title": "LGBTQ+ Community Dinner",
@@ -393,6 +504,43 @@
       "source": "aqus-community",
       "sponsored": false,
       "firstSeen": "2026-12-25"
+    },
+    {
+      "id": "ev-2df00282f8",
+      "kind": "live-music",
+      "title": "Live Music - Mike Z",
+      "occurrences": [
+        {
+          "start": "2027-01-16T17:00:00.000Z",
+          "end": "2027-01-16T19:00:00.000Z"
+        }
+      ],
+      "venue": "Adobe Road Winery",
+      "address": "1 C St, Petaluma",
+      "city": "Petaluma",
+      "neighborhood": null,
+      "zone": "pt-petaluma",
+      "lat": 38.23448,
+      "lng": -122.63697,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "Mike Z performs live music at Adobe Road Winery on this date.",
+      "url": "https://adoberoadwines.com/events/live-music-mike-z-2027-01-16/",
+      "source": "adoberoadwines",
+      "sponsored": false,
+      "firstSeen": "2026-12-29"
     },
     {
       "id": "ev-55a67df5a2",
@@ -498,6 +646,151 @@
       "source": "aqus-community",
       "sponsored": false,
       "firstSeen": "2026-12-27"
+    },
+    {
+      "id": "ev-56a85484a2",
+      "kind": "dinner-out",
+      "title": "Match Day at McNear's",
+      "occurrences": [
+        {
+          "start": "2027-01-19T20:00:00.000Z",
+          "end": "2027-01-19T22:00:00.000Z"
+        }
+      ],
+      "venue": "McNear's Saloon & Dining House",
+      "address": "23 Petaluma Blvd N",
+      "city": "Petaluma",
+      "neighborhood": null,
+      "zone": "pt-petaluma",
+      "lat": 38.23343,
+      "lng": -122.63961,
+      "cost": {
+        "free": true,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": true,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "active"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "Free Champions League watch party at McNear's with a crowd, jerseys, and food and drink for sale.",
+      "url": "https://www.aquscommunity.org/event/match-day-at-mcnears/",
+      "source": "aqus-community",
+      "sponsored": false,
+      "firstSeen": "2026-12-29"
+    },
+    {
+      "id": "ev-9aa2803349",
+      "kind": "live-music",
+      "title": "Live Music - Dan Durkin",
+      "occurrences": [
+        {
+          "start": "2027-01-21T17:00:00.000Z",
+          "end": "2027-01-21T19:00:00.000Z"
+        }
+      ],
+      "venue": "Adobe Road Winery",
+      "address": "1 C St, Petaluma",
+      "city": "Petaluma",
+      "neighborhood": null,
+      "zone": "pt-petaluma",
+      "lat": 38.23448,
+      "lng": -122.63697,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "Dan Durkin plays a night of live music at Adobe Road Winery.",
+      "url": "https://adoberoadwines.com/events/live-music-dan-durkin-2027-01-21/",
+      "source": "adoberoadwines",
+      "sponsored": false,
+      "firstSeen": "2026-12-29"
+    },
+    {
+      "id": "ev-754f27175b",
+      "kind": "live-music",
+      "title": "Live Music - Greg Lamboy",
+      "occurrences": [
+        {
+          "start": "2027-01-23T17:00:00.000Z",
+          "end": "2027-01-23T19:00:00.000Z"
+        }
+      ],
+      "venue": "Adobe Road Winery",
+      "address": "1 C St, Petaluma",
+      "city": "Petaluma",
+      "neighborhood": null,
+      "zone": "pt-petaluma",
+      "lat": 38.23448,
+      "lng": -122.63697,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "Greg Lamboy performs live at Adobe Road Winery on this evening.",
+      "url": "https://adoberoadwines.com/events/live-music-greg-lamboy-september-2027-01-23/",
+      "source": "adoberoadwines",
+      "sponsored": false,
+      "firstSeen": "2026-12-29"
+    },
+    {
+      "id": "ev-82ea8b6f23",
+      "kind": "live-music",
+      "title": "Live Music - Timothy O'Neil",
+      "occurrences": [
+        {
+          "start": "2027-01-30T17:00:00.000Z",
+          "end": "2027-01-30T19:00:00.000Z"
+        }
+      ],
+      "venue": "Adobe Road Tasting Room",
+      "city": "Petaluma",
+      "neighborhood": null,
+      "zone": "pt-downtown-petaluma",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "Timothy O'Neil plays a live set at the Adobe Road tasting room in downtown Petaluma.",
+      "url": "https://adoberoadwines.com/events/live-music-timothy-oneil-2027-01-30/",
+      "source": "adoberoadwines",
+      "sponsored": false,
+      "firstSeen": "2026-12-29"
     }
   ]
 }

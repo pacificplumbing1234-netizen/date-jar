@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-29",
+  "area": "petaluma",
+  "startedAt": "2026-12-29T19:57:00.133Z",
+  "dry": false,
+  "model": "claude-haiku-5-5",
+  "tag": {
+    "input": 12,
+    "batches": 1,
+    "failedBatches": 0,
+    "skipped": 0,
+    "tagged": 12,
+    "kept": 8
+  },
+  "pages": {
+    "asked": 4,
+    "times": 0,
+    "prices": 0,
+    "places": 1,
+    "matched": 7,
+    "again": 3,
+    "off": 0,
+    "notAllowed": 0,
+    "failed": 0,
+    "waiting": 0
+  },
+  "counts": {
+    "inbox": 44,
+    "undated": 0,
+    "past": 0,
+    "tooFar": 27,
+    "hidden": 0,
+    "confirmedRules": 0,
+    "listings": 17
+  },
+  "newEvents": [
+    "7 [live-music] Live Music - Timothy O'Neil (pt-downtown-petaluma)",
+    "7 [live-music] Live Music - Greg Lamboy (pt-downtown-petaluma)",
+    "7 [live-music] Live Music - Dan Durkin (pt-downtown-petaluma)",
+    "7 [live-music] Live Music - Mike Z (pt-downtown-petaluma)",
+    "7 [live-music] Live Music - Callie Watts (pt-downtown-petaluma)",
+    "7 [live-music] Live Music - Jeremy Gorman (pt-downtown-petaluma)",
+    "7 [live-music] Live Music - Michelle Lambert (pt-downtown-petaluma)",
+    "7 [dinner-out] Match Day at McNear's (pt-downtown-petaluma)"
+  ],
+  "rejected": [
+    "4 Teen & Adult Dance Lab - Winter: Six-week class series, not a one-off night",
+    "4 Mixed Level Improv: Four-week class series, not a one-off night",
+    "2 Creative Dance & Circus Arts - Dip your toe in: Kids-only class, ages 5 to 13",
+    "2 Creative Dance & Circus Arts - Winter: Kids-only series, ages 5 to 13"
+  ],
+  "confirmedRules": [],
+  "unknownZones": [],
+  "totals": {
+    "events": 22,
+    "next14Days": 9
+  },
+  "usage": {
+    "calls": 5,
+    "inputTokens": 5620,
+    "outputTokens": 11714,
+    "cacheReadTokens": 0,
+    "cacheWriteTokens": 18078,
+    "estimatedCostUsd": 0.0087
+  },
+  "warnings": [
+    "only 9 date-worthy events in the next 14 days (target 25). If this lasts three days, add sources before loosening the bar."
+  ],
+  "finishedAt": "2026-12-29T19:58:09.898Z"
+}

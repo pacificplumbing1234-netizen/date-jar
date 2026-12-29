@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T22:27:23.988Z",
+  "generatedAt": "2026-12-29T19:57:00.133Z",
   "events": [
     {
       "id": "ev-a7549b4c67",
@@ -43,6 +43,41 @@
       "source": "shastascout",
       "sponsored": false,
       "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "ev-35452366a4",
+      "kind": "seasonal",
+      "title": "Noon Year's Eve",
+      "occurrences": [
+        {
+          "start": "2026-12-31T08:00:00.000Z"
+        }
+      ],
+      "venue": "Turtle Bay Exploration Park",
+      "city": "Redding",
+      "neighborhood": null,
+      "zone": "rd-turtle-bay",
+      "lat": 40.58878,
+      "lng": -122.37548,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "either",
+      "vibes": [
+        "social",
+        "adventurous"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "A daytime New Year's Eve celebration at Turtle Bay on December 31.",
+      "url": "https://visitredding.com/events-in-redding-ca/noon-years-eve/",
+      "source": "visitredding",
+      "sponsored": false,
+      "firstSeen": "2026-12-29"
     },
     {
       "id": "ev-c4e658ce16",

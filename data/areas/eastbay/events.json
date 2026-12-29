@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T22:27:23.988Z",
+  "generatedAt": "2026-12-29T19:57:00.133Z",
   "events": [
     {
       "id": "ev-2e21819510",
@@ -7,7 +7,7 @@
       "title": "Calli: The Art of Xicanx Peoples",
       "occurrences": [
         {
-          "start": "2026-12-28T08:00:00.000Z"
+          "start": "2026-12-29T08:00:00.000Z"
         }
       ],
       "venue": "Oakland Museum of California",
@@ -41,9 +41,6 @@
       "kind": "festival",
       "title": "SF's 20th Annual City-Wide Kwanzaa Celebration",
       "occurrences": [
-        {
-          "start": "2026-12-28T08:00:00.000Z"
-        },
         {
           "start": "2026-12-29T08:00:00.000Z"
         },
@@ -80,90 +77,6 @@
       "source": "funcheap",
       "sponsored": true,
       "firstSeen": "2026-12-12"
-    },
-    {
-      "id": "ev-e17e2ce0e1",
-      "kind": "bowling-arcade",
-      "title": "Point Richmond Table Tennis",
-      "occurrences": [
-        {
-          "start": "2026-12-29T01:00:00.000Z",
-          "end": "2026-12-29T04:00:00.000Z"
-        },
-        {
-          "start": "2027-01-05T01:00:00.000Z",
-          "end": "2027-01-05T04:00:00.000Z"
-        },
-        {
-          "start": "2027-01-12T01:00:00.000Z",
-          "end": "2027-01-12T04:00:00.000Z"
-        },
-        {
-          "start": "2027-01-19T01:00:00.000Z",
-          "end": "2027-01-19T04:00:00.000Z"
-        }
-      ],
-      "venue": "Point San Pablo Yacht Club",
-      "address": "700 W. Cutting Blvd, Richmond",
-      "city": "Richmond",
-      "neighborhood": null,
-      "zone": "richmond",
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "either",
-      "vibes": [
-        "social",
-        "chill"
-      ],
-      "minutes": null,
-      "dateScore": 6,
-      "summary": "Weekly Monday ping pong at a yacht club with two tables, a bar and snacks.",
-      "url": "https://www.pointrichmond.com/event/point-richmond-table-tennis/2026-12-14/",
-      "source": "point-richmond",
-      "sponsored": false,
-      "firstSeen": "2026-12-11"
-    },
-    {
-      "id": "ev-b8a3a449d1",
-      "kind": "live-music",
-      "title": "Low-volume intimate piano performances at Bar Shiru's Monday Happy Hour",
-      "occurrences": [
-        {
-          "start": "2026-12-29T01:00:00.000Z",
-          "end": "2026-12-29T03:00:00.000Z"
-        }
-      ],
-      "venue": "Bar Shiru",
-      "address": "1611 Telegraph Ave #100, Oakland",
-      "city": "Oakland",
-      "neighborhood": null,
-      "zone": "oakland",
-      "lat": 37.8063737,
-      "lng": -122.2706835,
-      "cost": {
-        "free": true,
-        "minPerPerson": 0,
-        "maxPerPerson": 0,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "romantic",
-        "chill"
-      ],
-      "minutes": null,
-      "dateScore": 7,
-      "summary": "A weekly low-volume piano set during a bar's Monday happy hour, with a vintage electric piano.",
-      "url": "https://www.visitoakland.com/event/low-volume-intimate-piano-performances-at-bar-shirus-monday-happy-hour/32470/",
-      "source": "visit-oakland",
-      "sponsored": false,
-      "firstSeen": "2026-12-24"
     },
     {
       "id": "ev-d2c256751f",
@@ -387,38 +300,40 @@
       "firstSeen": "2026-12-13"
     },
     {
-      "id": "ev-9ccc2f1b37",
-      "kind": "live-music",
-      "title": "NYE 2027 Journey Tribute \"Rockin' Into The New Year\" + Carnival",
+      "id": "ev-74c777f15c",
+      "kind": "comedy-show",
+      "title": "Laugh City: Oakland New Year's Eve Comedy Show",
       "occurrences": [
         {
           "start": "2027-01-01T03:00:00.000Z"
         }
       ],
-      "venue": "Alameda Theatre",
-      "address": "2317 Central Ave, Alameda",
-      "city": "Alameda",
+      "venue": "Sessions On 15th",
+      "address": "406 15th Street Oakland",
+      "city": "Oakland",
       "neighborhood": null,
-      "zone": "alameda",
+      "zone": "oakland",
+      "lat": 37.8050941,
+      "lng": -122.2695467,
       "cost": {
         "free": false,
-        "minPerPerson": 41.75,
-        "maxPerPerson": 41.75,
+        "minPerPerson": 28.52,
+        "maxPerPerson": 33.85,
         "note": null
       },
       "rsvpRequired": false,
       "setting": "inside",
       "vibes": [
         "social",
-        "active"
+        "romantic"
       ],
       "minutes": null,
-      "dateScore": 7,
-      "summary": "A Journey tribute concert and carnival at Alameda Theatre on New Year's Eve.",
-      "url": "https://sf.funcheap.com/nye-2027-journey-tribute-rockin-year-carnival-alameda/",
-      "source": "funcheap",
-      "sponsored": true,
-      "firstSeen": "2026-12-28"
+      "dateScore": 8,
+      "summary": "An intimate New Year's Eve comedy show with a DJ and a midnight countdown.",
+      "url": "https://www.visitoakland.com/event/laugh-city%3a-oakland-new-year%e2%80%99s-eve-comedy-show/36334/",
+      "source": "visit-oakland",
+      "sponsored": false,
+      "firstSeen": "2026-12-29"
     },
     {
       "id": "ev-ccf0549d20",
@@ -530,40 +445,6 @@
       "url": "https://sf.funcheap.com/nye-at-lightscape-immersive-holiday-light-trail-golden-gate-park-2/",
       "source": "funcheap",
       "sponsored": false,
-      "firstSeen": "2026-12-28"
-    },
-    {
-      "id": "ev-c28b87e931",
-      "kind": "comedy-show",
-      "title": "HellaSecret Oakland New Year's Eve Comedy Bash 2027",
-      "occurrences": [
-        {
-          "start": "2027-01-01T04:00:00.000Z"
-        }
-      ],
-      "venue": "Mesa Maguey",
-      "address": "4031 Broadway Oakland",
-      "city": "Oakland",
-      "neighborhood": "Temescal",
-      "zone": "temescal",
-      "cost": {
-        "free": false,
-        "minPerPerson": 15,
-        "maxPerPerson": 15,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "romantic"
-      ],
-      "minutes": null,
-      "dateScore": 8,
-      "summary": "New Year's Eve comedy night at a Temescal pop-up with tacos, mezcal, and a countdown.",
-      "url": "https://sf.funcheap.com/oakland-nye-hellasecret/",
-      "source": "funcheap",
-      "sponsored": true,
       "firstSeen": "2026-12-28"
     },
     {
@@ -779,6 +660,40 @@
       "firstSeen": "2026-12-27"
     },
     {
+      "id": "ev-9ccc2f1b37",
+      "kind": "live-music",
+      "title": "NYE 2027 Journey Tribute \"Rockin' Into The New Year\" + Carnival",
+      "occurrences": [
+        {
+          "start": "2027-01-01T03:00:00.000Z"
+        }
+      ],
+      "venue": "Alameda Theatre",
+      "address": "2317 Central Ave, Alameda",
+      "city": "Alameda",
+      "neighborhood": null,
+      "zone": "alameda",
+      "cost": {
+        "free": false,
+        "minPerPerson": 41.75,
+        "maxPerPerson": 41.75,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "active"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "A Journey tribute concert and carnival at Alameda Theatre on New Year's Eve.",
+      "url": "https://sf.funcheap.com/nye-2027-journey-tribute-rockin-year-carnival-alameda/",
+      "source": "funcheap",
+      "sponsored": true,
+      "firstSeen": "2026-12-28"
+    },
+    {
       "id": "ev-df0740a406",
       "kind": "comedy-show",
       "title": "$10 Tix: SF's New Year's Eve Comedy Bash 2027 + FREE After Party",
@@ -846,6 +761,40 @@
       "source": "downtown-alameda",
       "sponsored": false,
       "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "ev-c28b87e931",
+      "kind": "comedy-show",
+      "title": "HellaSecret Oakland New Year's Eve Comedy Bash 2027",
+      "occurrences": [
+        {
+          "start": "2027-01-01T04:00:00.000Z"
+        }
+      ],
+      "venue": "Mesa Maguey",
+      "address": "4031 Broadway Oakland",
+      "city": "Oakland",
+      "neighborhood": "Temescal",
+      "zone": "temescal",
+      "cost": {
+        "free": false,
+        "minPerPerson": 15,
+        "maxPerPerson": 15,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "romantic"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "New Year's Eve comedy night at a Temescal pop-up with tacos, mezcal, and a countdown.",
+      "url": "https://sf.funcheap.com/oakland-nye-hellasecret/",
+      "source": "funcheap",
+      "sponsored": true,
+      "firstSeen": "2026-12-28"
     },
     {
       "id": "ev-2ccad7eaf8",
@@ -989,6 +938,39 @@
       "firstSeen": "2026-12-28"
     },
     {
+      "id": "hand-bpw-2027-01-01",
+      "kind": "guided-walk",
+      "title": "Step Into the New Year",
+      "occurrences": [
+        {
+          "start": "2027-01-01T18:00:00.000Z",
+          "end": "2027-01-01T21:00:00.000Z"
+        }
+      ],
+      "venue": "Live Oak Park Community Center",
+      "city": "Berkeley",
+      "neighborhood": null,
+      "zone": "north-berkeley",
+      "cost": {
+        "free": true,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "outside",
+      "vibes": [
+        "active",
+        "chill"
+      ],
+      "minutes": 180,
+      "dateScore": 9,
+      "summary": "A free New Year's Day walk up Berkeley's stairways, from Live Oak Park to Indian Rock and the Rose Garden.",
+      "url": "https://www.berkeleypaths.org/upcoming-events/2027/1/1/step-into-new-year",
+      "source": "berkeley-path-wanderers",
+      "firstSeen": "2026-12-11"
+    },
+    {
       "id": "ev-13633ac7a7",
       "kind": "live-music",
       "title": "The Karaoke Paint & Sip",
@@ -1061,39 +1043,6 @@
       "source": "funcheap",
       "sponsored": false,
       "firstSeen": "2026-12-28"
-    },
-    {
-      "id": "hand-bpw-2027-01-01",
-      "kind": "guided-walk",
-      "title": "Step Into the New Year",
-      "occurrences": [
-        {
-          "start": "2027-01-01T18:00:00.000Z",
-          "end": "2027-01-01T21:00:00.000Z"
-        }
-      ],
-      "venue": "Live Oak Park Community Center",
-      "city": "Berkeley",
-      "neighborhood": null,
-      "zone": "north-berkeley",
-      "cost": {
-        "free": true,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "outside",
-      "vibes": [
-        "active",
-        "chill"
-      ],
-      "minutes": 180,
-      "dateScore": 9,
-      "summary": "A free New Year's Day walk up Berkeley's stairways, from Live Oak Park to Indian Rock and the Rose Garden.",
-      "url": "https://www.berkeleypaths.org/upcoming-events/2027/1/1/step-into-new-year",
-      "source": "berkeley-path-wanderers",
-      "firstSeen": "2026-12-11"
     },
     {
       "id": "ev-d5e6e3249e",
@@ -1278,80 +1227,6 @@
       "firstSeen": "2026-12-28"
     },
     {
-      "id": "ev-113945cb96",
-      "kind": "comedy-show",
-      "title": "All Out Comedy Soft Opening Shows",
-      "occurrences": [
-        {
-          "start": "2027-01-03T04:00:00.000Z",
-          "end": "2027-01-03T05:30:00.000Z"
-        }
-      ],
-      "venue": "All Out Comedy Theater",
-      "address": "2550 Telegraph Avenue, Oakland",
-      "city": "Oakland",
-      "neighborhood": null,
-      "zone": "uptown-oakland",
-      "lat": 37.8152215,
-      "lng": -122.2679707,
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "chill"
-      ],
-      "minutes": null,
-      "dateScore": 7,
-      "summary": "Soft opening shows for a new Oakland improv comedy club, built on audience suggestions.",
-      "url": "https://www.visitoakland.com/event/all-out-comedy-soft-opening-shows/29734/",
-      "source": "visit-oakland",
-      "sponsored": false,
-      "firstSeen": "2026-12-28"
-    },
-    {
-      "id": "ev-10931b933b",
-      "kind": "comedy-show",
-      "title": "Critical Hit Comedy",
-      "occurrences": [
-        {
-          "start": "2027-01-03T04:00:00.000Z",
-          "end": "2027-01-03T06:00:00.000Z"
-        }
-      ],
-      "venue": null,
-      "address": "4920 Telegraph Avenue Suite B, Oakland",
-      "city": "Oakland",
-      "neighborhood": null,
-      "zone": "temescal",
-      "lat": 37.8361963,
-      "lng": -122.2622427,
-      "cost": {
-        "free": false,
-        "minPerPerson": 12,
-        "maxPerPerson": 15,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "chill"
-      ],
-      "minutes": null,
-      "dateScore": 6,
-      "summary": "Weekly Saturday stand-up night with new comics each week and touring headliners.",
-      "url": "https://www.visitoakland.com/event/critical-hit-comedy/32331/",
-      "source": "visit-oakland",
-      "sponsored": false,
-      "firstSeen": "2026-12-28"
-    },
-    {
       "id": "ev-261d782251",
       "kind": "talk-lecture",
       "title": "Gallery Chats at OMCA",
@@ -1424,6 +1299,80 @@
       "source": "oakland-art-murmur",
       "sponsored": false,
       "firstSeen": "2026-12-12"
+    },
+    {
+      "id": "ev-113945cb96",
+      "kind": "comedy-show",
+      "title": "All Out Comedy Soft Opening Shows",
+      "occurrences": [
+        {
+          "start": "2027-01-03T04:00:00.000Z",
+          "end": "2027-01-03T05:30:00.000Z"
+        }
+      ],
+      "venue": "All Out Comedy Theater",
+      "address": "2550 Telegraph Avenue, Oakland",
+      "city": "Oakland",
+      "neighborhood": null,
+      "zone": "uptown-oakland",
+      "lat": 37.8152215,
+      "lng": -122.2679707,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "Soft opening shows for a new Oakland improv comedy club, built on audience suggestions.",
+      "url": "https://www.visitoakland.com/event/all-out-comedy-soft-opening-shows/29734/",
+      "source": "visit-oakland",
+      "sponsored": false,
+      "firstSeen": "2026-12-28"
+    },
+    {
+      "id": "ev-10931b933b",
+      "kind": "comedy-show",
+      "title": "Critical Hit Comedy",
+      "occurrences": [
+        {
+          "start": "2027-01-03T04:00:00.000Z",
+          "end": "2027-01-03T06:00:00.000Z"
+        }
+      ],
+      "venue": null,
+      "address": "4920 Telegraph Avenue Suite B, Oakland",
+      "city": "Oakland",
+      "neighborhood": null,
+      "zone": "temescal",
+      "lat": 37.8361963,
+      "lng": -122.2622427,
+      "cost": {
+        "free": false,
+        "minPerPerson": 12,
+        "maxPerPerson": 15,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "Weekly Saturday stand-up night with new comics each week and touring headliners.",
+      "url": "https://www.visitoakland.com/event/critical-hit-comedy/32331/",
+      "source": "visit-oakland",
+      "sponsored": false,
+      "firstSeen": "2026-12-28"
     },
     {
       "id": "ev-bbbcfaf48d",
@@ -1534,6 +1483,49 @@
       "firstSeen": "2026-12-16"
     },
     {
+      "id": "ev-e17e2ce0e1",
+      "kind": "bowling-arcade",
+      "title": "Point Richmond Table Tennis",
+      "occurrences": [
+        {
+          "start": "2027-01-05T01:00:00.000Z",
+          "end": "2027-01-05T04:00:00.000Z"
+        },
+        {
+          "start": "2027-01-12T01:00:00.000Z",
+          "end": "2027-01-12T04:00:00.000Z"
+        },
+        {
+          "start": "2027-01-19T01:00:00.000Z",
+          "end": "2027-01-19T04:00:00.000Z"
+        }
+      ],
+      "venue": "Point San Pablo Yacht Club",
+      "address": "700 W. Cutting Blvd, Richmond",
+      "city": "Richmond",
+      "neighborhood": null,
+      "zone": "richmond",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "either",
+      "vibes": [
+        "social",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "Weekly Monday ping pong at a yacht club with two tables, a bar and snacks.",
+      "url": "https://www.pointrichmond.com/event/point-richmond-table-tennis/2026-12-14/",
+      "source": "point-richmond",
+      "sponsored": false,
+      "firstSeen": "2026-12-11"
+    },
+    {
       "id": "ev-41dfde467a",
       "kind": "talk-lecture",
       "title": "The Cigarette Surfboard - Screening & Director Q&A",
@@ -1564,41 +1556,6 @@
       "dateScore": 8,
       "summary": "Documentary screening about a surfboard built from cigarette butts, with the director answering questions.",
       "url": "https://sf.funcheap.com/cigarette-surfboard-screening-director-qa/",
-      "source": "funcheap",
-      "sponsored": false,
-      "firstSeen": "2026-12-28"
-    },
-    {
-      "id": "ev-e13a1ce649",
-      "kind": "live-music-free",
-      "title": "Free Mutants Concert + 1970s Bay Area Photo Exhibit",
-      "occurrences": [
-        {
-          "start": "2027-01-07T01:30:00.000Z",
-          "end": "2027-01-07T02:15:00.000Z"
-        }
-      ],
-      "venue": "Koret Auditorium, San Francisco Public Library",
-      "address": "100 Larkin Street, San Francisco",
-      "city": "San Francisco",
-      "neighborhood": null,
-      "zone": "san-francisco",
-      "cost": {
-        "free": true,
-        "minPerPerson": 0,
-        "maxPerPerson": 0,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "chill"
-      ],
-      "minutes": null,
-      "dateScore": 9,
-      "summary": "Mutants play the library's Koret Auditorium at a 1970s Bay Area photo exhibit opening.",
-      "url": "https://sf.funcheap.com/free-mutants-concert-1970s-bay-area-photo-exhibit-sf-main-library/",
       "source": "funcheap",
       "sponsored": false,
       "firstSeen": "2026-12-28"
@@ -1639,6 +1596,41 @@
       "source": "funcheap",
       "sponsored": false,
       "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "ev-e13a1ce649",
+      "kind": "live-music-free",
+      "title": "Free Mutants Concert + 1970s Bay Area Photo Exhibit",
+      "occurrences": [
+        {
+          "start": "2027-01-07T01:30:00.000Z",
+          "end": "2027-01-07T02:15:00.000Z"
+        }
+      ],
+      "venue": "Koret Auditorium, San Francisco Public Library",
+      "address": "100 Larkin Street, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "san-francisco",
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 9,
+      "summary": "Mutants play the library's Koret Auditorium at a 1970s Bay Area photo exhibit opening.",
+      "url": "https://sf.funcheap.com/free-mutants-concert-1970s-bay-area-photo-exhibit-sf-main-library/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2026-12-28"
     },
     {
       "id": "ev-1b2d43cf33",
@@ -1860,6 +1852,43 @@
       "source": "funcheap",
       "sponsored": true,
       "firstSeen": "2026-12-23"
+    },
+    {
+      "id": "ev-2560eed9f6",
+      "kind": "comedy-show",
+      "title": "\"Mortified Live\" 21st Anniversary Show at Sketchfest",
+      "occurrences": [
+        {
+          "start": "2027-01-10T03:30:00.000Z",
+          "end": "2027-01-10T05:30:00.000Z"
+        },
+        {
+          "start": "2027-01-15T08:00:00.000Z"
+        }
+      ],
+      "venue": "Sketchfest",
+      "address": "1317 San Pablo Ave., Berkeley",
+      "city": "Berkeley",
+      "neighborhood": null,
+      "zone": "berkeley",
+      "cost": {
+        "free": false,
+        "minPerPerson": 20,
+        "maxPerPerson": 20,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "A 21st anniversary live show of Mortified, part of Sketchfest in Berkeley.",
+      "url": "https://sf.funcheap.com/mortified-live-21st-anniversary-show-at-sketchfest-berkeley/",
+      "source": "funcheap",
+      "sponsored": true,
+      "firstSeen": "2026-12-29"
     },
     {
       "id": "ev-46c1958e2d",
@@ -2884,6 +2913,41 @@
       "firstSeen": "2026-12-18"
     },
     {
+      "id": "ev-d0cc61b137",
+      "kind": "gallery-opening",
+      "title": "Costumed Figure Drawing with Sketchboard",
+      "occurrences": [
+        {
+          "start": "2027-01-29T01:30:00.000Z",
+          "end": "2027-01-29T03:30:00.000Z"
+        }
+      ],
+      "venue": "San Francisco Main Public Library",
+      "address": "100 Larkin St, San Francisco",
+      "city": null,
+      "neighborhood": null,
+      "zone": "unknown",
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": "Free for all, basic materials provided"
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 9,
+      "summary": "A drop-in figure drawing session with a live costumed model and instructor feedback for every skill level.",
+      "url": "https://sf.funcheap.com/costumed-figure-drawing-sketchboard/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2026-12-28"
+    },
+    {
       "id": "ev-b3274aaa0f",
       "kind": "festival",
       "title": "2027 Pro Women's Volleyball: SF Signal vs. Austin",
@@ -2916,41 +2980,6 @@
       "dateScore": 6,
       "summary": "San Francisco Signal faces LOVB Austin at the Bill Graham Civic Auditorium.",
       "url": "https://sf.funcheap.com/2027-pro-womens-volleyball-sf-signal-austin-bill-graham-civic-auditorium/",
-      "source": "funcheap",
-      "sponsored": false,
-      "firstSeen": "2026-12-28"
-    },
-    {
-      "id": "ev-d0cc61b137",
-      "kind": "gallery-opening",
-      "title": "Costumed Figure Drawing with Sketchboard",
-      "occurrences": [
-        {
-          "start": "2027-01-29T01:30:00.000Z",
-          "end": "2027-01-29T03:30:00.000Z"
-        }
-      ],
-      "venue": "San Francisco Main Public Library",
-      "address": "100 Larkin St, San Francisco",
-      "city": null,
-      "neighborhood": null,
-      "zone": "unknown",
-      "cost": {
-        "free": true,
-        "minPerPerson": 0,
-        "maxPerPerson": 0,
-        "note": "Free for all, basic materials provided"
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "chill"
-      ],
-      "minutes": null,
-      "dateScore": 9,
-      "summary": "A drop-in figure drawing session with a live costumed model and instructor feedback for every skill level.",
-      "url": "https://sf.funcheap.com/costumed-figure-drawing-sketchboard/",
       "source": "funcheap",
       "sponsored": false,
       "firstSeen": "2026-12-28"
