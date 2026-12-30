@@ -1,49 +1,6 @@
 {
-  "generatedAt": "2026-12-29T19:57:00.133Z",
+  "generatedAt": "2026-12-30T19:30:41.758Z",
   "events": [
-    {
-      "id": "ev-a7549b4c67",
-      "kind": "hike-short",
-      "title": "Anderson Walking Club",
-      "occurrences": [
-        {
-          "start": "2026-12-30T16:45:00.000Z",
-          "end": "2026-12-30T18:00:00.000Z"
-        },
-        {
-          "start": "2027-01-06T16:45:00.000Z",
-          "end": "2027-01-06T18:00:00.000Z"
-        },
-        {
-          "start": "2027-01-13T16:45:00.000Z",
-          "end": "2027-01-13T18:00:00.000Z"
-        }
-      ],
-      "venue": "Anderson River Park",
-      "address": "2800 Rupert Rd, Anderson",
-      "city": "Anderson",
-      "neighborhood": null,
-      "zone": "rd-anderson",
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "outside",
-      "vibes": [
-        "active",
-        "social"
-      ],
-      "minutes": null,
-      "dateScore": 6,
-      "summary": "A weekly morning walk along the river at Anderson River Park, all ages welcome.",
-      "url": "https://shastascout.org/event/anderson-walking-club/2026-12-16/",
-      "source": "shastascout",
-      "sponsored": false,
-      "firstSeen": "2026-12-15"
-    },
     {
       "id": "ev-35452366a4",
       "kind": "seasonal",
@@ -78,6 +35,72 @@
       "source": "visitredding",
       "sponsored": false,
       "firstSeen": "2026-12-29"
+    },
+    {
+      "id": "ev-dec5747dd8",
+      "kind": "dance",
+      "title": "DeVine's Old Hollywood NYE Party",
+      "occurrences": [
+        {
+          "start": "2026-12-31T08:00:00.000Z"
+        }
+      ],
+      "venue": "DeVINE",
+      "city": "Redding",
+      "neighborhood": null,
+      "zone": "rd-redding",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "romantic"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "A New Year's Eve party themed around Old Hollywood at DeVINE in Redding.",
+      "url": "https://visitredding.com/events-in-redding-ca/devines-old-hollywood-nye-party/",
+      "source": "visitredding",
+      "sponsored": false,
+      "firstSeen": "2026-12-30"
+    },
+    {
+      "id": "ev-aac14aad2d",
+      "kind": "seasonal",
+      "title": "New Year Nature Wreath Workshop",
+      "occurrences": [
+        {
+          "start": "2026-12-31T08:00:00.000Z"
+        }
+      ],
+      "venue": null,
+      "city": "Redding",
+      "neighborhood": null,
+      "zone": "rd-redding",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "either",
+      "vibes": [
+        "cozy",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "A hands-on workshop making a nature wreath to ring in the New Year.",
+      "url": "https://visitredding.com/events-in-redding-ca/new-year-nature-wreath-workshop/",
+      "source": "visitredding",
+      "sponsored": false,
+      "firstSeen": "2026-12-30"
     },
     {
       "id": "ev-c4e658ce16",
@@ -234,6 +257,45 @@
       "source": "shastascout",
       "sponsored": false,
       "firstSeen": "2026-12-18"
+    },
+    {
+      "id": "ev-a7549b4c67",
+      "kind": "hike-short",
+      "title": "Anderson Walking Club",
+      "occurrences": [
+        {
+          "start": "2027-01-06T16:45:00.000Z",
+          "end": "2027-01-06T18:00:00.000Z"
+        },
+        {
+          "start": "2027-01-13T16:45:00.000Z",
+          "end": "2027-01-13T18:00:00.000Z"
+        }
+      ],
+      "venue": "Anderson River Park",
+      "address": "2800 Rupert Rd, Anderson",
+      "city": "Anderson",
+      "neighborhood": null,
+      "zone": "rd-anderson",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "outside",
+      "vibes": [
+        "active",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "A weekly morning walk along the river at Anderson River Park, all ages welcome.",
+      "url": "https://shastascout.org/event/anderson-walking-club/2026-12-16/",
+      "source": "shastascout",
+      "sponsored": false,
+      "firstSeen": "2026-12-15"
     },
     {
       "id": "ev-b690b4d771",

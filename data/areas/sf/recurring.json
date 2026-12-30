@@ -335,7 +335,7 @@
     ],
     "minutes": 75,
     "exceptions": [],
-    "lastConfirmed": "2026-12-22",
+    "lastConfirmed": "2026-12-30",
     "confirmPattern": "fort mason center for arts culture farmers market",
     "summary": "Sunday market of 50 plus farms and food makers on the Fort Mason waterfront, rain or shine.",
     "note": "Every Sunday 9:30 AM to 1:30 PM, rain or shine. Run by the California Farmers Markets Association.",
@@ -352,7 +352,8 @@
     "seasonStart": null,
     "seasonEnd": null,
     "confirmedDates": [
-      "2027-01-03"
+      "2027-01-03",
+      "2027-01-10"
     ]
   },
   {
@@ -1641,9 +1642,7 @@
     "monthsOff": [],
     "seasonStart": null,
     "seasonEnd": null,
-    "confirmedDates": [
-      "2026-12-29"
-    ]
+    "confirmedDates": []
   },
   {
     "id": "sf-comstock-saloon-tuesday-band",
@@ -2495,10 +2494,10 @@
     "lat": 37.76096,
     "lng": -122.4353,
     "cost": {
-      "free": null,
-      "minPerPerson": null,
-      "maxPerPerson": null,
-      "note": "The page does not mention a charge"
+      "free": true,
+      "minPerPerson": 0,
+      "maxPerPerson": 0,
+      "note": null
     },
     "rsvpRequired": false,
     "setting": "either",
@@ -2510,7 +2509,7 @@
     "exceptions": [
       "2027-01-01"
     ],
-    "lastConfirmed": "2026-12-15",
+    "lastConfirmed": "2026-12-30",
     "confirmPattern": "castro art walk",
     "summary": "A self-guided evening walk on first Fridays, with art shows and events inside Castro businesses.",
     "note": "5 to 8 PM in December. The merchants post each month's walk on their events page, so check it first.",
@@ -2526,7 +2525,10 @@
     "endTime": "20:00",
     "monthsOff": [],
     "seasonStart": null,
-    "seasonEnd": null
+    "seasonEnd": null,
+    "confirmedDates": [
+      "2027-01-01"
+    ]
   },
   {
     "id": "castro-night-market-sf",

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T19:57:00.133Z",
+  "generatedAt": "2026-12-30T19:30:41.758Z",
   "events": [
     {
       "id": "ev-2e21819510",
@@ -7,7 +7,7 @@
       "title": "Calli: The Art of Xicanx Peoples",
       "occurrences": [
         {
-          "start": "2026-12-29T08:00:00.000Z"
+          "start": "2026-12-30T08:00:00.000Z"
         }
       ],
       "venue": "Oakland Museum of California",
@@ -42,9 +42,6 @@
       "title": "SF's 20th Annual City-Wide Kwanzaa Celebration",
       "occurrences": [
         {
-          "start": "2026-12-29T08:00:00.000Z"
-        },
-        {
           "start": "2026-12-30T08:00:00.000Z"
         },
         {
@@ -77,78 +74,6 @@
       "source": "funcheap",
       "sponsored": true,
       "firstSeen": "2026-12-12"
-    },
-    {
-      "id": "ev-d2c256751f",
-      "kind": "bike-ride",
-      "title": "Bikes Burgers Brews",
-      "occurrences": [
-        {
-          "start": "2026-12-30T01:45:00.000Z",
-          "end": "2026-12-30T05:45:00.000Z"
-        }
-      ],
-      "venue": "El Cerrito Del Norte BART",
-      "address": "6400 Cutting Boulevard, El Cerrito",
-      "city": "El Cerrito",
-      "neighborhood": null,
-      "zone": "el-cerrito",
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "outside",
-      "vibes": [
-        "active",
-        "social"
-      ],
-      "minutes": 225,
-      "dateScore": 8,
-      "summary": "A relaxed weekly Tuesday night group ride ending with burgers and beers, all rider levels welcome.",
-      "url": "https://bikeeastbay.org/event/bike-burgers-brews/2026-12-15/",
-      "source": "bike-east-bay",
-      "sponsored": false,
-      "firstSeen": "2026-12-11"
-    },
-    {
-      "id": "ev-61abf42170",
-      "kind": "game-cafe",
-      "title": "Trivia Night",
-      "occurrences": [
-        {
-          "start": "2026-12-30T03:00:00.000Z",
-          "end": "2026-12-30T05:00:00.000Z"
-        }
-      ],
-      "venue": "Drake's Dealership",
-      "address": "2325 Broadway, Oakland",
-      "city": "Oakland",
-      "neighborhood": null,
-      "zone": "uptown-oakland",
-      "lat": 37.8129915,
-      "lng": -122.2661605,
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "chill"
-      ],
-      "minutes": null,
-      "dateScore": 6,
-      "summary": "Weekly trivia night at Drake's Dealership in Oakland, hosted by King Trivia.",
-      "url": "https://www.visitoakland.com/event/trivia-night/33060/",
-      "source": "visit-oakland",
-      "sponsored": false,
-      "firstSeen": "2026-12-25"
     },
     {
       "id": "ev-efd3b0aab7",
@@ -300,40 +225,41 @@
       "firstSeen": "2026-12-13"
     },
     {
-      "id": "ev-74c777f15c",
-      "kind": "comedy-show",
-      "title": "Laugh City: Oakland New Year's Eve Comedy Show",
+      "id": "ev-d44487ecb0",
+      "kind": "bowling-arcade",
+      "title": "Free 2026 NYE Bash at \"Detour\": Free Arcade Games, Confetti Cannons & DJ",
       "occurrences": [
         {
-          "start": "2027-01-01T03:00:00.000Z"
+          "start": "2027-01-01T05:00:00.000Z",
+          "end": "2027-01-01T10:00:00.000Z"
         }
       ],
-      "venue": "Sessions On 15th",
-      "address": "406 15th Street Oakland",
-      "city": "Oakland",
+      "venue": "The Detour",
+      "address": "2200 Market St #A San Francisco",
+      "city": "San Francisco",
       "neighborhood": null,
-      "zone": "oakland",
-      "lat": 37.8050941,
-      "lng": -122.2695467,
+      "zone": "sf-duboce-triangle",
+      "lat": 37.76572,
+      "lng": -122.43163,
       "cost": {
-        "free": false,
-        "minPerPerson": 28.52,
-        "maxPerPerson": 33.85,
-        "note": null
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": "Games are free with drink purchase from the bar"
       },
       "rsvpRequired": false,
       "setting": "inside",
       "vibes": [
         "social",
-        "romantic"
+        "active"
       ],
       "minutes": null,
-      "dateScore": 8,
-      "summary": "An intimate New Year's Eve comedy show with a DJ and a midnight countdown.",
-      "url": "https://www.visitoakland.com/event/laugh-city%3a-oakland-new-year%e2%80%99s-eve-comedy-show/36334/",
-      "source": "visit-oakland",
+      "dateScore": 7,
+      "summary": "Free New Year's Eve party at The Detour with arcade games, confetti cannons and a DJ.",
+      "url": "https://sf.funcheap.com/free-arcade-game-nye-detour-confetti-cannons-djs-sf/",
+      "source": "funcheap",
       "sponsored": false,
-      "firstSeen": "2026-12-29"
+      "firstSeen": "2026-12-30"
     },
     {
       "id": "ev-ccf0549d20",
@@ -660,6 +586,42 @@
       "firstSeen": "2026-12-27"
     },
     {
+      "id": "ev-74c777f15c",
+      "kind": "comedy-show",
+      "title": "Laugh City: Oakland New Year's Eve Comedy Show",
+      "occurrences": [
+        {
+          "start": "2027-01-01T03:00:00.000Z"
+        }
+      ],
+      "venue": "Sessions On 15th",
+      "address": "406 15th Street Oakland",
+      "city": "Oakland",
+      "neighborhood": null,
+      "zone": "oakland",
+      "lat": 37.8050941,
+      "lng": -122.2695467,
+      "cost": {
+        "free": false,
+        "minPerPerson": 28.52,
+        "maxPerPerson": 33.85,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "romantic"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "An intimate New Year's Eve comedy show with a DJ and a midnight countdown.",
+      "url": "https://www.visitoakland.com/event/laugh-city%3a-oakland-new-year%e2%80%99s-eve-comedy-show/36334/",
+      "source": "visit-oakland",
+      "sponsored": false,
+      "firstSeen": "2026-12-29"
+    },
+    {
       "id": "ev-9ccc2f1b37",
       "kind": "live-music",
       "title": "NYE 2027 Journey Tribute \"Rockin' Into The New Year\" + Carnival",
@@ -761,6 +723,43 @@
       "source": "downtown-alameda",
       "sponsored": false,
       "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "ev-36842cdf0c",
+      "kind": "roller-skating",
+      "title": "New Year's Eve 2026 Roller Disco + Balloon Drop",
+      "occurrences": [
+        {
+          "start": "2027-01-01T03:00:00.000Z",
+          "end": "2027-01-01T08:30:00.000Z"
+        }
+      ],
+      "venue": "Church of 8 Wheels",
+      "address": "554 Fillmore Street, San Francisco",
+      "city": null,
+      "neighborhood": null,
+      "zone": "sf-lower-haight",
+      "lat": 37.77478,
+      "lng": -122.43057,
+      "cost": {
+        "free": false,
+        "minPerPerson": 34.67,
+        "maxPerPerson": 34.67,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "active"
+      ],
+      "minutes": 330,
+      "dateScore": 8,
+      "summary": "All-ages New Year's Eve skate session with a midnight balloon drop and champagne toast.",
+      "url": "https://sf.funcheap.com/years-eve-2026-roller-disco-balloon-drop-church-8-wheels/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2026-12-30"
     },
     {
       "id": "ev-c28b87e931",
@@ -866,6 +865,40 @@
       "firstSeen": "2026-12-15"
     },
     {
+      "id": "ev-d404c99b60",
+      "kind": "dance",
+      "title": "Free Steampunk NYE 2026/27 w/ DJ Ace Boogie",
+      "occurrences": [
+        {
+          "start": "2027-01-01T05:00:00.000Z"
+        }
+      ],
+      "venue": "Alchemist Bar & Lounge",
+      "address": "679 3rd Street, San Francisco",
+      "city": null,
+      "neighborhood": "SoMa",
+      "zone": "sf-soma",
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "adventurous"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "Free New Year's Eve party in a steampunk bar in SoMa, with a DJ and midnight champagne toast.",
+      "url": "https://sf.funcheap.com/free-steampunk-nye-202627-dj-ace-boogie-alchemist-bar-lounge/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2026-12-30"
+    },
+    {
       "id": "ev-9e91279d63",
       "kind": "live-music",
       "title": "Boney James - Oakland",
@@ -901,6 +934,146 @@
       "source": "visit-oakland",
       "sponsored": false,
       "firstSeen": "2026-12-27"
+    },
+    {
+      "id": "ev-e0502a7ccd",
+      "kind": "art-walk",
+      "title": "Free Castro Art Walk 2027",
+      "occurrences": [
+        {
+          "start": "2027-01-02T01:00:00.000Z",
+          "end": "2027-01-02T04:00:00.000Z"
+        }
+      ],
+      "venue": "MAG Galleries",
+      "address": "3931 18th Street, San Francisco",
+      "city": null,
+      "neighborhood": "Castro",
+      "zone": "sf-castro",
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "outside",
+      "vibes": [
+        "social",
+        "active"
+      ],
+      "minutes": null,
+      "dateScore": 9,
+      "summary": "Free New Year's Day art walk with nine gallery and merchant shows across the Castro.",
+      "url": "https://sf.funcheap.com/free-castro-art-walk-2027-years-day/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2026-12-30"
+    },
+    {
+      "id": "ev-7cb1900862",
+      "kind": "festival",
+      "title": "Soulstice: San Francisco's Immersive Holiday Festival in a Historic Mansion",
+      "occurrences": [
+        {
+          "start": "2027-01-01T20:00:00.000Z",
+          "end": "2027-01-02T02:00:00.000Z"
+        }
+      ],
+      "venue": "Haas-Lilienthal House",
+      "address": "2007 Franklin Street, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "san-francisco",
+      "cost": {
+        "free": false,
+        "minPerPerson": 28.52,
+        "maxPerPerson": 28.52,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "romantic",
+        "cozy"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "Immersive holiday festival in a Victorian mansion with live music, performers, and an aurora light installation.",
+      "url": "https://sf.funcheap.com/soulstice-san-franciscos-immersive-holiday-festival-historic-mansion/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2026-12-30"
+    },
+    {
+      "id": "ev-f94e649ed8",
+      "kind": "dance",
+      "title": "Music For The Masses: Dark 80s New Wave / New Year's Nite 2027",
+      "occurrences": [
+        {
+          "start": "2027-01-02T05:00:00.000Z",
+          "end": "2027-01-02T10:00:00.000Z"
+        }
+      ],
+      "venue": "Cat Club",
+      "address": "1190 Folsom Street, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "san-francisco",
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "active"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "21-plus dark 80s new wave dance night at Cat Club with DJs and a second room.",
+      "url": "https://sf.funcheap.com/music-masses-dark-80s-wave-years-nite-2027-sf/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2026-12-30"
+    },
+    {
+      "id": "ev-5581e269ab",
+      "kind": "tourists-at-home",
+      "title": "Free New Year's Day 2027 Trivia Race in Downtown SF Park",
+      "occurrences": [
+        {
+          "start": "2027-01-01T18:00:00.000Z",
+          "end": "2027-01-02T04:00:00.000Z"
+        }
+      ],
+      "venue": "Sue Bierman Park",
+      "address": "Drumm St. and Washington St., San Francisco",
+      "city": "San Francisco",
+      "neighborhood": "Downtown",
+      "zone": "sf-union-square",
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": "Free to play with the GeoRace app. No RSVP required."
+      },
+      "rsvpRequired": true,
+      "setting": "outside",
+      "vibes": [
+        "active",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "Free New Year's Day trivia race through a downtown San Francisco park.",
+      "url": "https://sf.funcheap.com/free-new-years-day-2027-trivia-race-in-downtown-sf-park-dec-31-jan-3/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2026-12-30"
     },
     {
       "id": "ev-a68ed535ba",
@@ -969,6 +1142,41 @@
       "url": "https://www.berkeleypaths.org/upcoming-events/2027/1/1/step-into-new-year",
       "source": "berkeley-path-wanderers",
       "firstSeen": "2026-12-11"
+    },
+    {
+      "id": "ev-853761020e",
+      "kind": "dance",
+      "title": "R&B and Ribs NYD 2027 Day Party at 1015 Folsom",
+      "occurrences": [
+        {
+          "start": "2027-01-01T22:00:00.000Z",
+          "end": "2027-01-02T03:00:00.000Z"
+        }
+      ],
+      "venue": "1015 Folsom",
+      "address": "1015 Folsom St, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": "SoMa",
+      "zone": "san-francisco",
+      "cost": {
+        "free": false,
+        "minPerPerson": 48.03,
+        "maxPerPerson": 48.03,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "active"
+      ],
+      "minutes": 300,
+      "dateScore": 7,
+      "summary": "Afternoon R&B dancing and barbecue indoors at 1015 Folsom in SoMa on New Year's Day.",
+      "url": "https://sf.funcheap.com/rb-ribs-nyd-2027-day-party-1015-folsom-sf/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2026-12-30"
     },
     {
       "id": "ev-13633ac7a7",
@@ -1082,6 +1290,41 @@
       "firstSeen": "2026-12-27"
     },
     {
+      "id": "ev-7b0f30ce1a",
+      "kind": "holiday-market-lights",
+      "title": "Pier 39 New Year's Day Hourly Snowfall & 60-Foot Tree",
+      "occurrences": [
+        {
+          "start": "2027-01-02T01:00:00.000Z",
+          "end": "2027-01-02T05:00:00.000Z"
+        }
+      ],
+      "venue": "PIER 39",
+      "address": "Beach St & Embarcadero, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "san-francisco",
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "outside",
+      "vibes": [
+        "romantic",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "Free hourly snow show in the PIER 39 plaza by the 60-foot tree on New Year's Day.",
+      "url": "https://sf.funcheap.com/pier-39-years-day-hourly-snowfall-60foot-tree-sf/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2026-12-30"
+    },
+    {
       "id": "ev-efaebc1ac4",
       "kind": "game-cafe",
       "title": "Puff N Paint 🖌",
@@ -1190,6 +1433,115 @@
       "source": "visit-oakland",
       "sponsored": false,
       "firstSeen": "2026-12-27"
+    },
+    {
+      "id": "ev-4f47713609",
+      "kind": "roller-skating",
+      "title": "Friday Roller Disco on New Year's Day",
+      "occurrences": [
+        {
+          "start": "2027-01-02T03:00:00.000Z",
+          "end": "2027-01-02T07:00:00.000Z"
+        }
+      ],
+      "venue": "Church Of 8 Wheels",
+      "address": "554 Fillmore St, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "sf-lower-haight",
+      "lat": 37.77478,
+      "lng": -122.43057,
+      "cost": {
+        "free": false,
+        "minPerPerson": 24.13,
+        "maxPerPerson": 24.13,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "active",
+        "social"
+      ],
+      "minutes": 240,
+      "dateScore": 7,
+      "summary": "Eighteen-and-over roller disco session at Church of 8 Wheels, with skate rentals sold separately.",
+      "url": "https://sf.funcheap.com/friday-roller-disco-years-day-sf/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2026-12-30"
+    },
+    {
+      "id": "ev-9b3bb1c36e",
+      "kind": "dance",
+      "title": "Skylark New Year's Day 2027: Free Party w/ DJs",
+      "occurrences": [
+        {
+          "start": "2027-01-02T05:00:00.000Z",
+          "end": "2027-01-02T10:00:00.000Z"
+        }
+      ],
+      "venue": "Skylark Bar",
+      "address": "3089 16th Street, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "san-francisco",
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "active"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "Free 21-and-over New Year's Day party at Skylark Bar with DJs spinning hip-hop, R&B and party hits.",
+      "url": "https://sf.funcheap.com/skylark-years-day-2027-free-party-djs-sf/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2026-12-30"
+    },
+    {
+      "id": "ev-d91420d280",
+      "kind": "comedy-show",
+      "title": "Oakland Improv - All Out Comedy Presents: Challenge Tonight!",
+      "occurrences": [
+        {
+          "start": "2027-01-03T03:30:00.000Z",
+          "end": "2027-01-03T05:00:00.000Z"
+        }
+      ],
+      "venue": "Oakland Improv",
+      "address": "2550 Telegraph Ave., Oakland",
+      "city": "Oakland",
+      "neighborhood": null,
+      "zone": "uptown-oakland",
+      "lat": 37.8152215,
+      "lng": -122.2679707,
+      "cost": {
+        "free": false,
+        "minPerPerson": 12,
+        "maxPerPerson": 12,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "Fast, unscripted short-form improv show where the audience shapes every scene.",
+      "url": "https://www.visitoakland.com/event/oakland-improv-all-out-comedy-presents%3a-challenge-tonight!/32382/",
+      "source": "visit-oakland",
+      "sponsored": false,
+      "firstSeen": "2026-12-30"
     },
     {
       "id": "ev-8fc66bbf90",
@@ -1675,6 +2027,9 @@
       "occurrences": [
         {
           "start": "2027-01-07T21:15:00.000Z"
+        },
+        {
+          "start": "2027-01-13T20:15:00.000Z"
         }
       ],
       "venue": "BAMPFA",
@@ -1852,43 +2207,6 @@
       "source": "funcheap",
       "sponsored": true,
       "firstSeen": "2026-12-23"
-    },
-    {
-      "id": "ev-2560eed9f6",
-      "kind": "comedy-show",
-      "title": "\"Mortified Live\" 21st Anniversary Show at Sketchfest",
-      "occurrences": [
-        {
-          "start": "2027-01-10T03:30:00.000Z",
-          "end": "2027-01-10T05:30:00.000Z"
-        },
-        {
-          "start": "2027-01-15T08:00:00.000Z"
-        }
-      ],
-      "venue": "Sketchfest",
-      "address": "1317 San Pablo Ave., Berkeley",
-      "city": "Berkeley",
-      "neighborhood": null,
-      "zone": "berkeley",
-      "cost": {
-        "free": false,
-        "minPerPerson": 20,
-        "maxPerPerson": 20,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social"
-      ],
-      "minutes": null,
-      "dateScore": 8,
-      "summary": "A 21st anniversary live show of Mortified, part of Sketchfest in Berkeley.",
-      "url": "https://sf.funcheap.com/mortified-live-21st-anniversary-show-at-sketchfest-berkeley/",
-      "source": "funcheap",
-      "sponsored": true,
-      "firstSeen": "2026-12-29"
     },
     {
       "id": "ev-46c1958e2d",
@@ -2105,6 +2423,43 @@
       "source": "bampfa",
       "sponsored": false,
       "firstSeen": "2026-12-26"
+    },
+    {
+      "id": "ev-2560eed9f6",
+      "kind": "comedy-show",
+      "title": "\"Mortified Live\" 21st Anniversary Show at Sketchfest",
+      "occurrences": [
+        {
+          "start": "2027-01-10T03:30:00.000Z",
+          "end": "2027-01-10T05:30:00.000Z"
+        },
+        {
+          "start": "2027-01-15T08:00:00.000Z"
+        }
+      ],
+      "venue": "Sketchfest",
+      "address": "1317 San Pablo Ave., Berkeley",
+      "city": "Berkeley",
+      "neighborhood": null,
+      "zone": "berkeley",
+      "cost": {
+        "free": false,
+        "minPerPerson": 20,
+        "maxPerPerson": 20,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "A 21st anniversary live show of Mortified, part of Sketchfest in Berkeley.",
+      "url": "https://sf.funcheap.com/mortified-live-21st-anniversary-show-at-sketchfest-berkeley/",
+      "source": "funcheap",
+      "sponsored": true,
+      "firstSeen": "2026-12-29"
     },
     {
       "id": "ev-afb5ce9597",
@@ -2408,6 +2763,43 @@
       "source": "funcheap",
       "sponsored": false,
       "firstSeen": "2026-12-18"
+    },
+    {
+      "id": "ev-f6f107068a",
+      "kind": "theater",
+      "title": "The Smiling Lieutenant",
+      "occurrences": [
+        {
+          "start": "2027-01-14T03:00:00.000Z",
+          "end": "2027-01-14T04:30:00.000Z"
+        }
+      ],
+      "venue": "BAMPFA",
+      "address": "2155 Center Street, Berkeley",
+      "city": "Berkeley",
+      "neighborhood": null,
+      "zone": "downtown-berkeley",
+      "lat": 37.87095,
+      "lng": -122.2664,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": true,
+      "setting": "inside",
+      "vibes": [
+        "romantic",
+        "cozy"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "Ernst Lubitsch pre-Code musical screening at BAMPFA, starring Maurice Chevalier and Claudette Colbert.",
+      "url": "https://bampfa.org/event/smiling-lieutenant",
+      "source": "bampfa",
+      "sponsored": false,
+      "firstSeen": "2026-12-30"
     },
     {
       "id": "ev-8b30dc7717",
@@ -3283,6 +3675,44 @@
       "source": "funcheap",
       "sponsored": false,
       "firstSeen": "2026-12-18"
+    },
+    {
+      "id": "ev-bb388891b9",
+      "kind": "art-walk",
+      "title": "North Beach First Fridays Art Crawl",
+      "occurrences": [
+        {
+          "start": "2027-03-06T01:00:00.000Z",
+          "end": "2027-03-06T05:00:00.000Z"
+        },
+        {
+          "start": "2027-04-02T07:00:00.000Z"
+        }
+      ],
+      "venue": "North Beach",
+      "address": "Grant Ave. and Vallejo St., San Francisco",
+      "city": "San Francisco",
+      "neighborhood": "North Beach",
+      "zone": "san-francisco",
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "outside",
+      "vibes": [
+        "social",
+        "active"
+      ],
+      "minutes": null,
+      "dateScore": 9,
+      "summary": "Free First Fridays art crawl through North Beach, on March 5 and April 2, 2027.",
+      "url": "https://sf.funcheap.com/north-beach-first-fridays-art-crawl-sf-142/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2026-12-30"
     },
     {
       "id": "ev-05badee4b9",

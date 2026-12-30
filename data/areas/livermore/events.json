@@ -1,59 +1,6 @@
 {
-  "generatedAt": "2026-12-29T19:57:00.133Z",
+  "generatedAt": "2026-12-30T19:30:41.758Z",
   "events": [
-    {
-      "id": "ev-7e32d1f612",
-      "kind": "bowling-arcade",
-      "title": "The Great Holiday Escape: Teen & Adult Escape Room",
-      "occurrences": [
-        {
-          "start": "2026-12-29T20:00:00.000Z",
-          "end": "2026-12-29T21:00:00.000Z"
-        },
-        {
-          "start": "2026-12-29T22:00:00.000Z",
-          "end": "2026-12-29T23:00:00.000Z"
-        },
-        {
-          "start": "2026-12-30T00:00:00.000Z",
-          "end": "2026-12-30T01:00:00.000Z"
-        },
-        {
-          "start": "2026-12-30T02:00:00.000Z",
-          "end": "2026-12-30T03:00:00.000Z"
-        },
-        {
-          "start": "2026-12-30T18:00:00.000Z",
-          "end": "2026-12-30T19:00:00.000Z"
-        }
-      ],
-      "venue": "Dublin Library",
-      "address": "200 Civic Plaza, Dublin",
-      "city": "Dublin",
-      "neighborhood": null,
-      "zone": "tv-dublin",
-      "lat": 37.70287,
-      "lng": -121.91889,
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": true,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "adventurous"
-      ],
-      "minutes": 60,
-      "dateScore": 7,
-      "summary": "Solve puzzles to stop the Wet Bandits in a one-hour teen and adult escape room.",
-      "url": "https://aclibrary.bibliocommons.com/events/6af25877fb96d55bb889e9f8",
-      "source": "dublin-library",
-      "sponsored": false,
-      "firstSeen": "2026-12-13"
-    },
     {
       "id": "ev-d989227531",
       "kind": "live-music",
@@ -178,6 +125,10 @@
         {
           "start": "2027-01-09T19:00:00.000Z",
           "end": "2027-01-09T20:00:00.000Z"
+        },
+        {
+          "start": "2027-01-16T19:00:00.000Z",
+          "end": "2027-01-16T20:00:00.000Z"
         }
       ],
       "venue": "San Ramon Library",

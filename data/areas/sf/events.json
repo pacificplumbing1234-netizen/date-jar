@@ -1,15 +1,11 @@
 {
-  "generatedAt": "2026-12-29T19:57:00.133Z",
+  "generatedAt": "2026-12-30T19:30:41.758Z",
   "events": [
     {
       "id": "ev-22556bdb6a",
       "kind": "gallery-opening",
       "title": "American Indian Cultural District -- We Are The Land: Between Earth & Sky",
       "occurrences": [
-        {
-          "start": "2026-12-29T08:00:00.000Z",
-          "end": "2026-12-30T07:59:00.000Z"
-        },
         {
           "start": "2026-12-30T08:00:00.000Z",
           "end": "2026-12-31T07:59:00.000Z"
@@ -57,6 +53,10 @@
         {
           "start": "2027-01-10T08:00:00.000Z",
           "end": "2027-01-11T07:59:00.000Z"
+        },
+        {
+          "start": "2027-01-11T08:00:00.000Z",
+          "end": "2027-01-12T07:59:00.000Z"
         }
       ],
       "venue": "Fort Mason Center",
@@ -91,9 +91,6 @@
       "title": "SF's 20th Annual City-Wide Kwanzaa Celebration",
       "occurrences": [
         {
-          "start": "2026-12-29T08:00:00.000Z"
-        },
-        {
           "start": "2026-12-30T08:00:00.000Z"
         },
         {
@@ -126,181 +123,6 @@
       "url": "https://sf.funcheap.com/sfs-20th-annual-citywide-kwanzaa-celebration-20262027/",
       "source": "funcheap",
       "sponsored": true,
-      "firstSeen": "2026-12-15"
-    },
-    {
-      "id": "ev-95ed473e98",
-      "kind": "live-music",
-      "title": "Emily Day Swingtet",
-      "occurrences": [
-        {
-          "start": "2026-12-30T01:00:00.000Z",
-          "end": "2026-12-30T04:00:00.000Z"
-        }
-      ],
-      "venue": "Specs' Twelve Adler Museum Cafe",
-      "city": "San Francisco",
-      "neighborhood": null,
-      "zone": "sf-north-beach",
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "romantic",
-        "cozy"
-      ],
-      "minutes": null,
-      "dateScore": 7,
-      "summary": "A jazz vocalist and her swingtet play American Songbook standards at Specs' Twelve Adler Museum Cafe.",
-      "url": "https://www.specsbarsf.com/events/cosmo-alleycats-quartet-jazz-swing",
-      "source": "specs-bar",
-      "sponsored": false,
-      "firstSeen": "2026-12-15"
-    },
-    {
-      "id": "ev-a3a0c7ceff",
-      "kind": "live-music",
-      "title": "TWANGO",
-      "occurrences": [
-        {
-          "start": "2026-12-30T02:30:00.000Z",
-          "end": "2026-12-30T04:30:00.000Z"
-        }
-      ],
-      "venue": "Madrone Art Bar",
-      "address": "500 Divisadero Street, San Francisco",
-      "city": "San Francisco",
-      "neighborhood": null,
-      "zone": "sf-fillmore",
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "chill",
-        "social"
-      ],
-      "minutes": 120,
-      "dateScore": 7,
-      "summary": "Live music by Twango at Madrone Art Bar in the early evening.",
-      "url": "https://madroneartbar.com/event/twango-7/2026-12-22/",
-      "source": "madrone-art-bar",
-      "sponsored": false,
-      "firstSeen": "2026-12-15"
-    },
-    {
-      "id": "ev-62dc95c68c",
-      "kind": "live-music",
-      "title": "Graham Messer Band",
-      "occurrences": [
-        {
-          "start": "2026-12-30T04:00:00.000Z",
-          "end": "2026-12-30T07:00:00.000Z"
-        }
-      ],
-      "venue": "The Dawn Club",
-      "address": "10 Annie St, San Francisco",
-      "city": "San Francisco",
-      "neighborhood": null,
-      "zone": "san-francisco",
-      "lat": 37.78788,
-      "lng": -122.40277,
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "romantic",
-        "cozy"
-      ],
-      "minutes": null,
-      "dateScore": 7,
-      "summary": "Graham Messer, a young bebop pianist, plays a jazz set at the Dawn Club.",
-      "url": "https://www.dawnclub.com/music/graham-messer-1-7kdk8-n6jlc-ff5dz-8axal-adelr-dbhew-6h2fg-5mz99-necym-myh5r-kmsl6-6esj6-k4crc-zp6ah",
-      "source": "dawn-club",
-      "sponsored": false,
-      "firstSeen": "2026-12-15"
-    },
-    {
-      "id": "ev-650ac9869b",
-      "kind": "dance",
-      "title": "The Woodchopper's Ball",
-      "occurrences": [
-        {
-          "start": "2026-12-30T05:00:00.000Z",
-          "end": "2026-12-30T07:30:00.000Z"
-        }
-      ],
-      "venue": "Verdi Club",
-      "city": "San Francisco",
-      "neighborhood": "Mission",
-      "zone": "sf-mission",
-      "lat": 37.76339,
-      "lng": -122.40792,
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "active"
-      ],
-      "minutes": 150,
-      "dateScore": 8,
-      "summary": "Weekly Tuesday swing dance at the Verdi Club with a drop-in lesson and a different band each week.",
-      "url": "https://www.verdiclub.net/events/the-woodchoppers-ball-42-3-2/2026-12-15/",
-      "source": "verdi-club",
-      "sponsored": false,
-      "firstSeen": "2026-12-15"
-    },
-    {
-      "id": "ev-1bfc1cacc2",
-      "kind": "live-music",
-      "title": "Karaoke",
-      "occurrences": [
-        {
-          "start": "2026-12-30T05:30:00.000Z"
-        }
-      ],
-      "venue": "Madrone Art Bar",
-      "address": "500 Divisadero Street, San Francisco",
-      "city": "San Francisco",
-      "neighborhood": null,
-      "zone": "sf-fillmore",
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social"
-      ],
-      "minutes": null,
-      "dateScore": 6,
-      "summary": "A weekly karaoke night hosted by Lauren Yellow at Madrone Art Bar.",
-      "url": "https://madroneartbar.com/event/glitter-tears-karaoke-18-2026-02-04-2026-02-04-2026-04-07-2026-04-21/2026-12-15/",
-      "source": "madrone-art-bar",
-      "sponsored": false,
       "firstSeen": "2026-12-15"
     },
     {
@@ -558,6 +380,43 @@
       "source": "funcheap",
       "sponsored": false,
       "firstSeen": "2026-12-22"
+    },
+    {
+      "id": "ev-03b741f9d9",
+      "kind": "bowling-arcade",
+      "title": "Free 2026 NYE Bash at \"Detour\": Free Arcade Games, Confetti Cannons & DJ",
+      "occurrences": [
+        {
+          "start": "2027-01-01T05:00:00.000Z",
+          "end": "2027-01-01T10:00:00.000Z"
+        }
+      ],
+      "venue": "The Detour",
+      "address": "2200 Market St #A San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "sf-duboce-triangle",
+      "lat": 37.76572,
+      "lng": -122.43163,
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": "Games are free with drink purchase from the bar"
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "Free New Year's Eve party at The Detour arcade bar with free arcade games, confetti and a DJ.",
+      "url": "https://sf.funcheap.com/free-arcade-game-nye-detour-confetti-cannons-djs-sf/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2026-12-30"
     },
     {
       "id": "ev-0d00113e57",
@@ -845,6 +704,43 @@
       "firstSeen": "2026-12-25"
     },
     {
+      "id": "ev-0059fb3c10",
+      "kind": "roller-skating",
+      "title": "New Year's Eve 2026 Roller Disco + Balloon Drop",
+      "occurrences": [
+        {
+          "start": "2027-01-01T03:00:00.000Z",
+          "end": "2027-01-01T08:30:00.000Z"
+        }
+      ],
+      "venue": "Church of 8 Wheels",
+      "address": "554 Fillmore Street, San Francisco",
+      "city": null,
+      "neighborhood": null,
+      "zone": "sf-lower-haight",
+      "lat": 37.77478,
+      "lng": -122.43057,
+      "cost": {
+        "free": false,
+        "minPerPerson": 34.67,
+        "maxPerPerson": 34.67,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "active"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "All-ages New Year's Eve roller skating with a midnight balloon drop and champagne toast.",
+      "url": "https://sf.funcheap.com/years-eve-2026-roller-disco-balloon-drop-church-8-wheels/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2026-12-30"
+    },
+    {
       "id": "ev-51fc25409e",
       "kind": "dinner-out",
       "title": "New Year's Eve Dinner Dance Party w/ The Cosmo Alleycats",
@@ -1017,6 +913,180 @@
       "firstSeen": "2026-12-15"
     },
     {
+      "id": "ev-c0ad7bbfe7",
+      "kind": "dance",
+      "title": "Free Steampunk NYE 2026/27 w/ DJ Ace Boogie",
+      "occurrences": [
+        {
+          "start": "2027-01-01T05:00:00.000Z"
+        }
+      ],
+      "venue": "Alchemist Bar & Lounge",
+      "address": "679 3rd Street, San Francisco",
+      "city": null,
+      "neighborhood": "SoMa",
+      "zone": "sf-soma",
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "adventurous"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "Free New Year's Eve party at Alchemist Bar with DJ Ace Boogie, steampunk decor and a midnight toast.",
+      "url": "https://sf.funcheap.com/free-steampunk-nye-202627-dj-ace-boogie-alchemist-bar-lounge/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2026-12-30"
+    },
+    {
+      "id": "ev-a4e55fb4f4",
+      "kind": "dance",
+      "title": "SF's Best Happy Hour? $1 Drinks + DJs at \"Battle of the Decades\"",
+      "occurrences": [
+        {
+          "start": "2027-01-02T01:00:00.000Z",
+          "end": "2027-01-02T10:00:00.000Z"
+        }
+      ],
+      "venue": "Monroe's",
+      "address": "473 Broadway, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "san-francisco",
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": null
+      },
+      "rsvpRequired": true,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "active"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "Weekly Friday dance party at Monroe's with decades of hits and happy-hour drink specials.",
+      "url": "https://sf.funcheap.com/sfs-happy-hour-1-drinks-djs-battle-decades-years-day-2027/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2026-12-30"
+    },
+    {
+      "id": "ev-03e751b835",
+      "kind": "festival",
+      "title": "Soulstice: San Francisco's Immersive Holiday Festival in a Historic Mansion",
+      "occurrences": [
+        {
+          "start": "2027-01-01T20:00:00.000Z",
+          "end": "2027-01-02T02:00:00.000Z"
+        }
+      ],
+      "venue": "Haas-Lilienthal House",
+      "address": "2007 Franklin Street, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "san-francisco",
+      "cost": {
+        "free": false,
+        "minPerPerson": 28.52,
+        "maxPerPerson": 28.52,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "adventurous",
+        "romantic"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "Immersive holiday festival in an 1886 Victorian mansion with live music, performers and a light installation.",
+      "url": "https://sf.funcheap.com/soulstice-san-franciscos-immersive-holiday-festival-historic-mansion/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2026-12-30"
+    },
+    {
+      "id": "ev-79d54fb81b",
+      "kind": "dance",
+      "title": "Music For The Masses: Dark 80s New Wave / New Year's Nite 2027",
+      "occurrences": [
+        {
+          "start": "2027-01-02T05:00:00.000Z",
+          "end": "2027-01-02T10:00:00.000Z"
+        }
+      ],
+      "venue": "Cat Club",
+      "address": "1190 Folsom Street, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "san-francisco",
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "active"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "Free 21-plus dark 80s new wave dance night at Cat Club with DJs and a second room.",
+      "url": "https://sf.funcheap.com/music-masses-dark-80s-wave-years-nite-2027-sf/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2026-12-30"
+    },
+    {
+      "id": "ev-01627695cb",
+      "kind": "seasonal",
+      "title": "Free New Year's Day 2027 Trivia Race in Downtown SF Park",
+      "occurrences": [
+        {
+          "start": "2027-01-01T18:00:00.000Z",
+          "end": "2027-01-02T04:00:00.000Z"
+        }
+      ],
+      "venue": "Sue Bierman Park",
+      "address": "Drumm St. and Washington St., San Francisco",
+      "city": "San Francisco",
+      "neighborhood": "Downtown",
+      "zone": "sf-union-square",
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": "Free to play with the GeoRace app. No RSVP required."
+      },
+      "rsvpRequired": true,
+      "setting": "outside",
+      "vibes": [
+        "active",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "Free New Year's trivia race through a downtown San Francisco park, running Dec 31 to Jan 3.",
+      "url": "https://sf.funcheap.com/free-new-years-day-2027-trivia-race-in-downtown-sf-park-dec-31-jan-3/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2026-12-30"
+    },
+    {
       "id": "ev-66a2e1b604",
       "kind": "botanical-garden",
       "title": "Free Day: San Francisco Botanical Garden",
@@ -1126,6 +1196,41 @@
       "firstSeen": "2026-12-18"
     },
     {
+      "id": "ev-037bb4b3b3",
+      "kind": "dance",
+      "title": "R&B and Ribs NYD 2027 Day Party at 1015 Folsom",
+      "occurrences": [
+        {
+          "start": "2027-01-01T22:00:00.000Z",
+          "end": "2027-01-02T03:00:00.000Z"
+        }
+      ],
+      "venue": "1015 Folsom",
+      "address": "1015 Folsom St, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": "SoMa",
+      "zone": "san-francisco",
+      "cost": {
+        "free": false,
+        "minPerPerson": 48.03,
+        "maxPerPerson": 48.03,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "active"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "Afternoon R&B, dancing and barbecue indoors at 1015 Folsom on New Year's Day, 2 to 7pm.",
+      "url": "https://sf.funcheap.com/rb-ribs-nyd-2027-day-party-1015-folsom-sf/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2026-12-30"
+    },
+    {
       "id": "ev-c178da8c08",
       "kind": "holiday-market-lights",
       "title": "New Year's Day at Oakland Zoo's \"Glowfari\" 2026 Lights Festival",
@@ -1173,6 +1278,9 @@
         },
         {
           "start": "2027-02-05T08:00:00.000Z"
+        },
+        {
+          "start": "2027-04-03T00:00:00.000Z"
         }
       ],
       "venue": "Telegraph &#038; 27th",
@@ -1199,6 +1307,113 @@
       "source": "funcheap",
       "sponsored": false,
       "firstSeen": "2026-12-17"
+    },
+    {
+      "id": "ev-1385eca90a",
+      "kind": "holiday-market-lights",
+      "title": "Pier 39 New Year's Day Hourly Snowfall & 60-Foot Tree",
+      "occurrences": [
+        {
+          "start": "2027-01-02T01:00:00.000Z",
+          "end": "2027-01-02T05:00:00.000Z"
+        }
+      ],
+      "venue": "PIER 39",
+      "address": "Beach St & Embarcadero, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "san-francisco",
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "outside",
+      "vibes": [
+        "romantic",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "Free hourly snowfall show by the 60-foot tree at PIER 39 on New Year's Day evening.",
+      "url": "https://sf.funcheap.com/pier-39-years-day-hourly-snowfall-60foot-tree-sf/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2026-12-30"
+    },
+    {
+      "id": "ev-05ef0c5812",
+      "kind": "roller-skating",
+      "title": "Friday Roller Disco on New Year's Day",
+      "occurrences": [
+        {
+          "start": "2027-01-02T03:00:00.000Z",
+          "end": "2027-01-02T07:00:00.000Z"
+        }
+      ],
+      "venue": "Church Of 8 Wheels",
+      "address": "554 Fillmore St, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "sf-lower-haight",
+      "lat": 37.77478,
+      "lng": -122.43057,
+      "cost": {
+        "free": false,
+        "minPerPerson": 24.13,
+        "maxPerPerson": 24.13,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "active",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "Eighteen-and-over Friday roller disco session at Church Of 8 Wheels, with skate rentals extra.",
+      "url": "https://sf.funcheap.com/friday-roller-disco-years-day-sf/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2026-12-30"
+    },
+    {
+      "id": "ev-5f52827cda",
+      "kind": "dance",
+      "title": "Skylark New Year's Day 2027: Free Party w/ DJs",
+      "occurrences": [
+        {
+          "start": "2027-01-02T05:00:00.000Z",
+          "end": "2027-01-02T10:00:00.000Z"
+        }
+      ],
+      "venue": "Skylark Bar",
+      "address": "3089 16th Street, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "san-francisco",
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "active"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "Free 21-and-over New Year's Day party at Skylark with DJs playing hip-hop, R&B and party hits.",
+      "url": "https://sf.funcheap.com/skylark-years-day-2027-free-party-djs-sf/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2026-12-30"
     },
     {
       "id": "ev-dbbc01811a",
@@ -2358,44 +2573,6 @@
       "firstSeen": "2026-12-22"
     },
     {
-      "id": "ev-344b4d31dd",
-      "kind": "comedy-show",
-      "title": "\"Mortified Live\" 21st Anniversary Show at Sketchfest",
-      "occurrences": [
-        {
-          "start": "2027-01-10T03:30:00.000Z",
-          "end": "2027-01-10T05:30:00.000Z"
-        },
-        {
-          "start": "2027-01-15T08:00:00.000Z"
-        }
-      ],
-      "venue": "Sketchfest",
-      "address": "1317 San Pablo Ave., Berkeley",
-      "city": "Berkeley",
-      "neighborhood": null,
-      "zone": "berkeley",
-      "cost": {
-        "free": false,
-        "minPerPerson": 20,
-        "maxPerPerson": 20,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "chill"
-      ],
-      "minutes": null,
-      "dateScore": 8,
-      "summary": "A 21st anniversary live storytelling show of true, embarrassing personal tales at Sketchfest.",
-      "url": "https://sf.funcheap.com/mortified-live-21st-anniversary-show-at-sketchfest-berkeley/",
-      "source": "funcheap",
-      "sponsored": true,
-      "firstSeen": "2026-12-29"
-    },
-    {
       "id": "ev-b2f53516f8",
       "kind": "seasonal",
       "title": "Zumba and Shake The Fog",
@@ -2499,6 +2676,44 @@
       "source": "fort-mason-center",
       "sponsored": false,
       "firstSeen": "2026-12-28"
+    },
+    {
+      "id": "ev-344b4d31dd",
+      "kind": "comedy-show",
+      "title": "\"Mortified Live\" 21st Anniversary Show at Sketchfest",
+      "occurrences": [
+        {
+          "start": "2027-01-10T03:30:00.000Z",
+          "end": "2027-01-10T05:30:00.000Z"
+        },
+        {
+          "start": "2027-01-15T08:00:00.000Z"
+        }
+      ],
+      "venue": "Sketchfest",
+      "address": "1317 San Pablo Ave., Berkeley",
+      "city": "Berkeley",
+      "neighborhood": null,
+      "zone": "berkeley",
+      "cost": {
+        "free": false,
+        "minPerPerson": 20,
+        "maxPerPerson": 20,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "A 21st anniversary live storytelling show of true, embarrassing personal tales at Sketchfest.",
+      "url": "https://sf.funcheap.com/mortified-live-21st-anniversary-show-at-sketchfest-berkeley/",
+      "source": "funcheap",
+      "sponsored": true,
+      "firstSeen": "2026-12-29"
     },
     {
       "id": "ev-df669f754f",
@@ -2678,6 +2893,40 @@
       "source": "funcheap",
       "sponsored": false,
       "firstSeen": "2026-12-18"
+    },
+    {
+      "id": "ev-b98ab4fde3",
+      "kind": "live-music",
+      "title": "Fault Line Trio (jazz & funk)",
+      "occurrences": [
+        {
+          "start": "2027-01-12T01:00:00.000Z",
+          "end": "2027-01-12T04:00:00.000Z"
+        }
+      ],
+      "venue": "Specs' Twelve Adler Museum Cafe",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "sf-north-beach",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "romantic",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "Progressive jazz and funk from the Fault Line Trio, led by multi-instrumentalist Jay Sanders, at Specs' Twelve Adler cafe.",
+      "url": "https://www.specsbarsf.com/events/fault-line-trio-jazz-funk",
+      "source": "specs-bar",
+      "sponsored": false,
+      "firstSeen": "2026-12-30"
     },
     {
       "id": "ev-994f146c91",
@@ -3352,6 +3601,40 @@
       "firstSeen": "2026-12-27"
     },
     {
+      "id": "ev-7486b9ab9b",
+      "kind": "live-music",
+      "title": "Meredith Edgar & Jamie Duncan (Folk/Americana)",
+      "occurrences": [
+        {
+          "start": "2027-01-18T00:00:00.000Z",
+          "end": "2027-01-18T02:00:00.000Z"
+        }
+      ],
+      "venue": "Specs' Twelve Adler Museum Cafe",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "sf-north-beach",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "romantic",
+        "cozy"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "Folk and Americana singer-songwriter Meredith Edgar joins Jamie Duncan at Specs' Twelve Adler cafe.",
+      "url": "https://www.specsbarsf.com/events/meredith-edgar-duo",
+      "source": "specs-bar",
+      "sponsored": false,
+      "firstSeen": "2026-12-30"
+    },
+    {
       "id": "ev-55a5158a13",
       "kind": "live-music",
       "title": "Vince Lateano Trio",
@@ -3531,6 +3814,43 @@
       "source": "funcheap",
       "sponsored": false,
       "firstSeen": "2026-12-18"
+    },
+    {
+      "id": "ev-ecd9603799",
+      "kind": "talk-lecture",
+      "title": "Novelists Elaine Elinson and Monona Wali in conversation",
+      "occurrences": [
+        {
+          "start": "2027-01-21T03:00:00.000Z",
+          "end": "2027-01-21T04:30:00.000Z"
+        }
+      ],
+      "venue": "Bird and Beckett",
+      "address": "653 Chenery Street, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "sf-glen-park",
+      "lat": 37.7344,
+      "lng": -122.43298,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "cozy",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "Two novelists discuss turning family histories and memories into fiction at Bird and Beckett.",
+      "url": "https://birdbeckett.com/event/author-event-elaine-elinson-and-monona-wali/",
+      "source": "bird-and-beckett",
+      "sponsored": false,
+      "firstSeen": "2026-12-30"
     },
     {
       "id": "ev-2d70dfd8ca",
@@ -4254,6 +4574,40 @@
       "firstSeen": "2026-12-28"
     },
     {
+      "id": "ev-683f406997",
+      "kind": "talk-lecture",
+      "title": "William Taylor Jr. Book Release Party w/ Special Guests",
+      "occurrences": [
+        {
+          "start": "2027-01-31T19:30:00.000Z",
+          "end": "2027-01-31T21:00:00.000Z"
+        }
+      ],
+      "venue": "Specs' Twelve Adler Museum Cafe",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "sf-north-beach",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "cozy",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "Book release party for poet William Taylor Jr. with readings by guest poets and music by Jon Bennett.",
+      "url": "https://www.specsbarsf.com/events/william-taylor-jr-book-release-party-w-special-guests",
+      "source": "specs-bar",
+      "sponsored": false,
+      "firstSeen": "2026-12-30"
+    },
+    {
       "id": "ev-b4670e7620",
       "kind": "talk-lecture",
       "title": "Ali Dadgar Art Talk",
@@ -4554,6 +4908,44 @@
       "source": "funcheap",
       "sponsored": false,
       "firstSeen": "2026-12-18"
+    },
+    {
+      "id": "ev-ae453e2586",
+      "kind": "art-walk",
+      "title": "North Beach First Fridays Art Crawl",
+      "occurrences": [
+        {
+          "start": "2027-03-06T01:00:00.000Z",
+          "end": "2027-03-06T05:00:00.000Z"
+        },
+        {
+          "start": "2027-04-02T07:00:00.000Z"
+        }
+      ],
+      "venue": "North Beach",
+      "address": "Grant Ave. and Vallejo St., San Francisco",
+      "city": "San Francisco",
+      "neighborhood": "North Beach",
+      "zone": "san-francisco",
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "outside",
+      "vibes": [
+        "social",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 9,
+      "summary": "Free North Beach art crawl on First Fridays, with galleries open for an evening gallery hop.",
+      "url": "https://sf.funcheap.com/north-beach-first-fridays-art-crawl-sf-142/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2026-12-30"
     },
     {
       "id": "ev-2768c0573b",

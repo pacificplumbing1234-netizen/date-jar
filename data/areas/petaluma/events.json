@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T19:57:00.133Z",
+  "generatedAt": "2026-12-30T19:30:41.758Z",
   "events": [
     {
       "id": "ev-97ba6fac0c",
@@ -683,6 +683,41 @@
       "source": "aqus-community",
       "sponsored": false,
       "firstSeen": "2026-12-29"
+    },
+    {
+      "id": "ev-670ad7c7b5",
+      "kind": "dinner-out",
+      "title": "Italian Community Dinner",
+      "occurrences": [
+        {
+          "start": "2027-01-21T01:30:00.000Z",
+          "end": "2027-01-21T03:00:00.000Z"
+        }
+      ],
+      "venue": "Aqus Café",
+      "address": "189 H Street, Petaluma",
+      "city": "Petaluma",
+      "neighborhood": null,
+      "zone": "pt-downtown-petaluma",
+      "cost": {
+        "free": true,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "cozy"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "A free community dinner at a long shared table, with seats switched every half hour to meet new people.",
+      "url": "https://www.aquscommunity.org/event/__trashed-21-2-2/2027-01-20/",
+      "source": "aqus-community",
+      "sponsored": false,
+      "firstSeen": "2026-12-30"
     },
     {
       "id": "ev-9aa2803349",

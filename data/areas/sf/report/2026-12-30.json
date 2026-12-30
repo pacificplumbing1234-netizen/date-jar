@@ -1,0 +1,83 @@
+{
+  "date": "2026-12-30",
+  "area": "sf",
+  "startedAt": "2026-12-30T19:30:41.758Z",
+  "dry": false,
+  "model": "claude-haiku-5-5",
+  "tag": {
+    "input": 22,
+    "batches": 1,
+    "failedBatches": 0,
+    "skipped": 0,
+    "tagged": 22,
+    "kept": 16
+  },
+  "pages": {
+    "asked": 18,
+    "times": 6,
+    "prices": 0,
+    "places": 12,
+    "matched": 4,
+    "again": 5,
+    "off": 0,
+    "notAllowed": 0,
+    "failed": 0,
+    "waiting": 0
+  },
+  "counts": {
+    "inbox": 42,
+    "undated": 2,
+    "past": 0,
+    "tooFar": 13,
+    "hidden": 0,
+    "confirmedRules": 2,
+    "listings": 25
+  },
+  "newEvents": [
+    "7 [dance] Skylark New Year's Day 2027: Free Party w/ DJs (san-francisco)",
+    "6 [dance] SF's Best Happy Hour? $1 Drinks + DJs at \"Battle of the Decades\" (san-francisco)",
+    "8 [festival] Soulstice: San Francisco's Immersive Holiday Festival in a Historic Mansion (san-francisco)",
+    "8 [dance] Music For The Masses: Dark 80s New Wave / New Year's Nite 2027 (san-francisco)",
+    "7 [roller-skating] Friday Roller Disco on New Year's Day (san-francisco)",
+    "8 [seasonal] Free New Year's Day 2027 Trivia Race in Downtown SF Park (sf-union-square)",
+    "7 [dance] R&B and Ribs NYD 2027 Day Party at 1015 Folsom (san-francisco)",
+    "7 [holiday-market-lights] Pier 39 New Year's Day Hourly Snowfall & 60-Foot Tree (san-francisco)",
+    "7 [roller-skating] New Year's Eve 2026 Roller Disco + Balloon Drop (unknown)",
+    "8 [dance] Free Steampunk NYE 2026/27 w/ DJ Ace Boogie (sf-soma)",
+    "9 [art-walk] North Beach First Fridays Art Crawl (san-francisco)",
+    "7 [bowling-arcade] Free 2026 NYE Bash at \"Detour\": Free Arcade Games, Confetti Cannons & DJ (san-francisco)",
+    "7 [talk-lecture] Novelists Elaine Elinson and Monona Wali in conversation (sf-glen-park)",
+    "7 [talk-lecture] William Taylor Jr. Book Release Party w/ Special Guests (sf-north-beach)",
+    "8 [live-music] Fault Line Trio (jazz & funk) (sf-north-beach)",
+    "8 [live-music] Meredith Edgar & Jamie Duncan (Folk/Americana) (sf-north-beach)"
+  ],
+  "rejected": [
+    "2 Lotus Hue: Poems and Guided Journaling Prompts for Self-Discovery and Embracing Inner Rebellion: Book listing with no event details",
+    "2 A Seat at the Table - From Curiosity to Commitment: Civic commission recruitment talk",
+    "0 Bay Raagis in the City: Listing has no description or details",
+    "0 \"Clement Street Cleanup\" New Year's Day 2027: Free Food + Drinks for Volunteers: Volunteer work shift",
+    "0 New Year's Eve Around The World 2026/27: 3 Kid-Friendly Countdowns: Kids-only countdowns",
+    "0 Toddler Storytime: Kids-only storytime"
+  ],
+  "confirmedRules": [
+    "sf-castro-art-walk 2027-01-01",
+    "sf-fort-mason-center-farmers-market 2027-01-10"
+  ],
+  "unknownZones": [
+    "New Year's Eve 2026 Roller Disco + Balloon Drop"
+  ],
+  "totals": {
+    "events": 135,
+    "next14Days": 80
+  },
+  "usage": {
+    "calls": 7,
+    "inputTokens": 15893,
+    "outputTokens": 39437,
+    "cacheReadTokens": 0,
+    "cacheWriteTokens": 25307,
+    "estimatedCostUsd": 0.0245
+  },
+  "warnings": [],
+  "finishedAt": "2026-12-30T19:33:52.178Z"
+}

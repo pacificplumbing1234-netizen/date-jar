@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T19:57:00.133Z",
+  "generatedAt": "2026-12-30T19:30:41.758Z",
   "events": [
     {
       "id": "ev-f8d025928c",
@@ -352,6 +352,43 @@
       "source": "featherfallscasino",
       "sponsored": false,
       "firstSeen": "2026-12-28"
+    },
+    {
+      "id": "ev-62491e3c57",
+      "kind": "dinner-out",
+      "title": "Winter Beer Pairing Dinner",
+      "occurrences": [
+        {
+          "start": "2027-01-22T02:00:00.000Z",
+          "end": "2027-01-22T04:30:00.000Z"
+        }
+      ],
+      "venue": "Feather Falls Brewing Co.",
+      "address": "3 Alverda Drive, Oroville",
+      "city": "Oroville",
+      "neighborhood": null,
+      "zone": "ch-oroville",
+      "lat": 39.46649,
+      "lng": -121.51779,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "either",
+      "vibes": [
+        "romantic",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "A multi-course dinner where each course is paired with a beer from the brewery.",
+      "url": "https://featherfallscasino.com/events/winter-beer-pairing-dinner-2/",
+      "source": "featherfallscasino",
+      "sponsored": false,
+      "firstSeen": "2026-12-30"
     },
     {
       "id": "ev-f2505a7a8e",

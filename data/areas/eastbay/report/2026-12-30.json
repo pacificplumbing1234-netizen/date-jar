@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-30",
+  "area": "eastbay",
+  "startedAt": "2026-12-30T19:30:41.758Z",
+  "dry": false,
+  "model": "claude-haiku-5-5",
+  "tag": {
+    "input": 23,
+    "batches": 1,
+    "failedBatches": 0,
+    "skipped": 0,
+    "tagged": 23,
+    "kept": 14
+  },
+  "pages": {
+    "asked": 21,
+    "times": 7,
+    "prices": 1,
+    "places": 14,
+    "matched": 4,
+    "again": 7,
+    "off": 0,
+    "notAllowed": 0,
+    "failed": 0,
+    "waiting": 0
+  },
+  "counts": {
+    "inbox": 40,
+    "undated": 0,
+    "past": 0,
+    "tooFar": 11,
+    "hidden": 0,
+    "confirmedRules": 3,
+    "listings": 26
+  },
+  "newEvents": [
+    "6 [dance] Skylark New Year's Day 2027: Free Party w/ DJs (san-francisco)",
+    "9 [art-walk] Free Castro Art Walk 2027 (sf-castro)",
+    "8 [festival] Soulstice: San Francisco's Immersive Holiday Festival in a Historic Mansion (san-francisco)",
+    "8 [dance] Music For The Masses: Dark 80s New Wave / New Year's Nite 2027 (san-francisco)",
+    "7 [roller-skating] Friday Roller Disco on New Year's Day (san-francisco)",
+    "7 [tourists-at-home] Free New Year's Day 2027 Trivia Race in Downtown SF Park (sf-union-square)",
+    "7 [dance] R&B and Ribs NYD 2027 Day Party at 1015 Folsom (san-francisco)",
+    "7 [holiday-market-lights] Pier 39 New Year's Day Hourly Snowfall & 60-Foot Tree (san-francisco)",
+    "8 [comedy-show] Oakland Improv - All Out Comedy Presents: Challenge Tonight! (oakland)",
+    "8 [roller-skating] New Year's Eve 2026 Roller Disco + Balloon Drop (unknown)",
+    "7 [dance] Free Steampunk NYE 2026/27 w/ DJ Ace Boogie (sf-soma)",
+    "9 [art-walk] North Beach First Fridays Art Crawl (san-francisco)",
+    "7 [bowling-arcade] Free 2026 NYE Bash at \"Detour\": Free Arcade Games, Confetti Cannons & DJ (san-francisco)",
+    "8 [theater] The Smiling Lieutenant (downtown-berkeley)"
+  ],
+  "rejected": [
+    "4 SF's Best Happy Hour? $1 Drinks + DJs at \"Battle of the Decades\": Mostly bar happy-hour promotion",
+    "3 Holidays Breads + Freshly Baked Gifts: Business menu promotion",
+    "3 The Banksy Exhibit: Long-running exhibit, listed for weeks",
+    "2 WinterFest: Frosty Science: Kids science programming",
+    "2 New Year's Eve Around The World 2026/27: 3 Kid-Friendly Countdowns: Kids-only daytime countdowns",
+    "1 \"Clement Street Cleanup\" New Year's Day 2027: Free Food + Drinks for Volunteers: Volunteer cleanup shift",
+    "1 Lake Merritt Insitute - Lake Merritt Clean-Up: Volunteer work shift",
+    "1 Modified Hours: BAMPFA Closes Early at 5 PM: Notice of early closing hours",
+    "1 (Webinar) The Science of Being in Nature: Effects on Mind & Body with Matthew Gaston: Online-only webinar"
+  ],
+  "confirmedRules": [
+    "vintage-market-jack-london-oakland 2027-01-02",
+    "oakland-first-fridays 2027-04-02",
+    "contra-dance-third-wednesday-berkeley 2027-01-20"
+  ],
+  "unknownZones": [
+    "New Year's Eve 2026 Roller Disco + Balloon Drop"
+  ],
+  "totals": {
+    "events": 102,
+    "next14Days": 73
+  },
+  "usage": {
+    "calls": 2,
+    "inputTokens": 5738,
+    "outputTokens": 16802,
+    "cacheReadTokens": 0,
+    "cacheWriteTokens": 7228,
+    "estimatedCostUsd": 0.0099
+  },
+  "warnings": [],
+  "finishedAt": "2026-12-30T19:31:59.074Z"
+}
