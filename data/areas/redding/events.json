@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T19:30:41.758Z",
+  "generatedAt": "2026-12-31T19:50:25.621Z",
   "events": [
     {
       "id": "ev-35452366a4",
@@ -101,6 +101,106 @@
       "source": "visitredding",
       "sponsored": false,
       "firstSeen": "2026-12-30"
+    },
+    {
+      "id": "ev-19835244ed",
+      "kind": "theater",
+      "title": "Diamonds Are Forever: A New Year's Eve Celebration",
+      "occurrences": [
+        {
+          "start": "2026-12-31T08:00:00.000Z"
+        }
+      ],
+      "venue": "Axiom Repertory Theatre",
+      "address": "2613 Bechelli Lane, Redding",
+      "city": "Redding",
+      "neighborhood": null,
+      "zone": "rd-downtown-redding",
+      "lat": 40.56952,
+      "lng": -122.36187,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "romantic",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "A New Year's Eve celebration staged by Axiom Repertory Theatre, a night out at the theater.",
+      "url": "https://visitredding.com/events-in-redding-ca/diamonds-are-forever-a-new-years-eve-celebration/",
+      "source": "visitredding",
+      "sponsored": false,
+      "firstSeen": "2026-12-31"
+    },
+    {
+      "id": "ev-4b39e77638",
+      "kind": "seasonal",
+      "title": "New Year's Eve \"House\" Party",
+      "occurrences": [
+        {
+          "start": "2026-12-31T08:00:00.000Z"
+        }
+      ],
+      "venue": "The Dip",
+      "city": "Redding",
+      "neighborhood": null,
+      "zone": "rd-redding",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "A New Year's Eve house party at The Dip in Redding, with no other details given.",
+      "url": "https://visitredding.com/events-in-redding-ca/new-years-eve-house-party/",
+      "source": "visitredding",
+      "sponsored": false,
+      "firstSeen": "2026-12-31"
+    },
+    {
+      "id": "ev-af6f6e9f47",
+      "kind": "seasonal",
+      "title": "Cosmic New Year's Eve Party",
+      "occurrences": [
+        {
+          "start": "2026-12-31T08:00:00.000Z"
+        }
+      ],
+      "venue": "Win-River Event Center",
+      "city": "Redding",
+      "neighborhood": null,
+      "zone": "rd-redding",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "A Cosmic New Year's Eve party at the Win-River Event Center in Redding.",
+      "url": "https://visitredding.com/events-in-redding-ca/cosmic-new-years-eve-party/",
+      "source": "visitredding",
+      "sponsored": false,
+      "firstSeen": "2026-12-31"
     },
     {
       "id": "ev-c4e658ce16",

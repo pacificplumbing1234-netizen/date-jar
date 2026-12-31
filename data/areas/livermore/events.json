@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T19:30:41.758Z",
+  "generatedAt": "2026-12-31T19:50:25.621Z",
   "events": [
     {
       "id": "ev-d989227531",
@@ -530,6 +530,77 @@
       "source": "dublin-library",
       "sponsored": false,
       "firstSeen": "2026-12-22"
+    },
+    {
+      "id": "ev-b4247825e0",
+      "kind": "guided-walk",
+      "title": "Guide Dogs for the Blind Tour and Lunch",
+      "occurrences": [
+        {
+          "start": "2027-01-14T16:00:00.000Z",
+          "end": "2027-01-14T23:30:00.000Z"
+        }
+      ],
+      "venue": null,
+      "city": "Danville",
+      "neighborhood": null,
+      "zone": "tv-danville",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "either",
+      "vibes": [
+        "social",
+        "chill"
+      ],
+      "minutes": 450,
+      "dateScore": 6,
+      "summary": "Guided tour and lunch from 8 AM to 3:30 PM in Danville, with few other details listed.",
+      "url": "https://www.danville.ca.gov/Calendar.aspx?EID=4170",
+      "source": "danville-town",
+      "sponsored": false,
+      "firstSeen": "2026-12-31"
+    },
+    {
+      "id": "ev-25ba6b9547",
+      "kind": "seasonal",
+      "title": "Lunar New Year Calligraphy Workshop",
+      "occurrences": [
+        {
+          "start": "2027-01-14T22:00:00.000Z",
+          "end": "2027-01-14T23:00:00.000Z"
+        }
+      ],
+      "venue": "Dublin Library",
+      "address": "200 Civic Plaza, Dublin",
+      "city": "Dublin",
+      "neighborhood": null,
+      "zone": "tv-dublin",
+      "lat": 37.70287,
+      "lng": -121.91889,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": true,
+      "setting": "inside",
+      "vibes": [
+        "cozy",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "Hands-on Chinese calligraphy workshop led by artist Jojo Liu, with materials provided and a Lunar New Year theme.",
+      "url": "https://aclibrary.bibliocommons.com/events/6b0e33f0f73c4c0284f3d258",
+      "source": "dublin-library",
+      "sponsored": false,
+      "firstSeen": "2026-12-31"
     },
     {
       "id": "ev-7017a9e547",

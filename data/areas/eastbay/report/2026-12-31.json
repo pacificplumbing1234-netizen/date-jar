@@ -1,0 +1,81 @@
+{
+  "date": "2026-12-31",
+  "area": "eastbay",
+  "startedAt": "2026-12-31T19:50:25.621Z",
+  "dry": false,
+  "model": "claude-haiku-5-5",
+  "tag": {
+    "input": 23,
+    "batches": 1,
+    "failedBatches": 0,
+    "skipped": 0,
+    "tagged": 23,
+    "kept": 10
+  },
+  "pages": {
+    "asked": 17,
+    "times": 6,
+    "prices": 1,
+    "places": 10,
+    "matched": 1,
+    "again": 7,
+    "off": 0,
+    "notAllowed": 0,
+    "failed": 0,
+    "waiting": 0
+  },
+  "counts": {
+    "inbox": 42,
+    "undated": 0,
+    "past": 0,
+    "tooFar": 16,
+    "hidden": 0,
+    "confirmedRules": 0,
+    "listings": 26
+  },
+  "newEvents": [
+    "8 [street-fair] \"Castro Art Mart\" Mini Block Party on Noe St. (Every First Sunday) Back for April 2027? (sf-castro)",
+    "8 [dance] New Year's Eve 2026/27 Folk Dance Party + Potluck in Live Oak Park (berkeley)",
+    "7 [dance] Free NYE 2027 Party w/ Midnight Champagne Toast (unknown)",
+    "7 [live-music-free] Free New Year's Eve DJ Set w/ Bryan Noe 2026 (sf-union-square)",
+    "6 [dance] Hello NYE 2027: Hip Hop + Afrobeats Dance Party (oakland)",
+    "7 [seasonal] New Year's Eve 2026: Tree Show + Snowfall Every Hour at Pier 39 (san-francisco)",
+    "9 [theater] Dark Events Presents: Dark Masquerade NYE Circus Variety Show (oakland)",
+    "7 [theater] Casino (downtown-berkeley)",
+    "8 [live-music] Pacific Mambo Orchestra - Oakland (jack-london-square)",
+    "8 [live-music] Pacific Mambo Orchestra: PMO Plays Sting (jack-london-square)"
+  ],
+  "rejected": [
+    "5 Free \"Golden Rule\" NYE Party 2026 w/ DJ Keezy + Free Prize Rul: Mostly drink-special promotion",
+    "3 2027 Twin Peaks 4-Mile Road Race: Timed race, not a date outing",
+    "3 2027 Mission Bay Waterfront 5K Race: Timed race, not a date outing",
+    "3 2027 Valentine's Day Fort to Fort 10K Race: Timed race, not a date outing",
+    "3 2027 Lands End 5K Trail Run: Timed race, not a date outing",
+    "3 2027 Sierra Point 5K + 10-Mile Race: Timed race, not a date outing",
+    "3 2027 JFK Drive 8K Race: Timed race, not a date outing",
+    "3 SF's Lake Merced 4.5-Mile Race: Timed race, not a date outing",
+    "2 NYE 2026: 8 Daytime Confetti Launches at Lawrence Hall of Science: Family-focused NYE event for kids, ticketed",
+    "2 Holidays Breads + Freshly Baked Gifts: Bakery holiday promotion and gift orders",
+    "2 WinterFest: Frosty Science: Family-only science programming for kids",
+    "1 Chabot NYE Balloon Drop 2026: Four Kid-Friendly Countdowns: Kids-only daytime countdown event",
+    "1 Modified Hours: BAMPFA Closes Early at 5 PM: Notice that BAMPFA closes early"
+  ],
+  "confirmedRules": [],
+  "unknownZones": [
+    "Free NYE 2027 Party w/ Midnight Champagne Toast"
+  ],
+  "totals": {
+    "events": 110,
+    "next14Days": 84
+  },
+  "usage": {
+    "calls": 1,
+    "inputTokens": 4858,
+    "outputTokens": 14639,
+    "cacheReadTokens": 0,
+    "cacheWriteTokens": 3616,
+    "estimatedCostUsd": 0.0083
+  },
+  "warnings": [],
+  "finishedAt": "2026-12-31T19:51:34.705Z"
+}

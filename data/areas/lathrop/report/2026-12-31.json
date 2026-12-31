@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-31",
+  "area": "lathrop",
+  "startedAt": "2026-12-31T19:50:25.621Z",
+  "dry": false,
+  "model": "claude-haiku-5-5",
+  "tag": {
+    "input": 6,
+    "batches": 1,
+    "failedBatches": 0,
+    "skipped": 0,
+    "tagged": 6,
+    "kept": 0
+  },
+  "pages": {
+    "asked": 1,
+    "times": 0,
+    "prices": 0,
+    "places": 0,
+    "matched": 0,
+    "again": 1,
+    "off": 0,
+    "notAllowed": 0,
+    "failed": 0,
+    "waiting": 0
+  },
+  "counts": {
+    "inbox": 6,
+    "undated": 0,
+    "past": 0,
+    "tooFar": 0,
+    "hidden": 0,
+    "confirmedRules": 0,
+    "listings": 6
+  },
+  "newEvents": [],
+  "rejected": [
+    "0 Jazz Night sponsored by The Law Office of Gary C Nelson : Joe Barretta Band: Held in Modesto, outside San Joaquin County",
+    "0 Zumba Gold #31568- 60+years: Outside San Joaquin County; 60+ only class",
+    "0 Citizens' Housing and Community Development Committee Meeting: Committee meeting outside San Joaquin County",
+    "0 Zumba Gold #31576- 60+years: Outside San Joaquin County; 60+ only class",
+    "0 Fiber Arts Thursdays (Ages 8 and Up): Kids-focused craft class for ages 8 and up",
+    "0 Stockton Thunder Game: Details not announced; ticket page only"
+  ],
+  "confirmedRules": [],
+  "unknownZones": [],
+  "totals": {
+    "events": 10,
+    "next14Days": 8
+  },
+  "usage": {
+    "calls": 2,
+    "inputTokens": 6161,
+    "outputTokens": 17468,
+    "cacheReadTokens": 0,
+    "cacheWriteTokens": 7233,
+    "estimatedCostUsd": 0.0103
+  },
+  "warnings": [
+    "only 8 date-worthy events in the next 14 days (target 25). If this lasts three days, add sources before loosening the bar."
+  ],
+  "finishedAt": "2026-12-31T19:51:47.548Z"
+}

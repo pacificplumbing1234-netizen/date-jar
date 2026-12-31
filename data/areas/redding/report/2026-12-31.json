@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-31",
+  "area": "redding",
+  "startedAt": "2026-12-31T19:50:25.621Z",
+  "dry": false,
+  "model": "claude-haiku-5-5",
+  "tag": {
+    "input": 5,
+    "batches": 1,
+    "failedBatches": 0,
+    "skipped": 0,
+    "tagged": 5,
+    "kept": 3
+  },
+  "pages": {
+    "asked": 1,
+    "times": 0,
+    "prices": 0,
+    "places": 0,
+    "matched": 1,
+    "again": 1,
+    "off": 0,
+    "notAllowed": 0,
+    "failed": 0,
+    "waiting": 0
+  },
+  "counts": {
+    "inbox": 6,
+    "undated": 0,
+    "past": 0,
+    "tooFar": 0,
+    "hidden": 0,
+    "confirmedRules": 1,
+    "listings": 5
+  },
+  "newEvents": [
+    "8 [theater] Diamonds Are Forever: A New Year's Eve Celebration (rd-redding)",
+    "6 [seasonal] New Year's Eve \"House\" Party (rd-redding)",
+    "6 [seasonal] Cosmic New Year's Eve Party (rd-redding)"
+  ],
+  "rejected": [
+    "1 Ally Group: Unclear group meeting, no details given",
+    "1 NAMI Family-to-Family Class: Multi-week class series, not a date"
+  ],
+  "confirmedRules": [
+    "redding-garden-of-lights 2026-12-31"
+  ],
+  "unknownZones": [],
+  "totals": {
+    "events": 14,
+    "next14Days": 13
+  },
+  "usage": {
+    "calls": 5,
+    "inputTokens": 9991,
+    "outputTokens": 25676,
+    "cacheReadTokens": 0,
+    "cacheWriteTokens": 18079,
+    "estimatedCostUsd": 0.0161
+  },
+  "warnings": [
+    "only 13 date-worthy events in the next 14 days (target 25). If this lasts three days, add sources before loosening the bar."
+  ],
+  "finishedAt": "2026-12-31T19:52:29.766Z"
+}

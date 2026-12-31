@@ -1,76 +1,6 @@
 {
-  "generatedAt": "2026-12-30T19:30:41.758Z",
+  "generatedAt": "2026-12-31T19:50:25.621Z",
   "events": [
-    {
-      "id": "ev-10b0ddc433",
-      "kind": "live-music",
-      "title": "Karaoke Nights",
-      "occurrences": [
-        {
-          "start": "2026-12-30T08:00:00.000Z"
-        },
-        {
-          "start": "2027-01-01T08:00:00.000Z"
-        }
-      ],
-      "venue": null,
-      "city": "Stockton",
-      "neighborhood": null,
-      "zone": "downtown-stockton",
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "chill"
-      ],
-      "minutes": null,
-      "dateScore": 6,
-      "summary": "Weekly karaoke on Wednesdays and Fridays, with half-off drinks during happy hour.",
-      "url": "https://www.downtownstockton.org/events/karaoke-nights/",
-      "source": "downtown-stockton",
-      "sponsored": false,
-      "firstSeen": "2026-12-19"
-    },
-    {
-      "id": "ev-0a54492e90",
-      "kind": "seasonal",
-      "title": "Vision Board Making Party (Ages 18+)",
-      "occurrences": [
-        {
-          "start": "2026-12-31T01:00:00.000Z",
-          "end": "2026-12-31T03:00:00.000Z"
-        }
-      ],
-      "venue": null,
-      "city": "Lodi",
-      "neighborhood": null,
-      "zone": "lodi",
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "cozy",
-        "social"
-      ],
-      "minutes": 120,
-      "dateScore": 6,
-      "summary": "Adults-only workshop to design a vision board for goals in 2027.",
-      "url": "https://www.lodi.gov/Calendar.aspx?EID=2597",
-      "source": "lodi-city",
-      "sponsored": false,
-      "firstSeen": "2026-12-16"
-    },
     {
       "id": "ev-38fe30b838",
       "kind": "dance",
@@ -203,6 +133,39 @@
       "source": "downtown-stockton",
       "sponsored": false,
       "firstSeen": "2026-12-26"
+    },
+    {
+      "id": "ev-10b0ddc433",
+      "kind": "live-music",
+      "title": "Karaoke Nights",
+      "occurrences": [
+        {
+          "start": "2027-01-01T08:00:00.000Z"
+        }
+      ],
+      "venue": null,
+      "city": "Stockton",
+      "neighborhood": null,
+      "zone": "downtown-stockton",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "Weekly karaoke on Wednesdays and Fridays, with half-off drinks during happy hour.",
+      "url": "https://www.downtownstockton.org/events/karaoke-nights/",
+      "source": "downtown-stockton",
+      "sponsored": false,
+      "firstSeen": "2026-12-19"
     },
     {
       "id": "ev-23d2ac454f",

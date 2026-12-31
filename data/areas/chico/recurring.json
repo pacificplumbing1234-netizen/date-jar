@@ -537,7 +537,7 @@
     ],
     "minutes": 120,
     "exceptions": [],
-    "lastConfirmed": "2026-12-13",
+    "lastConfirmed": "2026-12-31",
     "confirmPattern": "wednesday night acoustics",
     "summary": "Free acoustic sets by local artists every Wednesday evening in the casino's brewery restaurant. 21 and over.",
     "note": "Every Wednesday 6 to 8pm. The December lineup includes the 23rd and 30th, so no holiday break. Entertainment subject to change.",
@@ -552,7 +552,10 @@
     "endTime": "20:00",
     "monthsOff": [],
     "seasonStart": null,
-    "seasonEnd": null
+    "seasonEnd": null,
+    "confirmedDates": [
+      "2027-01-06"
+    ]
   },
   {
     "id": "allies-pub-irish-session-first-monday",
@@ -771,7 +774,6 @@
     "seasonStart": null,
     "seasonEnd": null,
     "confirmedDates": [
-      "2026-12-30",
       "2027-01-06",
       "2027-01-13",
       "2027-01-20",

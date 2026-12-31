@@ -24,7 +24,7 @@
     ],
     "minutes": 120,
     "exceptions": [],
-    "lastConfirmed": "2026-12-13",
+    "lastConfirmed": "2026-12-31",
     "confirmPattern": "garden of lights",
     "summary": "Over 2 million lights across 10 acres of Turtle Bay's gardens, reached by walking across the Sundial Bridge.",
     "note": "Open select nights only, not every night: the ticket calendar shows which, with timed arrivals. It closes at 9pm. Fire pits for s'mores, a Christkindl market and holiday food and drinks. No refunds or rain checks.",
@@ -43,7 +43,10 @@
     },
     "dailyStart": null,
     "dailyEnd": "21:00",
-    "daysOfWeek": null
+    "daysOfWeek": null,
+    "confirmedDates": [
+      "2026-12-31"
+    ]
   },
   {
     "id": "new-years-eve-garden-of-lights",

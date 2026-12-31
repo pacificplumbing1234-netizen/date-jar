@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-31",
+  "area": "petaluma",
+  "startedAt": "2026-12-31T19:50:25.621Z",
+  "dry": false,
+  "model": "claude-haiku-5-5",
+  "tag": {
+    "input": 4,
+    "batches": 1,
+    "failedBatches": 0,
+    "skipped": 0,
+    "tagged": 4,
+    "kept": 0
+  },
+  "pages": {
+    "asked": 0,
+    "times": 0,
+    "prices": 0,
+    "places": 0,
+    "matched": 0,
+    "again": 0,
+    "off": 0,
+    "notAllowed": 0,
+    "failed": 0,
+    "waiting": 0
+  },
+  "counts": {
+    "inbox": 31,
+    "undated": 0,
+    "past": 0,
+    "tooFar": 27,
+    "hidden": 0,
+    "confirmedRules": 0,
+    "listings": 4
+  },
+  "newEvents": [],
+  "rejected": [
+    "3 Teen & Adult Dance Lab - Winter: Multi-week class series",
+    "3 Eastside Morning Social at Eggspresso Cafe: Generic cafe meetup to meet strangers, not a date",
+    "3 French Speakers Community Dinner: Seat-swapping mixer every 30 minutes, not a date",
+    "1 Creative Dance & Circus Arts - Winter: Kids-only class for ages 5 to 13"
+  ],
+  "confirmedRules": [],
+  "unknownZones": [],
+  "totals": {
+    "events": 23,
+    "next14Days": 11
+  },
+  "usage": {
+    "calls": 4,
+    "inputTokens": 9167,
+    "outputTokens": 23381,
+    "cacheReadTokens": 0,
+    "cacheWriteTokens": 14466,
+    "estimatedCostUsd": 0.0144
+  },
+  "warnings": [
+    "only 11 date-worthy events in the next 14 days (target 25). If this lasts three days, add sources before loosening the bar."
+  ],
+  "finishedAt": "2026-12-31T19:52:18.163Z"
+}

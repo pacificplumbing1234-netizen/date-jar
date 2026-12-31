@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-31",
+  "area": "sf",
+  "startedAt": "2026-12-31T19:50:25.621Z",
+  "dry": false,
+  "model": "claude-haiku-5-5",
+  "tag": {
+    "input": 33,
+    "batches": 2,
+    "failedBatches": 0,
+    "skipped": 0,
+    "tagged": 33,
+    "kept": 18
+  },
+  "pages": {
+    "asked": 14,
+    "times": 3,
+    "prices": 1,
+    "places": 8,
+    "matched": 11,
+    "again": 6,
+    "off": 0,
+    "notAllowed": 0,
+    "failed": 0,
+    "waiting": 0
+  },
+  "counts": {
+    "inbox": 60,
+    "undated": 0,
+    "past": 0,
+    "tooFar": 18,
+    "hidden": 0,
+    "confirmedRules": 3,
+    "listings": 39
+  },
+  "newEvents": [
+    "7 [street-fair] \"Castro Art Mart\" Mini Block Party on Noe St. (Every First Sunday) Back for April 2027? (sf-castro)",
+    "6 [dance] Free \"Golden Rule\" NYE Party 2026 w/ DJ Keezy + Free Prize Rul (oakland)",
+    "8 [dance] New Year's Eve 2026/27 Folk Dance Party + Potluck in Live Oak Park (berkeley)",
+    "7 [dance] Free NYE 2027 Party w/ Midnight Champagne Toast (unknown)",
+    "7 [dance] Free New Year's Eve DJ Set w/ Bryan Noe 2026 (sf-union-square)",
+    "6 [dance] Hello NYE 2027: Hip Hop + Afrobeats Dance Party (oakland)",
+    "7 [seasonal] New Year's Eve 2026: Tree Show + Snowfall Every Hour at Pier 39 (san-francisco)",
+    "7 [talk-lecture] Walker Talks (sf-glen-park)",
+    "8 [live-music] Kiana Melendez & Band (sf-financial-district)",
+    "8 [live-music] Mitch Polzak & The Royal Deuces (sf-financial-district)",
+    "7 [live-music] The Editorials (sf-financial-district)",
+    "7 [live-music] Verve Quintet (sf-financial-district)",
+    "8 [live-music] Wobbly World (sf-financial-district)",
+    "8 [live-music] Pop Ignition (sf-financial-district)",
+    "7 [live-music] Barbary Coast Jazz Band (sf-financial-district)",
+    "7 [live-music] Kamrin Ortiz & His Knock Outs (sf-financial-district)",
+    "7 [live-music] OAKLAND JAZZ FUNK PROJECT (sf-financial-district)",
+    "7 [live-music] Le Jazz Hot Quartet (sf-financial-district)"
+  ],
+  "rejected": [
+    "2 2027 Twin Peaks 4-Mile Road Race: Timed race, not a date outing",
+    "2 2027 Mission Bay Waterfront 5K Race: Timed race, not a date outing",
+    "2 2027 Valentine's Day Fort to Fort 10K Race: Timed race, not a date outing",
+    "2 2027 Lands End 5K Trail Run: Timed race, not a date outing",
+    "2 2027 Sierra Point 5K + 10-Mile Race: Timed race, not a date outing",
+    "2 2027 JFK Drive 8K Race: Timed race, not a date outing",
+    "2 SF's Lake Merced 4.5-Mile Race: Timed race, not a date outing",
+    "1 NYE 2026: 8 Daytime Confetti Launches at Lawrence Hall of Science: Family-focused daytime event",
+    "1 Chabot NYE Balloon Drop 2026: Four Kid-Friendly Countdowns: Kids-only countdowns",
+    "0 Toddler Storytime: Kids-only storytime",
+    "0 Tween Hangout (ages 9-13 Only) : Paint, Sip & Chips: Kids-only programming",
+    "0 Closed for a Private Event: Booked for a private event",
+    "0 Closed/REOPEN: 10pm with Mitch Polzak & The Royal Deuces: Venue closed for a private event",
+    "0 Vybe Society: Vague promotion with no event details",
+    "0 Closed/REOPEN 9pm with Le Jazz Hot Quartet: Venue closed for a private event until 9pm"
+  ],
+  "confirmedRules": [
+    "sf-local-edition-jazz-orchestra-tuesday 2027-01-26",
+    "sf-local-edition-jazz-orchestra-tuesday 2027-01-19",
+    "sf-local-edition-jazz-orchestra-tuesday 2027-01-05"
+  ],
+  "unknownZones": [
+    "Free NYE 2027 Party w/ Midnight Champagne Toast"
+  ],
+  "totals": {
+    "events": 147,
+    "next14Days": 90
+  },
+  "usage": {
+    "calls": 7,
+    "inputTokens": 17434,
+    "outputTokens": 40912,
+    "cacheReadTokens": 0,
+    "cacheWriteTokens": 25311,
+    "estimatedCostUsd": 0.0254
+  },
+  "warnings": [],
+  "finishedAt": "2026-12-31T19:53:22.747Z"
+}

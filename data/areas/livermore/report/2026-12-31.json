@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-31",
+  "area": "livermore",
+  "startedAt": "2026-12-31T19:50:25.621Z",
+  "dry": false,
+  "model": "claude-haiku-5-5",
+  "tag": {
+    "input": 5,
+    "batches": 1,
+    "failedBatches": 0,
+    "skipped": 0,
+    "tagged": 5,
+    "kept": 2
+  },
+  "pages": {
+    "asked": 3,
+    "times": 0,
+    "prices": 0,
+    "places": 1,
+    "matched": 1,
+    "again": 1,
+    "off": 0,
+    "notAllowed": 0,
+    "failed": 0,
+    "waiting": 0
+  },
+  "counts": {
+    "inbox": 21,
+    "undated": 0,
+    "past": 0,
+    "tooFar": 15,
+    "hidden": 0,
+    "confirmedRules": 0,
+    "listings": 6
+  },
+  "newEvents": [
+    "7 [seasonal] Lunar New Year Calligraphy Workshop (tv-dublin)",
+    "6 [guided-walk] Guide Dogs for the Blind Tour and Lunch (tv-danville)"
+  ],
+  "rejected": [
+    "3 Chair Yoga for seniors and adults: Senior-focused daytime class, not a date",
+    "2 Family Yoga: Family programming open to children",
+    "1 Dungeons & Dragons Club: Kids-only, for middle schoolers"
+  ],
+  "confirmedRules": [],
+  "unknownZones": [],
+  "totals": {
+    "events": 46,
+    "next14Days": 14
+  },
+  "usage": {
+    "calls": 3,
+    "inputTokens": 7806,
+    "outputTokens": 20868,
+    "cacheReadTokens": 0,
+    "cacheWriteTokens": 10850,
+    "estimatedCostUsd": 0.0126
+  },
+  "warnings": [
+    "only 14 date-worthy events in the next 14 days (target 25). If this lasts three days, add sources before loosening the bar."
+  ],
+  "finishedAt": "2026-12-31T19:52:06.189Z"
+}
