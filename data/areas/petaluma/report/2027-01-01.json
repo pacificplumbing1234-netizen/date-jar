@@ -1,0 +1,61 @@
+{
+  "date": "2027-01-01",
+  "area": "petaluma",
+  "startedAt": "2027-01-01T19:51:24.142Z",
+  "dry": false,
+  "model": "claude-haiku-5-5",
+  "tag": {
+    "input": 4,
+    "batches": 1,
+    "failedBatches": 0,
+    "skipped": 0,
+    "tagged": 4,
+    "kept": 4
+  },
+  "pages": {
+    "asked": 4,
+    "times": 0,
+    "prices": 1,
+    "places": 4,
+    "matched": 1,
+    "again": 0,
+    "off": 0,
+    "notAllowed": 0,
+    "failed": 0,
+    "waiting": 0
+  },
+  "counts": {
+    "inbox": 31,
+    "undated": 0,
+    "past": 0,
+    "tooFar": 27,
+    "hidden": 0,
+    "confirmedRules": 0,
+    "listings": 4
+  },
+  "newEvents": [
+    "7 [live-music] Amplify, RenRod y RGR Presentan Los Terricolas, Los Freddys y Grupo Yndio (pt-santa-rosa)",
+    "6 [wine-cider-tasting] Bubbles, Bites, and Vision Boards (pt-sonoma-plaza)",
+    "8 [game-cafe] Play Your Way (pt-downtown-petaluma)",
+    "7 [live-music] John Dean (pt-downtown-petaluma)"
+  ],
+  "rejected": [],
+  "confirmedRules": [],
+  "unknownZones": [],
+  "totals": {
+    "events": 24,
+    "next14Days": 11
+  },
+  "usage": {
+    "calls": 5,
+    "inputTokens": 9937,
+    "outputTokens": 20447,
+    "cacheReadTokens": 0,
+    "cacheWriteTokens": 18078,
+    "estimatedCostUsd": 0.0135
+  },
+  "warnings": [
+    "only 11 date-worthy events in the next 14 days (target 25). If this lasts three days, add sources before loosening the bar."
+  ],
+  "finishedAt": "2027-01-01T19:53:14.160Z"
+}

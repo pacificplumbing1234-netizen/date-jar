@@ -1,0 +1,66 @@
+{
+  "date": "2027-01-01",
+  "area": "lathrop",
+  "startedAt": "2027-01-01T19:51:24.142Z",
+  "dry": false,
+  "model": "claude-haiku-5-5",
+  "tag": {
+    "input": 8,
+    "batches": 1,
+    "failedBatches": 0,
+    "skipped": 0,
+    "tagged": 8,
+    "kept": 4
+  },
+  "pages": {
+    "asked": 4,
+    "times": 0,
+    "prices": 1,
+    "places": 3,
+    "matched": 2,
+    "again": 0,
+    "off": 0,
+    "notAllowed": 0,
+    "failed": 0,
+    "waiting": 0
+  },
+  "counts": {
+    "inbox": 10,
+    "undated": 0,
+    "past": 0,
+    "tooFar": 0,
+    "hidden": 0,
+    "confirmedRules": 0,
+    "listings": 10
+  },
+  "newEvents": [
+    "7 [wine-cider-tasting] Michael David Winery: A Court of Wine & Whimsy (lodi)",
+    "6 [festival] Central Valley Starfall Ball (stockton)",
+    "6 [bookstore-cafe] Book Launch: Lay Me Down (lodi)",
+    "6 [tourists-at-home] Stockton Kings Game (downtown-stockton)"
+  ],
+  "rejected": [
+    "3 Who Will Remember Us?: Family-history session, not date material",
+    "1 M2S: Looking at Horses: School field trip for children",
+    "1 Downtown Comeback Club (DCC): Business networking breakfast meeting",
+    "1 Beading And Art Workshop: Open-ended ongoing workshop with no details"
+  ],
+  "confirmedRules": [],
+  "unknownZones": [],
+  "totals": {
+    "events": 11,
+    "next14Days": 8
+  },
+  "usage": {
+    "calls": 3,
+    "inputTokens": 7188,
+    "outputTokens": 15442,
+    "cacheReadTokens": 0,
+    "cacheWriteTokens": 10845,
+    "estimatedCostUsd": 0.0098
+  },
+  "warnings": [
+    "only 8 date-worthy events in the next 14 days (target 25). If this lasts three days, add sources before loosening the bar."
+  ],
+  "finishedAt": "2027-01-01T19:52:44.690Z"
+}

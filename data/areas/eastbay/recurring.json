@@ -65,10 +65,10 @@
     "lat": 37.81407,
     "lng": -122.26488,
     "cost": {
-      "free": null,
-      "minPerPerson": null,
-      "maxPerPerson": null,
-      "note": "No fee listed for the gallery walk on the page"
+      "free": true,
+      "minPerPerson": 0,
+      "maxPerPerson": 0,
+      "note": null
     },
     "rsvpRequired": false,
     "setting": "inside",
@@ -78,7 +78,7 @@
     ],
     "minutes": 120,
     "exceptions": [],
-    "lastConfirmed": "2026-12-27",
+    "lastConfirmed": "2027-01-01",
     "confirmPattern": "oakland art murmur",
     "summary": "Monthly first-Friday gallery openings across Oakland, running even when the street fair is canceled.",
     "note": "Each gallery sets its own hours (for example 5 to 8 PM or 6 to 9 PM in Dec 2026). The page says the gallery walk continued when the Nov and Dec 2026 street fairs were canceled. Check which galleries are open that night.",
@@ -96,7 +96,9 @@
     "seasonStart": null,
     "seasonEnd": null,
     "confirmedDates": [
-      "2027-01-01"
+      "2027-01-01",
+      "2027-03-05",
+      "2027-04-02"
     ]
   },
   {

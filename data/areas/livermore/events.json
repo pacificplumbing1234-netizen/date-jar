@@ -1,73 +1,6 @@
 {
-  "generatedAt": "2026-12-31T19:50:25.621Z",
+  "generatedAt": "2027-01-01T19:51:24.142Z",
   "events": [
-    {
-      "id": "ev-d989227531",
-      "kind": "live-music",
-      "title": "New Year's Eve Party: Battle of the Decades",
-      "occurrences": [
-        {
-          "start": "2027-01-01T04:00:00.000Z"
-        }
-      ],
-      "venue": "Barrel Room at Concannon",
-      "city": "Livermore",
-      "neighborhood": null,
-      "zone": "tv-livermore-wine-country",
-      "cost": {
-        "free": false,
-        "minPerPerson": 125,
-        "maxPerPerson": 125,
-        "note": null
-      },
-      "rsvpRequired": true,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "active"
-      ],
-      "minutes": null,
-      "dateScore": 8,
-      "summary": "New Year's Eve party with dueling pianos, dancing, food, wine and a midnight balloon drop.",
-      "url": "https://cudaridgewines.com/event/new-years-eve-party-2026/",
-      "source": "cuda-ridge-wines",
-      "sponsored": false,
-      "firstSeen": "2026-12-13"
-    },
-    {
-      "id": "ev-5c7d069eae",
-      "kind": "live-music",
-      "title": "Midnight at Concannon: Battle of the Decades | New Year's Eve Party",
-      "occurrences": [
-        {
-          "start": "2027-01-01T04:00:00.000Z"
-        }
-      ],
-      "venue": "The Barrel Room at Concannon Vineyard",
-      "address": "4596 Tesla Road, Livermore",
-      "city": "Livermore",
-      "neighborhood": null,
-      "zone": "tv-livermore-wine-country",
-      "cost": {
-        "free": false,
-        "minPerPerson": 125,
-        "maxPerPerson": 125,
-        "note": null
-      },
-      "rsvpRequired": true,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "active"
-      ],
-      "minutes": null,
-      "dateScore": 9,
-      "summary": "A New Year's Eve party in a historic barrel room with dueling pianos, dancing and requests.",
-      "url": "https://concannon.wine/event/midnight-at-concannon-new-years-eve-party/",
-      "source": "concannon-vineyard",
-      "sponsored": false,
-      "firstSeen": "2026-12-15"
-    },
     {
       "id": "ev-66a1d1295e",
       "kind": "wine-cider-tasting",
@@ -159,6 +92,43 @@
       "firstSeen": "2026-12-13"
     },
     {
+      "id": "ev-b7bd2cb289",
+      "kind": "live-music",
+      "title": "Winter Ukulele Jam Featuring Steve Kritzer",
+      "occurrences": [
+        {
+          "start": "2027-01-02T20:00:00.000Z",
+          "end": "2027-01-02T23:00:00.000Z"
+        }
+      ],
+      "venue": "Charles R Vineyards",
+      "address": "8195 Crane Ridge Road, Livermore",
+      "city": "Livermore",
+      "neighborhood": null,
+      "zone": "tv-del-valle",
+      "lat": 37.6235,
+      "lng": -121.6583,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": true,
+      "setting": "inside",
+      "vibes": [
+        "cozy",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "A winter ukulele jam inside a Livermore winery tasting room, with outside snacks welcome.",
+      "url": "https://charlesrwinery.com/event/winter-ukulele-jam-featuring-steve-kritzer/",
+      "source": "charlesrwinery",
+      "sponsored": false,
+      "firstSeen": "2027-01-01"
+    },
+    {
       "id": "ev-07544e8332",
       "kind": "live-music",
       "title": "Mads Tolling & John R. Burr Ramblin' AND Matt Finders & Friends",
@@ -216,6 +186,7 @@
         }
       ],
       "venue": "Las Positas College",
+      "address": "2271 South Vasco Road Livermore",
       "city": "Livermore",
       "neighborhood": null,
       "zone": "tv-livermore",
@@ -283,6 +254,10 @@
         {
           "start": "2027-01-07T01:30:00.000Z",
           "end": "2027-01-07T02:30:00.000Z"
+        },
+        {
+          "start": "2027-01-21T01:30:00.000Z",
+          "end": "2027-01-21T02:30:00.000Z"
         }
       ],
       "venue": "San Ramon Library",
@@ -639,6 +614,43 @@
       "source": "darcie-kent-estate",
       "sponsored": false,
       "firstSeen": "2026-12-27"
+    },
+    {
+      "id": "ev-a0880d08e4",
+      "kind": "live-music",
+      "title": "An Evening with Loren O!",
+      "occurrences": [
+        {
+          "start": "2027-01-17T01:00:00.000Z",
+          "end": "2027-01-17T04:00:00.000Z"
+        }
+      ],
+      "venue": "Charles R Vineyards",
+      "address": "8195 Crane Ridge Road, Livermore",
+      "city": "Livermore",
+      "neighborhood": null,
+      "zone": "tv-del-valle",
+      "lat": 37.6235,
+      "lng": -121.6583,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": true,
+      "setting": "inside",
+      "vibes": [
+        "romantic",
+        "cozy"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "An intimate evening of live music with Jack Quigley in a Livermore winery tasting room.",
+      "url": "https://charlesrwinery.com/event/an-evening-with-loren-o/",
+      "source": "charlesrwinery",
+      "sponsored": false,
+      "firstSeen": "2027-01-01"
     },
     {
       "id": "ev-264101b687",
@@ -1650,6 +1662,41 @@
       "source": "bankhead-theater",
       "sponsored": false,
       "firstSeen": "2026-12-25"
+    },
+    {
+      "id": "ev-d259fde01d",
+      "kind": "theater",
+      "title": "Gravity and Other Myths: Ten Thousand Hours",
+      "occurrences": [
+        {
+          "start": "2027-05-01T23:00:00.000Z"
+        }
+      ],
+      "venue": "Bankhead Theater",
+      "city": "Livermore",
+      "neighborhood": null,
+      "zone": "tv-livermore",
+      "lat": 37.68338,
+      "lng": -121.76831,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "romantic"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "A stage show called Ten Thousand Hours at the Bankhead Theater in Livermore, with no details given.",
+      "url": "https://livermorearts.org/events/gravity-and-other-myths/",
+      "source": "bankhead-theater",
+      "sponsored": false,
+      "firstSeen": "2027-01-01"
     }
   ]
 }

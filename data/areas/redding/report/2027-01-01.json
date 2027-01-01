@@ -1,0 +1,65 @@
+{
+  "date": "2027-01-01",
+  "area": "redding",
+  "startedAt": "2027-01-01T19:51:24.142Z",
+  "dry": false,
+  "model": "claude-haiku-5-5",
+  "tag": {
+    "input": 5,
+    "batches": 1,
+    "failedBatches": 0,
+    "skipped": 0,
+    "tagged": 5,
+    "kept": 1
+  },
+  "pages": {
+    "asked": 0,
+    "times": 0,
+    "prices": 0,
+    "places": 0,
+    "matched": 0,
+    "again": 0,
+    "off": 0,
+    "notAllowed": 0,
+    "failed": 0,
+    "waiting": 0
+  },
+  "counts": {
+    "inbox": 8,
+    "undated": 2,
+    "past": 0,
+    "tooFar": 0,
+    "hidden": 0,
+    "confirmedRules": 1,
+    "listings": 5
+  },
+  "newEvents": [
+    "8 [art-walk] First Fridays in Downtown Redding (rd-redding)"
+  ],
+  "rejected": [
+    "0 Planning Commission Meeting: Planning commission meeting, not a date",
+    "0 NorCal OUTReach Young Adults Youth Group: Ongoing youth support group, not a date",
+    "0 The Groove Garden Grand Opening: Business opening promotion, no details",
+    "0 Declare it Out: New Year, More of You: Too little detail to judge"
+  ],
+  "confirmedRules": [
+    "country-bowl-black-light-sunday 2027-01-01"
+  ],
+  "unknownZones": [],
+  "totals": {
+    "events": 9,
+    "next14Days": 8
+  },
+  "usage": {
+    "calls": 6,
+    "inputTokens": 10604,
+    "outputTokens": 23084,
+    "cacheReadTokens": 0,
+    "cacheWriteTokens": 21691,
+    "estimatedCostUsd": 0.0153
+  },
+  "warnings": [
+    "only 8 date-worthy events in the next 14 days (target 25). If this lasts three days, add sources before loosening the bar."
+  ],
+  "finishedAt": "2027-01-01T19:53:25.460Z"
+}

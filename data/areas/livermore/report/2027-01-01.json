@@ -1,0 +1,64 @@
+{
+  "date": "2027-01-01",
+  "area": "livermore",
+  "startedAt": "2027-01-01T19:51:24.142Z",
+  "dry": false,
+  "model": "claude-haiku-5-5",
+  "tag": {
+    "input": 6,
+    "batches": 1,
+    "failedBatches": 0,
+    "skipped": 0,
+    "tagged": 6,
+    "kept": 3
+  },
+  "pages": {
+    "asked": 3,
+    "times": 0,
+    "prices": 0,
+    "places": 1,
+    "matched": 3,
+    "again": 1,
+    "off": 0,
+    "notAllowed": 0,
+    "failed": 0,
+    "waiting": 0
+  },
+  "counts": {
+    "inbox": 21,
+    "undated": 0,
+    "past": 0,
+    "tooFar": 14,
+    "hidden": 0,
+    "confirmedRules": 0,
+    "listings": 7
+  },
+  "newEvents": [
+    "6 [theater] Gravity and Other Myths: Ten Thousand Hours (tv-downtown-livermore)",
+    "7 [live-music] Winter Ukulele Jam Featuring Steve Kritzer (tv-del-valle)",
+    "7 [live-music] An Evening with Loren O! (tv-del-valle)"
+  ],
+  "rejected": [
+    "1 San Ramon LEGO® Club: Kids-only LEGO club for ages 6 to 9",
+    "1 American Life & Vocabulary with Gary Richter: Ongoing ESL conversation class series",
+    "1 High Intermediate ESL Book Club - The Mostly True Story of Tanner & Louise: Multi-week ESL book club class series"
+  ],
+  "confirmedRules": [],
+  "unknownZones": [],
+  "totals": {
+    "events": 47,
+    "next14Days": 16
+  },
+  "usage": {
+    "calls": 4,
+    "inputTokens": 8826,
+    "outputTokens": 18035,
+    "cacheReadTokens": 0,
+    "cacheWriteTokens": 14462,
+    "estimatedCostUsd": 0.0117
+  },
+  "warnings": [
+    "only 16 date-worthy events in the next 14 days (target 25). If this lasts three days, add sources before loosening the bar."
+  ],
+  "finishedAt": "2027-01-01T19:52:57.690Z"
+}

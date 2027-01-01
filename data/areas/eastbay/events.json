@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T19:50:25.621Z",
+  "generatedAt": "2027-01-01T19:51:24.142Z",
   "events": [
     {
       "id": "ev-2e21819510",
@@ -7,7 +7,7 @@
       "title": "Calli: The Art of Xicanx Peoples",
       "occurrences": [
         {
-          "start": "2026-12-31T08:00:00.000Z"
+          "start": "2027-01-01T08:00:00.000Z"
         }
       ],
       "venue": "Oakland Museum of California",
@@ -42,9 +42,6 @@
       "title": "SF's 20th Annual City-Wide Kwanzaa Celebration",
       "occurrences": [
         {
-          "start": "2026-12-31T08:00:00.000Z"
-        },
-        {
           "start": "2027-01-01T08:00:00.000Z"
         }
       ],
@@ -78,9 +75,6 @@
       "title": "San Francisco's Iconic 12 ft. Tall \"Sugar Castle\"",
       "occurrences": [
         {
-          "start": "2026-12-31T08:00:00.000Z"
-        },
-        {
           "start": "2027-01-01T08:00:00.000Z"
         },
         {
@@ -113,226 +107,10 @@
       "firstSeen": "2026-12-22"
     },
     {
-      "id": "ev-74bb1bba94",
-      "kind": "seasonal",
-      "title": "New Year's Eve Confetti Launch",
-      "occurrences": [
-        {
-          "start": "2026-12-31T08:00:00.000Z"
-        }
-      ],
-      "venue": "Lawrence Hall of Science",
-      "address": "1 Centennial Drive, Berkeley",
-      "city": "Berkeley",
-      "neighborhood": null,
-      "zone": "uc-berkeley",
-      "lat": 37.87949,
-      "lng": -122.24697,
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "either",
-      "vibes": [
-        "social",
-        "adventurous"
-      ],
-      "minutes": null,
-      "dateScore": 7,
-      "summary": "Lawrence Hall of Science hosts a New Year's Eve confetti launch to ring in 2027 early and playfully.",
-      "url": "https://lawrencehallofscience.org/events/new-years-eve-confetti-launch/",
-      "source": "lawrence-hall-of-science",
-      "sponsored": false,
-      "firstSeen": "2026-12-13"
-    },
-    {
-      "id": "ev-f8ff891493",
-      "kind": "dance",
-      "title": "New Year's Eve 2026/27 Folk Dance Party + Potluck in Live Oak Park",
-      "occurrences": [
-        {
-          "start": "2027-01-01T05:00:00.000Z",
-          "end": "2027-01-01T08:00:00.000Z"
-        }
-      ],
-      "venue": "Live Oak Park",
-      "address": "1301 Shattuck Ave., Berkeley",
-      "city": "Berkeley",
-      "neighborhood": null,
-      "zone": "berkeley",
-      "cost": {
-        "free": false,
-        "minPerPerson": 12,
-        "maxPerPerson": 12,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "either",
-      "vibes": [
-        "social",
-        "active"
-      ],
-      "minutes": null,
-      "dateScore": 8,
-      "summary": "All-request folk dance party with potluck at Live Oak Park on New Year's Eve.",
-      "url": "https://sf.funcheap.com/years-eve-202627-folk-dance-party-potluck-live-oak-park-berkeley/",
-      "source": "funcheap",
-      "sponsored": false,
-      "firstSeen": "2026-12-31"
-    },
-    {
-      "id": "ev-fc38238103",
-      "kind": "dance",
-      "title": "Free NYE 2027 Party w/ Midnight Champagne Toast",
-      "occurrences": [
-        {
-          "start": "2027-01-01T05:00:00.000Z",
-          "end": "2027-01-01T10:00:00.000Z"
-        }
-      ],
-      "venue": "Carbon Lounge",
-      "address": "383 Bay St, San Francisco",
-      "city": null,
-      "neighborhood": null,
-      "zone": "unknown",
-      "cost": {
-        "free": true,
-        "minPerPerson": 0,
-        "maxPerPerson": 0,
-        "note": null
-      },
-      "rsvpRequired": true,
-      "setting": "inside",
-      "vibes": [
-        "social"
-      ],
-      "minutes": null,
-      "dateScore": 7,
-      "summary": "Free New Year's party at Carbon Lounge with Latin and pop music and a midnight toast.",
-      "url": "https://sf.funcheap.com/free-nye-2027-party-midnight-champagne-toast-carbon-lounge/",
-      "source": "funcheap",
-      "sponsored": false,
-      "firstSeen": "2026-12-31"
-    },
-    {
-      "id": "ev-a1d091046c",
-      "kind": "theater",
-      "title": "Dark Events Presents: Dark Masquerade NYE Circus Variety Show",
-      "occurrences": [
-        {
-          "start": "2027-01-01T05:00:00.000Z",
-          "end": "2027-01-01T10:00:00.000Z"
-        }
-      ],
-      "venue": "Fluid510",
-      "address": "1544 Broadway, Oakland",
-      "city": "Oakland",
-      "neighborhood": null,
-      "zone": "oakland",
-      "lat": 37.8059696,
-      "lng": -122.269972,
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "adventurous",
-        "social"
-      ],
-      "minutes": null,
-      "dateScore": 9,
-      "summary": "Third annual dark masquerade circus variety show party for New Year's Eve in Oakland.",
-      "url": "https://www.visitoakland.com/event/dark-events-presents%3a-dark-masquerade-nye-circus-variety-show/36351/",
-      "source": "visit-oakland",
-      "sponsored": false,
-      "firstSeen": "2026-12-31"
-    },
-    {
-      "id": "ev-ccf0549d20",
-      "kind": "guided-walk",
-      "title": "New Year's Eve 2026: 5 Free Guided Walking Tours of SF",
-      "occurrences": [
-        {
-          "start": "2026-12-31T18:30:00.000Z",
-          "end": "2027-01-01T00:00:00.000Z"
-        }
-      ],
-      "venue": "All Over San Francisco",
-      "address": "San Francisco",
-      "city": "San Francisco",
-      "neighborhood": null,
-      "zone": "san-francisco",
-      "cost": {
-        "free": true,
-        "minPerPerson": 0,
-        "maxPerPerson": 0,
-        "note": "Free tours but donations appreciated."
-      },
-      "rsvpRequired": false,
-      "setting": "outside",
-      "vibes": [
-        "chill",
-        "adventurous"
-      ],
-      "minutes": null,
-      "dateScore": 8,
-      "summary": "Five free guided walking tours of San Francisco on New Year's Eve.",
-      "url": "https://sf.funcheap.com/new-years-eve-2026-5-free-guided-walking-tours-of-sf/",
-      "source": "funcheap",
-      "sponsored": false,
-      "firstSeen": "2026-12-28"
-    },
-    {
-      "id": "ev-554ca41353",
-      "kind": "live-music-free",
-      "title": "Free New Year's Eve DJ Set w/ Bryan Noe 2026",
-      "occurrences": [
-        {
-          "start": "2027-01-01T00:30:00.000Z",
-          "end": "2027-01-01T04:30:00.000Z"
-        }
-      ],
-      "venue": "Obscenity Bar at Hotel Emblem",
-      "address": "562 Sutter St, San Francisco",
-      "city": "San Francisco",
-      "neighborhood": "Downtown",
-      "zone": "sf-union-square",
-      "cost": {
-        "free": true,
-        "minPerPerson": 0,
-        "maxPerPerson": 0,
-        "note": "Free and open to all. Craft cocktails are available for purchase."
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "chill"
-      ],
-      "minutes": null,
-      "dateScore": 7,
-      "summary": "Free early New Year's gathering at Obscenity Bar with a DJ set and cocktails.",
-      "url": "https://sf.funcheap.com/free-years-eve-dj-set-bryan-noe-2026-hotel-emblem/",
-      "source": "funcheap",
-      "sponsored": false,
-      "firstSeen": "2026-12-31"
-    },
-    {
       "id": "ev-3d232e50a7",
       "kind": "holiday-market-lights",
       "title": "SF's Epic \"Photosynthesis\" Light Show | Conservatory of Flowers",
       "occurrences": [
-        {
-          "start": "2027-01-01T01:00:00.000Z",
-          "end": "2027-01-01T07:59:00.000Z"
-        },
         {
           "start": "2027-01-01T08:00:00.000Z"
         }
@@ -363,712 +141,6 @@
       "source": "funcheap",
       "sponsored": false,
       "firstSeen": "2026-12-28"
-    },
-    {
-      "id": "ev-81a8f1e592",
-      "kind": "holiday-market-lights",
-      "title": "NYE at \"Lightscape\": Immersive Holiday Light Trail",
-      "occurrences": [
-        {
-          "start": "2027-01-01T01:00:00.000Z",
-          "end": "2027-01-01T04:15:00.000Z"
-        }
-      ],
-      "venue": "Golden Gate Park",
-      "address": "1199 9th Avenue, San Francisco",
-      "city": null,
-      "neighborhood": null,
-      "zone": "sf-cole-valley",
-      "lat": 37.76922,
-      "lng": -122.45964,
-      "cost": {
-        "free": false,
-        "minPerPerson": 32,
-        "maxPerPerson": 32,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "outside",
-      "vibes": [
-        "romantic",
-        "adventurous"
-      ],
-      "minutes": null,
-      "dateScore": 7,
-      "summary": "An immersive light trail at Golden Gate Park on New Year's Eve, with art installations.",
-      "url": "https://sf.funcheap.com/nye-at-lightscape-immersive-holiday-light-trail-golden-gate-park-2/",
-      "source": "funcheap",
-      "sponsored": false,
-      "firstSeen": "2026-12-28"
-    },
-    {
-      "id": "ev-e3af2f8614",
-      "kind": "seasonal",
-      "title": "Escape Into 2027: New Year's Eve at Zombie Village",
-      "occurrences": [
-        {
-          "start": "2027-01-01T01:00:00.000Z"
-        }
-      ],
-      "venue": "Zombie Village",
-      "address": "441 Jones St. San Francisco",
-      "city": "San Francisco",
-      "neighborhood": null,
-      "zone": "san-francisco",
-      "cost": {
-        "free": true,
-        "minPerPerson": 0,
-        "maxPerPerson": 0,
-        "note": "Free all day, no RSVP required, 21+"
-      },
-      "rsvpRequired": true,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "romantic"
-      ],
-      "minutes": null,
-      "dateScore": 6,
-      "summary": "A tiki bar New Year's Eve countdown with rum cocktails, 21 and over.",
-      "url": "https://sf.funcheap.com/escape-2027-years-eve-zombie-village-sf/",
-      "source": "funcheap",
-      "sponsored": false,
-      "firstSeen": "2026-12-28"
-    },
-    {
-      "id": "ev-8622dbfed4",
-      "kind": "dinner-out",
-      "title": "Bardo NYE Dinner",
-      "occurrences": [
-        {
-          "start": "2027-01-01T01:00:00.000Z",
-          "end": "2027-01-01T09:00:00.000Z"
-        }
-      ],
-      "venue": "Bardo",
-      "address": "3343 Lakeshore Ave, Oakland",
-      "city": "Oakland",
-      "neighborhood": null,
-      "zone": "grand-lake",
-      "lat": 37.8112057,
-      "lng": -122.2435645,
-      "cost": {
-        "free": false,
-        "minPerPerson": 130,
-        "maxPerPerson": 130,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "romantic",
-        "social"
-      ],
-      "minutes": null,
-      "dateScore": 8,
-      "summary": "New Year's Eve dinner with amuse bouche, appetizers, entree and dessert, plus a midnight countdown.",
-      "url": "https://www.visitoakland.com/event/bardo-nye-dinner/36287/",
-      "source": "visit-oakland",
-      "sponsored": false,
-      "firstSeen": "2026-12-27"
-    },
-    {
-      "id": "ev-dd8ab472b3",
-      "kind": "seasonal",
-      "title": "NYE Celebration: Bubbles and More at A Grape in the Fog",
-      "occurrences": [
-        {
-          "start": "2027-01-01T01:00:00.000Z",
-          "end": "2027-01-01T05:00:00.000Z"
-        }
-      ],
-      "venue": "A Grape in the Fog",
-      "address": "400 Old County Rd, Pacifica",
-      "city": null,
-      "neighborhood": null,
-      "zone": "unknown",
-      "cost": {
-        "free": true,
-        "minPerPerson": 0,
-        "maxPerPerson": 0,
-        "note": null
-      },
-      "rsvpRequired": true,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "romantic"
-      ],
-      "minutes": null,
-      "dateScore": 9,
-      "summary": "A New Year's Eve party with bubbles, live music and bring-your-own food, 5 to 9 PM.",
-      "url": "https://sf.funcheap.com/nye-celebration-bubbles-grape-fog/",
-      "source": "funcheap",
-      "sponsored": false,
-      "firstSeen": "2026-12-19"
-    },
-    {
-      "id": "ev-4e75ded16d",
-      "kind": "seasonal",
-      "title": "New Year's Eve 2026: Tree Show + Snowfall Every Hour at Pier 39",
-      "occurrences": [
-        {
-          "start": "2027-01-01T01:00:00.000Z",
-          "end": "2027-01-01T05:00:00.000Z"
-        }
-      ],
-      "venue": "PIER 39 Entrance Plaza",
-      "address": "2 Beach St, San Francisco",
-      "city": "San Francisco",
-      "neighborhood": null,
-      "zone": "san-francisco",
-      "cost": {
-        "free": true,
-        "minPerPerson": 0,
-        "maxPerPerson": 0,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "outside",
-      "vibes": [
-        "romantic",
-        "chill"
-      ],
-      "minutes": null,
-      "dateScore": 7,
-      "summary": "Hourly artificial snowfall in PIER 39's Entrance Plaza on New Year's Eve evening.",
-      "url": "https://sf.funcheap.com/years-eve-2026-tree-show-snowfall-hour-pier-39-sf/",
-      "source": "funcheap",
-      "sponsored": false,
-      "firstSeen": "2026-12-31"
-    },
-    {
-      "id": "ev-75d359f951",
-      "kind": "bike-ride",
-      "title": "Concord Thursday Night Rides",
-      "occurrences": [
-        {
-          "start": "2027-01-01T01:45:00.000Z",
-          "end": "2027-01-01T05:00:00.000Z"
-        }
-      ],
-      "venue": "Pleasant Hill BART Station",
-      "city": null,
-      "neighborhood": null,
-      "zone": "concord",
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "outside",
-      "vibes": [
-        "active",
-        "social"
-      ],
-      "minutes": null,
-      "dateScore": 6,
-      "summary": "A weekly Thursday evening bike cruise through Concord neighborhoods, with routes that change.",
-      "url": "https://bikeeastbay.org/event/concord-thursday-night-rides-17/2026-12-17/",
-      "source": "bike-east-bay",
-      "sponsored": false,
-      "firstSeen": "2026-12-11"
-    },
-    {
-      "id": "ev-957d7dd068",
-      "kind": "dance",
-      "title": "Midnight at Nine: New Year's Eve at Park Station",
-      "occurrences": [
-        {
-          "start": "2027-01-01T02:00:00.000Z",
-          "end": "2027-01-01T06:30:00.000Z"
-        }
-      ],
-      "venue": "Park Station",
-      "address": "1200 Park Street, Alameda",
-      "city": "Alameda",
-      "neighborhood": null,
-      "zone": "park-street-alameda",
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "active"
-      ],
-      "minutes": null,
-      "dateScore": 7,
-      "summary": "An all-ages New Year's Eve party with DJs, dancing and food at Park Station, with a 9 PM countdown.",
-      "url": "https://downtownalameda.com/calendar/midnight-at-nine-new-years-eve-at-park-station/",
-      "source": "downtown-alameda",
-      "sponsored": false,
-      "firstSeen": "2026-12-15"
-    },
-    {
-      "id": "ev-abe736c269",
-      "kind": "dinner-out",
-      "title": "Nine Is the New Midnight: New Year's Eve at alaMar Dominican Kitchen",
-      "occurrences": [
-        {
-          "start": "2027-01-01T02:00:00.000Z",
-          "end": "2027-01-01T06:00:00.000Z"
-        }
-      ],
-      "venue": "alaMar Dominican Kitchen",
-      "address": "100 Grand Ave, Suite 111, Oakland",
-      "city": "Oakland",
-      "neighborhood": null,
-      "zone": "uptown-oakland",
-      "lat": 37.8115,
-      "lng": -122.264514,
-      "cost": {
-        "free": true,
-        "minPerPerson": 0,
-        "maxPerPerson": 0,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "romantic"
-      ],
-      "minutes": null,
-      "dateScore": 8,
-      "summary": "Dominican-style New Year's Eve party dinner at alaMar Dominican Kitchen in Oakland.",
-      "url": "https://www.visitoakland.com/event/nine-is-the-new-midnight%3a-new-years-eve-at-alamar-dominican-kitchen/36324/",
-      "source": "visit-oakland",
-      "sponsored": false,
-      "firstSeen": "2026-12-27"
-    },
-    {
-      "id": "ev-74c777f15c",
-      "kind": "comedy-show",
-      "title": "Laugh City: Oakland New Year's Eve Comedy Show",
-      "occurrences": [
-        {
-          "start": "2027-01-01T03:00:00.000Z"
-        }
-      ],
-      "venue": "Sessions On 15th",
-      "address": "406 15th Street Oakland",
-      "city": "Oakland",
-      "neighborhood": null,
-      "zone": "oakland",
-      "lat": 37.8050941,
-      "lng": -122.2695467,
-      "cost": {
-        "free": false,
-        "minPerPerson": 28.52,
-        "maxPerPerson": 33.85,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "romantic"
-      ],
-      "minutes": null,
-      "dateScore": 8,
-      "summary": "An intimate New Year's Eve comedy show with a DJ and a midnight countdown.",
-      "url": "https://www.visitoakland.com/event/laugh-city%3a-oakland-new-year%e2%80%99s-eve-comedy-show/36334/",
-      "source": "visit-oakland",
-      "sponsored": false,
-      "firstSeen": "2026-12-29"
-    },
-    {
-      "id": "ev-9ccc2f1b37",
-      "kind": "live-music",
-      "title": "NYE 2027 Journey Tribute \"Rockin' Into The New Year\" + Carnival",
-      "occurrences": [
-        {
-          "start": "2027-01-01T03:00:00.000Z"
-        }
-      ],
-      "venue": "Alameda Theatre",
-      "address": "2317 Central Ave, Alameda",
-      "city": "Alameda",
-      "neighborhood": null,
-      "zone": "alameda",
-      "cost": {
-        "free": false,
-        "minPerPerson": 41.75,
-        "maxPerPerson": 41.75,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "active"
-      ],
-      "minutes": null,
-      "dateScore": 7,
-      "summary": "A Journey tribute concert and carnival at Alameda Theatre on New Year's Eve.",
-      "url": "https://sf.funcheap.com/nye-2027-journey-tribute-rockin-year-carnival-alameda/",
-      "source": "funcheap",
-      "sponsored": true,
-      "firstSeen": "2026-12-28"
-    },
-    {
-      "id": "ev-df0740a406",
-      "kind": "comedy-show",
-      "title": "$10 Tix: SF's New Year's Eve Comedy Bash 2027 + FREE After Party",
-      "occurrences": [
-        {
-          "start": "2027-01-01T03:00:00.000Z",
-          "end": "2027-01-01T06:00:00.000Z"
-        }
-      ],
-      "venue": "The Function",
-      "address": "1414 Market Street, San Francisco",
-      "city": "San Francisco",
-      "neighborhood": "Downtown San Francisco",
-      "zone": "sf-union-square",
-      "cost": {
-        "free": false,
-        "minPerPerson": 10,
-        "maxPerPerson": 10,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "either",
-      "vibes": [
-        "social",
-        "active"
-      ],
-      "minutes": null,
-      "dateScore": 8,
-      "summary": "New Year's Eve comedy show in San Francisco with a free after party included.",
-      "url": "https://sf.funcheap.com/10-tix-sfs-new-years-eve-comedy-bash-2027-free-after-party-the-function/",
-      "source": "funcheap",
-      "sponsored": false,
-      "firstSeen": "2026-12-25"
-    },
-    {
-      "id": "ev-f8fffb08d7",
-      "kind": "live-music",
-      "title": "Rockin' Into the New Year @ Alameda Theatre",
-      "occurrences": [
-        {
-          "start": "2027-01-01T03:00:00.000Z"
-        }
-      ],
-      "venue": "Alameda Theatre",
-      "address": "2317 Central Ave, Alameda",
-      "city": "Alameda",
-      "neighborhood": null,
-      "zone": "park-street-alameda",
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": true,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "romantic"
-      ],
-      "minutes": null,
-      "dateScore": 8,
-      "summary": "A New Year's Eve Journey tribute concert with a Tom Petty tribute opener at the Alameda Theatre.",
-      "url": "https://downtownalameda.com/calendar/rockin-into-the-new-year-alameda-theatre/",
-      "source": "downtown-alameda",
-      "sponsored": false,
-      "firstSeen": "2026-12-15"
-    },
-    {
-      "id": "ev-36842cdf0c",
-      "kind": "roller-skating",
-      "title": "New Year's Eve 2026 Roller Disco + Balloon Drop",
-      "occurrences": [
-        {
-          "start": "2027-01-01T03:00:00.000Z",
-          "end": "2027-01-01T08:30:00.000Z"
-        }
-      ],
-      "venue": "Church of 8 Wheels",
-      "address": "554 Fillmore Street, San Francisco",
-      "city": null,
-      "neighborhood": null,
-      "zone": "sf-lower-haight",
-      "lat": 37.77478,
-      "lng": -122.43057,
-      "cost": {
-        "free": false,
-        "minPerPerson": 34.67,
-        "maxPerPerson": 34.67,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "active"
-      ],
-      "minutes": 330,
-      "dateScore": 8,
-      "summary": "All-ages New Year's Eve skate session with a midnight balloon drop and champagne toast.",
-      "url": "https://sf.funcheap.com/years-eve-2026-roller-disco-balloon-drop-church-8-wheels/",
-      "source": "funcheap",
-      "sponsored": false,
-      "firstSeen": "2026-12-30"
-    },
-    {
-      "id": "ev-c28b87e931",
-      "kind": "comedy-show",
-      "title": "HellaSecret Oakland New Year's Eve Comedy Bash 2027",
-      "occurrences": [
-        {
-          "start": "2027-01-01T04:00:00.000Z"
-        }
-      ],
-      "venue": "Mesa Maguey",
-      "address": "4031 Broadway Oakland",
-      "city": "Oakland",
-      "neighborhood": "Temescal",
-      "zone": "temescal",
-      "cost": {
-        "free": false,
-        "minPerPerson": 15,
-        "maxPerPerson": 15,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "romantic"
-      ],
-      "minutes": null,
-      "dateScore": 8,
-      "summary": "New Year's Eve comedy night at a Temescal pop-up with tacos, mezcal, and a countdown.",
-      "url": "https://sf.funcheap.com/oakland-nye-hellasecret/",
-      "source": "funcheap",
-      "sponsored": true,
-      "firstSeen": "2026-12-28"
-    },
-    {
-      "id": "ev-2ccad7eaf8",
-      "kind": "dance",
-      "title": "Nuvo Noir NYE 2027",
-      "occurrences": [
-        {
-          "start": "2027-01-01T04:00:00.000Z"
-        }
-      ],
-      "venue": "Geoffrey's Inner Circle",
-      "address": "410 14th Street Suite 2, Oakland",
-      "city": "Oakland",
-      "neighborhood": null,
-      "zone": "oakland",
-      "lat": 37.8040762,
-      "lng": -122.2701957,
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "active"
-      ],
-      "minutes": null,
-      "dateScore": 7,
-      "summary": "A big New Year's Eve party at Geoffrey's Inner Circle, back by popular demand.",
-      "url": "https://www.visitoakland.com/event/nuvo-noir-nye-2027/36267/",
-      "source": "visit-oakland",
-      "sponsored": false,
-      "firstSeen": "2026-12-27"
-    },
-    {
-      "id": "ev-8b81470386",
-      "kind": "dance",
-      "title": "Sober New Year's Eve Party 2027",
-      "occurrences": [
-        {
-          "start": "2027-01-01T04:00:00.000Z"
-        }
-      ],
-      "venue": "The San Francisco Dharma Collective",
-      "address": "2929 24th Street",
-      "city": "San Francisco",
-      "neighborhood": null,
-      "zone": "san-francisco",
-      "cost": {
-        "free": true,
-        "minPerPerson": 0,
-        "maxPerPerson": 0,
-        "note": "Donations accepted"
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social"
-      ],
-      "minutes": null,
-      "dateScore": 7,
-      "summary": "Sober New Year's Eve party with a DJ set and community support in San Francisco.",
-      "url": "https://sf.funcheap.com/sober-years-eve-party-2027-sf/",
-      "source": "funcheap",
-      "sponsored": false,
-      "firstSeen": "2026-12-15"
-    },
-    {
-      "id": "ev-d44487ecb0",
-      "kind": "bowling-arcade",
-      "title": "Free 2026 NYE Bash at \"Detour\": Free Arcade Games, Confetti Cannons & DJ",
-      "occurrences": [
-        {
-          "start": "2027-01-01T05:00:00.000Z",
-          "end": "2027-01-01T10:00:00.000Z"
-        }
-      ],
-      "venue": "The Detour",
-      "address": "2200 Market St #A San Francisco",
-      "city": "San Francisco",
-      "neighborhood": null,
-      "zone": "sf-duboce-triangle",
-      "lat": 37.76572,
-      "lng": -122.43163,
-      "cost": {
-        "free": true,
-        "minPerPerson": 0,
-        "maxPerPerson": 0,
-        "note": "Games are free with drink purchase from the bar"
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "active"
-      ],
-      "minutes": null,
-      "dateScore": 7,
-      "summary": "Free New Year's Eve party at The Detour with arcade games, confetti cannons and a DJ.",
-      "url": "https://sf.funcheap.com/free-arcade-game-nye-detour-confetti-cannons-djs-sf/",
-      "source": "funcheap",
-      "sponsored": false,
-      "firstSeen": "2026-12-30"
-    },
-    {
-      "id": "ev-d404c99b60",
-      "kind": "dance",
-      "title": "Free Steampunk NYE 2026/27 w/ DJ Ace Boogie",
-      "occurrences": [
-        {
-          "start": "2027-01-01T05:00:00.000Z"
-        }
-      ],
-      "venue": "Alchemist Bar & Lounge",
-      "address": "679 3rd Street, San Francisco",
-      "city": null,
-      "neighborhood": "SoMa",
-      "zone": "sf-soma",
-      "cost": {
-        "free": true,
-        "minPerPerson": 0,
-        "maxPerPerson": 0,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "adventurous"
-      ],
-      "minutes": null,
-      "dateScore": 7,
-      "summary": "Free New Year's Eve party in a steampunk bar in SoMa, with a DJ and midnight champagne toast.",
-      "url": "https://sf.funcheap.com/free-steampunk-nye-202627-dj-ace-boogie-alchemist-bar-lounge/",
-      "source": "funcheap",
-      "sponsored": false,
-      "firstSeen": "2026-12-30"
-    },
-    {
-      "id": "ev-bdc677a0e5",
-      "kind": "dance",
-      "title": "Hello NYE 2027: Hip Hop + Afrobeats Dance Party",
-      "occurrences": [
-        {
-          "start": "2027-01-01T05:00:00.000Z",
-          "end": "2027-01-01T10:00:00.000Z"
-        }
-      ],
-      "venue": "Hello Stranger",
-      "address": "1724 Broadway, Oakland",
-      "city": "Oakland",
-      "neighborhood": null,
-      "zone": "oakland",
-      "cost": {
-        "free": false,
-        "minPerPerson": 28.52,
-        "maxPerPerson": 28.52,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "active"
-      ],
-      "minutes": null,
-      "dateScore": 6,
-      "summary": "21-plus New Year's Eve dance party with hip hop, R&B and Afrobeats in Oakland.",
-      "url": "https://sf.funcheap.com/nye-2027-hip-hop-afrobeats-dance-party-oakland/",
-      "source": "funcheap",
-      "sponsored": false,
-      "firstSeen": "2026-12-31"
-    },
-    {
-      "id": "ev-9e91279d63",
-      "kind": "live-music",
-      "title": "Boney James - Oakland",
-      "occurrences": [
-        {
-          "start": "2027-01-01T07:00:00.000Z",
-          "end": "2027-01-01T09:00:00.000Z"
-        }
-      ],
-      "venue": "Yoshi's",
-      "address": "510 Embarcadero West, Oakland",
-      "city": "Oakland",
-      "neighborhood": null,
-      "zone": "jack-london-square",
-      "lat": 37.7962134,
-      "lng": -122.2786053,
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "romantic",
-        "social"
-      ],
-      "minutes": null,
-      "dateScore": 8,
-      "summary": "Smooth jazz and R&B from Boney James on New Year's Eve at Yoshi's in Oakland.",
-      "url": "https://www.visitoakland.com/event/boney-james-oakland/36305/",
-      "source": "visit-oakland",
-      "sponsored": false,
-      "firstSeen": "2026-12-27"
     },
     {
       "id": "ev-a68ed535ba",
@@ -1642,77 +714,77 @@
       "firstSeen": "2026-12-30"
     },
     {
-      "id": "ev-54bb3696ae",
-      "kind": "live-music",
-      "title": "Pacific Mambo Orchestra - Oakland",
+      "id": "ev-fde84e94f3",
+      "kind": "game-cafe",
+      "title": "R&B Bingo Oakland",
       "occurrences": [
         {
-          "start": "2027-01-03T03:30:00.000Z",
-          "end": "2027-01-03T05:30:00.000Z"
+          "start": "2027-01-03T04:00:00.000Z"
         }
       ],
-      "venue": "Yoshi's",
-      "address": "510 Embarcadero West, Oakland",
+      "venue": "FLUID510",
+      "address": "1544 Broadway, Oakland",
       "city": "Oakland",
       "neighborhood": null,
-      "zone": "jack-london-square",
-      "lat": 37.7962134,
-      "lng": -122.2786053,
+      "zone": "oakland",
+      "lat": 37.8059696,
+      "lng": -122.269972,
       "cost": {
         "free": false,
         "minPerPerson": null,
         "maxPerPerson": null,
         "note": null
       },
-      "rsvpRequired": false,
+      "rsvpRequired": true,
       "setting": "inside",
       "vibes": [
-        "romantic",
-        "social"
+        "social",
+        "active"
       ],
       "minutes": null,
-      "dateScore": 8,
-      "summary": "Latin big band Pacific Mambo Orchestra plays Yoshi's Oakland on January 2.",
-      "url": "https://www.visitoakland.com/event/pacific-mambo-orchestra-oakland/36284/",
+      "dateScore": 7,
+      "summary": "R&B bingo night with a DJ and comedy-trivia style fun at FLUID510 in Oakland.",
+      "url": "https://www.visitoakland.com/event/r%26b-bingo-oakland/36347/",
       "source": "visit-oakland",
       "sponsored": false,
-      "firstSeen": "2026-12-31"
+      "firstSeen": "2027-01-01"
     },
     {
-      "id": "ev-4f451332aa",
-      "kind": "live-music",
-      "title": "Pacific Mambo Orchestra: PMO Plays Sting",
+      "id": "ev-62cfb5bcac",
+      "kind": "roller-skating",
+      "title": "Saturdays in the Zone: BCZ Community Skate!",
       "occurrences": [
         {
-          "start": "2027-01-03T03:30:00.000Z"
+          "start": "2027-01-02T23:00:00.000Z",
+          "end": "2027-01-03T02:00:00.000Z"
         }
       ],
-      "venue": "Yoshi's",
-      "address": "510 Embarcadero West, Oakland",
+      "venue": "Liberation Park",
+      "address": "7701 Foothill Boulevard, Oakland",
       "city": "Oakland",
       "neighborhood": null,
-      "zone": "jack-london-square",
-      "lat": 37.7962134,
-      "lng": -122.2786053,
+      "zone": "downtown-san-leandro",
+      "lat": 37.7413764,
+      "lng": -122.1459219,
       "cost": {
-        "free": false,
-        "minPerPerson": 34,
-        "maxPerPerson": 36,
+        "free": true,
+        "minPerPerson": null,
+        "maxPerPerson": null,
         "note": null
       },
-      "rsvpRequired": false,
-      "setting": "inside",
+      "rsvpRequired": true,
+      "setting": "outside",
       "vibes": [
-        "romantic",
+        "active",
         "social"
       ],
       "minutes": null,
-      "dateScore": 8,
-      "summary": "Pacific Mambo Orchestra plays Sting and soul classics in Latin style at Yoshi's Oakland.",
-      "url": "https://www.visitoakland.com/event/pacific-mambo-orchestra%3a-pmo-plays-sting/36197/",
+      "dateScore": 6,
+      "summary": "Free community roller skate session in Liberation Park on a weekend afternoon.",
+      "url": "https://www.visitoakland.com/event/saturdays-in-the-zone%3a-bcz-community-skate!/34051/",
       "source": "visit-oakland",
       "sponsored": false,
-      "firstSeen": "2026-12-31"
+      "firstSeen": "2027-01-01"
     },
     {
       "id": "ev-8fc66bbf90",
@@ -1822,6 +894,79 @@
       "source": "oakland-art-murmur",
       "sponsored": false,
       "firstSeen": "2026-12-12"
+    },
+    {
+      "id": "ev-54bb3696ae",
+      "kind": "live-music",
+      "title": "Pacific Mambo Orchestra - Oakland",
+      "occurrences": [
+        {
+          "start": "2027-01-03T03:30:00.000Z",
+          "end": "2027-01-03T05:30:00.000Z"
+        }
+      ],
+      "venue": "Yoshi's",
+      "address": "510 Embarcadero West, Oakland",
+      "city": "Oakland",
+      "neighborhood": null,
+      "zone": "jack-london-square",
+      "lat": 37.7962134,
+      "lng": -122.2786053,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "romantic",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "Latin big band Pacific Mambo Orchestra plays Yoshi's Oakland on January 2.",
+      "url": "https://www.visitoakland.com/event/pacific-mambo-orchestra-oakland/36284/",
+      "source": "visit-oakland",
+      "sponsored": false,
+      "firstSeen": "2026-12-31"
+    },
+    {
+      "id": "ev-4f451332aa",
+      "kind": "live-music",
+      "title": "Pacific Mambo Orchestra: PMO Plays Sting",
+      "occurrences": [
+        {
+          "start": "2027-01-03T03:30:00.000Z"
+        }
+      ],
+      "venue": "Yoshi's",
+      "address": "510 Embarcadero West, Oakland",
+      "city": "Oakland",
+      "neighborhood": null,
+      "zone": "jack-london-square",
+      "lat": 37.7962134,
+      "lng": -122.2786053,
+      "cost": {
+        "free": false,
+        "minPerPerson": 34,
+        "maxPerPerson": 36,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "romantic",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "Pacific Mambo Orchestra plays Sting and soul classics in Latin style at Yoshi's Oakland.",
+      "url": "https://www.visitoakland.com/event/pacific-mambo-orchestra%3a-pmo-plays-sting/36197/",
+      "source": "visit-oakland",
+      "sponsored": false,
+      "firstSeen": "2026-12-31"
     },
     {
       "id": "ev-d91420d280",
@@ -1967,6 +1112,116 @@
       "source": "funcheap",
       "sponsored": false,
       "firstSeen": "2026-12-19"
+    },
+    {
+      "id": "ev-2566592aa9",
+      "kind": "cooking-class",
+      "title": "A Flower.Crown Workshop - Bloom & Adorn",
+      "occurrences": [
+        {
+          "start": "2027-01-03T22:00:00.000Z",
+          "end": "2027-01-03T23:30:00.000Z"
+        }
+      ],
+      "venue": "Mannequin Madness",
+      "city": "Oakland",
+      "neighborhood": null,
+      "zone": "oakland",
+      "lat": 37.8043514,
+      "lng": -122.2711639,
+      "cost": {
+        "free": false,
+        "minPerPerson": 40,
+        "maxPerPerson": 60,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "cozy",
+        "social"
+      ],
+      "minutes": 90,
+      "dateScore": 6,
+      "summary": "A 90-minute flower crown workshop using faux flowers and a glue gun.",
+      "url": "https://www.visitoakland.com/event/a-flower-crown-workshop-bloom-%26-adorn/33587/",
+      "source": "visit-oakland",
+      "sponsored": false,
+      "firstSeen": "2027-01-01"
+    },
+    {
+      "id": "ev-972364b565",
+      "kind": "live-music",
+      "title": "FIRST SUNDAY SHOWTIME JAZZ and R&B CELEBRITY SUPPER CLUB",
+      "occurrences": [
+        {
+          "start": "2027-01-03T23:00:00.000Z",
+          "end": "2027-01-04T05:00:00.000Z"
+        }
+      ],
+      "venue": "Dragon Gate",
+      "address": "1 Franklin St, Oakland",
+      "city": "Oakland",
+      "neighborhood": "Jack London Square",
+      "zone": "jack-london-square",
+      "lat": 37.7935672,
+      "lng": -122.2762293,
+      "cost": {
+        "free": false,
+        "minPerPerson": 30,
+        "maxPerPerson": 30,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "romantic",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "Jazz and R&B supper club held on the first and third Sundays at Dragon Gate.",
+      "url": "https://www.visitoakland.com/event/first-sunday-showtime-jazz-and-r%26b-celebrity-supper-club/35488/",
+      "source": "visit-oakland",
+      "sponsored": false,
+      "firstSeen": "2027-01-01"
+    },
+    {
+      "id": "ev-2ee82af2bc",
+      "kind": "free-museum-day",
+      "title": "First Sundays at OMCA",
+      "occurrences": [
+        {
+          "start": "2027-01-03T19:00:00.000Z",
+          "end": "2027-01-04T01:00:00.000Z"
+        }
+      ],
+      "venue": "Oakland Museum of California",
+      "address": "1000 Oak St., Oakland",
+      "city": "Oakland",
+      "neighborhood": null,
+      "zone": "oakland-chinatown",
+      "lat": 37.7981254,
+      "lng": -122.2645611,
+      "cost": {
+        "free": true,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "chill",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "OMCA offers free admission on the first Sunday of each month in Oakland.",
+      "url": "https://www.visitoakland.com/event/first-sundays-at-omca/30798/",
+      "source": "visit-oakland",
+      "sponsored": false,
+      "firstSeen": "2027-01-01"
     },
     {
       "id": "ev-7ab33dd4a1",
@@ -3090,6 +2345,80 @@
       "firstSeen": "2026-12-31"
     },
     {
+      "id": "ev-b6ed7eb739",
+      "kind": "theater",
+      "title": "One Hour with You",
+      "occurrences": [
+        {
+          "start": "2027-01-16T00:30:00.000Z",
+          "end": "2027-01-16T02:00:00.000Z"
+        }
+      ],
+      "venue": "BAMPFA",
+      "address": "2155 Center Street, Berkeley",
+      "city": "Berkeley",
+      "neighborhood": null,
+      "zone": "downtown-berkeley",
+      "lat": 37.87095,
+      "lng": -122.2664,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": true,
+      "setting": "inside",
+      "vibes": [
+        "romantic",
+        "cozy"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "A 1930s musical film screened at BAMPFA, with audience participation invited.",
+      "url": "https://bampfa.org/event/one-hour-you",
+      "source": "bampfa",
+      "sponsored": false,
+      "firstSeen": "2027-01-01"
+    },
+    {
+      "id": "ev-90d014520e",
+      "kind": "theater",
+      "title": "Brazil",
+      "occurrences": [
+        {
+          "start": "2027-01-16T03:00:00.000Z",
+          "end": "2027-01-16T05:30:00.000Z"
+        }
+      ],
+      "venue": "BAMPFA",
+      "address": "2155 Center Street, Berkeley",
+      "city": "Berkeley",
+      "neighborhood": null,
+      "zone": "downtown-berkeley",
+      "lat": 37.87095,
+      "lng": -122.2664,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": true,
+      "setting": "inside",
+      "vibes": [
+        "cozy",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "Terry Gilliam's dark, witty dystopian comedy screens at BAMPFA in Berkeley.",
+      "url": "https://bampfa.org/event/brazil",
+      "source": "bampfa",
+      "sponsored": false,
+      "firstSeen": "2027-01-01"
+    },
+    {
       "id": "ev-51246d484b",
       "kind": "wine-cider-tasting",
       "title": "Spread the Love: Big Spoon Roasters Tasting",
@@ -3195,6 +2524,41 @@
       "source": "funcheap",
       "sponsored": false,
       "firstSeen": "2026-12-18"
+    },
+    {
+      "id": "ev-804da55fb4",
+      "kind": "talk-lecture",
+      "title": "MurMur: An Artist Talk",
+      "occurrences": [
+        {
+          "start": "2027-01-17T02:00:00.000Z",
+          "end": "2027-01-17T04:00:00.000Z"
+        }
+      ],
+      "venue": "East Bay Creative Lab",
+      "address": "558 Bellevue Avenue, Oakland",
+      "city": "Oakland",
+      "neighborhood": null,
+      "zone": "oakland",
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": null
+      },
+      "rsvpRequired": true,
+      "setting": "inside",
+      "vibes": [
+        "cozy",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "Five East Bay artists discuss their work at the Murmur exhibit in Oakland.",
+      "url": "https://oaklandartmurmur.org/event/murmur-an-artist-talk/",
+      "source": "oakland-art-murmur",
+      "sponsored": false,
+      "firstSeen": "2027-01-01"
     },
     {
       "id": "ev-0531c3569c",
@@ -3315,6 +2679,78 @@
       "firstSeen": "2026-12-25"
     },
     {
+      "id": "ev-fd98c84ff2",
+      "kind": "cooking-class",
+      "title": "Introduction to Botanical Illustration with Catherine Watters (Friday)",
+      "occurrences": [
+        {
+          "start": "2027-01-22T18:00:00.000Z",
+          "end": "2027-01-23T00:00:00.000Z"
+        }
+      ],
+      "venue": "UC Botanical Garden",
+      "address": "200 Centennial Dr, Berkeley",
+      "city": "Berkeley",
+      "neighborhood": null,
+      "zone": "uc-berkeley",
+      "lat": 37.87567,
+      "lng": -122.23924,
+      "cost": {
+        "free": false,
+        "minPerPerson": 115,
+        "maxPerPerson": 125,
+        "note": null
+      },
+      "rsvpRequired": true,
+      "setting": "inside",
+      "vibes": [
+        "cozy",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "A one-day botanical illustration workshop at the garden, with optional paid material rental.",
+      "url": "https://botanicalgarden.berkeley.edu/event/introduction-to-botanical-illustration-with-catherine-watters-friday/",
+      "source": "uc-botanical-garden",
+      "sponsored": false,
+      "firstSeen": "2027-01-01"
+    },
+    {
+      "id": "ev-caae07438d",
+      "kind": "gallery-opening",
+      "title": "Murmur: Closing Reception",
+      "occurrences": [
+        {
+          "start": "2027-01-23T02:30:00.000Z",
+          "end": "2027-01-23T04:30:00.000Z"
+        }
+      ],
+      "venue": "East Bay Creative Lab Gallery",
+      "address": "558 Bellevue Avenue, Oakland",
+      "city": "Oakland",
+      "neighborhood": null,
+      "zone": "oakland",
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": null
+      },
+      "rsvpRequired": true,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "cozy"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "Closing reception for the Murmur show of five East Bay artists in Oakland.",
+      "url": "https://oaklandartmurmur.org/event/murmur-closing-reception/",
+      "source": "oakland-art-murmur",
+      "sponsored": false,
+      "firstSeen": "2027-01-01"
+    },
+    {
       "id": "ev-975586cf0d",
       "kind": "festival",
       "title": "Pro Women's Volleyball: SF Signal vs. Madison",
@@ -3397,6 +2833,40 @@
       "source": "funcheap",
       "sponsored": false,
       "firstSeen": "2026-12-26"
+    },
+    {
+      "id": "ev-16a81a020e",
+      "kind": "live-music",
+      "title": "Kodo: One Earth Tour 2027: Luminance",
+      "occurrences": [
+        {
+          "start": "2027-01-23T03:30:00.000Z",
+          "end": "2027-01-23T04:30:00.000Z"
+        }
+      ],
+      "venue": "101 Zellerbach Hall",
+      "city": "Berkeley",
+      "neighborhood": null,
+      "zone": "uc-berkeley",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "romantic",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "Kodo taiko drummers perform their Luminance program at Zellerbach Hall.",
+      "url": "https://events.berkeley.edu/calperfs/event/323619-kodo-one-earth-tour-2027-luminance",
+      "source": "ucb-arts",
+      "sponsored": false,
+      "firstSeen": "2027-01-01"
     },
     {
       "id": "hand-bpw-2027-01-23",
@@ -3920,6 +3390,82 @@
       "source": "funcheap",
       "sponsored": false,
       "firstSeen": "2026-12-18"
+    },
+    {
+      "id": "ev-1887f7aacd",
+      "kind": "art-walk",
+      "title": "South First Fridays Art Walk",
+      "occurrences": [
+        {
+          "start": "2027-03-06T01:00:00.000Z",
+          "end": "2027-03-06T05:00:00.000Z"
+        },
+        {
+          "start": "2027-04-02T07:00:00.000Z"
+        }
+      ],
+      "venue": "SoFA District (San Jose)",
+      "address": "South First Street and William Street, San Jose",
+      "city": "San Jose",
+      "neighborhood": null,
+      "zone": "san-jose",
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "either",
+      "vibes": [
+        "social",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 9,
+      "summary": "Monthly First Fridays gallery hop in San Jose with music, shops and open doors.",
+      "url": "https://sf.funcheap.com/south-first-fridays-art-walk-san-jose-158/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2027-01-01"
+    },
+    {
+      "id": "ev-f5ecb9f0aa",
+      "kind": "free-museum-day",
+      "title": "History Museum: Free First Fridays",
+      "occurrences": [
+        {
+          "start": "2027-03-05T18:00:00.000Z",
+          "end": "2027-03-06T00:00:00.000Z"
+        },
+        {
+          "start": "2027-04-02T07:00:00.000Z"
+        }
+      ],
+      "venue": "History Museum",
+      "address": "2200 Broadway Street, Redwood City",
+      "city": "Redwood City",
+      "neighborhood": null,
+      "zone": "redwood-city",
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "chill",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "History museum opens free on the first Friday of the month in Redwood City.",
+      "url": "https://sf.funcheap.com/history-museum-free-first-fridays-redwood-city-141/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2027-01-01"
     },
     {
       "id": "ev-bb388891b9",

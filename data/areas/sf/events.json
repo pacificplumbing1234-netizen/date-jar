@@ -1,15 +1,11 @@
 {
-  "generatedAt": "2026-12-31T19:50:25.621Z",
+  "generatedAt": "2027-01-01T19:51:24.142Z",
   "events": [
     {
       "id": "ev-22556bdb6a",
       "kind": "gallery-opening",
       "title": "American Indian Cultural District -- We Are The Land: Between Earth & Sky",
       "occurrences": [
-        {
-          "start": "2026-12-31T08:00:00.000Z",
-          "end": "2027-01-01T07:59:00.000Z"
-        },
         {
           "start": "2027-01-01T08:00:00.000Z",
           "end": "2027-01-02T07:59:00.000Z"
@@ -57,6 +53,10 @@
         {
           "start": "2027-01-12T08:00:00.000Z",
           "end": "2027-01-13T07:59:00.000Z"
+        },
+        {
+          "start": "2027-01-13T08:00:00.000Z",
+          "end": "2027-01-14T07:59:00.000Z"
         }
       ],
       "venue": "Fort Mason Center",
@@ -90,9 +90,6 @@
       "kind": "festival",
       "title": "SF's 20th Annual City-Wide Kwanzaa Celebration",
       "occurrences": [
-        {
-          "start": "2026-12-31T08:00:00.000Z"
-        },
         {
           "start": "2027-01-01T08:00:00.000Z"
         }
@@ -128,9 +125,6 @@
       "title": "San Francisco's Iconic 12 ft. Tall \"Sugar Castle\"",
       "occurrences": [
         {
-          "start": "2026-12-31T08:00:00.000Z"
-        },
-        {
           "start": "2027-01-01T08:00:00.000Z"
         },
         {
@@ -163,192 +157,10 @@
       "firstSeen": "2026-12-22"
     },
     {
-      "id": "ev-f8911b174b",
-      "kind": "dance",
-      "title": "New Year's Eve 2026/27 Folk Dance Party + Potluck in Live Oak Park",
-      "occurrences": [
-        {
-          "start": "2027-01-01T05:00:00.000Z",
-          "end": "2027-01-01T08:00:00.000Z"
-        }
-      ],
-      "venue": "Live Oak Park",
-      "address": "1301 Shattuck Ave., Berkeley",
-      "city": "Berkeley",
-      "neighborhood": null,
-      "zone": "berkeley",
-      "cost": {
-        "free": false,
-        "minPerPerson": 12,
-        "maxPerPerson": 12,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "either",
-      "vibes": [
-        "social",
-        "active"
-      ],
-      "minutes": null,
-      "dateScore": 8,
-      "summary": "New Year's Eve folk dance party in Live Oak Park with step-by-step teaching and a potluck.",
-      "url": "https://sf.funcheap.com/years-eve-202627-folk-dance-party-potluck-live-oak-park-berkeley/",
-      "source": "funcheap",
-      "sponsored": false,
-      "firstSeen": "2026-12-31"
-    },
-    {
-      "id": "ev-00d5908a86",
-      "kind": "dance",
-      "title": "Free NYE 2027 Party w/ Midnight Champagne Toast",
-      "occurrences": [
-        {
-          "start": "2027-01-01T05:00:00.000Z",
-          "end": "2027-01-01T10:00:00.000Z"
-        }
-      ],
-      "venue": "Carbon Lounge",
-      "address": "383 Bay St, San Francisco",
-      "city": null,
-      "neighborhood": null,
-      "zone": "unknown",
-      "cost": {
-        "free": true,
-        "minPerPerson": 0,
-        "maxPerPerson": 0,
-        "note": null
-      },
-      "rsvpRequired": true,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "active",
-        "romantic"
-      ],
-      "minutes": null,
-      "dateScore": 7,
-      "summary": "Free New Year's Eve Latin dance party with salsa and bachata, entry by guest list or online sign-up.",
-      "url": "https://sf.funcheap.com/free-nye-2027-party-midnight-champagne-toast-carbon-lounge/",
-      "source": "funcheap",
-      "sponsored": false,
-      "firstSeen": "2026-12-31"
-    },
-    {
-      "id": "ev-0d00113e57",
-      "kind": "guided-walk",
-      "title": "New Year's Eve 2026: 5 Free Guided Walking Tours of SF",
-      "occurrences": [
-        {
-          "start": "2026-12-31T18:30:00.000Z",
-          "end": "2027-01-01T00:00:00.000Z"
-        }
-      ],
-      "venue": "All Over San Francisco",
-      "address": "San Francisco",
-      "city": "San Francisco",
-      "neighborhood": null,
-      "zone": "san-francisco",
-      "cost": {
-        "free": true,
-        "minPerPerson": 0,
-        "maxPerPerson": 0,
-        "note": "Free tours but donations appreciated."
-      },
-      "rsvpRequired": false,
-      "setting": "outside",
-      "vibes": [
-        "active",
-        "chill"
-      ],
-      "minutes": null,
-      "dateScore": 8,
-      "summary": "Five free guided walking tours of San Francisco on New Year's Eve, listed as a peaceful option.",
-      "url": "https://sf.funcheap.com/new-years-eve-2026-5-free-guided-walking-tours-of-sf/",
-      "source": "funcheap",
-      "sponsored": false,
-      "firstSeen": "2026-12-28"
-    },
-    {
-      "id": "ev-5f6df63052",
-      "kind": "holiday-market-lights",
-      "title": "New Year's Eve at Oakland Zoo's \"Glowfari\" 2026 Lights Festival",
-      "occurrences": [
-        {
-          "start": "2027-01-01T00:30:00.000Z",
-          "end": "2027-01-01T05:00:00.000Z"
-        }
-      ],
-      "venue": "Oakland Zoo",
-      "address": "9777 Golf Links Rd, Oakland",
-      "city": "Oakland",
-      "neighborhood": null,
-      "zone": "downtown-san-leandro",
-      "lat": 37.75079,
-      "lng": -122.14515,
-      "cost": {
-        "free": false,
-        "minPerPerson": 29.75,
-        "maxPerPerson": 29.75,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "outside",
-      "vibes": [
-        "social",
-        "adventurous"
-      ],
-      "minutes": null,
-      "dateScore": 7,
-      "summary": "Oakland Zoo's Glowfari lights festival on New Year's Eve, a paid evening of zoo lights.",
-      "url": "https://sf.funcheap.com/new-years-eve-at-oakland-zoos-glowfari-2026-lights-festival/",
-      "source": "funcheap",
-      "sponsored": false,
-      "firstSeen": "2026-12-28"
-    },
-    {
-      "id": "ev-58020acd99",
-      "kind": "dance",
-      "title": "Free New Year's Eve DJ Set w/ Bryan Noe 2026",
-      "occurrences": [
-        {
-          "start": "2027-01-01T00:30:00.000Z",
-          "end": "2027-01-01T04:30:00.000Z"
-        }
-      ],
-      "venue": "Obscenity Bar at Hotel Emblem",
-      "address": "562 Sutter St, San Francisco",
-      "city": "San Francisco",
-      "neighborhood": "Downtown",
-      "zone": "sf-union-square",
-      "cost": {
-        "free": true,
-        "minPerPerson": 0,
-        "maxPerPerson": 0,
-        "note": "Free and open to all. Craft cocktails are available for purchase."
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "chill"
-      ],
-      "minutes": 240,
-      "dateScore": 7,
-      "summary": "Free early New Year's Eve DJ set with soulful house and lounge music at a downtown hotel bar.",
-      "url": "https://sf.funcheap.com/free-years-eve-dj-set-bryan-noe-2026-hotel-emblem/",
-      "source": "funcheap",
-      "sponsored": false,
-      "firstSeen": "2026-12-31"
-    },
-    {
       "id": "ev-840bc6b89a",
       "kind": "seasonal",
       "title": "SF's Epic \"Photosynthesis\" Light Show | Conservatory of Flowers",
       "occurrences": [
-        {
-          "start": "2027-01-01T01:00:00.000Z",
-          "end": "2027-01-01T07:59:00.000Z"
-        },
         {
           "start": "2027-01-01T08:00:00.000Z"
         }
@@ -379,564 +191,6 @@
       "source": "funcheap",
       "sponsored": false,
       "firstSeen": "2026-12-28"
-    },
-    {
-      "id": "ev-5ecf69cc05",
-      "kind": "seasonal",
-      "title": "Escape Into 2027: New Year's Eve at Zombie Village",
-      "occurrences": [
-        {
-          "start": "2027-01-01T01:00:00.000Z"
-        }
-      ],
-      "venue": "Zombie Village",
-      "address": "441 Jones St. San Francisco",
-      "city": "San Francisco",
-      "neighborhood": null,
-      "zone": "san-francisco",
-      "cost": {
-        "free": true,
-        "minPerPerson": 0,
-        "maxPerPerson": 0,
-        "note": "Free all day, no RSVP required, 21+"
-      },
-      "rsvpRequired": true,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "romantic"
-      ],
-      "minutes": null,
-      "dateScore": 6,
-      "summary": "A free New Year's Eve countdown with tropical cocktails at a tiki bar in San Francisco, 21 and over.",
-      "url": "https://sf.funcheap.com/escape-2027-years-eve-zombie-village-sf/",
-      "source": "funcheap",
-      "sponsored": false,
-      "firstSeen": "2026-12-28"
-    },
-    {
-      "id": "ev-55fe98c799",
-      "kind": "seasonal",
-      "title": "NYE Celebration: Bubbles and More at A Grape in the Fog",
-      "occurrences": [
-        {
-          "start": "2027-01-01T01:00:00.000Z",
-          "end": "2027-01-01T05:00:00.000Z"
-        }
-      ],
-      "venue": "A Grape in the Fog",
-      "address": "400 Old County Rd, Pacifica",
-      "city": null,
-      "neighborhood": null,
-      "zone": "unknown",
-      "cost": {
-        "free": true,
-        "minPerPerson": 0,
-        "maxPerPerson": 0,
-        "note": null
-      },
-      "rsvpRequired": true,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "romantic"
-      ],
-      "minutes": null,
-      "dateScore": 8,
-      "summary": "A free New Year's Eve party with bubbles, live music, and bring-your-own food.",
-      "url": "https://sf.funcheap.com/nye-celebration-bubbles-grape-fog/",
-      "source": "funcheap",
-      "sponsored": false,
-      "firstSeen": "2026-12-19"
-    },
-    {
-      "id": "ev-398eed1094",
-      "kind": "seasonal",
-      "title": "New Year's Eve 2026: Tree Show + Snowfall Every Hour at Pier 39",
-      "occurrences": [
-        {
-          "start": "2027-01-01T01:00:00.000Z",
-          "end": "2027-01-01T05:00:00.000Z"
-        }
-      ],
-      "venue": "PIER 39 Entrance Plaza",
-      "address": "2 Beach St, San Francisco",
-      "city": "San Francisco",
-      "neighborhood": null,
-      "zone": "san-francisco",
-      "cost": {
-        "free": true,
-        "minPerPerson": 0,
-        "maxPerPerson": 0,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "outside",
-      "vibes": [
-        "romantic",
-        "chill"
-      ],
-      "minutes": null,
-      "dateScore": 7,
-      "summary": "Artificial snowfall every hour in PIER 39's entrance plaza on New Year's Eve evening.",
-      "url": "https://sf.funcheap.com/years-eve-2026-tree-show-snowfall-hour-pier-39-sf/",
-      "source": "funcheap",
-      "sponsored": false,
-      "firstSeen": "2026-12-31"
-    },
-    {
-      "id": "ev-9c5e904ab2",
-      "kind": "live-music-free",
-      "title": "MACY BLACKMAN",
-      "occurrences": [
-        {
-          "start": "2027-01-01T02:00:00.000Z",
-          "end": "2027-01-01T04:00:00.000Z"
-        }
-      ],
-      "venue": "Madrone Art Bar",
-      "address": "500 Divisadero Street, San Francisco",
-      "city": "San Francisco",
-      "neighborhood": null,
-      "zone": "sf-fillmore",
-      "cost": {
-        "free": true,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "romantic",
-        "cozy"
-      ],
-      "minutes": 120,
-      "dateScore": 8,
-      "summary": "Macy Blackman plays New Orleans R&B on the piano at a bar, with no cover charge.",
-      "url": "https://madroneartbar.com/event/macy-blackman-5-2027-01-21/",
-      "source": "madrone-art-bar",
-      "sponsored": false,
-      "firstSeen": "2026-12-27"
-    },
-    {
-      "id": "ev-883527a900",
-      "kind": "live-music",
-      "title": "NYE 2027 Journey Tribute \"Rockin' Into The New Year\" + Carnival",
-      "occurrences": [
-        {
-          "start": "2027-01-01T03:00:00.000Z"
-        }
-      ],
-      "venue": "Alameda Theatre",
-      "address": "2317 Central Ave, Alameda",
-      "city": "Alameda",
-      "neighborhood": null,
-      "zone": "alameda",
-      "cost": {
-        "free": false,
-        "minPerPerson": 41.75,
-        "maxPerPerson": 41.75,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "active"
-      ],
-      "minutes": null,
-      "dateScore": 7,
-      "summary": "A Journey tribute band plays New Year's Eve at the Alameda Theatre, with a carnival alongside.",
-      "url": "https://sf.funcheap.com/nye-2027-journey-tribute-rockin-year-carnival-alameda/",
-      "source": "funcheap",
-      "sponsored": true,
-      "firstSeen": "2026-12-28"
-    },
-    {
-      "id": "ev-5d47855de3",
-      "kind": "comedy-show",
-      "title": "$10 Tix: SF's New Year's Eve Comedy Bash 2027 + FREE After Party",
-      "occurrences": [
-        {
-          "start": "2027-01-01T03:00:00.000Z",
-          "end": "2027-01-01T06:00:00.000Z"
-        }
-      ],
-      "venue": "The Function",
-      "address": "1414 Market Street, San Francisco",
-      "city": "San Francisco",
-      "neighborhood": "Downtown San Francisco",
-      "zone": "sf-union-square",
-      "cost": {
-        "free": false,
-        "minPerPerson": 10,
-        "maxPerPerson": 10,
-        "note": null
-      },
-      "rsvpRequired": true,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "active"
-      ],
-      "minutes": null,
-      "dateScore": 8,
-      "summary": "A New Year's Eve comedy bash at The Function, with a free after party included.",
-      "url": "https://sf.funcheap.com/10-tix-sfs-new-years-eve-comedy-bash-2027-free-after-party-the-function/",
-      "source": "funcheap",
-      "sponsored": false,
-      "firstSeen": "2026-12-25"
-    },
-    {
-      "id": "ev-0059fb3c10",
-      "kind": "roller-skating",
-      "title": "New Year's Eve 2026 Roller Disco + Balloon Drop",
-      "occurrences": [
-        {
-          "start": "2027-01-01T03:00:00.000Z",
-          "end": "2027-01-01T08:30:00.000Z"
-        }
-      ],
-      "venue": "Church of 8 Wheels",
-      "address": "554 Fillmore Street, San Francisco",
-      "city": null,
-      "neighborhood": null,
-      "zone": "sf-lower-haight",
-      "lat": 37.77478,
-      "lng": -122.43057,
-      "cost": {
-        "free": false,
-        "minPerPerson": 34.67,
-        "maxPerPerson": 34.67,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "active"
-      ],
-      "minutes": null,
-      "dateScore": 7,
-      "summary": "All-ages New Year's Eve roller skating with a midnight balloon drop and champagne toast.",
-      "url": "https://sf.funcheap.com/years-eve-2026-roller-disco-balloon-drop-church-8-wheels/",
-      "source": "funcheap",
-      "sponsored": false,
-      "firstSeen": "2026-12-30"
-    },
-    {
-      "id": "ev-51fc25409e",
-      "kind": "dinner-out",
-      "title": "New Year's Eve Dinner Dance Party w/ The Cosmo Alleycats",
-      "occurrences": [
-        {
-          "start": "2027-01-01T03:30:00.000Z"
-        }
-      ],
-      "venue": "Verdi Club",
-      "city": "San Francisco",
-      "neighborhood": null,
-      "zone": "sf-mission",
-      "lat": 37.76339,
-      "lng": -122.40792,
-      "cost": {
-        "free": false,
-        "minPerPerson": 150,
-        "maxPerPerson": 180,
-        "note": null
-      },
-      "rsvpRequired": true,
-      "setting": "inside",
-      "vibes": [
-        "romantic",
-        "social"
-      ],
-      "minutes": null,
-      "dateScore": 8,
-      "summary": "New Year's Eve prime rib dinner and dance with The Cosmo Alleycats swing and soul band.",
-      "url": "https://www.verdiclub.net/events/new-years-eve-dinner-dance-party-w-the-cosmo-alleycats/",
-      "source": "verdi-club",
-      "sponsored": false,
-      "firstSeen": "2026-12-15"
-    },
-    {
-      "id": "ev-2334b46923",
-      "kind": "comedy-show",
-      "title": "HellaSecret Oakland New Year's Eve Comedy Bash 2027",
-      "occurrences": [
-        {
-          "start": "2027-01-01T04:00:00.000Z"
-        }
-      ],
-      "venue": "Mesa Maguey",
-      "address": "4031 Broadway Oakland",
-      "city": "Oakland",
-      "neighborhood": "Temescal",
-      "zone": "temescal",
-      "cost": {
-        "free": false,
-        "minPerPerson": 15,
-        "maxPerPerson": 15,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "romantic"
-      ],
-      "minutes": null,
-      "dateScore": 7,
-      "summary": "A New Year's Eve comedy night in Temescal with Bay Area comedians, Oaxacan tacos and mezcal.",
-      "url": "https://sf.funcheap.com/oakland-nye-hellasecret/",
-      "source": "funcheap",
-      "sponsored": true,
-      "firstSeen": "2026-12-28"
-    },
-    {
-      "id": "ev-05caf50a30",
-      "kind": "dance",
-      "title": "Sober New Year's Eve Party 2027",
-      "occurrences": [
-        {
-          "start": "2027-01-01T04:00:00.000Z"
-        }
-      ],
-      "venue": "The San Francisco Dharma Collective",
-      "address": "2929 24th Street",
-      "city": "San Francisco",
-      "neighborhood": null,
-      "zone": "san-francisco",
-      "cost": {
-        "free": true,
-        "minPerPerson": 0,
-        "maxPerPerson": 0,
-        "note": "Donations accepted"
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social"
-      ],
-      "minutes": null,
-      "dateScore": 7,
-      "summary": "A free sober New Year's Eve party with a DJ set and a supportive community in San Francisco.",
-      "url": "https://sf.funcheap.com/sober-years-eve-party-2027-sf/",
-      "source": "funcheap",
-      "sponsored": false,
-      "firstSeen": "2026-12-15"
-    },
-    {
-      "id": "ev-0add291716",
-      "kind": "dance",
-      "title": "NEW YEAR'S EVE 2027 w/ Let's Go Disco",
-      "occurrences": [
-        {
-          "start": "2027-01-01T04:00:00.000Z"
-        }
-      ],
-      "venue": "Madrone Art Bar",
-      "address": "500 Divisadero Street, San Francisco",
-      "city": "San Francisco",
-      "neighborhood": null,
-      "zone": "sf-fillmore",
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": true,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "active"
-      ],
-      "minutes": null,
-      "dateScore": 7,
-      "summary": "New Year's Eve disco party at Madrone with countdown and surprises.",
-      "url": "https://madroneartbar.com/event/new-years-eve/",
-      "source": "madrone-art-bar",
-      "sponsored": false,
-      "firstSeen": "2026-12-15"
-    },
-    {
-      "id": "ev-3caa4dd90f",
-      "kind": "dance",
-      "title": "NYE feat. fog city SWING & Jerry kennedy",
-      "occurrences": [
-        {
-          "start": "2027-01-01T04:00:00.000Z"
-        }
-      ],
-      "venue": "The Dawn Club",
-      "address": "10 Annie St, San Francisco",
-      "city": "San Francisco",
-      "neighborhood": null,
-      "zone": "san-francisco",
-      "lat": 37.78788,
-      "lng": -122.40277,
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": true,
-      "setting": "inside",
-      "vibes": [
-        "romantic",
-        "social"
-      ],
-      "minutes": null,
-      "dateScore": 9,
-      "summary": "Fog City Swing plays all night at Dawn Club, with a champagne toast at midnight.",
-      "url": "https://www.dawnclub.com/music/2ctyct385mnhy39-tg9wh-66t2b-5jsrn-ybz7p-btef8-l3cer-ynsl3-jjzrz-hp743-wybnk-z9nak-t6pph-eacgd-dsnc4-7azxb-p6za4-6jec5-434hg-5jrwj-7htw3",
-      "source": "dawn-club",
-      "sponsored": false,
-      "firstSeen": "2026-12-15"
-    },
-    {
-      "id": "ev-03b741f9d9",
-      "kind": "bowling-arcade",
-      "title": "Free 2026 NYE Bash at \"Detour\": Free Arcade Games, Confetti Cannons & DJ",
-      "occurrences": [
-        {
-          "start": "2027-01-01T05:00:00.000Z",
-          "end": "2027-01-01T10:00:00.000Z"
-        }
-      ],
-      "venue": "The Detour",
-      "address": "2200 Market St #A San Francisco",
-      "city": "San Francisco",
-      "neighborhood": null,
-      "zone": "sf-duboce-triangle",
-      "lat": 37.76572,
-      "lng": -122.43163,
-      "cost": {
-        "free": true,
-        "minPerPerson": 0,
-        "maxPerPerson": 0,
-        "note": "Games are free with drink purchase from the bar"
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "chill"
-      ],
-      "minutes": null,
-      "dateScore": 7,
-      "summary": "Free New Year's Eve party at The Detour arcade bar with free arcade games, confetti and a DJ.",
-      "url": "https://sf.funcheap.com/free-arcade-game-nye-detour-confetti-cannons-djs-sf/",
-      "source": "funcheap",
-      "sponsored": false,
-      "firstSeen": "2026-12-30"
-    },
-    {
-      "id": "ev-c0ad7bbfe7",
-      "kind": "dance",
-      "title": "Free Steampunk NYE 2026/27 w/ DJ Ace Boogie",
-      "occurrences": [
-        {
-          "start": "2027-01-01T05:00:00.000Z"
-        }
-      ],
-      "venue": "Alchemist Bar & Lounge",
-      "address": "679 3rd Street, San Francisco",
-      "city": null,
-      "neighborhood": "SoMa",
-      "zone": "sf-soma",
-      "cost": {
-        "free": true,
-        "minPerPerson": 0,
-        "maxPerPerson": 0,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "adventurous"
-      ],
-      "minutes": null,
-      "dateScore": 8,
-      "summary": "Free New Year's Eve party at Alchemist Bar with DJ Ace Boogie, steampunk decor and a midnight toast.",
-      "url": "https://sf.funcheap.com/free-steampunk-nye-202627-dj-ace-boogie-alchemist-bar-lounge/",
-      "source": "funcheap",
-      "sponsored": false,
-      "firstSeen": "2026-12-30"
-    },
-    {
-      "id": "ev-b3a1aacf8f",
-      "kind": "dance",
-      "title": "Free \"Golden Rule\" NYE Party 2026 w/ DJ Keezy + Free Prize Rul",
-      "occurrences": [
-        {
-          "start": "2027-01-01T05:00:00.000Z",
-          "end": "2027-01-01T09:00:00.000Z"
-        }
-      ],
-      "venue": "Thrive City",
-      "address": "720 Terry A. Francois Blvd., San Francisco",
-      "city": null,
-      "neighborhood": null,
-      "zone": "oakland",
-      "cost": {
-        "free": true,
-        "minPerPerson": 0,
-        "maxPerPerson": 0,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "active"
-      ],
-      "minutes": 240,
-      "dateScore": 6,
-      "summary": "Free New Year's Eve club night with a DJ set and drink specials at Thrive City.",
-      "url": "https://sf.funcheap.com/free-golden-rule-nye-party-2026-dj-keezy-free-prize-rul-thrive-city/",
-      "source": "funcheap",
-      "sponsored": false,
-      "firstSeen": "2026-12-31"
-    },
-    {
-      "id": "ev-8d3be5a155",
-      "kind": "dance",
-      "title": "Hello NYE 2027: Hip Hop + Afrobeats Dance Party",
-      "occurrences": [
-        {
-          "start": "2027-01-01T05:00:00.000Z",
-          "end": "2027-01-01T10:00:00.000Z"
-        }
-      ],
-      "venue": "Hello Stranger",
-      "address": "1724 Broadway, Oakland",
-      "city": "Oakland",
-      "neighborhood": null,
-      "zone": "oakland",
-      "cost": {
-        "free": false,
-        "minPerPerson": 28.52,
-        "maxPerPerson": 28.52,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "active"
-      ],
-      "minutes": 300,
-      "dateScore": 6,
-      "summary": "Adults-only New Year's Eve dance party with hip hop, R&B and Afrobeats until 2 AM in Oakland.",
-      "url": "https://sf.funcheap.com/nye-2027-hip-hop-afrobeats-dance-party-oakland/",
-      "source": "funcheap",
-      "sponsored": false,
-      "firstSeen": "2026-12-31"
     },
     {
       "id": "ev-66a2e1b604",
@@ -1338,6 +592,41 @@
       "firstSeen": "2026-12-30"
     },
     {
+      "id": "ev-f972d8eb1d",
+      "kind": "live-music",
+      "title": "Max Cowan",
+      "occurrences": [
+        {
+          "start": "2027-01-02T03:00:00.000Z",
+          "end": "2027-01-02T05:00:00.000Z"
+        }
+      ],
+      "venue": "Madrone Art Bar",
+      "address": "500 Divisadero Street, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "sf-fillmore",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "romantic",
+        "social"
+      ],
+      "minutes": 120,
+      "dateScore": 8,
+      "summary": "Pianist Max Cowan plays funk, soul and New Orleans grooves at Madrone Art Bar.",
+      "url": "https://madroneartbar.com/event/max-cowan-20-2025-12-05/2027-01-01/",
+      "source": "madrone-art-bar",
+      "sponsored": false,
+      "firstSeen": "2027-01-01"
+    },
+    {
       "id": "ev-79d54fb81b",
       "kind": "dance",
       "title": "Music For The Masses: Dark 80s New Wave / New Year's Nite 2027",
@@ -1406,6 +695,40 @@
       "source": "funcheap",
       "sponsored": false,
       "firstSeen": "2026-12-30"
+    },
+    {
+      "id": "ev-757c008bb6",
+      "kind": "dance",
+      "title": "SHAKE & POP",
+      "occurrences": [
+        {
+          "start": "2027-01-02T05:00:00.000Z"
+        }
+      ],
+      "venue": "Madrone Art Bar",
+      "address": "500 Divisadero Street, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "sf-fillmore",
+      "cost": {
+        "free": true,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "active"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "DJ Illborn spins pop, disco, house and indie dance at Madrone Art Bar, no cover.",
+      "url": "https://madroneartbar.com/event/shake-pop-5/",
+      "source": "madrone-art-bar",
+      "sponsored": false,
+      "firstSeen": "2027-01-01"
     },
     {
       "id": "ev-dbbc01811a",
@@ -1478,6 +801,41 @@
       "source": "gardens-of-golden-gate-park",
       "sponsored": false,
       "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "ev-70c2e7dcd3",
+      "kind": "game-cafe",
+      "title": "Madrone x Gamescape: Monthly Game Night",
+      "occurrences": [
+        {
+          "start": "2027-01-03T00:00:00.000Z",
+          "end": "2027-01-03T03:00:00.000Z"
+        }
+      ],
+      "venue": "Madrone Art Bar",
+      "address": "500 Divisadero Street, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "sf-fillmore",
+      "cost": {
+        "free": true,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": true,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "chill"
+      ],
+      "minutes": 180,
+      "dateScore": 8,
+      "summary": "Free monthly game night at Madrone with party games, chess and puzzles, 21 and over.",
+      "url": "https://madroneartbar.com/event/madrone-x-gamescape-monthly-game-night-2026-11-07-2027-01-02/",
+      "source": "madrone-art-bar",
+      "sponsored": false,
+      "firstSeen": "2027-01-01"
     },
     {
       "id": "ev-0afcce1b10",
@@ -1662,6 +1020,74 @@
       "firstSeen": "2026-12-19"
     },
     {
+      "id": "ev-ff27465142",
+      "kind": "dance",
+      "title": "Pop Life",
+      "occurrences": [
+        {
+          "start": "2027-01-03T05:00:00.000Z"
+        }
+      ],
+      "venue": "Madrone Art Bar",
+      "address": "500 Divisadero Street, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "sf-fillmore",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "active"
+      ],
+      "minutes": 285,
+      "dateScore": 6,
+      "summary": "Monthly music video party with pop, disco, soul and hip-hop, 21 and over.",
+      "url": "https://madroneartbar.com/event/pop-life-2027-01-02/",
+      "source": "madrone-art-bar",
+      "sponsored": false,
+      "firstSeen": "2027-01-01"
+    },
+    {
+      "id": "ev-f36c8d461a",
+      "kind": "theater",
+      "title": "APOCALYPSE SUNDAY",
+      "occurrences": [
+        {
+          "start": "2027-01-03T12:00:00.000Z"
+        }
+      ],
+      "venue": "Madrone Art Bar",
+      "address": "500 Divisadero Street, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "sf-fillmore",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "adventurous"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "Variety show of horrorbilly songs, murder ballads and dark comedy at Madrone Art Bar.",
+      "url": "https://madroneartbar.com/event/apocalypse-sunday-14-2025-12-07-2026-07-05-2027-01-03/",
+      "source": "madrone-art-bar",
+      "sponsored": false,
+      "firstSeen": "2027-01-01"
+    },
+    {
       "id": "ev-26b9dfdb4a",
       "kind": "guided-walk",
       "title": "Birding in the Garden with Golden Gate Bird Alliance",
@@ -1745,6 +1171,7 @@
         }
       ],
       "venue": "SFMOMA",
+      "address": "151 3rd. Street, San Francisco",
       "city": "San Francisco",
       "neighborhood": null,
       "zone": "sf-soma",
@@ -1918,6 +1345,47 @@
       "firstSeen": "2026-12-16"
     },
     {
+      "id": "ev-0d906afd71",
+      "kind": "live-music-free",
+      "title": "SUNDAY B3 SESSIONS",
+      "occurrences": [
+        {
+          "start": "2027-01-04T05:00:00.000Z"
+        },
+        {
+          "start": "2027-01-11T05:00:00.000Z"
+        },
+        {
+          "start": "2027-01-18T05:00:00.000Z"
+        }
+      ],
+      "venue": "Madrone Art Bar",
+      "address": "500 Divisadero Street, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "sf-fillmore",
+      "cost": {
+        "free": true,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "romantic",
+        "social",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "Swinging soul jazz from 9pm to close, followed by a jam session, with no cover.",
+      "url": "https://madroneartbar.com/event/spikes-open-mic-sunday-b3-sessions-2025-11-23/2027-01-03/",
+      "source": "madrone-art-bar",
+      "sponsored": false,
+      "firstSeen": "2027-01-01"
+    },
+    {
       "id": "ev-afabd85f91",
       "kind": "live-music",
       "title": "Midnight blue organ trio",
@@ -2031,6 +1499,49 @@
       "firstSeen": "2026-12-28"
     },
     {
+      "id": "ev-0071fc710a",
+      "kind": "gallery-opening",
+      "title": "LIVE MODEL TUESDAY SKETCH",
+      "occurrences": [
+        {
+          "start": "2027-01-06T02:30:00.000Z",
+          "end": "2027-01-06T04:30:00.000Z"
+        },
+        {
+          "start": "2027-01-13T02:30:00.000Z",
+          "end": "2027-01-13T04:30:00.000Z"
+        },
+        {
+          "start": "2027-01-20T02:30:00.000Z",
+          "end": "2027-01-20T04:30:00.000Z"
+        }
+      ],
+      "venue": "Madrone Art Bar",
+      "address": "500 Divisadero Street, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "sf-fillmore",
+      "cost": {
+        "free": false,
+        "minPerPerson": 15,
+        "maxPerPerson": 15,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "cozy",
+        "social"
+      ],
+      "minutes": 120,
+      "dateScore": 6,
+      "summary": "Weekly live model sketch night with live music, bring your own materials for a $15 fee.",
+      "url": "https://madroneartbar.com/event/livemodelsketch-2026-06-23-2026-10-06-2026-11-03/2027-01-05/",
+      "source": "madrone-art-bar",
+      "sponsored": false,
+      "firstSeen": "2027-01-01"
+    },
+    {
       "id": "ev-79dce63d1d",
       "kind": "live-music",
       "title": "Fault Line Trio",
@@ -2065,6 +1576,45 @@
       "source": "dawn-club",
       "sponsored": false,
       "firstSeen": "2026-12-22"
+    },
+    {
+      "id": "ev-1bfc1cacc2",
+      "kind": "live-music",
+      "title": "Karaoke",
+      "occurrences": [
+        {
+          "start": "2027-01-06T05:30:00.000Z"
+        },
+        {
+          "start": "2027-01-13T05:30:00.000Z"
+        },
+        {
+          "start": "2027-01-20T05:30:00.000Z"
+        }
+      ],
+      "venue": "Madrone Art Bar",
+      "address": "500 Divisadero Street, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "sf-fillmore",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "Karaoke night hosted by Lauren at Madrone Art Bar, music starts at 9:30pm.",
+      "url": "https://madroneartbar.com/event/glitter-tears-karaoke-18-2026-02-04-2026-02-04-2026-04-07-2026-04-21-2027-01-05/2027-01-05/",
+      "source": "madrone-art-bar",
+      "sponsored": false,
+      "firstSeen": "2027-01-01"
     },
     {
       "id": "ev-2693bcdfaa",
@@ -2137,6 +1687,41 @@
       "source": "funcheap",
       "sponsored": false,
       "firstSeen": "2026-12-28"
+    },
+    {
+      "id": "ev-8cb5f1c918",
+      "kind": "talk-lecture",
+      "title": "Big Brain: Beyond CSI: What Bones Reveal About Life and Death",
+      "occurrences": [
+        {
+          "start": "2027-01-07T02:30:00.000Z",
+          "end": "2027-01-07T04:30:00.000Z"
+        }
+      ],
+      "venue": "Madrone Art Bar",
+      "address": "500 Divisadero Street, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "sf-fillmore",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "chill",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "Interactive talk on what bones reveal about how people lived and died.",
+      "url": "https://madroneartbar.com/event/jerome-clay-2-2025-12-03-2026-02-04-2027-01-06/",
+      "source": "madrone-art-bar",
+      "sponsored": false,
+      "firstSeen": "2027-01-01"
     },
     {
       "id": "ev-331a323435",
@@ -2254,6 +1839,45 @@
       "firstSeen": "2026-12-31"
     },
     {
+      "id": "ev-b04d374841",
+      "kind": "dance",
+      "title": "MADRONE OPEN DECKS",
+      "occurrences": [
+        {
+          "start": "2027-01-07T05:30:00.000Z"
+        },
+        {
+          "start": "2027-01-14T05:30:00.000Z"
+        },
+        {
+          "start": "2027-01-21T05:30:00.000Z"
+        }
+      ],
+      "venue": "Madrone Art Bar",
+      "address": "500 Divisadero Street, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "sf-fillmore",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "Weekly late-night open decks where local DJs take turns spinning at Madrone.",
+      "url": "https://madroneartbar.com/event/madrone-open-decks/2027-01-06/",
+      "source": "madrone-art-bar",
+      "sponsored": false,
+      "firstSeen": "2027-01-01"
+    },
+    {
       "id": "ev-63bc9302a4",
       "kind": "seasonal",
       "title": "Matt Passmore: Tied / Untied",
@@ -2277,6 +1901,10 @@
         {
           "start": "2027-01-11T08:00:00.000Z",
           "end": "2027-01-12T07:59:00.000Z"
+        },
+        {
+          "start": "2027-01-12T08:00:00.000Z",
+          "end": "2027-01-13T07:59:00.000Z"
         }
       ],
       "venue": "Fort Mason Center",
@@ -2412,6 +2040,41 @@
       "firstSeen": "2026-12-18"
     },
     {
+      "id": "ev-4267340f53",
+      "kind": "dance",
+      "title": "Brazilian Wax",
+      "occurrences": [
+        {
+          "start": "2027-01-08T02:00:00.000Z",
+          "end": "2027-01-08T05:00:00.000Z"
+        }
+      ],
+      "venue": "Madrone Art Bar",
+      "address": "500 Divisadero Street, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "sf-fillmore",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "active"
+      ],
+      "minutes": 180,
+      "dateScore": 7,
+      "summary": "DJs spin tropical grooves and rare Brazilian tracks on vinyl at Madrone.",
+      "url": "https://madroneartbar.com/event/brazilian-wax-2-2026-02-11-2026-07-08-2026-11-05-2027-01-07/2027-01-07/",
+      "source": "madrone-art-bar",
+      "sponsored": false,
+      "firstSeen": "2027-01-01"
+    },
+    {
       "id": "ev-8d55f8bda2",
       "kind": "talk-lecture",
       "title": "Kitchen Table featuring Adrienne Chung, Azucena Rasilla, & Genny Lim",
@@ -2487,6 +2150,40 @@
       "firstSeen": "2026-12-22"
     },
     {
+      "id": "ev-a3b2fed56f",
+      "kind": "dance",
+      "title": "Brazilian Disco",
+      "occurrences": [
+        {
+          "start": "2027-01-08T05:30:00.000Z"
+        }
+      ],
+      "venue": "Madrone Art Bar",
+      "address": "500 Divisadero Street, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "sf-fillmore",
+      "cost": {
+        "free": true,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "active"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "DJ Veesh spins vintage Brazilian disco, funk, samba and soul at Madrone, no cover.",
+      "url": "https://madroneartbar.com/event/brazilian-disco-7-2026-11-05-2027-01-07/2027-01-07/",
+      "source": "madrone-art-bar",
+      "sponsored": false,
+      "firstSeen": "2027-01-01"
+    },
+    {
       "id": "ev-38dffe685d",
       "kind": "botanical-garden",
       "title": "Ask A Master Gardener",
@@ -2498,6 +2195,10 @@
         {
           "start": "2027-01-15T18:30:00.000Z",
           "end": "2027-01-15T21:30:00.000Z"
+        },
+        {
+          "start": "2027-01-22T18:30:00.000Z",
+          "end": "2027-01-22T21:30:00.000Z"
         }
       ],
       "venue": "Helen Crocker Russell Library of Horticulture",
@@ -2557,6 +2258,41 @@
       "source": "funcheap",
       "sponsored": false,
       "firstSeen": "2026-12-28"
+    },
+    {
+      "id": "ev-5e90167c48",
+      "kind": "live-music",
+      "title": "Josh Gelfand",
+      "occurrences": [
+        {
+          "start": "2027-01-09T02:30:00.000Z",
+          "end": "2027-01-09T04:30:00.000Z"
+        }
+      ],
+      "venue": "Madrone Art Bar",
+      "address": "500 Divisadero Street, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "sf-fillmore",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "chill",
+        "romantic"
+      ],
+      "minutes": 120,
+      "dateScore": 6,
+      "summary": "Pianist Josh Gelfand plays a mix of crowd-pleasing songs at Madrone Art Bar.",
+      "url": "https://madroneartbar.com/event/josh-gelfand-26/2027-01-08/",
+      "source": "madrone-art-bar",
+      "sponsored": false,
+      "firstSeen": "2027-01-01"
     },
     {
       "id": "ev-487ef8f328",
@@ -2721,6 +2457,40 @@
       "firstSeen": "2026-12-31"
     },
     {
+      "id": "ev-cb4cd613d4",
+      "kind": "dance",
+      "title": "Hella Cheese",
+      "occurrences": [
+        {
+          "start": "2027-01-09T05:30:00.000Z"
+        }
+      ],
+      "venue": "Madrone Art Bar",
+      "address": "500 Divisadero Street, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "sf-fillmore",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "active"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "Second Friday DJ night of cheesy and guilty-pleasure hits from all eras, $10 entry.",
+      "url": "https://madroneartbar.com/event/hella-cheese-2022-02-11-2026-04-10-2026-07-10-2027-01-08/",
+      "source": "madrone-art-bar",
+      "sponsored": false,
+      "firstSeen": "2027-01-01"
+    },
+    {
       "id": "ev-b2f53516f8",
       "kind": "seasonal",
       "title": "Zumba and Shake The Fog",
@@ -2826,6 +2596,41 @@
       "firstSeen": "2026-12-28"
     },
     {
+      "id": "ev-344c29ca62",
+      "kind": "dance",
+      "title": "HEAVY SOUNDS",
+      "occurrences": [
+        {
+          "start": "2027-01-10T03:00:00.000Z",
+          "end": "2027-01-10T05:00:00.000Z"
+        }
+      ],
+      "venue": "Madrone Art Bar",
+      "address": "500 Divisadero Street, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "sf-fillmore",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "chill",
+        "social"
+      ],
+      "minutes": 120,
+      "dateScore": 6,
+      "summary": "DJ KeyBumps spins rare blues, soul and rock n roll vinyl, with happy hour first.",
+      "url": "https://madroneartbar.com/event/heavy-sounds-2025-12-13/2027-01-09/",
+      "source": "madrone-art-bar",
+      "sponsored": false,
+      "firstSeen": "2027-01-01"
+    },
+    {
       "id": "ev-344b4d31dd",
       "kind": "comedy-show",
       "title": "\"Mortified Live\" 21st Anniversary Show at Sketchfest",
@@ -2901,6 +2706,77 @@
       "firstSeen": "2026-12-19"
     },
     {
+      "id": "ev-dcf95e540b",
+      "kind": "live-music",
+      "title": "Victor Little's Big Hit",
+      "occurrences": [
+        {
+          "start": "2027-01-10T04:30:00.000Z",
+          "end": "2027-01-10T07:59:00.000Z"
+        }
+      ],
+      "venue": "Local Edition",
+      "address": "691 Market St, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "san-francisco",
+      "lat": 37.78757,
+      "lng": -122.4032,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "romantic",
+        "social"
+      ],
+      "minutes": 240,
+      "dateScore": 8,
+      "summary": "Victor Little's Big Hit is a late night show with a rotating roster of veteran musicians.",
+      "url": "https://www.localeditionsf.com/music-calendar/2026/5/23/victor-little-amp-band-8gwx5-5nhpf-9nchd-tc35m-9c9y9-t843f-39b2j",
+      "source": "local-edition",
+      "sponsored": false,
+      "firstSeen": "2027-01-01"
+    },
+    {
+      "id": "ev-7aefadfcde",
+      "kind": "dance",
+      "title": "STRAIGHTEN IT OUT",
+      "occurrences": [
+        {
+          "start": "2027-01-10T05:00:00.000Z"
+        }
+      ],
+      "venue": "Madrone Art Bar",
+      "address": "500 Divisadero Street, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "sf-fillmore",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "active"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "Every second Saturday, residents DJ hip-hop, R&B, classics and remixes, 21 and over.",
+      "url": "https://madroneartbar.com/event/straighten-it-out-2025-12-13-2027-01-09/",
+      "source": "madrone-art-bar",
+      "sponsored": false,
+      "firstSeen": "2027-01-01"
+    },
+    {
       "id": "ev-dd82cde218",
       "kind": "live-music",
       "title": "2nd Sunday Serenades",
@@ -2970,6 +2846,41 @@
       "source": "bird-and-beckett",
       "sponsored": false,
       "firstSeen": "2026-12-20"
+    },
+    {
+      "id": "ev-a009f13d93",
+      "kind": "talk-lecture",
+      "title": "Kaleido SF Presents After Hours: Part III",
+      "occurrences": [
+        {
+          "start": "2027-01-11T02:00:00.000Z",
+          "end": "2027-01-11T05:00:00.000Z"
+        }
+      ],
+      "venue": "Madrone Art Bar",
+      "address": "500 Divisadero Street, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "sf-fillmore",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": true,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "romantic"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "Open mic storytelling night inspired by The Moth, fundraising for Bay Area Music Project.",
+      "url": "https://madroneartbar.com/event/kaleido-sf-presents-after-hours-part-iii/",
+      "source": "madrone-art-bar",
+      "sponsored": false,
+      "firstSeen": "2027-01-01"
     },
     {
       "id": "ev-ecfd9ddd43",
@@ -3229,6 +3140,41 @@
       "firstSeen": "2026-12-18"
     },
     {
+      "id": "ev-44089e8f50",
+      "kind": "game-cafe",
+      "title": "Monthly Trivia Night",
+      "occurrences": [
+        {
+          "start": "2027-01-14T03:00:00.000Z",
+          "end": "2027-01-14T05:00:00.000Z"
+        }
+      ],
+      "venue": "Madrone Art Bar",
+      "address": "500 Divisadero Street, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "sf-fillmore",
+      "cost": {
+        "free": true,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": true,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "Free monthly trivia at Madrone with mixed categories, drinks and prizes.",
+      "url": "https://madroneartbar.com/event/monthly-trivia-night-2027-01-13/",
+      "source": "madrone-art-bar",
+      "sponsored": false,
+      "firstSeen": "2027-01-01"
+    },
+    {
       "id": "ev-e96bfd9dc6",
       "kind": "comedy-show",
       "title": "Secret Guest List: Cobb's Free Comedy Nights",
@@ -3381,6 +3327,76 @@
       "firstSeen": "2026-12-15"
     },
     {
+      "id": "ev-3539cda2ad",
+      "kind": "gallery-opening",
+      "title": "ARTVENT Holiday Art Show - Closing Reception",
+      "occurrences": [
+        {
+          "start": "2027-01-15T02:00:00.000Z",
+          "end": "2027-01-15T04:00:00.000Z"
+        }
+      ],
+      "venue": "Madrone Art Bar",
+      "address": "500 Divisadero Street, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "sf-fillmore",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "Closing reception for a holiday art show with 25 Bay Area artists and a drink.",
+      "url": "https://madroneartbar.com/event/artvent-holiday-art-show-closing-reception/",
+      "source": "madrone-art-bar",
+      "sponsored": false,
+      "firstSeen": "2027-01-01"
+    },
+    {
+      "id": "ev-5368d87f33",
+      "kind": "live-music-free",
+      "title": "Kitten on The Keys",
+      "occurrences": [
+        {
+          "start": "2027-01-15T02:30:00.000Z",
+          "end": "2027-01-15T04:30:00.000Z"
+        }
+      ],
+      "venue": "Madrone Art Bar",
+      "address": "500 Divisadero Street, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "sf-fillmore",
+      "cost": {
+        "free": true,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "chill",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 9,
+      "summary": "Bay Area pianist and singer plays kitschy cabaret, bawdy blues and forgotten gems during happy hour.",
+      "url": "https://madroneartbar.com/event/kitten-on-the-keys-7-2025-12-11-2026-07-09/2027-01-14/",
+      "source": "madrone-art-bar",
+      "sponsored": false,
+      "firstSeen": "2027-01-01"
+    },
+    {
       "id": "ev-2c040d0d34",
       "kind": "live-music",
       "title": "Freddie Bryant, solo guitar",
@@ -3455,6 +3471,40 @@
       "firstSeen": "2026-12-22"
     },
     {
+      "id": "ev-b5b9662a1c",
+      "kind": "dance",
+      "title": "2-Step THURSDAY with VEOTIS",
+      "occurrences": [
+        {
+          "start": "2027-01-15T05:30:00.000Z"
+        }
+      ],
+      "venue": "Madrone Art Bar",
+      "address": "500 Divisadero Street, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "sf-fillmore",
+      "cost": {
+        "free": true,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "active"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "Thursday night live soul, jazz and funk with a 2-step dance set, no cover charge.",
+      "url": "https://madroneartbar.com/event/2-step-thursday-with-veotis-2-2026-09-10-2027-01-14/",
+      "source": "madrone-art-bar",
+      "sponsored": false,
+      "firstSeen": "2027-01-01"
+    },
+    {
       "id": "ev-68d801bbc3",
       "kind": "botanical-garden",
       "title": "Blue Muse & The Celestial Voice: Sound Bath Experience",
@@ -3491,6 +3541,41 @@
       "source": "gardens-of-golden-gate-park",
       "sponsored": false,
       "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "ev-35ca5b5529",
+      "kind": "live-music-free",
+      "title": "Aaron Hammerman",
+      "occurrences": [
+        {
+          "start": "2027-01-16T02:30:00.000Z",
+          "end": "2027-01-16T04:30:00.000Z"
+        }
+      ],
+      "venue": "Madrone Art Bar",
+      "address": "500 Divisadero Street, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "sf-fillmore",
+      "cost": {
+        "free": true,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 9,
+      "summary": "Boogie, barrelhouse and early R and B played by a roots piano man, no cover.",
+      "url": "https://madroneartbar.com/event/the-deep-basement-shakers-2026-01-22-2026-03-26-2026-08-27-2027-01-28/",
+      "source": "madrone-art-bar",
+      "sponsored": false,
+      "firstSeen": "2027-01-01"
     },
     {
       "id": "ev-066771103a",
@@ -3567,6 +3652,41 @@
       "firstSeen": "2026-12-31"
     },
     {
+      "id": "ev-e5e39d4826",
+      "kind": "dance",
+      "title": "WILD CARD",
+      "occurrences": [
+        {
+          "start": "2027-01-16T05:00:00.000Z",
+          "end": "2027-01-16T07:30:00.000Z"
+        }
+      ],
+      "venue": "Madrone Art Bar",
+      "address": "500 Divisadero Street, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "sf-fillmore",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "active"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "DJs spin hip hop, funk and dance jams for a drinks-and-dancing night, 21 and up with a ten dollar cover.",
+      "url": "https://madroneartbar.com/event/wild-card-2026-04-17-2027-01-15/",
+      "source": "madrone-art-bar",
+      "sponsored": false,
+      "firstSeen": "2027-01-01"
+    },
+    {
       "id": "ev-8c35ffb451",
       "kind": "talk-lecture",
       "title": "SF BAY AREA TATREEZ CIRCLE",
@@ -3636,6 +3756,41 @@
       "source": "funcheap",
       "sponsored": false,
       "firstSeen": "2026-12-18"
+    },
+    {
+      "id": "ev-ef6efc601d",
+      "kind": "live-music",
+      "title": "Jim Washington",
+      "occurrences": [
+        {
+          "start": "2027-01-17T02:30:00.000Z",
+          "end": "2027-01-17T04:30:00.000Z"
+        }
+      ],
+      "venue": "Madrone Art Bar",
+      "address": "500 Divisadero Street, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "sf-fillmore",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "romantic",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "Jazz piano set at a bar during an early evening happy hour slot.",
+      "url": "https://madroneartbar.com/event/jim-washington-6-2025-12-20-2026-06-20-2026-07-18-2026-08-15/2027-01-16/",
+      "source": "madrone-art-bar",
+      "sponsored": false,
+      "firstSeen": "2027-01-01"
     },
     {
       "id": "ev-a0af1a42b6",
@@ -3747,6 +3902,40 @@
       "source": "local-edition",
       "sponsored": false,
       "firstSeen": "2026-12-31"
+    },
+    {
+      "id": "ev-9ca6468fe5",
+      "kind": "dance",
+      "title": "FRINGE: THE INDIE ROCK DANCE PARTY",
+      "occurrences": [
+        {
+          "start": "2027-01-17T05:00:00.000Z"
+        }
+      ],
+      "venue": "Madrone Art Bar",
+      "address": "500 Divisadero Street, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "sf-fillmore",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "active"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "Monthly indie music video dance party with DJs, free swag and indie hits from the 2000s on.",
+      "url": "https://madroneartbar.com/event/fringe-the-indie-rock-dance-party-9-2021-08-21-2026-02-21-2026-04-18-2026-08-15-2027-01-16/",
+      "source": "madrone-art-bar",
+      "sponsored": false,
+      "firstSeen": "2027-01-01"
     },
     {
       "id": "ev-5d0f3154a9",
@@ -3894,6 +4083,41 @@
       "firstSeen": "2026-12-27"
     },
     {
+      "id": "ev-8251646020",
+      "kind": "talk-lecture",
+      "title": "Thirst Draft: Write Drunk, Edit Never",
+      "occurrences": [
+        {
+          "start": "2027-01-18T02:00:00.000Z",
+          "end": "2027-01-18T05:00:00.000Z"
+        }
+      ],
+      "venue": "Madrone Art Bar",
+      "address": "500 Divisadero Street, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "sf-fillmore",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "cozy"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "Writers get one shared prompt, write on the spot with drinks, and may sign up to read on stage.",
+      "url": "https://madroneartbar.com/event/thirst-draft-write-drunk-edit-never-4-2026-12-20-2027-01-17/2027-01-17/",
+      "source": "madrone-art-bar",
+      "sponsored": false,
+      "firstSeen": "2027-01-01"
+    },
+    {
       "id": "ev-7667ed438b",
       "kind": "talk-lecture",
       "title": "Tate Swindell/Thomas Antonic on Allen Ginsberg/William Burroughs",
@@ -4038,6 +4262,41 @@
       "firstSeen": "2026-12-18"
     },
     {
+      "id": "ev-2281832d46",
+      "kind": "seasonal",
+      "title": "Madrone x SFPL: Blind Book Art Challenge",
+      "occurrences": [
+        {
+          "start": "2027-01-21T02:00:00.000Z",
+          "end": "2027-01-21T04:00:00.000Z"
+        }
+      ],
+      "venue": "Madrone Art Bar",
+      "address": "500 Divisadero Street, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "sf-fillmore",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "romantic",
+        "cozy"
+      ],
+      "minutes": 90,
+      "dateScore": 7,
+      "summary": "Valentine's-themed night where you pick a library romance book and make art from its first page.",
+      "url": "https://madroneartbar.com/event/madrone-x-sfpl-blind-book-art-challenge-2/",
+      "source": "madrone-art-bar",
+      "sponsored": false,
+      "firstSeen": "2027-01-01"
+    },
+    {
       "id": "ev-ecd9603799",
       "kind": "talk-lecture",
       "title": "Novelists Elaine Elinson and Monona Wali in conversation",
@@ -4110,6 +4369,41 @@
       "source": "dawn-club",
       "sponsored": false,
       "firstSeen": "2026-12-22"
+    },
+    {
+      "id": "ev-0b8f4fbfe9",
+      "kind": "gallery-opening",
+      "title": "Madrone Artist Grant Showcase #2: Opening Reception",
+      "occurrences": [
+        {
+          "start": "2027-01-22T02:00:00.000Z",
+          "end": "2027-01-22T05:00:00.000Z"
+        }
+      ],
+      "venue": "Madrone Art Bar",
+      "address": "500 Divisadero Street, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "sf-fillmore",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 8,
+      "summary": "Opening reception meeting the artists of the winter showcase, with drinks and new work on the walls.",
+      "url": "https://madroneartbar.com/event/madrone-artist-grant-showcase-2-opening-reception/",
+      "source": "madrone-art-bar",
+      "sponsored": false,
+      "firstSeen": "2027-01-01"
     },
     {
       "id": "ev-f267e99e2e",
@@ -4268,6 +4562,41 @@
       "firstSeen": "2026-12-25"
     },
     {
+      "id": "ev-8b7a715dc6",
+      "kind": "dance",
+      "title": "WeWorkHere",
+      "occurrences": [
+        {
+          "start": "2027-01-22T05:00:00.000Z",
+          "end": "2027-01-22T07:00:00.000Z"
+        }
+      ],
+      "venue": "Madrone Art Bar",
+      "address": "500 Divisadero Street, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "sf-fillmore",
+      "cost": {
+        "free": true,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "active"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "Bar staff DJ house, techno and club music at a bar night, no cover charge.",
+      "url": "https://madroneartbar.com/event/weworkhere-18/2027-01-21/",
+      "source": "madrone-art-bar",
+      "sponsored": false,
+      "firstSeen": "2027-01-01"
+    },
+    {
       "id": "ev-a23fe14e40",
       "kind": "theater",
       "title": "Pro Women's Volleyball: SF Signal vs. Madison",
@@ -4350,6 +4679,42 @@
       "source": "funcheap",
       "sponsored": false,
       "firstSeen": "2026-12-26"
+    },
+    {
+      "id": "ev-31991722c7",
+      "kind": "live-music",
+      "title": "Red Rabbit Trio",
+      "occurrences": [
+        {
+          "start": "2027-01-23T03:30:00.000Z"
+        }
+      ],
+      "venue": "Bird & Beckett Books & Records",
+      "address": "653 Chenery Street, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "sf-glen-park",
+      "lat": 37.7344,
+      "lng": -122.43298,
+      "cost": {
+        "free": false,
+        "minPerPerson": 20,
+        "maxPerPerson": 20,
+        "note": null
+      },
+      "rsvpRequired": true,
+      "setting": "inside",
+      "vibes": [
+        "romantic",
+        "cozy"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "Jazz trio with saxophone, Hammond organ and drums playing at a neighborhood bookstore.",
+      "url": "https://birdbeckett.com/event/red-rabbit-trio/",
+      "source": "bird-and-beckett",
+      "sponsored": false,
+      "firstSeen": "2027-01-01"
     },
     {
       "id": "ev-49c858f41b",
@@ -4543,6 +4908,43 @@
       "source": "dawn-club",
       "sponsored": false,
       "firstSeen": "2026-12-23"
+    },
+    {
+      "id": "ev-02fc28a4db",
+      "kind": "live-music",
+      "title": "My Blue Soul",
+      "occurrences": [
+        {
+          "start": "2027-01-24T04:00:00.000Z",
+          "end": "2027-01-24T07:30:00.000Z"
+        }
+      ],
+      "venue": "Local Edition",
+      "address": "691 Market St, San Francisco",
+      "city": "San Francisco",
+      "neighborhood": null,
+      "zone": "san-francisco",
+      "lat": 37.78757,
+      "lng": -122.4032,
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "romantic",
+        "social"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "An original and cover band plays soul hits from the 1960s through the 2000s.",
+      "url": "https://www.localeditionsf.com/music-calendar/2022/12/31/my-blue-soul-exw57-g2ba9-asp3z-e57cn-rjd7a",
+      "source": "local-edition",
+      "sponsored": false,
+      "firstSeen": "2027-01-01"
     },
     {
       "id": "ev-6050125481",
@@ -5315,6 +5717,119 @@
       "source": "funcheap",
       "sponsored": false,
       "firstSeen": "2026-12-18"
+    },
+    {
+      "id": "ev-076ec4a1f6",
+      "kind": "art-walk",
+      "title": "South First Fridays Art Walk",
+      "occurrences": [
+        {
+          "start": "2027-03-06T01:00:00.000Z",
+          "end": "2027-03-06T05:00:00.000Z"
+        },
+        {
+          "start": "2027-04-02T07:00:00.000Z"
+        }
+      ],
+      "venue": "SoFA District (San Jose)",
+      "address": "South First Street and William Street, San Jose",
+      "city": "San Jose",
+      "neighborhood": null,
+      "zone": "san-jose",
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "either",
+      "vibes": [
+        "social",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 9,
+      "summary": "Monthly First Friday art walk in San Jose with live music and shopping.",
+      "url": "https://sf.funcheap.com/south-first-fridays-art-walk-san-jose-158/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2027-01-01"
+    },
+    {
+      "id": "ev-aab63cb0d7",
+      "kind": "art-walk",
+      "title": "Oakland Art Murmur",
+      "occurrences": [
+        {
+          "start": "2027-03-06T02:00:00.000Z",
+          "end": "2027-03-06T05:00:00.000Z"
+        },
+        {
+          "start": "2027-04-02T07:00:00.000Z"
+        }
+      ],
+      "venue": "Broadway/Telegraph",
+      "address": "Grand and Broadway, Oakland",
+      "city": "Oakland",
+      "neighborhood": null,
+      "zone": "oakland",
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "either",
+      "vibes": [
+        "social",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 9,
+      "summary": "Free first Friday art walk in Oakland with galleries, block parties and theater.",
+      "url": "https://sf.funcheap.com/oakland-art-murmur-first-fridays-art-walk-139/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2027-01-01"
+    },
+    {
+      "id": "ev-4344946547",
+      "kind": "free-museum-day",
+      "title": "History Museum: Free First Fridays",
+      "occurrences": [
+        {
+          "start": "2027-03-05T18:00:00.000Z",
+          "end": "2027-03-06T00:00:00.000Z"
+        },
+        {
+          "start": "2027-04-02T07:00:00.000Z"
+        }
+      ],
+      "venue": "History Museum",
+      "address": "2200 Broadway Street, Redwood City",
+      "city": "Redwood City",
+      "neighborhood": null,
+      "zone": "redwood-city",
+      "cost": {
+        "free": true,
+        "minPerPerson": 0,
+        "maxPerPerson": 0,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 7,
+      "summary": "The History Museum in Redwood City is free on first Fridays.",
+      "url": "https://sf.funcheap.com/history-museum-free-first-fridays-redwood-city-141/",
+      "source": "funcheap",
+      "sponsored": false,
+      "firstSeen": "2027-01-01"
     },
     {
       "id": "ev-ae453e2586",

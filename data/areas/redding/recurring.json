@@ -616,7 +616,7 @@
     ],
     "minutes": 120,
     "exceptions": [],
-    "lastConfirmed": "2026-12-13",
+    "lastConfirmed": "2027-01-01",
     "confirmPattern": "black light",
     "summary": "Black light bowling on Sunday night.",
     "note": "Sunday 9 to 11pm (Friday and Saturday too, later).",
@@ -631,7 +631,10 @@
     "endTime": "23:00",
     "monthsOff": [],
     "seasonStart": null,
-    "seasonEnd": null
+    "seasonEnd": null,
+    "confirmedDates": [
+      "2027-01-01"
+    ]
   },
   {
     "id": "poetry-open-mic-shasta-arts",

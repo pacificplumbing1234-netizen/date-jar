@@ -1,86 +1,18 @@
 {
-  "generatedAt": "2026-12-31T19:50:25.621Z",
+  "generatedAt": "2027-01-01T19:51:24.142Z",
   "events": [
     {
-      "id": "ev-35452366a4",
-      "kind": "seasonal",
-      "title": "Noon Year's Eve",
+      "id": "ev-49bdbea0f5",
+      "kind": "art-walk",
+      "title": "First Fridays in Downtown Redding",
       "occurrences": [
         {
-          "start": "2026-12-31T08:00:00.000Z"
-        }
-      ],
-      "venue": "Turtle Bay Exploration Park",
-      "city": "Redding",
-      "neighborhood": null,
-      "zone": "rd-turtle-bay",
-      "lat": 40.58878,
-      "lng": -122.37548,
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "either",
-      "vibes": [
-        "social",
-        "adventurous"
-      ],
-      "minutes": null,
-      "dateScore": 6,
-      "summary": "A daytime New Year's Eve celebration at Turtle Bay on December 31.",
-      "url": "https://visitredding.com/events-in-redding-ca/noon-years-eve/",
-      "source": "visitredding",
-      "sponsored": false,
-      "firstSeen": "2026-12-29"
-    },
-    {
-      "id": "ev-dec5747dd8",
-      "kind": "dance",
-      "title": "DeVine's Old Hollywood NYE Party",
-      "occurrences": [
-        {
-          "start": "2026-12-31T08:00:00.000Z"
-        }
-      ],
-      "venue": "DeVINE",
-      "city": "Redding",
-      "neighborhood": null,
-      "zone": "rd-redding",
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social",
-        "romantic"
-      ],
-      "minutes": null,
-      "dateScore": 8,
-      "summary": "A New Year's Eve party themed around Old Hollywood at DeVINE in Redding.",
-      "url": "https://visitredding.com/events-in-redding-ca/devines-old-hollywood-nye-party/",
-      "source": "visitredding",
-      "sponsored": false,
-      "firstSeen": "2026-12-30"
-    },
-    {
-      "id": "ev-aac14aad2d",
-      "kind": "seasonal",
-      "title": "New Year Nature Wreath Workshop",
-      "occurrences": [
-        {
-          "start": "2026-12-31T08:00:00.000Z"
+          "start": "2027-01-01T08:00:00.000Z"
         }
       ],
       "venue": null,
       "city": "Redding",
-      "neighborhood": null,
+      "neighborhood": "Downtown",
       "zone": "rd-redding",
       "cost": {
         "free": false,
@@ -91,159 +23,16 @@
       "rsvpRequired": false,
       "setting": "either",
       "vibes": [
-        "cozy",
-        "chill"
-      ],
-      "minutes": null,
-      "dateScore": 6,
-      "summary": "A hands-on workshop making a nature wreath to ring in the New Year.",
-      "url": "https://visitredding.com/events-in-redding-ca/new-year-nature-wreath-workshop/",
-      "source": "visitredding",
-      "sponsored": false,
-      "firstSeen": "2026-12-30"
-    },
-    {
-      "id": "ev-19835244ed",
-      "kind": "theater",
-      "title": "Diamonds Are Forever: A New Year's Eve Celebration",
-      "occurrences": [
-        {
-          "start": "2026-12-31T08:00:00.000Z"
-        }
-      ],
-      "venue": "Axiom Repertory Theatre",
-      "address": "2613 Bechelli Lane, Redding",
-      "city": "Redding",
-      "neighborhood": null,
-      "zone": "rd-downtown-redding",
-      "lat": 40.56952,
-      "lng": -122.36187,
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "romantic",
-        "social"
-      ],
-      "minutes": null,
-      "dateScore": 8,
-      "summary": "A New Year's Eve celebration staged by Axiom Repertory Theatre, a night out at the theater.",
-      "url": "https://visitredding.com/events-in-redding-ca/diamonds-are-forever-a-new-years-eve-celebration/",
-      "source": "visitredding",
-      "sponsored": false,
-      "firstSeen": "2026-12-31"
-    },
-    {
-      "id": "ev-4b39e77638",
-      "kind": "seasonal",
-      "title": "New Year's Eve \"House\" Party",
-      "occurrences": [
-        {
-          "start": "2026-12-31T08:00:00.000Z"
-        }
-      ],
-      "venue": "The Dip",
-      "city": "Redding",
-      "neighborhood": null,
-      "zone": "rd-redding",
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social"
-      ],
-      "minutes": null,
-      "dateScore": 6,
-      "summary": "A New Year's Eve house party at The Dip in Redding, with no other details given.",
-      "url": "https://visitredding.com/events-in-redding-ca/new-years-eve-house-party/",
-      "source": "visitredding",
-      "sponsored": false,
-      "firstSeen": "2026-12-31"
-    },
-    {
-      "id": "ev-af6f6e9f47",
-      "kind": "seasonal",
-      "title": "Cosmic New Year's Eve Party",
-      "occurrences": [
-        {
-          "start": "2026-12-31T08:00:00.000Z"
-        }
-      ],
-      "venue": "Win-River Event Center",
-      "city": "Redding",
-      "neighborhood": null,
-      "zone": "rd-redding",
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
-        "social"
-      ],
-      "minutes": null,
-      "dateScore": 6,
-      "summary": "A Cosmic New Year's Eve party at the Win-River Event Center in Redding.",
-      "url": "https://visitredding.com/events-in-redding-ca/cosmic-new-years-eve-party/",
-      "source": "visitredding",
-      "sponsored": false,
-      "firstSeen": "2026-12-31"
-    },
-    {
-      "id": "ev-c4e658ce16",
-      "kind": "game-cafe",
-      "title": "Magic the Gathering LFG Night",
-      "occurrences": [
-        {
-          "start": "2026-12-31T23:00:00.000Z",
-          "end": "2027-01-01T06:00:00.000Z"
-        },
-        {
-          "start": "2027-01-07T23:00:00.000Z",
-          "end": "2027-01-08T06:00:00.000Z"
-        },
-        {
-          "start": "2027-01-14T23:00:00.000Z",
-          "end": "2027-01-15T06:00:00.000Z"
-        }
-      ],
-      "venue": "Games and Brews",
-      "address": "6446 Westside Rd, Ste A, Redding",
-      "city": "Redding",
-      "neighborhood": null,
-      "zone": "rd-redding",
-      "cost": {
-        "free": false,
-        "minPerPerson": null,
-        "maxPerPerson": null,
-        "note": null
-      },
-      "rsvpRequired": false,
-      "setting": "inside",
-      "vibes": [
         "social",
         "chill"
       ],
       "minutes": null,
-      "dateScore": 6,
-      "summary": "A Magic: The Gathering night at Games and Brews where you can challenge a stranger.",
-      "url": "https://shastascout.org/event/games-and-brews/2026-12-17/",
-      "source": "shastascout",
+      "dateScore": 8,
+      "summary": "Monthly First Friday art walk in downtown Redding, held on January 1, 2027.",
+      "url": "https://visitredding.com/events-in-redding-ca/first-fridays-in-downtown-redding/",
+      "source": "visitredding",
       "sponsored": false,
-      "firstSeen": "2026-12-15"
+      "firstSeen": "2027-01-01"
     },
     {
       "id": "ev-3dd01fe9a1",
@@ -393,6 +182,45 @@
       "dateScore": 6,
       "summary": "A weekly morning walk along the river at Anderson River Park, all ages welcome.",
       "url": "https://shastascout.org/event/anderson-walking-club/2026-12-16/",
+      "source": "shastascout",
+      "sponsored": false,
+      "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "ev-c4e658ce16",
+      "kind": "game-cafe",
+      "title": "Magic the Gathering LFG Night",
+      "occurrences": [
+        {
+          "start": "2027-01-07T23:00:00.000Z",
+          "end": "2027-01-08T06:00:00.000Z"
+        },
+        {
+          "start": "2027-01-14T23:00:00.000Z",
+          "end": "2027-01-15T06:00:00.000Z"
+        }
+      ],
+      "venue": "Games and Brews",
+      "address": "6446 Westside Rd, Ste A, Redding",
+      "city": "Redding",
+      "neighborhood": null,
+      "zone": "rd-redding",
+      "cost": {
+        "free": false,
+        "minPerPerson": null,
+        "maxPerPerson": null,
+        "note": null
+      },
+      "rsvpRequired": false,
+      "setting": "inside",
+      "vibes": [
+        "social",
+        "chill"
+      ],
+      "minutes": null,
+      "dateScore": 6,
+      "summary": "A Magic: The Gathering night at Games and Brews where you can challenge a stranger.",
+      "url": "https://shastascout.org/event/games-and-brews/2026-12-17/",
       "source": "shastascout",
       "sponsored": false,
       "firstSeen": "2026-12-15"

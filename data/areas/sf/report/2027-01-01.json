@@ -1,0 +1,96 @@
+{
+  "date": "2027-01-01",
+  "area": "sf",
+  "startedAt": "2027-01-01T19:51:24.142Z",
+  "dry": false,
+  "model": "claude-haiku-5-5",
+  "tag": {
+    "input": 36,
+    "batches": 2,
+    "failedBatches": 0,
+    "skipped": 0,
+    "tagged": 36,
+    "kept": 35
+  },
+  "pages": {
+    "asked": 40,
+    "times": 4,
+    "prices": 2,
+    "places": 34,
+    "matched": 3,
+    "again": 7,
+    "off": 0,
+    "notAllowed": 0,
+    "failed": 0,
+    "waiting": 0
+  },
+  "counts": {
+    "inbox": 77,
+    "undated": 0,
+    "past": 6,
+    "tooFar": 18,
+    "hidden": 0,
+    "confirmedRules": 3,
+    "listings": 50
+  },
+  "newEvents": [
+    "9 [art-walk] South First Fridays Art Walk (san-jose)",
+    "7 [live-music] My Blue Soul (sf-financial-district)",
+    "8 [live-music] Victor Little's Big Hit (sf-financial-district)",
+    "9 [art-walk] Oakland Art Murmur (oakland)",
+    "7 [free-museum-day] History Museum: Free First Fridays (redwood-city)",
+    "8 [live-music] Max Cowan (sf-fillmore)",
+    "7 [dance] SHAKE & POP (sf-fillmore)",
+    "8 [game-cafe] Madrone x Gamescape: Monthly Game Night (sf-fillmore)",
+    "6 [dance] Pop Life (sf-fillmore)",
+    "8 [theater] APOCALYPSE SUNDAY (sf-fillmore)",
+    "8 [live-music-free] SUNDAY B3 SESSIONS (sf-fillmore)",
+    "6 [gallery-opening] LIVE MODEL TUESDAY SKETCH (sf-fillmore)",
+    "6 [live-music] Karaoke (sf-fillmore)",
+    "8 [talk-lecture] Big Brain: Beyond CSI: What Bones Reveal About Life and Death (sf-fillmore)",
+    "6 [dance] MADRONE OPEN DECKS (sf-fillmore)",
+    "7 [dance] Brazilian Wax (sf-fillmore)",
+    "7 [dance] Brazilian Disco (sf-fillmore)",
+    "6 [live-music] Josh Gelfand (sf-fillmore)",
+    "6 [dance] Hella Cheese (sf-fillmore)",
+    "6 [dance] HEAVY SOUNDS (sf-fillmore)",
+    "6 [dance] STRAIGHTEN IT OUT (sf-fillmore)",
+    "7 [talk-lecture] Kaleido SF Presents After Hours: Part III (sf-fillmore)",
+    "7 [game-cafe] Monthly Trivia Night (sf-fillmore)",
+    "7 [gallery-opening] ARTVENT Holiday Art Show - Closing Reception (sf-fillmore)",
+    "9 [live-music-free] Kitten on The Keys (sf-fillmore)",
+    "8 [dance] 2-Step THURSDAY with VEOTIS (sf-fillmore)",
+    "9 [live-music-free] Aaron Hammerman (sf-fillmore)",
+    "6 [dance] WILD CARD (sf-fillmore)",
+    "7 [live-music] Jim Washington (sf-fillmore)",
+    "8 [dance] FRINGE: THE INDIE ROCK DANCE PARTY (sf-fillmore)",
+    "7 [talk-lecture] Thirst Draft: Write Drunk, Edit Never (sf-fillmore)",
+    "7 [seasonal] Madrone x SFPL: Blind Book Art Challenge (sf-fillmore)",
+    "8 [gallery-opening] Madrone Artist Grant Showcase #2: Opening Reception (sf-fillmore)",
+    "7 [dance] WeWorkHere (sf-fillmore)",
+    "7 [live-music] Red Rabbit Trio (sf-glen-park)"
+  ],
+  "rejected": [
+    "0 Closed for a Private Event/REOPEN 9pm: Venue closed for a private event"
+  ],
+  "confirmedRules": [
+    "sf-motown-on-mondays-madrone 2027-01-04",
+    "sf-motown-on-mondays-madrone 2027-01-11",
+    "sf-motown-on-mondays-madrone 2027-01-18"
+  ],
+  "unknownZones": [],
+  "totals": {
+    "events": 161,
+    "next14Days": 94
+  },
+  "usage": {
+    "calls": 8,
+    "inputTokens": 20088,
+    "outputTokens": 40737,
+    "cacheReadTokens": 0,
+    "cacheWriteTokens": 28923,
+    "estimatedCostUsd": 0.026
+  },
+  "warnings": [],
+  "finishedAt": "2027-01-01T19:55:01.655Z"
+}
