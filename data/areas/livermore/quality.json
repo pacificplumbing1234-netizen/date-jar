@@ -1,10 +1,13 @@
 {
   "links": {
-    "checked": "2026-12-14",
-    "opened": 282,
-    "ok": 276,
-    "refused": 6,
-    "dead": []
+    "checked": "2027-01-01",
+    "opened": 276,
+    "ok": 267,
+    "refused": 7,
+    "dead": [
+      "granada-bowl-livermore",
+      "pleasanton-ghost-walk"
+    ]
   },
   "factCheck": {
     "checked": "2026-12-15",
@@ -18,9 +21,9 @@
     "errorUpper95": 0.2274
   },
   "audit": {
-    "checked": "2026-12-15",
-    "gatesPassed": 7,
+    "checked": "2027-01-01",
+    "gatesPassed": 5,
     "gates": 8,
-    "findings": 4
+    "findings": 6
   }
 }

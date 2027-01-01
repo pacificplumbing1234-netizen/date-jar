@@ -1,13 +1,13 @@
 {
   "links": {
-    "checked": "2026-12-14",
-    "opened": 181,
-    "ok": 175,
-    "refused": 3,
+    "checked": "2027-01-01",
+    "opened": 174,
+    "ok": 160,
+    "refused": 11,
     "dead": [
       "wild-horse-sanctuary-shingletown",
-      "burnsini-vineyards-cottonwood",
-      "step-by-step-ballroom-tuesdays-redding"
+      "taste-and-see-creamery-downtown-redding",
+      "turtle-bay-discount-day"
     ]
   },
   "factCheck": {
@@ -22,9 +22,9 @@
     "errorUpper95": 0.1988
   },
   "audit": {
-    "checked": "2026-12-14",
-    "gatesPassed": 6,
+    "checked": "2027-01-01",
+    "gatesPassed": 5,
     "gates": 8,
-    "findings": 20
+    "findings": 34
   }
 }

@@ -1,11 +1,18 @@
 {
   "links": {
-    "checked": "2026-12-15",
-    "opened": 439,
-    "ok": 435,
-    "refused": 3,
+    "checked": "2027-01-01",
+    "opened": 435,
+    "ok": 420,
+    "refused": 7,
     "dead": [
-      "jenner-headlands-wildflower-loop"
+      "petaluma-first-fridays",
+      "butter-and-egg-days-petaluma",
+      "petaluma-spring-antique-faire",
+      "petaluma-fall-antique-faire",
+      "petaluma-art-and-garden-festival",
+      "petaluma-lighted-boat-parade",
+      "petaluma-city-of-lights-driving-tour",
+      "petaluma-tree-lighting-theatre-square"
     ]
   },
   "factCheck": {
@@ -20,9 +27,9 @@
     "errorUpper95": 0.2424
   },
   "audit": {
-    "checked": "2026-12-15",
-    "gatesPassed": 6,
+    "checked": "2027-01-01",
+    "gatesPassed": 5,
     "gates": 8,
-    "findings": 16
+    "findings": 23
   }
 }

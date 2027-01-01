@@ -1,10 +1,14 @@
 {
   "links": {
-    "checked": "2026-12-14",
+    "checked": "2027-01-01",
     "opened": 407,
-    "ok": 407,
-    "refused": 0,
-    "dead": []
+    "ok": 396,
+    "refused": 8,
+    "dead": [
+      "oakland-ice-center",
+      "commis-oakland",
+      "junes-pizza-oakland"
+    ]
   },
   "factCheck": {
     "checked": "2026-12-14",
@@ -18,9 +22,9 @@
     "errorUpper95": 0.1424
   },
   "audit": {
-    "checked": "2026-12-14",
-    "gatesPassed": 7,
+    "checked": "2027-01-01",
+    "gatesPassed": 5,
     "gates": 8,
-    "findings": 22
+    "findings": 30
   }
 }

@@ -1,10 +1,14 @@
 {
   "links": {
-    "checked": "2026-12-14",
+    "checked": "2027-01-01",
     "opened": 245,
-    "ok": 245,
-    "refused": 0,
-    "dead": []
+    "ok": 238,
+    "refused": 4,
+    "dead": [
+      "silhouettes-dance-studio-modesto",
+      "yume-japanese-cuisine-lodi",
+      "four-corners-restaurant-tracy"
+    ]
   },
   "factCheck": {
     "checked": "2026-12-14",
@@ -18,9 +22,9 @@
     "errorUpper95": 0.1644
   },
   "audit": {
-    "checked": "2026-12-14",
-    "gatesPassed": 6,
+    "checked": "2027-01-01",
+    "gatesPassed": 4,
     "gates": 8,
-    "findings": 14
+    "findings": 16
   }
 }
